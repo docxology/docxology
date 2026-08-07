@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-08-02T21:00:19Z",
+  "generated_at": "2026-08-07T21:06:54Z",
   "source": "data/works.json",
   "summary": {
     "no_paper_folder": 17,
-    "no_full_text": 33,
+    "no_full_text": 35,
     "no_doi": 15,
     "no_canonical_url": 2,
     "non_paper_record": 21
@@ -591,6 +591,28 @@
       "num": 207,
       "citation_key": "Friedman2026THALIATypedHarnessAnalytical207",
       "title": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+      "type": "Paper",
+      "reasons": [
+        "no_full_text"
+      ],
+      "review_status": "needs_review",
+      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
+    },
+    {
+      "num": 208,
+      "citation_key": "Friedman2026PROJECTBONDSpecialAgent208",
+      "title": "PROJECT BOND — The Special-Agent Operations Compendium",
+      "type": "Paper",
+      "reasons": [
+        "no_full_text"
+      ],
+      "review_status": "needs_review",
+      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
+    },
+    {
+      "num": 209,
+      "citation_key": "Friedman2026DigiPPPiPDigitalPartnerPen209",
+      "title": "DigiPPPiP: Digital Partner Pen Play in Parallel",
       "type": "Paper",
       "reasons": [
         "no_full_text"
