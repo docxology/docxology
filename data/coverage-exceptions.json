@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-08-17T21:29:20Z",
+  "generated_at": "2026-08-19T23:00:01Z",
   "source": "data/works.json",
   "summary": {
     "no_paper_folder": 17,
-    "no_full_text": 38,
+    "no_full_text": 20,
     "no_doi": 15,
     "no_canonical_url": 2,
     "non_paper_record": 21
@@ -68,7 +68,7 @@
       "reasons": [
         "no_doi"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -123,7 +123,7 @@
       "reasons": [
         "no_doi"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -260,7 +260,7 @@
       "reasons": [
         "no_doi"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -328,7 +328,7 @@
         "no_full_text",
         "no_doi"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -340,7 +340,7 @@
         "no_paper_folder",
         "no_full_text"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -353,7 +353,7 @@
         "no_full_text",
         "no_doi"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -365,7 +365,7 @@
         "no_paper_folder",
         "no_full_text"
       ],
-      "review_status": "needs_review",
+      "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
     },
     {
@@ -448,204 +448,6 @@
       "num": 168,
       "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
       "title": "GeneralizedNotationNotation (GNN)",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 195,
-      "citation_key": "Friedman2026ActiveFractalRabbitSyntheticBenchmark195",
-      "title": "Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 196,
-      "citation_key": "Friedman2026FourfoldVisionWilliamBlake196",
-      "title": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 197,
-      "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
-      "title": "DuckRabbit: Typed Multimodal Illusion Generator",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 198,
-      "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
-      "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 199,
-      "citation_key": "Friedman2026ActiveInferencePowerSuite199",
-      "title": "Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 200,
-      "citation_key": "Friedman2026WitnessRegisterCoRegistration200",
-      "title": "The Witness Register: Co-Registration Without Aggregation",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 201,
-      "citation_key": "Friedman2026LineSetHoldingInstruments201",
-      "title": "The Line Set: Holding Instruments Apart",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 202,
-      "citation_key": "Friedman2026WhiteLineTypedLedger202",
-      "title": "White Line: A Typed Ledger for the Edge of the Claim",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 203,
-      "citation_key": "Friedman2026PersonalRedLinesDevelopment203",
-      "title": "Personal Red Lines for Development",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 204,
-      "citation_key": "Friedman2026GoldenLineTowardWhat204",
-      "title": "Golden Line: Toward What Matters",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 205,
-      "citation_key": "Friedman2026BlackLineStrongWork205",
-      "title": "Black Line: Strong Work in Public",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 206,
-      "citation_key": "Friedman2026CodomyrmexArtificialEcologyAgentic206",
-      "title": "Codomyrmex: An Artificial Ecology for Agentic Software Development",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 207,
-      "citation_key": "Friedman2026THALIATypedHarnessAnalytical207",
-      "title": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 208,
-      "citation_key": "Friedman2026PROJECTBONDSpecialAgent208",
-      "title": "PROJECT BOND — The Special-Agent Operations Compendium",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 209,
-      "citation_key": "Friedman2026DigiPPPiPDigitalPartnerPen209",
-      "title": "DigiPPPiP: Digital Partner Pen Play in Parallel",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 210,
-      "citation_key": "Friedman2026RobustBeliefSharingFederated210",
-      "title": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 211,
-      "citation_key": "Friedman2026ActiveSkillferenceValidatedPrerequisite211",
-      "title": "Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract",
-      "type": "Paper",
-      "reasons": [
-        "no_full_text"
-      ],
-      "review_status": "needs_review",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 212,
-      "citation_key": "Friedman2026DocxplusIntelligentDocumentContainer212",
-      "title": "docxplus — the Intelligent Document Container",
       "type": "Paper",
       "reasons": [
         "no_full_text"
