@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-09-11T17:50:54Z",
+  "generated_at": "2026-09-14T21:09:33Z",
   "source": "data/works.json",
   "summary": {
     "no_paper_folder": 17,
-    "no_full_text": 24,
+    "no_full_text": 25,
     "no_doi": 15,
     "no_canonical_url": 2,
     "non_paper_record": 22
@@ -503,6 +503,17 @@
       "num": 217,
       "citation_key": "Friedman2026FractiSkillsOnePortableAgent217",
       "title": "FractiSkills: One Portable Agent Skill per Page",
+      "type": "Paper",
+      "reasons": [
+        "no_full_text"
+      ],
+      "review_status": "needs_review",
+      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
+    },
+    {
+      "num": 218,
+      "citation_key": "Friedman2026AgenticSecurityOperatingSystems218",
+      "title": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security",
       "type": "Paper",
       "reasons": [
         "no_full_text"
