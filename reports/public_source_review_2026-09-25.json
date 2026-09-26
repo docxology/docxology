@@ -16288,14 +16288,16 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "23c8acb963e8fa8f206c4e066141e1e49cfaf2b6",
-  "source_tree_sha": "a6e213cfae016e82933bf045cabd917cfcf6641b",
+  "source_commit": "f929b17dfb2b4e8eb709ed443ce68f91e76bfac5",
+  "source_tree_sha": "c2d46c779b681ff103615da99cc7886bb2197dd3",
   "source_worktree_clean": false,
   "source_worktree_dirty_paths": [
     "active-inference.html",
+    "catalog.html",
     "cognitive-security.html",
     "computational-entomology.html",
-    "data/paired-publication-decisions.json",
+    "data/catalog.json",
+    "discovery.html",
     "domain-active-inference.html",
     "domain-aii-ecosystem.html",
     "domain-art-synergetics.html",
@@ -16306,7 +16308,16 @@
     "domain-presentations-media.html",
     "domains.html",
     "insect-cognition.html",
-    "neurosymbolic-ai.html"
+    "llms.txt",
+    "neurosymbolic-ai.html",
+    "pages/DISCOVERY.md",
+    "pages/THINKING_LOG.md",
+    "search-index-content-video.json",
+    "search-index-content-work.json",
+    "search-index-core.json",
+    "search-index.json",
+    "sitemap.xml",
+    "updates.html"
   ],
   "summary": {
     "applied": 274,
