@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-09-24T19:36:22Z",
+  "generated_at": "2026-10-01T16:36:06Z",
   "source": "data/works.json",
   "summary": {
     "no_paper_folder": 17,
     "no_full_text": 30,
     "no_doi": 15,
     "no_canonical_url": 2,
-    "non_paper_record": 22
+    "non_paper_record": 21
   },
   "exceptions": [
     {
@@ -67,17 +67,6 @@
       "type": "Paper",
       "reasons": [
         "no_doi"
-      ],
-      "review_status": "legitimate_gap",
-      "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
-    },
-    {
-      "num": 30,
-      "citation_key": "Friedman2024BioFirmDevelopmentAtApplied030",
-      "title": "BioFirm Development at Applied Active Inference Symposium 2024",
-      "type": "Presentation",
-      "reasons": [
-        "non_paper_record"
       ],
       "review_status": "legitimate_gap",
       "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
