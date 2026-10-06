@@ -1,13 +1,13 @@
 # Current Source Coverage
 
-Generated: `2026-10-01T21:36:28Z`
+Generated: `2026-10-05T22:43:25Z`
 
 This report records legitimate bibliography coverage gaps explicitly. A gap is not evidence that a work is invalid; it identifies what is or is not available in the repository projection.
 
 ## Summary
 
 - no_paper_folder: `17`
-- no_full_text: `20`
+- no_full_text: `21`
 - no_doi: `15`
 - no_canonical_url: `2`
 - non_paper_record: `21`
@@ -53,3 +53,4 @@ This report records legitimate bibliography coverage gaps explicitly. A gap is n
 | Friedman2017OsteopathyVariableVariabilityHealth163 | Paper | no_paper_folder, no_full_text, no_doi, no_canonical_url | needs_review |
 | Friedman2016CellsMechanobiologyOsteopathy164 | Paper | no_paper_folder, no_full_text, no_doi, no_canonical_url | needs_review |
 | Friedman2026ForensicAuditMillenniumLeanClay215 | Report | non_paper_record | legitimate_gap |
+| Friedman2026CoordinatingFieldCaseEcosystem224 | Paper | no_full_text | needs_review |
