@@ -35,7 +35,12 @@
       "download_url": "https://zenodo.org/api/records/18984939/files/BlakeAmericaPragmatism_DAF_v2_03122026.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/pragmatism_blake"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-08-22T21:00:00Z",
