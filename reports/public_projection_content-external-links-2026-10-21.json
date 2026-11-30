@@ -10383,11 +10383,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ATLAS",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ATLAS",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 964,
       "sources": [
@@ -10397,11 +10397,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ActiveACO",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ActiveACO",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1255,
       "sources": [
@@ -10410,11 +10410,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ActiveACO/blob/af126fd2752a0b6417c033defd44425567322d5e/PAPER_REVISION.md",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ActiveACO/blob/af126fd2752a0b6417c033defd44425567322d5e/PAPER_REVISION.md",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1140,
       "sources": [
@@ -10443,11 +10443,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ActiveInference.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ActiveInference.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1168,
       "sources": [
@@ -10472,11 +10472,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/Active_Inference_for_Fun",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/Active_Inference_for_Fun",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1564,
       "sources": [
@@ -10485,11 +10485,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/AgentLaboratory",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/AgentLaboratory",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1325,
       "sources": [
@@ -10532,11 +10532,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/BayesBase.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/BayesBase.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1370,
       "sources": [
@@ -10563,11 +10563,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/CatColab",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/CatColab",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1303,
       "sources": [
@@ -10593,11 +10593,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/Cortex.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/Cortex.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1369,
       "sources": [
@@ -10638,11 +10638,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/EFEasVFE",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/EFEasVFE",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1182,
       "sources": [
@@ -10684,11 +10684,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ExponentialFamily.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ExponentialFamily.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1375,
       "sources": [
@@ -10697,11 +10697,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ExponentialFamilyProjection.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ExponentialFamilyProjection.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1445,
       "sources": [
@@ -10710,11 +10710,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/FEP_RL_VAE",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/FEP_RL_VAE",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1074,
       "sources": [
@@ -10741,11 +10741,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/FPF",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/FPF",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1051,
       "sources": [
@@ -10796,11 +10796,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/GitNexus",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/GitNexus",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 984,
       "sources": [
@@ -10809,11 +10809,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/GraphPPL.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/GraphPPL.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1109,
       "sources": [
@@ -10835,11 +10835,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/GuildNet",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/GuildNet",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 847,
       "sources": [
@@ -10848,11 +10848,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/HSMM_covariates",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/HSMM_covariates",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1014,
       "sources": [
@@ -10861,11 +10861,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/InsightSpike-AI",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/InsightSpike-AI",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1022,
       "sources": [
@@ -10874,11 +10874,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/IntroductionToAlgebraicEvaluation",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/IntroductionToAlgebraicEvaluation",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 978,
       "sources": [
@@ -10900,11 +10900,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/LeanDB",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/LeanDB",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1048,
       "sources": [
@@ -10954,11 +10954,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/MatrixCorrectionTools.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/MatrixCorrectionTools.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1074,
       "sources": [
@@ -10967,11 +10967,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/MemOS",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/MemOS",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 964,
       "sources": [
@@ -11014,11 +11014,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ODEM",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ODEM",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1049,
       "sources": [
@@ -11042,11 +11042,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/OpenGauss",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/OpenGauss",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1012,
       "sources": [
@@ -11055,11 +11055,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/PackageTemplate",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/PackageTemplate",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 905,
       "sources": [
@@ -11068,11 +11068,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/Personal_AI_Infrastructure",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/Personal_AI_Infrastructure",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 851,
       "sources": [
@@ -11129,11 +11129,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RGMs",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RGMs",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1073,
       "sources": [
@@ -11168,11 +11168,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RxEnvironments.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RxEnvironments.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 965,
       "sources": [
@@ -11181,11 +11181,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RxGP.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RxGP.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 881,
       "sources": [
@@ -11194,11 +11194,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RxInfer.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RxInfer.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 934,
       "sources": [
@@ -11207,11 +11207,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RxInferBenchmarks.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RxInferBenchmarks.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1195,
       "sources": [
@@ -11220,11 +11220,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RxInferExamples.jl",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RxInferExamples.jl",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1014,
       "sources": [
@@ -11233,11 +11233,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/RxInferServer",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/RxInferServer",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1069,
       "sources": [
@@ -11246,11 +11246,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/School_of_Tomorrow",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/School_of_Tomorrow",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 950,
       "sources": [
@@ -11305,11 +11305,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/active-inference-sim-lab",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/active-inference-sim-lab",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1086,
       "sources": [
@@ -11371,11 +11371,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ad4m",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ad4m",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1075,
       "sources": [
@@ -11400,11 +11400,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/aif_iwai2025_thoughtseeds",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/aif_iwai2025_thoughtseeds",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1072,
       "sources": [
@@ -11430,11 +11430,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/amalgkit",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/amalgkit",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 999,
       "sources": [
@@ -11460,11 +11460,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ant_social_complexity",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ant_social_complexity",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 978,
       "sources": [
@@ -11520,11 +11520,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/aqua-js-cli",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/aqua-js-cli",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 917,
       "sources": [
@@ -11533,11 +11533,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/axiom",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/axiom",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1052,
       "sources": [
@@ -11546,11 +11546,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/bend",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/bend",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1047,
       "sources": [
@@ -11783,11 +11783,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/cogames",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/cogames",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1071,
       "sources": [
@@ -11998,11 +11998,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/delphi-epidata",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/delphi-epidata",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1100,
       "sources": [
@@ -12028,11 +12028,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/dickens-arxiv24",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/dickens-arxiv24",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 919,
       "sources": [
@@ -14834,11 +14834,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/egs-trans-jspace-convergence",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/egs-trans-jspace-convergence",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 965,
       "sources": [
@@ -14847,11 +14847,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/eliza",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/eliza",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 968,
       "sources": [
@@ -14860,11 +14860,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/enactive_inference_model",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/enactive_inference_model",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1027,
       "sources": [
@@ -14911,11 +14911,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/exploration-tooling",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/exploration-tooling",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1008,
       "sources": [
@@ -14924,11 +14924,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/fact-graph",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/fact-graph",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 842,
       "sources": [
@@ -14937,11 +14937,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/farmOS",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/farmOS",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 878,
       "sources": [
@@ -14950,11 +14950,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/flash-clifford",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/flash-clifford",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 898,
       "sources": [
@@ -14991,11 +14991,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/flybody",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/flybody",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 987,
       "sources": [
@@ -15004,11 +15004,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/foam",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/foam",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 994,
       "sources": [
@@ -15035,11 +15035,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/gfacs",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/gfacs",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 901,
       "sources": [
@@ -15048,11 +15048,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/gno",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/gno",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1110,
       "sources": [
@@ -15110,11 +15110,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/graphcoder",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/graphcoder",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 980,
       "sources": [
@@ -15181,11 +15181,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/hermes-agent-self-evolution",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/hermes-agent-self-evolution",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 948,
       "sources": [
@@ -15209,11 +15209,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/hongos",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/hongos",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 844,
       "sources": [
@@ -15298,11 +15298,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ki_us",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ki_us",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 948,
       "sources": [
@@ -15311,11 +15311,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/kmyth",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/kmyth",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 855,
       "sources": [
@@ -15339,11 +15339,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/leanchess",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/leanchess",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1151,
       "sources": [
@@ -15458,11 +15458,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/metta-1",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/metta-1",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1490,
       "sources": [
@@ -15487,11 +15487,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/mission-control",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/mission-control",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1041,
       "sources": [
@@ -15515,11 +15515,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/ngc-learn",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/ngc-learn",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1049,
       "sources": [
@@ -15528,11 +15528,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/nockchain",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/nockchain",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 990,
       "sources": [
@@ -15589,11 +15589,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/nvmath-python",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/nvmath-python",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 908,
       "sources": [
@@ -15602,11 +15602,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/observer-patch-holography",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/observer-patch-holography",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1031,
       "sources": [
@@ -15630,11 +15630,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/oh-my-hermes",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/oh-my-hermes",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1046,
       "sources": [
@@ -15643,11 +15643,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/oh-my-pi",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/oh-my-pi",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1125,
       "sources": [
@@ -15656,11 +15656,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/okn-registry",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/okn-registry",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 953,
       "sources": [
@@ -15687,11 +15687,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/osc-geo-h3grid-srv",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/osc-geo-h3grid-srv",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 837,
       "sources": [
@@ -15700,11 +15700,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/osc-geo-h3loader-cli",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/osc-geo-h3loader-cli",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1046,
       "sources": [
@@ -15731,11 +15731,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/paws-on-mcp",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/paws-on-mcp",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 934,
       "sources": [
@@ -15758,11 +15758,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/psw.vibelandia.sing13",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/psw.vibelandia.sing13",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 978,
       "sources": [
@@ -15771,11 +15771,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/pyDMBD",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/pyDMBD",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 866,
       "sources": [
@@ -15784,11 +15784,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/pydymax",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/pydymax",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1040,
       "sources": [
@@ -15825,11 +15825,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/quantum-logical-framework",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/quantum-logical-framework",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1155,
       "sources": [
@@ -15885,11 +15885,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/rsv-forecast-hub",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/rsv-forecast-hub",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 852,
       "sources": [
@@ -15898,11 +15898,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/rxinfer-fastmcp-example",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/rxinfer-fastmcp-example",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 840,
       "sources": [
@@ -15911,11 +15911,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/rxinfer-website",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/rxinfer-website",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 977,
       "sources": [
@@ -15954,11 +15954,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/smartville",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/smartville",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 931,
       "sources": [
@@ -15982,11 +15982,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/spm",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/spm",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1239,
       "sources": [
@@ -16044,11 +16044,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/synthobs-egs-planck-scale-harmonic",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/synthobs-egs-planck-scale-harmonic",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1028,
       "sources": [
@@ -16057,11 +16057,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/systematics-v0.5",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/systematics-v0.5",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1267,
       "sources": [
@@ -16535,11 +16535,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/thrml",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/thrml",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 925,
       "sources": [
@@ -16580,11 +16580,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/triton",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/triton",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 1027,
       "sources": [
@@ -16608,11 +16608,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/vibeship-spawner-skills",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/vibeship-spawner-skills",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 883,
       "sources": [
@@ -16651,11 +16651,11 @@
       "category": "ok"
     },
     {
-      "url": "https://github.com/docxology/yt-transcriber",
+      "url": "[non-public repository]",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://github.com/docxology/yt-transcriber",
+      "final_url": "[non-public repository]",
       "error": "",
       "elapsed_ms": 961,
       "sources": [

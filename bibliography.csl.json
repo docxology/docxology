@@ -7907,5 +7907,30 @@
     "publisher": "Zenodo",
     "DOI": "10.5281/zenodo.24508082",
     "URL": "https://doi.org/10.5281/zenodo.24508082"
+  },
+  {
+    "id": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+    "type": "book",
+    "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Book",
+    "keyword": "Active Inference; Book",
+    "note": "Catalog row 242; docs: not available",
+    "container-title": "Zenodo",
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.24522522",
+    "URL": "https://doi.org/10.5281/zenodo.24522522"
   }
 ]

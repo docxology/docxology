@@ -3999,6 +3999,13 @@
       "year": 2026
     },
     {
+      "id": "work:Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "kind": "work",
+      "label": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "url": "/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "year": 2026
+    },
+    {
       "id": "work:Friedman2026RecoveringLLMPersonaAccuracies152",
       "kind": "work",
       "label": "Recovering LLM-Persona Accuracies from Unlabeled Votes",
@@ -10578,6 +10585,18 @@
       "target": "software:https://github.com/docxology/cascadian_synergetics",
       "relation": "Associated software",
       "provenance": "papers/2026_CascadianSynergetics/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "target": "domain:active inference",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
     }
   ]
 }

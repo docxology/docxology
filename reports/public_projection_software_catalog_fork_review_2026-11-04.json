@@ -24,7 +24,7 @@
       "note": "Current public inventory identifies this archived repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1442244047,
       "github_node_id": "R_kgDOVfblzw",
-      "source_url": "https://github.com/docxology/k"
+      "source_url": "[non-public repository]"
     },
     {
       "full_name": "docxology/keepassxc",
@@ -35,7 +35,7 @@
       "note": "Current public inventory identifies this repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1446311511,
       "github_node_id": "R_kgDOVjT2Vw",
-      "source_url": "https://github.com/docxology/keepassxc"
+      "source_url": "[non-public repository]"
     },
     {
       "full_name": "docxology/tiny-footprint-workstation",
@@ -46,7 +46,7 @@
       "note": "Current public inventory identifies this repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1444976634,
       "github_node_id": "R_kgDOViCX-g",
-      "source_url": "https://github.com/docxology/tiny-footprint-workstation"
+      "source_url": "[non-public repository]"
     }
   ],
   "identity_replacement": {
@@ -79,8 +79,8 @@
     "full_name": "docxology/enactive_inference_model",
     "github_id": 1157353063,
     "github_node_id": "R_kgDORPvOZw",
-    "source_url": "https://github.com/docxology/enactive_inference_model",
-    "metadata_source_url": "https://api.github.com/repos/docxology/enactive_inference_model",
+    "source_url": "[non-public repository]",
+    "metadata_source_url": "[non-public repository]",
     "fork": true,
     "archived": true,
     "public": true,

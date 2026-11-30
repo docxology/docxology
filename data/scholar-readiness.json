@@ -4,14 +4,14 @@
   "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
   "pdf_byte_limit": 5000000,
   "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-  "works_sha256": "69dc97772ff174ed05e7fa308770211b612ddb9359db7d93e659b11e070b67a0",
+  "works_sha256": "91ac0df23fb1d7e9b4eb202f33a08471a85afcb5b580d06a70f4f2f53eb04f10",
   "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
   "network_checked": false,
   "indexing_verified": false,
   "summary": {
-    "works": 237,
+    "works": 238,
     "local_status": {
-      "blocked": 232,
+      "blocked": 233,
       "requires_review": 5
     },
     "blockers": {
@@ -20,7 +20,7 @@
       "missing_citation_doi": 1,
       "missing_citation_publication_date": 3,
       "missing_citation_title": 3,
-      "no_selected_local_pdf": 45,
+      "no_selected_local_pdf": 46,
       "pdf_directory_differs_from_abstract": 187,
       "pdf_exceeds_byte_limit": 41
     }
@@ -1696,7 +1696,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html",
-      "page_sha256": "bb217ac80f89023511b14cc240dd9fe16bcfd721af044515f39ba92bea5392cf",
+      "page_sha256": "a2a4b0b3bfc8fad30e85deb8a86c1c9410ea23f6bbc829c088499e01405e78d4",
       "citation_tags": {
         "citation_title": [
           "Enhancing Population-based Search with Active Inference"
@@ -12026,6 +12026,43 @@
       },
       "primary_pdf": null,
       "selection_issue": "Current PDF version 0.5.1 is hosted at Zenodo. Extracted text retains its own source provenance; a matching filename does not establish edition identity.",
+      "local_status": "blocked",
+      "blockers": [
+        "no_selected_local_pdf"
+      ],
+      "visible_complete_author_abstract": null,
+      "reviewed_prerequisites": {},
+      "projection": null,
+      "unverified_requirements": [
+        "searchable_pdf",
+        "scholarly_content",
+        "complete_author_written_abstract_or_full_text",
+        "actual_scholar_indexing"
+      ]
+    },
+    {
+      "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "type": "Book",
+      "citation_scope": "individual_work",
+      "abstract_url": "https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "page_sha256": "83dcaefd8198874f6779a2630453548aba92f292d4a18d0849136203a0af40ff",
+      "citation_tags": {
+        "citation_title": [
+          "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference"
+        ],
+        "citation_publication_date": [
+          "2026"
+        ],
+        "citation_author": [
+          "Daniel Ari Friedman"
+        ],
+        "citation_doi": [
+          "10.5281/zenodo.24522522"
+        ]
+      },
+      "primary_pdf": null,
+      "selection_issue": "",
       "local_status": "blocked",
       "blockers": [
         "no_selected_local_pdf"

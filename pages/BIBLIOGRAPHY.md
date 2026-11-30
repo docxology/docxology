@@ -281,6 +281,8 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 239 | 2026 | 💻 | Paper | CrossTalk on the Page | *Zenodo* | [10.5281/zenodo.24297223](https://doi.org/10.5281/zenodo.24297223) | [📁](../papers/2026_CrossTalk_on_the_Page/) | Friedman, Daniel Ari |
 | 240 | 2026 | 💻 | Paper | py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds | *Zenodo* | [10.5281/zenodo.24352379](https://doi.org/10.5281/zenodo.24352379) | [📁](../papers/2026_PyCIPro/) | Friedman, Daniel |
 | 241 | 2026 | 💻 | Paper | Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games | *Zenodo* | [10.5281/zenodo.24508082](https://doi.org/10.5281/zenodo.24508082) | [📁](../papers/2026_CascadianSynergetics/) | Friedman, Daniel Ari |
+| 242 | 2026 | 🧠 | Book | Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference | *Zenodo* | [10.5281/zenodo.24522522](https://doi.org/10.5281/zenodo.24522522) | — | Friedman, Daniel Ari |
+
 ---
 
 ## Domain Index

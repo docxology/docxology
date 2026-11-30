@@ -7,7 +7,7 @@
     "reviews": "data/blake-review.json",
     "primary_metadata": "reports/public_projection_publication_intake_2026-11-05.json"
   },
-  "primary_metadata_sha256": "c8f6f253a3311620a7080a0ffa77fb3088ccfbaa77c4a32e3833d14f18b6dd3c",
+  "primary_metadata_sha256": "aaf7387bb40d801b72799b388091afa96fa3080c8be45e061c616d1f7fc4331d",
   "source_report_projection": {
     "policy": "public-owned-repositories-v1",
     "original_report_sha256": "db46247a829c34c630554fe205b79fbc3a8bbc9819f94b4b28dec5f4a1d9a645"
@@ -17,7 +17,7 @@
   "limits": "Available text and classified passages do not establish full-paper reading or independent verification of cited editions, quotations, historical claims, or scientific findings. Missing or imperfect extractions may hide further references.",
   "count": 23,
   "counts": {
-    "catalog_works": 237,
+    "catalog_works": 238,
     "scanned_full_texts": 214,
     "title_matches": 8,
     "core_subjects": 11,

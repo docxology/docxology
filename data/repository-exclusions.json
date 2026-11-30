@@ -590,8 +590,7 @@
       "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
       "note": "Current public inventory identifies this archived repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1442244047,
-      "github_node_id": "R_kgDOVfblzw",
-      "source_url": "https://github.com/docxology/k"
+      "github_node_id": "R_kgDOVfblzw"
     },
     {
       "full_name": "docxology/keepassxc",
@@ -601,8 +600,7 @@
       "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
       "note": "Current public inventory identifies this repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1446311511,
-      "github_node_id": "R_kgDOVjT2Vw",
-      "source_url": "https://github.com/docxology/keepassxc"
+      "github_node_id": "R_kgDOVjT2Vw"
     },
     {
       "full_name": "docxology/ki_us",
@@ -871,7 +869,7 @@
       "reason": "private_mirror",
       "reviewed_by": "principal",
       "reviewed_at": "2026-08-26",
-      "note": "Public mirror of working/prior_cognitive_art in docxology/projects.",
+      "note": "Public mirror of the originating working project.",
       "github_id": 1293812034,
       "github_node_id": "R_kgDOTR4BQg"
     },
@@ -1139,8 +1137,7 @@
       "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
       "note": "Current public inventory identifies this repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1444976634,
-      "github_node_id": "R_kgDOViCX-g",
-      "source_url": "https://github.com/docxology/tiny-footprint-workstation"
+      "github_node_id": "R_kgDOViCX-g"
     },
     {
       "full_name": "docxology/triton",

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T23:28:16Z",
+  "generated_at": "2026-11-30T05:36:45Z",
   "source": "pages/BIBLIOGRAPHY.md",
   "schema_ref": "/data/agent-index.json#schemas/Work",
-  "count": 237,
+  "count": 238,
   "works": [
     {
       "num": 1,
@@ -5967,6 +5967,29 @@
       "has_agents_md": true,
       "has_readme": true,
       "full_text_url": "/papers/2026_CascadianSynergetics/full_text.md",
+      "authors": [
+        "Friedman, Daniel Ari"
+      ]
+    },
+    {
+      "num": 242,
+      "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "year": 2026,
+      "domain": "🧠",
+      "domain_name": "Active Inference",
+      "type": "Book",
+      "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "venue": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24522522",
+      "doi": "10.5281/zenodo.24522522",
+      "docs_path": "",
+      "has_paper_folder": false,
+      "has_full_text": false,
+      "has_images": false,
+      "has_skill_md": false,
+      "has_agents_md": false,
+      "has_readme": false,
+      "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
       ]

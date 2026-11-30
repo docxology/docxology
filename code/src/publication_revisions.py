@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import date
 from html import escape
+from pathlib import Path
 import re
 
 
@@ -41,18 +42,31 @@ def revision_notice(metadata: dict) -> dict | None:
     return {**item, "url": f"https://github.com/{repository}/blob/{commit}/{document}"}
 
 
-def revision_notice_html(metadata: dict) -> str:
+def revision_notice_html(
+    metadata: dict, *, repo_root: Path | None = None
+) -> str:
     item = revision_notice(metadata)
     if item is None:
         return ""
+    public = True
+    if repo_root is not None and (repo_root / "data/github-repositories.json").is_file():
+        from docxology_tools.public_repository_links import public_repositories
+
+        public = item["repository"].casefold() in public_repositories(repo_root)
+    if public:
+        provenance = "linked"
+        source = f'<a href="{escape(item["url"], quote=True)}">Read the pinned source correction</a>'
+    else:
+        provenance = "pinned"
+        source = "The pinned source correction is no longer publicly available"
     return (
         '<section class="section" aria-label="Corrected source review">'
         '<div class="work-detail"><h2>Corrected source review</h2>'
         f"<p>{escape(item['summary'])}</p>"
-        "<p>This review is bound to the linked source commit. "
+        f"<p>This review is bound to the {provenance} source commit. "
         "Current summaries, downloads and extracted text retain their own source provenance; "
         "these corrections do not recover missing historical evidence or constitute a newly deposited publication edition.</p>"
-        f'<p><a href="{escape(item["url"], quote=True)}">Read the pinned source correction</a> '
+        f"<p>{source} "
         f"(reviewed {escape(item['reviewed_at'])}).</p></div></section>"
     )
 

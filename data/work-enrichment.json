@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T23:43:07Z",
+  "generated_at": "2026-11-30T05:37:13Z",
   "source": "papers/paper_metadata.json, papers/*/metadata.json, README.md and SKILL.md",
-  "count": 237,
+  "count": 238,
   "works": {
     "Friedman2026TemplateApproachReproducibleGenerative001": {
       "citation_key": "Friedman2026TemplateApproachReproducibleGenerative001",
@@ -9165,6 +9165,19 @@
         "concepts": "papers/2026_CascadianSynergetics/SKILL.md"
       },
       "source": "papers/paper_metadata.json",
+      "abstract_provenance": {},
+      "summary_provenance": {}
+    },
+    "Friedman2026RecoveringClassicalEvolutionaryEcology242": {
+      "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "source_revision_review": null,
+      "abstract": "",
+      "keywords": [],
+      "findings": [],
+      "methods": [],
+      "concepts": [],
+      "sources": {},
+      "source": "",
       "abstract_provenance": {},
       "summary_provenance": {}
     }

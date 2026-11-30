@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:51:33Z",
+  "generated_at": "2026-11-30T05:40:05Z",
   "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
   "sources": [
     "data/works.json",
@@ -61,10 +61,10 @@
     }
   ],
   "max_score": 6,
-  "work_count": 237,
+  "work_count": 238,
   "signal_totals": {
-    "persistent_id": 220,
-    "public_archive": 178,
+    "persistent_id": 221,
+    "public_archive": 179,
     "open_full_text": 214,
     "source_documents": 220,
     "executable_code": 89,
@@ -73,19 +73,19 @@
   "band_counts": {
     "independently reproducible": 175,
     "independently checkable": 45,
-    "citable only": 8,
+    "citable only": 9,
     "unverified": 9
   },
   "score_histogram": {
     "0": 9,
     "1": 4,
-    "2": 4,
+    "2": 5,
     "3": 11,
     "4": 34,
     "5": 90,
     "6": 85
   },
-  "mean_score": 4.814,
+  "mean_score": 4.803,
   "works": [
     {
       "num": 5,
@@ -4511,6 +4511,25 @@
       "year": 2024,
       "domain_name": "Cognitive Security",
       "type": "Paper",
+      "score": 2,
+      "band": "citable only",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": false,
+        "executable_code": false,
+        "agent_readable": false
+      },
+      "repositories": []
+    },
+    {
+      "num": 242,
+      "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "year": 2026,
+      "domain_name": "Active Inference",
+      "type": "Book",
       "score": 2,
       "band": "citable only",
       "signals": {

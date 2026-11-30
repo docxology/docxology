@@ -1209,7 +1209,7 @@ def render_work_page(work: dict) -> str:
     findings = enrich.get("findings", [])
     methods = enrich.get("methods", [])
     concepts = enrich.get("concepts", [])
-    detail_sections = revision_notice_html(enrich)
+    detail_sections = revision_notice_html(enrich, repo_root=REPO_ROOT)
     if abstract or keywords:
         abstract_html = (
             "".join(

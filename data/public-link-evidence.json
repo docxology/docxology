@@ -3,6 +3,38 @@
   "policy": "public-owned-repositories-v1",
   "entries": [
     {
+      "path": "papers/2026_CognitiveCaseDiagrams/full_text_before_2026-11-06.md",
+      "sha256": "a198b77ca7241de1b83a7a463a604570c2ac185df7e16afbe545333ef9c3c97d",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-16"
+    },
+    {
+      "path": "papers/2026_CognitiveIntegrityFramework/full_text.md",
+      "sha256": "9a6c0ff12a83755b7f8b9e006045a72e2a18c41a7c647fcc631d4ce4e3f34d52",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-16"
+    },
+    {
+      "path": "papers/2026_FourfoldVision/full_text.md",
+      "sha256": "2d67f1238d76be9acab28d686721190c05693535d934b242f996f2d89163ab01",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-16"
+    },
+    {
+      "path": "papers/2026_Rikishi/full_text.md",
+      "sha256": "305d87a65fcb8e6a8b89315a5634e2a85863cdcc7c720d3d064a9102da5ed070",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-16"
+    },
+    {
       "path": "reports/content-external-links-2026-10-21.json",
       "sha256": "e6046c184e1a567d06925e302bad9d62a2336e961d4f9184de1748a4c1e2576e",
       "class": "superseded-report",
@@ -10,7 +42,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_content-external-links-2026-10-21.json",
-      "projection_sha256": "1cc067676535ebccd97c242b319af70ba266430ae3c4814072e91801540a7e08"
+      "projection_sha256": "a8e6013c970cf2ee1be0369e741adf3af6dd24b27105a8eee62016ece9b03059"
     },
     {
       "path": "reports/external_links_2026-05-13.json",
@@ -301,6 +333,31 @@
       "date": "2026-11-16"
     },
     {
+      "path": "reports/external_links_2026-11-16.json",
+      "class": "superseded-report",
+      "sha256": "93dd97bf544b2b358bb2c2022329f2707cab7d2511737512b331f221ac1c96eb"
+    },
+    {
+      "path": "reports/external_links_2026-11-17.json",
+      "class": "superseded-report",
+      "sha256": "5d157cb05ab84e5224470e02d955cd836ea8a46a77e80522e50f270b0bdaefe0"
+    },
+    {
+      "path": "reports/external_links_2026-11-20.json",
+      "class": "superseded-report",
+      "sha256": "b87fd7d501fd227847aa93033281ea8b4f05f5a72a1543da8decdfdcaa2e7c03"
+    },
+    {
+      "path": "reports/external_links_2026-11-21.json",
+      "class": "superseded-report",
+      "sha256": "f9593cf674a0c76b3c8e08f22a317e0954a206a8883e6b0360d2a9cc9a7f2de5"
+    },
+    {
+      "path": "reports/external_links_triage_2026-10-24.json",
+      "class": "superseded-report",
+      "sha256": "a57abebada89018ca692fcc44207938656f2f189fb651dd12f70549d24a82329"
+    },
+    {
       "path": "reports/external_links_triage_2026-11-05.json",
       "sha256": "0515eb6daf23092f70142654a7ae1b3d9ca29a503aba7354d00d8fd4d010780d",
       "class": "superseded-report",
@@ -317,6 +374,21 @@
       "date": "2026-11-16"
     },
     {
+      "path": "reports/external_links_triage_2026-11-16.json",
+      "class": "superseded-report",
+      "sha256": "beb9e756648e4408dbb17824d2956aef4e3ae7a9e17d2a7cfba9db1e4fc1c313"
+    },
+    {
+      "path": "reports/external_links_triage_2026-11-20.json",
+      "class": "superseded-report",
+      "sha256": "a24a36bb69d9fda9b7fdf482a4805a722b512b63b3c2afbb2838bad5137024f8"
+    },
+    {
+      "path": "reports/external_links_triage_2026-11-21.json",
+      "class": "superseded-report",
+      "sha256": "d85f5d9eb1afcd92bdc7686c1891305fe58f15a69b0f72a627cd9bc65c0a4743"
+    },
+    {
       "path": "reports/github_inventory_observation_2026-11-05.json",
       "sha256": "2abc03af6a731eb04223511285c1679feec9e36cbbc1f21f09e21ecb9c90cbb9",
       "class": "superseded-report",
@@ -324,7 +396,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_github_inventory_observation_2026-11-05.json",
-      "projection_sha256": "da7d4a9b7268d12f61594ea90144d9516c3cf4edc2b232eaa755f5a160fa04f4"
+      "projection_sha256": "9078dfbef3930fbb13619c72e5c8741434ddf5c617c6f7cc03b88f72ce9e4a51"
     },
     {
       "path": "reports/paired_publications_2026-07-17.json",
@@ -841,6 +913,26 @@
       "date": "2026-11-16"
     },
     {
+      "path": "reports/public_source_review_2026-11-16.json",
+      "class": "superseded-report",
+      "sha256": "70ce7c42b8a887a36effd9a7c4d83198b935ae7a410d641bf9427e1fd6a06c8f"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-17.json",
+      "class": "superseded-report",
+      "sha256": "e8e236f5b0701b3a5aa32cc77c5d8ad85b2b3224c0f1b1cf2d5f57c102b7f2d3"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-20.json",
+      "class": "superseded-report",
+      "sha256": "47d09992f8b0dd8835ac4f15837cac245f2ebfdb765cab430df46170ae0a9aac"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-27.json",
+      "class": "superseded-report",
+      "sha256": "58bb672f9043edf1a70a926bc9587f25beb926dd2e87a9ef3f28777f1a74ff28"
+    },
+    {
       "path": "reports/publication_discovery_2026-10-22.json",
       "sha256": "170479f132a08aa6115d29c4cd97d12f2fb90c0a5b7b5f42e45b9411e51c42d5",
       "class": "superseded-report",
@@ -868,7 +960,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_publication_intake_2026-11-05.json",
-      "projection_sha256": "c8f6f253a3311620a7080a0ffa77fb3088ccfbaa77c4a32e3833d14f18b6dd3c"
+      "projection_sha256": "aaf7387bb40d801b72799b388091afa96fa3080c8be45e061c616d1f7fc4331d"
     },
     {
       "path": "reports/publishing_status_megaindex.md",
@@ -878,7 +970,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_publishing_status_megaindex.md",
-      "projection_sha256": "88aafa40cdf5eb805e67f5af29f2a1de4c47d47563be7239c000f29b74206f21"
+      "projection_sha256": "c5dc6c40a22109129d4ca203bc26169ffdc367dc67f250d31e1f4bf30b93216e"
     },
     {
       "path": "reports/software_catalog_fork_review_2026-11-04.json",
@@ -888,39 +980,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_software_catalog_fork_review_2026-11-04.json",
-      "projection_sha256": "e468d7a62c3d76d27f1ac49b2fbe8622f7239ed7fdd3ef591d717207fae4f0d0"
-    },
-    {
-      "path": "papers/2026_FourfoldVision/full_text.md",
-      "sha256": "2d67f1238d76be9acab28d686721190c05693535d934b242f996f2d89163ab01",
-      "class": "archived-document-extraction",
-      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
-      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
-      "date": "2026-11-16"
-    },
-    {
-      "path": "papers/2026_CognitiveIntegrityFramework/full_text.md",
-      "sha256": "9a6c0ff12a83755b7f8b9e006045a72e2a18c41a7c647fcc631d4ce4e3f34d52",
-      "class": "archived-document-extraction",
-      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
-      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
-      "date": "2026-11-16"
-    },
-    {
-      "path": "papers/2026_CognitiveCaseDiagrams/full_text_before_2026-11-06.md",
-      "sha256": "a198b77ca7241de1b83a7a463a604570c2ac185df7e16afbe545333ef9c3c97d",
-      "class": "archived-document-extraction",
-      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
-      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
-      "date": "2026-11-16"
-    },
-    {
-      "path": "papers/2026_Rikishi/full_text.md",
-      "sha256": "305d87a65fcb8e6a8b89315a5634e2a85863cdcc7c720d3d064a9102da5ed070",
-      "class": "archived-document-extraction",
-      "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
-      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
-      "date": "2026-11-16"
+      "projection_sha256": "65d33d878972fec78bac2515683dd5e38efd2d17c58324a4149ae638ef4ce2f3"
     }
   ]
 }

@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-11-29T23:32:54Z
+Generated: 2026-11-30T06:15:07Z
 
-Current public metrics: 237 curated works; 209 catalogued software repositories (166 owned + 43 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 175 docxology + 47 AII public repositories (218 primary, 4 forks).
+Current public metrics: 238 curated works; 210 catalogued software repositories (166 owned + 44 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 175 docxology + 48 AII public repositories (219 primary, 4 forks).
 
 SUMMARY
 -------
@@ -136,7 +136,7 @@ AWARDS AND FELLOWSHIPS
   - Drosophila research, $2,500.
   - Sources: UC Davis Undergraduate Research Center: https://urc.ucdavis.edu/puf
 
-WORKS AND PUBLICATIONS (237)
+WORKS AND PUBLICATIONS (238)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
@@ -375,8 +375,9 @@ WORKS AND PUBLICATIONS (237)
 [239] 2026 | Paper | CrossTalk on the Page | Zenodo | 10.5281/zenodo.24297223
 [240] 2026 | Paper | py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds | Zenodo | 10.5281/zenodo.24352379
 [241] 2026 | Paper | Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games | Zenodo | 10.5281/zenodo.24508082
+[242] 2026 | Book | Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference | Zenodo | 10.5281/zenodo.24522522
 
-SOFTWARE (116)
+SOFTWARE (117)
 --------------
 docxology/CrossTalk-study | Python | https://github.com/docxology/CrossTalk-study | CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 | paper: papers/2026_CrossTalk_on_the_Page/
 docxology/Cascadian_Synergetics | HTML | https://github.com/docxology/Cascadian_Synergetics | Two browser games and a manuscript on synergetic geometry · Release v0.5.1 · Citation DOI · Software artifact v0.5.1 | paper: papers/2026_CascadianSynergetics/ | zenodo: https://doi.org/10.5281/zenodo.24508082
@@ -422,7 +423,7 @@ docxology/ntqr_allotment | Python | https://github.com/docxology/ntqr_allotment 
 docxology/blake | Python | https://github.com/docxology/blake | Blake source/copy evidence, corpus custody and retrieval methods — manuscript 0.5.0 with software 0.7.0; the saved analytical producer remains 0.2.0rc1 · Citation DOI · Manuscript version 0.5.0 artifact · Software archive | paper: papers/2026_MappingWilliamBlake/ | zenodo: https://doi.org/10.5281/zenodo.21047573
 docxology/template_data_descriptor | HTML | https://github.com/docxology/template_data_descriptor | Data Descriptor Template: schema, file inventory, provenance, and release-readiness contract for dataset papers. Exemplar from the docxology/template research monorepo. · Software DOI · Software artifact v0.1.0 | zenodo: https://doi.org/10.5281/zenodo.21298883
 docxology/template_methods_paper | Python | https://github.com/docxology/template_methods_paper | A Domain Language for Specifying Controlled Methods — public exemplar from docxology/template · Zenodo · Site | paper: papers/2026_DomainLanguageSpecifying/ | zenodo: https://doi.org/10.5281/zenodo.21086548
-docxology/template_search_project | Python | https://github.com/docxology/template_search_project | Private project mirror for archive/template_search_project in docxology/projects. · Software DOI | zenodo: https://doi.org/10.5281/zenodo.21298894
+docxology/template_search_project | Python | https://github.com/docxology/template_search_project | Public archive of the project search template. · Software DOI | zenodo: https://doi.org/10.5281/zenodo.21298894
 docxology/Digi-PPPiP | TeX | https://github.com/docxology/Digi-PPPiP | DigiPPPiP — Digital Partner Pen Play in Parallel: a composable, fully-tested computational companion for remote, semisynchronous, and asynchronous dyadic drawing · Zenodo | paper: papers/2026_DigiPPPiP/ | zenodo: https://doi.org/10.5281/zenodo.21815704
 docxology/BeeStack | Python | https://github.com/docxology/BeeStack | Evidence-typed scaffold for whole-colony honeybee simulation · Zenodo | paper: papers/2026_BeeStack/ | zenodo: https://doi.org/10.5281/zenodo.20420556
 docxology/thalia | Python | https://github.com/docxology/thalia | THALIA: Typed Harness with Analytical Lexical-Integrated Architecture — a typed agentic harness for reproducible long-context memory experiments · Zenodo · Software DOI · Software artifact v0.4.0 | paper: papers/2026_THALIA/ | zenodo: https://doi.org/10.5281/zenodo.21763244
@@ -489,6 +490,7 @@ ActiveInferenceInstitute/on_policy_distillation | Python | https://github.com/Ac
 ActiveInferenceInstitute/COGANT | Python | https://github.com/ActiveInferenceInstitute/COGANT | Deterministic Codebase-to-GNN Translation — evidence compiler converting repositories into Generalized Notation Notation Active Inference artifacts via a 22-rule fixpoint engine; dual Python/Rust · Zenodo artifact v0.6.0 · Citation DOI · Software artifact v0.8.0 | paper: papers/2026_COGANT/ | zenodo: https://doi.org/10.5281/zenodo.20705350
 ActiveInferenceInstitute/Active_Skillference | Python | https://github.com/ActiveInferenceInstitute/Active_Skillference | Validated prerequisite graph, computational claim registry, and SkillTree delivery contract for Active Inference · Zenodo | paper: papers/2026_ActiveSkillference/ | zenodo: https://doi.org/10.5281/zenodo.21865643
 ActiveInferenceInstitute/active_fractal_rabbit | Python | https://github.com/ActiveInferenceInstitute/active_fractal_rabbit | Active Inference for FractalRabbit · Zenodo | paper: papers/2026_ActiveFractalRabbit/ | zenodo: https://doi.org/10.5281/zenodo.21330636
+ActiveInferenceInstitute/FEP_Evolution | Python | https://github.com/ActiveInferenceInstitute/FEP_Evolution | Evolutionary ecology models, reproducible analyses, and Lean proofs · Release v0.1.0 · Monograph and source archive DOI · Monograph PDF | zenodo: https://doi.org/10.5281/zenodo.24522522
 ActiveInferenceInstitute/Active_Fedference | HTML | https://github.com/ActiveInferenceInstitute/Active_Fedference | Robust belief sharing in federated Active Inference — recovery-tested generalized-variational consensus · Citation DOI | paper: papers/2026_RobustBeliefSharing/ | zenodo: https://doi.org/10.5281/zenodo.21864003
 ActiveInferenceInstitute/active_inference_power | Python | https://github.com/ActiveInferenceInstitute/active_inference_power | Conditional statistical power under controlled generative settings for Active Inference · Zenodo | paper: papers/2026_ActiveInferencePower/ | zenodo: https://doi.org/10.5281/zenodo.21695160
 ActiveInferenceInstitute/Working_Groups | unspecified | https://github.com/ActiveInferenceInstitute/Working_Groups | Active Inference Institute Working Groups: draft Charter, Operating Procedures, and the position paper Coordinating the Field · Zenodo version v1.0.0 · Citation DOI · Site | paper: papers/2026_CoordinatingField/ | zenodo: https://doi.org/10.5281/zenodo.23066903

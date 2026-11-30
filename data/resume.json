@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:32:54Z",
+  "generated_at": "2026-11-30T06:15:07Z",
   "source_files": [
     "resume/source.json",
     "data/works.json",
@@ -34,10 +34,10 @@
     "orcid": "0000-0001-6232-9096"
   },
   "metrics": {
-    "works": 237,
-    "software_catalogued": 209,
+    "works": 238,
+    "software_catalogued": 210,
     "owned_software_catalogued": 166,
-    "aii_software_catalogued": 43,
+    "aii_software_catalogued": 44,
     "google_scholar": {
       "citations": 835,
       "h_index": 14,
@@ -71,24 +71,24 @@
       "confidence": "high",
       "verification_method": "GitHub REST API /users/ActiveInferenceInstitute response, type: Organization as recorded in the public-source snapshot.",
       "maintenance_owner": "INTEGRATOR",
-      "caveat": "The public-source snapshot records this account's type as Organization; the repository count is read from /users/ActiveInferenceInstitute, which serves Organization accounts as well as Users. Local software catalog tracks 43 AII repositories with docxology contributions."
+      "caveat": "The public-source snapshot records this account's type as Organization; the repository count is read from /users/ActiveInferenceInstitute, which serves Organization accounts as well as Users. Local software catalog tracks 44 AII repositories with docxology contributions."
     },
     "github_inventory": {
       "generated_at": "2026-11-29T23:15:09Z",
       "source": "GitHub REST API /users/{owner}/repos",
-      "total": 222,
-      "public": 222,
-      "primary_total": 218,
+      "total": 223,
+      "public": 223,
+      "primary_total": 219,
       "forks": 4,
       "docxology": 175,
-      "ActiveInferenceInstitute": 47
+      "ActiveInferenceInstitute": 48
     }
   },
   "integrity": {
     "schema_version": 1,
     "source_manifest": {
       "bytes": 737,
-      "sha256": "d25cd60c3bb92f58adc3dbae855b6977b40a5256437ae0ffc2ab0f7d5f7737ee",
+      "sha256": "6554a818fb93f4d0e82ac51dbf8709fe94f2a4a29487862d6d6fd029aa703560",
       "files": [
         {
           "path": "resume/source.json",
@@ -97,13 +97,13 @@
         },
         {
           "path": "data/works.json",
-          "bytes": 196290,
-          "sha256": "69dc97772ff174ed05e7fa308770211b612ddb9359db7d93e659b11e070b67a0"
+          "bytes": 197057,
+          "sha256": "91ac0df23fb1d7e9b4eb202f33a08471a85afcb5b580d06a70f4f2f53eb04f10"
         },
         {
           "path": "data/software.json",
-          "bytes": 108880,
-          "sha256": "85cacdd634da6182ff433b7385b27b33a144882105672c3c084c9dc80ec5d0ac"
+          "bytes": 109392,
+          "sha256": "6dc92087b123c2b1cc7750440bc1b4d3c5e9391be2d4b5b032ed23099314e15c"
         },
         {
           "path": "data/scholar-snapshot.json",
@@ -113,12 +113,12 @@
         {
           "path": "data/claims.json",
           "bytes": 13016,
-          "sha256": "309759f4faff3514ae5cc801bbea99cb30b5fa2c6690b8d870e835a6ba9dbc7f"
+          "sha256": "98fd993b062385f970549ead21fb95f4c16f7454a65f20edbf3cd44aa4123148"
         },
         {
           "path": "data/github-repositories.json",
-          "bytes": 282920,
-          "sha256": "b87a3a59f9048ede55ccb221bce57b766fb67fe2679a10705bf10585f1f880bf"
+          "bytes": 284089,
+          "sha256": "ae144015af1b7b133ceef1ee09a73cea8acf954cf08972813690c0b889b2b3d3"
         }
       ]
     },
@@ -8278,6 +8278,29 @@
       "authors": [
         "Friedman, Daniel Ari"
       ]
+    },
+    {
+      "num": 242,
+      "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "year": 2026,
+      "domain": "🧠",
+      "domain_name": "Active Inference",
+      "type": "Book",
+      "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "venue": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24522522",
+      "doi": "10.5281/zenodo.24522522",
+      "docs_path": "",
+      "has_paper_folder": false,
+      "has_full_text": false,
+      "has_images": false,
+      "has_skill_md": false,
+      "has_agents_md": false,
+      "has_readme": false,
+      "full_text_url": "",
+      "authors": [
+        "Friedman, Daniel Ari"
+      ]
     }
   ],
   "software": [
@@ -9156,7 +9179,7 @@
       "url": "https://github.com/docxology/template_search_project",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Private project mirror for archive/template_search_project in docxology/projects. · Software DOI",
+      "description": "Public archive of the project search template. · Software DOI",
       "language": "Python",
       "stars": 1,
       "updated_or_year": "2026-11",
@@ -10726,6 +10749,18 @@
       "zenodo_url": "https://doi.org/10.5281/zenodo.21330636"
     },
     {
+      "name": "FEP_Evolution",
+      "url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+      "owner": "ActiveInferenceInstitute",
+      "catalog_section": "active-inference-institute",
+      "description": "Evolutionary ecology models, reproducible analyses, and Lean proofs · Release v0.1.0 · Monograph and source archive DOI · Monograph PDF",
+      "language": "Python",
+      "stars": 1,
+      "updated_or_year": "2026-11",
+      "paper_path": "",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.24522522"
+    },
+    {
       "name": "Active_Fedference",
       "url": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
       "owner": "ActiveInferenceInstitute",
@@ -10815,14 +10850,14 @@
   "claims": [
     {
       "id": "curated-work-count",
-      "claim": "The curated bibliography contains 237 works.",
+      "claim": "The curated bibliography contains 238 works.",
       "status": "curated-local",
       "sources": [
         "pages/BIBLIOGRAPHY.md",
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-11-29T23:31:59+00:00",
+      "checked_at": "2026-11-30T05:36:48+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -10836,7 +10871,7 @@
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-11-29T23:31:59+00:00",
+      "checked_at": "2026-11-30T05:36:48+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",
@@ -10868,7 +10903,7 @@
       "confidence": "high",
       "verification_method": "GitHub REST API /users/ActiveInferenceInstitute response, type: Organization as recorded in the public-source snapshot.",
       "maintenance_owner": "INTEGRATOR",
-      "caveat": "The public-source snapshot records this account's type as Organization; the repository count is read from /users/ActiveInferenceInstitute, which serves Organization accounts as well as Users. Local software catalog tracks 43 AII repositories with docxology contributions."
+      "caveat": "The public-source snapshot records this account's type as Organization; the repository count is read from /users/ActiveInferenceInstitute, which serves Organization accounts as well as Users. Local software catalog tracks 44 AII repositories with docxology contributions."
     },
     {
       "id": "orcid-canonical-identifier",

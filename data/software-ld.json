@@ -2,7 +2,7 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Daniel Ari Friedman Software",
-    "description": "166 owned repositories and 43 catalogued Active Inference Institute contributions spanning Active Inference, cognitive security, computational biology, and research tools.",
+    "description": "166 owned repositories and 44 catalogued Active Inference Institute contributions spanning Active Inference, cognitive security, computational biology, and research tools.",
     "author": {
         "@type": "Person",
         "name": "Daniel Ari Friedman",
@@ -1181,7 +1181,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_search_project#software",
             "name": "template_search_project",
-            "description": "Private project mirror for archive/template_search_project in docxology/projects. · Software DOI",
+            "description": "Public archive of the project search template. · Software DOI",
             "codeRepository": "https://github.com/docxology/template_search_project",
             "author": {
                 "@type": "Person",
@@ -3273,6 +3273,23 @@
             "dateModified": "2026-11-29T17:55:22Z",
             "keywords": "active-inference, bayesian-inference, free-energy-principle, pymdp, python, reproducible-research, synthetic-data",
             "sameAs": "https://doi.org/10.5281/zenodo.21330636"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/ActiveInferenceInstitute/FEP_Evolution#software",
+            "name": "FEP_Evolution",
+            "description": "Evolutionary ecology models, reproducible analyses, and Lean proofs · Release v0.1.0 · Monograph and source archive DOI · Monograph PDF",
+            "codeRepository": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/Apache-2.0.html",
+            "dateCreated": "2026-11-29T18:48:46Z",
+            "dateModified": "2026-11-29T23:45:44Z",
+            "keywords": "active-inference, evolution, evolutionary-ecology, free-energy-principle, generalized-notation-notation, lean4",
+            "sameAs": "https://doi.org/10.5281/zenodo.24522522"
         },
         {
             "@type": "SoftwareSourceCode",

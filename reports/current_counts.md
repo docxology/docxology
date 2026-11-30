@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-11-29T23:31:59+00:00`
+Generated: `2026-11-30T05:36:48+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -30,7 +30,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ## Counts
 
-- Bibliography works: `237`
+- Bibliography works: `238`
 - Paper-folder docs: `220`
 - Full-text extractions: `214`
 - Papers with image galleries: `145`
@@ -39,7 +39,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Types
 
-- Books: `6`
+- Books: `7`
 - Courses: `3`
 - Papers: `215`
 - Playbooks: `2`
@@ -50,7 +50,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 ### Domains
 
 - Entomology: `24`
-- Active Inference: `49`
+- Active Inference: `50`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
 - Computational: `74`
@@ -61,31 +61,31 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 ### Software
 
 - docxology_owned: `166`
-- active_inference_institute: `43`
-- curated_total: `209`
+- active_inference_institute: `44`
+- curated_total: `210`
 
 ### Generated Exports
 
-- data_works_json: `237`
-- data_software_json: `209`
-- data_publications_ld_main_entity: `237`
-- data_software_ld_main_entity: `209`
+- data_works_json: `238`
+- data_software_json: `210`
+- data_publications_ld_main_entity: `238`
+- data_software_ld_main_entity: `210`
 
 ### GitHub Inventory
 
-- total: `222`
+- total: `223`
 - docxology: `175`
-- ActiveInferenceInstitute: `47`
-- curated: `209`
+- ActiveInferenceInstitute: `48`
+- curated: `210`
 - uncataloged: `13`
 - forks: `4`
 - archived: `3`
-- public: `222`
+- public: `223`
 - private: `0`
-- recently_updated: `222`
-- primary_total: `218`
+- recently_updated: `223`
+- primary_total: `219`
 - primary_docxology: `173`
-- primary_ActiveInferenceInstitute: `45`
+- primary_ActiveInferenceInstitute: `46`
 - fork_docxology: `2`
 - fork_ActiveInferenceInstitute: `2`
 

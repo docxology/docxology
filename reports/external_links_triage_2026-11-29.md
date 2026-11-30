@@ -3,9 +3,9 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-11-29.json`
-- Checked URLs: 1008
-- OK: 925
-- Warnings: 83
+- Checked URLs: 1012
+- OK: 930
+- Warnings: 82
 
 ## Categories
 
@@ -13,8 +13,8 @@ Scoped network-link triage for public-facing repository hubs.
 | --- | ---: | --- |
 | `bot-protected-or-rate-limited` | 73 | Likely blocks automated checks; verify manually before replacing. |
 | `connection-failure` | 1 | Could not connect during this run. |
-| `needs-replacement` | 2 | Returned 404 and should be replaced or removed if no longer valid. |
-| `ok` | 925 | Returned a 2xx/3xx response. |
+| `needs-replacement` | 1 | Returned 404 and should be replaced or removed if no longer valid. |
+| `ok` | 930 | Returned a 2xx/3xx response. |
 | `review` | 1 | Unexpected status requiring manual review. |
 | `timeout` | 2 | Timed out under the bounded checker timeout. |
 | `upstream-transient` | 4 | Server-side outage or temporary upstream failure. |
@@ -108,7 +108,6 @@ Scoped network-link triage for public-facing repository hubs.
 | Status | URL | Sources |
 | ---: | --- | --- |
 | 404 | <https://complexity.transistor.fm/episodes/1-what-ant-behavior-reveals-about-complexity-science> | index.html, media.html, pages/LINKS.md |
-| 404 | <https://github.com/docxology/ATLAS> | domain-cognitive-security.html |
 
 ## review
 

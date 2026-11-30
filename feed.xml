@@ -6,7 +6,7 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:55:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:41:40 +0000</lastBuildDate>
     <item>
       <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
       <link>https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html</link>
@@ -190,18 +190,18 @@
       <description>New machine-readable exports, evidence ledger, domain pages, and agentic discovery metadata.</description>
     </item>
     <item>
+      <title>Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference</title>
+      <link>https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html</link>
+      <guid isPermaLink="false">work-Friedman2026RecoveringClassicalEvolutionaryEcology242</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <description>Book · Zenodo · Active Inference · 2026</description>
+    </item>
+    <item>
       <title>Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics</title>
       <link>https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html</link>
       <guid isPermaLink="false">work-Friedman2026ObserversWhoReadTheir230</guid>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
       <description>Paper · PhilPapers (preprint) · Computational · 2026</description>
-    </item>
-    <item>
-      <title>FractiSkills: One Portable Agent Skill per Page</title>
-      <link>https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html</link>
-      <guid isPermaLink="false">work-Friedman2026FractiSkillsOnePortableAgent217</guid>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
   </channel>
 </rss>

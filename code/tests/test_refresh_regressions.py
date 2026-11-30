@@ -138,7 +138,7 @@ def test_shipped_sources_introduce_no_nonpublic_owned_repository_urls():
     from docxology_tools.public_repository_links import URL_RX, owned_repository, public_repositories
     ledger = ROOT / "data/public-link-evidence.json"
     # Closed review set: additions or changed evidence require explicit review.
-    assert hashlib.sha256(ledger.read_bytes()).hexdigest() == "4e29317f8d1bf53e593d7056cde5d9a5a7af678b1fb5ed21ea82dcddb66841bd"
+    assert hashlib.sha256(ledger.read_bytes()).hexdigest() == "0891b57168c31a6c2b801c05d890907fd60aef661ffc397ddfee0c326439b76d"
     entries = json.loads(ledger.read_text())["entries"]
     exemptions = {entry["path"]: entry for entry in entries}
     assert len(exemptions) == len(entries)

@@ -3,10 +3,10 @@
   "command": "uv run python3 code/orchestrators/build_current_counts.py",
   "counts": {
     "bibliography_docs_links": 220,
-    "bibliography_works": 237,
+    "bibliography_works": 238,
     "domains": {
       "AII Ecosystem": 7,
-      "Active Inference": 49,
+      "Active Inference": 50,
       "Art & Synergetics": 17,
       "Cognitive Security": 37,
       "Computational": 74,
@@ -17,26 +17,26 @@
     "extracted_images": 8959,
     "full_text_papers": 214,
     "generated_exports": {
-      "data_publications_ld_main_entity": 237,
-      "data_software_json": 209,
-      "data_software_ld_main_entity": 209,
-      "data_works_json": 237
+      "data_publications_ld_main_entity": 238,
+      "data_software_json": 210,
+      "data_software_ld_main_entity": 210,
+      "data_works_json": 238
     },
     "github_inventory": {
-      "ActiveInferenceInstitute": 47,
+      "ActiveInferenceInstitute": 48,
       "archived": 3,
-      "curated": 209,
+      "curated": 210,
       "docxology": 175,
       "fork_ActiveInferenceInstitute": 2,
       "fork_docxology": 2,
       "forks": 4,
-      "primary_ActiveInferenceInstitute": 45,
+      "primary_ActiveInferenceInstitute": 46,
       "primary_docxology": 173,
-      "primary_total": 218,
+      "primary_total": 219,
       "private": 0,
-      "public": 222,
-      "recently_updated": 222,
-      "total": 222,
+      "public": 223,
+      "recently_updated": 223,
+      "total": 223,
       "uncataloged": 13
     },
     "paired_publication_decisions": {
@@ -69,12 +69,12 @@
       "Zenodo exact-name creator records": 115
     },
     "software": {
-      "active_inference_institute": 43,
-      "curated_total": 209,
+      "active_inference_institute": 44,
+      "curated_total": 210,
       "docxology_owned": 166
     },
     "types": {
-      "Books": 6,
+      "Books": 7,
       "Courses": 3,
       "Papers": 215,
       "Playbooks": 2,
@@ -83,7 +83,7 @@
       "Series": 2
     }
   },
-  "generated_at": "2026-11-29T23:31:59+00:00",
+  "generated_at": "2026-11-30T05:36:48+00:00",
   "sources": {
     "bibliography": "pages/BIBLIOGRAPHY.md",
     "github_inventory": "data/github-repositories.json",

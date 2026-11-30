@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T23:56:38Z",
-  "source_commit": "1e3664d3e2863c2cf65b1ccc3e008c2130914eb1",
+  "generated_at": "2026-11-30T06:15:27Z",
+  "source_commit": "b3f082a3ad5e3d8524ae6a02da5fe172e91af200",
   "source_worktree_clean": false,
   "source_worktree_dirty_paths": [
     "art.html",
@@ -10,29 +10,36 @@
     "blake-pathway.html",
     "catalog.html",
     "cite-verify.html",
+    "code/orchestrators/build_domain_pages.py",
+    "code/orchestrators/build_paper_pages.py",
+    "code/orchestrators/build_work_pages.py",
+    "code/src/publication_revisions.py",
+    "code/tests/test_refresh_regressions.py",
     "collaborators.html",
+    "data/agent-index.json",
     "data/blake-index.json",
     "data/catalog.json",
     "data/claims.json",
     "data/collection-catalog.json",
+    "data/coverage-exceptions.json",
     "data/current-counts.json",
     "data/github-repositories.json",
     "data/og-image-counts.json",
     "data/organizations.json",
+    "data/pages-artifact-manifest.json",
     "data/people.json",
+    "data/public-link-evidence.json",
     "data/publications-ld.json",
-    "data/publishing-status.json",
     "data/reconciliation.json",
+    "data/release-integrity.json",
     "data/repository-classification.json",
+    "data/repository-exclusions.json",
     "data/reproducibility.json",
     "data/research-map.json",
     "data/resume.json",
     "data/scholar-readiness.json",
     "data/software-ld.json",
     "data/software.json",
-    "data/videos-index.json",
-    "data/videos.json",
-    "data/work-authors.json",
     "data/work-enrichment.json",
     "data/work-identifiers.json",
     "data/works.json",
@@ -49,56 +56,34 @@
     "evidence.html",
     "exports.html",
     "feed.xml",
-    "feeds/domain-computational.xml",
     "index.html",
-    "llms.txt",
     "media.html",
-    "og-active-inference-tutorial.jpg",
-    "og-active-inference.jpg",
-    "og-art-synergetics.jpg",
-    "og-art.jpg",
-    "og-biomedicine.jpg",
-    "og-cite-verify.jpg",
-    "og-cognitive-security-pillar.jpg",
-    "og-cognitive-security.jpg",
-    "og-computational-entomology.jpg",
-    "og-computational.jpg",
-    "og-discovery.jpg",
-    "og-domains.jpg",
-    "og-entomology.jpg",
-    "og-image.jpg",
-    "og-insect-cognition.jpg",
-    "og-media.jpg",
-    "og-neurosymbolic-ai.jpg",
     "og-publications.jpg",
     "og-software.jpg",
     "pages/BIBLIOGRAPHY.md",
     "pages/BLAKE.md",
-    "pages/DISCOVERY.md",
     "pages/DOMAINS.md",
     "pages/EVIDENCE.md",
     "pages/REPRODUCIBILITY.md",
     "pages/SOFTWARE.md",
-    "papers/2024_PopulationSearch/README.md",
-    "papers/2024_PopulationSearch/SKILL.md",
-    "papers/2026_CascadianSynergetics/AGENTS.md",
-    "papers/2026_CascadianSynergetics/CITATION.cff",
-    "papers/2026_CascadianSynergetics/README.md",
-    "papers/2026_CascadianSynergetics/SKILL.md",
-    "papers/2026_CascadianSynergetics/full_text.md",
-    "papers/2026_CascadianSynergetics/index.html",
-    "papers/2026_CascadianSynergetics/metadata.json",
-    "papers/2026_CascadianSynergetics/source_evidence.json",
-    "papers/README.md",
-    "papers/paper_metadata.json",
+    "papers/2024_PopulationSearch/index.html",
     "publications.html",
-    "reports/accessibility_static_2026-11-29.json",
-    "reports/asset_size_2026-11-29.json",
+    "reports/accessibility_static_2026-11-30.json",
+    "reports/asset_size_2026-11-30.json",
     "reports/current_counts.md",
+    "reports/github_inventory_review_2026-11-05.json",
+    "reports/pages_artifact_growth_2026-11-30.json",
+    "reports/public_projection_content-external-links-2026-10-21.json",
+    "reports/public_projection_github_inventory_observation_2026-11-05.json",
+    "reports/public_projection_publication_intake_2026-11-05.json",
+    "reports/public_projection_publishing_status_megaindex.md",
+    "reports/public_projection_software_catalog_fork_review_2026-11-04.json",
+    "reports/publication_source_corrections_2026-11-05.json",
     "reports/reconciliation_2026-11-29.md",
     "reports/scholar_readiness.md",
-    "reports/source_coverage_2026-11-29.json",
-    "reports/source_coverage_2026-11-29.md",
+    "reports/software_quality_followup_2026-11-05.md",
+    "reports/source_coverage_2026-11-30.json",
+    "reports/source_coverage_2026-11-30.md",
     "repositories-forks.html",
     "repositories.html",
     "reproducibility.html",
@@ -119,17 +104,11 @@
     "software.html",
     "start-here.html",
     "videos.html",
-    "videos/personal-mEfa9TihQIA.html",
-    "videos/personal-niu_PHefV3w.html",
-    "videos/personal-uGkH6U-Lx_g.html",
-    "works/Friedman2025QuadMathAnalyticalReview4D018.html",
-    "works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html",
-    "works/Friedman2026BoundedAutoResearchTinyReproducible120.html",
-    "works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
-    "works/Friedman2026CrescentCityLivingWaves116.html",
+    "works/Friedman2024EnhancingPopulationBasedSearch034.html",
+    "works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
     "works/index.html"
   ],
-  "source_tree_sha": "fb582f06abb1bef6165dc553b03a1951bb5855dc",
+  "source_tree_sha": "81431a74d49f9de7b569f23a10d18d89af8b7f74",
   "scope": [
     "404.html",
     "AGENT_START.md",
@@ -193,12 +172,12 @@
     "updates.html",
     "videos.html"
   ],
-  "note": "Network freshness report. HTTP 403/429 may indicate bot protection or rate limiting, not necessarily broken content. The complete candidate includes 1003 observations from the same-session scan completed 2026-11-29T23:24:57Z, plus 5 newly observed URLs. Source paths reflect the current generated surfaces.",
-  "total_unique_urls": 1008,
-  "checked_urls": 1008,
+  "note": "Unchanged URLs reuse their 2026-11-29 network observations. New URLs were freshly checked. Redirect destinations outside the publication scope are withheld.",
+  "total_unique_urls": 1012,
+  "checked_urls": 1012,
   "unchecked_urls": 0,
-  "ok": 925,
-  "warnings": 83,
+  "ok": 930,
+  "warnings": 82,
   "results": [
     {
       "url": "https://activeinference.institute/",
@@ -5195,7 +5174,6 @@
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124420",
       "error": "",
       "elapsed_ms": 6162,
       "sources": [
@@ -5209,14 +5187,14 @@
         "software.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069414",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124416",
       "error": "",
       "elapsed_ms": 6558,
       "sources": [
@@ -5227,14 +5205,14 @@
         "publications.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069423",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124417",
       "error": "",
       "elapsed_ms": 6881,
       "sources": [
@@ -5245,14 +5223,14 @@
         "publications.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069433",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124429",
       "error": "",
       "elapsed_ms": 6400,
       "sources": [
@@ -5268,14 +5246,14 @@
         "software.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069438",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124425",
       "error": "",
       "elapsed_ms": 6321,
       "sources": [
@@ -5286,14 +5264,14 @@
         "publications.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069450",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124418",
       "error": "",
       "elapsed_ms": 6004,
       "sources": [
@@ -5305,14 +5283,14 @@
         "software.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069456",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124419",
       "error": "",
       "elapsed_ms": 4798,
       "sources": [
@@ -5324,14 +5302,14 @@
         "software.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069474",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124421",
       "error": "",
       "elapsed_ms": 4076,
       "sources": [
@@ -5342,14 +5320,14 @@
         "publications.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24069487",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "https://zenodo.org/records/24124428",
       "error": "",
       "elapsed_ms": 3921,
       "sources": [
@@ -5360,7 +5338,8 @@
         "publications.html",
         "software.html"
       ],
-      "category": "ok"
+      "category": "ok",
+      "redirect_destination_withheld": true
     },
     {
       "url": "https://doi.org/10.5281/zenodo.24297223",
@@ -5438,6 +5417,25 @@
         "publications.html",
         "publications.html",
         "publications.html",
+        "software.html"
+      ],
+      "category": "ok"
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.24522522",
+      "ok": true,
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://zenodo.org/records/24522522",
+      "error": "",
+      "elapsed_ms": 1709,
+      "sources": [
+        "pages/BIBLIOGRAPHY.md",
+        "pages/SOFTWARE.md",
+        "publications.html",
+        "publications.html",
+        "publications.html",
+        "software.html",
         "software.html"
       ],
       "category": "ok"
@@ -6300,6 +6298,7 @@
       "sources": [
         "domain-cognitive-security.html",
         "domain-cognitive-security.html",
+        "domain-cognitive-security.html",
         "pages/DOMAINS.md",
         "pages/SOFTWARE.md",
         "repositories.html",
@@ -6747,6 +6746,49 @@
       "error": "",
       "elapsed_ms": 2395,
       "sources": [
+        "software.html"
+      ],
+      "category": "ok"
+    },
+    {
+      "url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+      "ok": true,
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+      "error": "",
+      "elapsed_ms": 1141,
+      "sources": [
+        "pages/SOFTWARE.md",
+        "repositories.html",
+        "software.html",
+        "software.html"
+      ],
+      "category": "ok"
+    },
+    {
+      "url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution#software",
+      "ok": true,
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution#software",
+      "error": "",
+      "elapsed_ms": 1069,
+      "sources": [
+        "software.html"
+      ],
+      "category": "ok"
+    },
+    {
+      "url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution/releases/tag/v0.1.0",
+      "ok": true,
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution/releases/tag/v0.1.0",
+      "error": "",
+      "elapsed_ms": 967,
+      "sources": [
+        "pages/SOFTWARE.md",
         "software.html"
       ],
       "category": "ok"
@@ -7787,19 +7829,6 @@
         "repositories.html"
       ],
       "category": "ok"
-    },
-    {
-      "url": "https://github.com/docxology/ATLAS",
-      "ok": false,
-      "status": 404,
-      "method": "GET",
-      "final_url": "https://github.com/docxology/ATLAS",
-      "error": "",
-      "elapsed_ms": 3281,
-      "sources": [
-        "domain-cognitive-security.html"
-      ],
-      "category": "needs-replacement"
     },
     {
       "url": "https://github.com/docxology/ActiveInferenceSynthetic",
@@ -14759,6 +14788,7 @@
         "publications.html",
         "publications.html",
         "publications.html",
+        "publications.html",
         "repositories-forks.html",
         "repositories.html",
         "reproducibility.html",
@@ -15225,6 +15255,7 @@
       "error": "",
       "elapsed_ms": 1201,
       "sources": [
+        "software.html",
         "software.html",
         "software.html",
         "software.html",
@@ -15990,6 +16021,7 @@
         "publications.html",
         "publications.html",
         "publications.html",
+        "publications.html",
         "repositories-forks.html",
         "repositories.html",
         "reproducibility.html",
@@ -16228,6 +16260,7 @@
         "pages/DISCOVERY.md",
         "pages/LINKS.md",
         "projections.html",
+        "publications.html",
         "publications.html",
         "publications.html",
         "publications.html",
@@ -17005,6 +17038,20 @@
       "final_url": "https://zenodo.org/records/24511763",
       "error": "",
       "elapsed_ms": 3117,
+      "sources": [
+        "pages/SOFTWARE.md",
+        "software.html"
+      ],
+      "category": "ok"
+    },
+    {
+      "url": "https://zenodo.org/records/24522522/files/fep_evolution-0.1.0.pdf",
+      "ok": true,
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://zenodo.org/records/24522522/files/fep_evolution-0.1.0.pdf",
+      "error": "",
+      "elapsed_ms": 498,
       "sources": [
         "pages/SOFTWARE.md",
         "software.html"

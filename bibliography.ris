@@ -3343,3 +3343,15 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 241; docs: papers/2026_CascadianSynergetics/
 ER  -
+
+TY  - BOOK
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+T2  - Zenodo
+DO  - 10.5281/zenodo.24522522
+UR  - https://doi.org/10.5281/zenodo.24522522
+KW  - Active Inference
+KW  - Book
+N1  - Catalog row 242; docs: not available
+ER  -

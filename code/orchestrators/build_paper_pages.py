@@ -291,7 +291,7 @@ def render_page(work: dict) -> str:
         <p class="sub">Documentation folder for catalog row {h(work["num"])} · <a href="../../works/{h(work["citation_key"])}.html">Canonical work page</a></p>
         <div class="work-actions" role="group" aria-label="Paper source files"><a class="btn btn-outline" href="{h(resources.github_url)}">Paper folder on GitHub</a></div>
     </header>
-    <main id="main" class="main">{revision_notice_html(work.get("_enrichment", {}))}
+    <main id="main" class="main">{revision_notice_html(work.get("_enrichment", {}), repo_root=REPO_ROOT)}
         <section class="section">
             <div class="artifact-grid">
                 <div class="artifact-card"><strong>Primary Work Page</strong><a href="../../works/{h(work["citation_key"])}.html">{h(work["citation_key"])}</a></div>

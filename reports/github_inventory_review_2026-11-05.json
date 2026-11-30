@@ -161,7 +161,7 @@
       "github_id": 1446406514,
       "github_node_id": "R_kgDOVjZpcg",
       "fork": true,
-      "source": "https://github.com/docxology/koi-processor-node",
+      "source": "[non-public repository]",
       "decision": "fork_not_curated",
       "reviewed_by": "standing_policy",
       "parent": "DarrenZal/koi-processor-node",
@@ -172,7 +172,7 @@
       "github_id": 1447350639,
       "github_node_id": "R_kgDOVkTRbw",
       "fork": true,
-      "source": "https://github.com/docxology/pyhgf",
+      "source": "[non-public repository]",
       "decision": "fork_not_curated",
       "reviewed_by": "standing_policy",
       "parent": "ComputationalPsychiatry/pyhgf",
@@ -205,7 +205,7 @@
     "curated": false,
     "pushed_at": "2026-11-05T20:25:44Z",
     "review": "Retain the standing fork-not-curated policy. Maintained-source corrections are linked separately from its publication work page.",
-    "source": "https://api.github.com/repos/docxology/ActiveACO"
+    "source": "[non-public repository]"
   },
   "source_sha256_at_acquisition": {
     "code/orchestrators/build_github_inventory.py": "aa510e10a9131c6d71584bdf9702fbba20dbb9b02671d15735421426f116bcc6",

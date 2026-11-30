@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T23:56:38Z",
+  "generated_at": "2026-11-30T06:15:27Z",
   "source": "reports/external_links_2026-11-29.json",
-  "checked_urls": 1008,
-  "ok": 925,
-  "warnings": 83,
+  "checked_urls": 1012,
+  "ok": 930,
+  "warnings": 82,
   "categories": {
     "bot-protected-or-rate-limited": 73,
     "connection-failure": 1,
-    "needs-replacement": 2,
-    "ok": 925,
+    "needs-replacement": 1,
+    "ok": 930,
     "review": 1,
     "timeout": 2,
     "upstream-transient": 4
@@ -1081,16 +1081,6 @@
           "index.html",
           "media.html",
           "pages/LINKS.md"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://github.com/docxology/ATLAS",
-        "status": 404,
-        "ok": false,
-        "category": "needs-replacement",
-        "sources": [
-          "domain-cognitive-security.html"
         ],
         "error": ""
       }

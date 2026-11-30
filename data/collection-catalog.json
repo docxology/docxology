@@ -11029,6 +11029,42 @@
         "DOI": "10.5281/zenodo.24508082",
         "URL": "https://doi.org/10.5281/zenodo.24508082"
       }
+    },
+    {
+      "key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "authors": [
+        "Friedman, Daniel Ari"
+      ],
+      "year": 2026,
+      "url": "/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "bib": "@book{Friedman2026RecoveringClassicalEvolutionaryEcology242,\n  title = {Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference},\n  author = {Friedman, Daniel Ari},\n  year = {2026},\n  howpublished = {Zenodo},\n  doi = {10.5281/zenodo.24522522},\n  url = {https://doi.org/10.5281/zenodo.24522522},\n  keywords = {Active Inference; Book},\n  note = {Catalog row 242; docs: not available}\n}",
+      "ris": "TY  - BOOK\nAU  - Friedman, Daniel Ari\nPY  - 2026\nTI  - Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\nT2  - Zenodo\nDO  - 10.5281/zenodo.24522522\nUR  - https://doi.org/10.5281/zenodo.24522522\nKW  - Active Inference\nKW  - Book\nN1  - Catalog row 242; docs: not available\nER  -",
+      "csl": {
+        "id": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+        "type": "book",
+        "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+        "author": [
+          {
+            "family": "Friedman",
+            "given": "Daniel Ari"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "genre": "Book",
+        "keyword": "Active Inference; Book",
+        "note": "Catalog row 242; docs: not available",
+        "container-title": "Zenodo",
+        "publisher": "Zenodo",
+        "DOI": "10.5281/zenodo.24522522",
+        "URL": "https://doi.org/10.5281/zenodo.24522522"
+      }
     }
   ]
 }

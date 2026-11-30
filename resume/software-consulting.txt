@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: software-consulting
-Generated: 2026-11-29T23:32:54Z
+Generated: 2026-11-30T06:15:07Z
 
-Current public metrics: 237 curated works; 209 catalogued software repositories (166 owned + 43 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 175 docxology + 47 AII public repositories (218 primary, 4 forks).
+Current public metrics: 238 curated works; 210 catalogued software repositories (166 owned + 44 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 175 docxology + 48 AII public repositories (219 primary, 4 forks).
 
 SUMMARY
 -------
@@ -54,7 +54,7 @@ EXPERIENCE
 AWARDS AND FELLOWSHIPS
 ----------------------
 
-WORKS AND PUBLICATIONS (229)
+WORKS AND PUBLICATIONS (230)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [003] 2026 | Paper | Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology | Zenodo | 10.5281/zenodo.18807970
@@ -285,8 +285,9 @@ WORKS AND PUBLICATIONS (229)
 [239] 2026 | Paper | CrossTalk on the Page | Zenodo | 10.5281/zenodo.24297223
 [240] 2026 | Paper | py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds | Zenodo | 10.5281/zenodo.24352379
 [241] 2026 | Paper | Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games | Zenodo | 10.5281/zenodo.24508082
+[242] 2026 | Book | Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference | Zenodo | 10.5281/zenodo.24522522
 
-SOFTWARE (209)
+SOFTWARE (210)
 --------------
 docxology/OPH-FEP-Synergetics | Python | https://github.com/docxology/OPH-FEP-Synergetics | Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics. · Release v0.1.0 · Manuscript PDF
 docxology/CrossTalk-study | Python | https://github.com/docxology/CrossTalk-study | CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 | paper: papers/2026_CrossTalk_on_the_Page/
@@ -360,7 +361,7 @@ docxology/active-inference-pocket-lab | JavaScript | https://github.com/docxolog
 docxology/sunspot | Python | https://github.com/docxology/sunspot | Correlating Github activity with Solar activity
 docxology/template_data_descriptor | HTML | https://github.com/docxology/template_data_descriptor | Data Descriptor Template: schema, file inventory, provenance, and release-readiness contract for dataset papers. Exemplar from the docxology/template research monorepo. · Software DOI · Software artifact v0.1.0 | zenodo: https://doi.org/10.5281/zenodo.21298883
 docxology/template_methods_paper | Python | https://github.com/docxology/template_methods_paper | A Domain Language for Specifying Controlled Methods — public exemplar from docxology/template · Zenodo · Site | paper: papers/2026_DomainLanguageSpecifying/ | zenodo: https://doi.org/10.5281/zenodo.21086548
-docxology/template_search_project | Python | https://github.com/docxology/template_search_project | Private project mirror for archive/template_search_project in docxology/projects. · Software DOI | zenodo: https://doi.org/10.5281/zenodo.21298894
+docxology/template_search_project | Python | https://github.com/docxology/template_search_project | Public archive of the project search template. · Software DOI | zenodo: https://doi.org/10.5281/zenodo.21298894
 docxology/Digi-PPPiP | TeX | https://github.com/docxology/Digi-PPPiP | DigiPPPiP — Digital Partner Pen Play in Parallel: a composable, fully-tested computational companion for remote, semisynchronous, and asynchronous dyadic drawing · Zenodo | paper: papers/2026_DigiPPPiP/ | zenodo: https://doi.org/10.5281/zenodo.21815704
 docxology/BeeStack | Python | https://github.com/docxology/BeeStack | Evidence-typed scaffold for whole-colony honeybee simulation · Zenodo | paper: papers/2026_BeeStack/ | zenodo: https://doi.org/10.5281/zenodo.20420556
 docxology/thalia | Python | https://github.com/docxology/thalia | THALIA: Typed Harness with Analytical Lexical-Integrated Architecture — a typed agentic harness for reproducible long-context memory experiments · Zenodo · Software DOI · Software artifact v0.4.0 | paper: papers/2026_THALIA/ | zenodo: https://doi.org/10.5281/zenodo.21763244
@@ -490,6 +491,7 @@ ActiveInferenceInstitute/Garden-of-Iris | Python | https://github.com/ActiveInfe
 ActiveInferenceInstitute/gen25 | unspecified | https://github.com/ActiveInferenceInstitute/gen25 | GEN-25 working project — generative systems and collaborative research from the 2025 active inference cohort
 ActiveInferenceInstitute/ISSS | Python | https://github.com/ActiveInferenceInstitute/ISSS | International Society for the Systems Sciences collaboration — joint research and educational materials bridging Active Inference and systems science
 ActiveInferenceInstitute/active_fractal_rabbit | Python | https://github.com/ActiveInferenceInstitute/active_fractal_rabbit | Active Inference for FractalRabbit · Zenodo | paper: papers/2026_ActiveFractalRabbit/ | zenodo: https://doi.org/10.5281/zenodo.21330636
+ActiveInferenceInstitute/FEP_Evolution | Python | https://github.com/ActiveInferenceInstitute/FEP_Evolution | Evolutionary ecology models, reproducible analyses, and Lean proofs · Release v0.1.0 · Monograph and source archive DOI · Monograph PDF | zenodo: https://doi.org/10.5281/zenodo.24522522
 ActiveInferenceInstitute/Active_Fedference | HTML | https://github.com/ActiveInferenceInstitute/Active_Fedference | Robust belief sharing in federated Active Inference — recovery-tested generalized-variational consensus · Citation DOI | paper: papers/2026_RobustBeliefSharing/ | zenodo: https://doi.org/10.5281/zenodo.21864003
 ActiveInferenceInstitute/active_inference_power | Python | https://github.com/ActiveInferenceInstitute/active_inference_power | Conditional statistical power under controlled generative settings for Active Inference · Zenodo | paper: papers/2026_ActiveInferencePower/ | zenodo: https://doi.org/10.5281/zenodo.21695160
 ActiveInferenceInstitute/Active_Inference_Un0 | unspecified | https://github.com/ActiveInferenceInstitute/Active_Inference_Un0 | Public repository with no description, language, or committed contents at the 2026-08-26 review
