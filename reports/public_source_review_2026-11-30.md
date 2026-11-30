@@ -2,7 +2,7 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `90fff8e209e03a7ff34dd9452118f8b49f9c8455`
+Source commit: `51a5947f200be6be5654677ff1a3aaa8187d9c40`
 
 ## Disposition summary
 
@@ -24,7 +24,7 @@ Source commit: `90fff8e209e03a7ff34dd9452118f8b49f9c8455`
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e`)
-- `claims_ledger`: `data/claims.json` (`031c426a4b1e7d4c854fa787a892b8e103c4c99495c2fcd8a743a64bbb4b9106`)
+- `claims_ledger`: `data/claims.json` (`a38d4e1a23006b9d7396610be3926eef6719944249305d7c889db054e3c979be`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea`)
 - `paired_publications`: `reports/paired_publications_2026-11-20.json` (`dddf4754016d2f6449a6a152d49d2655b6358cdeeae509801dcaf6409e8ec87b`)
@@ -32,7 +32,7 @@ Source commit: `90fff8e209e03a7ff34dd9452118f8b49f9c8455`
 - `public_source_inventory`: `reports/public_source_inventory_2026-11-30.json` (`c73caf6d2b05ad3d913576ddff87bbd4875d2cd51c9cb252a75430d6d181c07e`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-11-30.json` (`14fe499f7b06e1ff618bd4abc30942f6131a7f237778ba1df7136a99d69f462f`)
-- `repository_classification`: `data/repository-classification.json` (`3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d`)
+- `repository_classification`: `data/repository-classification.json` (`7478b4d63e48d8233f153366db71272c70702465d082bfd3a2d1e63fc48e576e`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d`)
 
