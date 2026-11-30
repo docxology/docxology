@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T16:07:29Z",
+  "generated_at": "2026-11-30T17:25:10Z",
   "source": "reports/external_links_2026-11-30.json",
-  "checked_urls": 983,
-  "ok": 815,
-  "warnings": 168,
+  "checked_urls": 985,
+  "ok": 835,
+  "warnings": 150,
   "categories": {
     "bot-protected-or-rate-limited": 14,
-    "ok": 815,
-    "timeout": 4,
+    "ok": 835,
+    "timeout": 2,
     "upstream-transient": 1,
-    "verified-via-doi-registry": 149
+    "verified-via-doi-registry": 133
   },
   "note": "Warnings classify observed network behavior; bot-protected and rate-limited sources are not automatically stale.",
   "warnings_by_category": {
@@ -206,29 +206,6 @@
     ],
     "timeout": [
       {
-        "url": "https://grantome.com/grant/NSF/DBI-2010290",
-        "status": 0,
-        "ok": false,
-        "category": "timeout",
-        "sources": [
-          "pages/EVIDENCE.md",
-          "pages/EVIDENCE.md"
-        ],
-        "error": "curl: (28) Connection timed out after 10005 milliseconds"
-      },
-      {
-        "url": "https://podcasts.apple.com/us/podcast/episode-1-daniel-friedman/id1622736074?i=1000561175892",
-        "status": 0,
-        "ok": false,
-        "category": "timeout",
-        "sources": [
-          "index.html",
-          "media.html",
-          "pages/LINKS.md"
-        ],
-        "error": "curl: (28) Operation timed out after 10005 milliseconds with 0 bytes received"
-      },
-      {
         "url": "https://www.christies.com/en/lot/lot-6337619",
         "status": 0,
         "ok": false,
@@ -240,7 +217,7 @@
           "pages/EVIDENCE.md",
           "pages/LINKS.md"
         ],
-        "error": "curl: (28) Operation timed out after 10006 milliseconds with 0 bytes received"
+        "error": "curl: (28) Operation timed out after 10009 milliseconds with 0 bytes received"
       },
       {
         "url": "https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd",
@@ -251,7 +228,7 @@
           "pages/EVIDENCE.md",
           "pages/EVIDENCE.md"
         ],
-        "error": "curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received"
+        "error": "curl: (28) Operation timed out after 10011 milliseconds with 0 bytes received"
       }
     ],
     "upstream-transient": [
@@ -398,19 +375,6 @@
           "domain-biomedicine.html",
           "pages/BIBLIOGRAPHY.md",
           "pages/DOMAINS.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.20286170",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
           "publications.html",
           "publications.html",
           "publications.html"
@@ -1920,421 +1884,11 @@
         "error": ""
       },
       {
-        "url": "https://doi.org/10.5281/zenodo.23484107",
+        "url": "https://doi.org/10.5281/zenodo.4624298",
         "status": 429,
         "ok": false,
         "category": "verified-via-doi-registry",
         "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23670187",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23900582",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "blake-pathway.html",
-          "domain-entomology.html",
-          "domain-entomology.html",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23900616",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "README.md",
-          "blake-pathway.html",
-          "domain-art-synergetics.html",
-          "domain-art-synergetics.html",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23922457",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/SOFTWARE.md",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23986504",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "domain-presentations-media.html",
-          "domain-presentations-media.html",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/DOMAINS.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23987622",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/SOFTWARE.md",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.23987670",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "README.md",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24034464",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/SOFTWARE.md",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24061758",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/SOFTWARE.md",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24062584",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/SOFTWARE.md",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069255",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "cognitive-security.html",
-          "cognitive-security.html",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069414",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069423",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069433",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "cognitive-security.html",
-          "cognitive-security.html",
-          "neurosymbolic-ai.html",
-          "neurosymbolic-ai.html",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069438",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069450",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069456",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069474",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24069487",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "pages/SOFTWARE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html",
-          "software.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24297223",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "domain-computational.html",
-          "domain-computational.html",
-          "pages/BIBLIOGRAPHY.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24297224",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "README.md"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24352379",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.24352380",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "README.md"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.3986084",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "cognitive-security.html",
-          "cognitive-security.html",
-          "domain-cognitive-security.html",
-          "domain-cognitive-security.html",
-          "pages/BIBLIOGRAPHY.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.4021162",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.4062540",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "pages/BIBLIOGRAPHY.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.4170025",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "cognitive-security.html",
-          "cognitive-security.html",
-          "pages/BIBLIOGRAPHY.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.4579413",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "cognitive-security.html",
-          "cognitive-security.html",
           "pages/BIBLIOGRAPHY.md",
           "publications.html",
           "publications.html",
@@ -2356,16 +1910,17 @@
         "error": ""
       },
       {
-        "url": "https://doi.org/10.5281/zenodo.5565577",
+        "url": "https://doi.org/10.5281/zenodo.7400785",
         "status": 429,
         "ok": false,
         "category": "verified-via-doi-registry",
         "sources": [
-          "cognitive-security.html",
-          "cognitive-security.html",
-          "domain-cognitive-security.html",
-          "domain-cognitive-security.html",
+          "active-inference.html",
+          "active-inference.html",
+          "domain-active-inference.html",
+          "domain-active-inference.html",
           "pages/BIBLIOGRAPHY.md",
+          "pages/DOMAINS.md",
           "publications.html",
           "publications.html",
           "publications.html"
@@ -2373,28 +1928,66 @@
         "error": ""
       },
       {
-        "url": "https://doi.org/10.5281/zenodo.7093836",
-        "status": 429,
-        "ok": false,
-        "category": "verified-via-doi-registry",
-        "sources": [
-          "domain-cognitive-security.html",
-          "domain-cognitive-security.html",
-          "pages/BIBLIOGRAPHY.md",
-          "pages/PROFILE.md",
-          "publications.html",
-          "publications.html",
-          "publications.html"
-        ],
-        "error": ""
-      },
-      {
-        "url": "https://doi.org/10.5281/zenodo.7299755",
+        "url": "https://doi.org/10.5281/zenodo.7449027",
         "status": 429,
         "ok": false,
         "category": "verified-via-doi-registry",
         "sources": [
           "pages/SOFTWARE.md",
+          "software.html",
+          "software.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.7449367",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "domain-active-inference.html",
+          "domain-active-inference.html",
+          "pages/BIBLIOGRAPHY.md",
+          "pages/DOMAINS.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.7484994",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/SOFTWARE.md",
+          "software.html",
+          "software.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.7626768",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/BIBLIOGRAPHY.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.7752714",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/SOFTWARE.md",
+          "software.html",
           "software.html"
         ],
         "error": ""
@@ -2447,7 +2040,137 @@
         "error": ""
       },
       {
+        "url": "https://doi.org/10.5281/zenodo.7855581",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "domain-presentations-media.html",
+          "domain-presentations-media.html",
+          "pages/BIBLIOGRAPHY.md",
+          "pages/DOMAINS.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.7855582",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "media.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.7972289",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/SOFTWARE.md",
+          "software.html",
+          "software.html"
+        ],
+        "error": ""
+      },
+      {
         "url": "https://doi.org/10.5281/zenodo.8025956",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/BIBLIOGRAPHY.md",
+          "publications.html",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8118155",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/BIBLIOGRAPHY.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8164666",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/BIBLIOGRAPHY.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8228934",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/BIBLIOGRAPHY.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8266280",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "domain-aii-ecosystem.html",
+          "domain-aii-ecosystem.html",
+          "pages/BIBLIOGRAPHY.md",
+          "pages/DOMAINS.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8377987",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "pages/BIBLIOGRAPHY.md",
+          "publications.html",
+          "publications.html",
+          "publications.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8377988",
+        "status": 429,
+        "ok": false,
+        "category": "verified-via-doi-registry",
+        "sources": [
+          "media.html"
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.8415312",
         "status": 429,
         "ok": false,
         "category": "verified-via-doi-registry",

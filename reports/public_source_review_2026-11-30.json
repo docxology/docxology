@@ -39,10 +39,10 @@
       "source_commit": "9ac667ac04c14ce70d163e5f54149bf0c3cdfcfa"
     },
     "public_source_inventory": {
-      "generated_at": "2026-11-30T15:36:14Z",
+      "generated_at": "2026-11-30T17:21:44Z",
       "path": "reports/public_source_inventory_2026-11-30.json",
-      "sha256": "791cf38b39d8e777e71bf80550b0827fe8d984c1319cdf5b1f16022bddadb5fb",
-      "source_commit": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11"
+      "sha256": "c73caf6d2b05ad3d913576ddff87bbd4875d2cd51c9cb252a75430d6d181c07e",
+      "source_commit": "90fff8e209e03a7ff34dd9452118f8b49f9c8455"
     },
     "public_source_observation_decisions": {
       "generated_at": null,
@@ -2043,10 +2043,15 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "06a5984f12b8ef0eec6f9791c069e79670e56825",
-  "source_tree_sha": "d9cf5e02dbc2300de52fb8270170e1b85211919b",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_commit": "90fff8e209e03a7ff34dd9452118f8b49f9c8455",
+  "source_tree_sha": "e77d24af35785da0ae3ba908407c804ca5896322",
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "data/github-repositories.json",
+    "reports/public_source_inventory_2026-11-30.json",
+    "repositories-forks.html",
+    "repositories.html"
+  ],
   "summary": {
     "applied": 85,
     "categories": {
