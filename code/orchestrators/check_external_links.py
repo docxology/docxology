@@ -14,10 +14,12 @@ import re
 import subprocess
 import time
 import sys
+import urllib.error
+import urllib.request
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
@@ -86,6 +88,113 @@ IGNORE_PREFIXES = (
     # (build_stamp.reuse_on_disk_stamp) and build_sitemap applies to lastmod.
     "https://github.com/docxology/docxology/commit/",
 )
+
+
+DOI_HOSTS = frozenset({"doi.org", "dx.doi.org", "www.doi.org"})
+HANDLE_API = "https://doi.org/api/handles/"
+HANDLE_RETRIES = 2
+RETRY_AFTER_CAP_SECONDS = 30.0
+REGISTRY_CHECKED_STATUSES = frozenset({403, 429})
+
+# transport(url, timeout) -> (http_status, headers, body_text); status 0 means
+# the transport could not reach the registry.
+HandleTransport = Callable[[str, int], "tuple[int, dict[str, str], str]"]
+
+
+def doi_from_url(url: str) -> str | None:
+    """Return the DOI named by a doi.org URL, or None for any other URL."""
+    parsed = urlparse(url)
+    if parsed.netloc.lower() not in DOI_HOSTS:
+        return None
+    doi = unquote(parsed.path.lstrip("/"))
+    return doi if doi.startswith("10.") and "/" in doi else None
+
+
+def handle_transport(url: str, timeout: int) -> tuple[int, dict[str, str], str]:
+    """Fetch one handle-API URL with urllib; never raises."""
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "docxology-link-check/1.0 (+https://danielarifriedman.com/)",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            body = response.read(1_000_000).decode("utf-8", errors="replace")
+            return response.status, dict(response.headers.items()), body
+    except urllib.error.HTTPError as exc:
+        body = exc.read(1_000_000).decode("utf-8", errors="replace")
+        return exc.code, dict(exc.headers.items()), body
+    except Exception:
+        return 0, {}, ""
+
+
+def retry_after_seconds(headers: dict[str, str]) -> float:
+    """Parse a numeric Retry-After header, bounded; 0 when absent or invalid."""
+    for key, value in headers.items():
+        if key.lower() == "retry-after":
+            try:
+                return max(0.0, min(float(value), RETRY_AFTER_CAP_SECONDS))
+            except ValueError:
+                return 0.0
+    return 0.0
+
+
+def lookup_doi_handle(
+    doi: str,
+    timeout: int,
+    *,
+    transport: HandleTransport = handle_transport,
+    sleep: Callable[[float], None] = time.sleep,
+) -> str:
+    """Resolve a DOI through the doi.org handle API.
+
+    Returns ``"registered"`` only for HTTP 200 with handle ``responseCode`` 1,
+    ``"not-found"`` for an authoritative miss (HTTP 404, or responseCode 100),
+    and ``"unavailable"`` for anything else. A 429 or 5xx is retried a bounded
+    number of times, honoring Retry-After.
+    """
+    for attempt in range(HANDLE_RETRIES + 1):
+        status, headers, body = transport(HANDLE_API + doi, timeout)
+        if status == 404:
+            return "not-found"
+        if status == 200:
+            try:
+                code = json.loads(body).get("responseCode")
+            except (ValueError, AttributeError):
+                return "unavailable"
+            if code == 1:
+                return "registered"
+            return "not-found" if code == 100 else "unavailable"
+        if (status == 429 or status >= 500) and attempt < HANDLE_RETRIES:
+            sleep(retry_after_seconds(headers) or float(2**attempt))
+            continue
+        return "unavailable"
+    return "unavailable"
+
+
+def apply_registry_check(
+    result: dict,
+    timeout: int,
+    *,
+    transport: HandleTransport = handle_transport,
+    sleep: Callable[[float], None] = time.sleep,
+) -> dict:
+    """Annotate a 403/429 doi.org row with the registry lookup outcome.
+
+    The row's ``ok`` and ``status`` are never changed: a registry lookup shows
+    that a DOI exists, not that the landing page answered.
+    """
+    if result.get("ok") or int(result.get("status") or 0) not in REGISTRY_CHECKED_STATUSES:
+        return result
+    doi = doi_from_url(result["url"])
+    if doi is None:
+        return result
+    result["registry_status"] = lookup_doi_handle(
+        doi, timeout, transport=transport, sleep=sleep
+    )
+    return result
 
 
 def clean_url(url: str) -> str:
@@ -209,6 +318,11 @@ def category(row: dict) -> str:
     status = int(row.get("status") or 0)
     if row.get("ok"):
         return "ok"
+    registry = row.get("registry_status")
+    if registry == "registered" and status in REGISTRY_CHECKED_STATUSES:
+        return "verified-via-doi-registry"
+    if registry == "not-found":
+        return "needs-replacement"
     if status == 404:
         return "needs-replacement"
     if status in {401, 402, 403, 429, 999} or host in {
@@ -233,20 +347,33 @@ def build_report(
     *,
     url_sources: dict[str, list[str]] | None = None,
     request: Callable[[str, int], dict] | None = None,
+    registry_transport: HandleTransport = handle_transport,
+    registry_sleep: Callable[[float], None] = time.sleep,
 ) -> dict:
     """Build a link report from the normal scan or explicit dependencies.
 
     ``url_sources`` and ``request`` preserve the CLI defaults while allowing
     isolated callers to use local fixture inputs without replacing globals.
+    ``registry_transport`` and ``registry_sleep`` do the same for the doi.org
+    handle lookup applied to 403/429 DOI rows. Lookups run inside the same
+    bounded worker pool as the link probes.
     """
     sources = collect_urls() if url_sources is None else url_sources
     request_url_fn = request_url if request is None else request
+    def probe(url: str, timeout_s: int) -> dict:
+        return apply_registry_check(
+            request_url_fn(url, timeout_s),
+            timeout_s,
+            transport=registry_transport,
+            sleep=registry_sleep,
+        )
+
     urls = sorted(sources)
     if limit:
         urls = urls[:limit]
     results = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = {pool.submit(request_url_fn, url, timeout): url for url in urls}
+        futures = {pool.submit(probe, url, timeout): url for url in urls}
         for future in as_completed(futures):
             result = future.result()
             result["sources"] = sources[result["url"]]
@@ -258,7 +385,7 @@ def build_report(
         "source_commit": source_commit(),
         **source_worktree_state(),
         "scope": scan_files(),
-        "note": "Network freshness report. HTTP 403/429 may indicate bot protection or rate limiting, not necessarily broken content.",
+        "note": "Network freshness report. HTTP 403/429 may indicate bot protection or rate limiting, not necessarily broken content. DOI rows with 403/429 carry a doi.org handle-registry lookup in registry_status.",
         "total_unique_urls": len(sources),
         "checked_urls": len(results),
         "unchecked_urls": len(sources) - len(results),

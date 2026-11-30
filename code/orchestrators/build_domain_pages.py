@@ -128,7 +128,7 @@ DOMAINS = [
             "Examine multiagent epistemic defense in <a href='works/Friedman2026CognitiveIntegrityFrameworkFormal005.html'>Cognitive Integrity Framework: Formal Foundations (Part 1: Theory)</a>.",
             "Analyze information commons and open standards in <a href='works/Friedman2022StructuringInformationCommonsOpen071.html'>Structuring the Information Commons: Open Standards and Cognitive Security</a>.",
             "Study multi-perspective property framing in <a href='works/Friedman2023P3IFPropertiesProcessesPerspectives062.html'>The P3IF: Properties, Processes, and Perspectives Inter-Framework</a>.",
-            "Implement multi-agent cognitive security tools using <a href='https://github.com/docxology/p3if'>p3if</a> and the <a href='https://github.com/docxology/ATLAS'>ATLAS</a> framework.",
+            "Implement multi-agent cognitive security tools using <a href='https://github.com/docxology/p3if'>p3if</a> and the <a href='https://github.com/ActiveInferenceInstitute/ATLAS'>ATLAS</a> framework.",
             "Examine ecosystem dependency profiles and intelligence mapping via <a href='https://github.com/docxology/opentir'>opentir</a>.",
         ),
         collaborators=("RJ Cordes", "Carlos Gershenson", "Micah Musser"),
