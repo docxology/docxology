@@ -2043,12 +2043,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "1b10c684a1c80c81eea1c04fdd171f92fc918a50",
-  "source_tree_sha": "a66d2867bb688bd33b652694ac195c14b6bd1f88",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "sitemap.xml"
-  ],
+  "source_commit": "f92644b49d742d96617091d72ce6d6cb83dfee89",
+  "source_tree_sha": "7759a043cecffb4f84178be68f1b8bd909a4ba9d",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 86,
     "categories": {
