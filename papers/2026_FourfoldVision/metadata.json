@@ -28,7 +28,12 @@
       "download_url": "https://zenodo.org/api/records/21388457/files/blake_fourfold_synergetics_combined.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/blake_fourfold_synergetics"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-07-17T18:52:46Z",
