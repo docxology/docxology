@@ -31,6 +31,11 @@ def category(row: dict) -> str:
     status = int(row.get("status") or 0)
     if row.get("ok"):
         return "ok"
+    registry = row.get("registry_status")
+    if registry == "registered" and status in {403, 429}:
+        return "verified-via-doi-registry"
+    if registry == "not-found":
+        return "needs-replacement"
     if status == 404:
         return "needs-replacement"
     if status in {401, 402, 403, 429, 999} or host in {
@@ -101,7 +106,8 @@ def build(
     meanings = {
         "ok": "Returned a 2xx/3xx response.",
         "bot-protected-or-rate-limited": "Likely blocks automated checks; verify manually before replacing.",
-        "needs-replacement": "Returned 404 and should be replaced or removed if no longer valid.",
+        "verified-via-doi-registry": "DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified.",
+        "needs-replacement": "Returned 404 (or the DOI handle registry reports the DOI as not found) and should be replaced or removed if no longer valid.",
         "upstream-transient": "Server-side outage or temporary upstream failure.",
         "timeout": "Timed out under the bounded checker timeout.",
         "connection-failure": "Could not connect during this run.",
