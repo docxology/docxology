@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T01:47:04Z",
-  "source_commit_at_generation": "5d5abff27e451033384127bc0485cb4fe3cf29db",
+  "generated_at": "2026-11-30T02:55:44Z",
+  "source_commit_at_generation": "3ff09f52c494de33f179b894fb01bb3eda7baccf",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966138390,
+    "source_bytes": 966139166,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6335,
-    "artifact_bytes": 967261863
+    "artifact_bytes": 967262639
   },
   "included_files": [
     {
@@ -10556,8 +10556,8 @@
     },
     {
       "path": "code/orchestrators/regenerate_docs.py",
-      "bytes": 65304,
-      "sha256": "e0a6691ee96da37914bf9bef7faefc127f3ddb29af44f2b91010004867c267a0"
+      "bytes": 65310,
+      "sha256": "ac6a9204ba55dc6fdcd1cefa2f07b8facbdacd96ae6cce6065690e877be37b7d"
     },
     {
       "path": "code/orchestrators/render_github_inventory.py",
@@ -10831,8 +10831,8 @@
     },
     {
       "path": "code/src/public_repository_links.py",
-      "bytes": 8522,
-      "sha256": "1a4046feedceeb41b981c543b2133c679fa5d520142d1879cefaf87bc5d97cd3"
+      "bytes": 8880,
+      "sha256": "08a54d5d92c42e0314ad07252f0686eeac3e8c619803618fea6ea7e51f778ff3"
     },
     {
       "path": "code/src/public_source_review.py",
@@ -11541,8 +11541,8 @@
     },
     {
       "path": "code/tests/test_refresh_regressions.py",
-      "bytes": 13259,
-      "sha256": "d99ab3e0b743e92689ade4c84c1088d9010ce09294e7496e117e3e8ae2b5dc29"
+      "bytes": 13665,
+      "sha256": "0cf2716cb1c0ce7bb9537a0d4f9c03a2ac646ef58d0212acdb15f5a3b8c0bec8"
     },
     {
       "path": "code/tests/test_regenerate_all.py",
@@ -17001,13 +17001,13 @@
     },
     {
       "path": "papers/2024_PopulationSearch/README.md",
-      "bytes": 4036,
-      "sha256": "671c555cf50f224bf203b3ddd10d2f3981f890d7dbb05877e519d10601d0e92a"
+      "bytes": 4039,
+      "sha256": "f78bf7b0aa7afa351e2262edb9512cc6ca802f27d93e6e3dd61345d61c081210"
     },
     {
       "path": "papers/2024_PopulationSearch/SKILL.md",
-      "bytes": 4522,
-      "sha256": "594057737145b0a2d963bb2d1e9f25319e550f8d6f88d97746cb438f9a3c6de9"
+      "bytes": 4525,
+      "sha256": "47cfa89754c5cbd0354e459dacf1069a34b5e167d8f678f318bcc40a4f8439a1"
     },
     {
       "path": "papers/2024_PopulationSearch/full_text.md",
