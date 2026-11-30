@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-11-30T15:00:49Z",
+      "generated_at": "2026-11-30T15:39:45Z",
       "path": "data/claims.json",
-      "sha256": "49de2db6f53d6759c322cdc9ae9c60b984490ade01d70aa3eed67f1dccc71e55",
+      "sha256": "031c426a4b1e7d4c854fa787a892b8e103c4c99495c2fcd8a743a64bbb4b9106",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b"
     },
     "repository_classification": {
-      "generated_at": "2026-11-30T13:33:28Z",
+      "generated_at": "2026-11-30T15:39:44Z",
       "path": "data/repository-classification.json",
-      "sha256": "4ab7d627ae07577bb6257ccde4639db17caa4e414de9e2b331ec882787486bf7",
+      "sha256": "3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1885,6 +1885,25 @@
         "acknowledged_reason": "",
         "archived": false,
         "catalog_role": "not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/ActiveACO",
+        "html_url": "https://github.com/docxology/ActiveACO",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/ActiveACO",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
         "exclusion_reason": "primary_repo_requires_manual_review",
         "fork": false,
         "full_name": "docxology/Cascadian_Synergetics",
@@ -2024,16 +2043,18 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
-  "source_tree_sha": "9efe8b387c7da0be28e43525fa9b8de1cedba189",
+  "source_commit": "d1de5fd313242974418b50703cb7767364e4f0c1",
+  "source_tree_sha": "0be58ebc6a940adf8c2ee07ea446884ddef260c7",
   "source_worktree_clean": false,
   "source_worktree_dirty_paths": [
-    "data/github-repositories.json",
-    "papers/2024_PopulationSearch/README.md",
-    "papers/2024_PopulationSearch/SKILL.md",
-    "reports/public_source_inventory_2026-11-30.json",
-    "repositories-forks.html",
-    "repositories.html"
+    "discovery.html",
+    "llms.txt",
+    "pages/DISCOVERY.md",
+    "search-index-bootstrap.json",
+    "search-index-content-video.json",
+    "search-index-content-work.json",
+    "search-index-core.json",
+    "search-index.json"
   ],
   "summary": {
     "applied": 85,
@@ -2055,7 +2076,7 @@
       },
       "repository_classification": {
         "applied": 11,
-        "deferred": 9,
+        "deferred": 10,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -2069,8 +2090,8 @@
         "rejected": 0
       }
     },
-    "deferred": 17,
-    "items": 102,
+    "deferred": 18,
+    "items": 103,
     "rejected": 0,
     "review_required": true
   }
