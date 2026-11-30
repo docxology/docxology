@@ -10,7 +10,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_content-external-links-2026-10-21.json",
-      "projection_sha256": "1cc067676535ebccd97c242b319af70ba266430ae3c4814072e91801540a7e08"
+      "projection_sha256": "82cdf272c71895871b5f8be018f5c1066c05bec0746a1d4f2def465c02d1545c"
     },
     {
       "path": "reports/external_links_2026-05-13.json",
@@ -324,7 +324,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_github_inventory_observation_2026-11-05.json",
-      "projection_sha256": "da7d4a9b7268d12f61594ea90144d9516c3cf4edc2b232eaa755f5a160fa04f4"
+      "projection_sha256": "976626ca6b1ebffa8fcbc6a8012fd0a98137935e8e2cf7dfc8236bc1254e8111"
     },
     {
       "path": "reports/paired_publications_2026-07-17.json",
@@ -486,7 +486,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_paired_publications_2026-10-23.json",
-      "projection_sha256": "344b348b1b41bfa86f97e28f43234c737aeddeb33b6069ea7e20ebc63887993d"
+      "projection_sha256": "42e3e1cfccbf0c29a7b85f0870f8c71a927005304a4028c2748e0ec5a365ab98"
     },
     {
       "path": "reports/paired_publications_2026-10-31.json",
@@ -848,7 +848,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_publication_discovery_2026-10-22.json",
-      "projection_sha256": "653173cce14833d8c771564908303ea6e15e3494aeb4bb3034fc5e95214208bc"
+      "projection_sha256": "3c9e5951d1720b68e320fa1c0e77373c9d23e5d51f6fd3615cf3cdfbaac594ff"
     },
     {
       "path": "reports/publication_intake_2026-10-23.json",
@@ -858,7 +858,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_publication_intake_2026-10-23.json",
-      "projection_sha256": "c8dbf6e1a01400da7733b91a4b9a728c6428cea2580e8bf958ab1bd5dfdf1be1"
+      "projection_sha256": "e2e36f41d09375e109e0bca68fda9e944a1780f541cc75522e1589a40b660b86"
     },
     {
       "path": "reports/publication_intake_2026-11-05.json",
@@ -868,7 +868,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_publication_intake_2026-11-05.json",
-      "projection_sha256": "c8f6f253a3311620a7080a0ffa77fb3088ccfbaa77c4a32e3833d14f18b6dd3c"
+      "projection_sha256": "c29a4204f1d298747977c21fe2740fa13188807763629e130465992fc436e108"
     },
     {
       "path": "reports/publishing_status_megaindex.md",
@@ -888,7 +888,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_software_catalog_fork_review_2026-11-04.json",
-      "projection_sha256": "e468d7a62c3d76d27f1ac49b2fbe8622f7239ed7fdd3ef591d717207fae4f0d0"
+      "projection_sha256": "e14b46e3e03f649d931fceaab70bcab806300866c84432a82275dce0fadaf67e"
     },
     {
       "path": "papers/2026_FourfoldVision/full_text.md",
@@ -921,6 +921,112 @@
       "reason": "Verbatim PDF extraction, including line-wrapped or historical URLs; never a curated recommendation.",
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16"
+    },
+    {
+      "path": "reports/external_links_2026-11-16.json",
+      "sha256": "93dd97bf544b2b358bb2c2022329f2707cab7d2511737512b331f221ac1c96eb",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_2026-11-17.json",
+      "sha256": "5d157cb05ab84e5224470e02d955cd836ea8a46a77e80522e50f270b0bdaefe0",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_2026-11-20.json",
+      "sha256": "b87fd7d501fd227847aa93033281ea8b4f05f5a72a1543da8decdfdcaa2e7c03",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_2026-11-21.json",
+      "sha256": "f9593cf674a0c76b3c8e08f22a317e0954a206a8883e6b0360d2a9cc9a7f2de5",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_triage_2026-10-24.json",
+      "sha256": "a57abebada89018ca692fcc44207938656f2f189fb651dd12f70549d24a82329",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_triage_2026-11-16.json",
+      "sha256": "beb9e756648e4408dbb17824d2956aef4e3ae7a9e17d2a7cfba9db1e4fc1c313",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_triage_2026-11-20.json",
+      "sha256": "a24a36bb69d9fda9b7fdf482a4805a722b512b63b3c2afbb2838bad5137024f8",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/external_links_triage_2026-11-21.json",
+      "sha256": "d85f5d9eb1afcd92bdc7686c1891305fe58f15a69b0f72a627cd9bc65c0a4743",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-16.json",
+      "sha256": "70ce7c42b8a887a36effd9a7c4d83198b935ae7a410d641bf9427e1fd6a06c8f",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-17.json",
+      "sha256": "e8e236f5b0701b3a5aa32cc77c5d8ad85b2b3224c0f1b1cf2d5f57c102b7f2d3",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-20.json",
+      "sha256": "47d09992f8b0dd8835ac4f15837cac245f2ebfdb765cab430df46170ae0a9aac",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/public_source_review_2026-11-27.json",
+      "sha256": "58bb672f9043edf1a70a926bc9587f25beb926dd2e87a9ef3f28777f1a74ff28",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30"
+    },
+    {
+      "path": "reports/github_inventory_review_2026-11-05.json",
+      "sha256": "c5a2aa4d151f7c749f2ffc8f96d6f5613c55a58892e4e91341e42cc69d77216d",
+      "class": "superseded-report",
+      "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-11-30",
+      "projection": "reports/public_projection_github_inventory_review_2026-11-05.json",
+      "projection_sha256": "7b42b44e21a579329ae893504fc9b70bb871a67c8bcdffe07233228118367c74"
     }
   ]
 }

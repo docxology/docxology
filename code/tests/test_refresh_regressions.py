@@ -129,7 +129,7 @@ def test_shipped_sources_introduce_no_nonpublic_owned_repository_urls():
     from docxology_tools.public_repository_links import URL_RX, owned_repository, public_repositories
     ledger = ROOT / "data/public-link-evidence.json"
     # Closed review set: additions or changed evidence require explicit review.
-    assert hashlib.sha256(ledger.read_bytes()).hexdigest() == "4e29317f8d1bf53e593d7056cde5d9a5a7af678b1fb5ed21ea82dcddb66841bd"
+    assert hashlib.sha256(ledger.read_bytes()).hexdigest() == "bcd195b35ce837492f2e7fbf7a33838f175f141e16e32c85b165a0d86c564633"
     entries = json.loads(ledger.read_text())["entries"]
     exemptions = {entry["path"]: entry for entry in entries}
     assert len(exemptions) == len(entries)
@@ -223,6 +223,19 @@ def test_source_sidecar_projection_is_idempotent_and_preserves_frozen_source(tmp
     assert len(projected["registry_refresh_test"]["related_identifiers"]) == 1
     path.write_text(outputs[path])
     assert source_link_outputs(tmp_path) == {}
+
+
+def test_repository_exclusion_source_urls_are_projected_against_the_public_inventory(tmp_path):
+    import json
+    from docxology_tools.public_repository_links import source_link_outputs
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data/github-repositories.json").write_text(json.dumps({"repositories": [{"full_name": "docxology/public-research", "private": False}]}))
+    path = tmp_path / "data/repository-exclusions.json"
+    path.write_text(json.dumps({"exclusions": [{"full_name": "docxology/gone", "source_url": "https://github.com/docxology/gone"}, {"full_name": "docxology/public-research", "source_url": "https://github.com/docxology/public-research"}]}))
+    projected = json.loads(source_link_outputs(tmp_path)[path])["exclusions"]
+    assert [row["full_name"] for row in projected] == ["docxology/gone", "docxology/public-research"]
+    assert projected[0]["source_url"] == "[non-public repository]"
+    assert projected[1]["source_url"] == "https://github.com/docxology/public-research"
 
 
 def test_pairing_report_writer_enforces_the_public_inventory(tmp_path, monkeypatch):
