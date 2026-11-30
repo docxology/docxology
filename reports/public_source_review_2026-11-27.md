@@ -2,14 +2,14 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `75a324b8f5a9e374fed850c530d738c0453c0280`
+Source commit: `30247b39a6c087d2bf256b28f44b8040c1342120`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 181 |
-| Deferred | 9 |
+| Applied | 85 |
+| Deferred | 8 |
 | Rejected | 0 |
 
 | Category | Applied | Deferred | Rejected |
@@ -17,14 +17,14 @@ Source commit: `75a324b8f5a9e374fed850c530d738c0453c0280`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 9 | 1 | 0 |
 | `public_source_observation` | 0 | 4 | 0 |
-| `repository_classification` | 107 | 3 | 0 |
+| `repository_classification` | 11 | 2 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 0 | 1 | 0 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e`)
-- `claims_ledger`: `data/claims.json` (`49b155c382c021578539bfff787d02b1137d860ee2040c37b13b7f3471a542f6`)
+- `claims_ledger`: `data/claims.json` (`309759f4faff3514ae5cc801bbea99cb30b5fa2c6690b8d870e835a6ba9dbc7f`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea`)
 - `paired_publications`: `reports/paired_publications_2026-11-20.json` (`dddf4754016d2f6449a6a152d49d2655b6358cdeeae509801dcaf6409e8ec87b`)
@@ -32,7 +32,7 @@ Source commit: `75a324b8f5a9e374fed850c530d738c0453c0280`
 - `public_source_inventory`: `reports/public_source_inventory_2026-11-20.json` (`4c0c130b9687393a10647d465ce05ee72cc39e6ea3b071fa8afb5e6190de9d14`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-11-20.json` (`2fc9f16e19c92fca99f0675ac8fc617d784758396a0c7375faa8084cf3221d5c`)
-- `repository_classification`: `data/repository-classification.json` (`bea8ec772bc685d9d7cd892ada1ad719b45c5dc018300f50e70cbd149bd8fbbb`)
+- `repository_classification`: `data/repository-classification.json` (`fea627a011c6cf7aabf0440d6e2bb23fcf1c8a11e54aa9e0590318bf16288a45`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d`)
 
@@ -45,7 +45,6 @@ Source commit: `75a324b8f5a9e374fed850c530d738c0453c0280`
 - **`public_source_observation` — public-source-observation:Zenodo exact-name creator records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`repository_classification` — repository:docxology/.github**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/AI-ConductorBlindSpot**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/py-CIPro**: The repository remains outside the curated catalog pending a human classification decision.
 - **`zenodo_candidate` — zenodo-refresh-incomplete**: The latest successful GitHub–Zenodo pairing report predates the public-source snapshot and cannot be treated as current release evidence.
 
 ## Applied decisions
@@ -127,109 +126,13 @@ Source commit: `75a324b8f5a9e374fed850c530d738c0453c0280`
 - **`repository_classification` — repository:ActiveInferenceInstitute/ants**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:ActiveInferenceInstitute/institute_website**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:ActiveInferenceInstitute/pymdp**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ATLAS**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ActiveACO**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ActiveInference.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/Active_Inference_for_Fun**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/AgentLaboratory**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/BayesBase.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/CatColab**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/Cortex.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/EFEasVFE**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ExponentialFamily.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ExponentialFamilyProjection.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/FEP_RL_VAE**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/FPF**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/FluSight-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/GitNexus**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/GraphPPL.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/GuildNet**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/HSMM_covariates**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/InsightSpike-AI**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/IntroductionToAlgebraicEvaluation**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/LeanDB**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/MatrixCorrectionTools.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/MemOS**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ODEM**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/OpenGauss**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/PackageTemplate**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/Personal_AI_Infrastructure**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RGMs**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RxEnvironments.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RxGP.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RxInfer.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RxInferBenchmarks.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RxInferExamples.jl**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/RxInferServer**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/School_of_Tomorrow**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/active-inference-sim-lab**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ad4m**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/aif_iwai2025_thoughtseeds**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/amalgkit**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ant_social_complexity**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/aqua-js-cli**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/axiom**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/bend**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/cogames**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/covid19-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/crescent_city**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/delphi-epidata**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/dickens-arxiv24**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/docxology**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/egs-trans-jspace-convergence**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/eliza**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/exploration-tooling**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/fact-graph**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/farmOS**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/flash-clifford**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/flybody**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/foam**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/gfacs**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/gno**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/graphcoder**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/hermes-agent-self-evolution**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/hongos**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/hybrid-aif**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/k**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/keepassxc**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ki_us**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/kmyth**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/koi-processor-node**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/leanchess**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/links**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/metta-1**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/mission-control**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/ngc-learn**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/nockchain**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/nvmath-python**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/observer-patch-holography**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/oh-my-hermes**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/oh-my-pi**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/okn-registry**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/osc-geo-h3grid-srv**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/osc-geo-h3loader-cli**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/otc-fam**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/paws-on-mcp**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/prior_cognitive_art**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/psw.vibelandia.sing13**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/pyDMBD**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/pydymax**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/pyhgf**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/quantum-logical-framework**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/rsv-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/rxinfer-fastmcp-example**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/rxinfer-website**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/smartville**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/specification**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/spm**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/synthobs-egs-planck-scale-harmonic**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/systematics-v0.5**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/template-release-smoke**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/thrml**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/tiny-footprint-workstation**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/triton**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/vibeship-spawner-skills**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/yt-transcriber**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`scholar_metric_change` — scholar-metrics**: The direct authenticated Scholar receipt matches the dated snapshot, so no metric change is required.
 
 ## Rejected decisions
