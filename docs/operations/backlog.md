@@ -70,7 +70,7 @@ Recurring checks below are operating obligations, not unfinished feature work.
 - Open work: none from the complete November 6 inventory: repository IDs and
   membership are unchanged from the previously reviewed inventory. The
   [current refresh](../../reports/publication_software_refresh_2026-11-06.md) records
-  discovery; [the prior identity/classification review](../../reports/github_inventory_review_2026-11-05.json)
+  discovery; [the prior identity/classification review](../../reports/public_projection_github_inventory_review_2026-11-05.json)
   retains the fork-policy and individually approved organization-infrastructure
   decisions. Repeat when the inventory changes.
 
