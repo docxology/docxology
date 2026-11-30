@@ -133,7 +133,7 @@ def source_link_outputs(root: Path = ROOT) -> dict[Path, str]:
         projected = {key: project_pairing_report(value, allowed) if key.startswith("registry_refresh") else value for key, value in payload.items()}
         if projected != payload:
             outputs[path] = json.dumps(projected, indent=2, ensure_ascii=False) + "\n"
-    curated = [root / "data/publishing-status.json", root / "README.md"]
+    curated = [root / "data/publishing-status.json", root / "data/repository-exclusions.json", root / "README.md"]
     curated.extend((root / "pages").glob("*.md"))
     for name in ("metadata.json", "README.md", "AGENTS.md", "SKILL.md"):
         curated.extend((root / "papers").glob("*/" + name))

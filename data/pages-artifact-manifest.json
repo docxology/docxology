@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T17:47:06Z",
-  "source_commit_at_generation": "4ea970a09acc11cc8876d900e6487ce50434a1cc",
+  "generated_at": "2026-11-30T18:48:15Z",
+  "source_commit_at_generation": "f92644b49d742d96617091d72ce6d6cb83dfee89",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966625822,
+    "source_bytes": 966628589,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6326,
-    "artifact_bytes": 967747673
+    "artifact_bytes": 967750458
   },
   "included_files": [
     {
@@ -81,8 +81,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 168129,
-      "sha256": "158d1d1cdf2eff5ca68c206a9df10dace825ce4bd3f44b548a2bcf1296dc23cd"
+      "bytes": 168147,
+      "sha256": "d962f36983b46bc584c5301c5f133d78869d44c9a669d828ddcaf0de33da05ef"
     },
     {
       "path": "CITATION.cff",
@@ -10831,8 +10831,8 @@
     },
     {
       "path": "code/src/public_repository_links.py",
-      "bytes": 8522,
-      "sha256": "1a4046feedceeb41b981c543b2133c679fa5d520142d1879cefaf87bc5d97cd3"
+      "bytes": 8564,
+      "sha256": "6618d197a4d02529ff62874518eb8a8bffc213cebf8293b27fa762824b155d48"
     },
     {
       "path": "code/src/public_source_review.py",
@@ -11541,8 +11541,8 @@
     },
     {
       "path": "code/tests/test_refresh_regressions.py",
-      "bytes": 13259,
-      "sha256": "d99ab3e0b743e92689ade4c84c1088d9010ce09294e7496e117e3e8ae2b5dc29"
+      "bytes": 14266,
+      "sha256": "057d8c8c84fdfcb3f6432e03d562c6cb03cae7b9373aa3a67e7038e8834f1913"
     },
     {
       "path": "code/tests/test_regenerate_all.py",
@@ -11962,7 +11962,7 @@
     {
       "path": "data/blake-index.json",
       "bytes": 61720,
-      "sha256": "b5a8b9c9cb5f03145a0e2e66b56e43f4f3e4efc9c97b22c4f2325ba19bb2b32e"
+      "sha256": "64a459646bc1341deb6c8162e0eca382261a82c2740f79f57e4ab21c230c573e"
     },
     {
       "path": "data/blake-review.json",
@@ -12031,8 +12031,8 @@
     },
     {
       "path": "data/public-link-evidence.json",
-      "bytes": 52582,
-      "sha256": "4e29317f8d1bf53e593d7056cde5d9a5a7af678b1fb5ed21ea82dcddb66841bd"
+      "bytes": 58651,
+      "sha256": "bcd195b35ce837492f2e7fbf7a33838f175f141e16e32c85b165a0d86c564633"
     },
     {
       "path": "data/public-repository-redirects.json",
@@ -12066,13 +12066,13 @@
     },
     {
       "path": "data/repository-classification.json",
-      "bytes": 22344,
-      "sha256": "7478b4d63e48d8233f153366db71272c70702465d082bfd3a2d1e63fc48e576e"
+      "bytes": 22598,
+      "sha256": "ad7fd28d46c1b2a921d94253fc1e9df6c2da370a5873eec6dbaeae29a609b89a"
     },
     {
       "path": "data/repository-exclusions.json",
-      "bytes": 48514,
-      "sha256": "3a0b124139c495129961db81b09896ee5a120873f7a03952100f99bed94cc502"
+      "bytes": 48572,
+      "sha256": "6793e1252e20960d2bd30123d4b170a85c618ff3647f083cfe913b62ecc82762"
     },
     {
       "path": "data/reproducibility.json",
@@ -23835,11 +23835,6 @@
       "sha256": "04de08bcb3c7fc6fd5f717069ccb65837314fd6a1ee98e8e848c767a8f8180af"
     },
     {
-      "path": "reports/github_inventory_review_2026-11-05.json",
-      "bytes": 7133,
-      "sha256": "c5a2aa4d151f7c749f2ffc8f96d6f5613c55a58892e4e91341e42cc69d77216d"
-    },
-    {
       "path": "reports/gsc_observations_2026-10-05.md",
       "bytes": 3804,
       "sha256": "bb705a2181eb3657e2f878ae5b3b2ea1b99b51e9cae5199dd52d68e9a39f4271"
@@ -23961,28 +23956,33 @@
     },
     {
       "path": "reports/public_projection_content-external-links-2026-10-21.json",
-      "bytes": 1818054,
-      "sha256": "1cc067676535ebccd97c242b319af70ba266430ae3c4814072e91801540a7e08"
+      "bytes": 1814746,
+      "sha256": "82cdf272c71895871b5f8be018f5c1066c05bec0746a1d4f2def465c02d1545c"
     },
     {
       "path": "reports/public_projection_github_inventory_observation_2026-11-05.json",
-      "bytes": 366646,
-      "sha256": "da7d4a9b7268d12f61594ea90144d9516c3cf4edc2b232eaa755f5a160fa04f4"
+      "bytes": 364919,
+      "sha256": "976626ca6b1ebffa8fcbc6a8012fd0a98137935e8e2cf7dfc8236bc1254e8111"
+    },
+    {
+      "path": "reports/public_projection_github_inventory_review_2026-11-05.json",
+      "bytes": 7372,
+      "sha256": "7b42b44e21a579329ae893504fc9b70bb871a67c8bcdffe07233228118367c74"
     },
     {
       "path": "reports/public_projection_paired_publications_2026-10-23.json",
-      "bytes": 997840,
-      "sha256": "344b348b1b41bfa86f97e28f43234c737aeddeb33b6069ea7e20ebc63887993d"
+      "bytes": 997872,
+      "sha256": "42e3e1cfccbf0c29a7b85f0870f8c71a927005304a4028c2748e0ec5a365ab98"
     },
     {
       "path": "reports/public_projection_publication_discovery_2026-10-22.json",
-      "bytes": 652497,
-      "sha256": "653173cce14833d8c771564908303ea6e15e3494aeb4bb3034fc5e95214208bc"
+      "bytes": 652529,
+      "sha256": "3c9e5951d1720b68e320fa1c0e77373c9d23e5d51f6fd3615cf3cdfbaac594ff"
     },
     {
       "path": "reports/public_projection_publication_intake_2026-11-05.json",
-      "bytes": 7059926,
-      "sha256": "c8f6f253a3311620a7080a0ffa77fb3088ccfbaa77c4a32e3833d14f18b6dd3c"
+      "bytes": 7060013,
+      "sha256": "c29a4204f1d298747977c21fe2740fa13188807763629e130465992fc436e108"
     },
     {
       "path": "reports/public_projection_publishing_status_megaindex.md",
@@ -23991,8 +23991,8 @@
     },
     {
       "path": "reports/public_projection_software_catalog_fork_review_2026-11-04.json",
-      "bytes": 6609,
-      "sha256": "e468d7a62c3d76d27f1ac49b2fbe8622f7239ed7fdd3ef591d717207fae4f0d0"
+      "bytes": 6555,
+      "sha256": "e14b46e3e03f649d931fceaab70bcab806300866c84432a82275dce0fadaf67e"
     },
     {
       "path": "reports/public_source_drift_review_2026-11-17.md",
@@ -24362,7 +24362,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 430268,
-      "sha256": "89f5433993909ea88ccf67b4629b65967325014e0112425f4fea865abea9fb5d"
+      "sha256": "4edd9841106caaf9a6617d3650d621b89908a74bc4fd9643147b76000f048a73"
     },
     {
       "path": "software.html",
@@ -24396,8 +24396,8 @@
     },
     {
       "path": "updates.html",
-      "bytes": 259604,
-      "sha256": "e6c6c9a1c08b4ef5422ec372f4a5ee296bd9fc9643935e90ba1e6c473127717d"
+      "bytes": 259622,
+      "sha256": "278308a2ffbf9b9a733c668f75512f516c6019687f150df6eba94f82cb3f9dce"
     },
     {
       "path": "uv.lock",
@@ -31770,8 +31770,8 @@
     ]
   },
   "omitted_superseded_reports": {
-    "count": 866,
-    "bytes": 285709890,
+    "count": 867,
+    "bytes": 285717055,
     "examples": [
       "reports/accessibility_static_2026-05-13.json",
       "reports/accessibility_static_2026-05-15.json",
