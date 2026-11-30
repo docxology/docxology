@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: teaching-service
-Generated: 2026-11-30T15:00:50Z
+Generated: 2026-11-30T15:39:45Z
 
-Current public metrics: 236 curated works; 207 catalogued software repositories (164 owned + 43 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 178 docxology + 49 AII public repositories (223 primary, 4 forks).
+Current public metrics: 236 curated works; 207 catalogued software repositories (164 owned + 43 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 179 docxology + 49 AII public repositories (223 primary, 5 forks).
 
 SUMMARY
 -------
