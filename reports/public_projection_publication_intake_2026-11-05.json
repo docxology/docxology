@@ -46157,7 +46157,7 @@
         "keywords": [],
         "related_identifiers": [
           {
-            "identifier": "[non-public repository]",
+            "identifier": "https://github.com/docxology/blake_fourfold_synergetics",
             "relation": "references",
             "resource_type": "software",
             "scheme": "url"
@@ -46252,7 +46252,7 @@
         "keywords": [],
         "related_identifiers": [
           {
-            "identifier": "[non-public repository]",
+            "identifier": "https://github.com/docxology/blake_fourfold_synergetics",
             "relation": "references",
             "resource_type": "software",
             "scheme": "url"
@@ -46327,7 +46327,7 @@
         "keywords": [],
         "related_identifiers": [
           {
-            "identifier": "[non-public repository]",
+            "identifier": "https://github.com/docxology/blake_fourfold_synergetics",
             "relation": "references",
             "resource_type": "software",
             "scheme": "url"
@@ -66059,7 +66059,7 @@
       "tag": "0.1",
       "name": "Synergetics Livestream #024.1 ~ 24 Point One and Two Dozen of The Other (Dark Knowledge Imaginarium)",
       "body": "https://www.youtube.com/live/4ef-EvTi7IU",
-      "html_url": "https://github.com/docxology/School_of_Tomorrow/releases/tag/0.1",
+      "html_url": "[non-public repository]",
       "published_at": "2025-02-28T14:46:27Z",
       "assets": [],
       "full_name": "docxology/School_of_Tomorrow"
@@ -76331,7 +76331,7 @@
       "keywords": [],
       "related_identifiers": [
         {
-          "identifier": "[non-public repository]",
+          "identifier": "https://github.com/docxology/blake_fourfold_synergetics",
           "relation": "references",
           "resource_type": "software",
           "scheme": "url"
