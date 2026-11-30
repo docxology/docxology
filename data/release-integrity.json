@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T06:39:33Z",
-  "source_commit_at_generation": "a695dd90d39810008c42aec058b568988bc1556e",
+  "generated_at": "2026-11-30T07:19:22Z",
+  "source_commit_at_generation": "040972f6e92ebd1b507b4bda2254014322713aa7",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -24,20 +24,20 @@
     }
   },
   "source_sha256": {
-    "pages/BIBLIOGRAPHY.md": "84678d314610e3db4f3e81b92ae93c179f0252662c718aced0e25cde5182e2dd",
+    "pages/BIBLIOGRAPHY.md": "80658a2c42362b8ddc2a4afb70aac95c57abc7cc8717afb50a79bf5bbb799e54",
     "data/work-identifiers.json": "caa6abe345ae61b100f08c27cc698e5289214336e13976eee81ece2b5b866ab0",
-    "pages/SOFTWARE.md": "61b786cc42556e726dfafb8cfa09e9a0b30055c464105e1b2ad1628796dde628",
+    "pages/SOFTWARE.md": "19a21114552acb087575cd0f6c5da1287903a40907253a933f2fe104879005d0",
     "resume/source.json": "69cbd668ee8f0b859f525eef8216955dbf0eb87490ac51e01493996c81f2202a",
     "data/current-counts.json": "62521dbbcc2264113516251a20004a6b3fe5031ecf284aa718fba70a6af73a71",
     "data/coverage-exceptions.json": "9037d8622924bc5e0e1e94382fad77ab2b7e90e8f54053ec7a5594db5a948dea",
     "data/repository-classification.json": "d4f18398c8ec075cdeceab5a5cdc1bec9a1735f31121ed54ea6d53e22535430c",
     "data/agent-index.json": "1ef4a04407f6bfd18b3cd7c5e455154282a2dd6902b7187b9c8e55afe389cf75",
     "data/generated-manifest.json": "92c227088a5e3befef471cc6ffb2e1e0d5eaf89aeed92f49d0ad86b62c08abb6",
-    "data/pages-artifact-manifest.json": "b080f7850eaf67c514a75b39166d6f6920303bcb31b45c39daa22ffd3e5ccfa9"
+    "data/pages-artifact-manifest.json": "a0efc013dad89145b28fc3f1b770c6d1e1ffe11917b0db9dfaf2093f3aa6227d"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "a695dd90d39810008c42aec058b568988bc1556e",
+    "source_commit_at_generation": "040972f6e92ebd1b507b4bda2254014322713aa7",
     "artifact_file_count": 6336,
     "artifact_bytes": 967306762,
     "omitted_paper_image_count": 8959,
@@ -45,7 +45,7 @@
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "a695dd90d39810008c42aec058b568988bc1556e",
+    "candidate_source_commit": "040972f6e92ebd1b507b4bda2254014322713aa7",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },
