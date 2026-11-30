@@ -2043,8 +2043,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "51a5947f200be6be5654677ff1a3aaa8187d9c40",
-  "source_tree_sha": "9997f06898c1350224add938980e186cfff634c4",
+  "source_commit": "4ea970a09acc11cc8876d900e6487ce50434a1cc",
+  "source_tree_sha": "1835896b823b1ce2a4d53635394da44b497f554d",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
