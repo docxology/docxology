@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T15:46:44Z",
-  "source_commit_at_generation": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
+  "generated_at": "2026-11-30T16:08:44Z",
+  "source_commit_at_generation": "b2a57ea8463b660baa76e64001ea14c3377f36b1",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966589065,
+    "source_bytes": 966607422,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6326,
-    "artifact_bytes": 967710915
+    "artifact_bytes": 967729273
   },
   "included_files": [
     {
@@ -10316,8 +10316,8 @@
     },
     {
       "path": "code/orchestrators/build_domain_pages.py",
-      "bytes": 41253,
-      "sha256": "aadab9e5dfaa0a2115251f3e41b1408e524c421130b109fb241e1cf0c106dc08"
+      "bytes": 41268,
+      "sha256": "2f8082d4a8112eb7e385ed4731bd9b755a835b59d32cb492a0b4b21f4e153d62"
     },
     {
       "path": "code/orchestrators/build_evidence_page.py",
@@ -10331,8 +10331,8 @@
     },
     {
       "path": "code/orchestrators/build_external_link_triage.py",
-      "bytes": 5667,
-      "sha256": "07e8e6f67d4c10651a4e7d26342bbcc85bd0e06af92cd2bfb1699e5dd8a3e5c1"
+      "bytes": 6105,
+      "sha256": "3505c16ec82bfa16aa110ce79d5c302838fa4509f9bca920d8810c4fd1b5f541"
     },
     {
       "path": "code/orchestrators/build_generated_manifest.py",
@@ -10426,8 +10426,8 @@
     },
     {
       "path": "code/orchestrators/check_external_links.py",
-      "bytes": 13031,
-      "sha256": "f7255540de88df695f185271f71d7eae8d9e99deb725f00d03f201fca153f5d9"
+      "bytes": 17812,
+      "sha256": "308076e507ffbf6811b1865b1ee59245c749cc30ff019940410b557c6941e4ab"
     },
     {
       "path": "code/orchestrators/check_zenodo_uncatalogued.py",
@@ -11161,8 +11161,8 @@
     },
     {
       "path": "code/tests/test_check_external_links.py",
-      "bytes": 4447,
-      "sha256": "8f08efc1d29e76d87ec3159f5103dfd109e936613d15c2ebfddbe49b391b639d"
+      "bytes": 7778,
+      "sha256": "bc0322ef22a560894f64484395e0de3db22999cd7e9a0a6ea9a932374862d10b"
     },
     {
       "path": "code/tests/test_check_zenodo_uncatalogued.py",
@@ -11461,8 +11461,8 @@
     },
     {
       "path": "code/tests/test_pillar_and_domain_pages.py",
-      "bytes": 4158,
-      "sha256": "6a99b7067054b3b76adf04cfac6a00c337432304f251a612d0ca64570bf4bf70"
+      "bytes": 5346,
+      "sha256": "8f4f5dcad4a0de91e017a81f94a9740d94dfe7ab9c1b27568e3c3313511f0bd4"
     },
     {
       "path": "code/tests/test_private_reconciliation.py",
@@ -12421,8 +12421,8 @@
     },
     {
       "path": "docs/operations/backlog.md",
-      "bytes": 20714,
-      "sha256": "87c07d6d46477c0f5d56a9e7540b8fd54b2eac808018a2c6ca3f774dc7f1d742"
+      "bytes": 22224,
+      "sha256": "212a1a7ac82d35890fc6525f5134207dfb1a39d7474b56ecb95ba0bdf1d57ca9"
     },
     {
       "path": "docs/operations/cv-release.md",
@@ -12436,8 +12436,8 @@
     },
     {
       "path": "docs/operations/evidence-refresh.md",
-      "bytes": 9198,
-      "sha256": "a1057d6482a67e16f18a702452e6215bf7716338f2344ead68e86786629a9d9e"
+      "bytes": 10570,
+      "sha256": "5579879fe88d00a1f9f5a02f3f813770ee9e731f1103dc281abbe260cad8ec3e"
     },
     {
       "path": "docs/operations/github-pages-artifact.md",
@@ -12571,8 +12571,8 @@
     },
     {
       "path": "domain-cognitive-security.html",
-      "bytes": 34032,
-      "sha256": "61774abfed49000dbf0391a893d31acc71462e0e7069d2734517f08652f9a782"
+      "bytes": 34047,
+      "sha256": "ede27bd587fd503808d007c765a40d1740c4a636bb617e51a566335b7db80bd9"
     },
     {
       "path": "domain-computational.html",
@@ -12686,8 +12686,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 45722,
-      "sha256": "8479b7d0e60c2edef84cb3c99ba502489c59ce485c234225f8c9daa5e51bdb2d"
+      "bytes": 45724,
+      "sha256": "9fd09f7d3142b4d3d7fa05fcf07d8270900652c20e32fc79c31e4753a2c5d647"
     },
     {
       "path": "insect-cognition.html",
@@ -12806,8 +12806,8 @@
     },
     {
       "path": "media.html",
-      "bytes": 16198,
-      "sha256": "a25e659367534223293b40faf10d8b1be29ee7d26ea9f1de4a13393e8b5edb71"
+      "bytes": 16196,
+      "sha256": "55ecd67fcdfff9810dfc0e80f606f180bbfe7f85afaac2a47f654af86a5b040c"
     },
     {
       "path": "meditations.html",
@@ -12971,13 +12971,13 @@
     },
     {
       "path": "pages/LINKS.md",
-      "bytes": 18349,
-      "sha256": "291150928f74a17da2ff0688c766f942838c6c16c3e80ea2c9b4616df2207f87"
+      "bytes": 18447,
+      "sha256": "292e2ef7eb129f56785d37f9ed057627295c3388ceeaafb0f3c1374dc845c774"
     },
     {
       "path": "pages/MEDIA.md",
-      "bytes": 7692,
-      "sha256": "d37479a1370c1a6ef0b6f3a284438b330926c77021b211b34d71890b8662b16e"
+      "bytes": 7684,
+      "sha256": "bc63da78136acd68b3162cf1310e04131bef0679c9e918fd1f52f4def328fd72"
     },
     {
       "path": "pages/PROFILE.md",
@@ -23816,8 +23816,8 @@
     },
     {
       "path": "reports/external_links_2026-11-30.json",
-      "bytes": 451720,
-      "sha256": "535ad0b6f6576f303103f06e914825193a728ac2f7917e0a73ce43e3d0c9b19e"
+      "bytes": 457337,
+      "sha256": "1dcaa8930c36f62879a0024617fe9b89aec8a5f4595b377fff8977593b482a2c"
     },
     {
       "path": "reports/external_links_triage_2026-11-30.json",
