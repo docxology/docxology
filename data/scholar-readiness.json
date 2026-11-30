@@ -4,14 +4,14 @@
   "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
   "pdf_byte_limit": 5000000,
   "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-  "works_sha256": "a9c4115fb3cbf198d71d070aa12e04c4d97bfb01d73f35cbf14299ebd0be87ae",
+  "works_sha256": "69dc97772ff174ed05e7fa308770211b612ddb9359db7d93e659b11e070b67a0",
   "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
   "network_checked": false,
   "indexing_verified": false,
   "summary": {
-    "works": 236,
+    "works": 237,
     "local_status": {
-      "blocked": 231,
+      "blocked": 232,
       "requires_review": 5
     },
     "blockers": {
@@ -20,7 +20,7 @@
       "missing_citation_doi": 1,
       "missing_citation_publication_date": 3,
       "missing_citation_title": 3,
-      "no_selected_local_pdf": 44,
+      "no_selected_local_pdf": 45,
       "pdf_directory_differs_from_abstract": 187,
       "pdf_exceeds_byte_limit": 41
     }
@@ -852,7 +852,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html",
-      "page_sha256": "b0ac2b9ea4872a08a4fa7b0750836c290d4bd090445471a47bedb0357ba5e8fb",
+      "page_sha256": "327f843d4baf8b989f9643c89a6df2b7ad52c94093ba22997e93a9e7851a7ba4",
       "citation_tags": {
         "citation_title": [
           "QuadMath: An Analytical Review of 4D and Quadray Coordinates"
@@ -953,7 +953,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html",
-      "page_sha256": "e611d77284ccb81fff4b26b29771d8775bc0d04f2e0cdafc3099ccdf88e6afd4",
+      "page_sha256": "b86a7eda2afc59e788c802516c741cb2ed1445a84b2bc179057b938572470cd2",
       "citation_tags": {
         "citation_title": [
           "Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting"
@@ -6228,7 +6228,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html",
-      "page_sha256": "89d1d1872869d8c8ed3d3df004cebbeca9816eb1ae98f114cb751324d2c9d355",
+      "page_sha256": "412c6a1a6abd5b19def9c0f7ce6504d22150c8a3e8bb8574194f877ee041b413",
       "citation_tags": {
         "citation_title": [
           "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast"
@@ -6375,7 +6375,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html",
-      "page_sha256": "b5c548c413aadb7d2ceebaea318262a876d41776a6114c0fec55a3dc311761e2",
+      "page_sha256": "baa919b7526b0eb15311c455fd4629e87a216a8803663c1040fb43abc7719d4d",
       "citation_tags": {
         "citation_title": [
           "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task"
@@ -11986,6 +11986,46 @@
       },
       "primary_pdf": null,
       "selection_issue": "Current PDF version 0.9.3 is hosted at Zenodo.",
+      "local_status": "blocked",
+      "blockers": [
+        "no_selected_local_pdf"
+      ],
+      "visible_complete_author_abstract": null,
+      "reviewed_prerequisites": {},
+      "projection": null,
+      "unverified_requirements": [
+        "searchable_pdf",
+        "scholarly_content",
+        "complete_author_written_abstract_or_full_text",
+        "actual_scholar_indexing"
+      ]
+    },
+    {
+      "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "type": "Paper",
+      "citation_scope": "individual_work",
+      "abstract_url": "https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
+      "page_sha256": "24a3a8e7f4d37fbddb96035d412cc463473e45c7977244b72354ed7a51290602",
+      "citation_tags": {
+        "citation_title": [
+          "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games"
+        ],
+        "citation_publication_date": [
+          "2026/11/24"
+        ],
+        "citation_author": [
+          "Daniel Ari Friedman"
+        ],
+        "citation_doi": [
+          "10.5281/zenodo.24508082"
+        ],
+        "citation_pdf_url": [
+          "https://zenodo.org/api/records/24511763/files/Cascadian_Synergetics-0.5.1.pdf/content"
+        ]
+      },
+      "primary_pdf": null,
+      "selection_issue": "Current PDF version 0.5.1 is hosted at Zenodo. Extracted text retains its own source provenance; a matching filename does not establish edition identity.",
       "local_status": "blocked",
       "blockers": [
         "no_selected_local_pdf"

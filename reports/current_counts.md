@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-11-20T22:24:20+00:00`
+Generated: `2026-11-29T23:31:59+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -24,24 +24,24 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - works_export: `data/works.json`
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
-- public_source_snapshot: `reports/public_source_snapshot_2026-11-20.json`
+- public_source_snapshot: `reports/public_source_snapshot_2026-11-29.json`
 - paired_publications: `reports/paired_publications_2026-11-20.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
 
-- Bibliography works: `236`
-- Paper-folder docs: `219`
-- Full-text extractions: `213`
+- Bibliography works: `237`
+- Paper-folder docs: `220`
+- Full-text extractions: `214`
 - Papers with image galleries: `145`
 - Total extracted images: `8959`
-- Bibliography docs links: `219`
+- Bibliography docs links: `220`
 
 ### Types
 
 - Books: `6`
 - Courses: `3`
-- Papers: `214`
+- Papers: `215`
 - Playbooks: `2`
 - Presentations: `8`
 - Report: `1`
@@ -53,7 +53,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - Active Inference: `49`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
-- Computational: `73`
+- Computational: `74`
 - AII Ecosystem: `7`
 - Presentations & Media: `15`
 - Genetics & Biomedical: `13`
@@ -66,39 +66,39 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Generated Exports
 
-- data_works_json: `236`
+- data_works_json: `237`
 - data_software_json: `209`
-- data_publications_ld_main_entity: `236`
+- data_publications_ld_main_entity: `237`
 - data_software_ld_main_entity: `209`
 
 ### GitHub Inventory
 
-- total: `319`
-- docxology: `272`
+- total: `222`
+- docxology: `175`
 - ActiveInferenceInstitute: `47`
 - curated: `209`
-- uncataloged: `110`
-- forks: `102`
-- archived: `90`
-- public: `319`
+- uncataloged: `13`
+- forks: `4`
+- archived: `3`
+- public: `222`
 - private: `0`
-- recently_updated: `319`
-- primary_total: `217`
-- primary_docxology: `172`
+- recently_updated: `222`
+- primary_total: `218`
+- primary_docxology: `173`
 - primary_ActiveInferenceInstitute: `45`
-- fork_docxology: `100`
+- fork_docxology: `2`
 - fork_ActiveInferenceInstitute: `2`
 
 ### Public Source Snapshot
 
-- GitHub user docxology: `272`
-- GitHub user ActiveInferenceInstitute: `47`
+- GitHub user docxology: `175`
+- GitHub user ActiveInferenceInstitute: `48`
 - ORCID work groups: `20`
 - PubMed exact author records: `8`
 - Europe PMC exact author records: `10`
 - Crossref ORCID DOI records: `15`
-- Zenodo exact-name creator records: `102`
-- Zenodo ORCID-linked records: `190`
+- Zenodo exact-name creator records: `115`
+- Zenodo ORCID-linked records: `203`
 
 ### Paired Publications
 

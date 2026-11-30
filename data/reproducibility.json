@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T22:20:27Z",
+  "generated_at": "2026-11-29T23:51:33Z",
   "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
   "sources": [
     "data/works.json",
@@ -61,17 +61,17 @@
     }
   ],
   "max_score": 6,
-  "work_count": 236,
+  "work_count": 237,
   "signal_totals": {
-    "persistent_id": 219,
-    "public_archive": 177,
-    "open_full_text": 213,
-    "source_documents": 219,
-    "executable_code": 88,
-    "agent_readable": 219
+    "persistent_id": 220,
+    "public_archive": 178,
+    "open_full_text": 214,
+    "source_documents": 220,
+    "executable_code": 89,
+    "agent_readable": 220
   },
   "band_counts": {
-    "independently reproducible": 174,
+    "independently reproducible": 175,
     "independently checkable": 45,
     "citable only": 8,
     "unverified": 9
@@ -83,9 +83,9 @@
     "3": 11,
     "4": 34,
     "5": 90,
-    "6": 84
+    "6": 85
   },
-  "mean_score": 4.809,
+  "mean_score": 4.814,
   "works": [
     {
       "num": 5,
@@ -1853,6 +1853,27 @@
       ]
     },
     {
+      "num": 241,
+      "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "Cascadian_Synergetics"
+      ]
+    },
+    {
       "num": 1,
       "citation_key": "Friedman2026TemplateApproachReproducibleGenerative001",
       "title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
@@ -2117,27 +2138,6 @@
         "agent_readable": true
       },
       "repositories": []
-    },
-    {
-      "num": 27,
-      "citation_key": "Friedman2025ThoughtseedsHierarchicalAgenticFramework027",
-      "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
-      "year": 2025,
-      "domain_name": "Active Inference",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": false,
-        "open_full_text": true,
-        "source_documents": true,
-        "executable_code": true,
-        "agent_readable": true
-      },
-      "repositories": [
-        "enactive_inference_model"
-      ]
     },
     {
       "num": 29,
@@ -3572,6 +3572,27 @@
       "repositories": []
     },
     {
+      "num": 240,
+      "citation_key": "Friedman2026PyCIProExactGeometry240",
+      "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 5,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "py-CIPro"
+      ]
+    },
+    {
       "num": 23,
       "citation_key": "Friedman2025TemporalDepthCoherentSelf023",
       "title": "Temporal depth in a coherent self and in depersonalization: theoretical model",
@@ -3596,6 +3617,25 @@
       "title": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes",
       "year": 2025,
       "domain_name": "Computational",
+      "type": "Paper",
+      "score": 4,
+      "band": "independently checkable",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": false,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": false,
+        "agent_readable": true
+      },
+      "repositories": []
+    },
+    {
+      "num": 27,
+      "citation_key": "Friedman2025ThoughtseedsHierarchicalAgenticFramework027",
+      "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
+      "year": 2025,
+      "domain_name": "Active Inference",
       "type": "Paper",
       "score": 4,
       "band": "independently checkable",
@@ -4192,25 +4232,6 @@
         "persistent_id": true,
         "public_archive": false,
         "open_full_text": true,
-        "source_documents": true,
-        "executable_code": false,
-        "agent_readable": true
-      },
-      "repositories": []
-    },
-    {
-      "num": 240,
-      "citation_key": "Friedman2026PyCIProExactGeometry240",
-      "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
-      "year": 2026,
-      "domain_name": "Computational",
-      "type": "Paper",
-      "score": 4,
-      "band": "independently checkable",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": false,
         "source_documents": true,
         "executable_code": false,
         "agent_readable": true

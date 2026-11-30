@@ -2259,6 +2259,12 @@
       "url": "https://github.com/docxology/bond"
     },
     {
+      "id": "software:https://github.com/docxology/cascadian_synergetics",
+      "kind": "software",
+      "label": "docxology/Cascadian_Synergetics",
+      "url": "https://github.com/docxology/Cascadian_Synergetics"
+    },
+    {
       "id": "software:https://github.com/docxology/codomyrmex",
       "kind": "software",
       "label": "docxology/codomyrmex",
@@ -3612,6 +3618,13 @@
       "kind": "work",
       "label": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era",
       "url": "/works/Friedman2026CaliforniaPublicRecordsTechnical173.html",
+      "year": 2026
+    },
+    {
+      "id": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "kind": "work",
+      "label": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
       "year": 2026
     },
     {
@@ -10547,6 +10560,24 @@
       "target": "software:https://github.com/docxology/py-cipro",
       "relation": "Associated software",
       "provenance": "papers/2026_PyCIPro/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "target": "domain:computational",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "target": "software:https://github.com/docxology/cascadian_synergetics",
+      "relation": "Associated software",
+      "provenance": "papers/2026_CascadianSynergetics/metadata.json"
     }
   ]
 }

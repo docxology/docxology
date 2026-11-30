@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-20T22:24:23Z",
+  "generated_at": "2026-11-29T23:32:49Z",
   "schema_ref": "/data/agent-index.json#schemas/ClaimWithEvidence",
   "claims": [
     {
       "id": "curated-work-count",
-      "claim": "The curated bibliography contains 236 works.",
+      "claim": "The curated bibliography contains 237 works.",
       "status": "curated-local",
       "sources": [
         "pages/BIBLIOGRAPHY.md",
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-11-20T22:24:20+00:00",
+      "checked_at": "2026-11-29T23:31:59+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -19,13 +19,13 @@
     },
     {
       "id": "paper-folder-count",
-      "claim": "The repository contains 219 per-paper documentation folders.",
+      "claim": "The repository contains 220 per-paper documentation folders.",
       "status": "curated-local",
       "sources": [
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-11-20T22:24:20+00:00",
+      "checked_at": "2026-11-29T23:31:59+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",
@@ -33,13 +33,13 @@
     },
     {
       "id": "docxology-github-public-repos",
-      "claim": "The docxology GitHub profile has 272 public repositories.",
+      "claim": "The docxology GitHub profile has 175 public repositories.",
       "status": "public-api",
       "sources": [
         "https://api.github.com/users/docxology",
-        "reports/public_source_snapshot_2026-11-20.json"
+        "reports/public_source_snapshot_2026-11-29.json"
       ],
-      "checked_at": "2026-11-20T22:22:37.145232+00:00",
+      "checked_at": "2026-11-29T23:13:54.079950+00:00",
       "confidence": "high",
       "verification_method": "GitHub REST API user profile response.",
       "maintenance_owner": "INTEGRATOR",
@@ -47,13 +47,13 @@
     },
     {
       "id": "aii-github-public-repos",
-      "claim": "The ActiveInferenceInstitute GitHub account (an Organization) has 47 public repositories.",
+      "claim": "The ActiveInferenceInstitute GitHub account (an Organization) has 48 public repositories.",
       "status": "public-api",
       "sources": [
         "https://api.github.com/users/ActiveInferenceInstitute",
-        "reports/public_source_snapshot_2026-11-20.json"
+        "reports/public_source_snapshot_2026-11-29.json"
       ],
-      "checked_at": "2026-11-20T22:22:37.145232+00:00",
+      "checked_at": "2026-11-29T23:13:54.079950+00:00",
       "confidence": "high",
       "verification_method": "GitHub REST API /users/ActiveInferenceInstitute response, type: Organization as recorded in the public-source snapshot.",
       "maintenance_owner": "INTEGRATOR",

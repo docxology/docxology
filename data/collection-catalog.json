@@ -10993,6 +10993,42 @@
         "DOI": "10.5281/zenodo.24352379",
         "URL": "https://doi.org/10.5281/zenodo.24352379"
       }
+    },
+    {
+      "key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "authors": [
+        "Friedman, Daniel Ari"
+      ],
+      "year": 2026,
+      "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
+      "bib": "@article{Friedman2026CascadianSynergeticsSynergeticGeometry241,\n  title = {Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games},\n  author = {Friedman, Daniel Ari},\n  year = {2026},\n  journal = {Zenodo},\n  doi = {10.5281/zenodo.24508082},\n  url = {https://doi.org/10.5281/zenodo.24508082},\n  keywords = {Computational; Paper},\n  note = {Catalog row 241; docs: papers/2026_CascadianSynergetics/}\n}",
+      "ris": "TY  - JOUR\nAU  - Friedman, Daniel Ari\nPY  - 2026\nTI  - Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games\nT2  - Zenodo\nDO  - 10.5281/zenodo.24508082\nUR  - https://doi.org/10.5281/zenodo.24508082\nKW  - Computational\nKW  - Paper\nN1  - Catalog row 241; docs: papers/2026_CascadianSynergetics/\nER  -",
+      "csl": {
+        "id": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+        "type": "article-journal",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "author": [
+          {
+            "family": "Friedman",
+            "given": "Daniel Ari"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "genre": "Paper",
+        "keyword": "Computational; Paper",
+        "note": "Catalog row 241; docs: papers/2026_CascadianSynergetics/",
+        "container-title": "Zenodo",
+        "publisher": "Zenodo",
+        "DOI": "10.5281/zenodo.24508082",
+        "URL": "https://doi.org/10.5281/zenodo.24508082"
+      }
     }
   ]
 }

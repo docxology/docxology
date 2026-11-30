@@ -3331,3 +3331,15 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 240; docs: papers/2026_PyCIPro/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
+T2  - Zenodo
+DO  - 10.5281/zenodo.24508082
+UR  - https://doi.org/10.5281/zenodo.24508082
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 241; docs: papers/2026_CascadianSynergetics/
+ER  -
