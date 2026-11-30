@@ -70,11 +70,11 @@
       "full_name": "docxology/ActiveACO",
       "reason": "fork_not_curated",
       "reviewed_by": "standing_policy",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-11-30",
       "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
-      "note": "Public fork retained in the complete inventory; standing policy excludes it from original-software promotion.",
-      "github_id": 1418065202,
-      "github_node_id": "R_kgDOVIX1Mg"
+      "note": "Public fork retained in the complete inventory; standing policy excludes it from original-software promotion. Recreated on 2026-11-30 under new GitHub identifiers; the standing policy was re-applied to the recreated fork.",
+      "github_id": 1478047780,
+      "github_node_id": "R_kgDOWBk4JA"
     },
     {
       "full_name": "docxology/ActiveInference.jl",
@@ -591,7 +591,7 @@
       "note": "Current public inventory identifies this archived repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1442244047,
       "github_node_id": "R_kgDOVfblzw",
-      "source_url": "https://github.com/docxology/k"
+      "source_url": "[non-public repository]"
     },
     {
       "full_name": "docxology/keepassxc",
@@ -602,7 +602,7 @@
       "note": "Current public inventory identifies this repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1446311511,
       "github_node_id": "R_kgDOVjT2Vw",
-      "source_url": "https://github.com/docxology/keepassxc"
+      "source_url": "[non-public repository]"
     },
     {
       "full_name": "docxology/ki_us",
@@ -1140,7 +1140,7 @@
       "note": "Current public inventory identifies this repository as a fork. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1444976634,
       "github_node_id": "R_kgDOViCX-g",
-      "source_url": "https://github.com/docxology/tiny-footprint-workstation"
+      "source_url": "[non-public repository]"
     },
     {
       "full_name": "docxology/triton",
