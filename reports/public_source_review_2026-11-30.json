@@ -2043,19 +2043,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "d1de5fd313242974418b50703cb7767364e4f0c1",
-  "source_tree_sha": "0be58ebc6a940adf8c2ee07ea446884ddef260c7",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "discovery.html",
-    "llms.txt",
-    "pages/DISCOVERY.md",
-    "search-index-bootstrap.json",
-    "search-index-content-video.json",
-    "search-index-content-work.json",
-    "search-index-core.json",
-    "search-index.json"
-  ],
+  "source_commit": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
+  "source_tree_sha": "648ca98ee2f09946cb6d6bc657b255e812eada18",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 85,
     "categories": {

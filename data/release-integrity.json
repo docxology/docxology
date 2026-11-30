@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T15:43:58Z",
-  "source_commit_at_generation": "d1de5fd313242974418b50703cb7767364e4f0c1",
+  "generated_at": "2026-11-30T15:46:54Z",
+  "source_commit_at_generation": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -33,11 +33,11 @@
     "data/repository-classification.json": "3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d",
     "data/agent-index.json": "cf460999ebc437102d864d91de3a4dde37fe53c2e4fe2a9019cff06e853d7e65",
     "data/generated-manifest.json": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
-    "data/pages-artifact-manifest.json": "e575234cc6506d7ddb40292dcc79e4998dd1e44a8380b791b77d9c5fdef0747b"
+    "data/pages-artifact-manifest.json": "8ad02928a904f42c0eb2d1e57d978fff19841becc75eb35b275732d379477f9a"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "d1de5fd313242974418b50703cb7767364e4f0c1",
+    "source_commit_at_generation": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
     "artifact_file_count": 6326,
     "artifact_bytes": 967710915,
     "omitted_paper_image_count": 8959,
@@ -45,7 +45,7 @@
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "d1de5fd313242974418b50703cb7767364e4f0c1",
+    "candidate_source_commit": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },
