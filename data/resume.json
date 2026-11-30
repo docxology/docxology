@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T22:24:24Z",
+  "generated_at": "2026-11-30T15:00:50Z",
   "source_files": [
     "resume/source.json",
     "data/works.json",
@@ -35,8 +35,8 @@
   },
   "metrics": {
     "works": 236,
-    "software_catalogued": 209,
-    "owned_software_catalogued": 166,
+    "software_catalogued": 207,
+    "owned_software_catalogued": 164,
     "aii_software_catalogued": 43,
     "google_scholar": {
       "citations": 835,
@@ -74,21 +74,21 @@
       "caveat": "The public-source snapshot records this account's type as Organization; the repository count is read from /users/ActiveInferenceInstitute, which serves Organization accounts as well as Users. Local software catalog tracks 43 AII repositories with docxology contributions."
     },
     "github_inventory": {
-      "generated_at": "2026-11-20T22:09:34Z",
+      "generated_at": "2026-11-30T13:04:50Z",
       "source": "GitHub REST API /users/{owner}/repos",
-      "total": 319,
-      "public": 319,
-      "primary_total": 217,
-      "forks": 102,
-      "docxology": 272,
-      "ActiveInferenceInstitute": 47
+      "total": 227,
+      "public": 227,
+      "primary_total": 223,
+      "forks": 4,
+      "docxology": 178,
+      "ActiveInferenceInstitute": 49
     }
   },
   "integrity": {
     "schema_version": 1,
     "source_manifest": {
       "bytes": 737,
-      "sha256": "4d95bd4e4cdf7fa9fafa1ef571de876a552061d6327995310cd3a54866f57133",
+      "sha256": "58aed11d7f9a063d3331b089ae9d19c81ed69bc7232389b083c5dcce2a9e1557",
       "files": [
         {
           "path": "resume/source.json",
@@ -102,8 +102,8 @@
         },
         {
           "path": "data/software.json",
-          "bytes": 108097,
-          "sha256": "9fc2d52feaec30b9147685f14fbdc4c7271aabd0abd32a5a0bf2505b2f6962a4"
+          "bytes": 107044,
+          "sha256": "c17f0f369909c3da7ca2ada0dc7daeab20b2d04389b1e430c58de5f5b6a57156"
         },
         {
           "path": "data/scholar-snapshot.json",
@@ -113,12 +113,12 @@
         {
           "path": "data/claims.json",
           "bytes": 13016,
-          "sha256": "49b155c382c021578539bfff787d02b1137d860ee2040c37b13b7f3471a542f6"
+          "sha256": "49de2db6f53d6759c322cdc9ae9c60b984490ade01d70aa3eed67f1dccc71e55"
         },
         {
           "path": "data/github-repositories.json",
-          "bytes": 371550,
-          "sha256": "623ce2f350e00b29c6e7ede5920f0f3bde601460eb53a4e4045d8203005b03cf"
+          "bytes": 288112,
+          "sha256": "245b33d6219b7e545ee8c9b472567e3f6ee07c13c682b4af0f45f13ec73a4c95"
         }
       ]
     },
@@ -8259,18 +8259,6 @@
   ],
   "software": [
     {
-      "name": "CRAM",
-      "url": "https://github.com/docxology/CRAM",
-      "owner": "docxology",
-      "catalog_section": "docxology",
-      "description": "Compact Reasoning Associative Memory: Classical Energies Learn to Reason 1,000× Faster than Looped Models",
-      "language": "",
-      "stars": 1,
-      "updated_or_year": "2026-11",
-      "paper_path": "",
-      "zenodo_url": ""
-    },
-    {
       "name": "OPH-FEP-Synergetics",
       "url": "https://github.com/docxology/OPH-FEP-Synergetics",
       "owner": "docxology",
@@ -8606,18 +8594,6 @@
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BiologyTextbook/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20286477"
-    },
-    {
-      "name": "enactive_inference_model",
-      "url": "https://github.com/docxology/enactive_inference_model",
-      "owner": "docxology",
-      "catalog_section": "docxology",
-      "description": "Three-level hierarchical enactive inference model of mental action — focused-attention meditation with expert/novice profiles; reproducible simulations and figures · Reviewed research dependency; GitHub currently marks this public repository as an archived fork · [Archived]",
-      "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
-      "paper_path": "papers/2025_Thoughtseeds/",
-      "zenodo_url": ""
     },
     {
       "name": "snake",
@@ -10799,7 +10775,7 @@
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-11-20T22:24:20+00:00",
+      "checked_at": "2026-11-30T15:00:48+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -10813,7 +10789,7 @@
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-11-20T22:24:20+00:00",
+      "checked_at": "2026-11-30T15:00:48+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",
