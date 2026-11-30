@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T17:28:52Z",
-  "source_commit_at_generation": "695a0b30d3a70e3a6fcf882ec01a6a33d596edd0",
+  "generated_at": "2026-11-30T17:40:27Z",
+  "source_commit_at_generation": "51a5947f200be6be5654677ff1a3aaa8187d9c40",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966624837,
+    "source_bytes": 966625794,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6326,
-    "artifact_bytes": 967746688
+    "artifact_bytes": 967747645
   },
   "included_files": [
     {
@@ -23816,18 +23816,18 @@
     },
     {
       "path": "reports/external_links_2026-11-30.json",
-      "bytes": 456654,
-      "sha256": "fd4837cb460794d9daee6a9bd592606d4847f159d5bcd79b6d74c1d1ad3550fc"
+      "bytes": 457562,
+      "sha256": "5d43cc8dfacae6677cd5bc7c528222f7b55803d409155949e1698d9a308837a5"
     },
     {
       "path": "reports/external_links_triage_2026-11-30.json",
-      "bytes": 59610,
-      "sha256": "89038b23c8fa7ca68b3ab22b2047725be7ea2d6a5d7026c3160fb2257cd1d0d1"
+      "bytes": 59720,
+      "sha256": "16bad26741c9e641cbe373265d20b809561da62aceed643ef893b86e86a3a696"
     },
     {
       "path": "reports/external_links_triage_2026-11-30.md",
-      "bytes": 12177,
-      "sha256": "3533e5630f69ee8d1b0f5d2ac2e8b929ea271863785302ed8f3b94e037ab5e40"
+      "bytes": 12116,
+      "sha256": "f805c94f30a3e2ae40b79713c9a5b6c55fa0f46134a4f19b6f3f95ac3f686869"
     },
     {
       "path": "reports/github_catalog_metadata_review_2026-10-16.json",
