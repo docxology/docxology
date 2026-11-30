@@ -48,7 +48,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (May 2026) |
 | Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (May 2026) |
 | Zenodo | [zenodo.org](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | 40 exact-name records; ORCID-linked API query returns 98 versioned records and software archives (2026-06-09) |
-| Santa Fe Institute | [wiki.santafe.edu](https://wiki.santafe.edu/index.php/Daniel_Ari_Friedman) | SFI events wiki |
+| Santa Fe Institute | [Archived SFI events wiki page](https://web.archive.org/web/20201127180615/https://wiki.santafe.edu/index.php/Daniel_Ari_Friedman) | SFI events wiki (Wayback snapshot, 2020-11-27; live host unreachable) |
 | ISSS Wiki | [wiki.isss.org](https://wiki.isss.org/index.php/Daniel_Friedman) | International Society for the Systems Sciences (member since 2022) |
 | ALIUS Research Group | [aliusresearch.org](https://www.aliusresearch.org/) | Alterations of Consciousness research group — published 4 interviews/papers in ALIUS Bulletin |
 | ALIUS Team Page | [aliusresearch.org/team (Friedman)](https://www.aliusresearch.org/team-222796.html) | Individual researcher profile and bio |
