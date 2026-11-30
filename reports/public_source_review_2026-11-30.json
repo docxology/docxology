@@ -57,9 +57,9 @@
       "source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b"
     },
     "repository_classification": {
-      "generated_at": "2026-11-30T17:25:12Z",
+      "generated_at": "2026-11-30T18:38:17Z",
       "path": "data/repository-classification.json",
-      "sha256": "7478b4d63e48d8233f153366db71272c70702465d082bfd3a2d1e63fc48e576e",
+      "sha256": "ad7fd28d46c1b2a921d94253fc1e9df6c2da370a5873eec6dbaeae29a609b89a",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1678,6 +1678,25 @@
         "catalog_role": "acknowledged_not_curated",
         "exclusion_reason": "fork_not_curated",
         "fork": true,
+        "full_name": "docxology/ActiveACO",
+        "html_url": "https://github.com/docxology/ActiveACO",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/ActiveACO",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
         "full_name": "docxology/FluSight-forecast-hub",
         "html_url": "https://github.com/docxology/FluSight-forecast-hub",
         "review_status": "acknowledged"
@@ -1885,25 +1904,6 @@
         "acknowledged_reason": "",
         "archived": false,
         "catalog_role": "not_curated",
-        "exclusion_reason": "fork_not_curated",
-        "fork": true,
-        "full_name": "docxology/ActiveACO",
-        "html_url": "https://github.com/docxology/ActiveACO",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/ActiveACO",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
         "exclusion_reason": "primary_repo_requires_manual_review",
         "fork": false,
         "full_name": "docxology/Cascadian_Synergetics",
@@ -2043,12 +2043,14 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "4ea970a09acc11cc8876d900e6487ce50434a1cc",
-  "source_tree_sha": "1835896b823b1ce2a4d53635394da44b497f554d",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_commit": "1b10c684a1c80c81eea1c04fdd171f92fc918a50",
+  "source_tree_sha": "a66d2867bb688bd33b652694ac195c14b6bd1f88",
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "sitemap.xml"
+  ],
   "summary": {
-    "applied": 85,
+    "applied": 86,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
@@ -2066,8 +2068,8 @@
         "rejected": 0
       },
       "repository_classification": {
-        "applied": 11,
-        "deferred": 10,
+        "applied": 12,
+        "deferred": 9,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -2081,7 +2083,7 @@
         "rejected": 0
       }
     },
-    "deferred": 18,
+    "deferred": 17,
     "items": 103,
     "rejected": 0,
     "review_required": true
