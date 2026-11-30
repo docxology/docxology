@@ -1,6 +1,6 @@
 {
   "schema_version": "1.6",
-  "generated_at": "2026-11-20T22:24:20+00:00",
+  "generated_at": "2026-11-30T15:39:44+00:00",
   "canonical_origin": "https://danielarifriedman.com/",
   "canonical_sources": {
     "bibliography": "/pages/BIBLIOGRAPHY.md",
@@ -308,7 +308,7 @@
     },
     "research_map": {
       "path": "/data/research-map.json",
-      "count": 656,
+      "count": 659,
       "schema": "ResearchMap"
     },
     "research_trails": {
@@ -333,12 +333,12 @@
     },
     "software": {
       "path": "/data/software.json",
-      "count": 209,
+      "count": 207,
       "schema": "SoftwareRepository"
     },
     "repositories": {
       "path": "/data/github-repositories.json",
-      "count": 319,
+      "count": 228,
       "schema": "Repository"
     },
     "artworks": {
@@ -383,7 +383,7 @@
     },
     "repository_classification": {
       "path": "/data/repository-classification.json",
-      "count": 110,
+      "count": 21,
       "schema": "RepositoryClassification"
     },
     "pages_artifact": {
@@ -452,14 +452,14 @@
     },
     {
       "id": "public-source-snapshot",
-      "path": "/reports/public_source_snapshot_2026-11-20.json",
+      "path": "/reports/public_source_snapshot_2026-11-30.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
     },
     {
       "id": "public-source-inventory",
-      "path": "/reports/public_source_inventory_2026-11-20.json",
+      "path": "/reports/public_source_inventory_2026-11-30.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
@@ -473,14 +473,14 @@
     },
     {
       "id": "accessibility",
-      "path": "/reports/accessibility_static_2026-11-22.json",
+      "path": "/reports/accessibility_static_2026-11-30.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
     },
     {
       "id": "asset-size",
-      "path": "/reports/asset_size_2026-11-22.json",
+      "path": "/reports/asset_size_2026-11-30.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
@@ -1267,12 +1267,12 @@
     },
     "SoftwareRepository": [
       {
-        "name": "CRAM",
-        "url": "https://github.com/docxology/CRAM",
+        "name": "OPH-FEP-Synergetics",
+        "url": "https://github.com/docxology/OPH-FEP-Synergetics",
         "owner": "docxology",
         "catalog_section": "docxology",
-        "description": "Compact Reasoning Associative Memory: Classical Energies Learn to Reason 1,000× Faster than Looped Models",
-        "language": "",
+        "description": "Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics. · Release v0.1.0 · Manuscript PDF",
+        "language": "Python",
         "stars": 1,
         "updated_or_year": "2026-11",
         "paper_path": "",
@@ -1379,8 +1379,8 @@
         "license": "MIT",
         "default_branch": "main",
         "created_at": "2026-11-05T16:40:30Z",
-        "updated_at": "2026-11-11T23:03:39Z",
-        "pushed_at": "2026-11-19T20:58:26Z",
+        "updated_at": "2026-11-21T19:25:10Z",
+        "pushed_at": "2026-11-30T14:14:15Z",
         "curated": true,
         "recently_updated": true
       }
@@ -1395,7 +1395,7 @@
           "publications.html",
           "data/works.json"
         ],
-        "checked_at": "2026-11-20T22:24:20+00:00",
+        "checked_at": "2026-11-30T15:39:44+00:00",
         "confidence": "high",
         "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
         "maintenance_owner": "ARCHIVIST",
@@ -1586,26 +1586,26 @@
         "full_text_papers": 213,
         "generated_exports": {
           "data_publications_ld_main_entity": 236,
-          "data_software_json": 209,
-          "data_software_ld_main_entity": 209,
+          "data_software_json": 207,
+          "data_software_ld_main_entity": 207,
           "data_works_json": 236
         },
         "github_inventory": {
-          "ActiveInferenceInstitute": 47,
-          "archived": 90,
-          "curated": 209,
-          "docxology": 272,
+          "ActiveInferenceInstitute": 49,
+          "archived": 3,
+          "curated": 207,
+          "docxology": 179,
           "fork_ActiveInferenceInstitute": 2,
-          "fork_docxology": 100,
-          "forks": 102,
-          "primary_ActiveInferenceInstitute": 45,
-          "primary_docxology": 172,
-          "primary_total": 217,
+          "fork_docxology": 3,
+          "forks": 5,
+          "primary_ActiveInferenceInstitute": 47,
+          "primary_docxology": 176,
+          "primary_total": 223,
           "private": 0,
-          "public": 319,
-          "recently_updated": 319,
-          "total": 319,
-          "uncataloged": 110
+          "public": 228,
+          "recently_updated": 228,
+          "total": 228,
+          "uncataloged": 21
         },
         "paired_publication_decisions": {
           "decision": "mixed",
@@ -1629,17 +1629,17 @@
         "public_source_snapshot": {
           "Crossref ORCID DOI records": 15,
           "Europe PMC exact author records": 10,
-          "GitHub user ActiveInferenceInstitute": 47,
-          "GitHub user docxology": 272,
+          "GitHub user ActiveInferenceInstitute": 49,
+          "GitHub user docxology": 178,
           "ORCID work groups": 20,
           "PubMed exact author records": 8,
-          "Zenodo ORCID-linked records": 190,
-          "Zenodo exact-name creator records": 102
+          "Zenodo ORCID-linked records": 205,
+          "Zenodo exact-name creator records": 117
         },
         "software": {
           "active_inference_institute": 43,
-          "curated_total": 209,
-          "docxology_owned": 166
+          "curated_total": 207,
+          "docxology_owned": 164
         },
         "types": {
           "Books": 6,
@@ -1651,14 +1651,14 @@
           "Series": 2
         }
       },
-      "generated_at": "2026-11-20T22:24:20+00:00",
+      "generated_at": "2026-11-30T15:39:44+00:00",
       "sources": {
         "bibliography": "pages/BIBLIOGRAPHY.md",
         "github_inventory": "data/github-repositories.json",
         "paired_publication_decisions": "data/paired-publication-decisions.json",
         "paired_publications": "reports/paired_publications_2026-11-20.json",
         "paper_folders": "papers/README.md",
-        "public_source_snapshot": "reports/public_source_snapshot_2026-11-20.json",
+        "public_source_snapshot": "reports/public_source_snapshot_2026-11-30.json",
         "software_catalog": "pages/SOFTWARE.md",
         "software_export": "data/software.json",
         "works_export": "data/works.json"
@@ -1675,11 +1675,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 966911965,
+        "source_bytes": 966589065,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
         "artifact_file_count": 6326,
-        "artifact_bytes": 968033816
+        "artifact_bytes": 967710915
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -1691,7 +1691,7 @@
       "note": "See /data/release-integrity.json for the current envelope."
     },
     "ReproducibilityLedger": {
-      "generated_at": "2026-11-20T22:20:27Z",
+      "generated_at": "2026-11-30T14:59:34Z",
       "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
       "sources": [
         "data/works.json",
@@ -1759,12 +1759,12 @@
         "public_archive": 177,
         "open_full_text": 213,
         "source_documents": 219,
-        "executable_code": 88,
+        "executable_code": 87,
         "agent_readable": 219
       },
       "band_counts": {
-        "independently reproducible": 174,
-        "independently checkable": 45,
+        "independently reproducible": 173,
+        "independently checkable": 46,
         "citable only": 8,
         "unverified": 9
       },
@@ -1773,11 +1773,11 @@
         "1": 4,
         "2": 4,
         "3": 11,
-        "4": 34,
-        "5": 90,
+        "4": 35,
+        "5": 89,
         "6": 84
       },
-      "mean_score": 4.809,
+      "mean_score": 4.805,
       "works": [
         {
           "num": 5,
@@ -3811,27 +3811,6 @@
           "repositories": []
         },
         {
-          "num": 27,
-          "citation_key": "Friedman2025ThoughtseedsHierarchicalAgenticFramework027",
-          "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
-          "year": 2025,
-          "domain_name": "Active Inference",
-          "type": "Paper",
-          "score": 5,
-          "band": "independently reproducible",
-          "signals": {
-            "persistent_id": true,
-            "public_archive": false,
-            "open_full_text": true,
-            "source_documents": true,
-            "executable_code": true,
-            "agent_readable": true
-          },
-          "repositories": [
-            "enactive_inference_model"
-          ]
-        },
-        {
           "num": 29,
           "citation_key": "Friedman2024AligningActiveInferenceOntology029",
           "title": "Aligning Active Inference Ontology to SUMO",
@@ -5302,6 +5281,25 @@
           "repositories": []
         },
         {
+          "num": 27,
+          "citation_key": "Friedman2025ThoughtseedsHierarchicalAgenticFramework027",
+          "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
+          "year": 2025,
+          "domain_name": "Active Inference",
+          "type": "Paper",
+          "score": 4,
+          "band": "independently checkable",
+          "signals": {
+            "persistent_id": true,
+            "public_archive": false,
+            "open_full_text": true,
+            "source_documents": true,
+            "executable_code": false,
+            "agent_readable": true
+          },
+          "repositories": []
+        },
+        {
           "num": 31,
           "citation_key": "Friedman2024BridgingGapsImageMeme031",
           "title": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses",
@@ -6448,30 +6446,30 @@
     "blake_index": "b5a8b9c9cb5f03145a0e2e66b56e43f4f3e4efc9c97b22c4f2325ba19bb2b32e",
     "works": "a9c4115fb3cbf198d71d070aa12e04c4d97bfb01d73f35cbf14299ebd0be87ae",
     "work_identifiers": "1edacd7eea4360151e6e685c14f025ee1f4ab30d15402e63d445455fc88c9390",
-    "software": "9fc2d52feaec30b9147685f14fbdc4c7271aabd0abd32a5a0bf2505b2f6962a4",
-    "repositories": "623ce2f350e00b29c6e7ede5920f0f3bde601460eb53a4e4045d8203005b03cf",
+    "software": "7f71b08db84b1eee549ab40acd8e120244bcb928b398f2b3a3872c68fd868e50",
+    "repositories": "0b0eac07d4015161c0f028e70f3c9cafdd52dabe087f507e1b36b2fb6d50ce0a",
     "artworks_index": "29270719124f00fb4d9c2729262c33318c82e9dbb114ec8b0f777436bb270769",
     "artworks": "c301e510179c71a95484200248a033e0ed166c8f1b0e1e6bb648e4a36d5f6d13",
     "videos": "072e85109f4bfc4ab078dd10a9717adf486f7b8141ad0380b32b607e85a419ca",
     "videos_index": "4fc08aab9b274f88188852c5c5f12de76990354fe8e8d99906a26e8ecc1f93a4",
-    "search": "2a4f047e469a04045c9dab6422ed9f5ad9efaf88fd61b108a3287c8a9ed64b07",
-    "claims": "49b155c382c021578539bfff787d02b1137d860ee2040c37b13b7f3471a542f6",
+    "search": "533f46fbd30a9c64fb49904e8c8d9f457f6fa14754f5b43ec8f5a699a9199db3",
+    "claims": "031c426a4b1e7d4c854fa787a892b8e103c4c99495c2fcd8a743a64bbb4b9106",
     "scholar_verification_receipt": "889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d",
     "coverage_exceptions": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
-    "repository_classification": "bea8ec772bc685d9d7cd892ada1ad719b45c5dc018300f50e70cbd149bd8fbbb",
-    "people": "5870ccd45bc5308b8aeda7c68961fc1454158de30095e598e019d6aba2f2bc87",
-    "organizations": "12eb6113afb134a7c0bff2a706694fc76678bbebe78913ebcec0556ccdf24db6",
-    "resume": "92ac881e9b0d7a62e9685fcfa87b1f378f9272d39ff3eabc80bb58010cb7c3db",
+    "repository_classification": "3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d",
+    "people": "7bcdb29c33f585fcd3e04d03a2fc90725d4b5a95860bfe15fbbded50bdf6cc6a",
+    "organizations": "4d04c6ef5dbb8fc6b48c4654ba595c81322e918517158f48c97b1a051f66d954",
+    "resume": "129dedc89864ef7259e016127965c2867a42926aeff60240086c69076bb28e66",
     "work_enrichment": "98fa75c753505181d81988d624c0dd2e6a29c0f8f096f4bf587b457884c8df22",
     "collection_catalog": "65f278f786be1a1b713b5c9452fe83b6b5b18b563f18e9bf144747358d5f1651",
-    "research_map": "38dffbacbddef987c898369a1f575455da86587cf9b9eede38fbd15106ebbf8d",
+    "research_map": "df8da216756f5ad74da3988429b180c725ded9c0189d6d25b155fa8ab450bd30",
     "research_trails": "2e6a76a3974b495906a1764725835ffa3ef47065a304c812f7756fb17166d34e",
-    "scholar_readiness": "f287063fa55749ab530f67ca9d8b6a3e4f593f716a34483fb19d14240db2f37b",
-    "catalog": "d2239101f0aa3c2a368c41448d56f1f72e0ff57d3b40613b7e326fb186136106",
-    "reconciliation": "db32d63209ff2998a32c917c284303d690e9394fb4d76a1e563b2af50de5a03d",
-    "reproducibility": "e912832411df4bebd217a791497ad8888dbc996c4d85c3c6c0f7c123468917fa",
-    "generated_manifest": "65badf9dde1995f8515926c6199d5f9ed4b201b7a2412ba600b7fe32c03a7aae",
-    "current_counts": "8dc5ca7872d473fed93b5395abec8b43bb834dcb0ff24cc0ec92b5fc628ca456"
+    "scholar_readiness": "bd0547564800ce569dff72725d0afc32ba470fbf4db3b7378cc9988f7ebda124",
+    "catalog": "4ed3f311356881693d58ab3f7eec60d1ab6354cb87eca314271e652df4af69ba",
+    "reconciliation": "0bf69292ef72c5a3ee46fa2a26467bb12cca977a56de78757395d0bba0f07a3e",
+    "reproducibility": "b6dec9e2494d2af3c818cfae14706848ac43fd19e321581c63543b06fc050fc0",
+    "generated_manifest": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
+    "current_counts": "ed42d7cb8de57fbf5295627e583879e371625f33d6187080aa6f5d36deca2154"
   },
   "source_provenance": {
     "generated_by": "code/orchestrators/build_agent_index.py",
@@ -6519,26 +6517,26 @@
     "full_text_papers": 213,
     "generated_exports": {
       "data_publications_ld_main_entity": 236,
-      "data_software_json": 209,
-      "data_software_ld_main_entity": 209,
+      "data_software_json": 207,
+      "data_software_ld_main_entity": 207,
       "data_works_json": 236
     },
     "github_inventory": {
-      "ActiveInferenceInstitute": 47,
-      "archived": 90,
-      "curated": 209,
-      "docxology": 272,
+      "ActiveInferenceInstitute": 49,
+      "archived": 3,
+      "curated": 207,
+      "docxology": 179,
       "fork_ActiveInferenceInstitute": 2,
-      "fork_docxology": 100,
-      "forks": 102,
-      "primary_ActiveInferenceInstitute": 45,
-      "primary_docxology": 172,
-      "primary_total": 217,
+      "fork_docxology": 3,
+      "forks": 5,
+      "primary_ActiveInferenceInstitute": 47,
+      "primary_docxology": 176,
+      "primary_total": 223,
       "private": 0,
-      "public": 319,
-      "recently_updated": 319,
-      "total": 319,
-      "uncataloged": 110
+      "public": 228,
+      "recently_updated": 228,
+      "total": 228,
+      "uncataloged": 21
     },
     "paired_publication_decisions": {
       "decision": "mixed",
@@ -6562,17 +6560,17 @@
     "public_source_snapshot": {
       "Crossref ORCID DOI records": 15,
       "Europe PMC exact author records": 10,
-      "GitHub user ActiveInferenceInstitute": 47,
-      "GitHub user docxology": 272,
+      "GitHub user ActiveInferenceInstitute": 49,
+      "GitHub user docxology": 178,
       "ORCID work groups": 20,
       "PubMed exact author records": 8,
-      "Zenodo ORCID-linked records": 190,
-      "Zenodo exact-name creator records": 102
+      "Zenodo ORCID-linked records": 205,
+      "Zenodo exact-name creator records": 117
     },
     "software": {
       "active_inference_institute": 43,
-      "curated_total": 209,
-      "docxology_owned": 166
+      "curated_total": 207,
+      "docxology_owned": 164
     },
     "types": {
       "Books": 6,

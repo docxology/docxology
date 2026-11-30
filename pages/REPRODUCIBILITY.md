@@ -32,17 +32,17 @@ from that computation.
 | Public archive | 177 / 236 | 75% | Fetch a deposited copy from a third-party archive. |
 | Open full text | 213 / 236 | 90% | Read the full text without a paywall or request. |
 | Source documents | 219 / 236 | 93% | Inspect the working folder behind the entry. |
-| Executable code | 88 / 236 | 37% | Run the software that produced or accompanies it. |
+| Executable code | 87 / 236 | 37% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 219 / 236 | 93% | Parse structured guidance without scraping prose. |
 
-Mean score 4.809 of 6.
+Mean score 4.805 of 6.
 
 ## Bands
 
 | Band | Works | Share | Meaning |
 | --- | --- | --- | --- |
-| independently reproducible | 174 | 74% | Code, archive, and text are all reachable without contacting the author. |
-| independently checkable | 45 | 19% | Enough is public to confirm the record and read the argument. |
+| independently reproducible | 173 | 73% | Code, archive, and text are all reachable without contacting the author. |
+| independently checkable | 46 | 19% | Enough is public to confirm the record and read the argument. |
 | citable only | 8 | 3% | The record resolves, but little beyond it is machine-checkable. |
 | unverified | 9 | 4% | Nothing here is independently checkable from this site alone. |
 

@@ -6,6 +6,7 @@ version: "v1"
 date-released: 2026-04-03
 doi: 10.5281/zenodo.19335195
 url: "https://doi.org/10.5281/zenodo.19335195"
+repository-code: "https://github.com/docxology/blake_bimetalism"
 authors:
   - family-names: Friedman
     given-names: Daniel Ari
