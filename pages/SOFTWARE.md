@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *164 owned repositories · 43 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *166 owned repositories · 43 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -274,7 +274,7 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 
 | Category | Owned | Highlighted Repos |
 |----------|:-----:|---|
-| Active Inference & Modeling | 16 | `active_inference`, `active_torchference`, `goference`, `AgenticMesh`, `Markov_Blanket_Detection`, `cognitive`, `cognitive-engine`, `ActiveInferAnts`, `EvoJump`, `markdown_decision_process`, `cognitive_case_diagrams`, `Autonomous-Drone-Navigation-in-AirSim-With-Active-Inference`, `transformer`, `on_policy_distillation`, `active_inference_meta_pragmatic`, `ActiveInferenceSynthetic` |
+| Active Inference & Modeling | 17 | `active_inference`, `active_torchference`, `goference`, `AgenticMesh`, `enactive_inference_model`, `Markov_Blanket_Detection`, `cognitive`, `cognitive-engine`, `ActiveInferAnts`, `EvoJump`, `markdown_decision_process`, `cognitive_case_diagrams`, `Autonomous-Drone-Navigation-in-AirSim-With-Active-Inference`, `transformer`, `on_policy_distillation`, `active_inference_meta_pragmatic`, `ActiveInferenceSynthetic` |
 | Entomology & Biology | 9 | `ento_linguistics`, `MetaInformAnt`, `ant_stack`, `ant-pheromone`, `cohereants`, `FORMINDEX`, `biol-1`, `biol-8`, `biology_textbook` |
 | Synergetics & Geometry | 6 | `QuadCraft`, `QuadMath`, `ivm-xyz`, `godel_ivm`, `symergetics`, `blake_jiang` |
 | Cognitive Security | 6 | `p3if`, `opentir`, `CogSecSkills`, `cognitive_integrity`, `agentic_os_security`, `WISLIM-audit` |
@@ -285,8 +285,8 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | Research Practice | 9 | `line_set`, `black_line`, `white_line`, `golden_line`, `red_line`, `witness_register`, `blue_line`, `green_line`, `silver_line` |
 | Computational Research | 4 | `thanks_for_nothing`, `active_assembly_theory_and_practice`, `Blakean_Entomology`, `Blakean_Federalism` |
 | PROJECT BOND packages | 33 | [Infrastructure and film-analysis catalog](#project-bond-software-family) |
-| **docxology subtotal** | **164** | |
-| **Grand Total** | **207** | |
+| **docxology subtotal** | **166** | |
+| **Grand Total** | **209** | |
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 
 ### Historical repository references
