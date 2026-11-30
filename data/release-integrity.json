@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T15:02:30Z",
-  "source_commit_at_generation": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
+  "generated_at": "2026-11-30T15:42:07Z",
+  "source_commit_at_generation": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -28,24 +28,24 @@
     "data/work-identifiers.json": "1edacd7eea4360151e6e685c14f025ee1f4ab30d15402e63d445455fc88c9390",
     "pages/SOFTWARE.md": "e06a8d4f09231f0be834a215e8b4bd1d111aa95aeb3f9e20a0eb8c41768d765a",
     "resume/source.json": "69cbd668ee8f0b859f525eef8216955dbf0eb87490ac51e01493996c81f2202a",
-    "data/current-counts.json": "165b9137983b40dcce630f54f1895e8ae09612972c3c721ec276ffca2651e0f0",
+    "data/current-counts.json": "ed42d7cb8de57fbf5295627e583879e371625f33d6187080aa6f5d36deca2154",
     "data/coverage-exceptions.json": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
-    "data/repository-classification.json": "4ab7d627ae07577bb6257ccde4639db17caa4e414de9e2b331ec882787486bf7",
-    "data/agent-index.json": "2169fcc0020f47033dd55aab1a45dac403235240d3f981510b32ec329941743d",
-    "data/generated-manifest.json": "e5d37bd7130cd4b7a8226de6d124f60b68c61de66f7d1032dcc03204c981d0b5",
-    "data/pages-artifact-manifest.json": "20498d559c78c4bad686ce567aa44e68110b351eaf57fd738447d0177f9d9b55"
+    "data/repository-classification.json": "3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d",
+    "data/agent-index.json": "cc668f24f64a2096f4079a08df37b5239d2c0a09fc1a0e472219908a0462983f",
+    "data/generated-manifest.json": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
+    "data/pages-artifact-manifest.json": "4b39290ce1ea91fd1bf1ed4d1b4753a46fcb94ca674d40f8ac7f7cf5371be9d5"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
+    "source_commit_at_generation": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
     "artifact_file_count": 6326,
-    "artifact_bytes": 967795138,
+    "artifact_bytes": 967710915,
     "omitted_paper_image_count": 8959,
-    "omitted_superseded_report_count": 854
+    "omitted_superseded_report_count": 865
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
+    "candidate_source_commit": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },
@@ -78,18 +78,18 @@
       "ActiveInferenceInstitute": 49,
       "archived": 3,
       "curated": 207,
-      "docxology": 178,
+      "docxology": 179,
       "fork_ActiveInferenceInstitute": 2,
-      "fork_docxology": 2,
-      "forks": 4,
+      "fork_docxology": 3,
+      "forks": 5,
       "primary_ActiveInferenceInstitute": 47,
       "primary_docxology": 176,
       "primary_total": 223,
       "private": 0,
-      "public": 227,
-      "recently_updated": 227,
-      "total": 227,
-      "uncataloged": 20
+      "public": 228,
+      "recently_updated": 228,
+      "total": 228,
+      "uncataloged": 21
     },
     "paired_publication_decisions": {
       "decision": "mixed",
@@ -113,12 +113,12 @@
     "public_source_snapshot": {
       "Crossref ORCID DOI records": 15,
       "Europe PMC exact author records": 10,
-      "GitHub user ActiveInferenceInstitute": 47,
-      "GitHub user docxology": 272,
+      "GitHub user ActiveInferenceInstitute": 49,
+      "GitHub user docxology": 178,
       "ORCID work groups": 20,
       "PubMed exact author records": 8,
-      "Zenodo ORCID-linked records": 190,
-      "Zenodo exact-name creator records": 102
+      "Zenodo ORCID-linked records": 205,
+      "Zenodo exact-name creator records": 117
     },
     "software": {
       "active_inference_institute": 43,

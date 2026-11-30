@@ -2,7 +2,7 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `2134ae63b1470f9eb07ed1a49d3187f306f2572b`
+Source commit: `e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11`
 
 ## Disposition summary
 
@@ -29,7 +29,7 @@ Source commit: `2134ae63b1470f9eb07ed1a49d3187f306f2572b`
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea`)
 - `paired_publications`: `reports/paired_publications_2026-11-20.json` (`dddf4754016d2f6449a6a152d49d2655b6358cdeeae509801dcaf6409e8ec87b`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-11-20.json` (`2fc9f16e19c92fca99f0675ac8fc617d784758396a0c7375faa8084cf3221d5c`)
-- `public_source_inventory`: `reports/public_source_inventory_2026-11-30.json` (`d005e657bb19c8d7a7f215639417b1c2fd526f8bbbf40236aa45908958ae7396`)
+- `public_source_inventory`: `reports/public_source_inventory_2026-11-30.json` (`791cf38b39d8e777e71bf80550b0827fe8d984c1319cdf5b1f16022bddadb5fb`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-11-30.json` (`14fe499f7b06e1ff618bd4abc30942f6131a7f237778ba1df7136a99d69f462f`)
 - `repository_classification`: `data/repository-classification.json` (`4ab7d627ae07577bb6257ccde4639db17caa4e414de9e2b331ec882787486bf7`)

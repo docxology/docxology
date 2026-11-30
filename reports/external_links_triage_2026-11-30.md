@@ -3,9 +3,9 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-11-30.json`
-- Checked URLs: 983
-- OK: 829
-- Warnings: 154
+- Checked URLs: 984
+- OK: 828
+- Warnings: 156
 
 ## Categories
 
@@ -14,8 +14,8 @@ Scoped network-link triage for public-facing repository hubs.
 | `bot-protected-or-rate-limited` | 148 | Likely blocks automated checks; verify manually before replacing. |
 | `connection-failure` | 1 | Could not connect during this run. |
 | `needs-replacement` | 2 | Returned 404 and should be replaced or removed if no longer valid. |
-| `ok` | 829 | Returned a 2xx/3xx response. |
-| `timeout` | 2 | Timed out under the bounded checker timeout. |
+| `ok` | 828 | Returned a 2xx/3xx response. |
+| `timeout` | 4 | Timed out under the bounded checker timeout. |
 | `upstream-transient` | 1 | Server-side outage or temporary upstream failure. |
 
 ## bot-protected-or-rate-limited
@@ -120,6 +120,8 @@ Scoped network-link triage for public-facing repository hubs.
 
 | Status | URL | Sources |
 | ---: | --- | --- |
+| 0 | <https://grantome.com/grant/NSF/DBI-2010290> | pages/EVIDENCE.md, pages/EVIDENCE.md |
+| 0 | <https://sciprofiles.com/profile/447575> | pages/LINKS.md |
 | 0 | <https://www.christies.com/en/lot/lot-6337619> | art.html, media.html, pages/EVIDENCE.md |
 | 0 | <https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd> | pages/EVIDENCE.md, pages/EVIDENCE.md |
 

@@ -14,7 +14,7 @@ The maintained research fork validates the exact retained graphs, methods, run m
 
 This review is bound to the linked source commit. Current summaries, downloads and extracted text retain their own source provenance; these corrections do not recover missing historical evidence or constitute a newly deposited publication edition.
 
-[Read the pinned source correction]([non-public repository]) (reviewed 2026-11-05).
+[Read the pinned source correction](https://github.com/docxology/ActiveACO/blob/dbf29a8f0106faf208ed55548277af0d43aa9bb1/PAPER_REVISION.md) (reviewed 2026-11-05).
 
 
 ## Abstract

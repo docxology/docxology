@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-11-30T15:00:48+00:00`
+Generated: `2026-11-30T15:39:44+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -24,7 +24,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - works_export: `data/works.json`
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
-- public_source_snapshot: `reports/public_source_snapshot_2026-11-20.json`
+- public_source_snapshot: `reports/public_source_snapshot_2026-11-30.json`
 - paired_publications: `reports/paired_publications_2026-11-20.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
@@ -73,32 +73,32 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### GitHub Inventory
 
-- total: `227`
-- docxology: `178`
+- total: `228`
+- docxology: `179`
 - ActiveInferenceInstitute: `49`
 - curated: `207`
-- uncataloged: `20`
-- forks: `4`
+- uncataloged: `21`
+- forks: `5`
 - archived: `3`
-- public: `227`
+- public: `228`
 - private: `0`
-- recently_updated: `227`
+- recently_updated: `228`
 - primary_total: `223`
 - primary_docxology: `176`
 - primary_ActiveInferenceInstitute: `47`
-- fork_docxology: `2`
+- fork_docxology: `3`
 - fork_ActiveInferenceInstitute: `2`
 
 ### Public Source Snapshot
 
-- GitHub user docxology: `272`
-- GitHub user ActiveInferenceInstitute: `47`
+- GitHub user docxology: `178`
+- GitHub user ActiveInferenceInstitute: `49`
 - ORCID work groups: `20`
 - PubMed exact author records: `8`
 - Europe PMC exact author records: `10`
 - Crossref ORCID DOI records: `15`
-- Zenodo exact-name creator records: `102`
-- Zenodo ORCID-linked records: `190`
+- Zenodo exact-name creator records: `117`
+- Zenodo ORCID-linked records: `205`
 
 ### Paired Publications
 

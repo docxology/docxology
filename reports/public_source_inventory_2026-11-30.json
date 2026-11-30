@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:17:06Z",
-  "source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
+  "generated_at": "2026-11-30T15:36:14Z",
+  "source_commit": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
   "date": "2026-11-30",
   "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
   "sections": [
@@ -271,21 +271,6 @@
           "type": "journal-article"
         },
         {
-          "title": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
-          "doi": "10.1038/s41598-019-41586-3",
-          "published": {
-            "date-parts": [
-              [
-                2019,
-                3,
-                26
-              ]
-            ]
-          },
-          "container": "Scientific Reports",
-          "type": "journal-article"
-        },
-        {
           "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
           "doi": "10.3390/e27050459",
           "published": {
@@ -298,6 +283,21 @@
             ]
           },
           "container": "Entropy",
+          "type": "journal-article"
+        },
+        {
+          "title": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
+          "doi": "10.1038/s41598-019-41586-3",
+          "published": {
+            "date-parts": [
+              [
+                2019,
+                3,
+                26
+              ]
+            ]
+          },
+          "container": "Scientific Reports",
           "type": "journal-article"
         },
         {
@@ -2778,13 +2778,9 @@
     {
       "label": "SciProfiles profile",
       "url": "https://sciprofiles.com/profile/447575",
-      "ok": true,
-      "items": [
-        {
-          "status": 200,
-          "title": "&nbsp;"
-        }
-      ]
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "items": []
     },
     {
       "label": "PhilPeople profile",
@@ -2826,7 +2822,7 @@
       "items": [
         {
           "login": "docxology",
-          "public_repos": 178,
+          "public_repos": 179,
           "html_url": "https://github.com/docxology",
           "updated_at": "2026-11-26T18:22:11Z"
         }
@@ -2911,7 +2907,7 @@
     "Wikidata person entity": 1,
     "DBLP author profile": 0,
     "ResearchGate profile": 0,
-    "SciProfiles profile": 1,
+    "SciProfiles profile": 0,
     "PhilPeople profile": 0,
     "Semantic Scholar exact-name search": 0,
     "OpenAlex author advisory search (low-confidence)": 2,

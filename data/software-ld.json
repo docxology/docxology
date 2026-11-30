@@ -53,7 +53,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-18T16:48:46Z",
-            "dateModified": "2026-11-30T09:53:29Z",
+            "dateModified": "2026-11-30T15:23:57Z",
             "keywords": "agents-md, ai-agents, computational-research, github-template, latex, multi-project, pandoc, pdf-generation, project-template, provenance, pytest, python, reproducible-research, research-template, steganography, uv, zenodo"
         },
         {
@@ -69,7 +69,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-16T17:45:28Z",
-            "dateModified": "2026-11-30T10:01:26Z",
+            "dateModified": "2026-11-30T15:21:00Z",
             "keywords": "agents, ai-agents, automation, code-analysis, coding-agent, developer-tools, llm, mcp, mcp-server, model-context-protocol, multi-agent, orchestration, python, rag, security, static-analysis, uv, zero-mock"
         },
         {
@@ -440,7 +440,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-01T21:23:23Z",
-            "dateModified": "2026-11-30T09:34:19Z",
+            "dateModified": "2026-11-30T13:54:32Z",
             "keywords": "eye-tracking, gaze-estimation, mediapipe, microsaccades, neuroscience, numpy, psychophysics, pupillometry, python, saccades, streamlit, webcam",
             "sameAs": "https://doi.org/10.5281/zenodo.23404028"
         },
@@ -1273,7 +1273,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-17T20:22:15Z",
-            "dateModified": "2026-11-30T12:42:34Z",
+            "dateModified": "2026-11-30T13:15:25Z",
             "keywords": "numpy, optical-illusions, perception, pillow, psychoacoustics, psychophysics, python, reproducible-research, stimuli, vision-science",
             "sameAs": "https://doi.org/10.5281/zenodo.21419693"
         },
@@ -1900,7 +1900,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-25T17:38:44Z",
-            "dateModified": "2026-11-30T03:16:33Z",
+            "dateModified": "2026-11-30T14:43:02Z",
             "keywords": "arima, forecasting, granger-causality, machine-learning, python, sktime, stationarity, statistics, time-series"
         },
         {
@@ -2250,7 +2250,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:46Z",
-            "dateModified": "2026-11-30T11:39:10Z",
+            "dateModified": "2026-11-30T14:31:28Z",
             "keywords": "film-analysis, james-bond, project-bond, python, simulation"
         },
         {
@@ -2282,7 +2282,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:01Z",
-            "dateModified": "2026-11-30T03:46:21Z",
+            "dateModified": "2026-11-30T14:35:18Z",
             "keywords": "film-analysis, james-bond, project-bond, python, simulation"
         },
         {
@@ -2346,7 +2346,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:33Z",
-            "dateModified": "2026-11-30T00:54:53Z",
+            "dateModified": "2026-11-30T14:31:39Z",
             "keywords": "film-analysis, james-bond, project-bond, python, simulation"
         },
         {
@@ -2378,7 +2378,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:49Z",
-            "dateModified": "2026-11-30T00:57:23Z",
+            "dateModified": "2026-11-30T14:35:24Z",
             "keywords": "film-analysis, james-bond, project-bond, python, simulation"
         },
         {
@@ -2506,7 +2506,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:36Z",
-            "dateModified": "2026-11-30T01:05:36Z",
+            "dateModified": "2026-11-30T14:31:50Z",
             "keywords": "film-analysis, james-bond, project-bond, python, simulation"
         },
         {
@@ -2699,7 +2699,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-19T17:35:28Z",
-            "dateModified": "2026-11-30T07:51:58Z",
+            "dateModified": "2026-11-30T15:27:53Z",
             "keywords": "active-inference, free-energy-principle, predictive-coding, python, textbook, variational-inference"
         },
         {
@@ -2762,7 +2762,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-02-17T17:46:31Z",
-            "dateModified": "2026-11-30T08:20:54Z",
+            "dateModified": "2026-11-30T14:57:05Z",
             "keywords": "active-inference, expected-free-energy, free-energy-principle, generative-model, pomdp, python"
         },
         {
@@ -2792,7 +2792,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2021-03-01T16:12:21Z",
-            "dateModified": "2026-11-30T04:25:04Z",
+            "dateModified": "2026-11-30T14:34:13Z",
             "keywords": "active, active-inference, controlled-vocabulary, dataset, free-energy-principle, inference, knowledge-graph, ontology, taxonomy",
             "sameAs": "https://doi.org/10.5281/zenodo.7972289"
         },
@@ -2808,7 +2808,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2025-04-07T22:46:41Z",
-            "dateModified": "2026-11-30T07:51:22Z",
+            "dateModified": "2026-11-30T15:25:03Z",
             "keywords": "active-inference, bayesian-inference, case-based-reasoning, cognitive-modeling, free-energy-principle, python",
             "sameAs": "https://doi.org/10.5281/zenodo.15170907"
         },
@@ -2841,7 +2841,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2026-02-08T19:49:40Z",
-            "dateModified": "2026-11-30T07:49:17Z",
+            "dateModified": "2026-11-30T15:14:22Z",
             "keywords": "active-inference, curriculum, education, free-energy-principle, k-12, python"
         },
         {
@@ -2857,7 +2857,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2022-11-07T14:21:08Z",
-            "dateModified": "2026-11-30T11:51:04Z",
+            "dateModified": "2026-11-30T13:20:01Z",
             "keywords": "python, rag, transcription, video-processing, whisper, youtube",
             "sameAs": "https://doi.org/10.5281/zenodo.7752714"
         },
@@ -2873,7 +2873,7 @@
             },
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2023-05-12T16:23:23Z",
-            "dateModified": "2026-11-30T07:32:57Z",
+            "dateModified": "2026-11-30T13:41:05Z",
             "keywords": "active, active-inference, applied-category-theory, category, category-theory, curriculum, free-energy-principle, inference, mathematics"
         },
         {
@@ -2985,7 +2985,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-04-14T13:33:35Z",
-            "dateModified": "2026-11-30T12:49:48Z",
+            "dateModified": "2026-11-30T14:52:36Z",
             "keywords": "active-inference, bayesian-mechanics, formal-verification, free-energy-principle, information-geometry, lean4, theorem-proving",
             "sameAs": "https://doi.org/10.5281/zenodo.23196891"
         },
@@ -3067,7 +3067,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-02-15T14:09:56Z",
-            "dateModified": "2026-11-30T07:32:56Z",
+            "dateModified": "2026-11-30T15:34:29Z",
             "keywords": "active-inference, bayesian-inference, julia, message-passing, probabilistic-programming, rxinfer, variational-inference"
         },
         {
@@ -3083,7 +3083,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-15T15:28:56Z",
-            "dateModified": "2026-11-30T11:50:56Z",
+            "dateModified": "2026-11-30T13:27:09Z",
             "keywords": "active-inference, code-analysis, free-energy-principle, generative-model, gnn, python, static-analysis"
         },
         {
@@ -3253,7 +3253,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:00:08Z",
-            "dateModified": "2026-11-30T04:17:17Z",
+            "dateModified": "2026-11-30T15:04:05Z",
             "keywords": "active-inference, bayesian-inference, federated-learning, free-energy-principle, python, reproducible-research, variational-inference"
         },
         {
@@ -3313,7 +3313,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-09-28T00:12:03Z",
-            "dateModified": "2026-11-30T05:29:21Z",
+            "dateModified": "2026-11-30T15:26:11Z",
             "keywords": "active-inference, bayesian-inference, claims-ledger, computational-linguistics, discrete-state-space, free-energy-principle, gate-audit, generalized-notation-notation, generative-model, gnn, language-model, lean4, phonology, pymdp, reproducibility"
         },
         {
@@ -3344,7 +3344,7 @@
             },
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-11-05T16:40:30Z",
-            "dateModified": "2026-11-30T11:50:39Z"
+            "dateModified": "2026-11-30T14:14:15Z"
         }
     ],
     "mentions": [

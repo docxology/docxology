@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T15:02:04Z",
-  "source_commit_at_generation": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
+  "generated_at": "2026-11-30T15:41:57Z",
+  "source_commit_at_generation": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
   "artifact_file_count": 6326,
-  "artifact_bytes": 967795138,
-  "artifact_mib": 922.96,
+  "artifact_bytes": 967710915,
+  "artifact_mib": 922.88,
   "warning_bytes": 975175680,
   "safety_ceiling_bytes": 996147200,
   "hard_limit_bytes": 1073741824,
   "omitted_paper_image_count": 8959,
   "omitted_visual_qa_screenshot_count": 26,
   "omitted_visual_qa_screenshot_bytes": 48425957,
-  "omitted_superseded_report_count": 854,
-  "omitted_superseded_report_bytes": 282980677
+  "omitted_superseded_report_count": 865,
+  "omitted_superseded_report_bytes": 285707858
 }

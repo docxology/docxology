@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:00:50Z",
+  "generated_at": "2026-11-30T15:39:45Z",
   "source_files": [
     "resume/source.json",
     "data/works.json",
@@ -47,13 +47,13 @@
     },
     "docxology_public_repositories_claim": {
       "id": "docxology-github-public-repos",
-      "claim": "The docxology GitHub profile has 272 public repositories.",
+      "claim": "The docxology GitHub profile has 178 public repositories.",
       "status": "public-api",
       "sources": [
         "https://api.github.com/users/docxology",
-        "reports/public_source_snapshot_2026-11-20.json"
+        "reports/public_source_snapshot_2026-11-30.json"
       ],
-      "checked_at": "2026-11-20T22:22:37.145232+00:00",
+      "checked_at": "2026-11-30T15:16:11.571558+00:00",
       "confidence": "high",
       "verification_method": "GitHub REST API user profile response.",
       "maintenance_owner": "INTEGRATOR",
@@ -61,26 +61,26 @@
     },
     "aii_public_repositories_claim": {
       "id": "aii-github-public-repos",
-      "claim": "The ActiveInferenceInstitute GitHub account (an Organization) has 47 public repositories.",
+      "claim": "The ActiveInferenceInstitute GitHub account (an Organization) has 49 public repositories.",
       "status": "public-api",
       "sources": [
         "https://api.github.com/users/ActiveInferenceInstitute",
-        "reports/public_source_snapshot_2026-11-20.json"
+        "reports/public_source_snapshot_2026-11-30.json"
       ],
-      "checked_at": "2026-11-20T22:22:37.145232+00:00",
+      "checked_at": "2026-11-30T15:16:11.571558+00:00",
       "confidence": "high",
       "verification_method": "GitHub REST API /users/ActiveInferenceInstitute response, type: Organization as recorded in the public-source snapshot.",
       "maintenance_owner": "INTEGRATOR",
       "caveat": "The public-source snapshot records this account's type as Organization; the repository count is read from /users/ActiveInferenceInstitute, which serves Organization accounts as well as Users. Local software catalog tracks 43 AII repositories with docxology contributions."
     },
     "github_inventory": {
-      "generated_at": "2026-11-30T13:04:50Z",
+      "generated_at": "2026-11-30T15:34:26Z",
       "source": "GitHub REST API /users/{owner}/repos",
-      "total": 227,
-      "public": 227,
+      "total": 228,
+      "public": 228,
       "primary_total": 223,
-      "forks": 4,
-      "docxology": 178,
+      "forks": 5,
+      "docxology": 179,
       "ActiveInferenceInstitute": 49
     }
   },
@@ -88,7 +88,7 @@
     "schema_version": 1,
     "source_manifest": {
       "bytes": 737,
-      "sha256": "58aed11d7f9a063d3331b089ae9d19c81ed69bc7232389b083c5dcce2a9e1557",
+      "sha256": "9c4f7888261ab23f85e3c4f4c86e8aaf766061df8b29e51cde208c7a65c46f31",
       "files": [
         {
           "path": "resume/source.json",
@@ -103,7 +103,7 @@
         {
           "path": "data/software.json",
           "bytes": 107044,
-          "sha256": "c17f0f369909c3da7ca2ada0dc7daeab20b2d04389b1e430c58de5f5b6a57156"
+          "sha256": "7f71b08db84b1eee549ab40acd8e120244bcb928b398f2b3a3872c68fd868e50"
         },
         {
           "path": "data/scholar-snapshot.json",
@@ -113,12 +113,12 @@
         {
           "path": "data/claims.json",
           "bytes": 13016,
-          "sha256": "49de2db6f53d6759c322cdc9ae9c60b984490ade01d70aa3eed67f1dccc71e55"
+          "sha256": "031c426a4b1e7d4c854fa787a892b8e103c4c99495c2fcd8a743a64bbb4b9106"
         },
         {
           "path": "data/github-repositories.json",
-          "bytes": 288112,
-          "sha256": "245b33d6219b7e545ee8c9b472567e3f6ee07c13c682b4af0f45f13ec73a4c95"
+          "bytes": 288992,
+          "sha256": "0b0eac07d4015161c0f028e70f3c9cafdd52dabe087f507e1b36b2fb6d50ce0a"
         }
       ]
     },
@@ -10775,7 +10775,7 @@
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-11-30T15:00:48+00:00",
+      "checked_at": "2026-11-30T15:39:44+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -10789,7 +10789,7 @@
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-11-30T15:00:48+00:00",
+      "checked_at": "2026-11-30T15:39:44+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",
@@ -10797,13 +10797,13 @@
     },
     {
       "id": "docxology-github-public-repos",
-      "claim": "The docxology GitHub profile has 272 public repositories.",
+      "claim": "The docxology GitHub profile has 178 public repositories.",
       "status": "public-api",
       "sources": [
         "https://api.github.com/users/docxology",
-        "reports/public_source_snapshot_2026-11-20.json"
+        "reports/public_source_snapshot_2026-11-30.json"
       ],
-      "checked_at": "2026-11-20T22:22:37.145232+00:00",
+      "checked_at": "2026-11-30T15:16:11.571558+00:00",
       "confidence": "high",
       "verification_method": "GitHub REST API user profile response.",
       "maintenance_owner": "INTEGRATOR",
@@ -10811,13 +10811,13 @@
     },
     {
       "id": "aii-github-public-repos",
-      "claim": "The ActiveInferenceInstitute GitHub account (an Organization) has 47 public repositories.",
+      "claim": "The ActiveInferenceInstitute GitHub account (an Organization) has 49 public repositories.",
       "status": "public-api",
       "sources": [
         "https://api.github.com/users/ActiveInferenceInstitute",
-        "reports/public_source_snapshot_2026-11-20.json"
+        "reports/public_source_snapshot_2026-11-30.json"
       ],
-      "checked_at": "2026-11-20T22:22:37.145232+00:00",
+      "checked_at": "2026-11-30T15:16:11.571558+00:00",
       "confidence": "high",
       "verification_method": "GitHub REST API /users/ActiveInferenceInstitute response, type: Organization as recorded in the public-source snapshot.",
       "maintenance_owner": "INTEGRATOR",

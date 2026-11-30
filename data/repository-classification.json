@@ -1,20 +1,20 @@
 {
   "schema_version": "1.4",
-  "generated_at": "2026-11-30T13:33:28Z",
+  "generated_at": "2026-11-30T15:39:44Z",
   "source": "data/github-repositories.json",
   "acknowledged_exclusions_source": "data/repository-exclusions.json",
   "policy": "Complete GitHub inventory remains distinct from the curated software catalog; unknown primary repositories stay reviewable and are never auto-promoted. Repositories listed in data/repository-exclusions.json are deliberate not-catalog decisions (profile/website/test/mirror/duplicate or public forks) and are marked acknowledged only when their full_name and immutable github_id/github_node_id match the reviewed repository. Each row reports how its decision was reached in reviewed_by: principal means the principal reviewed that repository individually; standing_policy means an already-recorded principal decision was applied to a fork nobody reviewed one by one, and policy_source names that decision.",
   "summary": {
-    "total_inventory": 227,
-    "uncatalogued": 20,
-    "forks": 4,
+    "total_inventory": 228,
+    "uncatalogued": 21,
+    "forks": 5,
     "acknowledged_forks": 4,
     "primary_requires_review": 9,
     "acknowledged_excluded": 7,
     "archived": 1,
     "missing_description": 0,
     "short_description": 0,
-    "substantive_description": 20
+    "substantive_description": 21
   },
   "repositories": [
     {
@@ -206,6 +206,26 @@
       "relevance": "unknown",
       "catalog_role": "not_curated",
       "exclusion_reason": "primary_repo_requires_manual_review",
+      "review_status": "defer"
+    },
+    {
+      "full_name": "docxology/ActiveACO",
+      "github_id": 1478047780,
+      "github_node_id": "R_kgDOWBk4JA",
+      "name": "ActiveACO",
+      "owner": "docxology",
+      "html_url": "https://github.com/docxology/ActiveACO",
+      "fork": true,
+      "archived": false,
+      "private": false,
+      "description": "Augmenting Ant Colony Optimization with Active Inference",
+      "description_quality": "substantive",
+      "language": "",
+      "topics": [],
+      "recently_updated": true,
+      "relevance": "unknown",
+      "catalog_role": "not_curated",
+      "exclusion_reason": "fork_not_curated",
       "review_status": "defer"
     },
     {
