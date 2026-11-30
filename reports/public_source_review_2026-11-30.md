@@ -2,14 +2,14 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11`
+Source commit: `d1de5fd313242974418b50703cb7767364e4f0c1`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
 | Applied | 85 |
-| Deferred | 17 |
+| Deferred | 18 |
 | Rejected | 0 |
 
 | Category | Applied | Deferred | Rejected |
@@ -17,14 +17,14 @@ Source commit: `e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 9 | 1 | 0 |
 | `public_source_observation` | 0 | 6 | 0 |
-| `repository_classification` | 11 | 9 | 0 |
+| `repository_classification` | 11 | 10 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 0 | 1 | 0 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e`)
-- `claims_ledger`: `data/claims.json` (`49de2db6f53d6759c322cdc9ae9c60b984490ade01d70aa3eed67f1dccc71e55`)
+- `claims_ledger`: `data/claims.json` (`031c426a4b1e7d4c854fa787a892b8e103c4c99495c2fcd8a743a64bbb4b9106`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea`)
 - `paired_publications`: `reports/paired_publications_2026-11-20.json` (`dddf4754016d2f6449a6a152d49d2655b6358cdeeae509801dcaf6409e8ec87b`)
@@ -32,7 +32,7 @@ Source commit: `e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11`
 - `public_source_inventory`: `reports/public_source_inventory_2026-11-30.json` (`791cf38b39d8e777e71bf80550b0827fe8d984c1319cdf5b1f16022bddadb5fb`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-11-30.json` (`14fe499f7b06e1ff618bd4abc30942f6131a7f237778ba1df7136a99d69f462f`)
-- `repository_classification`: `data/repository-classification.json` (`4ab7d627ae07577bb6257ccde4639db17caa4e414de9e2b331ec882787486bf7`)
+- `repository_classification`: `data/repository-classification.json` (`3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d`)
 
@@ -49,6 +49,7 @@ Source commit: `e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11`
 - **`repository_classification` — repository:ActiveInferenceInstitute/Step_By_Step_Active_Inference**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/.github**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/AI-ConductorBlindSpot**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:docxology/ActiveACO**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/Cascadian_Synergetics**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/blake_bimetalism**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/blake_fourfold_synergetics**: The repository remains outside the curated catalog pending a human classification decision.

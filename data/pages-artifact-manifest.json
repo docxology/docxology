@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T15:41:57Z",
-  "source_commit_at_generation": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
+  "generated_at": "2026-11-30T15:43:48Z",
+  "source_commit_at_generation": "d1de5fd313242974418b50703cb7767364e4f0c1",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -12207,7 +12207,7 @@
     {
       "path": "discovery.html",
       "bytes": 33484,
-      "sha256": "026d8bfb518a6cc668e26daac47cdb883f2a88ec96f8970977374267b2eb4f6f"
+      "sha256": "16cc04c0477ae66c5a907f8fea24e62667d358166fa2e83dc3b76289603ae8ab"
     },
     {
       "path": "docs/AGENTS.md",
@@ -12797,7 +12797,7 @@
     {
       "path": "llms.txt",
       "bytes": 12667,
-      "sha256": "e12cf4047ac4a80269f5137fc6b2ba7c0dad1fa24d5d0506f9df0aca9f165a83"
+      "sha256": "30fb893efa98fcdb9cea55c6049294135c0a6f11a4d25c7890a09187ff4c9e23"
     },
     {
       "path": "manifest.json",
@@ -12957,7 +12957,7 @@
     {
       "path": "pages/DISCOVERY.md",
       "bytes": 15496,
-      "sha256": "f45c294a68b5595f4d4b7498f849e5b7f379a4f6883990ce98cd48c66ad9dc5c"
+      "sha256": "9ce173594c6501dacf3c3373f7c6eb19d872a46a313be0d84bea537dc522e47d"
     },
     {
       "path": "pages/DOMAINS.md",
@@ -24105,9 +24105,9 @@
       "sha256": "d74ab1f9d719fc06718d0824653a0b3974712006979fab1ab0bb794302e82a18"
     },
     {
-      "path": "reports/reconciliation_2026-11-20.md",
+      "path": "reports/reconciliation_2026-11-30.md",
       "bytes": 2032,
-      "sha256": "6843a4964c11eb2b279a5a02b9ae3279498c3c2d7f1d7a6f04f2259e325e220a"
+      "sha256": "153e1942f0b3dc0d9448a85139d606158633d0d7e84cea8a6ffc198d9d39c117"
     },
     {
       "path": "reports/repository_catalog_review_2026-10-16.json",
@@ -24327,27 +24327,27 @@
     {
       "path": "search-index-bootstrap.json",
       "bytes": 14199,
-      "sha256": "880dcabac5f4d92ae2861ea5b1d46f8bc39a1fe5f6d3bb9f97ca2baf713b2c11"
+      "sha256": "73f81c74a84bebbc594c095373714d888121c4dbbb61f53d59d22987bb98b9d7"
     },
     {
       "path": "search-index-content-video.json",
       "bytes": 1055852,
-      "sha256": "258d2761b410404b6d10a6e9f0398bd853e73cfbe2fc51a3d2acfb1afcf1190b"
+      "sha256": "1a662439788d7c171872764bae00a4fa8f850c9f651893e1c436456d7f72ca68"
     },
     {
       "path": "search-index-content-work.json",
       "bytes": 861941,
-      "sha256": "2a7aac55bf8c223fe5e5e27c86aba63f11f628b7ffbf64feb0aca5e6d6f5db79"
+      "sha256": "a61e3d722e7dc16b2c5c670dda9f35c891e6f30634ee80f9c39daeee39b96f38"
     },
     {
       "path": "search-index-core.json",
       "bytes": 1888669,
-      "sha256": "1859ce06c2e9053c9236257de32df3ddf7a320728e5f4fa6089a80f979640e15"
+      "sha256": "85fda50e9c34d2492b6c5b9c51fce1c952f642f7c14a7361d04a53dbdd1f22eb"
     },
     {
       "path": "search-index.json",
       "bytes": 3110902,
-      "sha256": "c7793811586d2a93741c803ad977b40e03b736d09643e2c6179f42423f3f6393"
+      "sha256": "533f46fbd30a9c64fb49904e8c8d9f457f6fa14754f5b43ec8f5a699a9199db3"
     },
     {
       "path": "search.html",
@@ -31770,8 +31770,8 @@
     ]
   },
   "omitted_superseded_reports": {
-    "count": 865,
-    "bytes": 285707858,
+    "count": 866,
+    "bytes": 285709890,
     "examples": [
       "reports/accessibility_static_2026-05-13.json",
       "reports/accessibility_static_2026-05-15.json",
