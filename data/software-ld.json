@@ -2,13 +2,27 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Daniel Ari Friedman Software",
-    "description": "164 owned repositories and 43 catalogued Active Inference Institute contributions spanning Active Inference, cognitive security, computational biology, and research tools.",
+    "description": "166 owned repositories and 43 catalogued Active Inference Institute contributions spanning Active Inference, cognitive security, computational biology, and research tools.",
     "author": {
         "@type": "Person",
         "name": "Daniel Ari Friedman",
         "url": "https://danielarifriedman.com/"
     },
     "mainEntity": [
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/CRAM#software",
+            "name": "CRAM",
+            "description": "Compact Reasoning Associative Memory: Classical Energies Learn to Reason 1,000× Faster than Looped Models",
+            "codeRepository": "https://github.com/docxology/CRAM",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "license": "https://spdx.org/licenses/Apache-2.0.html",
+            "dateCreated": "2026-11-30T17:16:21Z",
+            "dateModified": "2026-11-13T17:54:06Z"
+        },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/OPH-FEP-Synergetics#software",
@@ -69,7 +83,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-16T17:45:28Z",
-            "dateModified": "2026-11-30T15:21:00Z",
+            "dateModified": "2026-11-30T15:36:33Z",
             "keywords": "agents, ai-agents, automation, code-analysis, coding-agent, developer-tools, llm, mcp, mcp-server, model-context-protocol, multi-agent, orchestration, python, rag, security, static-analysis, uv, zero-mock"
         },
         {
@@ -361,7 +375,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-08-22T19:56:27Z",
-            "dateModified": "2026-11-27T02:31:39Z",
+            "dateModified": "2026-11-30T17:20:14Z",
             "keywords": "dynamical-systems, formal-verification, lean4, mathematics, number-theory, proofs, python, theorem-proving, visualization"
         },
         {
@@ -462,6 +476,20 @@
         },
         {
             "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/enactive_inference_model#software",
+            "name": "enactive_inference_model",
+            "description": "Three-level hierarchical enactive inference model of mental action — focused-attention meditation with expert/novice profiles; reproducible simulations and figures · Reviewed research dependency; GitHub currently marks this public repository as an archived fork · [Archived]",
+            "codeRepository": "https://github.com/docxology/enactive_inference_model",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "Python",
+            "dateCreated": "2026-11-30T17:16:23Z",
+            "dateModified": "2026-11-30T17:17:58Z"
+        },
+        {
+            "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/snake#software",
             "name": "snake",
             "description": "Classic snake game implemented in Python — used for testing multi-agent and reinforcement learning algorithms",
@@ -473,7 +501,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-11-06T20:24:21Z",
-            "dateModified": "2026-11-27T10:13:53Z",
+            "dateModified": "2026-11-30T16:32:50Z",
             "keywords": "combinatorics, graph-theory, hypercube, mathematics, optimization, python, search-algorithms, snake-in-the-box, visualization"
         },
         {
@@ -2713,8 +2741,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2023-04-02T19:45:34Z",
-            "dateModified": "2026-11-30T12:37:05Z",
+            "dateModified": "2026-11-30T17:13:51Z",
             "keywords": "active, active-inference, active-inference-notation, inference",
             "sameAs": "https://doi.org/10.5281/zenodo.19600217"
         },
@@ -2731,7 +2760,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2022-02-18T17:54:38Z",
-            "dateModified": "2026-11-30T11:50:43Z",
+            "dateModified": "2026-11-30T15:54:08Z",
             "keywords": "active, active-inference, agent-based-modeling, cadcad, expected-free-energy, generative-model, grid-world, inference, python, radcad, reproducible-research, simulation"
         },
         {
@@ -2746,7 +2775,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2024-04-04T19:21:29Z",
-            "dateModified": "2026-11-30T08:17:13Z",
+            "dateModified": "2026-11-30T16:07:34Z",
             "keywords": "active-inference, ant-colony-optimization, free-energy-principle, multi-agent-systems, python, swarm-intelligence, variational-inference"
         },
         {
@@ -2776,8 +2805,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/AGPL-3.0.html",
             "dateCreated": "2025-05-13T14:17:56Z",
-            "dateModified": "2026-11-30T00:50:15Z",
+            "dateModified": "2026-11-30T16:57:24Z",
             "keywords": "active-inference, agent-workflows, bayesian-inference, domain-modeling, geospatial, h3, monorepo, python, reproducible-research, spatial-analysis, uv"
         },
         {
@@ -2841,7 +2871,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2026-02-08T19:49:40Z",
-            "dateModified": "2026-11-30T15:14:22Z",
+            "dateModified": "2026-11-30T16:51:50Z",
             "keywords": "active-inference, curriculum, education, free-energy-principle, k-12, python"
         },
         {
@@ -2889,7 +2919,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-03-01T00:25:54Z",
-            "dateModified": "2026-11-30T07:48:23Z",
+            "dateModified": "2026-11-30T15:39:16Z",
             "keywords": "active-inference, decentralized-science, free-energy-principle, knowledge-graph, ontology, python, schema, yaml",
             "sameAs": "https://doi.org/10.5281/zenodo.7484994"
         },
@@ -2905,7 +2935,7 @@
             },
             "programmingLanguage": "Julia",
             "dateCreated": "2022-04-29T13:45:33Z",
-            "dateModified": "2026-11-30T07:48:23Z",
+            "dateModified": "2026-11-30T17:11:48Z",
             "keywords": "active-inference, free-energy-principle, julia, jupyter, reading-group, textbook"
         },
         {
@@ -2953,7 +2983,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2026-04-07T20:10:34Z",
-            "dateModified": "2026-11-30T07:34:51Z",
+            "dateModified": "2026-11-30T17:11:37Z",
             "keywords": "active-inference, bibliometrics, free-energy-principle, knowledge-graph, llm, meta-analysis, nanopublications, reproducible-research",
             "sameAs": "https://doi.org/10.5281/zenodo.19461934"
         },
@@ -2969,7 +2999,7 @@
             },
             "programmingLanguage": "Jupyter Notebook",
             "dateCreated": "2022-02-09T13:07:24Z",
-            "dateModified": "2026-11-29T17:52:39Z",
+            "dateModified": "2026-11-30T15:40:03Z",
             "keywords": "active-inference, free-energy-principle, literature-review, ontology, pubmed, research-data",
             "sameAs": "https://doi.org/10.5281/zenodo.7449027"
         },
@@ -2985,7 +3015,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-04-14T13:33:35Z",
-            "dateModified": "2026-11-30T14:52:36Z",
+            "dateModified": "2026-11-30T16:38:55Z",
             "keywords": "active-inference, bayesian-mechanics, formal-verification, free-energy-principle, information-geometry, lean4, theorem-proving",
             "sameAs": "https://doi.org/10.5281/zenodo.23196891"
         },
@@ -3051,7 +3081,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-18T12:10:13Z",
-            "dateModified": "2026-11-30T12:58:24Z",
+            "dateModified": "2026-11-30T16:00:46Z",
             "keywords": "active-inference, free-energy-principle, knowledge-distillation, pymdp, reinforcement-learning, variational-inference"
         },
         {
@@ -3099,7 +3129,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:27:58Z",
-            "dateModified": "2026-11-30T07:37:52Z",
+            "dateModified": "2026-11-30T17:05:03Z",
             "keywords": "active-inference, bayesian-inference, computational-provenance, curriculum, free-energy-principle, reproducible-research, skilltree, variational-inference",
             "sameAs": "https://doi.org/10.5281/zenodo.21865643"
         },
@@ -3146,7 +3176,7 @@
             },
             "programmingLanguage": "Jupyter Notebook",
             "dateCreated": "2022-11-09T13:10:36Z",
-            "dateModified": "2026-11-30T11:50:47Z",
+            "dateModified": "2026-11-30T16:15:48Z",
             "keywords": "active-inference, bayesian-inference, julia, jupyter-notebook, message-passing, rxinfer, tutorial"
         },
         {
@@ -3189,7 +3219,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2023-04-15T17:32:25Z",
-            "dateModified": "2026-11-30T12:16:49Z",
+            "dateModified": "2026-11-30T16:04:48Z",
             "keywords": "collective-intelligence, discord-bot, language-model, nlp, openai, python"
         },
         {
@@ -3236,7 +3266,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-13T01:15:55Z",
-            "dateModified": "2026-11-30T06:17:29Z",
+            "dateModified": "2026-11-30T17:16:53Z",
             "keywords": "active-inference, bayesian-inference, free-energy-principle, pymdp, python, reproducible-research, synthetic-data",
             "sameAs": "https://doi.org/10.5281/zenodo.21330636"
         },
@@ -3253,7 +3283,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:00:08Z",
-            "dateModified": "2026-11-30T15:04:05Z",
+            "dateModified": "2026-11-30T17:18:08Z",
             "keywords": "active-inference, bayesian-inference, federated-learning, free-energy-principle, python, reproducible-research, variational-inference"
         },
         {
@@ -3313,7 +3343,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-09-28T00:12:03Z",
-            "dateModified": "2026-11-30T15:26:11Z",
+            "dateModified": "2026-11-30T15:58:27Z",
             "keywords": "active-inference, bayesian-inference, claims-ledger, computational-linguistics, discrete-state-space, free-energy-principle, gate-audit, generalized-notation-notation, generative-model, gnn, language-model, lean4, phonology, pymdp, reproducibility"
         },
         {
