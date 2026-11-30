@@ -97,6 +97,16 @@ def project_public_links(value, allowed: frozenset[str], *, preserve_records: bo
     return value
 
 
+def project_public_markdown(text: str, allowed: frozenset[str]) -> str:
+    """Keep redacted Markdown links readable without emitting a destination."""
+    projected = project_public_links(text, allowed)
+    return re.sub(
+        r"!?\[([^\[\]\n]*)\]\(\[non-public repository\]\)",
+        r"\1 (repository link unavailable)",
+        projected,
+    )
+
+
 def project_pairing_report(payload: dict, allowed: frozenset[str], *, preserve_records: bool = False) -> dict:
     projected = project_public_links(payload, allowed, preserve_records=preserve_records)
     if projected != payload:
@@ -147,7 +157,7 @@ def source_link_outputs(root: Path = ROOT) -> dict[Path, str]:
             if projected != payload:
                 outputs[path] = json.dumps(projected, indent=2, ensure_ascii=False) + "\n"
         else:
-            projected = project_public_links(original, allowed)
+            projected = project_public_markdown(original, allowed)
             if projected != original:
                 outputs[path] = projected
     return outputs

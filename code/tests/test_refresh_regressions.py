@@ -27,6 +27,15 @@ def test_private_owned_urls_are_projected_across_hosts(url):
     assert project_public_links("https://github.com/independent/hidden", frozenset()) == "https://github.com/independent/hidden"
 
 
+def test_redacted_markdown_has_no_broken_destination():
+    from docxology_tools.public_repository_links import project_public_markdown
+
+    text = "[Correction](https://github.com/docxology/hidden) · [Paper](https://doi.org/10.1234/example)"
+    assert project_public_markdown(text, frozenset()) == (
+        "Correction (repository link unavailable) · [Paper](https://doi.org/10.1234/example)"
+    )
+
+
 @pytest.mark.parametrize("suffix", [".", ",", ";", ":", "!", "?"])
 def test_explicit_markdown_destination_punctuation(suffix):
     url = "https://example.org/a" + suffix
