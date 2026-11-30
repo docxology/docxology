@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T15:46:54Z",
-  "source_commit_at_generation": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
+  "generated_at": "2026-11-30T16:18:53Z",
+  "source_commit_at_generation": "06a5984f12b8ef0eec6f9791c069e79670e56825",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -31,21 +31,21 @@
     "data/current-counts.json": "ed42d7cb8de57fbf5295627e583879e371625f33d6187080aa6f5d36deca2154",
     "data/coverage-exceptions.json": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
     "data/repository-classification.json": "3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d",
-    "data/agent-index.json": "cf460999ebc437102d864d91de3a4dde37fe53c2e4fe2a9019cff06e853d7e65",
+    "data/agent-index.json": "be03f2123d935345dcde91e5badf0cfb40088688b8feb84d56915f172d62d39c",
     "data/generated-manifest.json": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
-    "data/pages-artifact-manifest.json": "8ad02928a904f42c0eb2d1e57d978fff19841becc75eb35b275732d379477f9a"
+    "data/pages-artifact-manifest.json": "6ed5eb46d933588cb44a1558ed5c1ebb0c7dbffa2eb67f6b559dc31d3728381d"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
+    "source_commit_at_generation": "06a5984f12b8ef0eec6f9791c069e79670e56825",
     "artifact_file_count": 6326,
-    "artifact_bytes": 967710915,
+    "artifact_bytes": 967735353,
     "omitted_paper_image_count": 8959,
     "omitted_superseded_report_count": 866
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "c13fd4cae7ea2a11e2362a87b970ba5b9a04eac1",
+    "candidate_source_commit": "06a5984f12b8ef0eec6f9791c069e79670e56825",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },

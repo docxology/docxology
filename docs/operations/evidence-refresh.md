@@ -149,3 +149,25 @@ comments on the one already open, and the job log shows the differing facts.
   working branch or in a local tree changes nothing. Closing an issue does not
   quiet it either: the next drift opens a new issue. Land extractor changes that
   add or rename facts together with, or before, the snapshot they shape.
+
+## External-link triage categories
+
+`check_external_links.py` writes `reports/external_links_<date>.json` and
+`build_external_link_triage.py` classifies each row:
+
+| Category | Meaning |
+| --- | --- |
+| `ok` | 2xx or 3xx response. |
+| `verified-via-doi-registry` | A `doi.org` URL answered 403 or 429, and the doi.org handle API (`https://doi.org/api/handles/<doi>`) returned `responseCode` 1. The DOI is registered; the landing page itself was not verified. |
+| `bot-protected-or-rate-limited` | 401, 402, 403, 429 or 999 with no successful registry lookup. Verify manually before replacing. |
+| `needs-replacement` | 404, or a handle lookup that reports the DOI as not found. |
+| `upstream-transient` | 500, 502, 503 or 504. |
+| `timeout`, `connection-failure`, `review` | No response in time, no connection, or an unexpected status. |
+
+The registry lookup runs only for 403/429 rows on `doi.org`, `dx.doi.org` and
+`www.doi.org`. It runs inside the checker's bounded worker pool, retries a 429
+or 5xx at most twice, and honors `Retry-After` (capped at 30 seconds). A row's
+`ok` and `status` are never rewritten, so a successful lookup is recorded as
+`registry_status: "registered"` and never counts as `ok`. A lookup that cannot
+complete records `registry_status: "unavailable"` and leaves the category
+unchanged. A refresh run is separate evidence from this contract.
