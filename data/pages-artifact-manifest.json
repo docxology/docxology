@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T00:41:11Z",
-  "source_commit_at_generation": "30247b39a6c087d2bf256b28f44b8040c1342120",
+  "generated_at": "2026-11-30T01:47:04Z",
+  "source_commit_at_generation": "5d5abff27e451033384127bc0485cb4fe3cf29db",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 967924005,
+    "source_bytes": 966138390,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
-    "artifact_file_count": 6339,
-    "artifact_bytes": 969048108
+    "artifact_file_count": 6335,
+    "artifact_bytes": 967261863
   },
   "included_files": [
     {
@@ -10142,7 +10142,7 @@
     {
       "path": "catalog.html",
       "bytes": 55902,
-      "sha256": "5d0d182a8f4c1007f07a063c9d72babd9db0d8ee3d3845a41ae7b9021eebba73"
+      "sha256": "b08d1517389dad097044b5ecf3b64226e0baa576b8cd15c14bfd864c73f2a289"
     },
     {
       "path": "cite-verify.html",
@@ -11972,7 +11972,7 @@
     {
       "path": "data/catalog.json",
       "bytes": 35553,
-      "sha256": "b3ca989ed784677e16517f3fa77944df834c1aa66c963a9b187ba87adf6817cb"
+      "sha256": "c7721ead5836e6a5eff42ff9325e5150d247bd86df8067f96d7c2057e33e2d3b"
     },
     {
       "path": "data/claims.json",
@@ -12207,7 +12207,7 @@
     {
       "path": "discovery.html",
       "bytes": 33484,
-      "sha256": "028d9a396adad8280df7ca38dd3ffb92fdf23f7edb562e6ef6765ae150a633f9"
+      "sha256": "38dd78f8e93e87d84935c09cfedfa78f56fba89b421e963042f47efc6481e372"
     },
     {
       "path": "docs/AGENTS.md",
@@ -12797,7 +12797,7 @@
     {
       "path": "llms.txt",
       "bytes": 12667,
-      "sha256": "07b561bb1d0b551b1a7bbadbd6d98edf8abecd9b88436262b0f23b1289f876e2"
+      "sha256": "7853d1a7eb18e4037d9ee2a0b6db5afe3fe2e1d8ccabe3dedbb0a346a2aba316"
     },
     {
       "path": "manifest.json",
@@ -12957,7 +12957,7 @@
     {
       "path": "pages/DISCOVERY.md",
       "bytes": 15496,
-      "sha256": "23d9f208cb862687dd049c7c6c6f79307516291b6fc55cc5018ee17808c15538"
+      "sha256": "ddc1713fc5fef19ee831416e371350119e3a6e599d1cac7b1a9e13003341f5a8"
     },
     {
       "path": "pages/DOMAINS.md",
@@ -23665,14 +23665,9 @@
       "sha256": "cda58b4699cf2906682173c0eeed2cfd67a14acdcc9567487b059145aca5b395"
     },
     {
-      "path": "reports/accessibility_static_2026-11-22.json",
-      "bytes": 1778787,
-      "sha256": "a5b9fdcc30d6d20fa0b45a20a8e10624b9ccb8a37e79cc99fcb6a44697f2096f"
-    },
-    {
-      "path": "reports/accessibility_static_2026-11-29.json",
+      "path": "reports/accessibility_static_2026-11-30.json",
       "bytes": 1780168,
-      "sha256": "0b4e298968b1247b7e0d2a2d0ece3653c4ae099c1607a535b8b3812e3f9210c7"
+      "sha256": "3d9426654991aba9d3c24cf749b64bd13cf3be8109d5064ad3d3163238aec91d"
     },
     {
       "path": "reports/ambiguous_pairs_triage_2026-06-26.md",
@@ -24150,11 +24145,6 @@
       "sha256": "d74ab1f9d719fc06718d0824653a0b3974712006979fab1ab0bb794302e82a18"
     },
     {
-      "path": "reports/reconciliation_2026-11-20.md",
-      "bytes": 2032,
-      "sha256": "6b517da513a289515ba241094e6185d9f887c0113ff8621367559a176b6d7c39"
-    },
-    {
       "path": "reports/reconciliation_2026-11-29.md",
       "bytes": 2032,
       "sha256": "2f53d0f2b64312fa3b4fefcf7fabb732559cd027db9b80f96e951d997089e4f8"
@@ -24218,11 +24208,6 @@
       "path": "reports/software_release_refresh_2026-11-08.md",
       "bytes": 4134,
       "sha256": "af741b85465b21d6a102286a469cd5e3aab8abf05da49c1eca3053b44734db36"
-    },
-    {
-      "path": "reports/source_coverage_2026-11-29.md",
-      "bytes": 4796,
-      "sha256": "7ef1b2acc25a3928f2a2a1f47d4024185dbd8652d4ce721b2870ef47d7cc4bac"
     },
     {
       "path": "reports/source_coverage_2026-11-30.json",
@@ -24382,27 +24367,27 @@
     {
       "path": "search-index-bootstrap.json",
       "bytes": 14199,
-      "sha256": "db27cb857591af09db7f57bcda59fb0ba7f9a5f6f98bdacb55c7cb3df94b83d3"
+      "sha256": "4e2d0fe23a940a9207ab9f03b43aef3f1fb66239495123f25126efeb24fa5d2d"
     },
     {
       "path": "search-index-content-video.json",
       "bytes": 1055953,
-      "sha256": "5e4b906366063f957554596624e5e3993c3f68ad9450e1656e93735c5df6a155"
+      "sha256": "16fe6628cad4bcec02c9b8a1b5b84f99f63bfd2c3adfad946b530f33e50a9820"
     },
     {
       "path": "search-index-content-work.json",
       "bytes": 865964,
-      "sha256": "ee23efc6bb535f3922dde053b69bd14bb492502faba5b22e5fd6b794016f61a6"
+      "sha256": "1fe8670772cdfa405bd4691094398ccc0e9cebee94369d31f1ad2dcda62b0550"
     },
     {
       "path": "search-index-core.json",
       "bytes": 1888634,
-      "sha256": "71558e8d6b8fad8adf54b99a74373b4488cdfc248bc53562b8e6fd9af8183a41"
+      "sha256": "978f9807fee2ee48f05c436d1d46e384188dcb3a463d56a1fa4dcb86aa1a6b63"
     },
     {
       "path": "search-index.json",
       "bytes": 3114157,
-      "sha256": "6b67c84648ced389d3aeb52ceb6711488b289f0b42280fa7a3b0c4654cbf6553"
+      "sha256": "71766dd2f030f786e27949b7738be701a0940615cc84e21b6ad10b5e2aad99b8"
     },
     {
       "path": "search.html",
@@ -24417,7 +24402,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 430472,
-      "sha256": "fe554ea3cc465a0d0f0c54987356e3752c7edd0f3c2d0202bc3d00766377eee5"
+      "sha256": "c116a560df6c650e584a230311325c47efcf8a88cca649d19b1c0ebf468b8581"
     },
     {
       "path": "software.html",
@@ -31735,11 +31720,7 @@
       "role": "public control metadata"
     },
     {
-      "path": "reports/asset_size_2026-11-22.json",
-      "role": "public control metadata"
-    },
-    {
-      "path": "reports/asset_size_2026-11-29.json",
+      "path": "reports/asset_size_2026-11-30.json",
       "role": "public control metadata"
     },
     {
@@ -31759,11 +31740,11 @@
       "role": "public control metadata"
     },
     {
-      "path": "reports/public_source_review_2026-11-27.json",
+      "path": "reports/public_source_review_2026-11-30.json",
       "role": "public control metadata"
     },
     {
-      "path": "reports/public_source_review_2026-11-27.md",
+      "path": "reports/public_source_review_2026-11-30.md",
       "role": "public control metadata"
     }
   ],
@@ -31834,8 +31815,8 @@
     ]
   },
   "omitted_superseded_reports": {
-    "count": 862,
-    "bytes": 283665036,
+    "count": 870,
+    "bytes": 287419598,
     "examples": [
       "reports/accessibility_static_2026-05-13.json",
       "reports/accessibility_static_2026-05-15.json",
