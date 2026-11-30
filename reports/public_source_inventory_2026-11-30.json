@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:36:14Z",
-  "source_commit": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11",
+  "generated_at": "2026-11-30T17:21:44Z",
+  "source_commit": "90fff8e209e03a7ff34dd9452118f8b49f9c8455",
   "date": "2026-11-30",
   "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
   "sections": [
@@ -227,20 +227,6 @@
           "type": "journal-article"
         },
         {
-          "title": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
-          "doi": "10.1016/j.plrev.2024.04.010",
-          "published": {
-            "date-parts": [
-              [
-                2024,
-                9
-              ]
-            ]
-          },
-          "container": "Physics of Life Reviews",
-          "type": "journal-article"
-        },
-        {
           "title": "Shared Protentions in Multi-Agent Active Inference",
           "doi": "10.3390/e26040303",
           "published": {
@@ -253,6 +239,20 @@
             ]
           },
           "container": "Entropy",
+          "type": "journal-article"
+        },
+        {
+          "title": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+          "doi": "10.1016/j.plrev.2024.04.010",
+          "published": {
+            "date-parts": [
+              [
+                2024,
+                9
+              ]
+            ]
+          },
+          "container": "Physics of Life Reviews",
           "type": "journal-article"
         },
         {
@@ -2778,9 +2778,13 @@
     {
       "label": "SciProfiles profile",
       "url": "https://sciprofiles.com/profile/447575",
-      "ok": false,
-      "error": "TimeoutError: The read operation timed out",
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "status": 200,
+          "title": "&nbsp;"
+        }
+      ]
     },
     {
       "label": "PhilPeople profile",
@@ -2822,7 +2826,7 @@
       "items": [
         {
           "login": "docxology",
-          "public_repos": 179,
+          "public_repos": 181,
           "html_url": "https://github.com/docxology",
           "updated_at": "2026-11-26T18:22:11Z"
         }
@@ -2907,7 +2911,7 @@
     "Wikidata person entity": 1,
     "DBLP author profile": 0,
     "ResearchGate profile": 0,
-    "SciProfiles profile": 0,
+    "SciProfiles profile": 1,
     "PhilPeople profile": 0,
     "Semantic Scholar exact-name search": 0,
     "OpenAlex author advisory search (low-confidence)": 2,
