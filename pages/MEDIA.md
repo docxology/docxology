@@ -57,7 +57,7 @@ Long-form creative and intellectual livestreams including pen drawings, Synerget
 | Podcast / Show | Episode | Platform | Link |
 |----------------|---------|----------|------|
 | Beyond Dichotomy (Andrea Hiott) | "From Ants to Active Inference" | Love & Philosophy | [loveandphilosophy.com](https://loveandphilosophy.com/beyond-dichotomy-podcast/active-inference) |
-| Making Sense of Complexity (George Gantz) | Ep. 1: "What Ant Behavior Reveals About Complexity Science" | Transistor | [complexity.transistor.fm](https://complexity.transistor.fm/episodes/1-what-ant-behavior-reveals-about-complexity-science) |
+| Making Sense of Complexity (George Gantz) | Ep. 1: "What Ant Behavior Reveals About Complexity Science" | Apple Podcasts | [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-1-daniel-friedman/id1622736074?i=1000561175892) |
 | The Adam McBride Show | "The Rarest NFT" — Curio Cards | Apple Podcasts | [Apple Podcasts](https://podcasts.apple.com/us/podcast/the-rarest-nft-daniel-friedman-on-his-work-with-curio-cards/id1410811576?i=1000514634238) |
 | Rosy Conversation | Interview with Daniel Ari Friedman | Web | [rosybvm.com](https://rosybvm.com/2021/01/20/rosy-conversation-with-daniel-ari-friedman/) |
 | KBCast | Episode 7: Kernel Block 5 Week 6 — Active Inference Lab | Web | — |

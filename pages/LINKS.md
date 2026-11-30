@@ -143,7 +143,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Appearance | Link |
 |-----------|------|
 | Beyond Dichotomy Podcast — "From Ants to Active Inference" | [loveandphilosophy.com](https://loveandphilosophy.com/beyond-dichotomy-podcast/active-inference) |
-| Complexity Podcast — "What Ant Behavior Reveals About Complexity Science" | [complexity.transistor.fm](https://complexity.transistor.fm/episodes/1-what-ant-behavior-reveals-about-complexity-science) |
+| Complexity Podcast — "What Ant Behavior Reveals About Complexity Science" | [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-1-daniel-friedman/id1622736074?i=1000561175892) |
 | Rosy Conversation | [rosybvm.com](https://rosybvm.com/2021/01/20/rosy-conversation-with-daniel-ari-friedman/) |
 | KuppingerCole EIC 2024 Speaker | [kuppingercole.com](https://www.kuppingercole.com/events/eic2024/speakers/3516) |
 | Wonderfest | [wonderfest.org/friedman](https://wonderfest.org/friedman/) |
