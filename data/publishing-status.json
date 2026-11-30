@@ -8394,7 +8394,7 @@
     "kind": "software",
     "year": "2026",
     "identifiers": {
-      "github": "[non-public repository]"
+      "github": "https://github.com/docxology/enactive_inference_model"
     },
     "present_platforms": [
       "GitHub",

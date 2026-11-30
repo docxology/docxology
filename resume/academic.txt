@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-11-30T15:39:45Z
+Generated: 2026-11-30T17:26:46Z
 
-Current public metrics: 236 curated works; 207 catalogued software repositories (164 owned + 43 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 179 docxology + 49 AII public repositories (223 primary, 5 forks).
+Current public metrics: 236 curated works; 209 catalogued software repositories (166 owned + 43 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 181 docxology + 49 AII public repositories (223 primary, 7 forks).
 
 SUMMARY
 -------
@@ -375,7 +375,7 @@ WORKS AND PUBLICATIONS (236)
 [239] 2026 | Paper | CrossTalk on the Page | Zenodo | 10.5281/zenodo.24297223
 [240] 2026 | Paper | py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds | Zenodo | 10.5281/zenodo.24352379
 
-SOFTWARE (112)
+SOFTWARE (113)
 --------------
 docxology/CrossTalk-study | Python | https://github.com/docxology/CrossTalk-study | CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 | paper: papers/2026_CrossTalk_on_the_Page/
 docxology/template | Python | https://github.com/docxology/template | Production-grade scaffold for reproducible computational research — 10-stage DAG pipelines, ≥90% test coverage, cryptographic provenance, multi-project workspace, and agent-ready documentation · Earlier software v3.3.0 · Zenodo · Software version 5.0.0 artifact · Citation DOI | paper: papers/2026_AutopoieticProjectGeneration/ | zenodo: https://doi.org/10.5281/zenodo.16903351
@@ -395,6 +395,7 @@ docxology/qr_live_protocol | Python | https://github.com/docxology/qr_live_proto
 docxology/steganographer | Rust | https://github.com/docxology/steganographer | Rust steganography and signed-media tools for image, audio, and video carriers, with native and WebAssembly builds, capacity checks, and bounded forensic analysis · Release v0.9.1 · Software DOI | zenodo: https://doi.org/10.5281/zenodo.21513412
 docxology/itrace | Python | https://github.com/docxology/itrace | Verification-first webcam eye-movement analysis; package v0.5.0 with a separately corrected 2026-10-16 manuscript, without reference-device validation · Citation DOI · Software archive | paper: papers/2026_ITrace/ | zenodo: https://doi.org/10.5281/zenodo.20614908
 docxology/biology_textbook | Python | https://github.com/docxology/biology_textbook | Open generative biology textbook — Markdown source, tested Python modules, programmatic figures; archived at Zenodo artifact · Citation DOI | paper: papers/2026_BiologyTextbook/ | zenodo: https://doi.org/10.5281/zenodo.20286477
+docxology/enactive_inference_model | Python | https://github.com/docxology/enactive_inference_model | Three-level hierarchical enactive inference model of mental action — focused-attention meditation with expert/novice profiles; reproducible simulations and figures · Reviewed research dependency; GitHub currently marks this public repository as an archived fork · [Archived] | paper: papers/2025_Thoughtseeds/
 docxology/SynthOBS | Python | https://github.com/docxology/SynthOBS | Golden-ratio OBS Studio broadcast console and FractiSynth transducer — Python reference engine, native `libobs` plugin, and `obspython` bridge driven by fail-closed solar telemetry · Software DOI | zenodo: https://doi.org/10.5281/zenodo.21418687
 docxology/template_newspaper | Python | https://github.com/docxology/template_newspaper | The Triplicate data-driven large-format newspaper layout engine · Zenodo · Site | paper: papers/2026_Triplicate/ | zenodo: https://doi.org/10.5281/zenodo.20533675
 docxology/ntqr_llm | Python | https://github.com/docxology/ntqr_llm | Algebraic NTQR evaluation study recovering LLM-persona accuracies from unlabeled votes · Zenodo | paper: papers/2026_RecoveringLLMPersona/ | zenodo: https://doi.org/10.5281/zenodo.20498699

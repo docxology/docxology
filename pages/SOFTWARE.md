@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *164 owned repositories · 43 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *166 owned repositories · 43 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -36,6 +36,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|:---:|---|
+| [CRAM](https://github.com/docxology/CRAM) | Compact Reasoning Associative Memory: Classical Energies Learn to Reason 1,000× Faster than Looped Models | — | 1 | 2026-11 |
 | [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) | Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics. · [Release v0.1.0](https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0) · [Manuscript PDF](https://github.com/docxology/OPH-FEP-Synergetics/blob/v0.1.0/output/pdf/OPH-FEP-Synergetics_combined.pdf) | Python | 1 | 2026-11 |
 | [CrossTalk-study](https://github.com/docxology/CrossTalk-study) | CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · [Tag v0.1.0](https://github.com/docxology/CrossTalk-study/tree/v0.1.0) · [📄](../papers/2026_CrossTalk_on_the_Page/) | Python | 0 | 2026-11 |
 | [template](https://github.com/docxology/template) | Production-grade scaffold for reproducible computational research — 10-stage DAG pipelines, ≥90% test coverage, cryptographic provenance, multi-project workspace, and agent-ready documentation · [Earlier software v3.3.0](https://doi.org/10.5281/zenodo.20584820) · [Zenodo](https://doi.org/10.5281/zenodo.21227869) · [📄](../papers/2026_AutopoieticProjectGeneration/) · [Software version 5.0.0 artifact](https://zenodo.org/records/23955189) · [Citation DOI](https://doi.org/10.5281/zenodo.16903351) | Python | 23 | 2026-11 |
@@ -64,6 +65,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 | [steganographer](https://github.com/docxology/steganographer) | Rust steganography and signed-media tools for image, audio, and video carriers, with native and WebAssembly builds, capacity checks, and bounded forensic analysis · [Release v0.9.1](https://github.com/docxology/steganographer/releases/tag/v0.9.1) · [Software DOI](https://doi.org/10.5281/zenodo.21513412) | Rust | 1 | 2026-11 |
 | [itrace](https://github.com/docxology/itrace) | Verification-first webcam eye-movement analysis; package v0.5.0 with a separately corrected 2026-10-16 manuscript, without reference-device validation · [📄](../papers/2026_ITrace/) · [Citation DOI](https://doi.org/10.5281/zenodo.20614908) · [Software archive](https://doi.org/10.5281/zenodo.23404028) | Python | 1 | 2026-11 |
 | [biology_textbook](https://github.com/docxology/biology_textbook) | Open generative biology textbook — Markdown source, tested Python modules, programmatic figures; archived at [Zenodo artifact](https://doi.org/10.5281/zenodo.20286478) · [Citation DOI](https://doi.org/10.5281/zenodo.20286477) · [📄](../papers/2026_BiologyTextbook/) | Python | 1 | 2026-11 |
+| [enactive_inference_model](https://github.com/docxology/enactive_inference_model) | Three-level hierarchical enactive inference model of mental action — focused-attention meditation with expert/novice profiles; reproducible simulations and figures · [📄](../papers/2025_Thoughtseeds/) · Reviewed research dependency; GitHub currently marks this public repository as an archived fork · [Archived] | Python | 1 | 2026-11 |
 | [snake](https://github.com/docxology/snake) | Classic snake game implemented in Python — used for testing multi-agent and reinforcement learning algorithms | Python | 1 | 2026-11 |
 | [SynthOBS](https://github.com/docxology/SynthOBS) | Golden-ratio OBS Studio broadcast console and FractiSynth transducer — Python reference engine, native `libobs` plugin, and `obspython` bridge driven by fail-closed solar telemetry · [Software DOI](https://doi.org/10.5281/zenodo.21418687) | Python | 1 | 2026-11 |
 | [template_newspaper](https://github.com/docxology/template_newspaper) | The Triplicate data-driven large-format newspaper layout engine · [📄](../papers/2026_Triplicate/) · [Zenodo](https://doi.org/10.5281/zenodo.20533675) · [Site](https://docxology.github.io/template_newspaper/) | Python | 0 | 2026-11 |
@@ -272,7 +274,7 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 
 | Category | Owned | Highlighted Repos |
 |----------|:-----:|---|
-| Active Inference & Modeling | 16 | `active_inference`, `active_torchference`, `goference`, `AgenticMesh`, `Markov_Blanket_Detection`, `cognitive`, `cognitive-engine`, `ActiveInferAnts`, `EvoJump`, `markdown_decision_process`, `cognitive_case_diagrams`, `Autonomous-Drone-Navigation-in-AirSim-With-Active-Inference`, `transformer`, `on_policy_distillation`, `active_inference_meta_pragmatic`, `ActiveInferenceSynthetic` |
+| Active Inference & Modeling | 17 | `active_inference`, `active_torchference`, `goference`, `AgenticMesh`, `enactive_inference_model`, `Markov_Blanket_Detection`, `cognitive`, `cognitive-engine`, `ActiveInferAnts`, `EvoJump`, `markdown_decision_process`, `cognitive_case_diagrams`, `Autonomous-Drone-Navigation-in-AirSim-With-Active-Inference`, `transformer`, `on_policy_distillation`, `active_inference_meta_pragmatic`, `ActiveInferenceSynthetic` |
 | Entomology & Biology | 9 | `ento_linguistics`, `MetaInformAnt`, `ant_stack`, `ant-pheromone`, `cohereants`, `FORMINDEX`, `biol-1`, `biol-8`, `biology_textbook` |
 | Synergetics & Geometry | 6 | `QuadCraft`, `QuadMath`, `ivm-xyz`, `godel_ivm`, `symergetics`, `blake_jiang` |
 | Cognitive Security | 6 | `p3if`, `opentir`, `CogSecSkills`, `cognitive_integrity`, `agentic_os_security`, `WISLIM-audit` |
@@ -283,8 +285,8 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | Research Practice | 9 | `line_set`, `black_line`, `white_line`, `golden_line`, `red_line`, `witness_register`, `blue_line`, `green_line`, `silver_line` |
 | Computational Research | 4 | `thanks_for_nothing`, `active_assembly_theory_and_practice`, `Blakean_Entomology`, `Blakean_Federalism` |
 | PROJECT BOND packages | 33 | [Infrastructure and film-analysis catalog](#project-bond-software-family) |
-| **docxology subtotal** | **164** | |
-| **Grand Total** | **207** | |
+| **docxology subtotal** | **166** | |
+| **Grand Total** | **209** | |
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 
 ### Historical repository references
