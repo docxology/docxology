@@ -3,25 +3,24 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-11-30.json`
-- Checked URLs: 983
-- OK: 815
-- Warnings: 168
+- Checked URLs: 988
+- OK: 837
+- Warnings: 151
 
 ## Categories
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 14 | Likely blocks automated checks; verify manually before replacing. |
-| `ok` | 815 | Returned a 2xx/3xx response. |
-| `timeout` | 4 | Timed out under the bounded checker timeout. |
+| `bot-protected-or-rate-limited` | 13 | Likely blocks automated checks; verify manually before replacing. |
+| `ok` | 837 | Returned a 2xx/3xx response. |
+| `timeout` | 3 | Timed out under the bounded checker timeout. |
 | `upstream-transient` | 1 | Server-side outage or temporary upstream failure. |
-| `verified-via-doi-registry` | 149 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
+| `verified-via-doi-registry` | 134 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 
 ## bot-protected-or-rate-limited
 
 | Status | URL | Sources |
 | ---: | --- | --- |
-| 429 | <https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096> | discovery.html, domain-active-inference.html, domain-active-inference.html |
 | 403 | <https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind> | README.md, index.html, pages/PROFILE.md |
 | 403 | <https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22> | discovery.html, domain-biomedicine.html, pages/DISCOVERY.md |
 | 403 | <https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534> | index.html, media.html, pages/LINKS.md |
@@ -41,7 +40,6 @@ Scoped network-link triage for public-facing repository hubs.
 | Status | URL | Sources |
 | ---: | --- | --- |
 | 0 | <https://grantome.com/grant/NSF/DBI-2010290> | pages/EVIDENCE.md, pages/EVIDENCE.md |
-| 0 | <https://podcasts.apple.com/us/podcast/episode-1-daniel-friedman/id1622736074?i=1000561175892> | index.html, media.html, pages/LINKS.md |
 | 0 | <https://www.christies.com/en/lot/lot-6337619> | art.html, media.html, pages/EVIDENCE.md |
 | 0 | <https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd> | pages/EVIDENCE.md, pages/EVIDENCE.md |
 
@@ -64,7 +62,6 @@ Scoped network-link triage for public-facing repository hubs.
 | 403 | <https://doi.org/10.1126/science.abg0904> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
 | 403 | <https://doi.org/10.1146/annurev-neuro-070815-013927> | domain-entomology.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://doi.org/10.3109/09553002.2016.1144941> | domain-biomedicine.html, domain-biomedicine.html, pages/BIBLIOGRAPHY.md |
-| 429 | <https://doi.org/10.5281/zenodo.20286170> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.20286171> | updates.html |
 | 429 | <https://doi.org/10.5281/zenodo.20286477> | domain-biomedicine.html, domain-computational.html, domain-presentations-media.html |
 | 429 | <https://doi.org/10.5281/zenodo.20286478> | pages/SOFTWARE.md, software.html, updates.html |
@@ -135,3 +132,4 @@ Scoped network-link triage for public-facing repository hubs.
 | 429 | <https://doi.org/10.5281/zenodo.21754241> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
 | 429 | <https://doi.org/10.5281/zenodo.21754243> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
 | 429 | <https://doi.org/10.5281/zenodo.21754244> | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754245> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |

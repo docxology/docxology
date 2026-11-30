@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-11-30T15:39:45Z",
+      "generated_at": "2026-11-30T17:26:46Z",
       "path": "data/claims.json",
-      "sha256": "031c426a4b1e7d4c854fa787a892b8e103c4c99495c2fcd8a743a64bbb4b9106",
+      "sha256": "a38d4e1a23006b9d7396610be3926eef6719944249305d7c889db054e3c979be",
       "source_commit": null
     },
     "doi_role_review": {
@@ -39,10 +39,10 @@
       "source_commit": "9ac667ac04c14ce70d163e5f54149bf0c3cdfcfa"
     },
     "public_source_inventory": {
-      "generated_at": "2026-11-30T15:36:14Z",
+      "generated_at": "2026-11-30T17:21:44Z",
       "path": "reports/public_source_inventory_2026-11-30.json",
-      "sha256": "791cf38b39d8e777e71bf80550b0827fe8d984c1319cdf5b1f16022bddadb5fb",
-      "source_commit": "e85146b5d5cfa4cdbbf1d72a322c3cb1b54b0a11"
+      "sha256": "c73caf6d2b05ad3d913576ddff87bbd4875d2cd51c9cb252a75430d6d181c07e",
+      "source_commit": "90fff8e209e03a7ff34dd9452118f8b49f9c8455"
     },
     "public_source_observation_decisions": {
       "generated_at": null,
@@ -57,9 +57,9 @@
       "source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b"
     },
     "repository_classification": {
-      "generated_at": "2026-11-30T15:39:44Z",
+      "generated_at": "2026-11-30T17:25:12Z",
       "path": "data/repository-classification.json",
-      "sha256": "3b5571ca31546591b6dac510f533585beb3ea1036a4e25c0ed91111dbddb8a3d",
+      "sha256": "7478b4d63e48d8233f153366db71272c70702465d082bfd3a2d1e63fc48e576e",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -2043,8 +2043,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "06a5984f12b8ef0eec6f9791c069e79670e56825",
-  "source_tree_sha": "d9cf5e02dbc2300de52fb8270170e1b85211919b",
+  "source_commit": "4ea970a09acc11cc8876d900e6487ce50434a1cc",
+  "source_tree_sha": "1835896b823b1ce2a4d53635394da44b497f554d",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
