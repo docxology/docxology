@@ -1,6 +1,6 @@
 {
   "schema_version": "1.6",
-  "generated_at": "2026-11-29T23:31:59+00:00",
+  "generated_at": "2026-11-30T05:36:48+00:00",
   "canonical_origin": "https://danielarifriedman.com/",
   "canonical_sources": {
     "bibliography": "/pages/BIBLIOGRAPHY.md",
@@ -303,12 +303,12 @@
   "datasets": {
     "collection_catalog": {
       "path": "/data/collection-catalog.json",
-      "count": 237,
+      "count": 238,
       "schema": "CollectionCatalog"
     },
     "research_map": {
       "path": "/data/research-map.json",
-      "count": 658,
+      "count": 659,
       "schema": "ResearchMap"
     },
     "research_trails": {
@@ -323,22 +323,22 @@
     },
     "works": {
       "path": "/data/works.json",
-      "count": 237,
+      "count": 238,
       "schema": "Work"
     },
     "work_identifiers": {
       "path": "/data/work-identifiers.json",
-      "count": 241,
+      "count": 242,
       "schema": "WorkIdentifierRegistry"
     },
     "software": {
       "path": "/data/software.json",
-      "count": 209,
+      "count": 210,
       "schema": "SoftwareRepository"
     },
     "repositories": {
       "path": "/data/github-repositories.json",
-      "count": 222,
+      "count": 223,
       "schema": "Repository"
     },
     "artworks": {
@@ -378,7 +378,7 @@
     },
     "coverage_exceptions": {
       "path": "/data/coverage-exceptions.json",
-      "count": 43,
+      "count": 44,
       "schema": "CoverageException"
     },
     "repository_classification": {
@@ -413,12 +413,12 @@
     },
     "scholar_readiness": {
       "path": "/data/scholar-readiness.json",
-      "count": 237,
+      "count": 238,
       "schema": "ScholarReadiness"
     },
     "work_enrichment": {
       "path": "/data/work-enrichment.json",
-      "count": 237,
+      "count": 238,
       "schema": "WorkEnrichment"
     },
     "catalog": {
@@ -433,7 +433,7 @@
     },
     "reproducibility": {
       "path": "/data/reproducibility.json",
-      "count": 237,
+      "count": 238,
       "schema": "ReproducibilityLedger"
     },
     "generated_manifest": {
@@ -1388,14 +1388,14 @@
     "ClaimWithEvidence": [
       {
         "id": "curated-work-count",
-        "claim": "The curated bibliography contains 237 works.",
+        "claim": "The curated bibliography contains 238 works.",
         "status": "curated-local",
         "sources": [
           "pages/BIBLIOGRAPHY.md",
           "publications.html",
           "data/works.json"
         ],
-        "checked_at": "2026-11-29T23:31:59+00:00",
+        "checked_at": "2026-11-30T05:36:48+00:00",
         "confidence": "high",
         "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
         "maintenance_owner": "ARCHIVIST",
@@ -1431,14 +1431,14 @@
       "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
       "pdf_byte_limit": 5000000,
       "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-      "works_sha256": "69dc97772ff174ed05e7fa308770211b612ddb9359db7d93e659b11e070b67a0",
+      "works_sha256": "91ac0df23fb1d7e9b4eb202f33a08471a85afcb5b580d06a70f4f2f53eb04f10",
       "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
       "network_checked": false,
       "indexing_verified": false,
       "summary": {
-        "works": 237,
+        "works": 238,
         "local_status": {
-          "blocked": 232,
+          "blocked": 233,
           "requires_review": 5
         },
         "blockers": {
@@ -1447,7 +1447,7 @@
           "missing_citation_doi": 1,
           "missing_citation_publication_date": 3,
           "missing_citation_title": 3,
-          "no_selected_local_pdf": 45,
+          "no_selected_local_pdf": 46,
           "pdf_directory_differs_from_abstract": 187,
           "pdf_exceeds_byte_limit": 41
         }
@@ -1571,10 +1571,10 @@
       "command": "uv run python3 code/orchestrators/build_current_counts.py",
       "counts": {
         "bibliography_docs_links": 220,
-        "bibliography_works": 237,
+        "bibliography_works": 238,
         "domains": {
           "AII Ecosystem": 7,
-          "Active Inference": 49,
+          "Active Inference": 50,
           "Art & Synergetics": 17,
           "Cognitive Security": 37,
           "Computational": 74,
@@ -1585,26 +1585,26 @@
         "extracted_images": 8959,
         "full_text_papers": 214,
         "generated_exports": {
-          "data_publications_ld_main_entity": 237,
-          "data_software_json": 209,
-          "data_software_ld_main_entity": 209,
-          "data_works_json": 237
+          "data_publications_ld_main_entity": 238,
+          "data_software_json": 210,
+          "data_software_ld_main_entity": 210,
+          "data_works_json": 238
         },
         "github_inventory": {
-          "ActiveInferenceInstitute": 47,
+          "ActiveInferenceInstitute": 48,
           "archived": 3,
-          "curated": 209,
+          "curated": 210,
           "docxology": 175,
           "fork_ActiveInferenceInstitute": 2,
           "fork_docxology": 2,
           "forks": 4,
-          "primary_ActiveInferenceInstitute": 45,
+          "primary_ActiveInferenceInstitute": 46,
           "primary_docxology": 173,
-          "primary_total": 218,
+          "primary_total": 219,
           "private": 0,
-          "public": 222,
-          "recently_updated": 222,
-          "total": 222,
+          "public": 223,
+          "recently_updated": 223,
+          "total": 223,
           "uncataloged": 13
         },
         "paired_publication_decisions": {
@@ -1637,12 +1637,12 @@
           "Zenodo exact-name creator records": 115
         },
         "software": {
-          "active_inference_institute": 43,
-          "curated_total": 209,
+          "active_inference_institute": 44,
+          "curated_total": 210,
           "docxology_owned": 166
         },
         "types": {
-          "Books": 6,
+          "Books": 7,
           "Courses": 3,
           "Papers": 215,
           "Playbooks": 2,
@@ -1651,7 +1651,7 @@
           "Series": 2
         }
       },
-      "generated_at": "2026-11-29T23:31:59+00:00",
+      "generated_at": "2026-11-30T05:36:48+00:00",
       "sources": {
         "bibliography": "pages/BIBLIOGRAPHY.md",
         "github_inventory": "data/github-repositories.json",
@@ -1675,11 +1675,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 966139166,
+        "source_bytes": 966183089,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
-        "artifact_file_count": 6335,
-        "artifact_bytes": 967262639
+        "artifact_file_count": 6336,
+        "artifact_bytes": 967306762
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -1691,7 +1691,7 @@
       "note": "See /data/release-integrity.json for the current envelope."
     },
     "ReproducibilityLedger": {
-      "generated_at": "2026-11-29T23:51:33Z",
+      "generated_at": "2026-11-30T05:40:05Z",
       "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
       "sources": [
         "data/works.json",
@@ -1753,10 +1753,10 @@
         }
       ],
       "max_score": 6,
-      "work_count": 237,
+      "work_count": 238,
       "signal_totals": {
-        "persistent_id": 220,
-        "public_archive": 178,
+        "persistent_id": 221,
+        "public_archive": 179,
         "open_full_text": 214,
         "source_documents": 220,
         "executable_code": 89,
@@ -1765,19 +1765,19 @@
       "band_counts": {
         "independently reproducible": 175,
         "independently checkable": 45,
-        "citable only": 8,
+        "citable only": 9,
         "unverified": 9
       },
       "score_histogram": {
         "0": 9,
         "1": 4,
-        "2": 4,
+        "2": 5,
         "3": 11,
         "4": 34,
         "5": 90,
         "6": 85
       },
-      "mean_score": 4.814,
+      "mean_score": 4.803,
       "works": [
         {
           "num": 5,
@@ -6216,6 +6216,25 @@
           "repositories": []
         },
         {
+          "num": 242,
+          "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+          "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+          "year": 2026,
+          "domain_name": "Active Inference",
+          "type": "Book",
+          "score": 2,
+          "band": "citable only",
+          "signals": {
+            "persistent_id": true,
+            "public_archive": true,
+            "open_full_text": false,
+            "source_documents": false,
+            "executable_code": false,
+            "agent_readable": false
+          },
+          "repositories": []
+        },
+        {
           "num": 156,
           "citation_key": "Friedman2016FullSpeedAheadCity156",
           "title": "Full speed ahead to the City on the Hill",
@@ -6466,33 +6485,33 @@
     }
   },
   "dataset_hashes": {
-    "blake_index": "0fd6789739478754cf719d86674fa3f88c5b0c2c0b05434814fa64206bd18903",
-    "works": "69dc97772ff174ed05e7fa308770211b612ddb9359db7d93e659b11e070b67a0",
-    "work_identifiers": "ae31623373bb1cb56fba29fcecf4ceab00926e6203278e6ffb47f5979144cb0c",
-    "software": "85cacdd634da6182ff433b7385b27b33a144882105672c3c084c9dc80ec5d0ac",
-    "repositories": "b87a3a59f9048ede55ccb221bce57b766fb67fe2679a10705bf10585f1f880bf",
+    "blake_index": "f198099cd62ac13882d05b4ed85c7a3ebfb5e7b8e61b7f88ae2d90815c6febd0",
+    "works": "91ac0df23fb1d7e9b4eb202f33a08471a85afcb5b580d06a70f4f2f53eb04f10",
+    "work_identifiers": "caa6abe345ae61b100f08c27cc698e5289214336e13976eee81ece2b5b866ab0",
+    "software": "6dc92087b123c2b1cc7750440bc1b4d3c5e9391be2d4b5b032ed23099314e15c",
+    "repositories": "ae144015af1b7b133ceef1ee09a73cea8acf954cf08972813690c0b889b2b3d3",
     "artworks_index": "29270719124f00fb4d9c2729262c33318c82e9dbb114ec8b0f777436bb270769",
     "artworks": "c301e510179c71a95484200248a033e0ed166c8f1b0e1e6bb648e4a36d5f6d13",
     "videos": "3cdbc64e1473821d0abe67cd84c0d06b9e33fe53d9b6df5a1f709ec3eac893ef",
     "videos_index": "03234d0fe1b8a88ba313032ef963c28ce544295df150ca6cf94a107d674d8cc2",
-    "search": "71766dd2f030f786e27949b7738be701a0940615cc84e21b6ad10b5e2aad99b8",
-    "claims": "309759f4faff3514ae5cc801bbea99cb30b5fa2c6690b8d870e835a6ba9dbc7f",
+    "search": "7a6a10039fbf8d4f04025dbd6ad13b9d66ef66a678b17a78d1d6be3e05d4dd0a",
+    "claims": "98fd993b062385f970549ead21fb95f4c16f7454a65f20edbf3cd44aa4123148",
     "scholar_verification_receipt": "889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d",
-    "coverage_exceptions": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
-    "repository_classification": "fea627a011c6cf7aabf0440d6e2bb23fcf1c8a11e54aa9e0590318bf16288a45",
-    "people": "fbfda006f457392eaa2efe59a78627a32ba9e190e8eea668873417ec44a1b9bd",
-    "organizations": "d2a8df7d88975322f8f7a4d94d84b9199c9c610bdd69ae0448e8c9d721c92a07",
-    "resume": "8502b1988ad30815e31f365c121e6e3fd524f93340d8391758feeecc2b5d74ad",
-    "work_enrichment": "e1e2d9543d87ec572d3d11c463d334d03e2f45024eed346b55ce78dd8cef0ec1",
-    "collection_catalog": "5ad1731ce8027165c5cc5d354a0977757cc7d179055162d76f14fbd29a1c3c61",
-    "research_map": "8c74e0996c0f34eb96d257169095a2735999b91d57261f1ffd8170e8fbc6a28d",
+    "coverage_exceptions": "9037d8622924bc5e0e1e94382fad77ab2b7e90e8f54053ec7a5594db5a948dea",
+    "repository_classification": "d4f18398c8ec075cdeceab5a5cdc1bec9a1735f31121ed54ea6d53e22535430c",
+    "people": "ac2954f35d411d229a4fe978aba78ae5c0ec023d48e054a25151098cc97925b8",
+    "organizations": "6cbb579bf4c4c3f0f578582f397f6ecdbad79eb0c14da00b0ac798946316ba3c",
+    "resume": "9f4db0157fb116943800892604a766bf4e0f57ac5900e1ed2cde844436184609",
+    "work_enrichment": "e49c30f047bb5164ff434f015452e86820b1bb722396432f4576a6d2ea536ce4",
+    "collection_catalog": "b8e34f28837911707bdbd8fc4ba6b8e2ed0bf220f8623a899ce51f66ee091d56",
+    "research_map": "b5d7f8b021cd6df60da54e6381a4e466c07bde5fc975ca03861fccd74389ffd0",
     "research_trails": "2e6a76a3974b495906a1764725835ffa3ef47065a304c812f7756fb17166d34e",
-    "scholar_readiness": "13e5849836c088d4a8f4f44b7a2ee008cf8dbd53be3a7c6e148d87e0e8134518",
-    "catalog": "c7721ead5836e6a5eff42ff9325e5150d247bd86df8067f96d7c2057e33e2d3b",
-    "reconciliation": "b981d22f45ed16adc09025df1184461fd13fdd69ec046398c2a3c47b08b6daf7",
-    "reproducibility": "ab47bba9e8a376199b9623cd03833e07872906f3c7a3876daa290df244e45a7c",
+    "scholar_readiness": "c35699858eec9fac3459c8561841238b88966530d0a953584e0f8d0fb022f1a8",
+    "catalog": "41778126d65830a6bcf3a683fd21b5d4e9d275e03f1bc3fddc8837fec6067d3e",
+    "reconciliation": "6bf8657b231d37b6254b8904db1b8cba2446d88a7967edf83273417b36d1f58a",
+    "reproducibility": "8f823dfdbdeb6e41448560ecec5cc7adf8051a9947f278680d4be822a14c1d87",
     "generated_manifest": "92c227088a5e3befef471cc6ffb2e1e0d5eaf89aeed92f49d0ad86b62c08abb6",
-    "current_counts": "ef367feac89b5dacb894a7504e594ad8935a4255b63f0cb630ce4f0cdbcc5759"
+    "current_counts": "62521dbbcc2264113516251a20004a6b3fe5031ecf284aa718fba70a6af73a71"
   },
   "source_provenance": {
     "generated_by": "code/orchestrators/build_agent_index.py",
@@ -6525,10 +6544,10 @@
   },
   "counts": {
     "bibliography_docs_links": 220,
-    "bibliography_works": 237,
+    "bibliography_works": 238,
     "domains": {
       "AII Ecosystem": 7,
-      "Active Inference": 49,
+      "Active Inference": 50,
       "Art & Synergetics": 17,
       "Cognitive Security": 37,
       "Computational": 74,
@@ -6539,26 +6558,26 @@
     "extracted_images": 8959,
     "full_text_papers": 214,
     "generated_exports": {
-      "data_publications_ld_main_entity": 237,
-      "data_software_json": 209,
-      "data_software_ld_main_entity": 209,
-      "data_works_json": 237
+      "data_publications_ld_main_entity": 238,
+      "data_software_json": 210,
+      "data_software_ld_main_entity": 210,
+      "data_works_json": 238
     },
     "github_inventory": {
-      "ActiveInferenceInstitute": 47,
+      "ActiveInferenceInstitute": 48,
       "archived": 3,
-      "curated": 209,
+      "curated": 210,
       "docxology": 175,
       "fork_ActiveInferenceInstitute": 2,
       "fork_docxology": 2,
       "forks": 4,
-      "primary_ActiveInferenceInstitute": 45,
+      "primary_ActiveInferenceInstitute": 46,
       "primary_docxology": 173,
-      "primary_total": 218,
+      "primary_total": 219,
       "private": 0,
-      "public": 222,
-      "recently_updated": 222,
-      "total": 222,
+      "public": 223,
+      "recently_updated": 223,
+      "total": 223,
       "uncataloged": 13
     },
     "paired_publication_decisions": {
@@ -6591,12 +6610,12 @@
       "Zenodo exact-name creator records": 115
     },
     "software": {
-      "active_inference_institute": 43,
-      "curated_total": 209,
+      "active_inference_institute": 44,
+      "curated_total": 210,
       "docxology_owned": 166
     },
     "types": {
-      "Books": 6,
+      "Books": 7,
       "Courses": 3,
       "Papers": 215,
       "Playbooks": 2,

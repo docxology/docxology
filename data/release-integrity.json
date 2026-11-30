@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T02:58:36Z",
-  "source_commit_at_generation": "3ff09f52c494de33f179b894fb01bb3eda7baccf",
+  "generated_at": "2026-11-30T06:19:49Z",
+  "source_commit_at_generation": "85ea9db42604a80e8a0c628264c5ab647ed60257",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -24,28 +24,28 @@
     }
   },
   "source_sha256": {
-    "pages/BIBLIOGRAPHY.md": "7939fe5c642c5b7a4899164417bf88b6e582c55d9eedd7270e44ad5cd97d7b3d",
-    "data/work-identifiers.json": "ae31623373bb1cb56fba29fcecf4ceab00926e6203278e6ffb47f5979144cb0c",
-    "pages/SOFTWARE.md": "c526bf998ee59d38fed8553eff20bffc7a3a2bbe12b1cc1349aee071a5f841e7",
+    "pages/BIBLIOGRAPHY.md": "84678d314610e3db4f3e81b92ae93c179f0252662c718aced0e25cde5182e2dd",
+    "data/work-identifiers.json": "caa6abe345ae61b100f08c27cc698e5289214336e13976eee81ece2b5b866ab0",
+    "pages/SOFTWARE.md": "61b786cc42556e726dfafb8cfa09e9a0b30055c464105e1b2ad1628796dde628",
     "resume/source.json": "69cbd668ee8f0b859f525eef8216955dbf0eb87490ac51e01493996c81f2202a",
-    "data/current-counts.json": "ef367feac89b5dacb894a7504e594ad8935a4255b63f0cb630ce4f0cdbcc5759",
-    "data/coverage-exceptions.json": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
-    "data/repository-classification.json": "fea627a011c6cf7aabf0440d6e2bb23fcf1c8a11e54aa9e0590318bf16288a45",
-    "data/agent-index.json": "5bf748c23a17310093204c650f1613579c1b0378e7b9f04453b001fec7e5485d",
+    "data/current-counts.json": "62521dbbcc2264113516251a20004a6b3fe5031ecf284aa718fba70a6af73a71",
+    "data/coverage-exceptions.json": "9037d8622924bc5e0e1e94382fad77ab2b7e90e8f54053ec7a5594db5a948dea",
+    "data/repository-classification.json": "d4f18398c8ec075cdeceab5a5cdc1bec9a1735f31121ed54ea6d53e22535430c",
+    "data/agent-index.json": "1ef4a04407f6bfd18b3cd7c5e455154282a2dd6902b7187b9c8e55afe389cf75",
     "data/generated-manifest.json": "92c227088a5e3befef471cc6ffb2e1e0d5eaf89aeed92f49d0ad86b62c08abb6",
-    "data/pages-artifact-manifest.json": "0c6877158ca1fd1087833601eeb06608effd660a02ac2afef9f8d80ed33c1cb8"
+    "data/pages-artifact-manifest.json": "207ab71be7bf8f091da973193f7a6d7e57337a17f7bbc42a10fc1ea3ad8e6e62"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "3ff09f52c494de33f179b894fb01bb3eda7baccf",
-    "artifact_file_count": 6335,
-    "artifact_bytes": 967262639,
+    "source_commit_at_generation": "85ea9db42604a80e8a0c628264c5ab647ed60257",
+    "artifact_file_count": 6336,
+    "artifact_bytes": 967306762,
     "omitted_paper_image_count": 8959,
     "omitted_superseded_report_count": 870
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "3ff09f52c494de33f179b894fb01bb3eda7baccf",
+    "candidate_source_commit": "85ea9db42604a80e8a0c628264c5ab647ed60257",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },
@@ -55,10 +55,10 @@
   },
   "counts": {
     "bibliography_docs_links": 220,
-    "bibliography_works": 237,
+    "bibliography_works": 238,
     "domains": {
       "AII Ecosystem": 7,
-      "Active Inference": 49,
+      "Active Inference": 50,
       "Art & Synergetics": 17,
       "Cognitive Security": 37,
       "Computational": 74,
@@ -69,26 +69,26 @@
     "extracted_images": 8959,
     "full_text_papers": 214,
     "generated_exports": {
-      "data_publications_ld_main_entity": 237,
-      "data_software_json": 209,
-      "data_software_ld_main_entity": 209,
-      "data_works_json": 237
+      "data_publications_ld_main_entity": 238,
+      "data_software_json": 210,
+      "data_software_ld_main_entity": 210,
+      "data_works_json": 238
     },
     "github_inventory": {
-      "ActiveInferenceInstitute": 47,
+      "ActiveInferenceInstitute": 48,
       "archived": 3,
-      "curated": 209,
+      "curated": 210,
       "docxology": 175,
       "fork_ActiveInferenceInstitute": 2,
       "fork_docxology": 2,
       "forks": 4,
-      "primary_ActiveInferenceInstitute": 45,
+      "primary_ActiveInferenceInstitute": 46,
       "primary_docxology": 173,
-      "primary_total": 218,
+      "primary_total": 219,
       "private": 0,
-      "public": 222,
-      "recently_updated": 222,
-      "total": 222,
+      "public": 223,
+      "recently_updated": 223,
+      "total": 223,
       "uncataloged": 13
     },
     "paired_publication_decisions": {
@@ -121,12 +121,12 @@
       "Zenodo exact-name creator records": 115
     },
     "software": {
-      "active_inference_institute": 43,
-      "curated_total": 209,
+      "active_inference_institute": 44,
+      "curated_total": 210,
       "docxology_owned": 166
     },
     "types": {
-      "Books": 6,
+      "Books": 7,
       "Courses": 3,
       "Papers": 215,
       "Playbooks": 2,

@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-11-29T23:32:49Z",
+      "generated_at": "2026-11-30T06:15:06Z",
       "path": "data/claims.json",
-      "sha256": "309759f4faff3514ae5cc801bbea99cb30b5fa2c6690b8d870e835a6ba9dbc7f",
+      "sha256": "98fd993b062385f970549ead21fb95f4c16f7454a65f20edbf3cd44aa4123148",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "1e3664d3e2863c2cf65b1ccc3e008c2130914eb1"
     },
     "repository_classification": {
-      "generated_at": "2026-11-29T23:32:35Z",
+      "generated_at": "2026-11-30T05:34:52Z",
       "path": "data/repository-classification.json",
-      "sha256": "fea627a011c6cf7aabf0440d6e2bb23fcf1c8a11e54aa9e0590318bf16288a45",
+      "sha256": "d4f18398c8ec075cdeceab5a5cdc1bec9a1735f31121ed54ea6d53e22535430c",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1891,8 +1891,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "3ff09f52c494de33f179b894fb01bb3eda7baccf",
-  "source_tree_sha": "fcaf62b909eefee897c0091f41ee7ccf7aba4578",
+  "source_commit": "85ea9db42604a80e8a0c628264c5ab647ed60257",
+  "source_tree_sha": "58707f1ad2c48b06e00cca9a3f87e3cd95590664",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {

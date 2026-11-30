@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:03:21Z",
+  "generated_at": "2026-11-30T05:40:23Z",
   "scope": "Public root HTML, Open Graph images, data exports, citation exports, and site runtime assets. Visual QA screenshots are excluded.",
   "asset_count": 133,
   "budget_exceptions": {
@@ -10,7 +10,7 @@
     }
   },
   "warnings": 0,
-  "total_bytes": 19745655,
+  "total_bytes": 19769040,
   "largest": [
     {
       "path": "data/videos.json",
@@ -42,7 +42,7 @@
     {
       "path": "data/work-enrichment.json",
       "kind": "json-data",
-      "bytes": 838518,
+      "bytes": 838919,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
@@ -51,7 +51,7 @@
     {
       "path": "data/collection-catalog.json",
       "kind": "json-data",
-      "bytes": 522356,
+      "bytes": 524402,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
@@ -60,7 +60,7 @@
     {
       "path": "data/publications-ld.json",
       "kind": "json-data",
-      "bytes": 493231,
+      "bytes": 495202,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
@@ -78,7 +78,7 @@
     {
       "path": "data/scholar-readiness.json",
       "kind": "json-data",
-      "bytes": 456950,
+      "bytes": 458333,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
@@ -87,7 +87,7 @@
     {
       "path": "resume/resume.pdf",
       "kind": "resume-export",
-      "bytes": 434639,
+      "bytes": 436101,
       "baseline_budget_bytes": 5000000,
       "budget_bytes": 5000000,
       "budget_exception": null,
@@ -96,7 +96,7 @@
     {
       "path": "data/resume.json",
       "kind": "json-data",
-      "bytes": 380802,
+      "bytes": 382116,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
@@ -105,7 +105,7 @@
     {
       "path": "publications.html",
       "kind": "html",
-      "bytes": 380699,
+      "bytes": 382105,
       "baseline_budget_bytes": 500000,
       "budget_bytes": 600000,
       "budget_exception": {
@@ -118,9 +118,18 @@
     {
       "path": "data/research-map.json",
       "kind": "json-data",
-      "bytes": 352793,
+      "bytes": 353582,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
+      "budget_exception": null,
+      "ok": true
+    },
+    {
+      "path": "software.html",
+      "kind": "html",
+      "bytes": 304066,
+      "baseline_budget_bytes": 500000,
+      "budget_bytes": 500000,
       "budget_exception": null,
       "ok": true
     },
@@ -130,15 +139,6 @@
       "bytes": 303684,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
-      "budget_exception": null,
-      "ok": true
-    },
-    {
-      "path": "software.html",
-      "kind": "html",
-      "bytes": 302479,
-      "baseline_budget_bytes": 500000,
-      "budget_bytes": 500000,
       "budget_exception": null,
       "ok": true
     },
@@ -154,7 +154,7 @@
     {
       "path": "data/github-repositories.json",
       "kind": "json-data",
-      "bytes": 282920,
+      "bytes": 284111,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
@@ -163,7 +163,7 @@
     {
       "path": "repositories.html",
       "kind": "html",
-      "bytes": 276718,
+      "bytes": 277714,
       "baseline_budget_bytes": 500000,
       "budget_bytes": 500000,
       "budget_exception": null,
@@ -181,7 +181,7 @@
     {
       "path": "data/works.json",
       "kind": "json-data",
-      "bytes": 196290,
+      "bytes": 197057,
       "baseline_budget_bytes": 4000000,
       "budget_bytes": 4000000,
       "budget_exception": null,
