@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T13:01:41Z",
-  "source_commit_at_generation": "75a324b8f5a9e374fed850c530d738c0453c0280",
+  "generated_at": "2026-11-30T15:02:30Z",
+  "source_commit_at_generation": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -26,26 +26,26 @@
   "source_sha256": {
     "pages/BIBLIOGRAPHY.md": "8a289d82a471e5646c7c71fa04f416ffcdb161a608e6a329606291587baa045c",
     "data/work-identifiers.json": "1edacd7eea4360151e6e685c14f025ee1f4ab30d15402e63d445455fc88c9390",
-    "pages/SOFTWARE.md": "be65639b2ad9db83110900eb7228f1d3ea60ad28fc040e47b619fcfd0d8c92b2",
+    "pages/SOFTWARE.md": "e06a8d4f09231f0be834a215e8b4bd1d111aa95aeb3f9e20a0eb8c41768d765a",
     "resume/source.json": "69cbd668ee8f0b859f525eef8216955dbf0eb87490ac51e01493996c81f2202a",
-    "data/current-counts.json": "8dc5ca7872d473fed93b5395abec8b43bb834dcb0ff24cc0ec92b5fc628ca456",
+    "data/current-counts.json": "165b9137983b40dcce630f54f1895e8ae09612972c3c721ec276ffca2651e0f0",
     "data/coverage-exceptions.json": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
-    "data/repository-classification.json": "bea8ec772bc685d9d7cd892ada1ad719b45c5dc018300f50e70cbd149bd8fbbb",
-    "data/agent-index.json": "9a3e6c5d6043338453e2e528305d1e139ca506f21c20a547e847902fa99fb30e",
-    "data/generated-manifest.json": "65badf9dde1995f8515926c6199d5f9ed4b201b7a2412ba600b7fe32c03a7aae",
-    "data/pages-artifact-manifest.json": "ec8c2c62773df1bd15c70af5f1bab627078640dfa8e4e43a50a1c819c8695416"
+    "data/repository-classification.json": "4ab7d627ae07577bb6257ccde4639db17caa4e414de9e2b331ec882787486bf7",
+    "data/agent-index.json": "2169fcc0020f47033dd55aab1a45dac403235240d3f981510b32ec329941743d",
+    "data/generated-manifest.json": "e5d37bd7130cd4b7a8226de6d124f60b68c61de66f7d1032dcc03204c981d0b5",
+    "data/pages-artifact-manifest.json": "20498d559c78c4bad686ce567aa44e68110b351eaf57fd738447d0177f9d9b55"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "75a324b8f5a9e374fed850c530d738c0453c0280",
-    "artifact_file_count": 6327,
-    "artifact_bytes": 968036267,
+    "source_commit_at_generation": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
+    "artifact_file_count": 6326,
+    "artifact_bytes": 967795138,
     "omitted_paper_image_count": 8959,
-    "omitted_superseded_report_count": 853
+    "omitted_superseded_report_count": 854
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "75a324b8f5a9e374fed850c530d738c0453c0280",
+    "candidate_source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },
@@ -70,26 +70,26 @@
     "full_text_papers": 213,
     "generated_exports": {
       "data_publications_ld_main_entity": 236,
-      "data_software_json": 209,
-      "data_software_ld_main_entity": 209,
+      "data_software_json": 207,
+      "data_software_ld_main_entity": 207,
       "data_works_json": 236
     },
     "github_inventory": {
-      "ActiveInferenceInstitute": 47,
-      "archived": 90,
-      "curated": 209,
-      "docxology": 272,
+      "ActiveInferenceInstitute": 49,
+      "archived": 3,
+      "curated": 207,
+      "docxology": 178,
       "fork_ActiveInferenceInstitute": 2,
-      "fork_docxology": 100,
-      "forks": 102,
-      "primary_ActiveInferenceInstitute": 45,
-      "primary_docxology": 172,
-      "primary_total": 217,
+      "fork_docxology": 2,
+      "forks": 4,
+      "primary_ActiveInferenceInstitute": 47,
+      "primary_docxology": 176,
+      "primary_total": 223,
       "private": 0,
-      "public": 319,
-      "recently_updated": 319,
-      "total": 319,
-      "uncataloged": 110
+      "public": 227,
+      "recently_updated": 227,
+      "total": 227,
+      "uncataloged": 20
     },
     "paired_publication_decisions": {
       "decision": "mixed",
@@ -122,8 +122,8 @@
     },
     "software": {
       "active_inference_institute": 43,
-      "curated_total": 209,
-      "docxology_owned": 166
+      "curated_total": 207,
+      "docxology_owned": 164
     },
     "types": {
       "Books": 6,
