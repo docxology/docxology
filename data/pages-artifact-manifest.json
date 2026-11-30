@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T06:18:37Z",
-  "source_commit_at_generation": "85ea9db42604a80e8a0c628264c5ab647ed60257",
+  "generated_at": "2026-11-30T06:38:38Z",
+  "source_commit_at_generation": "a695dd90d39810008c42aec058b568988bc1556e",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -24402,7 +24402,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 430676,
-      "sha256": "ff425b71914c18b050f9213bc9093c7206d19f773bbec940093957ebb732adf7"
+      "sha256": "0513a689429b3286cd566650c03e6a43ada2b6d52fae99031467e487e7121dd8"
     },
     {
       "path": "software.html",
