@@ -103,3 +103,37 @@ def test_domain_pages_and_markdown_follow_the_same_curated_order():
             for work in selected[:6]
         ]
         assert md_positions == sorted(md_positions)
+
+
+# Hardcoded repository links that the inventory does not list but that the
+# link report resolved with HTTP 200. Add an entry only after a live check.
+_REVIEWED_UNINVENTORIED_REPO_LINKS = frozenset(
+    {
+        "ActiveInferenceInstitute/ActiveInferAnts",
+        "ActiveInferenceInstitute/fep_lean",
+    }
+)
+
+
+def test_domain_builder_repo_links_resolve_to_inventory_or_reviewed_allowlist():
+    import json
+    import re
+
+    inventory = json.loads(
+        (REPO_ROOT / "data" / "github-repositories.json").read_text(encoding="utf-8")
+    )
+    known = {repo["full_name"] for repo in inventory["repositories"]}
+    source = (ORCHESTRATORS / "build_domain_pages.py").read_text(encoding="utf-8")
+    links = set(
+        re.findall(
+            r"https://github\.com/((?:docxology|ActiveInferenceInstitute)/[A-Za-z0-9_.-]+)",
+            source,
+        )
+    )
+    assert links, "expected hardcoded repository links in build_domain_pages.py"
+    unknown = sorted(
+        link
+        for link in links
+        if link not in known and link not in _REVIEWED_UNINVENTORIED_REPO_LINKS
+    )
+    assert not unknown, f"hardcoded repo links absent from inventory and allowlist: {unknown}"
