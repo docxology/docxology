@@ -6,6 +6,7 @@ version: "0.3.0"
 date-released: 2026-07-15
 doi: 10.5281/zenodo.21388456
 url: "https://doi.org/10.5281/zenodo.21388456"
+repository-code: "https://github.com/docxology/blake_fourfold_synergetics"
 authors:
   - family-names: Friedman
     given-names: Daniel Ari

@@ -2235,6 +2235,18 @@
       "url": "https://github.com/docxology/blake"
     },
     {
+      "id": "software:https://github.com/docxology/blake_bimetalism",
+      "kind": "software",
+      "label": "docxology/blake_bimetalism",
+      "url": "https://github.com/docxology/blake_bimetalism"
+    },
+    {
+      "id": "software:https://github.com/docxology/blake_fourfold_synergetics",
+      "kind": "software",
+      "label": "docxology/blake_fourfold_synergetics",
+      "url": "https://github.com/docxology/blake_fourfold_synergetics"
+    },
+    {
       "id": "software:https://github.com/docxology/blake_jiang",
       "kind": "software",
       "label": "docxology/blake_jiang",
@@ -2377,6 +2389,12 @@
       "kind": "software",
       "label": "docxology/OPH-FEP-Synergetics",
       "url": "https://github.com/docxology/OPH-FEP-Synergetics"
+    },
+    {
+      "id": "software:https://github.com/docxology/pragmatism_blake",
+      "kind": "software",
+      "label": "docxology/pragmatism_blake",
+      "url": "https://github.com/docxology/pragmatism_blake"
     },
     {
       "id": "software:https://github.com/docxology/prior_cognitive_art",
@@ -4207,6 +4225,12 @@
       "provenance": "data/work-authors.json"
     },
     {
+      "source": "work:Friedman2026BeforePragmatismHadName003",
+      "target": "software:https://github.com/docxology/pragmatism_blake",
+      "relation": "Associated software",
+      "provenance": "papers/2026_BeforePragmatism/metadata.json"
+    },
+    {
       "source": "work:Friedman2026GoldenCompassLunarFlux004",
       "target": "domain:art & synergetics",
       "relation": "Catalog domain",
@@ -4217,6 +4241,12 @@
       "target": "person:friedman, daniel ari",
       "relation": "Recorded author",
       "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026GoldenCompassLunarFlux004",
+      "target": "software:https://github.com/docxology/blake_bimetalism",
+      "relation": "Associated software",
+      "provenance": "papers/2026_Bimetalism/metadata.json"
     },
     {
       "source": "work:Friedman2026CognitiveIntegrityFrameworkFormal005",
@@ -9377,6 +9407,12 @@
       "target": "person:friedman, daniel ari",
       "relation": "Recorded author",
       "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FourfoldVisionWilliamBlake196",
+      "target": "software:https://github.com/docxology/blake_fourfold_synergetics",
+      "relation": "Associated software",
+      "provenance": "papers/2026_FourfoldVision/metadata.json"
     },
     {
       "source": "work:Friedman2026DuckRabbitTypedMultimodalIllusion197",

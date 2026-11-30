@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-27T04:55:13Z",
+  "generated_at": "2026-11-30T13:01:41Z",
   "source_commit_at_generation": "75a324b8f5a9e374fed850c530d738c0453c0280",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
@@ -31,15 +31,15 @@
     "data/current-counts.json": "8dc5ca7872d473fed93b5395abec8b43bb834dcb0ff24cc0ec92b5fc628ca456",
     "data/coverage-exceptions.json": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
     "data/repository-classification.json": "bea8ec772bc685d9d7cd892ada1ad719b45c5dc018300f50e70cbd149bd8fbbb",
-    "data/agent-index.json": "cac0f1d6b54ed8f3f5e9c2e490a85cb083e076db8fdb5b66950fb17139396e1a",
+    "data/agent-index.json": "9a3e6c5d6043338453e2e528305d1e139ca506f21c20a547e847902fa99fb30e",
     "data/generated-manifest.json": "65badf9dde1995f8515926c6199d5f9ed4b201b7a2412ba600b7fe32c03a7aae",
-    "data/pages-artifact-manifest.json": "7282db22571541664ccf5c8cc18bec08e90f815e5a7193278c175b655b4b4f60"
+    "data/pages-artifact-manifest.json": "ec8c2c62773df1bd15c70af5f1bab627078640dfa8e4e43a50a1c819c8695416"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
     "source_commit_at_generation": "75a324b8f5a9e374fed850c530d738c0453c0280",
-    "artifact_file_count": 6326,
-    "artifact_bytes": 968033816,
+    "artifact_file_count": 6327,
+    "artifact_bytes": 968036267,
     "omitted_paper_image_count": 8959,
     "omitted_superseded_report_count": 853
   },

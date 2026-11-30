@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-27T04:54:01Z",
+  "generated_at": "2026-11-30T12:49:30Z",
   "source_commit_at_generation": "75a324b8f5a9e374fed850c530d738c0453c0280",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966911965,
+    "source_bytes": 966914300,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
-    "artifact_file_count": 6326,
-    "artifact_bytes": 968033816
+    "artifact_file_count": 6327,
+    "artifact_bytes": 968036267
   },
   "included_files": [
     {
@@ -12081,8 +12081,8 @@
     },
     {
       "path": "data/research-map.json",
-      "bytes": 351540,
-      "sha256": "38dffbacbddef987c898369a1f575455da86587cf9b9eede38fbd15106ebbf8d"
+      "bytes": 352987,
+      "sha256": "df8da216756f5ad74da3988429b180c725ded9c0189d6d25b155fa8ab450bd30"
     },
     {
       "path": "data/research-trails-source.json",
@@ -12107,7 +12107,7 @@
     {
       "path": "data/scholar-readiness.json",
       "bytes": 455354,
-      "sha256": "f287063fa55749ab530f67ca9d8b6a3e4f593f716a34483fb19d14240db2f37b"
+      "sha256": "bd0547564800ce569dff72725d0afc32ba470fbf4db3b7378cc9988f7ebda124"
     },
     {
       "path": "data/scholar-snapshot.json",
@@ -19241,8 +19241,8 @@
     },
     {
       "path": "papers/2026_BeforePragmatism/CITATION.cff",
-      "bytes": 1020,
-      "sha256": "a393618f6220381b2d10594078fe4cbcc526bbe76aa9fa0054ed3035a11a1554"
+      "bytes": 1085,
+      "sha256": "9b94e93de2647ed1550dd258d6b38b35388b96a428d73829df5c70e895e121f3"
     },
     {
       "path": "papers/2026_BeforePragmatism/README.md",
@@ -19276,8 +19276,8 @@
     },
     {
       "path": "papers/2026_BeforePragmatism/metadata.json",
-      "bytes": 10039,
-      "sha256": "66a80d6431b4523fe7a42b83a2da183368abaf37a5b7c284471a3b76408afaa6"
+      "bytes": 10143,
+      "sha256": "de95448506b34b4997707a4a33a084849ea02c3c7fb4c64b90f252d1263f293e"
     },
     {
       "path": "papers/2026_Bimetalism/AGENTS.md",
@@ -19291,8 +19291,8 @@
     },
     {
       "path": "papers/2026_Bimetalism/CITATION.cff",
-      "bytes": 666,
-      "sha256": "e03919814f086ce4e43a81f798d936dacbb44788958dea90ecc9536ba8b03dd6"
+      "bytes": 731,
+      "sha256": "d1c91332744e1f0105b3a8d00700012f76f2e16542c85d264097617dbb5c5d2d"
     },
     {
       "path": "papers/2026_Bimetalism/README.md",
@@ -19326,8 +19326,8 @@
     },
     {
       "path": "papers/2026_Bimetalism/metadata.json",
-      "bytes": 7495,
-      "sha256": "e05cd8c5de5bcbf3c80e8c1ddd42c5af5455a05dbd4258c0dddfc4f5076b92db"
+      "bytes": 7599,
+      "sha256": "96d450f6a4cdc321344c533e0b78814a18a4efa0a345e4104bea09c10575b2e8"
     },
     {
       "path": "papers/2026_BiologyTextbook/AGENTS.md",
@@ -20986,8 +20986,8 @@
     },
     {
       "path": "papers/2026_FourfoldVision/CITATION.cff",
-      "bytes": 650,
-      "sha256": "52bfd44bc398d5e8357a26536a7c74205fc904b9f389a585a2d0840e5eb4e10a"
+      "bytes": 725,
+      "sha256": "bb4489519d3a9b368b63995833021980ba1bd6a3cde301509c321a5f5422b756"
     },
     {
       "path": "papers/2026_FourfoldVision/README.md",
@@ -21016,8 +21016,8 @@
     },
     {
       "path": "papers/2026_FourfoldVision/metadata.json",
-      "bytes": 6637,
-      "sha256": "6f0206f32c4ec898d3d330d13c519188f91c2b0bc6d82b3efeb6c25f9a8cbfe3"
+      "bytes": 6751,
+      "sha256": "5d6f3e4358bcaf0120c1e357e542dbfe67c7a4352842728a80e31815ddc872f8"
     },
     {
       "path": "papers/2026_FractiSkills/AGENTS.md",
@@ -31141,8 +31141,8 @@
     },
     {
       "path": "works/Friedman2026BeforePragmatismHadName003.html",
-      "bytes": 24982,
-      "sha256": "299eafa83cc418e87e3492a6998a01a540b4a9f8229b8b04141398726514b5d3"
+      "bytes": 25099,
+      "sha256": "a154fcb3c20e999bc2d68385fea6550fabca368d3d58d42fe62a748d5bc3df8a"
     },
     {
       "path": "works/Friedman2026BlackLineStrongWork205.html",
@@ -31306,8 +31306,8 @@
     },
     {
       "path": "works/Friedman2026FourfoldVisionWilliamBlake196.html",
-      "bytes": 24879,
-      "sha256": "543b214163b824b7fd371e7c0ab817b0b503239a4f02148e654d35dd0ae52f78"
+      "bytes": 25006,
+      "sha256": "9311079fd87b8ff61885a60b39a232b6e7290fe6ceb70bcad2ab8fd274bd6626"
     },
     {
       "path": "works/Friedman2026FractiSkillsOnePortableAgent217.html",
@@ -31326,8 +31326,8 @@
     },
     {
       "path": "works/Friedman2026GoldenCompassLunarFlux004.html",
-      "bytes": 27755,
-      "sha256": "5d19c23c6f043838714207cebc037007b4e32dcb9f142c64c7eefe4d10034de3"
+      "bytes": 27872,
+      "sha256": "ec5ad11a1f2410e1dc2205dc1ab400a928bb2d25006397eaf36e4e5289a259bf"
     },
     {
       "path": "works/Friedman2026GoldenLineTowardWhat204.html",
@@ -31687,6 +31687,10 @@
       "role": "public control metadata"
     },
     {
+      "path": "reports/pages_artifact_growth_2026-11-30.json",
+      "role": "public control metadata"
+    },
+    {
       "path": "reports/public_source_review_2026-09-27.json",
       "role": "public control metadata"
     },
@@ -31795,5 +31799,5 @@
       "reports/accessibility_static_2026-06-30.json"
     ]
   },
-  "growth_report": "reports/pages_artifact_growth_2026-11-22.json"
+  "growth_report": "reports/pages_artifact_growth_2026-11-30.json"
 }
