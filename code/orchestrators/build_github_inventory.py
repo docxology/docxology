@@ -94,6 +94,14 @@ def fetch_profile(owner: str) -> dict[str, Any]:
 MAX_GITHUB_PAGES = 20
 
 
+def is_explicitly_public(repo: object) -> bool:
+    return (
+        isinstance(repo, dict)
+        and repo.get("private") is False
+        and repo.get("visibility") == "public"
+    )
+
+
 def fetch_repositories(owner: str) -> list[dict[str, Any]]:
     repos: list[dict[str, Any]] = []
     seen: set[int] = set()
@@ -115,6 +123,10 @@ def fetch_repositories(owner: str) -> list[dict[str, Any]]:
                 raise RuntimeError("GitHub repository pagination repeated an identity")
             if not isinstance(item.get("name"), str) or not item["name"].strip():
                 raise RuntimeError("GitHub repository record needs a nonempty name")
+            if not is_explicitly_public(item):
+                raise RuntimeError(
+                    "GitHub inventory source contains a repository without explicit public visibility"
+                )
             seen.add(item["id"])
         repos.extend(batch)
         if len(batch) < 100:
@@ -166,8 +178,8 @@ def normalize_repo(
         "forks": repo.get("forks_count", 0),
         "watchers": repo.get("watchers_count", 0),
         "open_issues": repo.get("open_issues_count", 0),
-        "visibility": repo.get("visibility", "public"),
-        "private": bool(repo.get("private", False)),
+        "visibility": repo.get("visibility"),
+        "private": repo.get("private"),
         "fork": bool(repo.get("fork", False)),
         "archived": bool(repo.get("archived", False)),
         "disabled": bool(repo.get("disabled", False)),
@@ -533,7 +545,18 @@ def render_html(
     return reuse_on_disk_stamp(rendered, existing_html)
 
 
+def require_public_inventory(payload: dict[str, Any]) -> None:
+    repositories = payload.get("repositories")
+    if not isinstance(repositories, list):
+        raise SystemExit("GitHub inventory must contain a repositories list")
+    if not all(is_explicitly_public(repo) for repo in repositories):
+        raise SystemExit(
+            "GitHub inventory contains a repository without explicit public visibility"
+        )
+
+
 def write_outputs(payload: dict[str, Any]) -> None:
+    require_public_inventory(payload)
     JSON_OUT.parent.mkdir(parents=True, exist_ok=True)
     JSON_OUT.write_text(
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
@@ -548,6 +571,7 @@ def write_cached_html_outputs(
     forks_html_out: Path = FORKS_HTML_OUT,
 ) -> None:
     """Render deterministic inventory pages from an already-refreshed cache."""
+    require_public_inventory(payload)
     existing_primary = (
         primary_html_out.read_text(encoding="utf-8")
         if primary_html_out.exists()
@@ -572,10 +596,9 @@ def load_cached_payload(json_out: Path = JSON_OUT) -> dict[str, Any]:
         payload = json.loads(json_out.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         raise SystemExit(f"Invalid GitHub inventory JSON cache: {exc}") from exc
-    if not isinstance(payload, dict) or not isinstance(
-        payload.get("repositories"), list
-    ):
+    if not isinstance(payload, dict):
         raise SystemExit("GitHub inventory JSON cache must contain a repositories list")
+    require_public_inventory(payload)
     return payload
 
 

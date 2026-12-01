@@ -71,6 +71,18 @@ The shipped-source regression permits previously published references only at
 their original paths in the pinned public baseline; those historical references
 do not authorize newly imported links.
 
+## Private branch reconciliation
+
+Run [the reconciliation audit](../../code/orchestrators/audit_private_reconciliation.py)
+with explicit `--baseline` and `--private-ref` values from a checkout that
+already contains both Git objects. The reports contain private paths, ref
+identities, and candidate source values. The command writes them to an
+owner-only temporary directory by default and prints both paths. For retained
+private evidence, pass `--json-output` and `--markdown-output` with destinations
+outside all of its worktrees and shared Git metadata. To compare an existing report, repeat its refs,
+report date, and both paths with `--check`. Keep the raw reports in private
+storage. Any public correction still requires independent public evidence.
+
 ## Exact Edition Review and Intake Limits
 
 The public pairing key keeps its six existing fields, including the canonical

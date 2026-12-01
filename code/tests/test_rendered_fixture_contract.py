@@ -9,6 +9,8 @@ from types import SimpleNamespace
 
 import pytest
 
+from test_axe_smoke import exceeds_baseline
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import rendered_site_fixture as fixture  # noqa: E402
 
@@ -69,3 +71,17 @@ def test_copied_site_contains_actual_root_runtime_exports_and_pwa_icons(tmp_path
         assert (site / relative).read_bytes() == (
             fixture.REPO_ROOT / relative
         ).read_bytes(), relative
+
+
+@pytest.mark.parametrize(
+    ("path", "rule", "nodes", "exceeds"),
+    [
+        ("index.html", "color-contrast", 21, False),
+        ("index.html", "color-contrast", 22, False),
+        ("index.html", "color-contrast", 23, True),
+        ("index.html", "image-alt", 1, True),
+        ("search.html", "color-contrast", 1, True),
+    ],
+)
+def test_axe_baseline(path, rule, nodes, exceeds):
+    assert exceeds_baseline(path, rule, nodes) is exceeds
