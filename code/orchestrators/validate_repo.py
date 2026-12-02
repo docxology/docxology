@@ -91,9 +91,9 @@ IGNORED_VALIDATION_PATH_PARTS = frozenset(
 )
 
 
-def is_validation_source_path(path: Path) -> bool:
-    """Whether a discovered text file belongs to the checkout's source scope."""
-    return not bool(IGNORED_VALIDATION_PATH_PARTS.intersection(path.parts))
+def is_validation_source_path(relative_path: Path) -> bool:
+    """Whether a repository-relative path belongs to the validation scope."""
+    return not bool(IGNORED_VALIDATION_PATH_PARTS.intersection(relative_path.parts))
 
 
 def run(cmd: list[str]) -> None:
@@ -379,7 +379,7 @@ def validate_json_ld() -> None:
     )
     count = 0
     for path in sorted(REPO_ROOT.rglob("*.html")):
-        if not is_validation_source_path(path):
+        if not is_validation_source_path(path.relative_to(REPO_ROOT)):
             continue
         text = path.read_text(encoding="utf-8")
         for block in pattern.findall(text):
@@ -497,7 +497,7 @@ def validate_local_links() -> None:
     )
     missing: list[str] = []
     for path in files:
-        if not is_validation_source_path(path):
+        if not is_validation_source_path(path.relative_to(REPO_ROOT)):
             continue
         # Extracted texts can contain TeX or references to files in the original source.
         if path.name == "full_text.md" or _is_bound_historical_extraction(path):
@@ -593,7 +593,7 @@ def validate_build_stamp_labels() -> None:
     paths = [
         path
         for path in sorted(REPO_ROOT.rglob("*.html"))
-        if is_validation_source_path(path)
+        if is_validation_source_path(path.relative_to(REPO_ROOT))
     ]
     problems = find_stamp_label_problems(paths)
     if problems:

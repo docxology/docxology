@@ -49,6 +49,10 @@ audit records the exception and its reason. Run the artifact check locally with:
 uv run python3 code/orchestrators/build_pages_artifact.py --output /tmp/docxology-pages --check-size
 ```
 
+Use a dedicated output directory. The builder accepts a new or empty directory
+and can replace a prior build whose contents are listed in its Pages manifest.
+If the directory also contains personal files, choose a fresh output path.
+
 `data/pages-artifact-manifest.json` anchors its
 `source_commit_at_generation` to the latest commit containing published payload
 content. A final, control-only commit may then add the Pages manifest, agent

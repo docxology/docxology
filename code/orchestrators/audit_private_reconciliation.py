@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Audit a private branch against public main without importing either history.
 
-The default references intentionally match this release plan.  The only
-permitted output is a review report; this command never merges, cherry-picks,
-checks out, resets, or edits source files.
+Review reports may contain private paths and metadata. The command writes
+them outside the checkout and leaves both histories and source files intact.
 """
 
 from __future__ import annotations
@@ -13,9 +12,11 @@ from collections import Counter
 from datetime import date
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 from typing import Any, Mapping
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -35,8 +36,13 @@ from docxology_tools.private_reconciliation import (  # noqa: E402
     source_backed_metadata_fields,
 )
 
-DEFAULT_BASELINE = "b08dc428"
-DEFAULT_PRIVATE_REF = "a73d89b"
+def checkout_git_env() -> dict[str, str]:
+    """Bind local object and worktree queries to the selected checkout."""
+    return {
+        key: value for key, value in os.environ.items()
+        if key not in {"GIT_DIR", "GIT_COMMON_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE",
+                       "GIT_OBJECT_DIRECTORY", "GIT_ALTERNATE_OBJECT_DIRECTORIES"}
+    }
 
 
 def git(*args: str, text: bool = False) -> str | bytes:
@@ -44,10 +50,12 @@ def git(*args: str, text: bool = False) -> str | bytes:
     result = subprocess.run(
         ["git", *args],
         cwd=REPO_ROOT,
+        env=checkout_git_env(),
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         check=False,
-    stdin=subprocess.DEVNULL)
+        stdin=subprocess.DEVNULL,
+    )
     if result.returncode:
         stderr = result.stderr.decode("utf-8", "replace").strip()
         raise ValueError(f"git {' '.join(args)} failed: {stderr}")
@@ -57,17 +65,21 @@ def git(*args: str, text: bool = False) -> str | bytes:
 
 
 def resolve_ref(ref: str) -> str:
-    return str(git("rev-parse", "--verify", f"{ref}^{{commit}}", text=True)).strip()
+    return str(
+        git("rev-parse", "--verify", "--end-of-options", f"{ref}^{{commit}}", text=True)
+    ).strip()
 
 
 def git_text(ref: str, path: str) -> str | None:
     result = subprocess.run(
         ["git", "show", f"{ref}:{path}"],
         cwd=REPO_ROOT,
+        env=checkout_git_env(),
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         check=False,
-    stdin=subprocess.DEVNULL)
+        stdin=subprocess.DEVNULL,
+    )
     if result.returncode:
         return None
     return result.stdout.decode("utf-8", "surrogateescape")
@@ -261,59 +273,95 @@ def audit_payload(
 
 
 def output_paths(
-    report_date: str, json_output: Path | None, markdown_output: Path | None
+    report_date: str,
+    json_output: Path | None,
+    markdown_output: Path | None,
+    *,
+    check: bool,
 ) -> tuple[Path, Path]:
-    json_path = (
-        json_output
-        or REPO_ROOT / "reports" / f"private_public_reconciliation_{report_date}.json"
+    root = REPO_ROOT.resolve()
+    records = git("worktree", "list", "--porcelain", "-z", text=True)
+    common = git("rev-parse", "--path-format=absolute", "--git-common-dir", text=True)
+    protected = [root, Path(common.removesuffix("\n")).resolve()]
+    protected.extend(
+        Path(field.removeprefix("worktree ")).resolve()
+        for field in records.split("\0") if field.startswith("worktree ")
     )
+
+    def external_path(path: Path) -> Path:
+        target = root / path
+        if target.is_symlink():
+            raise ValueError("private reports must be outside the public checkout and cannot be symlinks")
+        resolved = target.resolve()
+        if any(resolved.is_relative_to(directory) for directory in protected):
+            raise ValueError("private reports must be outside the public checkout")
+        return resolved
+
+    json_path = external_path(json_output) if json_output is not None else None
     markdown_path = (
-        markdown_output
-        or REPO_ROOT / "reports" / f"private_public_reconciliation_{report_date}.md"
+        external_path(markdown_output) if markdown_output is not None else None
     )
-    return (
-        json_path if json_path.is_absolute() else REPO_ROOT / json_path,
-        markdown_path if markdown_path.is_absolute() else REPO_ROOT / markdown_path,
-    )
+    if json_path is None or markdown_path is None:
+        if check:
+            raise ValueError("--check requires both --json-output and --markdown-output")
+        temp_root = external_path(Path(tempfile.gettempdir()))
+        directory = Path(
+            tempfile.mkdtemp(prefix="docxology-private-reconciliation-", dir=temp_root)
+        )
+        stem = f"private_public_reconciliation_{report_date}"
+        json_path = json_path or directory / f"{stem}.json"
+        markdown_path = markdown_path or directory / f"{stem}.md"
+    if json_path == markdown_path:
+        raise ValueError("private report destinations must be distinct")
+    return json_path, markdown_path
 
 
 def write_or_check(path: Path, content: str, check: bool) -> bool:
     """Write only requested report outputs, or identify a stale expected report."""
     if check:
         return path.is_file() and path.read_text(encoding="utf-8") == content
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(content, encoding="utf-8")
-    return True
-
-
-def display_path(path: Path) -> str:
-    """Render a report path whether it is inside or outside the repository."""
+    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    # NamedTemporaryFile creates an owner-only file. Replacing an earlier
+    # report also drops any permissions or hard links on the earlier inode.
+    handle = tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        prefix=".reconciliation-",
+        dir=path.parent,
+        delete=False,
+    )
+    temporary = Path(handle.name)
     try:
-        return str(path.relative_to(REPO_ROOT))
-    except ValueError:
-        return str(path)
+        with handle:
+            handle.write(content)
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+    return True
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--baseline",
-        default=DEFAULT_BASELINE,
-        help="Public baseline Git ref (default: %(default)s)",
+        required=True,
+        help="Public baseline Git ref",
     )
     parser.add_argument(
         "--private-ref",
-        default=DEFAULT_PRIVATE_REF,
-        help="Private comparison Git ref (default: %(default)s)",
+        required=True,
+        help="Private comparison Git ref",
     )
     parser.add_argument(
         "--report-date",
         default=date.today().isoformat(),
         help="Date embedded in deterministic report names/content",
     )
-    parser.add_argument("--json-output", type=Path, help="JSON report destination")
     parser.add_argument(
-        "--markdown-output", type=Path, help="Markdown report destination"
+        "--json-output", type=Path, help="JSON destination outside the checkout"
+    )
+    parser.add_argument(
+        "--markdown-output", type=Path, help="Markdown destination outside the checkout"
     )
     parser.add_argument(
         "--check",
@@ -322,14 +370,15 @@ def main() -> None:
     )
     args = parser.parse_args()
     try:
-        payload = audit_payload(args.baseline, args.private_ref, args.report_date)
+        report_date = date.fromisoformat(args.report_date).isoformat()
+        payload = audit_payload(args.baseline, args.private_ref, report_date)
         json_path, markdown_path = output_paths(
-            args.report_date, args.json_output, args.markdown_output
+            report_date, args.json_output, args.markdown_output, check=args.check
         )
         json_content = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
         markdown_content = render_markdown(payload)
         stale = [
-            display_path(path)
+            str(path)
             for path, content in (
                 (json_path, json_content),
                 (markdown_path, markdown_content),
@@ -343,6 +392,7 @@ def main() -> None:
         print(
             ("checked" if args.check else "wrote")
             + f" private/public reconciliation report for {payload['summary']['changed_paths']} paths"
+            + f"\nJSON: {json_path}\nMarkdown: {markdown_path}"
         )
     except (OSError, ValueError, subprocess.SubprocessError) as exc:
         raise SystemExit(f"private/public reconciliation audit failed: {exc}") from exc

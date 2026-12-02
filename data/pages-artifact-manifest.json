@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T18:36:45Z",
-  "source_commit_at_generation": "11733550174127bcae7318bbed712af9c1d9005e",
+  "generated_at": "2026-12-02T19:28:38Z",
+  "source_commit_at_generation": "be8476f1cd5576a04762cd8d5e8ae16c141e0eee",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966629214,
+    "source_bytes": 966647960,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6327,
-    "artifact_bytes": 967751199
+    "artifact_bytes": 967769946
   },
   "included_files": [
     {
@@ -10251,8 +10251,8 @@
     },
     {
       "path": "code/orchestrators/audit_private_reconciliation.py",
-      "bytes": 12784,
-      "sha256": "9f9c088df71f50000626716487509778a65fbb8ae50784b97011d9d3d1941fdc"
+      "bytes": 14844,
+      "sha256": "f490e5c437103df691725fd9a29d747bb4bae5bbc93ef59c1c4ee39ca6f80159"
     },
     {
       "path": "code/orchestrators/audit_publication_skills.py",
@@ -10341,8 +10341,8 @@
     },
     {
       "path": "code/orchestrators/build_github_inventory.py",
-      "bytes": 36049,
-      "sha256": "0ccbaaf9bac34a99959eaaf64aff46b1ee1536daea0720228a92c641ab624684"
+      "bytes": 36891,
+      "sha256": "75dc33ec91c9319704b7cee372bea772a66df660e45b60460f4f8bba69d60d54"
     },
     {
       "path": "code/orchestrators/build_github_readme.py",
@@ -10351,8 +10351,8 @@
     },
     {
       "path": "code/orchestrators/build_pages_artifact.py",
-      "bytes": 46852,
-      "sha256": "d8c54563be37788c4c284726b43e152ab17109223efcdc98bbe549b32e2066d4"
+      "bytes": 50948,
+      "sha256": "bbb825077864c6f57521b0e8563d1cbf941e18e9d4413fdb3ead4bc98ade3f45"
     },
     {
       "path": "code/orchestrators/build_paper_pages.py",
@@ -10626,8 +10626,8 @@
     },
     {
       "path": "code/orchestrators/validate_repo.py",
-      "bytes": 33725,
-      "sha256": "e34a622ab8c6aeb7a8d90ef2c84f2480a0c65b817e768d39c3a48878aae833ec"
+      "bytes": 33809,
+      "sha256": "e9f6b1406ffe61dc9834a2f29977a85ffef832f1f78702816e92120f4d48b06e"
     },
     {
       "path": "code/orchestrators/verify_deployed_artifact.py",
@@ -11091,8 +11091,8 @@
     },
     {
       "path": "code/tests/test_axe_smoke.py",
-      "bytes": 3315,
-      "sha256": "521c130b38f374b2a64a5698e2131a195141e71591f10d1387a669f266b385d9"
+      "bytes": 2443,
+      "sha256": "51e546231383d5115072b91537d9f5b149cdf2d7e1d95caa9751c8bf3f832eac"
     },
     {
       "path": "code/tests/test_backend_performance_contracts.py",
@@ -11116,8 +11116,8 @@
     },
     {
       "path": "code/tests/test_build_github_inventory.py",
-      "bytes": 9335,
-      "sha256": "69a58e3db6827064918d084ad805a0cd1ba027590272d2bd91a87bf277877958"
+      "bytes": 11392,
+      "sha256": "30ff5c407b936852a65fa3ed8421d0799425fad8ae9745f6e390893440288b83"
     },
     {
       "path": "code/tests/test_build_search_index.py",
@@ -11421,8 +11421,8 @@
     },
     {
       "path": "code/tests/test_pages_artifact.py",
-      "bytes": 47968,
-      "sha256": "e2091fed1c9ee0ad7598a91163bd38602d01a9f7faec9468cd8350fa5306c665"
+      "bytes": 52038,
+      "sha256": "3d902907f1dfdcb985ccdab8609859a9934ce69693ffd236b3991c9f32bc7606"
     },
     {
       "path": "code/tests/test_pages_workflow.py",
@@ -11466,8 +11466,8 @@
     },
     {
       "path": "code/tests/test_private_reconciliation.py",
-      "bytes": 4030,
-      "sha256": "ebeea81effeab5a54ef76ccc5d1e307b2e9231d6f0fc0761e45292ba45cce3ea"
+      "bytes": 7327,
+      "sha256": "3eb4d55f465f110b845f4c91ad7d0d67c305919cb31574a8c3cab6be4b70f75f"
     },
     {
       "path": "code/tests/test_progressive_search.py",
@@ -11596,8 +11596,8 @@
     },
     {
       "path": "code/tests/test_rendered_fixture_contract.py",
-      "bytes": 2622,
-      "sha256": "f19a4619ec0836138bf716fce3839cfab39a91e1a66819f4079edbd39a299742"
+      "bytes": 3817,
+      "sha256": "7a6f0e8671510ce42e512981947a70233aaa4cf35e74bc94822d4367bd5f1b5f"
     },
     {
       "path": "code/tests/test_rendered_frontend.py",
@@ -11771,8 +11771,8 @@
     },
     {
       "path": "code/tests/test_sync_paired_publications.py",
-      "bytes": 100700,
-      "sha256": "89eeda2f1de6d6426369479ab2cdbd535f65edd79be9e1028352e76642266bf3"
+      "bytes": 100766,
+      "sha256": "5c06813d58be7723affa90357a55a3046e4d01b0ae50117e6f0b84bd7aa6b06d"
     },
     {
       "path": "code/tests/test_sync_publications_html.py",
@@ -11796,8 +11796,8 @@
     },
     {
       "path": "code/tests/test_validate_repo.py",
-      "bytes": 10645,
-      "sha256": "e334fdff30d5ef37b27e2dbbacbef580552f9b284d797042e5cf13f5825d89cc"
+      "bytes": 11422,
+      "sha256": "314ab34804cab15ed2dcd2d8e8c06adf78feb526dca3a2f0b82db388c226ab2e"
     },
     {
       "path": "code/tests/test_validate_repo_parallel.py",
@@ -11861,8 +11861,8 @@
     },
     {
       "path": "code/tools/rendered_site_fixture.py",
-      "bytes": 12329,
-      "sha256": "94f9ca73ce51dbf732974f70855303c9a4552adbec6ee702fbd25b7c2d1e6876"
+      "bytes": 12413,
+      "sha256": "9afd52d41a3118695165e0ea2b54cf5c13b2ec4513d5580d97b4b90821bf7064"
     },
     {
       "path": "code/tools/stage_manuscript_reader.py",
@@ -12441,8 +12441,8 @@
     },
     {
       "path": "docs/operations/github-pages-artifact.md",
-      "bytes": 10165,
-      "sha256": "201a7d0c604850c12a36fcbc5d7fe87dc332b0f8221d84b21f91f433f3fb0a47"
+      "bytes": 10399,
+      "sha256": "cc20db514d8426ebe0f213752e7ef65c9fad0baa01b42098ddff97aacbbb421c"
     },
     {
       "path": "docs/operations/live-verification.md",
@@ -12456,8 +12456,8 @@
     },
     {
       "path": "docs/operations/publication-sync.md",
-      "bytes": 48069,
-      "sha256": "b4a73c2e12cc947433108432d2669d0f1689737e54d05c8476aeccee6c838b30"
+      "bytes": 48825,
+      "sha256": "55e7b8c0ff7dc5745155bf296940c0c8fb28c75479f46c6645bc7743ea7c4cc8"
     },
     {
       "path": "docs/operations/regeneration.md",

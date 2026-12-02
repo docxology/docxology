@@ -204,6 +204,55 @@ def test_normalize_repo_retains_immutable_github_identity():
 
     assert normalized["github_id"] == 12345
     assert normalized["github_node_id"] == "R_kgDOExample"
+    assert not bgi.is_explicitly_public(normalized)
+
+
+@pytest.mark.parametrize(
+    "visibility",
+    [
+        {"private": True, "visibility": "private"},
+        {"private": False, "visibility": "internal"},
+        {"private": True, "visibility": "public"},
+        {"private": 0, "visibility": "public"},
+        {"visibility": "public"},
+        {"private": False},
+    ],
+)
+def test_fetch_repositories_requires_explicit_public_visibility(monkeypatch, visibility):
+    row = {"name": "synthetic-sensitive-row", "id": 1, **visibility}
+    monkeypatch.setattr(bgi, "request_json", lambda url: [row])
+
+    with pytest.raises(RuntimeError, match="without explicit public visibility") as exc:
+        bgi.fetch_repositories("example")
+
+    assert row["name"] not in str(exc.value)
+
+
+def test_public_inventory_rejects_nonpublic_rows_before_writes(tmp_path, monkeypatch):
+    public = _repo("public", fork=False)
+    private = _repo("synthetic-sensitive-row", fork=True)
+    private.update(private=True, visibility="private")
+    payload = {"repositories": [public, private]}
+    cache = tmp_path / "github-repositories.json"
+    primary = tmp_path / "repositories.html"
+    forks = tmp_path / "repositories-forks.html"
+    outputs = {cache: json.dumps(payload), primary: "primary", forks: "forks"}
+    for path, contents in outputs.items():
+        path.write_text(contents, encoding="utf-8")
+    monkeypatch.setattr(bgi, "JSON_OUT", cache)
+    html_paths = {"primary_html_out": primary, "forks_html_out": forks}
+
+    for operation in (
+        lambda: bgi.check_outputs(json_out=cache, **html_paths),
+        lambda: bgi.render_cached_inventory_outputs(json_out=cache, **html_paths),
+        lambda: bgi.write_outputs(payload),
+        lambda: bgi.write_cached_html_outputs(payload, **html_paths),
+    ):
+        with pytest.raises(SystemExit, match="without explicit public visibility") as exc:
+            operation()
+        assert private["name"] not in str(exc.value)
+
+    assert {path: path.read_text(encoding="utf-8") for path in outputs} == outputs
 
 
 def test_cached_render_refreshes_catalog_membership_and_rejects_stale_flags(tmp_path):
