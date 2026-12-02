@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T15:20:15Z",
-  "source_commit_at_generation": "4dbf6269e076bd793295b170b3125124190c788c",
+  "generated_at": "2026-12-02T15:22:12Z",
+  "source_commit_at_generation": "0af562de9ac0cb2a6aa60d7717835c8f4b64bd1e",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 967313071,
+    "source_bytes": 969115471,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
-    "artifact_file_count": 6341,
-    "artifact_bytes": 968437773
+    "artifact_file_count": 6345,
+    "artifact_bytes": 970240846
   },
   "included_files": [
     {
@@ -10142,7 +10142,7 @@
     {
       "path": "catalog.html",
       "bytes": 55902,
-      "sha256": "538ae3e23bd4893a1a5c2413daddb7e24dbe143797e09dd65b8b3e7f76e397ef"
+      "sha256": "3564b406185fd9956f30ce975963b37f0554edbeca72ec6f9e4b15e5608825e3"
     },
     {
       "path": "cite-verify.html",
@@ -11972,7 +11972,7 @@
     {
       "path": "data/catalog.json",
       "bytes": 35553,
-      "sha256": "7fb3acc9e732399a593d2d8add787311d55a443e56b1f5802dd50e2a3e33c52f"
+      "sha256": "4dfe4a42ef1ca8eab1a9e09719598e1538d03a5ba7185fb9f47448775f0c70ae"
     },
     {
       "path": "data/claims.json",
@@ -12207,7 +12207,7 @@
     {
       "path": "discovery.html",
       "bytes": 33484,
-      "sha256": "b3866101f6321902b764c35f3eb35c1ebe061a16729b9c0f7498b1fd08203fac"
+      "sha256": "3f6e57fab09bfead6129a7db4488aa20f90bb69cc68017542b8f302ee4c646c3"
     },
     {
       "path": "docs/AGENTS.md",
@@ -12797,7 +12797,7 @@
     {
       "path": "llms.txt",
       "bytes": 12667,
-      "sha256": "c20fbb25e54e299a2c0c6881e5285784b3de7d18200c7904f302b8564bd2c3c0"
+      "sha256": "fc7037201709733a134f659aa1a04960ffa181f3077198a659d97dc64835a676"
     },
     {
       "path": "manifest.json",
@@ -12957,7 +12957,7 @@
     {
       "path": "pages/DISCOVERY.md",
       "bytes": 15496,
-      "sha256": "9ce173594c6501dacf3c3373f7c6eb19d872a46a313be0d84bea537dc522e47d"
+      "sha256": "c67214434d5fe970fe7e79b96cc178434d86c837d057e2e9060ed30a087c4455"
     },
     {
       "path": "pages/DOMAINS.md",
@@ -14543,6 +14543,11 @@
       "path": "papers/2021_KnowledgeManagementArchipelago/full_text.md",
       "bytes": 62236,
       "sha256": "2a962a973938c88f36cc99161f8e373dd545b0ac725368b2402e2ed300149d3b"
+    },
+    {
+      "path": "papers/2021_KnowledgeManagementArchipelago/index.html",
+      "bytes": 11439,
+      "sha256": "1519df5f74f37ffa771b2bebc44bbcb3e9c191c2e92141a5156366185865199a"
     },
     {
       "path": "papers/2021_KnowledgeManagementArchipelago/metadata.json",
@@ -16438,6 +16443,11 @@
       "path": "papers/2023_TranscriptPhysicsInformationProcessing/full_text.md",
       "bytes": 554183,
       "sha256": "cf79f12ab30c1cacc95a62fb7838cc49911e6b7cc38a603757fac916266073c1"
+    },
+    {
+      "path": "papers/2023_TranscriptPhysicsInformationProcessing/index.html",
+      "bytes": 11378,
+      "sha256": "a844537bfe5748da59a3eefee85892aa1b6aac19d8844f5de1d91f24181c396e"
     },
     {
       "path": "papers/2023_TranscriptPhysicsInformationProcessing/metadata.json",
@@ -23700,6 +23710,11 @@
       "sha256": "2e3ea97cc69b0c7f9a92ca1a8d99c55fc169841e50652d1fa838ccaf0e1c19a1"
     },
     {
+      "path": "reports/accessibility_static_2026-12-02.json",
+      "bytes": 1780175,
+      "sha256": "4d40501a5501ca8141f8d067b071794750b339e31f4f6a3ab6197c94a81c7fb5"
+    },
+    {
       "path": "reports/ambiguous_pairs_triage_2026-06-26.md",
       "bytes": 2120,
       "sha256": "7a6e4fb01a8870e64ec2358bfc1fab4749adf2cf38c44262ed12c7a022a6a761"
@@ -24240,14 +24255,14 @@
       "sha256": "af741b85465b21d6a102286a469cd5e3aab8abf05da49c1eca3053b44734db36"
     },
     {
-      "path": "reports/source_coverage_2026-11-30.json",
-      "bytes": 19305,
-      "sha256": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5"
+      "path": "reports/source_coverage_2026-12-02.json",
+      "bytes": 18849,
+      "sha256": "0e8f31b4cb48e71c63fac99d1c541e85cbc9550e4383e997665440c9f32b39e6"
     },
     {
-      "path": "reports/source_coverage_2026-11-30.md",
-      "bytes": 4796,
-      "sha256": "7ef1b2acc25a3928f2a2a1f47d4024185dbd8652d4ce721b2870ef47d7cc4bac"
+      "path": "reports/source_coverage_2026-12-02.md",
+      "bytes": 4660,
+      "sha256": "f6ce5dcd6c1054ac519ba7b1cb0089e33d94190e2aaec7578c0c5cf772e3aab6"
     },
     {
       "path": "reports/storage_review_2026-11-05.json",
@@ -24397,27 +24412,27 @@
     {
       "path": "search-index-bootstrap.json",
       "bytes": 14199,
-      "sha256": "01bf19fb0605cf9e6b78b3641eedfd10e6f13faa5133b1ee391b1871cf8faf74"
+      "sha256": "ffdb23d96131115d4dc56071eeb05994b73acbea962f6305d9745493ed6824a3"
     },
     {
       "path": "search-index-content-video.json",
       "bytes": 1056017,
-      "sha256": "503b62b71ba57e624f0df7cec7849c5ea877d300d57af4310e13a6c163386ab1"
+      "sha256": "229ca654d4ba3c299a22bf8341bd1210f0f13f511151ff736ea77e4562530d80"
     },
     {
       "path": "search-index-content-work.json",
       "bytes": 864897,
-      "sha256": "f84dfc8efc8af8ee2411f52169d6e3095196fc0c985b294a3ef9a70260a53837"
+      "sha256": "5b4ec221ba87fdccdd536052d76e64a24f8709da849a83d2d82bd0d1fd716ad6"
     },
     {
       "path": "search-index-core.json",
       "bytes": 1890675,
-      "sha256": "1ae7cd016d615e94e9b4d40048ffca824d89cf338d6baa9128c9ad14e89c3068"
+      "sha256": "80571b52a79fbc283fce3ed1744a1fdef2c104128458411c48ba4ebb037c4345"
     },
     {
       "path": "search-index.json",
       "bytes": 3115295,
-      "sha256": "8d33355db20972fbe1e6e41a0783819c8d22f724e3d33c1affb1f41ed59f8fb9"
+      "sha256": "2ae0acd5307146694cbf835cb28b514c9cc013661f2e6547c1b26dd7d3bf3f19"
     },
     {
       "path": "search.html",
@@ -24432,7 +24447,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 430268,
-      "sha256": "4edd9841106caaf9a6617d3650d621b89908a74bc4fd9643147b76000f048a73"
+      "sha256": "11b1f3d2c38278137d564b1542f139476279a7e354c4435f95cad97b303390e0"
     },
     {
       "path": "software.html",
@@ -31749,6 +31764,10 @@
       "role": "public control metadata"
     },
     {
+      "path": "reports/asset_size_2026-12-02.json",
+      "role": "public control metadata"
+    },
+    {
       "path": "reports/pages_artifact_growth_2026-09-15.json",
       "role": "public control metadata"
     },
@@ -31844,8 +31863,8 @@
     ]
   },
   "omitted_superseded_reports": {
-    "count": 867,
-    "bytes": 285717055,
+    "count": 869,
+    "bytes": 285741156,
     "examples": [
       "reports/accessibility_static_2026-05-13.json",
       "reports/accessibility_static_2026-05-15.json",

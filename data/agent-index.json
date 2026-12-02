@@ -473,14 +473,14 @@
     },
     {
       "id": "accessibility",
-      "path": "/reports/accessibility_static_2026-11-30.json",
+      "path": "/reports/accessibility_static_2026-12-02.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
     },
     {
       "id": "asset-size",
-      "path": "/reports/asset_size_2026-11-30.json",
+      "path": "/reports/asset_size_2026-12-02.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
@@ -1675,11 +1675,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 967313071,
+        "source_bytes": 969115471,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
-        "artifact_file_count": 6341,
-        "artifact_bytes": 968437773
+        "artifact_file_count": 6345,
+        "artifact_bytes": 970240846
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -6454,7 +6454,7 @@
     "artworks": "c301e510179c71a95484200248a033e0ed166c8f1b0e1e6bb648e4a36d5f6d13",
     "videos": "e9f9b6543c87fd9e304ae78974fceeeac0450ec657d405cae5b73d51d0e37c6b",
     "videos_index": "3d6297159ff8616c1517ceaae79745c67b7bd8c215dbb9c44d74faf7b113640d",
-    "search": "8d33355db20972fbe1e6e41a0783819c8d22f724e3d33c1affb1f41ed59f8fb9",
+    "search": "2ae0acd5307146694cbf835cb28b514c9cc013661f2e6547c1b26dd7d3bf3f19",
     "claims": "078840b9833a183703d4914fdbad42b222d78670cbcc947cc36894016b20868d",
     "scholar_verification_receipt": "889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d",
     "coverage_exceptions": "0e8f31b4cb48e71c63fac99d1c541e85cbc9550e4383e997665440c9f32b39e6",
@@ -6467,10 +6467,10 @@
     "research_map": "df8da216756f5ad74da3988429b180c725ded9c0189d6d25b155fa8ab450bd30",
     "research_trails": "2e6a76a3974b495906a1764725835ffa3ef47065a304c812f7756fb17166d34e",
     "scholar_readiness": "56308c86901a715c7f12eb956c8c55e2756a89d0c50e88b01677cc916522151a",
-    "catalog": "7fb3acc9e732399a593d2d8add787311d55a443e56b1f5802dd50e2a3e33c52f",
+    "catalog": "4dfe4a42ef1ca8eab1a9e09719598e1538d03a5ba7185fb9f47448775f0c70ae",
     "reconciliation": "364442ea367eb2bcd3a57792c78bcacf3eb16885203b7fee0f44dc739a86ce77",
     "reproducibility": "275c1e52400b24978e8016fdfd9a388ef8ebeeb688937dc3d260d2d7cf97a959",
-    "generated_manifest": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
+    "generated_manifest": "b969f6e1f9fa5deca29d35028905b452ae7529c43b35e7ef2d100daca4a43ad6",
     "current_counts": "7881f746e92007511b561ea55076670faa4a31d8d547a912068ff87511ba5047"
   },
   "source_provenance": {
