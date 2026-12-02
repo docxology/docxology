@@ -2,14 +2,14 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `be8476f1cd5576a04762cd8d5e8ae16c141e0eee`
+Source commit: `b9e53351104ced02e5ebf3aeeebeb26612ede89c`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
 | Applied | 86 |
-| Deferred | 17 |
+| Deferred | 10 |
 | Rejected | 0 |
 
 | Category | Applied | Deferred | Rejected |
@@ -17,14 +17,14 @@ Source commit: `be8476f1cd5576a04762cd8d5e8ae16c141e0eee`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 9 | 1 | 0 |
 | `public_source_observation` | 0 | 6 | 0 |
-| `repository_classification` | 12 | 9 | 0 |
+| `repository_classification` | 12 | 2 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 0 | 1 | 0 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e`)
-- `claims_ledger`: `data/claims.json` (`a38d4e1a23006b9d7396610be3926eef6719944249305d7c889db054e3c979be`)
+- `claims_ledger`: `data/claims.json` (`2b24deacd3227ce2e432bb07930ed404b27046bc696f5c68334bd32348023dcb`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea`)
 - `paired_publications`: `reports/paired_publications_2026-11-20.json` (`dddf4754016d2f6449a6a152d49d2655b6358cdeeae509801dcaf6409e8ec87b`)
@@ -32,7 +32,7 @@ Source commit: `be8476f1cd5576a04762cd8d5e8ae16c141e0eee`
 - `public_source_inventory`: `reports/public_source_inventory_2026-11-30.json` (`c73caf6d2b05ad3d913576ddff87bbd4875d2cd51c9cb252a75430d6d181c07e`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-11-30.json` (`14fe499f7b06e1ff618bd4abc30942f6131a7f237778ba1df7136a99d69f462f`)
-- `repository_classification`: `data/repository-classification.json` (`ad7fd28d46c1b2a921d94253fc1e9df6c2da370a5873eec6dbaeae29a609b89a`)
+- `repository_classification`: `data/repository-classification.json` (`31630c068849f0342ee1e5ec8ef9d50cb53c2e6236f01a750034130be79c4953`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d`)
 
@@ -45,15 +45,8 @@ Source commit: `be8476f1cd5576a04762cd8d5e8ae16c141e0eee`
 - **`public_source_observation` — public-source-observation:GitHub user docxology**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:Zenodo ORCID-linked records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:Zenodo exact-name creator records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
-- **`repository_classification` — repository:ActiveInferenceInstitute/FEP_Evolution**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/Step_By_Step_Active_Inference**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/.github**: The repository remains outside the curated catalog pending a human classification decision.
 - **`repository_classification` — repository:docxology/AI-ConductorBlindSpot**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/Cascadian_Synergetics**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/blake_bimetalism**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/blake_fourfold_synergetics**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/pragmatism_blake**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/py-CIPro**: The repository remains outside the curated catalog pending a human classification decision.
 - **`zenodo_candidate` — zenodo-refresh-incomplete**: The latest successful GitHub–Zenodo pairing report predates the public-source snapshot and cannot be treated as current release evidence.
 
 ## Applied decisions
