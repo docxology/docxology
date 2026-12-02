@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "10447643",
+    "concept_doi": "10.5281/zenodo.10447642",
+    "artifact_doi": "10.5281/zenodo.10447643",
+    "version": "v1",
+    "url": "https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content",
+    "name": "ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf",
+    "bytes": 7272617,
+    "sha256": "b589ea79636e715db8f548f7e4593a4a01f01886b26c2bc333f35e416c28bd9b",
+    "md5": "b1666af222c350f7cd9736d6773f6947",
+    "pages": 167,
+    "storage": "remote primary; acquired review copy not committed",
+    "review_scope": "Streamed size and MD5 match against the registry manifest, PDF header check and all-page extraction; no independent verification of the document's claims."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "cf79f12ab30c1cacc95a62fb7838cc49911e6b7cc38a603757fac916266073c1",
+    "source_pdf_sha256": "b589ea79636e715db8f548f7e4593a4a01f01886b26c2bc333f35e416c28bd9b",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF)",
+    "method": "All 167 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "registry_observation": {
+    "record_id": "10447643",
+    "doi": "10.5281/zenodo.10447643",
+    "conceptdoi": "10.5281/zenodo.10447642",
+    "title": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+    "publication_date": "2023-12-31",
+    "version": "v1",
+    "creators": [
+      {
+        "name": "Fields, Chris",
+        "affiliation": "Allen Discovery Center at Tufts University",
+        "orcid": "0000-0002-4812-0744"
+      },
+      {
+        "name": "Aguirre, Ander",
+        "affiliation": "Ohio State University",
+        "orcid": "0000-0002-6337-8292"
+      },
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      },
+      {
+        "name": "Balzan, Francesco"
+      },
+      {
+        "name": "Berger, Ross"
+      },
+      {
+        "name": "Draguta, David",
+        "affiliation": "Independent",
+        "orcid": "0009-0005-3179-9286"
+      },
+      {
+        "name": "Guénin-Carlut, Avel",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-8239-7264"
+      },
+      {
+        "name": "Hurtado, Ana Magdelena",
+        "affiliation": "Arizona State University",
+        "orcid": "0000-0003-4064-1876"
+      },
+      {
+        "name": "Knight, V. Bleu",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0002-9894-1989"
+      },
+      {
+        "name": "Koles, Kate"
+      },
+      {
+        "name": "Neophytou, Haris",
+        "affiliation": "Interfusion Services",
+        "orcid": "0009-0003-0921-737X"
+      },
+      {
+        "name": "Prior, Corby"
+      },
+      {
+        "name": "Tickles, Dean",
+        "affiliation": "Professional Initiatives Programming",
+        "orcid": "0000-0003-2213-0773"
+      },
+      {
+        "name": "Tennant, Ian",
+        "affiliation": "Anglia Ruskin University",
+        "orcid": "0009-0003-2185-8620"
+      },
+      {
+        "name": "Tolchinsky, Alexey",
+        "affiliation": "George Washington University"
+      },
+      {
+        "name": "Active Inference Institute"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "related_identifiers": [],
+    "files": [
+      {
+        "key": "ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf",
+        "size": 7272617,
+        "checksum": "md5:b1666af222c350f7cd9736d6773f6947"
+      }
+    ],
+    "record_json_sha256": "d964aacc6408639c805216ca10d4d8dc25b6f4f361d04a5faf54a10a0805aa17",
+    "record_json_serialization": "UTF-8 canonical JSON, sort_keys=True, separators comma/colon, ensure_ascii=False; exact GET https://zenodo.org/api/records/10447643 on 2026-12-01."
+  },
+  "description_review": {
+    "status": "candidate_pending_owner_review",
+    "source": "Zenodo record 10447643 metadata.description (depositor text, cc-by-4.0)",
+    "observed": "2026-12-01",
+    "note": "Imported as the paper's candidate abstract. It is the depositor's own record text, not a publisher abstract, and awaits the owner's review before it counts as approved."
+  }
+}

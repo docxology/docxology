@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (219)
+## Papers (221)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -234,6 +234,8 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 217 | [2026_OPHFEP_Synergetics](2026_OPHFEP_Synergetics/) | ✅ | 2026 | OPH, FEP and Synergetics |
 | 218 | [2026_CrossTalk_on_the_Page](2026_CrossTalk_on_the_Page/) | [Zenodo PDF](https://zenodo.org/api/records/24297224/files/CrossTalk-on-the-Page-v0.1.0.pdf/content) | 2026 | CrossTalk_on_the_Page |
 | 219 | [2026_PyCIPro](2026_PyCIPro/) | [Zenodo PDF](https://zenodo.org/api/records/24352380/files/py-CIPro-manuscript.pdf/content) | 2026 | PyCIPro |
+| 220 | [2021_KnowledgeManagementArchipelago](2021_KnowledgeManagementArchipelago/) | [Zenodo PDF](https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content) | 2021 | KnowledgeManagementArchipelago |
+| 221 | [2023_TranscriptPhysicsInformationProcessing](2023_TranscriptPhysicsInformationProcessing/) | [Zenodo PDF](https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content) | 2023 | TranscriptPhysicsInformationProcessing |
 
 ## Scripts
 
