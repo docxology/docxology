@@ -50,6 +50,9 @@ ROOT_RUNTIME_FILES = frozenset(
     {
         "style.css",
         "favicon.ico",
+        "favicon-16.png",
+        "favicon-32.png",
+        "apple-touch-icon.png",
         "robots.txt",
         "sitemap.xml",
         "manifest.json",

@@ -13,6 +13,7 @@ import pytest
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
+import docxology_tools  # noqa: E402,F401  (canonical bootstrap)
 
 
 import validate_repo as vr  # noqa: E402
@@ -47,6 +48,25 @@ def test_validation_scope_excludes_dependency_and_cache_trees_but_keeps_docs():
     )
     assert not vr.is_validation_source_path(Path("node_modules/package/README.md"))
     assert vr.is_validation_source_path(Path("docs/operations/release-integrity.md"))
+
+
+def test_validation_scope_is_independent_of_checkout_parent(tmp_path, monkeypatch):
+    repo = tmp_path / "output" / "checkout"
+    (repo / "output").mkdir(parents=True)
+    monkeypatch.setattr(vr, "REPO_ROOT", repo)
+    (repo / "llms.txt").write_text("", encoding="utf-8")
+    (repo / "index.html").write_text(
+        '<script type="application/ld+json">{}</script><a href="missing.html">Link</a>',
+        encoding="utf-8",
+    )
+    (repo / "output" / "ignored.html").write_text(
+        '<script type="application/ld+json">invalid</script>',
+        encoding="utf-8",
+    )
+
+    vr.validate_json_ld()
+    with pytest.raises(SystemExit, match="index.html.*missing.html"):
+        vr.validate_local_links()
 
 
 def test_release_commit_must_match_candidate_head():
