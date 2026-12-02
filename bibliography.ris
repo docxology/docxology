@@ -3331,3 +3331,39 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 240; docs: papers/2026_PyCIPro/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
+T2  - Zenodo
+DO  - 10.5281/zenodo.24508082
+UR  - https://doi.org/10.5281/zenodo.24508082
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 241; docs: papers/2026_CascadianSynergetics/
+ER  -
+
+TY  - BOOK
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+T2  - Zenodo
+DO  - 10.5281/zenodo.24522522
+UR  - https://doi.org/10.5281/zenodo.24522522
+KW  - Active Inference
+KW  - Book
+N1  - Catalog row 242; docs: not available
+ER  -
+
+TY  - ELEC
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Step-by-Step Active Inference: A modular course in Generalized Notation Notation
+T2  - Zenodo
+DO  - 10.5281/zenodo.24664985
+UR  - https://doi.org/10.5281/zenodo.24664985
+KW  - Active Inference
+KW  - Course
+N1  - Catalog row 243; docs: not available
+ER  -

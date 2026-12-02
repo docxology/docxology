@@ -7882,5 +7882,80 @@
     "publisher": "Zenodo",
     "DOI": "10.5281/zenodo.24352379",
     "URL": "https://doi.org/10.5281/zenodo.24352379"
+  },
+  {
+    "id": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+    "type": "article-journal",
+    "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Paper",
+    "keyword": "Computational; Paper",
+    "note": "Catalog row 241; docs: papers/2026_CascadianSynergetics/",
+    "container-title": "Zenodo",
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.24508082",
+    "URL": "https://doi.org/10.5281/zenodo.24508082"
+  },
+  {
+    "id": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+    "type": "book",
+    "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Book",
+    "keyword": "Active Inference; Book",
+    "note": "Catalog row 242; docs: not available",
+    "container-title": "Zenodo",
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.24522522",
+    "URL": "https://doi.org/10.5281/zenodo.24522522"
+  },
+  {
+    "id": "Friedman2026StepByStepActiveInference243",
+    "type": "webpage",
+    "title": "Step-by-Step Active Inference: A modular course in Generalized Notation Notation",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Course",
+    "keyword": "Active Inference; Course",
+    "note": "Catalog row 243; docs: not available",
+    "container-title": "Zenodo",
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.24664985",
+    "URL": "https://doi.org/10.5281/zenodo.24664985"
   }
 ]
