@@ -2271,6 +2271,12 @@
       "url": "https://github.com/docxology/bond"
     },
     {
+      "id": "software:https://github.com/docxology/cascadian_synergetics",
+      "kind": "software",
+      "label": "docxology/Cascadian_Synergetics",
+      "url": "https://github.com/docxology/Cascadian_Synergetics"
+    },
+    {
       "id": "software:https://github.com/docxology/codomyrmex",
       "kind": "software",
       "label": "docxology/codomyrmex",
@@ -3633,6 +3639,13 @@
       "year": 2026
     },
     {
+      "id": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "kind": "work",
+      "label": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
+      "year": 2026
+    },
+    {
       "id": "work:Friedman2026CodomyrmexArtificialEcologyAgentic206",
       "kind": "work",
       "label": "Codomyrmex: An Artificial Ecology for Agentic Software Development",
@@ -4004,6 +4017,13 @@
       "year": 2026
     },
     {
+      "id": "work:Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "kind": "work",
+      "label": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "url": "/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "year": 2026
+    },
+    {
       "id": "work:Friedman2026RecoveringLLMPersonaAccuracies152",
       "kind": "work",
       "label": "Recovering LLM-Persona Accuracies from Unlabeled Votes",
@@ -4092,6 +4112,13 @@
       "kind": "work",
       "label": "States Change: Blakean Federalism and composition without capture",
       "url": "/works/Friedman2026StatesChangeBlakeanFederalism234.html",
+      "year": 2026
+    },
+    {
+      "id": "work:Friedman2026StepByStepActiveInference243",
+      "kind": "work",
+      "label": "Step-by-Step Active Inference: A modular course in Generalized Notation Notation",
+      "url": "/works/Friedman2026StepByStepActiveInference243.html",
       "year": 2026
     },
     {
@@ -10583,6 +10610,48 @@
       "target": "software:https://github.com/docxology/py-cipro",
       "relation": "Associated software",
       "provenance": "papers/2026_PyCIPro/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "target": "domain:computational",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "target": "software:https://github.com/docxology/cascadian_synergetics",
+      "relation": "Associated software",
+      "provenance": "papers/2026_CascadianSynergetics/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "target": "domain:active inference",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026StepByStepActiveInference243",
+      "target": "domain:active inference",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026StepByStepActiveInference243",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
     }
   ]
 }

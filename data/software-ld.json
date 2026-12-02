@@ -2,7 +2,7 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Daniel Ari Friedman Software",
-    "description": "166 owned repositories and 43 catalogued Active Inference Institute contributions spanning Active Inference, cognitive security, computational biology, and research tools.",
+    "description": "171 owned repositories and 45 catalogued Active Inference Institute contributions spanning Active Inference, cognitive security, computational biology, and research tools.",
     "author": {
         "@type": "Person",
         "name": "Daniel Ari Friedman",
@@ -21,7 +21,7 @@
             },
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-11-30T17:16:21Z",
-            "dateModified": "2026-11-13T17:54:06Z"
+            "dateModified": "2026-12-02T17:19:41Z"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -35,14 +35,14 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-11-12T01:05:25Z",
-            "dateModified": "2026-11-27T07:18:45Z",
+            "dateModified": "2026-12-02T17:19:53Z",
             "keywords": "active-inference, free-energy-principle, holography, markov-blanket, quadray-coordinates, reproducible-research, synergetics"
         },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/CrossTalk-study#software",
             "name": "CrossTalk-study",
-            "description": "CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0",
+            "description": "CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 · Citation DOI",
             "codeRepository": "https://github.com/docxology/CrossTalk-study",
             "author": {
                 "@type": "Person",
@@ -51,8 +51,40 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-11-17T16:14:38Z",
-            "dateModified": "2026-11-30T12:38:27Z",
+            "dateModified": "2026-12-02T16:45:36Z",
             "keywords": "corpus-linguistics, digital-humanities, literature-review, ocr, python, reproducible-research, software-engineering, zenodo"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/Cascadian_Synergetics#software",
+            "name": "Cascadian_Synergetics",
+            "description": "Two browser games and a manuscript on synergetic geometry · Release v0.5.1 · Citation DOI · Software artifact v0.5.1",
+            "codeRepository": "https://github.com/docxology/Cascadian_Synergetics",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/MIT.html",
+            "dateCreated": "2026-11-23T22:45:14Z",
+            "dateModified": "2026-11-29T19:36:42Z",
+            "keywords": "browser-game, buckminster-fuller, game, quadray, synergetics, threejs"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/py-CIPro#software",
+            "name": "py-CIPro",
+            "description": "Python interface to the CIPro Wolfram Language package for exact complete-intersection Calabi–Yau calculations · Release v0.9.3 · Citation DOI · Software artifact v0.9.3",
+            "codeRepository": "https://github.com/docxology/py-CIPro",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/GPL-3.0.html",
+            "dateCreated": "2026-11-17T17:47:19Z",
+            "dateModified": "2026-11-26T23:54:24Z",
+            "keywords": "algebraic-geometry, calabi-yau, mathematics, python, reproducible-research, sympy, wolfram-language, zenodo"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -67,14 +99,14 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-18T16:48:46Z",
-            "dateModified": "2026-11-30T15:23:57Z",
+            "dateModified": "2026-12-02T18:26:59Z",
             "keywords": "agents-md, ai-agents, computational-research, github-template, latex, multi-project, pandoc, pdf-generation, project-template, provenance, pytest, python, reproducible-research, research-template, steganography, uv, zenodo"
         },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/codomyrmex#software",
             "name": "codomyrmex",
-            "description": "AI-native modular coding workspace — 100+ modules, 500+ MCP tools, 21K+ zero-mock tests, multi-agent orchestration (Claude/Gemini/GPT), PAI integration · Citation DOI",
+            "description": "AI-native modular coding workspace — 100+ modules, 500+ MCP tools, 21K+ zero-mock tests, multi-agent orchestration (Claude/Gemini/GPT), PAI integration · Citation DOI · Release v1.3.1",
             "codeRepository": "https://github.com/docxology/codomyrmex",
             "author": {
                 "@type": "Person",
@@ -83,7 +115,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-16T17:45:28Z",
-            "dateModified": "2026-11-30T15:36:33Z",
+            "dateModified": "2026-12-02T18:36:44Z",
             "keywords": "agents, ai-agents, automation, code-analysis, coding-agent, developer-tools, llm, mcp, mcp-server, model-context-protocol, multi-agent, orchestration, python, rag, security, static-analysis, uv, zero-mock"
         },
         {
@@ -106,7 +138,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/QuadCraft#software",
             "name": "QuadCraft",
-            "description": "Tetrahedral voxel game in C++/OpenGL and a JavaScript browser game portfolio, with deterministic simulation, geometry-aware collision and picking, and conservative graph transport · Release v0.6.0 · Software DOI",
+            "description": "Tetrahedral voxel game in C++/OpenGL and a JavaScript browser game portfolio, with deterministic simulation, geometry-aware collision and picking, and conservative graph transport · Release v0.6.0 · Software DOI · Software artifact v0.6.0",
             "codeRepository": "https://github.com/docxology/QuadCraft",
             "author": {
                 "@type": "Person",
@@ -115,7 +147,7 @@
             "programmingLanguage": "JavaScript",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-03-19T15:05:45Z",
-            "dateModified": "2026-11-27T11:01:03Z",
+            "dateModified": "2026-12-02T15:35:38Z",
             "keywords": "3d, buckminster-fuller, computational-geometry, cpp, game, game-engine, geometry, javascript, marching-tetrahedra, minecraft, open-source, opengl, procedural-generation, quadray, quadray-coordinates, synergetics, tetrahedra, tetrahedral, voxel, voxel-engine",
             "sameAs": "https://doi.org/10.5281/zenodo.16887767"
         },
@@ -148,7 +180,7 @@
             "programmingLanguage": "TypeScript",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-03T16:01:58Z",
-            "dateModified": "2026-11-30T05:04:00Z",
+            "dateModified": "2026-12-02T15:35:39Z",
             "keywords": "biography, d3js, data-visualization, fastify, graph-database, history, knowledge-graph, neo4j, open-source, osint, react, timeline, typescript, visualization"
         },
         {
@@ -196,7 +228,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2025-03-13T21:48:13Z",
-            "dateModified": "2026-11-26T23:05:18Z",
+            "dateModified": "2026-12-01T23:50:33Z",
             "keywords": "active-inference, causal-inference, free-energy-principle, information-theory, markov-blanket, python, pytorch, time-series"
         },
         {
@@ -252,7 +284,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/QuadMath#software",
             "name": "QuadMath",
-            "description": "Quadray-coordinate computation and TeX research documentation, with exact rational geometry, harmonic extension, conservative graph transport, and selected Lean proofs · Release 0.7.0 · Software DOI",
+            "description": "Quadray-coordinate computation and TeX research documentation, with exact rational geometry, harmonic extension, conservative graph transport, and selected Lean proofs · Release 0.7.0 · Software DOI · Software artifact v0.7.0",
             "codeRepository": "https://github.com/docxology/QuadMath",
             "author": {
                 "@type": "Person",
@@ -261,7 +293,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-10T23:07:49Z",
-            "dateModified": "2026-11-27T04:09:40Z",
+            "dateModified": "2026-12-02T16:45:49Z",
             "keywords": "buckminster-fuller, geometry, lattice, mathematics, python, quadray, reproducible-research, synergetics, zenodo",
             "sameAs": "https://doi.org/10.5281/zenodo.16887790"
         },
@@ -327,7 +359,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-03-13T16:31:42Z",
-            "dateModified": "2026-11-29T22:32:03Z",
+            "dateModified": "2026-12-02T13:57:53Z",
             "keywords": "buckminster-fuller, computational-geometry, coordinate-systems, matplotlib, numpy, polyhedra, python, quadray, synergetics"
         },
         {
@@ -375,7 +407,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-08-22T19:56:27Z",
-            "dateModified": "2026-11-30T17:20:14Z",
+            "dateModified": "2026-12-01T23:15:51Z",
             "keywords": "dynamical-systems, formal-verification, lean4, mathematics, number-theory, proofs, python, theorem-proving, visualization"
         },
         {
@@ -421,7 +453,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2025-03-04T01:03:57Z",
-            "dateModified": "2026-11-30T04:04:39Z",
+            "dateModified": "2026-12-02T15:35:29Z",
             "keywords": "d3js, graphml, javascript, knowledge-graph, nodejs, npm, obsidian, semantic-search, vector-embeddings"
         },
         {
@@ -486,7 +518,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-11-30T17:16:23Z",
-            "dateModified": "2026-11-30T17:17:58Z"
+            "dateModified": "2026-12-02T12:00:12Z"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -525,7 +557,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_newspaper#software",
             "name": "template_newspaper",
-            "description": "The Triplicate data-driven large-format newspaper layout engine · Zenodo · Site",
+            "description": "The Triplicate data-driven large-format newspaper layout engine · Zenodo · Site · Release v1.0.3 · Software artifact v1.0.3",
             "codeRepository": "https://github.com/docxology/template_newspaper",
             "author": {
                 "@type": "Person",
@@ -534,7 +566,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-03T22:21:57Z",
-            "dateModified": "2026-11-30T02:09:22Z",
+            "dateModified": "2026-12-02T17:37:13Z",
             "keywords": "newspaper, pdf-generation, pillow, print-design, pytest, python, reportlab, reproducible-research, research-template, typesetting, uv",
             "url": "https://docxology.github.io/template_newspaper/",
             "sameAs": "https://doi.org/10.5281/zenodo.20533675"
@@ -680,7 +712,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-03-15T15:58:51Z",
-            "dateModified": "2026-11-27T00:31:53Z",
+            "dateModified": "2026-12-02T18:50:10Z",
             "keywords": "active-inference, case-grammar, category-theory, computational-linguistics, discopy, linguistics, python, string-diagrams, topos-theory"
         },
         {
@@ -822,7 +854,7 @@
             "programmingLanguage": "Go",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-09-22T13:41:58Z",
-            "dateModified": "2026-11-30T04:19:59Z",
+            "dateModified": "2026-12-02T15:09:32Z",
             "keywords": "active-inference, agents, bayesian-inference, cognitive-modeling, free-energy-principle, golang, gonum, pomdp, robotics"
         },
         {
@@ -871,7 +903,7 @@
             "programmingLanguage": "JavaScript",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-06T19:09:29Z",
-            "dateModified": "2026-11-26T21:50:50Z",
+            "dateModified": "2026-12-02T15:53:15Z",
             "keywords": "cost-analysis, gpu, inference, javascript, llm, matplotlib, python, roi-calculator, self-hosting"
         },
         {
@@ -903,7 +935,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-09T23:15:48Z",
-            "dateModified": "2026-11-29T20:26:17Z",
+            "dateModified": "2026-12-02T17:35:58Z",
             "keywords": "cli, container-format, documentation, fastapi, file-format, markdown, multilingual, python, translation, versioning",
             "sameAs": "https://doi.org/10.5281/zenodo.21513254"
         },
@@ -953,7 +985,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-06-03T18:30:48Z",
-            "dateModified": "2026-11-29T15:32:40Z",
+            "dateModified": "2026-12-02T12:51:52Z",
             "keywords": "education, epub, latex, pandoc, publishing, pytest, python, reproducible-research, research-template, scaffold, textbook, uv",
             "url": "https://docxology.github.io/template_textbook/",
             "sameAs": "https://doi.org/10.5281/zenodo.20533125"
@@ -977,7 +1009,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/symergetics#software",
             "name": "symergetics",
-            "description": "Computational synergetics for Quadray and IVM coordinates, with exact polyhedral metrics, solid mass centroids, and computed scientific visualizations · Release 1.4.0 · Software DOI",
+            "description": "Computational synergetics for Quadray and IVM coordinates, with exact polyhedral metrics, solid mass centroids, and computed scientific visualizations · Release 1.4.0 · Software DOI · Software artifact v1.4.0",
             "codeRepository": "https://github.com/docxology/symergetics",
             "author": {
                 "@type": "Person",
@@ -1027,7 +1059,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/realizing_emptiness#software",
             "name": "realizing_emptiness",
-            "description": "GNN-declared categorical and finite-model operational surrogates; v3.0.0 retains source-bound mathematical controls without physical quantum, clinical or practice-efficacy validation · Citation DOI · Software archive",
+            "description": "GNN-declared categorical and finite-model operational surrogates; v3.0.1 retains source-bound mathematical controls without physical quantum, clinical or practice-efficacy validation · Citation DOI · Software archive · Release v3.0.1 · Software artifact v3.0.1",
             "codeRepository": "https://github.com/docxology/realizing_emptiness",
             "author": {
                 "@type": "Person",
@@ -1143,7 +1175,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_data_descriptor#software",
             "name": "template_data_descriptor",
-            "description": "Data Descriptor Template: schema, file inventory, provenance, and release-readiness contract for dataset papers. Exemplar from the docxology/template research monorepo. · Software DOI",
+            "description": "Data Descriptor Template: schema, file inventory, provenance, and release-readiness contract for dataset papers. Exemplar from the docxology/template research monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
             "codeRepository": "https://github.com/docxology/template_data_descriptor",
             "author": {
                 "@type": "Person",
@@ -1151,7 +1183,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2026-07-10T19:14:21Z",
-            "dateModified": "2026-11-28T21:36:38Z",
+            "dateModified": "2026-12-02T16:00:28Z",
             "keywords": "data-publishing, data-quality, fair-data, jsonschema, metadata, pytest, python, reproducible-research, research-template, uv, zenodo",
             "sameAs": "https://doi.org/10.5281/zenodo.21298883"
         },
@@ -1168,7 +1200,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-30T23:00:16Z",
-            "dateModified": "2026-11-30T08:03:22Z",
+            "dateModified": "2026-12-02T12:26:21Z",
             "keywords": "dag, laboratory-automation, methods, protocols, provenance, pytest, python, reproducible-research, research-template, uv",
             "url": "https://docxology.github.io/template_methods_paper/",
             "sameAs": "https://doi.org/10.5281/zenodo.21086548"
@@ -1177,7 +1209,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_search_project#software",
             "name": "template_search_project",
-            "description": "Private project mirror for archive/template_search_project in docxology/projects. · Software DOI",
+            "description": "Public archive of the project search template. · Software DOI · Release v0.1 · Software artifact v0.1",
             "codeRepository": "https://github.com/docxology/template_search_project",
             "author": {
                 "@type": "Person",
@@ -1228,7 +1260,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/thalia#software",
             "name": "thalia",
-            "description": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture — a typed agentic harness for reproducible long-context memory experiments · Zenodo · Software DOI",
+            "description": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture — a typed agentic harness for reproducible long-context memory experiments · Zenodo · Software DOI · Software artifact v0.4.0",
             "codeRepository": "https://github.com/docxology/thalia",
             "author": {
                 "@type": "Person",
@@ -1237,7 +1269,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-01T21:39:18Z",
-            "dateModified": "2026-11-27T04:47:44Z",
+            "dateModified": "2026-12-02T18:34:40Z",
             "keywords": "agents, bm25, dspy, llm, memory, prompt-optimization, python, rag, retrieval, sqlite",
             "sameAs": "https://doi.org/10.5281/zenodo.24061758"
         },
@@ -1276,7 +1308,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/EntoLaw#software",
             "name": "EntoLaw",
-            "description": "A source-anchored, reproducible field map of entomological law · Zenodo",
+            "description": "A source-anchored, reproducible field map of entomological law · Citation DOI · Release v1.1.0 · Software artifact v1.1.0",
             "codeRepository": "https://github.com/docxology/EntoLaw",
             "author": {
                 "@type": "Person",
@@ -1285,8 +1317,7 @@
             "programmingLanguage": "HTML",
             "dateCreated": "2026-07-02T16:48:35Z",
             "dateModified": "2026-11-30T00:00:10Z",
-            "keywords": "entomology, forensic-entomology, insects, law, legal-tech, python, reference, regulation, yaml",
-            "sameAs": "https://doi.org/10.5281/zenodo.21137276"
+            "keywords": "entomology, forensic-entomology, insects, law, legal-tech, python, reference, regulation, yaml"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -1309,7 +1340,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/alphacogant#software",
             "name": "alphacogant",
-            "description": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference — GNN-via-COGANT model of the AlphaFund Economic World Model · Zenodo · Release v1.3.2 · Software version DOI",
+            "description": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference — GNN-via-COGANT model of the AlphaFund Economic World Model · Zenodo · Release v1.3.2 · Software version DOI · Software artifact v1.3.2",
             "codeRepository": "https://github.com/docxology/alphacogant",
             "author": {
                 "@type": "Person",
@@ -1369,7 +1400,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-06T23:04:03Z",
-            "dateModified": "2026-11-29T15:48:57Z",
+            "dateModified": "2026-12-02T18:10:22Z",
             "keywords": "autopoiesis, code-generation, determinism, metaprogramming, provenance, pytest, python, reproducible-research, research-template, uv",
             "sameAs": "https://doi.org/10.5281/zenodo.21227869"
         },
@@ -1386,7 +1417,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T18:34:15Z",
-            "dateModified": "2026-11-30T06:51:34Z",
+            "dateModified": "2026-12-02T18:13:58Z",
             "keywords": "ai-agents, automated-research, machine-learning, provenance, pytest, python, reproducible-research, research-template, uv",
             "url": "https://docxology.github.io/template_autoresearch_project/",
             "sameAs": "https://doi.org/10.5281/zenodo.20417016"
@@ -1422,7 +1453,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-30T22:46:30Z",
-            "dateModified": "2026-11-29T09:24:12Z",
+            "dateModified": "2026-12-02T16:05:15Z",
             "keywords": "data-science, exploratory-data-analysis, jupyter, notebook, pandas, pytest, python, reproducible-research, research-template, uv",
             "url": "https://docxology.github.io/template_eda_notebook/",
             "sameAs": "https://doi.org/10.5281/zenodo.21086292"
@@ -1431,7 +1462,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_formal#software",
             "name": "template_formal",
-            "description": "Illegal States, Mostly Unrepresentable: strongly typed multiagent colony exemplar (session-typed protocols, affine resource handles, Lean/TLA+ side-specs). From the docxology/template monorepo. · Software DOI",
+            "description": "Illegal States, Mostly Unrepresentable: strongly typed multiagent colony exemplar (session-typed protocols, affine resource handles, Lean/TLA+ side-specs). From the docxology/template monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
             "codeRepository": "https://github.com/docxology/template_formal",
             "author": {
                 "@type": "Person",
@@ -1440,7 +1471,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-10T19:14:23Z",
-            "dateModified": "2026-11-29T10:41:55Z",
+            "dateModified": "2026-12-02T16:38:28Z",
             "keywords": "active-inference, formal-methods, lean4, multi-agent, mypy, pytest, python, reproducible-research, research-template, tla-plus, type-safety, uv",
             "sameAs": "https://doi.org/10.5281/zenodo.21298885"
         },
@@ -1457,7 +1488,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-26T13:50:56Z",
-            "dateModified": "2026-11-30T11:30:36Z",
+            "dateModified": "2026-12-02T15:35:22Z",
             "keywords": "citation-analysis, editing, manuscript, networkx, pytest, python, quality-assurance, reproducible-research, research-template, uv",
             "sameAs": "https://doi.org/10.5281/zenodo.20931955"
         },
@@ -1482,7 +1513,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_pools_rules_tools#software",
             "name": "template_pools_rules_tools",
-            "description": "Pools, Rules, and Tools: a template-integrated resource architecture exemplar (fonds/rules/tools resource pools). From the docxology/template research monorepo. · Software DOI",
+            "description": "Pools, Rules, and Tools: a template-integrated resource architecture exemplar (fonds/rules/tools resource pools). From the docxology/template research monorepo. · Software DOI · Release v1.0.0 · Software artifact v1.0.0",
             "codeRepository": "https://github.com/docxology/template_pools_rules_tools",
             "author": {
                 "@type": "Person",
@@ -1516,7 +1547,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_redacted_report#software",
             "name": "template_redacted_report",
-            "description": "Redacted Report Template: disclosure control and release-audit exemplar (classification ceiling, redaction ledger, mosaic-risk checks). From the docxology/template monorepo. · Software DOI",
+            "description": "Redacted Report Template: disclosure control and release-audit exemplar (classification ceiling, redaction ledger, mosaic-risk checks). From the docxology/template monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
             "codeRepository": "https://github.com/docxology/template_redacted_report",
             "author": {
                 "@type": "Person",
@@ -1532,7 +1563,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_registered_report#software",
             "name": "template_registered_report",
-            "description": "Registered Report Template: preregistration, deviations, and claim boundaries for confirmatory research. From the docxology/template research monorepo. · Software DOI",
+            "description": "Registered Report Template: preregistration, deviations, and claim boundaries for confirmatory research. From the docxology/template research monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
             "codeRepository": "https://github.com/docxology/template_registered_report",
             "author": {
                 "@type": "Person",
@@ -1540,7 +1571,7 @@
             },
             "programmingLanguage": "HTML",
             "dateCreated": "2026-07-10T19:14:31Z",
-            "dateModified": "2026-11-30T03:56:29Z",
+            "dateModified": "2026-12-02T15:35:20Z",
             "keywords": "metascience, open-science, preregistration, pytest, python, registered-report, replication, reproducible-research, research-template, uv",
             "sameAs": "https://doi.org/10.5281/zenodo.21298892"
         },
@@ -1592,7 +1623,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-05-27T21:32:50Z",
-            "dateModified": "2026-11-28T04:37:12Z",
+            "dateModified": "2026-12-02T12:31:18Z",
             "keywords": "meta, provenance, publishing, pytest, python, reproducible-research, research-template, self-documenting, uv, zenodo",
             "url": "https://docxology.github.io/template_template/",
             "sameAs": "https://doi.org/10.5281/zenodo.20419007"
@@ -1601,7 +1632,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_bioinformatics_project#software",
             "name": "template_bioinformatics_project",
-            "description": "template_bioinformatics_project — Active Inference / research exemplar repository",
+            "description": "template_bioinformatics_project — Active Inference / research exemplar repository · Release v0.1.0 · Software artifact v0.1.0",
             "codeRepository": "https://github.com/docxology/template_bioinformatics_project",
             "author": {
                 "@type": "Person",
@@ -1611,7 +1642,8 @@
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-14T23:31:40Z",
             "dateModified": "2026-11-28T11:02:17Z",
-            "keywords": "bioinformatics, data-management, project-template, python, reproducible-research, scaffold"
+            "keywords": "bioinformatics, data-management, project-template, python, reproducible-research, scaffold",
+            "sameAs": "https://zenodo.org/records/24625811"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -1750,7 +1782,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-09-05T19:07:53Z",
-            "dateModified": "2026-11-27T19:58:49Z",
+            "dateModified": "2026-12-02T18:42:27Z",
             "keywords": "docxology-line-set, python, reproducible-research, research-instrument",
             "sameAs": "https://doi.org/10.5281/zenodo.24069456"
         },
@@ -1774,7 +1806,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/template_advanced_literature_review#software",
             "name": "template_advanced_literature_review",
-            "description": "Advanced multi-phase literature-review pipeline exemplar with iterative search refinement, multi-phrase querying, and deterministic synthesis",
+            "description": "Advanced multi-phase literature-review pipeline exemplar with iterative search refinement, multi-phrase querying, and deterministic synthesis · Release v0.1.0 · Software artifact v0.1.0",
             "codeRepository": "https://github.com/docxology/template_advanced_literature_review",
             "author": {
                 "@type": "Person",
@@ -1783,7 +1815,8 @@
             "programmingLanguage": "Python",
             "dateCreated": "2026-07-23T16:24:06Z",
             "dateModified": "2026-11-30T08:13:54Z",
-            "keywords": "arxiv, bibliometrics, literature-review, networkx, openalex, pytest, python, reproducible-research, research-template, uv"
+            "keywords": "arxiv, bibliometrics, literature-review, networkx, openalex, pytest, python, reproducible-research, research-template, uv",
+            "sameAs": "https://zenodo.org/records/24636916"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -1836,7 +1869,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/rikishi#software",
             "name": "rikishi",
-            "description": "SUMO ontology operator, reasoning workbench, source-bound FEP connections, and reproducible manuscript · Citation DOI · Software archive",
+            "description": "SUMO ontology operator, reasoning workbench, source-bound FEP connections, and reproducible manuscript · Citation DOI · Software archive · Release v1.1.0 · Software artifact v1.1.0",
             "codeRepository": "https://github.com/docxology/rikishi",
             "author": {
                 "@type": "Person",
@@ -1868,7 +1901,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/docxplus#software",
             "name": "docxplus",
-            "description": "docxplus — the Intelligent Document Container: format, tools, and formal specification · Zenodo · Release v2.3.0 · Software version DOI",
+            "description": "docxplus — the Intelligent Document Container: format, tools, and formal specification · Zenodo · Release v2.3.0 · Software version DOI · Software artifact v2.3.0",
             "codeRepository": "https://github.com/docxology/docxplus",
             "author": {
                 "@type": "Person",
@@ -1877,7 +1910,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-13T17:50:20Z",
-            "dateModified": "2026-11-27T08:19:45Z",
+            "dateModified": "2026-12-02T16:18:16Z",
             "keywords": "aes-gcm, cryptography, document-security, docx, ed25519, merkle-tree, odt, ooxml, provenance, python, steganography",
             "sameAs": "https://doi.org/10.5281/zenodo.21983948"
         },
@@ -1928,7 +1961,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-25T17:38:44Z",
-            "dateModified": "2026-11-30T14:43:02Z",
+            "dateModified": "2026-12-02T16:45:49Z",
             "keywords": "arima, forecasting, granger-causality, machine-learning, python, sktime, stationarity, statistics, time-series"
         },
         {
@@ -1992,7 +2025,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-09-08T22:27:05Z",
-            "dateModified": "2026-11-28T23:07:38Z",
+            "dateModified": "2026-12-02T16:44:00Z",
             "keywords": "education, lattice, open-educational-resources, synergetics, textbook"
         },
         {
@@ -2048,7 +2081,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/active_inference_meta_pragmatic#software",
             "name": "active_inference_meta_pragmatic",
-            "description": "Meta-pragmatic active inference with executable GNN models, exact categorical inference and bounded synthetic sensor/action studies · Citation DOI",
+            "description": "Meta-pragmatic active inference with executable GNN models, exact categorical inference and bounded synthetic sensor/action studies · Citation DOI · Release v1.0.1",
             "codeRepository": "https://github.com/docxology/active_inference_meta_pragmatic",
             "author": {
                 "@type": "Person",
@@ -2140,6 +2173,48 @@
         },
         {
             "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/blake_bimetalism#software",
+            "name": "blake_bimetalism",
+            "description": "William Blake, Bimetallic Meta-stability, and the Architecture of Value — manuscript source · Citation DOI",
+            "codeRepository": "https://github.com/docxology/blake_bimetalism",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "TeX",
+            "dateCreated": "2026-06-12T13:45:46Z",
+            "dateModified": "2026-11-30T19:48:21Z"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/blake_fourfold_synergetics#software",
+            "name": "blake_fourfold_synergetics",
+            "description": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing — manuscript source · Citation DOI",
+            "codeRepository": "https://github.com/docxology/blake_fourfold_synergetics",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "HTML",
+            "dateCreated": "2026-07-15T12:57:38Z",
+            "dateModified": "2026-12-02T16:45:48Z"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/docxology/pragmatism_blake#software",
+            "name": "pragmatism_blake",
+            "description": "Before Pragmatism Had a Name: Blake's America A Prophecy — manuscript source · Citation DOI",
+            "codeRepository": "https://github.com/docxology/pragmatism_blake",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "Python",
+            "dateCreated": "2026-06-12T13:49:51Z",
+            "dateModified": "2026-12-02T12:20:14Z"
+        },
+        {
+            "@type": "SoftwareSourceCode",
             "@id": "https://github.com/docxology/reno-nv-intel#software",
             "name": "reno-nv-intel",
             "description": "Composable Reno civic intelligence using region-intel, retained public evidence and reproducible template manuscripts · Site",
@@ -2166,7 +2241,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-11-03T16:40:47Z",
-            "dateModified": "2026-11-26T22:30:42Z",
+            "dateModified": "2026-12-02T16:04:17Z",
             "keywords": "audit, critical-review, python, red-team, research-integrity"
         },
         {
@@ -2326,7 +2401,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:09Z",
-            "dateModified": "2026-11-30T00:44:11Z",
+            "dateModified": "2026-12-01T23:51:14Z",
             "keywords": "film-analysis, james-bond, project-bond, python, simulation"
         },
         {
@@ -2708,8 +2783,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-11-07T14:26:39Z",
-            "dateModified": "2026-11-30T11:50:50Z",
+            "dateModified": "2026-12-01T00:15:38Z",
             "keywords": "active-inference, archive, dataset, open-data, speaker-diarization, video-transcripts, youtube",
             "url": "https://activeinferenceinstitute.github.io/ActiveInferenceJournal/",
             "sameAs": "https://doi.org/10.5281/zenodo.21074926"
@@ -2727,14 +2803,14 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-19T17:35:28Z",
-            "dateModified": "2026-11-30T15:27:53Z",
+            "dateModified": "2026-11-30T21:21:00Z",
             "keywords": "active-inference, free-energy-principle, predictive-coding, python, textbook, variational-inference"
         },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation#software",
             "name": "Generalized_Notation_Notation",
-            "description": "GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB · Citation DOI · Current software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive",
+            "description": "GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Current software version 5.4.1 · GitHub release v5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
             "author": {
                 "@type": "Person",
@@ -2743,8 +2819,8 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2023-04-02T19:45:34Z",
-            "dateModified": "2026-11-30T17:13:51Z",
-            "keywords": "active, active-inference, active-inference-notation, inference",
+            "dateModified": "2026-12-02T15:05:38Z",
+            "keywords": "active, active-inference, active-inference-notation, free-energy-principle, generalized-notation-notation, generative-models, inference, python, state-space-models",
             "sameAs": "https://doi.org/10.5281/zenodo.19600217"
         },
         {
@@ -2760,7 +2836,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2022-02-18T17:54:38Z",
-            "dateModified": "2026-11-30T15:54:08Z",
+            "dateModified": "2026-11-30T21:03:33Z",
             "keywords": "active, active-inference, agent-based-modeling, cadcad, expected-free-energy, generative-model, grid-world, inference, python, radcad, reproducible-research, simulation"
         },
         {
@@ -2774,8 +2850,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2024-04-04T19:21:29Z",
-            "dateModified": "2026-11-30T16:07:34Z",
+            "dateModified": "2026-12-02T15:05:39Z",
             "keywords": "active-inference, ant-colony-optimization, free-energy-principle, multi-agent-systems, python, swarm-intelligence, variational-inference"
         },
         {
@@ -2791,14 +2868,14 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-02-17T17:46:31Z",
-            "dateModified": "2026-11-30T14:57:05Z",
+            "dateModified": "2026-12-01T11:05:41Z",
             "keywords": "active-inference, expected-free-energy, free-energy-principle, generative-model, pomdp, python"
         },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/GEO_INFER#software",
             "name": "GEO_INFER",
-            "description": "Geospatial Active Inference — applying free energy minimization to geographic systems, spatial planning, and bioregional intelligence",
+            "description": "Geospatial Active Inference — applying free energy minimization to geographic systems, spatial planning, and bioregional intelligence (AGPL-3.0-only) · Release v0.5.0",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/GEO_INFER",
             "author": {
                 "@type": "Person",
@@ -2807,7 +2884,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/AGPL-3.0.html",
             "dateCreated": "2025-05-13T14:17:56Z",
-            "dateModified": "2026-11-30T16:57:24Z",
+            "dateModified": "2026-12-02T15:25:43Z",
             "keywords": "active-inference, agent-workflows, bayesian-inference, domain-modeling, geospatial, h3, monorepo, python, reproducible-research, spatial-analysis, uv"
         },
         {
@@ -2821,8 +2898,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2021-03-01T16:12:21Z",
-            "dateModified": "2026-11-30T14:34:13Z",
+            "dateModified": "2026-12-01T02:27:47Z",
             "keywords": "active, active-inference, controlled-vocabulary, dataset, free-energy-principle, inference, knowledge-graph, ontology, taxonomy",
             "sameAs": "https://doi.org/10.5281/zenodo.7972289"
         },
@@ -2830,15 +2908,16 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/CEREBRUM#software",
             "name": "CEREBRUM",
-            "description": "Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling — grammatical case framework for compositional cognitive models · Zenodo",
+            "description": "Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling — grammatical case framework for compositional cognitive models · Zenodo · Release 1.4 · Software version DOI",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/CEREBRUM",
             "author": {
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2025-04-07T22:46:41Z",
-            "dateModified": "2026-11-30T15:25:03Z",
+            "dateModified": "2026-12-02T15:22:22Z",
             "keywords": "active-inference, bayesian-inference, case-based-reasoning, cognitive-modeling, free-energy-principle, python",
             "sameAs": "https://doi.org/10.5281/zenodo.15170907"
         },
@@ -2846,7 +2925,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/Symposium#software",
             "name": "Symposium",
-            "description": "Applied Active Inference Symposium materials — talks, workshops, proceedings, and collaborative session artifacts from annual Applied AIF symposia · Site",
+            "description": "Applied Active Inference Symposium materials — talks, workshops, proceedings, and collaborative session artifacts from annual Applied AIF symposia · Site · Presenter program release v3.4.0 · Program citation DOI · Program PDF edition v3.4.0",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/Symposium",
             "author": {
                 "@type": "Person",
@@ -2855,7 +2934,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-11-05T19:42:21Z",
-            "dateModified": "2026-11-30T11:52:20Z",
+            "dateModified": "2026-12-01T01:39:01Z",
             "keywords": "active-inference, documentation, github-pages, llm, open-science, python, research, research-methods, scientific-workflows, symposium, visualization",
             "url": "https://activeinferenceinstitute.github.io/Symposium/"
         },
@@ -2870,8 +2949,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-02-08T19:49:40Z",
-            "dateModified": "2026-11-30T16:51:50Z",
+            "dateModified": "2026-12-02T15:04:58Z",
             "keywords": "active-inference, curriculum, education, free-energy-principle, k-12, python"
         },
         {
@@ -2887,7 +2967,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2022-11-07T14:21:08Z",
-            "dateModified": "2026-11-30T13:20:01Z",
+            "dateModified": "2026-12-02T15:36:18Z",
             "keywords": "python, rag, transcription, video-processing, whisper, youtube",
             "sameAs": "https://doi.org/10.5281/zenodo.7752714"
         },
@@ -2903,7 +2983,7 @@
             },
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2023-05-12T16:23:23Z",
-            "dateModified": "2026-11-30T13:41:05Z",
+            "dateModified": "2026-11-30T21:05:23Z",
             "keywords": "active, active-inference, applied-category-theory, category, category-theory, curriculum, free-energy-principle, inference, mathematics"
         },
         {
@@ -2919,7 +2999,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-03-01T00:25:54Z",
-            "dateModified": "2026-11-30T15:39:16Z",
+            "dateModified": "2026-12-01T01:31:03Z",
             "keywords": "active-inference, decentralized-science, free-energy-principle, knowledge-graph, ontology, python, schema, yaml",
             "sameAs": "https://doi.org/10.5281/zenodo.7484994"
         },
@@ -2934,8 +3014,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Julia",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-04-29T13:45:33Z",
-            "dateModified": "2026-11-30T17:11:48Z",
+            "dateModified": "2026-12-01T00:16:55Z",
             "keywords": "active-inference, free-energy-principle, julia, jupyter, reading-group, textbook"
         },
         {
@@ -2949,8 +3030,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2025-03-14T16:00:58Z",
-            "dateModified": "2026-11-30T11:59:56Z",
+            "dateModified": "2026-12-01T01:42:17Z",
             "keywords": "knowledge-graph, llms, react, research-tools, typescript",
             "url": "https://research-discovery-engine.vercel.app",
             "sameAs": "https://doi.org/10.5281/zenodo.15084931"
@@ -2966,8 +3048,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2024-12-15T22:23:59Z",
-            "dateModified": "2026-11-30T08:18:45Z",
+            "dateModified": "2026-12-02T12:51:00Z",
             "keywords": "active-inference, curriculum, education, free-energy-principle, python",
             "sameAs": "https://doi.org/10.5281/zenodo.17047617"
         },
@@ -2982,8 +3065,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-04-07T20:10:34Z",
-            "dateModified": "2026-11-30T17:11:37Z",
+            "dateModified": "2026-12-01T00:17:28Z",
             "keywords": "active-inference, bibliometrics, free-energy-principle, knowledge-graph, llm, meta-analysis, nanopublications, reproducible-research",
             "sameAs": "https://doi.org/10.5281/zenodo.19461934"
         },
@@ -2998,8 +3082,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Jupyter Notebook",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-02-09T13:07:24Z",
-            "dateModified": "2026-11-30T15:40:03Z",
+            "dateModified": "2026-12-01T00:16:22Z",
             "keywords": "active-inference, free-energy-principle, literature-review, ontology, pubmed, research-data",
             "sameAs": "https://doi.org/10.5281/zenodo.7449027"
         },
@@ -3007,7 +3092,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/fep_formal#software",
             "name": "fep_formal",
-            "description": "Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive",
+            "description": "Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.1.0 · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive · Software artifact v2.1.0",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/fep_formal",
             "author": {
                 "@type": "Person",
@@ -3015,7 +3100,7 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-04-14T13:33:35Z",
-            "dateModified": "2026-11-30T16:38:55Z",
+            "dateModified": "2026-12-02T15:04:23Z",
             "keywords": "active-inference, bayesian-mechanics, formal-verification, free-energy-principle, information-geometry, lean4, theorem-proving",
             "sameAs": "https://doi.org/10.5281/zenodo.23196891"
         },
@@ -3032,7 +3117,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-10-31T14:24:22Z",
-            "dateModified": "2026-11-30T04:23:10Z",
+            "dateModified": "2026-12-01T01:47:13Z",
             "keywords": "active-inference, ecology, free-energy-principle, pymdp, python, reproducible-research, simulation"
         },
         {
@@ -3048,7 +3133,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-12T14:40:06Z",
-            "dateModified": "2026-11-30T07:46:46Z",
+            "dateModified": "2026-12-01T11:09:58Z",
             "keywords": "active-inference, mcp-server, model-context-protocol, pymdp, python, rest-api"
         },
         {
@@ -3064,7 +3149,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T21:43:07Z",
-            "dateModified": "2026-11-30T11:51:14Z",
+            "dateModified": "2026-12-01T01:41:42Z",
             "keywords": "active-inference, formal-verification, free-energy-principle, lean4, pymdp, variational-inference",
             "sameAs": "https://doi.org/10.5281/zenodo.20418904"
         },
@@ -3081,7 +3166,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-18T12:10:13Z",
-            "dateModified": "2026-11-30T16:00:46Z",
+            "dateModified": "2026-12-01T11:02:31Z",
             "keywords": "active-inference, free-energy-principle, knowledge-distillation, pymdp, reinforcement-learning, variational-inference"
         },
         {
@@ -3097,14 +3182,14 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-02-15T14:09:56Z",
-            "dateModified": "2026-11-30T15:34:29Z",
+            "dateModified": "2026-11-30T21:21:37Z",
             "keywords": "active-inference, bayesian-inference, julia, message-passing, probabilistic-programming, rxinfer, variational-inference"
         },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/COGANT#software",
             "name": "COGANT",
-            "description": "Deterministic Codebase-to-GNN Translation — evidence compiler converting repositories into Generalized Notation Notation Active Inference artifacts via a 22-rule fixpoint engine; dual Python/Rust · Zenodo artifact v0.6.0 · Citation DOI",
+            "description": "Deterministic Codebase-to-GNN Translation — evidence compiler converting repositories into Generalized Notation Notation Active Inference artifacts via a 22-rule fixpoint engine; dual Python/Rust · Release v0.8.0 · Zenodo artifact v0.6.0 · Citation DOI · Software artifact v0.8.0",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/COGANT",
             "author": {
                 "@type": "Person",
@@ -3113,7 +3198,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-15T15:28:56Z",
-            "dateModified": "2026-11-30T13:27:09Z",
+            "dateModified": "2026-12-01T02:25:15Z",
             "keywords": "active-inference, code-analysis, free-energy-principle, generative-model, gnn, python, static-analysis"
         },
         {
@@ -3129,7 +3214,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:27:58Z",
-            "dateModified": "2026-11-30T17:05:03Z",
+            "dateModified": "2026-12-01T01:39:58Z",
             "keywords": "active-inference, bayesian-inference, computational-provenance, curriculum, free-energy-principle, reproducible-research, skilltree, variational-inference",
             "sameAs": "https://doi.org/10.5281/zenodo.21865643"
         },
@@ -3144,8 +3229,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-04-22T12:27:15Z",
-            "dateModified": "2026-11-30T11:56:45Z",
+            "dateModified": "2026-12-01T01:42:32Z",
             "keywords": "agents, llm, nodejs, orchestration, task-queue, typescript"
         },
         {
@@ -3175,8 +3261,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Jupyter Notebook",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-11-09T13:10:36Z",
-            "dateModified": "2026-11-30T16:15:48Z",
+            "dateModified": "2026-12-01T00:15:26Z",
             "keywords": "active-inference, bayesian-inference, julia, jupyter-notebook, message-passing, rxinfer, tutorial"
         },
         {
@@ -3190,8 +3277,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2024-08-21T20:33:41Z",
-            "dateModified": "2026-11-30T08:37:09Z",
+            "dateModified": "2026-12-02T15:13:56Z",
             "keywords": "graph-database, information-retrieval, knowledge-graph, knowledge-management, networkx, python, question-answering"
         },
         {
@@ -3204,8 +3292,10 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-12-31T19:59:14Z",
-            "dateModified": "2026-11-28T00:14:24Z"
+            "dateModified": "2026-12-01T00:14:20Z",
+            "keywords": "active-inference, agents"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -3218,8 +3308,9 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2023-04-15T17:32:25Z",
-            "dateModified": "2026-11-30T16:04:48Z",
+            "dateModified": "2026-12-01T00:16:11Z",
             "keywords": "collective-intelligence, discord-bot, language-model, nlp, openai, python"
         },
         {
@@ -3266,9 +3357,43 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-13T01:15:55Z",
-            "dateModified": "2026-11-30T17:16:53Z",
+            "dateModified": "2026-12-01T01:41:59Z",
             "keywords": "active-inference, bayesian-inference, free-energy-principle, pymdp, python, reproducible-research, synthetic-data",
             "sameAs": "https://doi.org/10.5281/zenodo.21330636"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/ActiveInferenceInstitute/FEP_Evolution#software",
+            "name": "FEP_Evolution",
+            "description": "Evolutionary ecology models, reproducible analyses, and Lean proofs · Release v0.1.0 · Monograph and source archive DOI · Monograph PDF",
+            "codeRepository": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/Apache-2.0.html",
+            "dateCreated": "2026-11-29T18:48:46Z",
+            "dateModified": "2026-12-02T15:12:16Z",
+            "keywords": "active-inference, evolution, evolutionary-ecology, free-energy-principle, generalized-notation-notation, lean4",
+            "sameAs": "https://doi.org/10.5281/zenodo.24522522"
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference#software",
+            "name": "Step_By_Step_Active_Inference",
+            "description": "Step-by-Step Active Inference: a runnable modular course in Generalized Notation Notation · Release v1.0.0 · Course edition DOI v1.0.0",
+            "codeRepository": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference",
+            "author": {
+                "@type": "Person",
+                "name": "Daniel Ari Friedman"
+            },
+            "programmingLanguage": "Python",
+            "license": "https://spdx.org/licenses/GPL-2.0.html",
+            "dateCreated": "2026-11-30T04:42:05Z",
+            "dateModified": "2026-12-02T11:15:19Z",
+            "keywords": "active-inference, education, free-energy-principle, generalized-notation-notation, python, tutorial",
+            "sameAs": "https://doi.org/10.5281/zenodo.24664985"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -3283,7 +3408,7 @@
             "programmingLanguage": "HTML",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:00:08Z",
-            "dateModified": "2026-11-30T17:18:08Z",
+            "dateModified": "2026-12-01T17:06:42Z",
             "keywords": "active-inference, bayesian-inference, federated-learning, free-energy-principle, python, reproducible-research, variational-inference"
         },
         {
@@ -3299,7 +3424,7 @@
             "programmingLanguage": "Python",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-30T01:13:17Z",
-            "dateModified": "2026-11-30T07:50:30Z",
+            "dateModified": "2026-12-01T01:34:52Z",
             "keywords": "active-inference, multiple-testing, pymdp, python, reproducible-research, simulation, statistical-power, statistics",
             "sameAs": "https://doi.org/10.5281/zenodo.21695160"
         },
@@ -3313,8 +3438,10 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-07-17T19:13:52Z",
-            "dateModified": "2026-11-30T07:50:29Z"
+            "dateModified": "2026-12-01T00:14:31Z",
+            "keywords": "active-inference, open-science"
         },
         {
             "@type": "SoftwareSourceCode",
@@ -3326,8 +3453,9 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-09-25T20:09:48Z",
-            "dateModified": "2026-11-30T08:10:54Z",
+            "dateModified": "2026-12-01T00:17:17Z",
             "keywords": "active-inference, governance, open-science, technology-roadmapping, working-groups",
             "url": "https://activeinference.institute/working-groups/"
         },
@@ -3343,14 +3471,14 @@
             },
             "programmingLanguage": "Python",
             "dateCreated": "2026-09-28T00:12:03Z",
-            "dateModified": "2026-11-30T15:58:27Z",
+            "dateModified": "2026-12-02T15:08:53Z",
             "keywords": "active-inference, bayesian-inference, claims-ledger, computational-linguistics, discrete-state-space, free-energy-principle, gate-audit, generalized-notation-notation, generative-model, gnn, language-model, lean4, phonology, pymdp, reproducibility"
         },
         {
             "@type": "SoftwareSourceCode",
             "@id": "https://github.com/ActiveInferenceInstitute/active_inference_battleship#software",
             "name": "active_inference_battleship",
-            "description": "GNN-based active inference for Battleship — playable dashboard, interpretable decisions, reproducible manuscript, and animated lecture · Citation DOI · Site",
+            "description": "GNN-based active inference for Battleship — playable dashboard, interpretable decisions, reproducible manuscript, and animated lecture · Citation DOI · Release v0.5.0 · Version DOI v0.5.0 · Site",
             "codeRepository": "https://github.com/ActiveInferenceInstitute/active_inference_battleship",
             "author": {
                 "@type": "Person",
@@ -3359,7 +3487,8 @@
             "programmingLanguage": "TypeScript",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-10-23T15:55:50Z",
-            "dateModified": "2026-11-30T11:51:07Z",
+            "dateModified": "2026-12-01T11:29:52Z",
+            "keywords": "active-inference, free-energy-principle, generalized-notation-notation, interpretable-ai, typescript",
             "url": "https://activeinferenceinstitute.github.io/active_inference_battleship/"
         },
         {
@@ -3374,7 +3503,8 @@
             },
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-11-05T16:40:30Z",
-            "dateModified": "2026-11-30T14:14:15Z"
+            "dateModified": "2026-12-02T13:19:39Z",
+            "keywords": "active-inference, community-health-files, open-science, organization-profile"
         }
     ],
     "mentions": [

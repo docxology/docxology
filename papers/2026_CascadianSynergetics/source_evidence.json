@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "Cascadian_Synergetics-0.5.1.pdf",
+    "url": "https://zenodo.org/api/records/24511763/files/Cascadian_Synergetics-0.5.1.pdf/content",
+    "version": "0.5.1",
+    "record_id": "24511763",
+    "bytes": 3881304,
+    "sha256": "30433397364ddfe18edc66dec81764555fa231da65b3197dcfc5e4fe4a751520",
+    "concept_doi": "10.5281/zenodo.24508082",
+    "artifact_doi": "10.5281/zenodo.24511763",
+    "pages": 25,
+    "md5": "e57b1c2eb6d2a402c418cdce4e42345b",
+    "review_scope": "Verified exact versioned PDF byte count, MD5 and SHA-256. Checked title and byline and extracted all pages."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "a3f0790f54023eaa5d64e7e2d76fcc0a6d6dd4953d4cce9ff83c6a93c26c1767",
+    "source_pdf_sha256": "30433397364ddfe18edc66dec81764555fa231da65b3197dcfc5e4fe4a751520",
+    "tool": "PyMuPDF 1.28.2",
+    "method": "All pages extracted in order with page markers and trailing whitespace removed."
+  }
+}

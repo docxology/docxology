@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (219)
+## Papers (220)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -234,6 +234,7 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 217 | [2026_OPHFEP_Synergetics](2026_OPHFEP_Synergetics/) | ✅ | 2026 | OPH, FEP and Synergetics |
 | 218 | [2026_CrossTalk_on_the_Page](2026_CrossTalk_on_the_Page/) | [Zenodo PDF](https://zenodo.org/api/records/24297224/files/CrossTalk-on-the-Page-v0.1.0.pdf/content) | 2026 | CrossTalk_on_the_Page |
 | 219 | [2026_PyCIPro](2026_PyCIPro/) | [Zenodo PDF](https://zenodo.org/api/records/24352380/files/py-CIPro-manuscript.pdf/content) | 2026 | PyCIPro |
+| 220 | [2026_CascadianSynergetics](2026_CascadianSynergetics/) | [Zenodo PDF](https://zenodo.org/api/records/24511763/files/Cascadian_Synergetics-0.5.1.pdf/content) | 2026 | Cascadian Synergetics |
 
 ## Scripts
 
