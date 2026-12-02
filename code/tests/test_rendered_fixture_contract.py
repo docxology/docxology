@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 from contextlib import contextmanager
+from html.parser import HTMLParser
 import sys
 from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
+
+from test_axe_smoke import exceeds_baseline
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import rendered_site_fixture as fixture  # noqa: E402
@@ -69,3 +72,33 @@ def test_copied_site_contains_actual_root_runtime_exports_and_pwa_icons(tmp_path
         assert (site / relative).read_bytes() == (
             fixture.REPO_ROOT / relative
         ).read_bytes(), relative
+
+
+def test_gallery_fixture_serves_the_icons_linked_by_the_page(tmp_path):
+    icons = set()
+
+    class GalleryHead(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            attributes = dict(attrs)
+            if tag == "link" and attributes.get("rel") in {"icon", "apple-touch-icon"}:
+                icons.add(attributes["href"].removeprefix("/"))
+
+    site = fixture.copy_site(tmp_path)
+    GalleryHead().feed((site / "art.html").read_text(encoding="utf-8"))
+    assert {"favicon-16.png", "favicon-32.png", "apple-touch-icon.png"} <= icons
+    for icon in icons:
+        assert (site / icon).read_bytes() == (fixture.REPO_ROOT / icon).read_bytes()
+
+
+@pytest.mark.parametrize(
+    ("path", "rule", "nodes", "exceeds"),
+    [
+        ("index.html", "color-contrast", 21, False),
+        ("index.html", "color-contrast", 22, False),
+        ("index.html", "color-contrast", 23, True),
+        ("index.html", "image-alt", 1, True),
+        ("search.html", "color-contrast", 1, True),
+    ],
+)
+def test_axe_baseline(path, rule, nodes, exceeds):
+    assert exceeds_baseline(path, rule, nodes) is exceeds

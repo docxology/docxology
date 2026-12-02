@@ -1895,6 +1895,8 @@ def _github_api_rows(reader, start, count):
             "node_id": f"R_{number}",
             "owner": {"login": "example"},
             "html_url": f"https://github.com/example/repo-{number}",
+            "private": False,
+            "visibility": "public",
             "assets": [],
             "tag_name": f"v{number}",
             "published_at": "2026-11-06T00:00:00Z",

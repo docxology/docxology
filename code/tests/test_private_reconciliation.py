@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 # docxology_tools owns the canonical bootstrap; this locate makes the package importable.
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
@@ -19,6 +22,7 @@ from docxology_tools.private_reconciliation import (  # noqa: E402
     render_markdown,
     source_backed_metadata_fields,
 )
+import audit_private_reconciliation as audit  # noqa: E402
 
 
 def test_classifier_keeps_paper_metadata_distinct_from_generated_and_binary_content():
@@ -110,3 +114,67 @@ def test_markdown_report_clearly_marks_deferred_and_ported_items():
     assert "2025_OnTime" in report
     assert "Treat private metadata/bibliography agreement" in report
     assert "Defer all PDFs" in report
+
+
+def test_private_reports_default_to_owner_only_temporary_storage(tmp_path, monkeypatch):
+    repo = tmp_path / "checkout"
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    monkeypatch.setattr(audit, "REPO_ROOT", repo)
+    monkeypatch.setattr(audit.tempfile, "tempdir", str(tmp_path))
+
+    json_path, markdown_path = audit.output_paths("2026-01-02", None, None, check=False)
+    assert json_path.parent == markdown_path.parent
+    assert json_path.parent.parent == tmp_path
+    assert json_path.parent.stat().st_mode & 0o777 == 0o700
+    assert json_path.suffix == ".json"
+    assert markdown_path.suffix == ".md"
+
+    json_path.write_text("previous report", encoding="utf-8")
+    json_path.chmod(0o644)
+    assert audit.write_or_check(json_path, "synthetic report", check=False)
+    assert json_path.stat().st_mode & 0o777 == 0o600
+    assert audit.write_or_check(json_path, "synthetic report", check=True)
+    assert not audit.write_or_check(json_path, "different report", check=True)
+    assert list(repo.iterdir()) == [repo / ".git"]
+
+
+def test_private_reports_refuse_checkout_and_symlink_destinations(tmp_path, monkeypatch):
+    repo = tmp_path / "checkout"
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    public_report = repo / "report.json"
+    public_report.write_text("public sentinel", encoding="utf-8")
+    monkeypatch.setattr(audit, "REPO_ROOT", repo)
+    checkout_alias = tmp_path / "checkout-alias"
+    checkout_alias.symlink_to(repo, target_is_directory=True)
+    report_alias = tmp_path / "report-alias.json"
+    report_alias.symlink_to(public_report)
+    markdown_path = tmp_path / "review.md"
+
+    for path in (Path("report.json"), checkout_alias / "report.json", report_alias):
+        with pytest.raises(ValueError, match="outside the public checkout"):
+            audit.output_paths("2026-01-02", path, markdown_path, check=False)
+
+    assert public_report.read_text(encoding="utf-8") == "public sentinel"
+    assert not markdown_path.exists()
+    with pytest.raises(ValueError, match="requires both"):
+        audit.output_paths("2026-01-02", None, markdown_path, check=True)
+
+def test_reports_protect_all_worktrees_and_shared_git_metadata(tmp_path, monkeypatch):
+    primary = tmp_path / "primary"
+    linked = tmp_path / "linked"
+    subprocess.run(["git", "init", "-q", str(primary)], check=True)
+    subprocess.run(
+        ["git", "-C", str(primary), "-c", "user.name=Fixture", "-c",
+         "user.email=fixture@example.org", "commit", "-q", "--allow-empty", "-m", "fixture"],
+        check=True,
+    )
+    subprocess.run(["git", "-C", str(primary), "worktree", "add", "-q", "--detach", str(linked)], check=True)
+    monkeypatch.setattr(audit, "REPO_ROOT", linked)
+    monkeypatch.setenv("GIT_DIR", str(tmp_path / "ignored-ambient-directory"))
+    outside = tmp_path / "output.md"
+    aliased = tmp_path / "outside-alias"
+    aliased.symlink_to(outside)
+    for target in [primary / "report", primary / ".git" / "report", linked / "report", aliased]:
+        with pytest.raises(ValueError, match="outside the public checkout"):
+            audit.output_paths("2026-01-02", target, outside, check=False)
+    assert not outside.exists()
