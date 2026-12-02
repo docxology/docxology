@@ -2043,15 +2043,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "c5b9b8af82c3a29e9fdb69820ce5cae5a4d78152",
-  "source_tree_sha": "394b5ebd67583f90dd3e122f9ae557ac0a6a64fa",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "blake-pathway.html",
-    "data/blake-index.json",
-    "pages/BLAKE.md",
-    "sitemap.xml"
-  ],
+  "source_commit": "34a584952b418db17cb6621ba9b9281667f9b073",
+  "source_tree_sha": "9e13491348829dba06084972a17d9246197c118f",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 86,
     "categories": {
