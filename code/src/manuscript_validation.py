@@ -85,6 +85,14 @@ def _source_text(root: Path, relative: Path, errors: list[str]) -> str | None:
     return text
 
 
+def _resolved_path_is_within(path: Path, directory: Path) -> bool:
+    """Check containment using the only parent at the directory's depth."""
+    levels = len(path.parts) - len(directory.parts)
+    if levels == 0:
+        return path == directory
+    return levels > 0 and path.parents[levels - 1] == directory
+
+
 def _local_path(value: object, root: Path) -> Path | None:
     if not isinstance(value, str) or not value or "\\" in value or "\0" in value:
         return None
@@ -92,7 +100,7 @@ def _local_path(value: object, root: Path) -> Path | None:
     if path.is_absolute() or ".." in path.parts:
         return None
     try:
-        if (root / path).resolve().is_relative_to(root.resolve()):
+        if _resolved_path_is_within((root / path).resolve(), root.resolve()):
             return path
     except OSError, ValueError:
         return None
@@ -397,7 +405,7 @@ def validate_manuscript(root: Path) -> dict:
                 continue
             destination = section.parent / decoded
             try:
-                if not destination.resolve().is_relative_to(root.resolve()):
+                if not _resolved_path_is_within(destination.resolve(), root.resolve()):
                     errors.append(f"{relative}: local link escapes repository")
                 elif image and target in declared_targets:
                     continue  # Declared virtual asset, produced only by explicit offline rendering.
