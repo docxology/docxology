@@ -1102,6 +1102,98 @@ def root_bound_pages(tmp_path, monkeypatch):
     return module, current, foreign_report
 
 
+def test_pages_assembly_preserves_sources_and_unrelated_outputs(root_bound_pages, tmp_path):
+    module, repo, _ = root_bound_pages
+    unrelated = tmp_path / "existing"
+    unrelated.mkdir()
+    sentinel = unrelated / "notes.txt"
+    sentinel.write_text("keep these notes")
+    alias = tmp_path / "source-alias"
+    alias.symlink_to(repo, target_is_directory=True)
+    for destination in (repo, repo.parent, repo / ".git", repo / "data", alias / "data", unrelated):
+        with pytest.raises(SystemExit, match="Pages output"):
+            module.assemble(destination)
+        assert (repo / "index.html").is_file()
+        assert sentinel.read_text() == "keep these notes"
+
+
+@pytest.mark.parametrize("location", ["_site", "external"])
+def test_pages_assembly_replaces_only_previous_projection(root_bound_pages, tmp_path, location):
+    module, repo, _ = root_bound_pages
+    destination = repo / "_site" if location == "_site" else tmp_path / "external"
+    destination.mkdir()
+    module.assemble(destination)
+    first_version = (destination / "index.html").read_bytes()
+    (repo / "index.html").write_text("<main>New fixture</main>\n")
+
+    extra = destination / "notes.txt"
+    extra.write_text("keep this file")
+    with pytest.raises(SystemExit, match="unexpected path"):
+        module.assemble(destination)
+    assert extra.read_text() == "keep this file"
+    assert (destination / "index.html").read_bytes() == first_version
+
+    extra.unlink()
+    module.assemble(destination)
+    assert (destination / "index.html").read_bytes() == (repo / "index.html").read_bytes()
+
+
+def test_pages_copy_failure_preserves_prior_build_for_retry(root_bound_pages, tmp_path, monkeypatch):
+    module, repo, _ = root_bound_pages
+    destination = tmp_path / "output" / "site"
+    module.assemble(destination)
+    first_version = (destination / "index.html").read_bytes()
+    (repo / "index.html").write_text("<main>New fixture</main>\n")
+    original_copy = module.shutil.copy2
+
+    def fail_after_first_copy(source, target):
+        if source.name == "index.html":
+            raise OSError("interrupted copy")
+        return original_copy(source, target)
+
+    with monkeypatch.context() as patch:
+        patch.setattr(module.shutil, "copy2", fail_after_first_copy)
+        with pytest.raises(OSError, match="interrupted copy"):
+            module.assemble(destination)
+    assert (destination / "index.html").read_bytes() == first_version
+    assert list(destination.parent.iterdir()) == [destination]
+    module.assemble(destination)
+    assert (destination / "index.html").read_bytes() == (repo / "index.html").read_bytes()
+
+
+@pytest.mark.parametrize("replacement_occupied", [False, True])
+def test_pages_install_failure_preserves_previous_build(
+    root_bound_pages, tmp_path, monkeypatch, replacement_occupied
+):
+    module, repo, _ = root_bound_pages
+    destination = tmp_path / "output" / "site"
+    module.assemble(destination)
+    original = (destination / "index.html").read_bytes()
+    (repo / "index.html").write_text("<main>replacement</main>")
+    rename = Path.rename
+
+    def fail_install(path, target):
+        if path.name == "_site" and target == destination:
+            if replacement_occupied:
+                target.mkdir()
+                (target / "notes.txt").write_text("unrelated")
+            raise OSError("interrupted publication")
+        return rename(path, target)
+
+    monkeypatch.setattr(Path, "rename", fail_install)
+    if replacement_occupied:
+        with pytest.raises(RuntimeError, match="previous Pages build kept"):
+            module.assemble(destination)
+        [previous] = destination.parent.glob(".pages-previous-*/previous")
+        assert (previous / "index.html").read_bytes() == original
+        assert (destination / "notes.txt").read_text() == "unrelated"
+    else:
+        with pytest.raises(OSError, match="interrupted publication"):
+            module.assemble(destination)
+        assert (destination / "index.html").read_bytes() == original
+        assert list(destination.parent.iterdir()) == [destination]
+
+
 @pytest.mark.parametrize("operation", ["write", "check", "assemble", "size"])
 def test_pages_operations_bind_current_root_with_real_public_outcomes(
     root_bound_pages, tmp_path, operation

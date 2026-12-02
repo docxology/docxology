@@ -28,6 +28,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from collections.abc import Iterable
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -50,6 +51,7 @@ is_control_path = release_controls.is_control_path
 _latest_payload_commit = release_controls.latest_payload_commit
 
 DEFAULT_OUTPUT = REPO_ROOT / "_site"
+CANONICAL_ORIGIN = "https://danielarifriedman.com/"
 # GitHub documents a 1 GB maximum. The 950 MiB release ceiling stays below it.
 # Preserve the separate configured 1 GiB outer bound in existing receipts;
 # a warning never permits crossing the lower release ceiling.
@@ -749,7 +751,7 @@ def _manifest_payload(
         "schema_version": "1.0",
         "generated_at": generated_at,
         "source_commit_at_generation": _source_commit(),
-        "canonical_origin": "https://danielarifriedman.com/",
+        "canonical_origin": CANONICAL_ORIGIN,
         "github_fallback": {
             "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
             "raw_template": "https://raw.githubusercontent.com/docxology/docxology/{commit}/{path}",
@@ -908,6 +910,87 @@ def check_manifest(*, allow_dirty_prepayload_source_snapshot: bool = False) -> N
     print(f"checked {ARTIFACT_MANIFEST.relative_to(REPO_ROOT)}")
 
 
+def checked_output_directory(output: Path) -> Path:
+    """Permit fresh directories and rebuilds containing only a prior projection."""
+    if output.is_symlink():
+        raise SystemExit(f"Symlinked Pages output directory: {output}")
+    output = output.resolve()
+    root = REPO_ROOT.resolve()
+    if root.is_relative_to(output) or ".git" in output.parts:
+        raise SystemExit(f"Pages output overlaps the repository or Git metadata: {output}")
+    if output.is_relative_to(root):
+        relative = output.relative_to(root)
+        if any(path.is_relative_to(relative) for path in tracked_paths()):
+            raise SystemExit(f"Pages output contains tracked source paths: {output}")
+    if not output.exists():
+        return output
+    if not output.is_dir():
+        raise SystemExit(f"Pages output must be a directory: {output}")
+    if not any(output.iterdir()):
+        return output
+
+    # The public manifest is already part of the emitted site. It identifies
+    # stale paths from an earlier build without adding a private marker to it.
+    manifest_rel = ARTIFACT_MANIFEST.relative_to(REPO_ROOT)
+    manifest = output / manifest_rel
+    error = f"Choose an empty Pages output directory or a previous Pages build: {output}"
+    if manifest.is_symlink() or manifest.parent.is_symlink() or not manifest.is_file():
+        raise SystemExit(error)
+    try:
+        prior = json.loads(manifest.read_text(encoding="utf-8"))
+        if prior["canonical_origin"] != CANONICAL_ORIGIN:
+            raise SystemExit(error)
+        files = {
+            Path(entry["path"])
+            for entry in prior["included_files"] + prior["control_files"]
+        }
+    except (KeyError, OSError, TypeError, ValueError) as exc:
+        raise SystemExit(error) from exc
+    files.add(manifest_rel)
+    directories = {parent for path in files for parent in path.parents}
+    for path in output.rglob("*"):
+        relative = path.relative_to(output)
+        allowed = directories if path.is_dir() else files
+        if path.is_symlink() or relative not in allowed:
+            raise SystemExit(f"Pages output contains an unexpected path: {path}")
+    return output
+
+
+def install_staged_site(staged: Path, output: Path) -> None:
+    """Keep the old build recoverable until the complete replacement is in place."""
+    checked_output_directory(output)
+    if not output.exists():
+        staged.rename(output)
+        return
+
+    # Use a separate private sibling so cleanup of the staging directory cannot
+    # discard the original if publication or rollback is interrupted.
+    holding = Path(tempfile.mkdtemp(prefix=".pages-previous-", dir=output.parent))
+    previous = holding / "previous"
+    try:
+        output.rename(previous)
+        try:
+            # A file may have arrived since the first inspection. Validate the
+            # actual directory moved out of the way before allowing its removal.
+            checked_output_directory(previous)
+            shutil.copymode(previous, staged)
+            if output.exists() or output.is_symlink():
+                raise FileExistsError(output)
+            staged.rename(output)
+        except BaseException:
+            if output.exists() or output.is_symlink():
+                raise RuntimeError(f"Output path occupied; previous Pages build kept at {previous}")
+            try:
+                previous.rename(output)
+            except OSError as exc:
+                raise RuntimeError(f"Could not restore previous Pages build from {previous}") from exc
+            raise
+        shutil.rmtree(previous)
+    finally:
+        if not previous.exists() and not previous.is_symlink():
+            holding.rmdir()
+
+
 def assemble(output: Path) -> tuple[int, int, list[str]]:
     require_clean_postdeploy_payload_inputs(REPO_ROOT)
     # Prove archive custody before replacing an existing build. The same path
@@ -916,25 +999,28 @@ def assemble(output: Path) -> tuple[int, int, list[str]]:
     selected = _relative_paths(archive_paths=office)
     projections = verified_projections(REPO_ROOT)
     omitted = [path.as_posix() for path in _omitted_paths(archive_paths=office)]
-    if output.exists():
-        shutil.rmtree(output)
-    output.mkdir(parents=True)
-    copied = 0
+    output = checked_output_directory(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
     bytes_copied = 0
-    for relative in selected:
-        source = source_path(relative)
-        destination = output / relative
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        if projection := projections.get(relative.as_posix()):
-            data = projection.read_bytes()
-            destination.write_bytes(data)
-            size = len(data)
-        else:
-            shutil.copy2(source, destination)
-            size = source.stat().st_size
-        copied += 1
-        bytes_copied += size
-    return copied, bytes_copied, omitted
+    with tempfile.TemporaryDirectory(prefix=".pages-build-", dir=output.parent) as temporary:
+        # Keep incomplete copies private. The staged _site has the same
+        # directory creation mode as a fresh output and is ignored inside Git.
+        staged = Path(temporary) / "_site"
+        staged.mkdir()
+        for relative in selected:
+            source = source_path(relative)
+            destination = staged / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            if projection := projections.get(relative.as_posix()):
+                data = projection.read_bytes()
+                destination.write_bytes(data)
+                bytes_copied += len(data)
+            else:
+                shutil.copy2(source, destination)
+                bytes_copied += source.stat().st_size
+
+        install_staged_site(staged, output)
+    return len(selected), bytes_copied, omitted
 
 
 def projected_size(
