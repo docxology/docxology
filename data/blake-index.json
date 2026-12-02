@@ -23,11 +23,9 @@
     "core_subjects": 11,
     "additional_text_matches": 16,
     "excluded_or_no_match": 4,
-    "needs_review": 1
+    "needs_review": 0
   },
-  "needs_review": [
-    "Friedman2023TranscriptChrisFieldsPhysics064"
-  ],
+  "needs_review": [],
   "works": [
     {
       "citation_key": "Friedman2023WilliamBlakeBuckminsterFuller065",
@@ -2139,8 +2137,8 @@
       "record_url": "https://zenodo.org/records/10447643",
       "version": "v1",
       "primary_metadata_matched": true,
-      "relation": "needs_review",
-      "note": "Unclassified text match",
+      "relation": "quotation",
+      "note": "Two discussion passages attribute the line about life being a fiction made up of contradiction to William Blake.",
       "edition_note": null,
       "full_text_path": "papers/2023_TranscriptPhysicsInformationProcessing/full_text.md",
       "full_text_sha256": "cf79f12ab30c1cacc95a62fb7838cc49911e6b7cc38a603757fac916266073c1",

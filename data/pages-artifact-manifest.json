@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T15:22:12Z",
-  "source_commit_at_generation": "0af562de9ac0cb2a6aa60d7717835c8f4b64bd1e",
+  "generated_at": "2026-12-02T15:24:53Z",
+  "source_commit_at_generation": "c5b9b8af82c3a29e9fdb69820ce5cae5a4d78152",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 969115471,
+    "source_bytes": 969115996,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6345,
-    "artifact_bytes": 970240846
+    "artifact_bytes": 970241371
   },
   "included_files": [
     {
@@ -10101,8 +10101,8 @@
     },
     {
       "path": "blake-pathway.html",
-      "bytes": 24472,
-      "sha256": "cf2358153e69d60948481b8d7f4efd029d73936ba89201a9706f31cb4b48b52a"
+      "bytes": 24561,
+      "sha256": "9cbcc992a269af74160807e9dac5b0ca268d63769978e8f4f0dff1361247f6a5"
     },
     {
       "path": "blog/AGENTS.md",
@@ -11961,13 +11961,13 @@
     },
     {
       "path": "data/blake-index.json",
-      "bytes": 62875,
-      "sha256": "5eccf988f947bb0bf9042b1e77e8699f675d5f5eee1235b3c2bcc8a857e12351"
+      "bytes": 62908,
+      "sha256": "cfcaa6d5efb72e00bbf4dae68104da5bfe044bc3ca091c8c2cbbe90243e33d12"
     },
     {
       "path": "data/blake-review.json",
-      "bytes": 11818,
-      "sha256": "66c310af6cf7ac74b7c96b1e0ccf4dcec1118a36f5da2f06c284d0001eb2f0d0"
+      "bytes": 12132,
+      "sha256": "02337f37ee468e3bf462324f02478ee29867c3948b021d2b30c3d887e8109000"
     },
     {
       "path": "data/catalog.json",
@@ -12941,8 +12941,8 @@
     },
     {
       "path": "pages/BLAKE.md",
-      "bytes": 13583,
-      "sha256": "3e359cebffbb8d5973a7c820b03b913900c61c97529246c0b1b531fd54b4d094"
+      "bytes": 13672,
+      "sha256": "c9853f95668387f60c9443df5e27891fd187165f7cba11bf1fe5864269bf5653"
     },
     {
       "path": "pages/CITE_VERIFY.md",
@@ -24447,12 +24447,12 @@
     {
       "path": "sitemap.xml",
       "bytes": 430268,
-      "sha256": "11b1f3d2c38278137d564b1542f139476279a7e354c4435f95cad97b303390e0"
+      "sha256": "d719362e00d031fedd7831e462904e4f543d907938f20d1b0e1a414b6efc221f"
     },
     {
       "path": "software.html",
       "bytes": 299420,
-      "sha256": "35ed05fe1ee8ab52c0cf8e54a868db94b9d818df61076c7434391f7353058a7f"
+      "sha256": "59724067ba5aa66f206deac496d5457bad494e5932a6aff1e304dcd11d79d75b"
     },
     {
       "path": "start-here.html",

@@ -6,7 +6,7 @@
 
 This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.
 
-The current scan covers **236 catalog works** and **215 local full texts**: **8 Blake-titled works**, **16 additional William Blake text matches**, and **1 unclassified matches**. These are indexing counts, not counts of papers read.
+The current scan covers **236 catalog works** and **215 local full texts**: **8 Blake-titled works**, **16 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
 
 ## Core treatments
 
@@ -34,7 +34,7 @@ The relation describes the located passage, including short quotations, referenc
 | --- | --- | --- |
 | [Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier](../works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | Epigraph attributed to William Blake, Jerusalem 11. | [text, line 96](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/full_text.md?plain=1#L96) |
 | [Postdoc review (2020-2023) ~ September 25, 2023](../works/Friedman2023PostdocReview20202023060.html) | Bibliographic slide lists Lives in Juxtaposition and version record 7519132. | [text, line 479](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/full_text.md?plain=1#L479) |
-| [Transcript of Chris Fields, "Physics as Information Processing" course in 2023](../works/Friedman2023TranscriptChrisFieldsPhysics064.html) | Unclassified text match | [text, line 3055](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/full_text.md?plain=1#L3055) |
+| [Transcript of Chris Fields, "Physics as Information Processing" course in 2023](../works/Friedman2023TranscriptChrisFieldsPhysics064.html) | Two discussion passages attribute the line about life being a fiction made up of contradiction to William Blake. | [text, line 3055](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/full_text.md?plain=1#L3055) |
 | [Four-fold Fields of Quantum Dreams](../works/Friedman2024FourFoldFieldsQuantum037.html) | Visual phenomenology passage invokes Blake’s seeing through the eye. | [text, line 75](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/full_text.md?plain=1#L75) |
 | [The Active Inference Institute & Active Inference Ecosystem](../works/Friedman2024ActiveInferenceInstituteActive041.html) | Program overview mentions Blake among discussion topics. | [text, line 3310](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/full_text.md?plain=1#L3310) |
 | [On Cognitive Art & Science: Toward Wholeness From Both Sides](../works/Friedman2025CognitiveArtScienceToward016.html) | Three passages attribute quotations to William Blake (reasoning, ratio, and contraries). | [text, line 124](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/full_text.md?plain=1#L124) |
