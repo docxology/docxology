@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T15:24:53Z",
-  "source_commit_at_generation": "c5b9b8af82c3a29e9fdb69820ce5cae5a4d78152",
+  "generated_at": "2026-12-02T15:28:31Z",
+  "source_commit_at_generation": "34a584952b418db17cb6621ba9b9281667f9b073",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -25,8 +25,8 @@
     "source_bytes": 969115996,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
-    "artifact_file_count": 6345,
-    "artifact_bytes": 970241371
+    "artifact_file_count": 6346,
+    "artifact_bytes": 970241484
   },
   "included_files": [
     {
@@ -31788,11 +31788,15 @@
       "role": "public control metadata"
     },
     {
-      "path": "reports/public_source_review_2026-11-30.json",
+      "path": "reports/public_source_review_2026-11-30.md",
       "role": "public control metadata"
     },
     {
-      "path": "reports/public_source_review_2026-11-30.md",
+      "path": "reports/public_source_review_2026-12-02.json",
+      "role": "public control metadata"
+    },
+    {
+      "path": "reports/public_source_review_2026-12-02.md",
       "role": "public control metadata"
     }
   ],
@@ -31863,8 +31867,8 @@
     ]
   },
   "omitted_superseded_reports": {
-    "count": 869,
-    "bytes": 285741156,
+    "count": 870,
+    "bytes": 285822399,
     "examples": [
       "reports/accessibility_static_2026-05-13.json",
       "reports/accessibility_static_2026-05-15.json",

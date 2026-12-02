@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:21:25Z",
+  "generated_at": "2026-12-02T15:27:54Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -804,8 +804,8 @@
     {
       "name": "Public-source review record",
       "outputs": [
-        "reports/public_source_review_2026-11-30.json",
-        "reports/public_source_review_2026-11-30.md"
+        "reports/public_source_review_2026-12-02.json",
+        "reports/public_source_review_2026-12-02.md"
       ],
       "sources": [
         "reports/public_source_snapshot_*.json",
