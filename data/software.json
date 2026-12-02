@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T17:26:46Z",
+  "generated_at": "2026-12-02T19:14:49Z",
   "source": "pages/SOFTWARE.md",
   "schema_ref": "/data/agent-index.json#schemas/SoftwareRepository",
-  "count": 209,
+  "count": 216,
   "repositories": [
     {
       "name": "CRAM",
@@ -11,8 +11,8 @@
       "catalog_section": "docxology",
       "description": "Compact Reasoning Associative Memory: Classical Energies Learn to Reason 1,000× Faster than Looped Models",
       "language": "",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 0,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -23,8 +23,8 @@
       "catalog_section": "docxology",
       "description": "Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics. · Release v0.1.0 · Manuscript PDF",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -33,12 +33,36 @@
       "url": "https://github.com/docxology/CrossTalk-study",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0",
+      "description": "CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 · Citation DOI",
+      "language": "Python",
+      "stars": 0,
+      "updated_or_year": "2026-12",
+      "paper_path": "papers/2026_CrossTalk_on_the_Page/",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.24297223"
+    },
+    {
+      "name": "Cascadian_Synergetics",
+      "url": "https://github.com/docxology/Cascadian_Synergetics",
+      "owner": "docxology",
+      "catalog_section": "docxology",
+      "description": "Two browser games and a manuscript on synergetic geometry · Release v0.5.1 · Citation DOI · Software artifact v0.5.1",
+      "language": "HTML",
+      "stars": 0,
+      "updated_or_year": "2026-11",
+      "paper_path": "papers/2026_CascadianSynergetics/",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.24508082"
+    },
+    {
+      "name": "py-CIPro",
+      "url": "https://github.com/docxology/py-CIPro",
+      "owner": "docxology",
+      "catalog_section": "docxology",
+      "description": "Python interface to the CIPro Wolfram Language package for exact complete-intersection Calabi–Yau calculations · Release v0.9.3 · Citation DOI · Software artifact v0.9.3",
       "language": "Python",
       "stars": 0,
       "updated_or_year": "2026-11",
-      "paper_path": "papers/2026_CrossTalk_on_the_Page/",
-      "zenodo_url": ""
+      "paper_path": "papers/2026_PyCIPro/",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.24352379"
     },
     {
       "name": "template",
@@ -47,8 +71,8 @@
       "catalog_section": "docxology",
       "description": "Production-grade scaffold for reproducible computational research — 10-stage DAG pipelines, ≥90% test coverage, cryptographic provenance, multi-project workspace, and agent-ready documentation · Earlier software v3.3.0 · Zenodo · Software version 5.0.0 artifact · Citation DOI",
       "language": "Python",
-      "stars": 23,
-      "updated_or_year": "2026-11",
+      "stars": 25,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_AutopoieticProjectGeneration/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.16903351"
     },
@@ -57,10 +81,10 @@
       "url": "https://github.com/docxology/codomyrmex",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "AI-native modular coding workspace — 100+ modules, 500+ MCP tools, 21K+ zero-mock tests, multi-agent orchestration (Claude/Gemini/GPT), PAI integration · Citation DOI",
+      "description": "AI-native modular coding workspace — 100+ modules, 500+ MCP tools, 21K+ zero-mock tests, multi-agent orchestration (Claude/Gemini/GPT), PAI integration · Citation DOI · Release v1.3.1",
       "language": "Python",
-      "stars": 10,
-      "updated_or_year": "2026-11",
+      "stars": 11,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_Codomyrmex/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21750800"
     },
@@ -71,7 +95,7 @@
       "catalog_section": "docxology",
       "description": "Meta-framework integrating computational entomology, Active Inference, and information theory for modeling ant colony cognition and beyond",
       "language": "Python",
-      "stars": 8,
+      "stars": 9,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2021_ActiveInferants/",
       "zenodo_url": ""
@@ -81,10 +105,10 @@
       "url": "https://github.com/docxology/QuadCraft",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Tetrahedral voxel game in C++/OpenGL and a JavaScript browser game portfolio, with deterministic simulation, geometry-aware collision and picking, and conservative graph transport · Release v0.6.0 · Software DOI",
+      "description": "Tetrahedral voxel game in C++/OpenGL and a JavaScript browser game portfolio, with deterministic simulation, geometry-aware collision and picking, and conservative graph transport · Release v0.6.0 · Software DOI · Software artifact v0.6.0",
       "language": "JavaScript",
-      "stars": 8,
-      "updated_or_year": "2026-11",
+      "stars": 11,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.16887767"
     },
@@ -95,7 +119,7 @@
       "catalog_section": "docxology",
       "description": "Multiharness cognitive-security and analytic-tradecraft skill library — 100 defensive SAT/cogsec skills runnable under Claude Code, Codex, and Hermes · Earlier archive · Citation DOI",
       "language": "HTML",
-      "stars": 9,
+      "stars": 10,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_CogSecSkills/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21513316"
@@ -107,8 +131,8 @@
       "catalog_section": "docxology",
       "description": "Networked Life Encoding — interactive D3 knowledge graph of human intellectual history; 24 relationship types, Perplexity AI enrichment; seeded around R. Buckminster Fuller's network",
       "language": "TypeScript",
-      "stars": 4,
-      "updated_or_year": "2026-11",
+      "stars": 6,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -119,7 +143,7 @@
       "catalog_section": "docxology",
       "description": "Hybrid neuro-symbolic AI combining fractal symbolic representations with probabilistic neural models for enhanced reasoning; includes Unipixel fractal building blocks and PEFF ethical reasoning",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -131,7 +155,7 @@
       "catalog_section": "docxology",
       "description": "Repository analysis and offline documentation toolkit; v1.1.0 repairs packaging, configuration and reproducible generation. Release verification used local Git/HTTP fixtures; live organization-wide discovery was not rerun · Software DOI",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23372602"
@@ -143,8 +167,8 @@
       "catalog_section": "docxology",
       "description": "Dynamic Markov Blanket Detection (DMBD) — PyTorch-accelerated framework for identifying causal relationships in complex systems; static and temporal modes with cognitive-structure labeling",
       "language": "Python",
-      "stars": 3,
-      "updated_or_year": "2026-10",
+      "stars": 4,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -155,7 +179,7 @@
       "catalog_section": "docxology",
       "description": "Literature collection and analysis tools for structured ingestion, annotation, and exploration of scientific publications · Repository version DOI",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.17954157"
@@ -167,7 +191,7 @@
       "catalog_section": "docxology",
       "description": "Analysis and tooling around FORMIS, the world's largest ant-literature database; bibliometric mining and structured index generation · Repository version DOI",
       "language": "Rich Text Format",
-      "stars": 2,
+      "stars": 3,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.13927024"
@@ -179,7 +203,7 @@
       "catalog_section": "docxology",
       "description": "End-to-end pipeline for ingesting, parsing, and querying the Crescent City, CA municipal code; TypeScript-based legal-text processing · [Archived]",
       "language": "TypeScript",
-      "stars": 2,
+      "stars": 3,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -189,10 +213,10 @@
       "url": "https://github.com/docxology/QuadMath",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Quadray-coordinate computation and TeX research documentation, with exact rational geometry, harmonic extension, conservative graph transport, and selected Lean proofs · Release 0.7.0 · Software DOI",
+      "description": "Quadray-coordinate computation and TeX research documentation, with exact rational geometry, harmonic extension, conservative graph transport, and selected Lean proofs · Release 0.7.0 · Software DOI · Software artifact v0.7.0",
       "language": "Python",
-      "stars": 2,
-      "updated_or_year": "2026-11",
+      "stars": 3,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2025_QuadMath/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.16887790"
     },
@@ -203,7 +227,7 @@
       "catalog_section": "docxology",
       "description": "Active Inference for, with, and by Generative AI — Python implementations of free-energy-minimizing agents integrated with modern AI tooling",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2020_BehaviorEngineering/",
       "zenodo_url": ""
@@ -215,7 +239,7 @@
       "catalog_section": "docxology",
       "description": "Agentic Intelligence curriculum — modular educational scaffold for teaching bounded AI-agent support and synthetic analytic tradecraft · Citation DOI",
       "language": "HTML",
-      "stars": 4,
+      "stars": 5,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_AGEINT/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20732274"
@@ -228,7 +252,7 @@
       "description": "AutoScientists deterministic multi-agent scientific-discovery coordination harness · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_autoscientists/",
       "language": "HTML",
-      "stars": 2,
+      "stars": 3,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_DeterministicTestbedSelf/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20533669"
@@ -240,8 +264,8 @@
       "catalog_section": "docxology",
       "description": "Python library for 3D and 4D Quadray/IVM (Isotropic Vector Matrix) geometry — coordinate conversion, volume calculations, and polyhedral operations",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -252,7 +276,7 @@
       "catalog_section": "docxology",
       "description": "Active Inference & Agentic Mesh — modular Python infrastructure for building agentic systems using free-energy-minimizing Active Inference principles",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -264,7 +288,7 @@
       "catalog_section": "docxology",
       "description": "Curriculum development framework for interdisciplinary education in Active Inference, biology, and computational science · Repository version DOI",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.17954165"
@@ -276,8 +300,8 @@
       "catalog_section": "docxology",
       "description": "Lean/minimal niche-construction modeling — formal computational representations of ecological niche dynamics",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -288,7 +312,7 @@
       "catalog_section": "docxology",
       "description": "Automated Obsidian vault construction from unstructured text — NLP pipelines to generate bidirectionally-linked knowledge graphs",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -300,7 +324,7 @@
       "catalog_section": "docxology",
       "description": "QR code-based live protocol system for real-time data exchange and interactive session management · Software DOI",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21513385"
@@ -312,8 +336,8 @@
       "catalog_section": "docxology",
       "description": "UltraLink document format tooling — linking, rendering, and transformation utilities for rich hyperlinked documents",
       "language": "HTML",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -324,7 +348,7 @@
       "catalog_section": "docxology",
       "description": "Rust steganography and signed-media tools for image, audio, and video carriers, with native and WebAssembly builds, capacity checks, and bounded forensic analysis · Release v0.9.1 · Software DOI",
       "language": "Rust",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21513412"
@@ -336,7 +360,7 @@
       "catalog_section": "docxology",
       "description": "Verification-first webcam eye-movement analysis; package v0.5.0 with a separately corrected 2026-10-16 manuscript, without reference-device validation · Citation DOI · Software archive",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ITrace/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20614908"
@@ -348,7 +372,7 @@
       "catalog_section": "docxology",
       "description": "Open generative biology textbook — Markdown source, tested Python modules, programmatic figures; archived at Zenodo artifact · Citation DOI",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BiologyTextbook/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20286477"
@@ -360,8 +384,8 @@
       "catalog_section": "docxology",
       "description": "Three-level hierarchical enactive inference model of mental action — focused-attention meditation with expert/novice profiles; reproducible simulations and figures · Reviewed research dependency; GitHub currently marks this public repository as an archived fork · [Archived]",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 0,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2025_Thoughtseeds/",
       "zenodo_url": ""
     },
@@ -372,7 +396,7 @@
       "catalog_section": "docxology",
       "description": "Classic snake game implemented in Python — used for testing multi-agent and reinforcement learning algorithms",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -384,7 +408,7 @@
       "catalog_section": "docxology",
       "description": "Golden-ratio OBS Studio broadcast console and FractiSynth transducer — Python reference engine, native `libobs` plugin, and `obspython` bridge driven by fail-closed solar telemetry · Software DOI",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21418687"
@@ -394,11 +418,11 @@
       "url": "https://github.com/docxology/template_newspaper",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "The Triplicate data-driven large-format newspaper layout engine · Zenodo · Site",
+      "description": "The Triplicate data-driven large-format newspaper layout engine · Zenodo · Site · Release v1.0.3 · Software artifact v1.0.3",
       "homepage": "https://docxology.github.io/template_newspaper/",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_Triplicate/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20533675"
     },
@@ -409,7 +433,7 @@
       "catalog_section": "docxology",
       "description": "Algebraic NTQR evaluation study recovering LLM-persona accuracies from unlabeled votes · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_RecoveringLLMPersona/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20498699"
@@ -421,7 +445,7 @@
       "catalog_section": "docxology",
       "description": "Integration workspace aggregating and exercising the coasys (AD4M) agent-centric social-layer repositories",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -434,7 +458,7 @@
       "description": "Deterministic token-injection exemplar for conditional IMRAD manuscripts — reproducible madlib-style variable substitution for scientific writing · Citation DOI · Site",
       "homepage": "https://docxology.github.io/template_madlib/",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_TemplateMadlib/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20786638"
@@ -446,7 +470,7 @@
       "catalog_section": "docxology",
       "description": "PyTorch-based Active Inference implementations — GPU-accelerated variational inference and free energy minimization",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -458,7 +482,7 @@
       "catalog_section": "docxology",
       "description": "Computational simulation of ant pheromone trail dynamics and stigmergic communication",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -470,7 +494,7 @@
       "catalog_section": "docxology",
       "description": "The Ant Stack — layered computational model of collective ant-colony intelligence",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2025_AntStack/",
       "zenodo_url": ""
@@ -482,7 +506,7 @@
       "catalog_section": "docxology",
       "description": "Computational research on insect infrared sensing and olfaction modeling · Zenodo · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_WhenDoBugs/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20450970"
@@ -494,7 +518,7 @@
       "catalog_section": "docxology",
       "description": "Ento-Linguistics corpus pipeline — term extraction, terminology networks, semantic entropy, CACE scoring · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_EntoLinguistics/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.19574117"
@@ -506,8 +530,8 @@
       "catalog_section": "docxology",
       "description": "Compositional linguistic case for cognitive modeling — categorical case systems, DisCoCat/DisCoCirc diagrams, tests and figures for the Active Inference Journal manuscript · Citation DOI",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_CognitiveCaseDiagrams/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.19695259"
     },
@@ -518,7 +542,7 @@
       "catalog_section": "docxology",
       "description": "Active Inference-driven autonomous drone navigation in Microsoft AirSim simulation environment · [Archived]",
       "language": "Julia",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -542,7 +566,7 @@
       "catalog_section": "docxology",
       "description": "BIOL-8: Human Biology course materials — College of the Redwoods; lectures, labs, and interactive HTML content",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -554,7 +578,7 @@
       "catalog_section": "docxology",
       "description": "Cascadia bioregion modeling and data analysis tools",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -566,7 +590,7 @@
       "catalog_section": "docxology",
       "description": "Course materials framework for structured interdisciplinary learning modules",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -578,7 +602,7 @@
       "catalog_section": "docxology",
       "description": "Comprehensive Framework for Evolutionary Ontogenetic Analysis — modeling developmental trajectories and evolutionary dynamics · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2025_EvoJump/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22664675"
@@ -590,7 +614,7 @@
       "catalog_section": "docxology",
       "description": "Lightweight Python tooling for rapid data flicking and processing pipelines",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -602,7 +626,7 @@
       "catalog_section": "docxology",
       "description": "Gödel numbering meets the IVM (Isotropic Vector Matrix) — formal encoding of geometric objects as prime products",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -614,8 +638,8 @@
       "catalog_section": "docxology",
       "description": "Active Goference — production-ready Go framework for Active Inference autonomous agents; genuine variational inference, free energy minimization, POMDP policy planning via gonum",
       "language": "Go",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -626,7 +650,7 @@
       "catalog_section": "docxology",
       "description": "Analysis of HHS (Department of Health and Human Services) open data — policy analytics and public-health data pipelines",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -650,8 +674,8 @@
       "catalog_section": "docxology",
       "description": "Infrastructure calculator for estimating resource requirements and costs in multi-agent and AI systems",
       "language": "JavaScript",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -662,7 +686,7 @@
       "catalog_section": "docxology",
       "description": "Framework for Probabilistic Document Analysis — Markov Decision Process over Markdown artifacts for structured document reasoning · Repository version DOI",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2025_MarkdownDecisionProcess/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.17244387"
@@ -674,8 +698,8 @@
       "catalog_section": "docxology",
       "description": "MKV-like key-value format and methods for Markdown — structured metadata embedding in plain-text documents · Software DOI",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2025_MDKV/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21513254"
     },
@@ -686,7 +710,7 @@
       "catalog_section": "docxology",
       "description": "Properties, Processes, and Perspectives Inter-Framework (P3IF) — multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security · Software DOI",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2023_P3IF/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21513392"
@@ -698,7 +722,7 @@
       "catalog_section": "docxology",
       "description": "Service-layer infrastructure and API tooling for Python-based research applications",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -711,8 +735,8 @@
       "description": "Modular fillable scaffold for book-length technical works · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_textbook/",
       "language": "HTML",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_TemplateTextbook/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20533125"
     },
@@ -723,7 +747,7 @@
       "catalog_section": "docxology",
       "description": "William Blake, Professor Jiang, and the Architecture of Intelligence — AI-augmented scholarly response to Game Theory #24 with Blake, Jiang, and Active Inference framing · Citation DOI",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BlakeJiang/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20144983"
@@ -733,9 +757,9 @@
       "url": "https://github.com/docxology/symergetics",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Computational synergetics for Quadray and IVM coordinates, with exact polyhedral metrics, solid mass centroids, and computed scientific visualizations · Release 1.4.0 · Software DOI",
+      "description": "Computational synergetics for Quadray and IVM coordinates, with exact polyhedral metrics, solid mass centroids, and computed scientific visualizations · Release 1.4.0 · Software DOI · Software artifact v1.4.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2025_Symergetics/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.17114383"
@@ -747,7 +771,7 @@
       "catalog_section": "docxology",
       "description": "Transformer architecture explorations — attention mechanisms and architectural variants for Active Inference research",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -759,7 +783,7 @@
       "catalog_section": "docxology",
       "description": "Modular, composable Python client and decision toolkit for the TypeSafe Jev (System One) API — typed question primitives (noul/choice/score), concurrent batch evaluation, composition patterns, calibration statistics, CLI, and MCP server · Zenodo · Release 2026-11-04",
       "language": "Python",
-      "stars": 7,
+      "stars": 8,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_JevPractice/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22816187"
@@ -769,9 +793,9 @@
       "url": "https://github.com/docxology/realizing_emptiness",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "GNN-declared categorical and finite-model operational surrogates; v3.0.0 retains source-bound mathematical controls without physical quantum, clinical or practice-efficacy validation · Citation DOI · Software archive",
+      "description": "GNN-declared categorical and finite-model operational surrogates; v3.0.1 retains source-bound mathematical controls without physical quantum, clinical or practice-efficacy validation · Citation DOI · Software archive · Release v3.0.1 · Software artifact v3.0.1",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_RealizingEmptiness/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20834846"
@@ -784,7 +808,7 @@
       "description": "Active inference multi-track exemplar releases · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_active_inference/",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ActiveInferenceMulti/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20417021"
@@ -796,7 +820,7 @@
       "catalog_section": "docxology",
       "description": "ENTO (ENcrypted, Typed, Omnitrack): a flat-ZIP authenticated container format for multimodal research data, with per-track AES-256-GCM, graded observability, and hash-chained proofs. Reference implementation. · Zenodo",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ENTO/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20396328"
@@ -808,7 +832,7 @@
       "catalog_section": "docxology",
       "description": "Sortition Upstream of NTQR: how panel formation and size shape ground-truth-free evaluation (deterministic synthetic instrument + single-model Gemma postdoctoral-review companion) · Zenodo",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_SortitionUpstreamNTQR/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21083779"
@@ -820,7 +844,7 @@
       "catalog_section": "docxology",
       "description": "Blake source/copy evidence, corpus custody and retrieval methods — manuscript 0.5.0 with software 0.7.0; the saved analytical producer remains 0.2.0rc1 · Citation DOI · Manuscript version 0.5.0 artifact · Software archive",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_MappingWilliamBlake/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21047573"
@@ -832,7 +856,7 @@
       "catalog_section": "docxology",
       "description": "Active Inference Pocket Lab — portable simulation and learning environment for Active Inference experiments",
       "language": "JavaScript",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -844,7 +868,7 @@
       "catalog_section": "docxology",
       "description": "Correlating Github activity with Solar activity",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -854,10 +878,10 @@
       "url": "https://github.com/docxology/template_data_descriptor",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Data Descriptor Template: schema, file inventory, provenance, and release-readiness contract for dataset papers. Exemplar from the docxology/template research monorepo. · Software DOI",
+      "description": "Data Descriptor Template: schema, file inventory, provenance, and release-readiness contract for dataset papers. Exemplar from the docxology/template research monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
       "language": "HTML",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21298883"
     },
@@ -869,8 +893,8 @@
       "description": "A Domain Language for Specifying Controlled Methods — public exemplar from docxology/template · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_methods_paper/",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_DomainLanguageSpecifying/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21086548"
     },
@@ -879,10 +903,10 @@
       "url": "https://github.com/docxology/template_search_project",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Private project mirror for archive/template_search_project in docxology/projects. · Software DOI",
+      "description": "Public archive of the project search template. · Software DOI · Release v0.1 · Software artifact v0.1",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21298894"
     },
@@ -893,7 +917,7 @@
       "catalog_section": "docxology",
       "description": "DigiPPPiP — Digital Partner Pen Play in Parallel: a composable, fully-tested computational companion for remote, semisynchronous, and asynchronous dyadic drawing · Zenodo",
       "language": "TeX",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_DigiPPPiP/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21815704"
@@ -905,7 +929,7 @@
       "catalog_section": "docxology",
       "description": "Evidence-typed scaffold for whole-colony honeybee simulation · Zenodo",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BeeStack/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20420556"
@@ -915,10 +939,10 @@
       "url": "https://github.com/docxology/thalia",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture — a typed agentic harness for reproducible long-context memory experiments · Zenodo · Software DOI",
+      "description": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture — a typed agentic harness for reproducible long-context memory experiments · Zenodo · Software DOI · Software artifact v0.4.0",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 4,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_THALIA/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21763244"
     },
@@ -929,7 +953,7 @@
       "catalog_section": "docxology",
       "description": "Forensic audit of the MillenniumLean Clay-proof package (AIX Global): kernel claims reproduced, none of the six Clay Millennium Problems resolved by the theorem types · Citation DOI",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_MillenniumAudit/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22243472"
@@ -941,7 +965,7 @@
       "catalog_section": "docxology",
       "description": "Cognitive Integrity Framework (CIF) — formal security architecture for multiagent systems",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_CognitiveIntegrity/",
       "zenodo_url": ""
@@ -951,9 +975,9 @@
       "url": "https://github.com/docxology/EntoLaw",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "A source-anchored, reproducible field map of entomological law · Zenodo",
+      "description": "A source-anchored, reproducible field map of entomological law · Citation DOI · Release v1.1.0 · Software artifact v1.1.0",
       "language": "HTML",
-      "stars": 0,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_EntomologicalLaw/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21137276"
@@ -965,7 +989,7 @@
       "catalog_section": "docxology",
       "description": "Typed, deterministic multimodal illusion generator — visual, auditory, temporal, and audio-visual stimuli with scholarly evidence and publication outputs · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_DuckRabbit/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21419693"
@@ -975,9 +999,9 @@
       "url": "https://github.com/docxology/alphacogant",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference — GNN-via-COGANT model of the AlphaFund Economic World Model · Zenodo · Release v1.3.2 · Software version DOI",
+      "description": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference — GNN-via-COGANT model of the AlphaFund Economic World Model · Zenodo · Release v1.3.2 · Software version DOI · Software artifact v1.3.2",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_AlphaCOGANT/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20976824"
@@ -989,7 +1013,7 @@
       "catalog_section": "docxology",
       "description": "DemoCreate: declarative, deterministic audio-visual demo generation for software packages and research papers. · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_DemoCreate/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20693216"
@@ -1001,7 +1025,7 @@
       "catalog_section": "docxology",
       "description": "Reproducible, validated short/medium/long PDF+PPTX pitch-deck generation — a public exemplar extracted from docxology/template · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_TemplatePitchDeck/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21281509"
@@ -1013,8 +1037,8 @@
       "catalog_section": "docxology",
       "description": "Autopoietic Project Generation: a combinatoric grammar for deterministic runnable project synthesis (DOI: 10.5281/zenodo.21227869) · Zenodo",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_AutopoieticProjectGeneration/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21227869"
     },
@@ -1026,8 +1050,8 @@
       "description": "Template autoresearch project exemplar releases · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_autoresearch_project/",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_BoundedAutoResearchTiny/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20417016"
     },
@@ -1039,7 +1063,7 @@
       "description": "Template code project exemplar releases · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_code_project/",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ConvergenceAnalysisGradient/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20417136"
@@ -1052,8 +1076,8 @@
       "description": "Exploratory Data Analysis: A Reproducible Notebook Template — public exemplar from docxology/template · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_eda_notebook/",
       "language": "HTML",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_ExploratoryDataAnalysis/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21086292"
     },
@@ -1062,10 +1086,10 @@
       "url": "https://github.com/docxology/template_formal",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Illegal States, Mostly Unrepresentable: strongly typed multiagent colony exemplar (session-typed protocols, affine resource handles, Lean/TLA+ side-specs). From the docxology/template monorepo. · Software DOI",
+      "description": "Illegal States, Mostly Unrepresentable: strongly typed multiagent colony exemplar (session-typed protocols, affine resource handles, Lean/TLA+ side-specs). From the docxology/template monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21298885"
     },
@@ -1076,8 +1100,8 @@
       "catalog_section": "docxology",
       "description": "Public standalone template exemplar: template_gold_refinement · Software DOI",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20931955"
     },
@@ -1089,7 +1113,7 @@
       "description": "Public standalone template exemplar: template_literature_meta_analysis · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_literature_meta_analysis/",
       "language": "TeX",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_LivingMetaAnalysis/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20931964"
@@ -1099,9 +1123,9 @@
       "url": "https://github.com/docxology/template_pools_rules_tools",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Pools, Rules, and Tools: a template-integrated resource architecture exemplar (fonds/rules/tools resource pools). From the docxology/template research monorepo. · Software DOI",
+      "description": "Pools, Rules, and Tools: a template-integrated resource architecture exemplar (fonds/rules/tools resource pools). From the docxology/template research monorepo. · Software DOI · Release v1.0.0 · Software artifact v1.0.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21298888"
@@ -1114,7 +1138,7 @@
       "description": "Template prose project exemplar releases · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_prose_project/",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_EditorialQualityAt/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20417104"
@@ -1124,9 +1148,9 @@
       "url": "https://github.com/docxology/template_redacted_report",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Redacted Report Template: disclosure control and release-audit exemplar (classification ceiling, redaction ledger, mosaic-risk checks). From the docxology/template monorepo. · Software DOI",
+      "description": "Redacted Report Template: disclosure control and release-audit exemplar (classification ceiling, redaction ledger, mosaic-risk checks). From the docxology/template monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21298890"
@@ -1136,10 +1160,10 @@
       "url": "https://github.com/docxology/template_registered_report",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Registered Report Template: preregistration, deviations, and claim boundaries for confirmatory research. From the docxology/template research monorepo. · Software DOI",
+      "description": "Registered Report Template: preregistration, deviations, and claim boundaries for confirmatory research. From the docxology/template research monorepo. · Software DOI · Release v0.1.0 · Software artifact v0.1.0",
       "language": "HTML",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21298892"
     },
@@ -1151,7 +1175,7 @@
       "description": "SIA self-improvement harness — deterministic Meta→Target→Feedback exemplar (template_sia) · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_sia/",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_SelfImprovementAgent/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20453879"
@@ -1163,7 +1187,7 @@
       "catalog_section": "docxology",
       "description": "Standalone full-page illustrated storybook template from docxology/template · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ShapeBetween/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21176000"
@@ -1176,8 +1200,8 @@
       "description": "Template meta-research exemplar: self-documenting reproducible research repo · Zenodo · Site",
       "homepage": "https://docxology.github.io/template_template/",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_TemplateApproachReproducible/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20419007"
     },
@@ -1186,12 +1210,12 @@
       "url": "https://github.com/docxology/template_bioinformatics_project",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "template_bioinformatics_project — Active Inference / research exemplar repository",
+      "description": "template_bioinformatics_project — Active Inference / research exemplar repository · Release v0.1.0 · Software artifact v0.1.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
-      "zenodo_url": ""
+      "zenodo_url": "https://zenodo.org/records/24625811"
     },
     {
       "name": "bond",
@@ -1200,7 +1224,7 @@
       "catalog_section": "docxology",
       "description": "PROJECT BOND compendium importing manuscripts from the separately catalogued infrastructure and film-analysis packages, with a unified bibliography and deterministic generation · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_PROJECTBONDSpecial/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21843592"
@@ -1212,7 +1236,7 @@
       "catalog_section": "docxology",
       "description": "A thin reader that declares the line set and checks that no two lines share a spelling — holding-instruments research practice · Citation DOI · Zenodo artifact v0.1.0 · Prior manuscript deposit · Release v0.8.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_LineSet/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069474"
@@ -1224,7 +1248,7 @@
       "catalog_section": "docxology",
       "description": "A positive operating discipline for concise, inspectable, revisable work · Citation DOI · Prior manuscript deposit · Release v0.6.2",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BlackLine/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069414"
@@ -1236,7 +1260,7 @@
       "catalog_section": "docxology",
       "description": "A typed ledger for the edge of a claim: absence, restraint, and the unknowable · Zenodo · Prior manuscript deposit · Release v0.9.2",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_WhiteLine/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069433"
@@ -1248,7 +1272,7 @@
       "catalog_section": "docxology",
       "description": "An aspirational thread and long-horizon direction for personal work · Citation DOI · Prior manuscript deposit · Release v0.7.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_GoldenLine/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069423"
@@ -1260,7 +1284,7 @@
       "catalog_section": "docxology",
       "description": "A personal security boundary and explicit No document for dual-use development · Zenodo · Prior manuscript deposit · Release v0.5.2",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_PersonalRedLines/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069255"
@@ -1272,7 +1296,7 @@
       "catalog_section": "docxology",
       "description": "Co-registration without aggregation — the Witness Register holding instrument · Citation DOI · Prior manuscript deposit · Release v0.5.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_WitnessRegister/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069487"
@@ -1284,7 +1308,7 @@
       "catalog_section": "docxology",
       "description": "A stewardship instrument for maintained commitments: systems, obligations, and relationships to past work · Zenodo · Prior manuscript deposit · Release v0.3.2",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BlueLine/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069450"
@@ -1296,8 +1320,8 @@
       "catalog_section": "docxology",
       "description": "A capacity-under-development instrument: the green line of the docxology line set · Zenodo · Prior manuscript deposit · Release v0.5.0",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_GreenLine/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069456"
     },
@@ -1308,7 +1332,7 @@
       "catalog_section": "docxology",
       "description": "A memory-and-succession instrument: what is preserved, what is entrusted to whom, what is allowed to lapse · Citation DOI · Zenodo artifact v0.1.0 · Prior manuscript deposit · Release v0.5.0",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_SilverLine/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.24069438"
@@ -1318,12 +1342,12 @@
       "url": "https://github.com/docxology/template_advanced_literature_review",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Advanced multi-phase literature-review pipeline exemplar with iterative search refinement, multi-phrase querying, and deterministic synthesis",
+      "description": "Advanced multi-phase literature-review pipeline exemplar with iterative search refinement, multi-phrase querying, and deterministic synthesis · Release v0.1.0 · Software artifact v0.1.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
-      "zenodo_url": ""
+      "zenodo_url": "https://zenodo.org/records/24636916"
     },
     {
       "name": "crescent-city-intel",
@@ -1333,7 +1357,7 @@
       "description": "Comprehensive local intelligence platform for Crescent City, CA — municipal code, real-time alerts, RAG chat, and analytics · Site",
       "homepage": "https://quadruplicate.org",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1345,7 +1369,7 @@
       "catalog_section": "docxology",
       "description": "Shared regional civic intelligence methods — verified acquisition, alert adapters, search, RAG, analytics, and publication/manuscript tooling",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1358,7 +1382,7 @@
       "description": "Davis and Yolo County civic intelligence — thin regional orchestration powered by region-intel · Site",
       "homepage": "https://docxology.github.io/davis-ca-intel/",
       "language": "TeX",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1368,9 +1392,9 @@
       "url": "https://github.com/docxology/rikishi",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "SUMO ontology operator, reasoning workbench, source-bound FEP connections, and reproducible manuscript · Citation DOI · Software archive",
+      "description": "SUMO ontology operator, reasoning workbench, source-bound FEP connections, and reproducible manuscript · Citation DOI · Software archive · Release v1.1.0 · Software artifact v1.1.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_Rikishi/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23987670"
@@ -1382,7 +1406,7 @@
       "catalog_section": "docxology",
       "description": "Structured, read-only Math4Wisdom Superhuman Docs archive",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1392,10 +1416,10 @@
       "url": "https://github.com/docxology/docxplus",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "docxplus — the Intelligent Document Container: format, tools, and formal specification · Zenodo · Release v2.3.0 · Software version DOI",
+      "description": "docxplus — the Intelligent Document Container: format, tools, and formal specification · Zenodo · Release v2.3.0 · Software version DOI · Software artifact v2.3.0",
       "language": "Python",
-      "stars": 1,
-      "updated_or_year": "2026-11",
+      "stars": 2,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_DocxplusIntelligentDocument/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21983948"
     },
@@ -1406,7 +1430,7 @@
       "catalog_section": "docxology",
       "description": "Agentic Security and Operating Systems — deep review and prospectus of OpSec, Cognitive Security, and Agentic Cyber Security (paper source) · Zenodo",
       "language": "TeX",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_AgenticSecurityOperating/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22754351"
@@ -1418,7 +1442,7 @@
       "catalog_section": "docxology",
       "description": "One portable agent SKILL per page of the SS Vibelandia Omniversal Canvas — Skillarum-rendered skill pages · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_FractiSkills/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22712650"
@@ -1430,8 +1454,8 @@
       "catalog_section": "docxology",
       "description": "Multi-frequency time-series analysis toolkit built on sktime — validates irregular series, tests stationarity and Granger causality, and evaluates forecasting models",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -1442,7 +1466,7 @@
       "catalog_section": "docxology",
       "description": "Meta-operator over the Dicklesworthstone GitHub corpus: clone, verify upstream sync, orchestrate, interpret, and dashboard the ~207-repo corpus",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1454,7 +1478,7 @@
       "catalog_section": "docxology",
       "description": "Turns selected public website pages into portable SKILL.md documents for agent harnesses — five inspectable stages, provenance, safety-bounded crawling, evidence-gated research outputs (renders the FractiSkills skill pages) · Citation DOI · Zenodo artifact v0.2.0",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_Skillarum/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22663906"
@@ -1466,7 +1490,7 @@
       "catalog_section": "docxology",
       "description": "Operator-gated wizard and tooling for migrating Nockchain wallets from legacy v0 notes to v1 P2PKH addresses (one-off functional tool, no paper)",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1478,8 +1502,8 @@
       "catalog_section": "docxology",
       "description": "Modular textbook project with computational models, deterministic figure generation, and manuscript validation; no publication DOI assigned at the source review",
       "language": "HTML",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -1490,7 +1514,7 @@
       "catalog_section": "docxology",
       "description": "Configurable entropy and complexity methods for native multidimensional data, including HDSE, whole-observation inference, and reproducible synthetic studies; empirical replication and biological sample-size claims remain outside the demonstrated scope · Zenodo",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_Antropy/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23306200"
@@ -1502,7 +1526,7 @@
       "catalog_section": "docxology",
       "description": "Draft scientific review of Foundations of Reason 8.0 and Engineering of Reason 3.5, with a source-linked issue register and Python quotation, page-citation, numerical, and PDF-custody checks; open for author response",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1515,7 +1539,7 @@
       "description": "Python package and CLI for Open Knowledge Network registry discovery, vault-to-graph export, graph analysis and visualization, and local RDF contribution packaging; packaging does not upload to the registry, and live endpoint coverage remains limited · Release 2026-11-04 · Site",
       "homepage": "https://github.com/ActiveInferenceInstitute/cognitive",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1525,9 +1549,9 @@
       "url": "https://github.com/docxology/active_inference_meta_pragmatic",
       "owner": "docxology",
       "catalog_section": "docxology",
-      "description": "Meta-pragmatic active inference with executable GNN models, exact categorical inference and bounded synthetic sensor/action studies · Citation DOI",
+      "description": "Meta-pragmatic active inference with executable GNN models, exact categorical inference and bounded synthetic sensor/action studies · Citation DOI · Release v1.0.1",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ActiveInferenceAs/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23397452"
@@ -1539,7 +1563,7 @@
       "catalog_section": "docxology",
       "description": "Executable teaching paper with numerical demonstrations, selected Lean proofs and a twenty-minute lecture; public distribution 0.6.1 retains scientific package 0.5.0 · Citation DOI",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ActiveInferenceSynthetic/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23321280"
@@ -1551,7 +1575,7 @@
       "catalog_section": "docxology",
       "description": "Assembly-to-inference research with authored fixtures, executable generative models, and bounded source-contract validation · Citation DOI",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ActiveAssemblyTheory/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23484107"
@@ -1563,7 +1587,7 @@
       "catalog_section": "docxology",
       "description": "Finite-model research on gratitude, absence and model revisability; synthetic results retain explicit human and clinical validation limits · Citation DOI",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_ThanksNothing/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23402516"
@@ -1575,7 +1599,7 @@
       "catalog_section": "docxology",
       "description": "Blakean literary ecology — copy-specific readings and a bounded, source-role-aware concordance; retrieval candidates remain distinct from contextual judgments · Citation DOI",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_BlakeanEntomology/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23900582"
@@ -1587,10 +1611,46 @@
       "catalog_section": "docxology",
       "description": "Composition without capture — Blake close reading and constructed institutional/timing cases with explicit empirical limits · Citation DOI",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "papers/2026_StatesChange/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23900616"
+    },
+    {
+      "name": "blake_bimetalism",
+      "url": "https://github.com/docxology/blake_bimetalism",
+      "owner": "docxology",
+      "catalog_section": "docxology",
+      "description": "William Blake, Bimetallic Meta-stability, and the Architecture of Value — manuscript source · Citation DOI",
+      "language": "TeX",
+      "stars": 0,
+      "updated_or_year": "2026-11",
+      "paper_path": "papers/2026_Bimetalism/",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.19335195"
+    },
+    {
+      "name": "blake_fourfold_synergetics",
+      "url": "https://github.com/docxology/blake_fourfold_synergetics",
+      "owner": "docxology",
+      "catalog_section": "docxology",
+      "description": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing — manuscript source · Citation DOI",
+      "language": "HTML",
+      "stars": 0,
+      "updated_or_year": "2026-12",
+      "paper_path": "papers/2026_FourfoldVision/",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.21388456"
+    },
+    {
+      "name": "pragmatism_blake",
+      "url": "https://github.com/docxology/pragmatism_blake",
+      "owner": "docxology",
+      "catalog_section": "docxology",
+      "description": "Before Pragmatism Had a Name: Blake's America A Prophecy — manuscript source · Citation DOI",
+      "language": "Python",
+      "stars": 0,
+      "updated_or_year": "2026-12",
+      "paper_path": "papers/2026_BeforePragmatism/",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18807970"
     },
     {
       "name": "reno-nv-intel",
@@ -1600,7 +1660,7 @@
       "description": "Composable Reno civic intelligence using region-intel, retained public evidence and reproducible template manuscripts · Site",
       "homepage": "https://docxology.github.io/reno-nv-intel/",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1612,8 +1672,8 @@
       "catalog_section": "docxology",
       "description": "Source-linked critical audit and red-team analysis of Life is Most Important in Life; findings remain reviewable claims rather than established conclusions",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -1624,7 +1684,7 @@
       "catalog_section": "docxology",
       "description": "ZORIN — film-inspired supply-network, water-ingress and racing-market models with a shared mission adapter.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1636,7 +1696,7 @@
       "catalog_section": "docxology",
       "description": "Shared mission protocol, immutable data objects, deterministic JSON codecs, provider discovery and registries.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1648,7 +1708,7 @@
       "catalog_section": "docxology",
       "description": "FIVE 00s — coordination, identity ambiguity, card-game and escalation models inspired by Casino Royale (1967).",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1660,7 +1720,7 @@
       "catalog_section": "docxology",
       "description": "LE CHIFFRE — card-game decision models, opponent inference, transaction analysis and route-planning demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1672,7 +1732,7 @@
       "catalog_section": "docxology",
       "description": "Terminal interface for package discovery, mission stages, orchestration, gadget listings and suite-status reports.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1684,7 +1744,7 @@
       "catalog_section": "docxology",
       "description": "Package registry, mission-state ledger, measured gate-result integration and situation-room reports for the suite.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1696,7 +1756,7 @@
       "catalog_section": "docxology",
       "description": "CONFLICT STONE — custody, transport, transaction-network and optical scenario models inspired by Diamonds Are Forever.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1708,7 +1768,7 @@
       "catalog_section": "docxology",
       "description": "ICARUS — synthetic identity-forensics, thermal-environment and orbital-geometry scenario models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1720,7 +1780,7 @@
       "catalog_section": "docxology",
       "description": "CRAB KEY — radiation-spectrum, decay, attenuation and environmental-transport demonstrations inspired by Dr. No.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1732,8 +1792,8 @@
       "catalog_section": "docxology",
       "description": "ATAC — threshold-key recovery, routing, underwater acoustics and constrained mission-planning demonstrations.",
       "language": "Python",
-      "stars": 0,
-      "updated_or_year": "2026-11",
+      "stars": 1,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -1744,7 +1804,7 @@
       "catalog_section": "docxology",
       "description": "LURES — synthetic allocation, communications, localization, scheduling and handoff-state-machine models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1756,7 +1816,7 @@
       "catalog_section": "docxology",
       "description": "ARKANGEL — orbital geometry, electromagnetic-effects and infrastructure-resilience scenario models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1768,7 +1828,7 @@
       "catalog_section": "docxology",
       "description": "GRAND SLAM — market, reserve, access-network and optical-thermal models inspired by Goldfinger.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1780,7 +1840,7 @@
       "catalog_section": "docxology",
       "description": "ROGUE — transaction-network, vessel-logistics and finite decision-process demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1792,7 +1852,7 @@
       "catalog_section": "docxology",
       "description": "SAN MONIQUE — supply-network, classical-codec, economic-flow and terrain-routing demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1804,7 +1864,7 @@
       "catalog_section": "docxology",
       "description": "DRAX — scheduling, orbital logistics, rendezvous and centrifuge-response scenario models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1816,7 +1876,7 @@
       "catalog_section": "docxology",
       "description": "REMOUNT — deterministic scenario replay, outcome comparison, asset migration and resource-allocation models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1828,7 +1888,7 @@
       "catalog_section": "docxology",
       "description": "HERACLES — synthetic exposure, toxicology and trace-analysis models inspired by No Time to Die.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1840,7 +1900,7 @@
       "catalog_section": "docxology",
       "description": "FABERGÉ — art-forensics, transport scheduling and synthetic detector-localization demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1852,7 +1912,7 @@
       "catalog_section": "docxology",
       "description": "PIZ GLORIA — synthetic transport, alpine-routing, motion and identity-timeline scenario models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1864,7 +1924,7 @@
       "catalog_section": "docxology",
       "description": "Fleet inventory, repository health checks, aggregate quality-gate reporting and suite provisioning tools.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1876,7 +1936,7 @@
       "catalog_section": "docxology",
       "description": "Mission dependency-graph execution with checkpoints, deterministic retries, stage planning and outcome provenance.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1888,7 +1948,7 @@
       "catalog_section": "docxology",
       "description": "QUANTUM — water-network, resource-control, pricing, resilience and cooperative-game models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1912,7 +1972,7 @@
       "catalog_section": "docxology",
       "description": "NINE EYES — network structure, information-sharing, compartmentalization and sensor-allocation models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1924,7 +1984,7 @@
       "catalog_section": "docxology",
       "description": "SNIPER'S NEST — scene-inspired geometry, visibility, routing and evidence-workflow models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1936,7 +1996,7 @@
       "catalog_section": "docxology",
       "description": "SOLEX — solar geometry, graph routing and constrained scheduling demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1948,7 +2008,7 @@
       "catalog_section": "docxology",
       "description": "LIPARUS — underwater acoustics, tracking, beamforming and vehicle-geometry demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1960,7 +2020,7 @@
       "catalog_section": "docxology",
       "description": "ELEKTRA — linked graph, tracking, energy-network and bargaining models with authored psychological assumptions.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1972,7 +2032,7 @@
       "catalog_section": "docxology",
       "description": "DISCO VOLANTE — dive-profile, coverage, acoustic, current-navigation and vehicle-logistics demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1984,7 +2044,7 @@
       "catalog_section": "docxology",
       "description": "CARVER — synthetic opinion-dynamics, radar, navigation-error and integrity-monitoring models.",
       "language": "Python",
-      "stars": 0,
+      "stars": 2,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -1996,7 +2056,7 @@
       "catalog_section": "docxology",
       "description": "Shared deterministic codenames, classical-cipher, scheduling, seeded-randomness and provenance primitives.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -2008,7 +2068,7 @@
       "catalog_section": "docxology",
       "description": "VOLCANO — orbital geometry, synthetic scene analysis, localization and route-planning demonstrations.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -2021,8 +2081,8 @@
       "description": "Content hub for the Active Inference Journal — 500+ video transcripts, stream archives, and multimedia publishing infrastructure for the Institute's primary educational output · Software DOI · Site · Software DOI",
       "homepage": "https://activeinferenceinstitute.github.io/ActiveInferenceJournal/",
       "language": "HTML",
-      "stars": 45,
-      "updated_or_year": "2026-11",
+      "stars": 47,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21074926"
     },
@@ -2033,7 +2093,7 @@
       "catalog_section": "active-inference-institute",
       "description": "Unofficial repo for materials and code related to \"Fundamentals of Active Inference\" (Namjoshi 2026).",
       "language": "Python",
-      "stars": 37,
+      "stars": 38,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -2043,10 +2103,10 @@
       "url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB · Citation DOI · Current software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive",
+      "description": "GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Current software version 5.4.1 · GitHub release v5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive",
       "language": "Python",
-      "stars": 35,
-      "updated_or_year": "2026-11",
+      "stars": 36,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_GeneralizedNotationNotationGNN/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.7803313"
     },
@@ -2057,7 +2117,7 @@
       "catalog_section": "active-inference-institute",
       "description": "Active Inference agents in cadCAD block-based simulation — formal agent-based modeling using complex-systems simulation framework",
       "language": "Python",
-      "stars": 32,
+      "stars": 33,
       "updated_or_year": "2026-11",
       "paper_path": "",
       "zenodo_url": ""
@@ -2069,8 +2129,8 @@
       "catalog_section": "active-inference-institute",
       "description": "Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference",
       "language": "Python",
-      "stars": 31,
-      "updated_or_year": "2026-11",
+      "stars": 32,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2021_ActiveInferants/",
       "zenodo_url": ""
     },
@@ -2082,7 +2142,7 @@
       "description": "Cognitive modeling and simulation tools — multi-agent Active Inference environments, benchmarks, and visualization",
       "language": "Python",
       "stars": 23,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2091,10 +2151,10 @@
       "url": "https://github.com/ActiveInferenceInstitute/GEO_INFER",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "Geospatial Active Inference — applying free energy minimization to geographic systems, spatial planning, and bioregional intelligence",
+      "description": "Geospatial Active Inference — applying free energy minimization to geographic systems, spatial planning, and bioregional intelligence (AGPL-3.0-only) · Release v0.5.0",
       "language": "HTML",
       "stars": 18,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2106,7 +2166,7 @@
       "description": "Formal OWL/RDF ontology for Active Inference — defines classes, properties, and axioms for free energy principle concepts · Software DOI",
       "language": "HTML",
       "stars": 16,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.7972289"
     },
@@ -2115,10 +2175,10 @@
       "url": "https://github.com/ActiveInferenceInstitute/CEREBRUM",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling — grammatical case framework for compositional cognitive models · Zenodo",
+      "description": "Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling — grammatical case framework for compositional cognitive models · Zenodo · Release 1.4 · Software version DOI",
       "language": "Python",
       "stars": 14,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2025_CEREBRUM/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.15170907"
     },
@@ -2127,13 +2187,13 @@
       "url": "https://github.com/ActiveInferenceInstitute/Symposium",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "Applied Active Inference Symposium materials — talks, workshops, proceedings, and collaborative session artifacts from annual Applied AIF symposia · Site",
+      "description": "Applied Active Inference Symposium materials — talks, workshops, proceedings, and collaborative session artifacts from annual Applied AIF symposia · Site · Presenter program release v3.4.0 · Program citation DOI · Program PDF edition v3.4.0",
       "homepage": "https://activeinferenceinstitute.github.io/Symposium/",
       "language": "Python",
-      "stars": 15,
-      "updated_or_year": "2026-11",
+      "stars": 17,
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_SymposiumPresenterProgram/",
-      "zenodo_url": ""
+      "zenodo_url": "https://doi.org/10.5281/zenodo.23986504"
     },
     {
       "name": "courses",
@@ -2143,7 +2203,7 @@
       "description": "Structured Active Inference learning courses — cohort-based curriculum materials, exercises, and collaborative learning artifacts",
       "language": "HTML",
       "stars": 13,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2154,8 +2214,8 @@
       "catalog_section": "active-inference-institute",
       "description": "Transcription, processing, and publishing pipelines for the Active Inference Journal — Whisper-based download, transcription, RAG/knowledge-graph, and export utilities · Zenodo release · Software DOI",
       "language": "HTML",
-      "stars": 10,
-      "updated_or_year": "2026-11",
+      "stars": 11,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.18686966"
     },
@@ -2178,8 +2238,8 @@
       "catalog_section": "active-inference-institute",
       "description": "Active Entity Ontology for Science — OWL ontology for representing active entities, their actions, and causal relationships in scientific models · Software DOI",
       "language": "Python",
-      "stars": 8,
-      "updated_or_year": "2026-11",
+      "stars": 9,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.7484994"
     },
@@ -2191,7 +2251,7 @@
       "description": "Active Inference Textbook Study Group — code, exercises, and reading notes accompanying Parr, Pezzulo & Friston (2022)",
       "language": "Julia",
       "stars": 7,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2203,8 +2263,8 @@
       "description": "AI-driven research synthesis and navigation — semantic search, citation graph analysis, and cross-domain connection discovery across the Active Inference literature · Site · Repository version DOI",
       "homepage": "https://research-discovery-engine.vercel.app",
       "language": "HTML",
-      "stars": 6,
-      "updated_or_year": "2026-11",
+      "stars": 8,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.15084931"
     },
@@ -2215,8 +2275,8 @@
       "catalog_section": "active-inference-institute",
       "description": "Institute onboarding hub — getting-started guides, contributor pathways, project index, and orientation materials for new participants · Repository version DOI",
       "language": "Python",
-      "stars": 6,
-      "updated_or_year": "2026-11",
+      "stars": 8,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.17047617"
     },
@@ -2227,8 +2287,8 @@
       "catalog_section": "active-inference-institute",
       "description": "A computational meta-analysis of the Active Inference literature. An automated LLM pipeline extracts assertions from 849 papers across theory, tools, and domains, structuring them as nanopublications. By mapping these into a citation-weighted knowledge graph, this project provides a reproducible, living review of hypothesis-level consensus. · Software DOI",
       "language": "HTML",
-      "stars": 7,
-      "updated_or_year": "2026-11",
+      "stars": 8,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.19461934"
     },
@@ -2240,7 +2300,7 @@
       "description": "Knowledge engineering tools and workflows — ontology alignment, concept mapping, and structured knowledge-base construction for Active Inference · Repository version DOI",
       "language": "Jupyter Notebook",
       "stars": 6,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": "https://doi.org/10.5281/zenodo.7449027"
     },
@@ -2249,10 +2309,10 @@
       "url": "https://github.com/ActiveInferenceInstitute/fep_formal",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive",
+      "description": "Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.1.0 · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive · Software artifact v2.1.0",
       "language": "Python",
       "stars": 6,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_FEPLean/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.19699233"
     },
@@ -2264,7 +2324,7 @@
       "description": "Bioregional Active Inference for organizational stewardship — applying free energy minimization to ecological and community governance systems",
       "language": "Python",
       "stars": 4,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2275,8 +2335,8 @@
       "catalog_section": "active-inference-institute",
       "description": "PyMCP — Model Context Protocol bridge for PyMDP, enabling Active Inference agents to interoperate with MCP-compatible AI tooling",
       "language": "Python",
-      "stars": 3,
-      "updated_or_year": "2026-11",
+      "stars": 4,
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2288,7 +2348,7 @@
       "description": "Policy Entanglement in Active Inference v1.0.0 · Zenodo",
       "language": "Python",
       "stars": 3,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_PolicyEntanglementActive/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20418904"
     },
@@ -2300,7 +2360,7 @@
       "description": "On-Policy Distillation and Active Inference — finite variational-model correspondence with deterministic witnesses, reproducibility artifacts, and paired publication release · Zenodo artifact v1.0.2 · Citation DOI",
       "language": "Python",
       "stars": 3,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_PolicyDistillationAs/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20747834"
     },
@@ -2321,10 +2381,10 @@
       "url": "https://github.com/ActiveInferenceInstitute/COGANT",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "Deterministic Codebase-to-GNN Translation — evidence compiler converting repositories into Generalized Notation Notation Active Inference artifacts via a 22-rule fixpoint engine; dual Python/Rust · Zenodo artifact v0.6.0 · Citation DOI",
+      "description": "Deterministic Codebase-to-GNN Translation — evidence compiler converting repositories into Generalized Notation Notation Active Inference artifacts via a 22-rule fixpoint engine; dual Python/Rust · Release v0.8.0 · Zenodo artifact v0.6.0 · Citation DOI · Software artifact v0.8.0",
       "language": "Python",
       "stars": 3,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_COGANT/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.20705350"
     },
@@ -2336,7 +2396,7 @@
       "description": "Validated prerequisite graph, computational claim registry, and SkillTree delivery contract for Active Inference · Zenodo",
       "language": "Python",
       "stars": 2,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_ActiveSkillference/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21865643"
     },
@@ -2348,7 +2408,7 @@
       "description": "NoOrg is a Real Org — experimental organizational infrastructure and governance frameworks for decentralized scientific institutions",
       "language": "TypeScript",
       "stars": 1,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2372,7 +2432,7 @@
       "description": "Learning and exploring probabilistic inference — beginner-accessible Jupyter notebooks for Active Inference from first principles",
       "language": "Jupyter Notebook",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2384,7 +2444,7 @@
       "description": "Question-Oriented Pattern Languages for Knowledge Management — structured templates for navigating complex scientific knowledge spaces",
       "language": "Python",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2396,7 +2456,7 @@
       "description": "Institute bot infrastructure — automation, notification, and community management bots for the Active Inference Institute's platforms",
       "language": "",
       "stars": 0,
-      "updated_or_year": "2026-09",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2408,7 +2468,7 @@
       "description": "Interactive visualization garden — generative art and data-visualization experiments exploring Active Inference dynamics",
       "language": "Python",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2444,9 +2504,33 @@
       "description": "Active Inference for FractalRabbit · Zenodo",
       "language": "Python",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_ActiveFractalRabbit/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21330636"
+    },
+    {
+      "name": "FEP_Evolution",
+      "url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+      "owner": "ActiveInferenceInstitute",
+      "catalog_section": "active-inference-institute",
+      "description": "Evolutionary ecology models, reproducible analyses, and Lean proofs · Release v0.1.0 · Monograph and source archive DOI · Monograph PDF",
+      "language": "Python",
+      "stars": 1,
+      "updated_or_year": "2026-12",
+      "paper_path": "",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.24522522"
+    },
+    {
+      "name": "Step_By_Step_Active_Inference",
+      "url": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference",
+      "owner": "ActiveInferenceInstitute",
+      "catalog_section": "active-inference-institute",
+      "description": "Step-by-Step Active Inference: a runnable modular course in Generalized Notation Notation · Release v1.0.0 · Course edition DOI v1.0.0",
+      "language": "Python",
+      "stars": 0,
+      "updated_or_year": "2026-12",
+      "paper_path": "",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.24664985"
     },
     {
       "name": "Active_Fedference",
@@ -2456,7 +2540,7 @@
       "description": "Robust belief sharing in federated Active Inference — recovery-tested generalized-variational consensus · Citation DOI",
       "language": "HTML",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_RobustBeliefSharing/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21864003"
     },
@@ -2468,7 +2552,7 @@
       "description": "Conditional statistical power under controlled generative settings for Active Inference · Zenodo",
       "language": "Python",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_ActiveInferencePower/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.21695160"
     },
@@ -2480,7 +2564,7 @@
       "description": "Public repository with no description, language, or committed contents at the 2026-08-26 review",
       "language": "",
       "stars": 0,
-      "updated_or_year": "2026-09",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     },
@@ -2493,7 +2577,7 @@
       "homepage": "https://activeinference.institute/working-groups/",
       "language": "",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_CoordinatingField/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23066903"
     },
@@ -2505,7 +2589,7 @@
       "description": "AILM — fully explicit discrete language stack in pymdp, from letters through document position, with a gate-audit method binding reported numbers to recorded runs · Citation DOI",
       "language": "Python",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_ActiveInferenceLanguage/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.22409418"
     },
@@ -2514,11 +2598,11 @@
       "url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship",
       "owner": "ActiveInferenceInstitute",
       "catalog_section": "active-inference-institute",
-      "description": "GNN-based active inference for Battleship — playable dashboard, interpretable decisions, reproducible manuscript, and animated lecture · Citation DOI · Site",
+      "description": "GNN-based active inference for Battleship — playable dashboard, interpretable decisions, reproducible manuscript, and animated lecture · Citation DOI · Release v0.5.0 · Version DOI v0.5.0 · Site",
       "homepage": "https://activeinferenceinstitute.github.io/active_inference_battleship/",
       "language": "TypeScript",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "papers/2026_GNNBasedActive/",
       "zenodo_url": "https://doi.org/10.5281/zenodo.23670187"
     },
@@ -2530,7 +2614,7 @@
       "description": "Organization profile, contributor/support/security guidance and default issue/pull-request templates for Institute repositories.",
       "language": "",
       "stars": 0,
-      "updated_or_year": "2026-11",
+      "updated_or_year": "2026-12",
       "paper_path": "",
       "zenodo_url": ""
     }
