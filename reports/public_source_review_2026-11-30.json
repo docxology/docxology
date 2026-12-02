@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-11-30T17:26:46Z",
+      "generated_at": "2026-12-02T19:14:49Z",
       "path": "data/claims.json",
-      "sha256": "a38d4e1a23006b9d7396610be3926eef6719944249305d7c889db054e3c979be",
+      "sha256": "2b24deacd3227ce2e432bb07930ed404b27046bc696f5c68334bd32348023dcb",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b"
     },
     "repository_classification": {
-      "generated_at": "2026-11-30T18:38:17Z",
+      "generated_at": "2026-12-02T19:09:42Z",
       "path": "data/repository-classification.json",
-      "sha256": "ad7fd28d46c1b2a921d94253fc1e9df6c2da370a5873eec6dbaeae29a609b89a",
+      "sha256": "31630c068849f0342ee1e5ec8ef9d50cb53c2e6236f01a750034130be79c4953",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1830,44 +1830,6 @@
         "catalog_role": "not_curated",
         "exclusion_reason": "primary_repo_requires_manual_review",
         "fork": false,
-        "full_name": "ActiveInferenceInstitute/FEP_Evolution",
-        "html_url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/FEP_Evolution",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/Step_By_Step_Active_Inference",
-        "html_url": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/Step_By_Step_Active_Inference",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
         "full_name": "docxology/.github",
         "html_url": "https://github.com/docxology/.github",
         "review_status": "defer"
@@ -1893,101 +1855,6 @@
       },
       "category": "repository_classification",
       "id": "repository:docxology/AI-ConductorBlindSpot",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/Cascadian_Synergetics",
-        "html_url": "https://github.com/docxology/Cascadian_Synergetics",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/Cascadian_Synergetics",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/blake_bimetalism",
-        "html_url": "https://github.com/docxology/blake_bimetalism",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/blake_bimetalism",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/blake_fourfold_synergetics",
-        "html_url": "https://github.com/docxology/blake_fourfold_synergetics",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/blake_fourfold_synergetics",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/pragmatism_blake",
-        "html_url": "https://github.com/docxology/pragmatism_blake",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/pragmatism_blake",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/py-CIPro",
-        "html_url": "https://github.com/docxology/py-CIPro",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/py-CIPro",
       "reason": "The repository remains outside the curated catalog pending a human classification decision.",
       "sources": [
         "data/repository-classification.json"
@@ -2043,8 +1910,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "11733550174127bcae7318bbed712af9c1d9005e",
-  "source_tree_sha": "dc6eeef970f4c85e5fb62b1bceb9241c01c5c63e",
+  "source_commit": "e4f9aacc7219aa0ca0c6e17acac2a2d4853fed79",
+  "source_tree_sha": "c05a60a8d66da8110520dc06491bfdffa3abc9f1",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
@@ -2067,7 +1934,7 @@
       },
       "repository_classification": {
         "applied": 12,
-        "deferred": 9,
+        "deferred": 2,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -2081,8 +1948,8 @@
         "rejected": 0
       }
     },
-    "deferred": 17,
-    "items": 103,
+    "deferred": 10,
+    "items": 96,
     "rejected": 0,
     "review_required": true
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:37:05Z",
+  "generated_at": "2026-12-02T19:50:16Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -194,8 +194,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-11-30.json",
-        "reports/source_coverage_2026-11-30.md"
+        "reports/source_coverage_2026-12-02.json",
+        "reports/source_coverage_2026-12-02.md"
       ],
       "sources": [
         "data/works.json",
@@ -774,7 +774,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-11-30.json"
+        "reports/external_links_2026-12-02.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -824,11 +824,11 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-11-30.json",
-        "reports/external_links_triage_2026-11-30.md"
+        "reports/external_links_triage_2026-12-02.json",
+        "reports/external_links_triage_2026-12-02.md"
       ],
       "sources": [
-        "reports/external_links_2026-11-30.json"
+        "reports/external_links_2026-12-02.json"
       ],
       "command": "python3 code/orchestrators/build_external_link_triage.py"
     },
@@ -849,7 +849,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-11-30.json"
+        "reports/accessibility_static_2026-12-02.json"
       ],
       "sources": [
         "root HTML pages",
