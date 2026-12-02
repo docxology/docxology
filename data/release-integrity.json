@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T19:48:49Z",
-  "source_commit_at_generation": "5b1035fa6f0058c1e3c4021a57d046fe6019306f",
+  "generated_at": "2026-12-02T15:20:25Z",
+  "source_commit_at_generation": "4dbf6269e076bd793295b170b3125124190c788c",
   "repository": "docxology/docxology",
   "canonical_origin": "https://danielarifriedman.com/",
   "generator": {
@@ -24,28 +24,28 @@
     }
   },
   "source_sha256": {
-    "pages/BIBLIOGRAPHY.md": "8a289d82a471e5646c7c71fa04f416ffcdb161a608e6a329606291587baa045c",
+    "pages/BIBLIOGRAPHY.md": "245c7cecf89c15c5b4085c9bba7607d9d7b0f53b42c8d1cf5c8e390fd5b7d7cc",
     "data/work-identifiers.json": "1edacd7eea4360151e6e685c14f025ee1f4ab30d15402e63d445455fc88c9390",
     "pages/SOFTWARE.md": "be65639b2ad9db83110900eb7228f1d3ea60ad28fc040e47b619fcfd0d8c92b2",
     "resume/source.json": "69cbd668ee8f0b859f525eef8216955dbf0eb87490ac51e01493996c81f2202a",
-    "data/current-counts.json": "7bb0bae959f725341a93a0dc412a3e082ce49cc14242c32fe7555c2e50e1526c",
-    "data/coverage-exceptions.json": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
+    "data/current-counts.json": "7881f746e92007511b561ea55076670faa4a31d8d547a912068ff87511ba5047",
+    "data/coverage-exceptions.json": "0e8f31b4cb48e71c63fac99d1c541e85cbc9550e4383e997665440c9f32b39e6",
     "data/repository-classification.json": "ad7fd28d46c1b2a921d94253fc1e9df6c2da370a5873eec6dbaeae29a609b89a",
-    "data/agent-index.json": "8ed27813a0d946d74ef79554ce696fa5e6b94cd817f41a0c82ee02152f5a7559",
+    "data/agent-index.json": "bb045a2d266b6b67dfeea524596f5e19aa3c1821434842b152b39383239841d7",
     "data/generated-manifest.json": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
-    "data/pages-artifact-manifest.json": "e706a0773b7ba62dd82e2c7e63b9b780e3c72e650b367979d4edbf4aa2dadfa8"
+    "data/pages-artifact-manifest.json": "2ba8b5b7e6f84436f9f9559f286c1af6293c4291afc5ee21f5d8527df0b63a75"
   },
   "pages_artifact": {
     "manifest": "data/pages-artifact-manifest.json",
-    "source_commit_at_generation": "5b1035fa6f0058c1e3c4021a57d046fe6019306f",
-    "artifact_file_count": 6326,
-    "artifact_bytes": 967750476,
+    "source_commit_at_generation": "4dbf6269e076bd793295b170b3125124190c788c",
+    "artifact_file_count": 6341,
+    "artifact_bytes": 968437773,
     "omitted_paper_image_count": 8959,
     "omitted_superseded_report_count": 867
   },
   "deployment": {
     "status": "pending_post_deploy_attestation",
-    "candidate_source_commit": "5b1035fa6f0058c1e3c4021a57d046fe6019306f",
+    "candidate_source_commit": "4dbf6269e076bd793295b170b3125124190c788c",
     "attestation_path_template": "reports/deployment-attestations/{deployment_sha}.json",
     "policy": "This pre-deploy envelope deliberately excludes mutable live-site evidence. A release-ready claim requires attest_release.py to bind fresh post-deploy reports to the deployed SHA."
   },
@@ -54,7 +54,7 @@
     "policy": "No local filesystem paths, secret-like tokens, or unsafe URL schemes in public CV/source manifests."
   },
   "counts": {
-    "bibliography_docs_links": 219,
+    "bibliography_docs_links": 221,
     "bibliography_works": 236,
     "domains": {
       "AII Ecosystem": 7,
@@ -67,7 +67,7 @@
       "Presentations & Media": 15
     },
     "extracted_images": 8959,
-    "full_text_papers": 213,
+    "full_text_papers": 215,
     "generated_exports": {
       "data_publications_ld_main_entity": 236,
       "data_software_json": 209,
@@ -108,7 +108,7 @@
       "update_existing": 1,
       "zenodo_records": 195
     },
-    "paper_folder_docs": 219,
+    "paper_folder_docs": 221,
     "papers_with_images": 145,
     "public_source_snapshot": {
       "Crossref ORCID DOI records": 15,
