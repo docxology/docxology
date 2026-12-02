@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T19:48:40Z",
-  "source_commit_at_generation": "5b1035fa6f0058c1e3c4021a57d046fe6019306f",
+  "generated_at": "2026-12-02T18:36:45Z",
+  "source_commit_at_generation": "11733550174127bcae7318bbed712af9c1d9005e",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 966628607,
+    "source_bytes": 966629214,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
-    "artifact_file_count": 6326,
-    "artifact_bytes": 967750476
+    "artifact_file_count": 6327,
+    "artifact_bytes": 967751199
   },
   "included_files": [
     {
@@ -10796,8 +10796,8 @@
     },
     {
       "path": "code/src/manuscript_validation.py",
-      "bytes": 17434,
-      "sha256": "8bd2e498bca09e39f28fbe1219d22963070da881bb53de89589fc611d8d9430e"
+      "bytes": 17770,
+      "sha256": "ea207bd2b7944e09fc45be9af4c510d03ca1d8d9138017fc7103babb9ab4f74d"
     },
     {
       "path": "code/src/metadata_templates.py",
@@ -12356,8 +12356,8 @@
     },
     {
       "path": "docs/manuscript/README.md",
-      "bytes": 11410,
-      "sha256": "4f3b7e4435b51327e58f9efeed204cf90b74630b6661956de4e6643289b30597"
+      "bytes": 11681,
+      "sha256": "58558fe072727248120a5d51010eba22436096ae251c34382c6e33a946d3c591"
     },
     {
       "path": "docs/manuscript/S01_source_surface.md",
@@ -31687,6 +31687,10 @@
       "role": "public control metadata"
     },
     {
+      "path": "reports/pages_artifact_growth_2026-12-02.json",
+      "role": "public control metadata"
+    },
+    {
       "path": "reports/public_source_review_2026-09-27.json",
       "role": "public control metadata"
     },
@@ -31795,5 +31799,5 @@
       "reports/accessibility_static_2026-06-30.json"
     ]
   },
-  "growth_report": "reports/pages_artifact_growth_2026-11-30.json"
+  "growth_report": "reports/pages_artifact_growth_2026-12-02.json"
 }
