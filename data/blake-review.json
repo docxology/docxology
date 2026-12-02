@@ -24,6 +24,11 @@
       "note": "Bibliographic slide lists Lives in Juxtaposition and version record 7519132.",
       "full_text_sha256": "84e3ea7daa20630f0bf13d981185434f31bbce1763d686cb68035c6f5be0b3e6"
     },
+    "2023_TranscriptPhysicsInformationProcessing": {
+      "relation": "quotation",
+      "note": "Two discussion passages attribute the line about life being a fiction made up of contradiction to William Blake.",
+      "full_text_sha256": "cf79f12ab30c1cacc95a62fb7838cc49911e6b7cc38a603757fac916266073c1"
+    },
     "2024_AII_v2": {
       "relation": "program_mention",
       "note": "Program overview mentions Blake among discussion topics.",

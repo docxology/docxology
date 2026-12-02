@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023"
+version: "v1"
+date-released: 2023-12-31
+doi: 10.5281/zenodo.10447642
+url: "https://doi.org/10.5281/zenodo.10447642"
+authors:
+  - family-names: "Fields"
+    given-names: "Chris"
+  - family-names: "Aguirre"
+    given-names: "Ander"
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+  - family-names: "Balzan"
+    given-names: "Francesco"
+  - family-names: "Berger"
+    given-names: "Ross"
+  - family-names: "Draguta"
+    given-names: "David"
+  - family-names: "Guénin-Carlut"
+    given-names: "Avel"
+  - family-names: "Hurtado"
+    given-names: "Ana Magdelena"
+  - family-names: "Knight"
+    given-names: "V. Bleu"
+  - family-names: "Koles"
+    given-names: "Kate"
+  - family-names: "Neophytou"
+    given-names: "Haris"
+  - family-names: "Prior"
+    given-names: "Corby"
+  - family-names: "Tickles"
+    given-names: "Dean"
+  - family-names: "Tennant"
+    given-names: "Ian"
+  - family-names: "Tolchinsky"
+    given-names: "Alexey"
+  - name: "Active Inference Institute"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.10447642"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.10447642"
+    description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.10447643"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.10447643"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/10447643"
+    description: "Version/download landing page (Zenodo artifact)"

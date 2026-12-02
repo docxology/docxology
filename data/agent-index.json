@@ -1,6 +1,6 @@
 {
   "schema_version": "1.6",
-  "generated_at": "2026-11-30T17:26:46+00:00",
+  "generated_at": "2026-12-02T15:17:38+00:00",
   "canonical_origin": "https://danielarifriedman.com/",
   "canonical_sources": {
     "bibliography": "/pages/BIBLIOGRAPHY.md",
@@ -318,7 +318,7 @@
     },
     "blake_index": {
       "path": "/data/blake-index.json",
-      "count": 23,
+      "count": 24,
       "schema": "BlakeIndex"
     },
     "works": {
@@ -378,7 +378,7 @@
     },
     "coverage_exceptions": {
       "path": "/data/coverage-exceptions.json",
-      "count": 43,
+      "count": 42,
       "schema": "CoverageException"
     },
     "repository_classification": {
@@ -473,14 +473,14 @@
     },
     {
       "id": "accessibility",
-      "path": "/reports/accessibility_static_2026-11-30.json",
+      "path": "/reports/accessibility_static_2026-12-02.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
     },
     {
       "id": "asset-size",
-      "path": "/reports/asset_size_2026-11-30.json",
+      "path": "/reports/asset_size_2026-12-02.json",
       "format": "application/json",
       "schema": "GeneratedReport",
       "freshness_field": "generated_at"
@@ -1307,7 +1307,7 @@
     ],
     "VideoIndex": {
       "schema_version": "VideoIndex.v1",
-      "generated_at": "2026-11-20T00:22:15Z",
+      "generated_at": "2026-12-02T15:18:15Z",
       "source": "data/videos.json",
       "count": 1186,
       "counts": {
@@ -1395,7 +1395,7 @@
           "publications.html",
           "data/works.json"
         ],
-        "checked_at": "2026-11-30T17:26:46+00:00",
+        "checked_at": "2026-12-02T15:17:38+00:00",
         "confidence": "high",
         "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
         "maintenance_owner": "ARCHIVIST",
@@ -1431,7 +1431,7 @@
       "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
       "pdf_byte_limit": 5000000,
       "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-      "works_sha256": "a9c4115fb3cbf198d71d070aa12e04c4d97bfb01d73f35cbf14299ebd0be87ae",
+      "works_sha256": "dc68378645bdf23a34de2e965a0d65a77c3a5659f881e5e622515cc60042c381",
       "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
       "network_checked": false,
       "indexing_verified": false,
@@ -1570,7 +1570,7 @@
       "check_command": "uv run python3 code/orchestrators/build_current_counts.py --check",
       "command": "uv run python3 code/orchestrators/build_current_counts.py",
       "counts": {
-        "bibliography_docs_links": 219,
+        "bibliography_docs_links": 221,
         "bibliography_works": 236,
         "domains": {
           "AII Ecosystem": 7,
@@ -1583,7 +1583,7 @@
           "Presentations & Media": 15
         },
         "extracted_images": 8959,
-        "full_text_papers": 213,
+        "full_text_papers": 215,
         "generated_exports": {
           "data_publications_ld_main_entity": 236,
           "data_software_json": 209,
@@ -1624,7 +1624,7 @@
           "update_existing": 1,
           "zenodo_records": 195
         },
-        "paper_folder_docs": 219,
+        "paper_folder_docs": 221,
         "papers_with_images": 145,
         "public_source_snapshot": {
           "Crossref ORCID DOI records": 15,
@@ -1651,7 +1651,7 @@
           "Series": 2
         }
       },
-      "generated_at": "2026-11-30T17:26:46+00:00",
+      "generated_at": "2026-12-02T15:17:38+00:00",
       "sources": {
         "bibliography": "pages/BIBLIOGRAPHY.md",
         "github_inventory": "data/github-repositories.json",
@@ -1675,11 +1675,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 966628607,
+        "source_bytes": 969115996,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
-        "artifact_file_count": 6326,
-        "artifact_bytes": 967750476
+        "artifact_file_count": 6346,
+        "artifact_bytes": 970241484
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -1691,7 +1691,7 @@
       "note": "See /data/release-integrity.json for the current envelope."
     },
     "ReproducibilityLedger": {
-      "generated_at": "2026-11-30T17:26:01Z",
+      "generated_at": "2026-12-02T15:18:37Z",
       "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
       "sources": [
         "data/works.json",
@@ -1757,27 +1757,27 @@
       "signal_totals": {
         "persistent_id": 219,
         "public_archive": 177,
-        "open_full_text": 213,
-        "source_documents": 219,
+        "open_full_text": 215,
+        "source_documents": 221,
         "executable_code": 88,
-        "agent_readable": 219
+        "agent_readable": 221
       },
       "band_counts": {
-        "independently reproducible": 174,
+        "independently reproducible": 176,
         "independently checkable": 45,
-        "citable only": 8,
+        "citable only": 6,
         "unverified": 9
       },
       "score_histogram": {
         "0": 9,
         "1": 4,
-        "2": 4,
+        "2": 2,
         "3": 11,
         "4": 34,
-        "5": 90,
+        "5": 92,
         "6": 84
       },
-      "mean_score": 4.809,
+      "mean_score": 4.835,
       "works": [
         {
           "num": 5,
@@ -4174,6 +4174,25 @@
           "repositories": []
         },
         {
+          "num": 64,
+          "citation_key": "Friedman2023TranscriptChrisFieldsPhysics064",
+          "title": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+          "year": 2023,
+          "domain_name": "Media & Teaching",
+          "type": "Course",
+          "score": 5,
+          "band": "independently reproducible",
+          "signals": {
+            "persistent_id": true,
+            "public_archive": true,
+            "open_full_text": true,
+            "source_documents": true,
+            "executable_code": false,
+            "agent_readable": true
+          },
+          "repositories": []
+        },
+        {
           "num": 65,
           "citation_key": "Friedman2023WilliamBlakeBuckminsterFuller065",
           "title": "William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)",
@@ -4922,6 +4941,25 @@
           "citation_key": "Friedman2020InfiniteGamesInfiniteTeams149",
           "title": "Infinite Games for Infinite Teams",
           "year": 2020,
+          "domain_name": "Cognitive Security",
+          "type": "Paper",
+          "score": 5,
+          "band": "independently reproducible",
+          "signals": {
+            "persistent_id": true,
+            "public_archive": true,
+            "open_full_text": true,
+            "source_documents": true,
+            "executable_code": false,
+            "agent_readable": true
+          },
+          "repositories": []
+        },
+        {
+          "num": 161,
+          "citation_key": "Friedman2021KnowledgeManagementArchipelago161",
+          "title": "Knowledge Management Archipelago",
+          "year": 2021,
           "domain_name": "Cognitive Security",
           "type": "Paper",
           "score": 5,
@@ -6119,50 +6157,12 @@
           "repositories": []
         },
         {
-          "num": 64,
-          "citation_key": "Friedman2023TranscriptChrisFieldsPhysics064",
-          "title": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
-          "year": 2023,
-          "domain_name": "Media & Teaching",
-          "type": "Course",
-          "score": 2,
-          "band": "citable only",
-          "signals": {
-            "persistent_id": true,
-            "public_archive": true,
-            "open_full_text": false,
-            "source_documents": false,
-            "executable_code": false,
-            "agent_readable": false
-          },
-          "repositories": []
-        },
-        {
           "num": 81,
           "citation_key": "Friedman2021FacilitatorSCatechismPlaybook081",
           "title": "The Facilitator's Catechism Playbook",
           "year": 2021,
           "domain_name": "Media & Teaching",
           "type": "Playbook",
-          "score": 2,
-          "band": "citable only",
-          "signals": {
-            "persistent_id": true,
-            "public_archive": true,
-            "open_full_text": false,
-            "source_documents": false,
-            "executable_code": false,
-            "agent_readable": false
-          },
-          "repositories": []
-        },
-        {
-          "num": 161,
-          "citation_key": "Friedman2021KnowledgeManagementArchipelago161",
-          "title": "Knowledge Management Archipelago",
-          "year": 2021,
-          "domain_name": "Cognitive Security",
-          "type": "Paper",
           "score": 2,
           "band": "citable only",
           "signals": {
@@ -6445,33 +6445,33 @@
     }
   },
   "dataset_hashes": {
-    "blake_index": "64a459646bc1341deb6c8162e0eca382261a82c2740f79f57e4ab21c230c573e",
-    "works": "a9c4115fb3cbf198d71d070aa12e04c4d97bfb01d73f35cbf14299ebd0be87ae",
+    "blake_index": "cfcaa6d5efb72e00bbf4dae68104da5bfe044bc3ca091c8c2cbbe90243e33d12",
+    "works": "dc68378645bdf23a34de2e965a0d65a77c3a5659f881e5e622515cc60042c381",
     "work_identifiers": "1edacd7eea4360151e6e685c14f025ee1f4ab30d15402e63d445455fc88c9390",
-    "software": "8dd5d65f0f19db86f7d8018c4192a77f6935b1ee353e7dabcc883d201aa3941a",
+    "software": "aeb4392c860d1785adf1648af49f3e2c2e131d2e4e012bf2b399faff80b22123",
     "repositories": "6f4b2fc1d1f4e336b247a62ded925f9e21592890974cbe76ab89e3018ba03a0c",
     "artworks_index": "29270719124f00fb4d9c2729262c33318c82e9dbb114ec8b0f777436bb270769",
     "artworks": "c301e510179c71a95484200248a033e0ed166c8f1b0e1e6bb648e4a36d5f6d13",
-    "videos": "072e85109f4bfc4ab078dd10a9717adf486f7b8141ad0380b32b607e85a419ca",
-    "videos_index": "4fc08aab9b274f88188852c5c5f12de76990354fe8e8d99906a26e8ecc1f93a4",
-    "search": "3db523f47a93301d0ee69a387d47434026d2cd126c4be767575423ec9c37b8f0",
-    "claims": "a38d4e1a23006b9d7396610be3926eef6719944249305d7c889db054e3c979be",
+    "videos": "e9f9b6543c87fd9e304ae78974fceeeac0450ec657d405cae5b73d51d0e37c6b",
+    "videos_index": "3d6297159ff8616c1517ceaae79745c67b7bd8c215dbb9c44d74faf7b113640d",
+    "search": "2ae0acd5307146694cbf835cb28b514c9cc013661f2e6547c1b26dd7d3bf3f19",
+    "claims": "078840b9833a183703d4914fdbad42b222d78670cbcc947cc36894016b20868d",
     "scholar_verification_receipt": "889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d",
-    "coverage_exceptions": "83c4ea7478e81d18f7e73f34c2838bae10fcc9012ef8f0d4d22e741c4f7947f5",
+    "coverage_exceptions": "0e8f31b4cb48e71c63fac99d1c541e85cbc9550e4383e997665440c9f32b39e6",
     "repository_classification": "ad7fd28d46c1b2a921d94253fc1e9df6c2da370a5873eec6dbaeae29a609b89a",
-    "people": "9b1f95a28ccff7bce64da35d1d1d54ed54a4b157b98b9eacd2123f1b02d409b5",
-    "organizations": "34f054a9e06e7aa477dab8122e83e78822d177f193dfbb0390265e29daed4c40",
-    "resume": "21fad9cb6553bb3b0fdd776bac82abf94c0e3231633ecc99d799be78220067e7",
-    "work_enrichment": "98fa75c753505181d81988d624c0dd2e6a29c0f8f096f4bf587b457884c8df22",
-    "collection_catalog": "65f278f786be1a1b713b5c9452fe83b6b5b18b563f18e9bf144747358d5f1651",
+    "people": "393a05971f1b7880af0e15ab002bce638881b0385c8bffd3ae70b0f2256f8021",
+    "organizations": "9f344463ff5553b0e3ce41fb7cb675c8457bfb3f67cd501d28ec6639351eab21",
+    "resume": "3b095e54f7675ec9aaa209e0929ab49a2f41a84e612f07fa32d56acfccfe769d",
+    "work_enrichment": "26d3b2db7bb832db24a83de8f0cbf78d489eb9e1a8b30a4d18aa5dc5842871b6",
+    "collection_catalog": "f59b32e37b094e31749e8cc0db6157d6393c152e34a73318a3433c8002bd0139",
     "research_map": "df8da216756f5ad74da3988429b180c725ded9c0189d6d25b155fa8ab450bd30",
     "research_trails": "2e6a76a3974b495906a1764725835ffa3ef47065a304c812f7756fb17166d34e",
-    "scholar_readiness": "bd0547564800ce569dff72725d0afc32ba470fbf4db3b7378cc9988f7ebda124",
-    "catalog": "eeb66f2f1aebe6771cc16bb27b0c5487565ab183d1c12f7546f822c78429619e",
+    "scholar_readiness": "56308c86901a715c7f12eb956c8c55e2756a89d0c50e88b01677cc916522151a",
+    "catalog": "4dfe4a42ef1ca8eab1a9e09719598e1538d03a5ba7185fb9f47448775f0c70ae",
     "reconciliation": "364442ea367eb2bcd3a57792c78bcacf3eb16885203b7fee0f44dc739a86ce77",
-    "reproducibility": "1dbf816f6dce918648594c5b6c308b8bac31337faf4def7e3447dbccd8f1d9c4",
-    "generated_manifest": "f1e60b91e3517174ce9d8c47cef17b7bb8a0affd7d4a821e3323e439ceaa58bb",
-    "current_counts": "7bb0bae959f725341a93a0dc412a3e082ce49cc14242c32fe7555c2e50e1526c"
+    "reproducibility": "275c1e52400b24978e8016fdfd9a388ef8ebeeb688937dc3d260d2d7cf97a959",
+    "generated_manifest": "c510ca021ce524294423ecc041912e1a726d4b2aa1beed58b6312404a90fdf1d",
+    "current_counts": "7881f746e92007511b561ea55076670faa4a31d8d547a912068ff87511ba5047"
   },
   "source_provenance": {
     "generated_by": "code/orchestrators/build_agent_index.py",
@@ -6503,7 +6503,7 @@
     "policy": "This source manifest does not promote historical live reports into verification of the current candidate. Verify the deployed SHA through a post-deploy attestation."
   },
   "counts": {
-    "bibliography_docs_links": 219,
+    "bibliography_docs_links": 221,
     "bibliography_works": 236,
     "domains": {
       "AII Ecosystem": 7,
@@ -6516,7 +6516,7 @@
       "Presentations & Media": 15
     },
     "extracted_images": 8959,
-    "full_text_papers": 213,
+    "full_text_papers": 215,
     "generated_exports": {
       "data_publications_ld_main_entity": 236,
       "data_software_json": 209,
@@ -6557,7 +6557,7 @@
       "update_existing": 1,
       "zenodo_records": 195
     },
-    "paper_folder_docs": 219,
+    "paper_folder_docs": 221,
     "papers_with_images": 145,
     "public_source_snapshot": {
       "Crossref ORCID DOI records": 15,

@@ -4,7 +4,7 @@
   "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
   "pdf_byte_limit": 5000000,
   "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-  "works_sha256": "a9c4115fb3cbf198d71d070aa12e04c4d97bfb01d73f35cbf14299ebd0be87ae",
+  "works_sha256": "dc68378645bdf23a34de2e965a0d65a77c3a5659f881e5e622515cc60042c381",
   "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
   "network_checked": false,
   "indexing_verified": false,
@@ -1098,7 +1098,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf023.html",
-      "page_sha256": "1bc05fde560eaa722e291493677a49204aa2bc3e3d8cdf82b10a605d384c584c",
+      "page_sha256": "0e527a02ab4b8aa5d5697fbc4459f316e188ee8ff56408b096a32bd9508181b4",
       "citation_tags": {
         "citation_title": [
           "Temporal depth in a coherent self and in depersonalization: theoretical model"
@@ -1871,7 +1871,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.html",
-      "page_sha256": "03f95dfe44205fed278ee3c80dc0e36b478ce8e5e8c537389d9402ee0eb8ebc1",
+      "page_sha256": "ef75ca2a5f5742997712644b85ef789190990f963aa8c03d5e241bc2bccd5e81",
       "citation_tags": {
         "citation_title": [
           "Four-fold Fields of Quantum Dreams"
@@ -2523,7 +2523,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
-      "page_sha256": "80044b9f368ca6793a8f312fb7943f20b641c34911fcc2a549f5cf9737a0866e",
+      "page_sha256": "90b5f883ccb6e8ed68b38e3b078dac22a4bd5f766f63ef16fcf2131e178a4272",
       "citation_tags": {
         "citation_title": [
           "A variational synthesis of evolutionary and developmental dynamics"
@@ -3175,7 +3175,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteActive061.html",
-      "page_sha256": "c6a8e68f6a846cb9b0fb2069c85625c92ea76c5d164045c2be318aa4d4b8eb20",
+      "page_sha256": "9ea94c4ed1f38d89ea4a94ac85340252e66bbda2734b04eef2898e587aa54047",
       "citation_tags": {
         "citation_title": [
           "The Active Inference Institute and Active Inference Ecosystem"
@@ -3347,13 +3347,13 @@
       "type": "Course",
       "citation_scope": "course",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
-      "page_sha256": "6c57cd9ef19d1a7121fffea84cef06dbe301e651275ad25fc271a51adec04213",
+      "page_sha256": "752a54efdef1eac5eedb3f80ad6559afb5831a66c32ac552394272cc39a494b7",
       "citation_tags": {
         "citation_title": [
           "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023"
         ],
         "citation_publication_date": [
-          "2023"
+          "2023/12/31"
         ],
         "citation_author": [
           "Chris Fields",
@@ -3375,10 +3375,13 @@
         ],
         "citation_doi": [
           "10.5281/zenodo.10447642"
+        ],
+        "citation_pdf_url": [
+          "https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content"
         ]
       },
       "primary_pdf": null,
-      "selection_issue": "",
+      "selection_issue": "Current PDF version v1 is hosted at Zenodo. Extracted text retains its own source provenance; a matching filename does not establish edition identity.",
       "local_status": "blocked",
       "blockers": [
         "no_selected_local_pdf"
@@ -3448,7 +3451,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html",
-      "page_sha256": "6ee425583f461f12852d908955e1120a257fe88a73b8ff4adc652ef06004185b",
+      "page_sha256": "cfbeb3994a39aed96cbc20a7a54e7f964fd5cf58925fc5ab4b92a72a92f980cc",
       "citation_tags": {
         "citation_title": [
           "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons"
@@ -4182,7 +4185,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html",
-      "page_sha256": "7552d835bb1e953f2500ba6eacfedeaeaf00f626bd663533bd134501f9fc6242",
+      "page_sha256": "a231324d76e2f44b9bce932bffcc0e5cbdf9f63a630742de797703f3d888d45a",
       "citation_tags": {
         "citation_title": [
           "Narrative Information Management"
@@ -7095,7 +7098,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html",
-      "page_sha256": "fce8e27eb2ce4e1be88a597613e55203d0885c21000a8215de44f7b164bd8cf3",
+      "page_sha256": "fb61fd634be042749791fd94761ad3886b0ff2feb52527efee2c664ccf286db5",
       "citation_tags": {
         "citation_title": [
           "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance"
@@ -7631,7 +7634,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html",
-      "page_sha256": "0d1055104f28cf49e471dc6ca4509b6e5add02f39a6f7a6a9b1b3c31ab388fcf",
+      "page_sha256": "e3c2f9b7885a54791189b4aa707f70a7ad190d532ea1b0161ffb29afefebc0fc",
       "citation_tags": {
         "citation_title": [
           "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021"
@@ -8314,13 +8317,13 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html",
-      "page_sha256": "cadf676d23418247d827ef4c80613eab309b748f09d254fbc64d76f8dd2b99d8",
+      "page_sha256": "9fee28a5d0c555eefd2dedddd7d32ef4b08ae6ba88438fa148fe6a6a7c2a6ad7",
       "citation_tags": {
         "citation_title": [
           "Knowledge Management Archipelago"
         ],
         "citation_publication_date": [
-          "2021"
+          "2021/06/26"
         ],
         "citation_author": [
           "Daniel Ari Friedman",
@@ -8328,10 +8331,13 @@
         ],
         "citation_doi": [
           "10.5281/zenodo.5034808"
+        ],
+        "citation_pdf_url": [
+          "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content"
         ]
       },
       "primary_pdf": null,
-      "selection_issue": "",
+      "selection_issue": "Current PDF version v1.0 is hosted at Zenodo. Extracted text retains its own source provenance; a matching filename does not establish edition identity.",
       "local_status": "blocked",
       "blockers": [
         "no_selected_local_pdf"
@@ -11789,7 +11795,7 @@
       "type": "Book",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html",
-      "page_sha256": "5e519eb22444743e5247e9d0386fa33200d47ba6c51942d89801d77c66555a58",
+      "page_sha256": "1b195c5d8d72d304789df92c1539d47bb1abbfb7c67ba770938088f6fa981db4",
       "citation_tags": {
         "citation_title": [
           "2026 Active Inference Symposium — Presenter Program"

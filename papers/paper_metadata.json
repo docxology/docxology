@@ -4532,5 +4532,73 @@
     ],
     "doi": "10.5281/zenodo.24352379",
     "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3"
+  },
+  "2021_KnowledgeManagementArchipelago": {
+    "year": "2021",
+    "topic": "KnowledgeManagementArchipelago",
+    "name": "Knowledge Management Archipelago",
+    "description": "The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.",
+    "abstract": "The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.",
+    "abstract_provenance": {
+      "source": "papers/paper_metadata.json",
+      "date": "2026-12-01",
+      "kind": "zenodo_depositor_description",
+      "basis": "Depositor-supplied description of Zenodo record 5034809 (license cc-by-4.0), retained as a candidate summary. It is not a publisher abstract and has not been reviewed by the owner.",
+      "review_scope": "Candidate pending owner review: the description was compared with the record metadata only, not checked against the document text."
+    },
+    "authors": "Daniel Ari Friedman, Richard J. Cordes",
+    "keywords": [
+      "Knowledge Management",
+      "Information Management",
+      "Bibliometrics",
+      "Library Science",
+      "Intellectual Capital Management",
+      "Command and Control Systems",
+      "SCADA",
+      "Data Fusion",
+      "Information Fusion"
+    ],
+    "tags": [
+      "Knowledge Management",
+      "Information Management",
+      "Bibliometrics",
+      "Library Science",
+      "Intellectual Capital Management",
+      "Command and Control Systems",
+      "SCADA",
+      "Data Fusion",
+      "Information Fusion"
+    ],
+    "doi": "10.5281/zenodo.5034808"
+  },
+  "2023_TranscriptPhysicsInformationProcessing": {
+    "year": "2023",
+    "topic": "TranscriptPhysicsInformationProcessing",
+    "name": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+    "description": "This resource is the transcript of the course \"Physics as Information Processing\" course, taught by Chris Fields in 2023 at the Active Inference Institute (https://www.activeinference.org/education/Physics-Fields-2023). There are 6 lectures, alternating with 6 discussions, for a total of 12 sessions.",
+    "abstract": "This resource is the transcript of the course \"Physics as Information Processing\" course, taught by Chris Fields in 2023 at the Active Inference Institute (https://www.activeinference.org/education/Physics-Fields-2023). There are 6 lectures, alternating with 6 discussions, for a total of 12 sessions.\n\nThe PDF presented here is a lightly edited/improved version of an automated transcription, with added images.\n\nThere may be inaccuracies in the transcription, please verify any quotations with the source materials. The most current version of the transcript can be found in the Active Inference Journal repository (https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal/tree/main/Courses/PhysicsAsInformationProcessing_ChrisFields).",
+    "abstract_provenance": {
+      "source": "papers/paper_metadata.json",
+      "date": "2026-12-01",
+      "kind": "zenodo_depositor_description",
+      "basis": "Depositor-supplied description of Zenodo record 10447643 (license cc-by-4.0), retained as a candidate summary. It is not a publisher abstract and has not been reviewed by the owner.",
+      "review_scope": "Candidate pending owner review: the description was compared with the record metadata only, not checked against the document text."
+    },
+    "authors": "Fields, Chris, Aguirre, Ander, Friedman, Daniel Ari, Balzan, Francesco, Berger, Ross, Draguta, David, Guénin-Carlut, Avel, Hurtado, Ana Magdelena, Knight, V. Bleu, Koles, Kate, Neophytou, Haris, Prior, Corby, Tickles, Dean, Tennant, Ian, Tolchinsky, Alexey, Active Inference Institute",
+    "keywords": [
+      "Quantum",
+      "Information",
+      "Physics",
+      "Active Inference",
+      "Free Energy Principle"
+    ],
+    "tags": [
+      "Quantum",
+      "Information",
+      "Physics",
+      "Active Inference",
+      "Free Energy Principle"
+    ],
+    "doi": "10.5281/zenodo.10447642"
   }
 }

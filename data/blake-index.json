@@ -15,13 +15,13 @@
   "metadata_observed_at": "2026-11-05T01:17:28Z",
   "method": "Case-insensitive whole-word Blake search of every local papers/*/full_text.md; hash-bound passage classifications. Title matching is a separate subset.",
   "limits": "Available text and classified passages do not establish full-paper reading or independent verification of cited editions, quotations, historical claims, or scientific findings. Missing or imperfect extractions may hide further references.",
-  "count": 23,
+  "count": 24,
   "counts": {
     "catalog_works": 236,
-    "scanned_full_texts": 213,
+    "scanned_full_texts": 215,
     "title_matches": 8,
     "core_subjects": 11,
-    "additional_text_matches": 15,
+    "additional_text_matches": 16,
     "excluded_or_no_match": 4,
     "needs_review": 0
   },
@@ -2120,6 +2120,34 @@
       ],
       "evidence_lines": [
         479
+      ],
+      "citation_sources_independently_checked": false,
+      "title_match": false,
+      "core_subject": false
+    },
+    {
+      "citation_key": "Friedman2023TranscriptChrisFieldsPhysics064",
+      "title": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+      "year": 2023,
+      "work_url": "/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
+      "citation_doi": "10.5281/zenodo.10447642",
+      "citation_url": "https://doi.org/10.5281/zenodo.10447642",
+      "record_id": "10447643",
+      "version_doi": "10.5281/zenodo.10447643",
+      "record_url": "https://zenodo.org/records/10447643",
+      "version": "v1",
+      "primary_metadata_matched": true,
+      "relation": "quotation",
+      "note": "Two discussion passages attribute the line about life being a fiction made up of contradiction to William Blake.",
+      "edition_note": null,
+      "full_text_path": "papers/2023_TranscriptPhysicsInformationProcessing/full_text.md",
+      "full_text_sha256": "cf79f12ab30c1cacc95a62fb7838cc49911e6b7cc38a603757fac916266073c1",
+      "matching_lines": [
+        3055,
+        5559
+      ],
+      "evidence_lines": [
+        3055
       ],
       "citation_sources_independently_checked": false,
       "title_match": false,

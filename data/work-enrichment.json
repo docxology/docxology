@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T22:17:31Z",
+  "generated_at": "2026-12-02T15:17:57Z",
   "source": "papers/paper_metadata.json, papers/*/metadata.json, README.md and SKILL.md",
   "count": 236,
   "works": {
@@ -2473,14 +2473,27 @@
     "Friedman2023TranscriptChrisFieldsPhysics064": {
       "citation_key": "Friedman2023TranscriptChrisFieldsPhysics064",
       "source_revision_review": null,
-      "abstract": "",
-      "keywords": [],
+      "abstract": "This resource is the transcript of the course \"Physics as Information Processing\" course, taught by Chris Fields in 2023 at the Active Inference Institute (https://www.activeinference.org/education/Physics-Fields-2023). There are 6 lectures, alternating with 6 discussions, for a total of 12 sessions.\n\nThe PDF presented here is a lightly edited/improved version of an automated transcription, with added images.\n\nThere may be inaccuracies in the transcription, please verify any quotations with the source materials. The most current version of the transcript can be found in the Active Inference Journal repository (https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal/tree/main/Courses/PhysicsAsInformationProcessing_ChrisFields).",
+      "keywords": [
+        "Quantum",
+        "Information",
+        "Physics",
+        "Active Inference",
+        "Free Energy Principle"
+      ],
       "findings": [],
       "methods": [],
       "concepts": [],
-      "sources": {},
-      "source": "",
-      "abstract_provenance": {},
+      "sources": {
+        "abstract": "papers/paper_metadata.json",
+        "keywords": "papers/paper_metadata.json"
+      },
+      "source": "papers/paper_metadata.json",
+      "abstract_provenance": {
+        "source": "papers/paper_metadata.json",
+        "date": "2026-12-01",
+        "kind": "zenodo_depositor_description"
+      },
       "summary_provenance": {}
     },
     "Friedman2023WilliamBlakeBuckminsterFuller065": {
@@ -6046,14 +6059,31 @@
     "Friedman2021KnowledgeManagementArchipelago161": {
       "citation_key": "Friedman2021KnowledgeManagementArchipelago161",
       "source_revision_review": null,
-      "abstract": "",
-      "keywords": [],
+      "abstract": "The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.",
+      "keywords": [
+        "Knowledge Management",
+        "Information Management",
+        "Bibliometrics",
+        "Library Science",
+        "Intellectual Capital Management",
+        "Command and Control Systems",
+        "SCADA",
+        "Data Fusion",
+        "Information Fusion"
+      ],
       "findings": [],
       "methods": [],
       "concepts": [],
-      "sources": {},
-      "source": "",
-      "abstract_provenance": {},
+      "sources": {
+        "abstract": "papers/paper_metadata.json",
+        "keywords": "papers/paper_metadata.json"
+      },
+      "source": "papers/paper_metadata.json",
+      "abstract_provenance": {
+        "source": "papers/paper_metadata.json",
+        "date": "2026-12-01",
+        "kind": "zenodo_depositor_description"
+      },
       "summary_provenance": {}
     },
     "Friedman2024CommentsSubmittedByBlockScience162": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:26:46Z",
+  "generated_at": "2026-12-02T15:17:40Z",
   "source_files": [
     "resume/source.json",
     "data/works.json",
@@ -88,7 +88,7 @@
     "schema_version": 1,
     "source_manifest": {
       "bytes": 737,
-      "sha256": "2862deea959950d09181a7bd145aa1cc4920dc3db637d7cbc97dac67b81177a5",
+      "sha256": "b27b75caf6b262731f8c52022e3a0906461f725d2f1e434060759d32ae51dd44",
       "files": [
         {
           "path": "resume/source.json",
@@ -97,13 +97,13 @@
         },
         {
           "path": "data/works.json",
-          "bytes": 195494,
-          "sha256": "a9c4115fb3cbf198d71d070aa12e04c4d97bfb01d73f35cbf14299ebd0be87ae"
+          "bytes": 195698,
+          "sha256": "dc68378645bdf23a34de2e965a0d65a77c3a5659f881e5e622515cc60042c381"
         },
         {
           "path": "data/software.json",
           "bytes": 108097,
-          "sha256": "8dd5d65f0f19db86f7d8018c4192a77f6935b1ee353e7dabcc883d201aa3941a"
+          "sha256": "aeb4392c860d1785adf1648af49f3e2c2e131d2e4e012bf2b399faff80b22123"
         },
         {
           "path": "data/scholar-snapshot.json",
@@ -113,7 +113,7 @@
         {
           "path": "data/claims.json",
           "bytes": 13016,
-          "sha256": "a38d4e1a23006b9d7396610be3926eef6719944249305d7c889db054e3c979be"
+          "sha256": "078840b9833a183703d4914fdbad42b222d78670cbcc947cc36894016b20868d"
         },
         {
           "path": "data/github-repositories.json",
@@ -3940,14 +3940,14 @@
       "venue": "Zenodo",
       "url": "https://doi.org/10.5281/zenodo.10447642",
       "doi": "10.5281/zenodo.10447642",
-      "docs_path": "",
-      "has_paper_folder": false,
-      "has_full_text": false,
+      "docs_path": "papers/2023_TranscriptPhysicsInformationProcessing/",
+      "has_paper_folder": true,
+      "has_full_text": true,
       "has_images": false,
-      "has_skill_md": false,
-      "has_agents_md": false,
-      "has_readme": false,
-      "full_text_url": "",
+      "has_skill_md": true,
+      "has_agents_md": true,
+      "has_readme": true,
+      "full_text_url": "/papers/2023_TranscriptPhysicsInformationProcessing/full_text.md",
       "authors": [
         "Fields, Chris",
         "Aguirre, Ander",
@@ -6370,14 +6370,14 @@
       "venue": "Zenodo",
       "url": "https://doi.org/10.5281/zenodo.5034808",
       "doi": "10.5281/zenodo.5034808",
-      "docs_path": "",
-      "has_paper_folder": false,
-      "has_full_text": false,
+      "docs_path": "papers/2021_KnowledgeManagementArchipelago/",
+      "has_paper_folder": true,
+      "has_full_text": true,
       "has_images": false,
-      "has_skill_md": false,
-      "has_agents_md": false,
-      "has_readme": false,
-      "full_text_url": "",
+      "has_skill_md": true,
+      "has_agents_md": true,
+      "has_readme": true,
+      "full_text_url": "/papers/2021_KnowledgeManagementArchipelago/full_text.md",
       "authors": [
         "Friedman, Daniel Ari",
         "Cordes, Richard J."
@@ -10799,7 +10799,7 @@
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-11-30T17:26:46+00:00",
+      "checked_at": "2026-12-02T15:17:38+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -10807,13 +10807,13 @@
     },
     {
       "id": "paper-folder-count",
-      "claim": "The repository contains 219 per-paper documentation folders.",
+      "claim": "The repository contains 221 per-paper documentation folders.",
       "status": "curated-local",
       "sources": [
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-11-30T17:26:46+00:00",
+      "checked_at": "2026-12-02T15:17:38+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",

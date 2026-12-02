@@ -1,0 +1,75 @@
+{
+  "title": "Knowledge Management Archipelago",
+  "version": "v1.0",
+  "doi": "10.5281/zenodo.5034808",
+  "doi_url": "https://doi.org/10.5281/zenodo.5034808",
+  "zenodo_record": "https://zenodo.org/records/5034808",
+  "record_id": "5034809",
+  "publication_date": "2021-06-26",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Daniel Ari Friedman",
+      "affiliation": "University of California, Davis, Department of Entomology",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Richard J. Cordes",
+      "affiliation": "Atlantic Council GeoTech Center",
+      "orcid": "0000-0002-9913-7159"
+    }
+  ],
+  "description": "<p>The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as &ldquo;islands&rdquo;, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.</p>",
+  "abstract": "The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.",
+  "abstract_provenance": {
+    "source": "papers/paper_metadata.json",
+    "date": "2026-12-01",
+    "kind": "zenodo_depositor_description",
+    "basis": "Depositor-supplied description of Zenodo record 5034809 (license cc-by-4.0), retained as a candidate summary. It is not a publisher abstract and has not been reviewed by the owner.",
+    "review_scope": "Candidate pending owner review: the description was compared with the record metadata only, not checked against the document text."
+  },
+  "keywords": [
+    "Knowledge Management",
+    "Information Management",
+    "Bibliometrics",
+    "Library Science",
+    "Intellectual Capital Management",
+    "Command and Control Systems",
+    "SCADA",
+    "Data Fusion",
+    "Information Fusion"
+  ],
+  "files": [
+    {
+      "name": "KnowledgeManagementArchipelago_1_0.pdf",
+      "size_bytes": 1029707,
+      "checksum": "md5:1b1b9a19f0c7c7f40b3cb279f4ec464b",
+      "download_url": "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content"
+    }
+  ],
+  "related_resources": [],
+  "github_repo": "",
+  "source": "zenodo-only",
+  "checked_at": "2026-12-01T18:30:00Z",
+  "remote_primary_pdf": {
+    "name": "KnowledgeManagementArchipelago_1_0.pdf",
+    "url": "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content",
+    "bytes": 1029707,
+    "sha256": "d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691",
+    "record_id": "5034809",
+    "version": "v1.0"
+  },
+  "artifact_doi": "10.5281/zenodo.5034809",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.5034809",
+  "pages": 42,
+  "pdf_sha256": "d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691",
+  "domain": "🛡️",
+  "type": "Paper",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "pairing_confidence": "needs_review"
+}

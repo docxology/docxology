@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Knowledge Management Archipelago"
+version: "v1.0"
+date-released: 2021-06-26
+doi: 10.5281/zenodo.5034808
+url: "https://doi.org/10.5281/zenodo.5034808"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+  - family-names: "Cordes"
+    given-names: "Richard J."
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.5034808"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.5034808"
+    description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.5034809"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.5034809"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/5034809"
+    description: "Version/download landing page (Zenodo artifact)"
