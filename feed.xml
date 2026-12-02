@@ -6,7 +6,14 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 22:21:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:12:29 +0000</lastBuildDate>
+    <item>
+      <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
+      <link>https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html</link>
+      <guid isPermaLink="false">work-Friedman2026CascadianSynergeticsSynergeticGeometry241</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
     <item>
       <title>py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds</title>
       <link>https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html</link>
@@ -113,13 +120,6 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation</title>
-      <link>https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html</link>
-      <guid isPermaLink="false">work-Friedman2026SkillarumConditionallyReproducibleWebsite216</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation</title>
       <link>https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html</link>
       <guid isPermaLink="false">work-Friedman2026JevPracticeComposablePython219</guid>
@@ -162,13 +162,6 @@
       <description>Paper · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
-      <title>Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security</title>
-      <link>https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html</link>
-      <guid isPermaLink="false">work-Friedman2026AgenticSecurityOperatingSystems218</guid>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Repository inventory and evidence layer refreshed</title>
       <link>https://danielarifriedman.com/repositories.html</link>
       <guid isPermaLink="false">site-update-2026-05-15-repositories</guid>
@@ -190,18 +183,25 @@
       <description>New machine-readable exports, evidence ledger, domain pages, and agentic discovery metadata.</description>
     </item>
     <item>
+      <title>Step-by-Step Active Inference: A modular course in Generalized Notation Notation</title>
+      <link>https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html</link>
+      <guid isPermaLink="false">work-Friedman2026StepByStepActiveInference243</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <description>Course · Zenodo · Active Inference · 2026</description>
+    </item>
+    <item>
+      <title>Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference</title>
+      <link>https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html</link>
+      <guid isPermaLink="false">work-Friedman2026RecoveringClassicalEvolutionaryEcology242</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <description>Book · Zenodo · Active Inference · 2026</description>
+    </item>
+    <item>
       <title>Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics</title>
       <link>https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html</link>
       <guid isPermaLink="false">work-Friedman2026ObserversWhoReadTheir230</guid>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
       <description>Paper · PhilPapers (preprint) · Computational · 2026</description>
-    </item>
-    <item>
-      <title>FractiSkills: One Portable Agent Skill per Page</title>
-      <link>https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html</link>
-      <guid isPermaLink="false">work-Friedman2026FractiSkillsOnePortableAgent217</guid>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
   </channel>
 </rss>

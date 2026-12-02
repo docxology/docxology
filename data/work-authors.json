@@ -6348,6 +6348,22 @@
           "orcid": "0000-0001-6232-9096"
         }
       ]
+    },
+    "Friedman2026CascadianSynergeticsSynergeticGeometry241": {
+      "num": 241,
+      "doi": "10.5281/zenodo.24508082",
+      "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "registration_agency": "DataCite",
+      "resolved_title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
     }
   }
 }

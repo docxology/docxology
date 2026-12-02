@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:26:01Z",
+  "generated_at": "2026-12-02T19:11:46Z",
   "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
   "sources": [
     "data/works.json",
@@ -61,32 +61,74 @@
     }
   ],
   "max_score": 6,
-  "work_count": 236,
+  "work_count": 239,
   "signal_totals": {
-    "persistent_id": 219,
-    "public_archive": 177,
-    "open_full_text": 213,
-    "source_documents": 219,
-    "executable_code": 88,
-    "agent_readable": 219
+    "persistent_id": 222,
+    "public_archive": 180,
+    "open_full_text": 214,
+    "source_documents": 220,
+    "executable_code": 93,
+    "agent_readable": 220
   },
   "band_counts": {
-    "independently reproducible": 174,
-    "independently checkable": 45,
-    "citable only": 8,
+    "independently reproducible": 176,
+    "independently checkable": 44,
+    "citable only": 10,
     "unverified": 9
   },
   "score_histogram": {
     "0": 9,
     "1": 4,
-    "2": 4,
+    "2": 6,
     "3": 11,
-    "4": 34,
-    "5": 90,
-    "6": 84
+    "4": 33,
+    "5": 88,
+    "6": 88
   },
-  "mean_score": 4.809,
+  "mean_score": 4.808,
   "works": [
+    {
+      "num": 3,
+      "citation_key": "Friedman2026BeforePragmatismHadName003",
+      "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
+      "year": 2026,
+      "domain_name": "Art & Synergetics",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "pragmatism_blake"
+      ]
+    },
+    {
+      "num": 4,
+      "citation_key": "Friedman2026GoldenCompassLunarFlux004",
+      "title": "The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value",
+      "year": 2026,
+      "domain_name": "Art & Synergetics",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "blake_bimetalism"
+      ]
+    },
     {
       "num": 5,
       "citation_key": "Friedman2026CognitiveIntegrityFrameworkFormal005",
@@ -1139,6 +1181,27 @@
       ]
     },
     {
+      "num": 196,
+      "citation_key": "Friedman2026FourfoldVisionWilliamBlake196",
+      "title": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+      "year": 2026,
+      "domain_name": "Art & Synergetics",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "blake_fourfold_synergetics"
+      ]
+    },
+    {
       "num": 197,
       "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
       "title": "DuckRabbit: Typed Multimodal Illusion Generator",
@@ -1853,49 +1916,32 @@
       ]
     },
     {
+      "num": 241,
+      "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+      "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "Cascadian_Synergetics"
+      ]
+    },
+    {
       "num": 1,
       "citation_key": "Friedman2026TemplateApproachReproducibleGenerative001",
       "title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
       "year": 2026,
       "domain_name": "Computational",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": true,
-        "source_documents": true,
-        "executable_code": false,
-        "agent_readable": true
-      },
-      "repositories": []
-    },
-    {
-      "num": 3,
-      "citation_key": "Friedman2026BeforePragmatismHadName003",
-      "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
-      "year": 2026,
-      "domain_name": "Art & Synergetics",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": true,
-        "source_documents": true,
-        "executable_code": false,
-        "agent_readable": true
-      },
-      "repositories": []
-    },
-    {
-      "num": 4,
-      "citation_key": "Friedman2026GoldenCompassLunarFlux004",
-      "title": "The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value",
-      "year": 2026,
-      "domain_name": "Art & Synergetics",
       "type": "Paper",
       "score": 5,
       "band": "independently reproducible",
@@ -3416,25 +3462,6 @@
       "repositories": []
     },
     {
-      "num": 196,
-      "citation_key": "Friedman2026FourfoldVisionWilliamBlake196",
-      "title": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
-      "year": 2026,
-      "domain_name": "Art & Synergetics",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": true,
-        "source_documents": true,
-        "executable_code": false,
-        "agent_readable": true
-      },
-      "repositories": []
-    },
-    {
       "num": 198,
       "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
       "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
@@ -3570,6 +3597,27 @@
         "agent_readable": true
       },
       "repositories": []
+    },
+    {
+      "num": 240,
+      "citation_key": "Friedman2026PyCIProExactGeometry240",
+      "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 5,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "py-CIPro"
+      ]
     },
     {
       "num": 23,
@@ -4199,25 +4247,6 @@
       "repositories": []
     },
     {
-      "num": 240,
-      "citation_key": "Friedman2026PyCIProExactGeometry240",
-      "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
-      "year": 2026,
-      "domain_name": "Computational",
-      "type": "Paper",
-      "score": 4,
-      "band": "independently checkable",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": false,
-        "source_documents": true,
-        "executable_code": false,
-        "agent_readable": true
-      },
-      "repositories": []
-    },
-    {
       "num": 28,
       "citation_key": "Friedman2025TowardsScienceConsciousnessSocial028",
       "title": "Towards a Science of Consciousness and Social Complexity... For Ants",
@@ -4490,6 +4519,44 @@
       "year": 2024,
       "domain_name": "Cognitive Security",
       "type": "Paper",
+      "score": 2,
+      "band": "citable only",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": false,
+        "executable_code": false,
+        "agent_readable": false
+      },
+      "repositories": []
+    },
+    {
+      "num": 242,
+      "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+      "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "year": 2026,
+      "domain_name": "Active Inference",
+      "type": "Book",
+      "score": 2,
+      "band": "citable only",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": false,
+        "executable_code": false,
+        "agent_readable": false
+      },
+      "repositories": []
+    },
+    {
+      "num": 243,
+      "citation_key": "Friedman2026StepByStepActiveInference243",
+      "title": "Step-by-Step Active Inference: A modular course in Generalized Notation Notation",
+      "year": 2026,
+      "domain_name": "Active Inference",
+      "type": "Course",
       "score": 2,
       "band": "citable only",
       "signals": {
