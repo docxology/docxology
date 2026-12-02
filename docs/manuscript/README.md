@@ -79,9 +79,12 @@ uv run python3 code/orchestrators/validate_manuscript.py --json
 The read-only validator checks root-relative configuration, section labels, citation-key resolution, unresolved tokens, cross-references, and local references, including reference-style links/images. It checks bounded BibTeX entry delimiters and key inventory, rejecting unclosed entries, stray text, duplicate keys, and unresolved citations. It rejects duplicate YAML keys and non-boolean gate/render settings. It does not validate complete BibTeX field grammar, citation style, TeX rendering, external sources, or publication readiness. `--root PATH` supports disposable repository fixtures; JSON goes to stdout without creating a receipt.
 
 The PDF uses the native `PDFRenderer.render_combined` API from the committed
-docxology/template revision pinned in `config.yaml`. Pandoc 3.14 and
-pandoc-crossref 0.3.26 (built against that Pandoc) serve all formats; the native
-PDF additionally requires XeTeX 3.141592653-2.6-0.999998 and BibTeX 0.99e.
+docxology/template revision pinned in `config.yaml`. All formats use
+[Pandoc 3.14](https://github.com/jgm/pandoc/releases/tag/3.14) and
+[pandoc-crossref v0.3.26b](https://github.com/lierdakil/pandoc-crossref/releases/tag/v0.3.26b).
+That crossref release reports version 0.3.26 and was built with Pandoc 3.14.
+The native PDF also requires XeTeX 3.141592653-2.6-0.999998 and BibTeX 0.99e,
+available in the [TeX Live 2026 binaries](https://github.com/TeX-Live/texlive-source/releases/tag/svn78399).
 Provide a local template Git repository containing that commit and a qualified
 Python interpreter with its dependencies. The command exports committed source
 and does not import or modify the template working tree or install packages.
