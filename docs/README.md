@@ -7,7 +7,7 @@ and references live in topic subdirectories; point-in-time snapshots are archive
 [`data/current-counts.json`](../data/current-counts.json) instead.
 
 For the public research index, start at the [website](https://danielarifriedman.com/start-here.html)
-or the [GitHub landing page](../README.md). Use the [development guide](operations/development.md)
+or the [GitHub landing page](https://github.com/docxology/docxology/blob/main/.github/README.md). Use the [development guide](operations/development.md)
 to set up the checkout and the [manuscript guide](manuscript/README.md) to verify
 the index's architecture. The [per-work archive](../papers/) has the individual
 publication sources and their own guides.
