@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T22:04:16Z",
-  "source_commit_at_generation": "b9e53351104ced02e5ebf3aeeebeb26612ede89c",
+  "generated_at": "2026-12-03T05:24:24Z",
+  "source_commit_at_generation": "248312319fb60a4d8c5694bd042205ba40f1e129",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 968223990,
+    "source_bytes": 968224044,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6341,
-    "artifact_bytes": 969348452
+    "artifact_bytes": 969348506
   },
   "included_files": [
     {
@@ -12216,8 +12216,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 6753,
-      "sha256": "196bbf58fe13600f28779a6e1b1b6151f15741efcbccecccd8feffbcf4ae92ac"
+      "bytes": 6807,
+      "sha256": "13ad4b24cd2c6e831fcadee3922bae0e30fd12aa31dcd51bdea2802d3e840bad"
     },
     {
       "path": "docs/design/AGENTS.md",
@@ -31756,7 +31756,7 @@
       "role": "public control metadata"
     },
     {
-      "path": "reports/pages_artifact_growth_2026-12-02.json",
+      "path": "reports/pages_artifact_growth_2026-12-03.json",
       "role": "public control metadata"
     },
     {
@@ -31843,8 +31843,8 @@
     ]
   },
   "omitted_superseded_reports": {
-    "count": 871,
-    "bytes": 286258438,
+    "count": 872,
+    "bytes": 286258997,
     "examples": [
       "reports/accessibility_static_2026-05-13.json",
       "reports/accessibility_static_2026-05-15.json",
@@ -31868,5 +31868,5 @@
       "reports/accessibility_static_2026-06-30.json"
     ]
   },
-  "growth_report": "reports/pages_artifact_growth_2026-12-02.json"
+  "growth_report": "reports/pages_artifact_growth_2026-12-03.json"
 }
