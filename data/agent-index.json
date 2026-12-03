@@ -1692,11 +1692,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 968223990,
+        "source_bytes": 968224044,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
         "artifact_file_count": 6341,
-        "artifact_bytes": 969348452
+        "artifact_bytes": 969348506
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -6554,7 +6554,7 @@
     "catalog": "9419880c8cc2bef7dc50f136dc68a6b463fc37e8418f51387a3b84a18eb4e415",
     "reconciliation": "f605fc57a5822fd4957d86f64971ca64b2e202fb0053930ff7a0bd5dfd049911",
     "reproducibility": "d9912874a697c686522980436491e4620ddca16368a4961b1709abdfcb781b19",
-    "generated_manifest": "6dd919ac3010f2fa346156341f4a6a1fa447062d1a7fec2ed70c431f70bf64dc",
+    "generated_manifest": "8e7eaa946d7ca961e9966a4f0574d5add192e6d5e58d01ee8e92723d3a57b6b5",
     "current_counts": "549e2a453f2279aa4f847b3243ce91c21dd3f4a1d8e2b9257e4406cdde22c4ab"
   },
   "source_provenance": {
