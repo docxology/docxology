@@ -8,12 +8,10 @@ body{margin:0;background:var(--bg-primary);color:var(--text-primary);font-family
 h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 1.4rem;color:#fff}
 h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin:1.6rem 0 .8rem}
 .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
-.domain-pill{display:inline-flex;align-items:center;gap:.3rem;padding:.25rem .65rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:20px;font-size:.72rem;color:var(--text-secondary);cursor:pointer;transition:all .2s}
-.domain-pill:hover,.domain-pill.active{border-color:rgba(201,168,76,0.4);color:var(--gold);background:rgba(201,168,76,0.05)}
-.type-badge{display:inline-block;padding:.1rem .45rem;border-radius:4px;font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-.t-paper{background:rgba(241,70,58,.16);color:#ff8a80}
-.t-book{background:rgba(232,226,212,.16);color:#e8e2d4}
-.t-software{background:rgba(120,180,255,.16);color:#9ec5ff}
+.domain-pill{display:inline-flex;align-items:center;gap:.3rem;padding:.25rem .65rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:2px;min-height:44px;font:inherit;font-size:.72rem;color:var(--text-secondary);cursor:pointer;text-transform:uppercase;letter-spacing:.08em;filter:grayscale(1) contrast(1.2)}
+.domain-pill.active{border-color:rgba(201,168,76,0.4);color:var(--gold);background:rgba(201,168,76,0.05)}
+.type-badge{display:inline-block;padding:.1rem .45rem;border:1px solid rgba(255,0,0,.45);border-radius:2px;font:600 .68rem ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.04em;text-transform:uppercase;background:transparent;color:var(--red-pure)}
+@media(max-width:760px){.domain-pill{font-size:.82rem}}
 </style>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self';">    <meta name="referrer" content="strict-origin-when-cross-origin">    <link rel="me" href="https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en">
     <link rel="me" href="https://orcid.org/0000-0001-6232-9096">
@@ -27,17 +25,22 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--te
 <h1>Domain pills &amp; type badges</h1>
 <h2>Domain filter pills</h2>
 <div class="row">
-  <span class="domain-pill active">All</span>
-  <span class="domain-pill">Active Inference</span>
-  <span class="domain-pill">Entomology</span>
-  <span class="domain-pill">Cognitive Security</span>
-  <span class="domain-pill">Computational</span>
-  <span class="domain-pill">Art &amp; Synergetics</span>
+  <button type="button" disabled class="domain-pill active" aria-pressed="true" data-domain-filter="all">All domains</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🐜">Entomology</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🧠">Active Inference</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🛡">Cognitive Security</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🎨">Art &amp; Synergetics</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="💻">Computational</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🌍">AII Ecosystem</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🎥">Media</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🧬">Genetics</button>
+  <button type="button" disabled class="domain-pill" aria-pressed="false" data-domain-filter="🔍">Other</button>
 </div>
 <h2>Type badges</h2>
 <div class="row">
-  <span class="type-badge t-paper">Paper</span>
-  <span class="type-badge t-book">Book</span>
-  <span class="type-badge t-software">Software</span>
+  <span class="type-badge type-paper">Paper</span>
+  <span class="type-badge type-book">Book</span>
+  <span class="type-badge type-course">Course</span>
+  <span class="type-badge type-presentation">Presentation</span>
 </div>
 </body></html>

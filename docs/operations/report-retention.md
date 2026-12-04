@@ -23,8 +23,11 @@ report or screenshot directory is removed.
   strictly older than their family's newest receipt, and whole dated screenshot
   sets older than their parent's newest date — leave the Pages artifact
   automatically while remaining in the Git checkout, so no retention entry is
-  needed for it; only removal from the checkout (below) does. A report cited
-  from a published page or data file is never omitted.
+  needed for it. Removal from the checkout requires the review below.
+  Relative, same-origin, and unpinned citations from published pages or data
+  protect the report bytes. An exact-commit GitHub blob or tree URL for this
+  repository's `reports/` archive serves the historical citation separately.
+  Verify the committed archive object before switching a citation to it.
 - **Remove from checkout:** only an archived item with a reviewed entry in
   [`data/report-retention.json`](../../data/report-retention.json) may be
   pruned. This does not authorize rewriting Git history.

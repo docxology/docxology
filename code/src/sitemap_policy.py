@@ -32,6 +32,7 @@ INDEX_PRIORITY_STATIC: list[tuple[str, str, str]] = [
     ("domain-presentations-media.html", "monthly", "0.7"),
     ("projections.html", "monthly", "0.7"),
     ("art.html", "weekly", "0.9"),
+    ("synergetics.html", "monthly", "0.7"),
     # NEW (2026-09-24): the artwork pages are the crawlable art surface; the
     # individual artworks/*.html URLs are appended data-driven by
     # build_sitemap.py (thin noindex pages excluded), as are the curated

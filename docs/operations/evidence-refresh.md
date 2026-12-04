@@ -122,10 +122,15 @@ and pairing reports — then land per [settle.md](settle.md).
 
 ## Drift detection
 
-`.github/workflows/freshness.yml` runs weekly (and on demand). It regenerates a
-snapshot with `refresh_public_sources.py`, authenticated with the workflow's
-`GITHUB_TOKEN`, and compares its `facts` with the `facts` of the newest committed
-dated `reports/public_source_snapshot_YYYY-MM-DD.json`. Both sides drop only the
+When enabled, `.github/workflows/freshness.yml` runs on
+its weekly schedule and supports manual dispatch. Check the workflow's state
+and most recent successful run before relying on the drift signal. Use the
+explicit refresh commands above when the workflow is disabled or its last
+observation is unavailable.
+
+The workflow runs `refresh_public_sources.py` with its `GITHUB_TOKEN` and
+compares the resulting `facts` with the newest committed dated
+`reports/public_source_snapshot_YYYY-MM-DD.json`. Both sides drop only the
 `updated_at` and `stargazers_count` telemetry, which moves with ordinary
 repository activity and is not a curated claim; counts, Zenodo first results,
 repository renames, record titles, and the GitHub account `type` all still

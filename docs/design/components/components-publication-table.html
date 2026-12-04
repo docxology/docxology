@@ -15,7 +15,7 @@ th,td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid var(--border)}
 th{color:var(--text-muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
 td a{color:var(--text-primary);text-decoration:none}
 td a:hover{color:#fff}
-.year{color:var(--gold);font-weight:700}
+.date{color:var(--gold);font-weight:700;white-space:nowrap}
 .type-badge{display:inline-block;padding:.1rem .45rem;border-radius:4px;font-size:.66rem;font-weight:600;text-transform:uppercase;background:rgba(241,70,58,.16);color:#ff8a80}
 .doi{color:var(--text-muted);font-size:.78rem}
 </style>
@@ -30,16 +30,17 @@ td a:hover{color:#fff}
 </head><body>
 <h1>Publication table</h1>
 <div class="filter-row">
-  <input type="search" placeholder="Filter by title, venue, or DOI…" aria-label="Filter publications">
-  <span class="result-count" aria-live="polite">Showing 3 of 169 works</span>
+  <input type="search" placeholder="Filter by title, venue, or DOI…" aria-label="Filter publications" disabled>
+  <span class="result-count">Three example rows</span>
 </div>
 <div class="pub-table-wrap">
   <table>
-    <thead><tr><th>Year</th><th>Title</th><th>Type</th><th>Domain</th><th>DOI</th></tr></thead>
+    <caption>Publication dates use the precision available in the catalog. A dash marks an unavailable date.</caption>
+    <thead><tr><th scope="col">#</th><th scope="col">Domain</th><th scope="col">Type</th><th scope="col">Title</th><th scope="col">First published</th><th scope="col">Latest update</th><th scope="col">Venue</th><th scope="col">Link / ID</th></tr></thead>
     <tbody>
-      <tr><td class="year">2026</td><td><a href="#">Active Inference Meta-Analysis</a></td><td><span class="type-badge">Paper</span></td><td>Active Inference</td><td class="doi">10.5281/zenodo.19461934</td></tr>
-      <tr><td class="year">2026</td><td><a href="#">Cognitive Case Diagrams</a></td><td><span class="type-badge">Paper</span></td><td>Active Inference</td><td class="doi">10.5281/zenodo.19695260</td></tr>
-      <tr><td class="year">2026</td><td><a href="#">Biology Textbook</a></td><td><span class="type-badge">Book</span></td><td>Computational</td><td class="doi">10.5281/zenodo.20286478</td></tr>
+      <tr><td>244</td><td>Computational</td><td><span class="type-badge">Paper</span></td><td><a href="../../../works/Friedman2026FrontierStudio244.html">Frontier Studio</a></td><td class="date"><time datetime="2026-11-30">2026-11-30</time></td><td>—</td><td>Zenodo (preprint)</td><td class="doi"><a href="https://doi.org/10.5281/zenodo.24690125">DOI</a></td></tr>
+      <tr><td>237</td><td>Media &amp; Teaching</td><td><span class="type-badge">Book</span></td><td><a href="../../../works/Friedman20262026ActiveInferenceSymposium237.html">2026 Active Inference Symposium — Presenter Program</a></td><td class="date"><time datetime="2026-11-05">2026-11-05</time></td><td class="date"><time datetime="2026-11-21">2026-11-21</time></td><td>Zenodo (presenter program)</td><td class="doi"><a href="https://doi.org/10.5281/zenodo.23986504">DOI</a></td></tr>
+      <tr><td>157</td><td>Cognitive Security</td><td><span class="type-badge">Paper</span></td><td><a href="../../../works/Friedman2021Disinforge157.html">Disinforge</a></td><td class="date"><time datetime="2021">2021</time></td><td>—</td><td>Science</td><td>—</td></tr>
     </tbody>
   </table>
 </div>

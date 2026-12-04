@@ -6,7 +6,7 @@ I study how systems make sense of the world, from [harvester ant colonies](https
 
 [Research website](https://danielarifriedman.com/) · [Search](https://danielarifriedman.com/search.html) · [Publications](https://danielarifriedman.com/publications.html) · [Software](https://danielarifriedman.com/software.html) · [CV](https://danielarifriedman.com/resume/resume.pdf)
 
-[Research domains](#research-domains) · [Featured projects](#featured-projects) · [Interactive tools](#interactive-tools) · [Reading trails](#reading-trails) · [Teaching and media](#teaching-and-media) · [Art](#art) · [Sources and reuse](#sources-and-reuse)
+[Research domains](#research-domains) · [Featured projects](#featured-projects) · [Interactive tools](#interactive-tools) · [Reading trails](#reading-trails) · [Teaching and media](#teaching-and-media) · [Art](#art) · [William Blake](#william-blake) · [Synergetics](#synergetics) · [Sources and reuse](#sources-and-reuse)
 
 ## Start exploring
 
@@ -26,7 +26,9 @@ built and checked.
 | [Entomology and collective behavior](https://danielarifriedman.com/domain-entomology.html) | [Dopamine and collective regulation of foraging](https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html) · [Gene expression in forager brains](https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBrains086.html) | [Ants and collectives trail](https://danielarifriedman.com/trails.html#ants-and-collectives) · [Foraging research on the map](https://danielarifriedman.com/research-map.html?node=work%3AFriedman2018RoleDopamineCollectiveRegulation100) |
 | [Active Inference](https://danielarifriedman.com/domain-active-inference.html) | [Free Energy Principle literature analysis](https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html) · [Federated inference and belief sharing](https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html) | [Foundations trail](https://danielarifriedman.com/trails.html#active-inference-foundations) · [Active Inference on the map](https://danielarifriedman.com/research-map.html?node=domain%3Aactive%20inference) |
 | [Cognitive security](https://danielarifriedman.com/domain-cognitive-security.html) | [Memes and narrative information ecosystems](https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html) · [Narrative information ecosystems and conflict](https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | [Information commons trail](https://danielarifriedman.com/trails.html#cognitive-security) · [Cognitive Security and Education Forum](https://github.com/docxology/docxology/blob/main/pages/PROFILE.md#cogsecorg-cognitive-security-and-education-forum) |
-| [Art and Synergetics](https://danielarifriedman.com/domain-art-synergetics.html) | [William Blake and Buckminster Fuller](https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html) · [Fourfold vision and William Blake](https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html) | [William Blake publication pathway](https://danielarifriedman.com/blake-pathway.html) · [Artwork gallery](https://danielarifriedman.com/art.html) |
+| [Art](https://danielarifriedman.com/art.html) | [Ants and collective behavior drawings](https://danielarifriedman.com/art-collections/collective-behavior-ants.html) | [Curio Cards](https://danielarifriedman.com/art.html#curio-cards) |
+| [William Blake](https://danielarifriedman.com/blake-pathway.html) | [Fourfold vision and William Blake](https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html) | [William Blake and Buckminster Fuller](https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html) |
+| [Synergetics](https://danielarifriedman.com/synergetics.html) | [QuadMath and quadray coordinates](https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html) | [Cascadian Synergetics](https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html) · [Combined research domain](https://danielarifriedman.com/domain-art-synergetics.html) |
 | [Computational methods](https://danielarifriedman.com/domain-computational.html) | [A template for reproducible research](https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html) · [Discovery Engine](https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html) | [Reproducibility trail](https://danielarifriedman.com/trails.html#reproducible-research) · [Software catalog](https://danielarifriedman.com/software.html) |
 | [Genetics and biomedicine](https://danielarifriedman.com/domain-biomedicine.html) | [Coding sequence change in honey bees](https://danielarifriedman.com/works/Friedman2015LargeScaleCodingSequence108.html) · [Nuclear structure and radiation damage](https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html) | [Genetics and biomedicine on the map](https://danielarifriedman.com/research-map.html?node=domain%3Agenetics%20%26%20biomedical) |
 | [Active Inference Institute ecosystem](https://danielarifriedman.com/domain-aii-ecosystem.html) | [Active Inference Institute overview](https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html) · [Coordinating the field](https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html) | [Institute programs](https://github.com/docxology/docxology/blob/main/pages/PROFILE.md#active-inference-institute) · [Institute software](https://danielarifriedman.com/software.html) |
@@ -71,7 +73,7 @@ built and checked.
 
 ## Art
 
-[Pen-and-ink gallery](https://danielarifriedman.com/art.html) · [Curio Cards](https://danielarifriedman.com/art.html#curio-cards) · [Blake and Fuller](https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html)
+Browse the [pen-and-ink gallery](https://danielarifriedman.com/art.html) for drawings of ants, geometry, and Americana, and see how three drawings became [Curio Cards](https://danielarifriedman.com/art.html#curio-cards).
 
 <details>
 <summary>See the pen-and-ink ant</summary>
@@ -81,6 +83,14 @@ built and checked.
 *Pen and ink by Daniel Ari Friedman.*
 
 </details>
+
+## William Blake
+
+The [William Blake publication pathway](https://danielarifriedman.com/blake-pathway.html) brings together writing on fourfold vision, perception, and political imagination. Start with [States Change](https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html) for Blake’s account of persons, states, and federation.
+
+## Synergetics
+
+The [Synergetics collection](https://danielarifriedman.com/synergetics.html) traces Buckminster Fuller’s geometry through tetrahedra, quadray coordinates, and code. [QuadCraft](https://github.com/docxology/QuadCraft) turns those constructions into interactive models.
 
 ## Sources and reuse
 

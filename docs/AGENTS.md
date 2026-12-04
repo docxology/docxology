@@ -1,6 +1,6 @@
 # AGENTS.md — `docs/`
 
-Reserved for repository-level documentation beyond the `pages/` hub (architecture notes, runbooks, migration logs). For the human-facing navigation index of this folder, see [`README.md`](README.md); docs are grouped under `operations/`, `seo/`, `design/`, `security/`, and `releases/` (architecture notes live in this file).
+Reserved for repository-level documentation beyond the `pages/` hub (architecture notes, runbooks, migration logs). For the human-facing navigation index of this folder, see [`README.md`](README.md); docs are grouped under `operations/`, `seo/`, `design/`, `security/`, `manuscript/`, and `releases/`.
 
 See root [AGENTS.md](../AGENTS.md) for site/SEO, teaching-line alignment (`index.html`, `pages/PROFILE.md`, `README` Educator bullet), and maintenance log. Indexed paper folders are listed in [`papers/README.md`](../papers/README.md). Use [`operations/publication-sync.md`](operations/publication-sync.md) for GitHub + Zenodo paired publication intake, Zenodo-only backfill, and software-only GitHub record triage. Add long-form architecture or runbooks under the matching topic directory.
 
@@ -10,15 +10,15 @@ See root [AGENTS.md](../AGENTS.md) for site/SEO, teaching-line alignment (`index
 
 - [pages/BIBLIOGRAPHY.md](../pages/BIBLIOGRAPHY.md) is the unified works table; the **Docs** column links to a folder under [papers/](../papers/) only when one exists.
 - [papers/](../papers/) has per-work folders (README / AGENTS / SKILL) for rows with in-tree documentation; rows without a folder (e.g. some YouTube series or Udemy courses) have no duplicate in-tree index row beyond BIBLIOGRAPHY.
-- After table **adds or reorders**, run [`code/orchestrators/sync_publications_html.py`](../code/orchestrators/sync_publications_html.py) with `--apply` so [publications.html](../publications.html) head meta and [`data/publications-ld.json`](../data/publications-ld.json) **mainEntity** stay in table order and length; run [`export_bibliography.py`](../code/orchestrators/export_bibliography.py) for `data/works.json`.
+- [`data/works.json`](../data/works.json) exports the first publication and latest documented update at their recorded precision. The year archive groups by first publication, while citation metadata follows the cited identity. Regenerate the work export and its HTML, JSON-LD, and sitemap consumers together.
 - [`code/src/biblio_table.py`](../code/src/biblio_table.py) parses the eight required columns and optional ninth Authors column used by `sync_publications_html` and [`code/orchestrators/regenerate_docs.py`](../code/orchestrators/regenerate_docs.py).
 
 ## Generated discovery layer
 
 Use [GENERATED.md](../GENERATED.md) and [`data/generated-manifest.json`](../data/generated-manifest.json) as the exhaustive rebuild matrix (orchestrator → output paths). This file records **ordering principles** only:
 
-1. **Bibliography edits** — `export_bibliography.py`, then `code/orchestrators/sync_publications_html.py --apply`, then downstream HTML/JSON that consume `data/works.json` (work pages, domain pages, search index, feed, sitemap). Use `regenerate_all.py` for the authoritative ordered passes rather than constructing a partial chain from this overview.
-2. **Software or claims edits** — `sync_software_html.py --apply` after curated software edits, then `export_agent_data.py` and evidence/catalog/search exports that read `data/claims.json` or `data/software.json`.
+1. **Bibliography edits** — regenerate the work export, publications table, canonical work pages, year archives, and downstream domain, search, feed, and sitemap outputs. Use `regenerate_all.py` for the authoritative order.
+2. **Software or claims edits** — regenerate the software catalog, project pages and manifest, and consumers of `data/software.json` and `data/claims.json`. The software site covers curated projects, and the GitHub inventory covers the broader repository set.
 3. **YouTube metadata edits** — `build_video_pages.py`, then catalog/search/sitemap exports that read `data/videos.json`; run `fetch_video_transcripts.py` first only when refreshing cached caption text.
 4. **Resume/CV edits** — `build_resume.py --all` after `resume/source.json`, bibliography/software exports, Scholar snapshot, or claim data changes.
 5. **Changelog or manifest changes** — `build_updates_page.py` / `build_generated_manifest.py` when public changelog or generated-artifact lists change.
@@ -36,7 +36,7 @@ Use [GENERATED.md](../GENERATED.md) and [`data/generated-manifest.json`](../data
 
 ## Canonical URLs and reports
 
-- [docs/seo/canonical-policy.md](seo/canonical-policy.md) records canonical URL, redirect-stub, and permanent-work-URL rules for GitHub Pages.
+- [Canonical policy](seo/canonical-policy.md) records stable work, year and project routes, redirect stubs, and the distinct Art, William Blake Pathway, and Synergetics pages.
 - [docs/seo/gsc-followup.md](seo/gsc-followup.md) — manual Google Search Console runbook after SEO remediation; preflight via `code/orchestrators/gsc_followup_preflight.py`.
 - [CHANGELOG.md](../CHANGELOG.md) summarizes public-index and generated-site changes.
 - [reports/](../reports/) stores source snapshots, reconciliation outputs, external-link reports, accessibility results, and Playwright visual QA screenshots.

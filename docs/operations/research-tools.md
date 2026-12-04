@@ -53,7 +53,9 @@ schema from the prior cached routes during ordinary online visits.
 Publication URL parameters are `q`, `type`, `domain`, `year`, `venue`, `doi=1`,
 `docs=1`, `sort` and `dir=desc`. Typing replaces the current history entry;
 discrete changes add entries. Back/Forward restore the controls. Invalid values
-are reported and normalized. Collecting includes the complete matching set,
+are reported and normalized. The `year` filter uses the first-publication year.
+The date sort keys are `publication_date` and `latest_update_date`. Existing
+`sort=year` links still resolve. Collecting includes the complete matching set,
 including works beyond the visible fifty-row batch.
 
 Reading lists use `localStorage` key `docxology.reading-lists.v1`: version 1,
@@ -93,9 +95,9 @@ controls, trail identities and generated-output safety.
 `test_research_tools_browser.py` checks URLs/history, saved order and downloads,
 preview/import boundaries, storage/network failures, graph completeness, CSV,
 no-JavaScript content, narrow/enlarged-text layouts, keyboard access and axe.
-`test_research_credit_consumers.py` covers literal credits in selected CSL,
-work-specific graph types, legacy map links and ambiguous recovery through the
-actual browser runtime. Generation-cache regressions separately require changes
+`test_research_credit_consumers.py` checks literal credits in selected CSL and
+work-specific graph types. `test_research_credit_consumers_browser.py` exercises
+legacy map links and ambiguous recovery in Chromium. Generation-cache regressions separately require changes
 to author records and source-evidence sidecars to invalidate their consumers.
 
 ```bash

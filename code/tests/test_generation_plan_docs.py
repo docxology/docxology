@@ -16,12 +16,12 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.generation_plan import LOCAL_GENERATION_STEPS  # noqa: E402
 
-CLAUDE_MD = REPO_ROOT / "CLAUDE.md"
+AGENTS_MD = REPO_ROOT / "AGENTS.md"
 PLAN_COMMAND = "uv run python3 code/orchestrators/regenerate_all.py --list"
 
 
 def test_agent_guidance_points_to_the_single_live_plan():
-    text = CLAUDE_MD.read_text(encoding="utf-8")
+    text = AGENTS_MD.read_text(encoding="utf-8")
     assert PLAN_COMMAND in text
     assert "code/src/generation_plan.py" in text
     assert "Internally it runs, in order:" not in text

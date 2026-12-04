@@ -30,6 +30,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     social_meta_tags,
 )
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
+from docxology_tools.software_project_pages import software_project_path  # noqa: E402
 from docxology_tools.software_table import software_catalog_fragment  # noqa: E402
 
 
@@ -141,7 +142,7 @@ DOMAINS = [
         emoji="🎨",
         title="Art & Synergetics",
         short_title="Art & Synergetics",
-        description="William Blake, Buckminster Fuller, visual art, Curio Cards, quadray coordinates, and synergetics.",
+        description="Combined bibliography catalog for visual art, William Blake, and Synergetics.",
         domains=("🎨",),
         featured_work_numbers=(65, 196, 18, 20, 44, 99, 7, 3, 4, 16, 42, 234),
         repo_names=(
@@ -266,6 +267,33 @@ DOMAINS = [
         ),
     ),
 ]
+
+
+SYNERGETICS_PAGE = "synergetics.html"
+ART_TOPICS = (
+    ("Art", "art.html", "Pen-and-ink drawings, themed collections, and Curio Cards."),
+    (
+        "William Blake",
+        "blake-pathway.html",
+        "Core publications, reviewed passages, and links to specific deposited editions.",
+    ),
+    (
+        "Synergetics",
+        SYNERGETICS_PAGE,
+        "Buckminster Fuller, quadray coordinates, tetrahedral geometry, and computational tools.",
+    ),
+)
+SYNERGETICS_WORK_NUMBERS = (18, 20, 241, 246, 238, 65, 196)
+SYNERGETICS_REPOSITORIES = (
+    "QuadMath",
+    "symergetics",
+    "ivm-xyz",
+    "godel_ivm",
+    "QuadCraft",
+    "Cascadian_Synergetics",
+    "h3-dymaxion",
+    "OPH-FEP-Synergetics",
+)
 
 
 def load_json(path: str) -> dict:
@@ -464,6 +492,14 @@ def render_recent_works(works: list[dict]) -> str:
         </section>"""
 
 
+def art_topic_cards() -> list[str]:
+    return [
+        f'                <article class="mini-card"><h2><a href="{href}">{title}</a></h2>'
+        f"<p>{description}</p></article>"
+        for title, href, description in ART_TOPICS
+    ]
+
+
 def render_domain_page(
     config: DomainConfig,
     works: list[dict],
@@ -478,6 +514,14 @@ def render_domain_page(
     selected = select_featured_works(config, domain_works)
     recent_works_html = render_recent_works(select_recent_works(config, domain_works))
     domain_repos = select_repositories(repos, config.repo_names)
+    art_topics = ""
+    if config.slug == "art-synergetics":
+        art_topics = f"""        <section class="section" aria-label="Art, William Blake, and Synergetics">
+            <div class="mini-grid">
+{chr(10).join(art_topic_cards())}
+            </div>
+        </section>
+"""
     canonical_by_paper_path = {
         work["docs_path"].rstrip("/"): work_link(work)
         for work in works
@@ -602,7 +646,7 @@ def render_domain_page(
         <p>{h(config.description)}</p>
     </header>
     <main id="main" class="main">
-        <section class="section">
+{art_topics}        <section class="section">
             <div class="mini-grid">
                 <div class="mini-card"><h2>{len(domain_works)} Works</h2><p>Curated works in this domain from the unified bibliography.</p></div>
                 <div class="mini-card"><h2>{len(domain_repos)} Related Repositories</h2><p>Selected software entries connected to this domain.</p></div>
@@ -679,9 +723,87 @@ def render_domain_page(
     )
 
 
+def render_synergetics_page(works: list[dict], repos: list[dict]) -> str:
+    works_by_number = {work["num"]: work for work in works}
+    missing = set(SYNERGETICS_WORK_NUMBERS) - works_by_number.keys()
+    if missing:
+        raise ValueError(f"Synergetics works absent from the bibliography: {sorted(missing)}")
+    selected = [works_by_number[number] for number in SYNERGETICS_WORK_NUMBERS]
+    work_rows = "\n".join(
+        f'                    <li><a href="{h(work_link(work))}">{h(work["title"])}</a>'
+        f' <span class="text-muted">({h(work["year"])})</span></li>'
+        for work in selected
+    )
+    repo_rows = "\n".join(
+        f'                    <li><a href="{h(software_project_path(repo["url"]) or repo["url"])}">'
+        f'{h(repo["name"])}</a></li>'
+        for repo in select_repositories(repos, SYNERGETICS_REPOSITORIES)
+    )
+    title = "Synergetics"
+    description = (
+        "Publications and software on Buckminster Fuller’s Synergetics, quadray coordinates, "
+        "the isotropic vector matrix, tetrahedral geometry, and Dymaxion mapping."
+    )
+    canonical = SITE_ORIGIN + SYNERGETICS_PAGE
+    return (
+        page_head(
+            title,
+            description,
+            SYNERGETICS_PAGE,
+            "og-publications.jpg",
+            breadcrumb=[("Home", ""), ("Domains", "domains.html"), (title, SYNERGETICS_PAGE)],
+            extra_jsonld=[
+                {
+                    "@context": "https://schema.org",
+                    "@type": "CollectionPage",
+                    "@id": f"{canonical}#page",
+                    "name": f"{title} — Daniel Ari Friedman",
+                    "description": description,
+                    "url": canonical,
+                    "isPartOf": {"@id": f"{SITE_ORIGIN}#website"},
+                    "about": {"@type": "DefinedTerm", "name": title},
+                }
+            ],
+        )
+        + f"""
+    <header class="domain-hero">
+        <h1>Synergetics</h1>
+        <p>{h(description)}</p>
+    </header>
+    <main id="main" class="main">
+        <section class="section">
+            <div class="mini-grid">
+                <article class="mini-card">
+                    <h2>Publications</h2>
+                    <ul>
+{work_rows}
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h2>Software and demonstrations</h2>
+                    <ul>
+{repo_rows}
+                    </ul>
+                </article>
+            </div>
+            <p class="text-center mt-2">
+                <a href="art.html" class="btn btn-outline">Art</a>
+                <a href="blake-pathway.html" class="btn btn-outline">William Blake</a>
+                <a href="domain-art-synergetics.html" class="btn btn-outline">Combined bibliography catalog</a>
+            </p>
+        </section>
+    </main>
+"""
+        + page_footer()
+    )
+
+
 def render_domains_index(works: list[dict], repos: list[dict]) -> str:
     cards = []
     for config in DOMAINS:
+        if config.slug == "art-synergetics":
+            cards.extend(art_topic_cards())
+            continue
         count = sum(1 for w in works if w["domain"] in config.domains)
         repo_count = len(select_repositories(repos, config.repo_names))
         cards.append(
@@ -721,6 +843,7 @@ def render_domains_index(works: list[dict], repos: list[dict]) -> str:
             <div class="mini-grid">
 {chr(10).join(cards)}
             </div>
+            <p class="text-center mt-2"><a href="domain-art-synergetics.html">Combined Art &amp; Synergetics bibliography catalog</a></p>
         </section>
         <section class="section section-alt">
             <div class="section-header">
@@ -762,6 +885,12 @@ def render_domains_md(works: list[dict], repos: list[dict]) -> str:
         "</div>",
         "",
         "---",
+        "",
+        "## Art, William Blake, and Synergetics",
+        "",
+        *(f"- [{title}]({SITE_ORIGIN}{href}) — {description}" for title, href, description in ART_TOPICS),
+        "",
+        "[Combined Art & Synergetics bibliography catalog](../domain-art-synergetics.html)",
         "",
     ]
     for config in DOMAINS:
@@ -807,6 +936,7 @@ def render_outputs() -> dict[Path, str]:
     repos = load_json("data/software.json")["repositories"]
     enrichments = load_json("data/work-enrichment.json").get("works", {})
     outputs = {REPO_ROOT / "domains.html": render_domains_index(works, repos)}
+    outputs[REPO_ROOT / SYNERGETICS_PAGE] = render_synergetics_page(works, repos)
     for config in DOMAINS:
         outputs[REPO_ROOT / f"domain-{config.slug}.html"] = render_domain_page(
             config, works, repos, enrichments

@@ -4,6 +4,8 @@
 
 [Complete bibliography](BIBLIOGRAPHY.md) · [Styled pathway page](../blake-pathway.html) · [Current catalog totals](../reports/current_counts.md) · [Machine-readable pathway](../data/blake-index.json) · [Blake corpus and search repository](https://github.com/docxology/blake)
 
+Explore the [Art gallery](https://danielarifriedman.com/art.html) and the [Synergetics publications and software](https://danielarifriedman.com/synergetics.html).
+
 This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.
 
 The current scan covers **243 catalog works** and **214 local full texts**: **8 Blake-titled works**, **15 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.

@@ -27,5 +27,5 @@ never a wholesale replace.
 | Components | `components-navigation.html` | Top navigation bar |
 | Components | `components-cards.html` | `.section` content card |
 | Components | `components-pills.html` | Domain pills + type badges |
-| Components | `components-publication-table.html` | `.pub-table` row sample |
+| Components | `components-publication-table.html` | `.pub-table` specimen with first publication and latest update |
 | Components | `tts.md` | TTS controls integration guide |

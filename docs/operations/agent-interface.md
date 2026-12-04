@@ -1,14 +1,17 @@
 # Agent maintenance inspection
 
-Run from the repository root with the pinned Python environment:
+Set up the pinned environment in [development.md](development.md), then run
+from the repository root. `--no-sync` keeps `uv` from changing the environment
+while inspecting it.
 
 ```bash
-uv run python3 code/orchestrators/agent.py status --json
-uv run python3 code/orchestrators/agent.py plan --json
-uv run python3 code/orchestrators/agent.py plan --step catalog --json
+uv run --no-sync python3 code/orchestrators/agent.py status --json
+uv run --no-sync python3 code/orchestrators/agent.py plan --json
+uv run --no-sync python3 code/orchestrators/agent.py plan --step catalog --json
 ```
 
-The interface is offline and previews commands without executing them. `plan`
+The inspection command is offline and returns executable argument arrays for
+review. `plan`
 derives stable step IDs, ordered write/check argument arrays, effective cache
 inputs, Git index dependencies, and excluded network/manual operations from
 [`generation_plan.py`](../../code/src/generation_plan.py). Existing scripts and
@@ -41,10 +44,11 @@ Use [`AGENT_START.md`](../../AGENT_START.md) for task routing,
 [`GENERATED.md`](../../GENERATED.md) for output ownership, and
 [`regeneration.md`](regeneration.md) for rebuild semantics. Edit sources on a
 work branch, rebuild their projections, and follow [`settle.md`](settle.md).
-Within a managed GitVault, repository edits, staging, generation, commits, and
-pushes also require its enclosing operation lock and migration guard. Hold that
-guard for finite commands and yield between independently reviewable batches.
-Never stop another transfer or delete a lock to obtain admission.
+In a managed GitVault, follow the enclosing repository lease and migration
+rules. Use bounded admitted operations for shared checkout changes. For an
+independent validation run, capture the exact source under a short lease and
+run the project gates in a separate staging checkout. The capture and gate
+result must identify the source they cover.
 
 Post-deploy technical acceptance and human release review remain separate. Keep
 candidate-SHA diagnostics outside source artifacts when they are not being

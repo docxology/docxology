@@ -47,13 +47,13 @@ partitions core tests and required browser tests; its site jobs deselect the
 external native-render integration. Local full-suite evidence and hosted CI
 remain separate observations with different runtime and performance conditions.
 
-Branch validation also assembles the complete Pages projection with the
-authoritative builder. This exercises copied PDF aliases and the dangling-report
-guard before main; settle's manifest checks do not create that artifact. To
-reproduce this additional CI check locally, run `build_pages_artifact.py` with a
-fresh `--output` directory, `--check-size` and `--check-manifest`, following the
-[artifact runbook](github-pages-artifact.md). Candidate CI output is temporary
-and is not deployed.
+The branch validation workflow defines a separate Pages assembly check for
+copied PDF aliases and dangling report references. Settle checks the manifest.
+After staging new public routes, `build_pages_artifact.py --check-size-only`
+reports the projection without copying it. For the landed candidate, assemble
+with a fresh `--output` directory, `--check-size` and `--check-manifest` as shown
+in the [artifact runbook](github-pages-artifact.md). Keep the assembled test
+artifact outside the source checkout.
 
 `routine` is the deliberate lighter contract for **control-only landings and
 clean-tree checks** ("is everything consistent right now?"): the fast floor

@@ -15,7 +15,7 @@ policy; enforcement lives in `code/src/seo_invariants.py`, which
   access; the repository has no Search Console API, so that runbook is written for
   a human operator and cannot be automated here.
 - Read [canonical-policy.md](canonical-policy.md) before changing canonical URLs,
-  sitemap membership, or the permanent `works/{citation_key}.html` URL contract.
+  sitemap membership, or a permanent work or software project route.
   After changing generated pages or their metadata, run
   `uv run python3 code/orchestrators/validate_repo.py`.
 

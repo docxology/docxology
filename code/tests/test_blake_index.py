@@ -143,6 +143,8 @@ def test_rendered_html_page_binds_hosted_surfaces_and_escapes_titles(corpus):
     path.write_text(json.dumps(data))
     payload = index.build_payload(corpus)
     page = index.render_html(payload)
+    assert 'href="art.html">Art gallery</a>' in page
+    assert 'href="synergetics.html">Synergetics</a>' in page
     assert 'href="https://danielarifriedman.com/blake-pathway.html"' in page
     assert (
         'rel="canonical" href="https://danielarifriedman.com/blake-pathway.html"'

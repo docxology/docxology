@@ -27,10 +27,13 @@ older than that parent's newest date, leave the projection. A report
 referenced from a published page or data file is never omitted. Every omitted
 file remains versioned in GitHub.
 
-Generated paper pages link extracted-image galleries to the canonical GitHub
-tree and use raw GitHub image URLs for previews. The retired image sitemap is not recreated or submitted. Current sitemap
-entries describe hosted routes; extracted-image previews and archival fallbacks
-are checked separately, so a sitemap must not advertise an omitted Pages asset.
+Generated paper and work pages link extracted figures to GitHub and use raw
+GitHub images for previews. The work-page gallery uses a small lazy-loaded
+selection and identifies a historical edition when the extraction is bound to
+its source. Curated software screenshots use a separate [media registry](../../data/software-project-media.json)
+with pinned upstream sources, license records, preview hashes, and dimensions.
+The project renderer checks its media budget before the whole-site artifact check.
+The sitemap describes hosted routes. The retired image sitemap stays retired.
 
 The artifact builder emits a review warning at 930 MiB; ordinary CI enforces
 that 930 MiB budget. The projection growth target is at most 890 MiB, preserving
@@ -129,8 +132,8 @@ with `name`, `url`, `version`, `record_id`, `bytes`, and `sha256`. The shared
 [`PaperResources` resolver](../../code/src/paper_artifacts.py) owns validation and
 primary selection. Its current remote backend accepts only an exact versioned
 Zenodo file URL for the named record and file; a concept DOI or mutable latest
-link cannot select the bytes. GitHub Releases may be considered as a future
-backend, but are not accepted by this contract.
+link cannot select the bytes. Verified PDF links from exact GitHub releases
+are listed separately from the selected Zenodo primary.
 
 Record the independent source observation in `source_evidence.json`: its
 `source_pdf` names the exact record, filename, URL, version, byte count, and
@@ -149,8 +152,10 @@ remain separate from that deployed-byte scope. Follow
 
 After deployment, the Pages workflow runs `verify_deployed_artifact.py` and
 retains `deployment-acceptance-<full SHA>` as an Actions artifact for 90 days.
-It checks exact manifest and critical-asset/work-page hashes, all locally hosted
-paper PDF HEAD contracts, three deterministic archive PDF content hashes, and
+It checks the manifest and critical-asset hashes, including the sitemap and
+the separate art-topic pages. Its detail scope includes work pages, publication
+year archives, and curated software project pages. It also checks all locally
+hosted paper PDF HEAD contracts, three deterministic archive PDF content hashes, and
 every reserved Scholar alias's exact body hash and PDF media type. Alias/original
 manifest membership and byte contracts must agree before requests begin. Failed
 checks fail the workflow and retain diagnostics. This technical receipt is

@@ -34,7 +34,9 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Pillar Explainer — Insect Cognition & Collective Intelligence: https://danielarifriedman.com/insect-cognition.html
 - Pillar Tutorial — Active Inference & Free Energy Principle: https://danielarifriedman.com/active-inference.html
 - Pillar Explainer — Neurosymbolic AI & Active Inference: https://danielarifriedman.com/neurosymbolic-ai.html
-- Art gallery (interactive): https://danielarifriedman.com/art.html
+- Art gallery: https://danielarifriedman.com/art.html
+- William Blake reading pathway: https://danielarifriedman.com/blake-pathway.html
+- Synergetics works and software: https://danielarifriedman.com/synergetics.html
 - Artwork index (one static page per drawing, VisualArtwork JSON-LD, Flickr backlinks; CC BY-NC): https://danielarifriedman.com/artworks/
 - Art collections (themed hubs — Neuroscience & Molecular Biology, Collective Behavior & Ants, Sacred Geometry & Kabbalistic Triangles, Active Inference, Americana & Seals): https://danielarifriedman.com/art-collections/collective-behavior-ants.html
 - Art collection — Neuroscience & Molecular Biology: https://danielarifriedman.com/art-collections/neuroscience-molecular-biology.html

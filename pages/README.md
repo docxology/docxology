@@ -22,10 +22,14 @@ keywords: "Daniel Ari Friedman, documentation hub, academic portfolio, pages ind
 |------|-------------|
 | 📚 [**BIBLIOGRAPHY**](BIBLIOGRAPHY.md) | Unified sortable table with DOI links, domain tags, and deep-links to paper folders |
 | 📄 [**WORK PAGES**](../works/) | **Generated per-work landing pages** — citation, DOI, primary source, and documentation link for each bibliography row |
+| 🗓️ [**PUBLICATION YEARS**](../works/years/) | Year archives with distinct first publications and dated updates |
 | 🔎 [**SEARCH**](../search.html) | **Human-facing site search** — works, software, people, organizations, claims, and key pages |
 | 📝 [**UPDATES**](../updates.html) | **Human-facing changelog** — recent public-index and generated-site changes |
 | 💻 [**SOFTWARE**](SOFTWARE.md) | Curated owned repos + Active Inference Institute contributions — frameworks, tools, and infrastructure; [full generated inventory](../repositories.html) covers all public GitHub repositories |
-| 🧭 [**DOMAINS**](DOMAINS.md) | **Research domain map** — Entomology, Active Inference, Cognitive Security, Art & Synergetics, and Computational pathways |
+| 🧭 [**DOMAINS**](DOMAINS.md) | Research-domain catalog and feeds |
+| 🎨 [**ART**](../art.html) | Pen-and-ink artwork, themed collections, and Curio Cards |
+| 📖 [**WILLIAM BLAKE**](../blake-pathway.html) | [Reading guide](BLAKE.md) with core works, related passages, and edition evidence |
+| ◇ [**SYNERGETICS**](../synergetics.html) | Geometry, quadray coordinates, Dymaxion mapping, and software |
 | 👤 [**PROFILE**](PROFILE.md) | **Detailed biography** — education, research areas, organizations, teaching, awards, art, and key metrics |
 | 🔗 [**LINKS**](LINKS.md) | **Comprehensive directory** of all web presences — academic profiles, social media, art, NFTs, podcasts, organizations |
 | 🧭 [**DISCOVERY**](DISCOVERY.md) | **Agentic discovery map** — canonical IDs, public APIs, source queries, and verification notes |
@@ -67,7 +71,3 @@ The `pages/` directory contains all centralized, non-paper-specific documentatio
 *Part of [docxology/docxology](https://github.com/docxology/docxology) — the structured reference for Daniel Ari Friedman's public work*
 
 </div>
-
-## William Blake pathway
-
-[BLAKE.md](BLAKE.md) indexes core treatments, related passages, DOI versions and extraction limits using existing bibliography identities.

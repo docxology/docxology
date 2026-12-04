@@ -78,7 +78,9 @@ Recurring checks below are operating obligations, not unfinished feature work.
 
 - Priority: P1
 - Owner: RESEARCHER
-- Trigger: monthly, before a claim-sensitive release, or when the weekly `freshness.yml` run opens or comments on the "Public-source freshness drift detected" issue (the reviewed baseline `reports/public_source_snapshot_2026-10-07.json` resolved #44; a later drift opens a new issue, which is closed by hand once a reviewed refresh is the committed baseline)
+- Trigger: monthly, before a claim-sensitive release, or when an enabled
+  `freshness.yml` run reports drift. A missing run calls for the manual steps in
+  [evidence-refresh.md](evidence-refresh.md).
 - Open work: review ResearchGate, SciProfiles, PhilPeople, DBLP and Semantic Scholar
   when their unavailable or incomplete responses permit; repeat source refreshes on their declared triggers.
   Refresh Scholar only after a direct authenticated observation. A live Flickr
@@ -87,10 +89,8 @@ Recurring checks below are operating obligations, not unfinished feature work.
   [public-source snapshot](../../reports/public_source_snapshot_2026-11-30.json),
   [source inventory](../../reports/public_source_inventory_2026-11-30.json) and
   [public-source review](../../reports/public_source_review_2026-11-30.md) are
-  recorded. The review reports 85 applied and 18 deferred items; 6 of the
-  deferred items are public-source observations that need re-review when their
-  sources respond completely. Its disposition table is the authority for
-  category counts.
+  recorded. The review's disposition table supplies the current decisions and
+  counts, including public-source observations awaiting complete responses.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
   20-section source inventory, public repository/release inventories and
   exact-edition decisions are recorded in the
@@ -192,10 +192,9 @@ Recurring checks below are operating obligations, not unfinished feature work.
 - Deliverable: retain compact artwork and video indexes with lazy detail loading, document per-asset budgets, and review Pages growth trends
 - Acceptance: current HTML, JS, JSON, hero, thumbnail, CV, and generated-data budgets are measured and remain below documented thresholds; large interactive datasets do not load detail-only payloads before user need
 - Dependencies: Pages artifact manifest, asset audit, browser QA
-- Latest asset-size run (2026-11-30): the
-  [asset-size report](../../reports/asset_size_2026-11-30.json) reports 0
-  warnings, with `data/videos.json` at about 87% and `data/artworks.json` at
-  about 85% of the 4 MB data budget. Re-measure after data growth.
+- Current evidence: use the asset-size audit linked from the
+  [public data catalog](../../catalog.html). Re-measure after route, data, or
+  asset growth.
 - Candidate performance work from the November 4 refresh is complete in its
   retained Lighthouse evidence. Repeat the same candidate-bound diagnostics
   after relevant asset/runtime growth; do not carry that completed repair as
@@ -222,13 +221,10 @@ Recurring checks below are operating obligations, not unfinished feature work.
 - Deliverable: validate meta-policy limitations, CSP/URL/iframe/rel invariants, canonical and sitemap families, then record Search Console follow-up
 - Acceptance: no inline handlers/scripts or unsafe schemes; approved YouTube origin only; every public family has canonical, metadata, schema, and sitemap policy coverage
 - Dependencies: `seo_invariants.py`, `gsc_followup_preflight.py`, signed-in Search Console review
-- Latest dated static evidence (2026-11-30): the
-  [static accessibility report](../../reports/accessibility_static_2026-11-30.json)
-  reports 2634 of 2634 pages passing; it complements, and does not replace,
-  browser-based testing. The
-  [external-link triage](../../reports/external_links_triage_2026-11-30.md)
-  classifies link warnings; a confirmed 404 blocks attestation, and
-  bot-protected, rate-limited, and transient results remain review warnings.
+- Current evidence: the [agent index](../../data/agent-index.json) links the
+  static accessibility report, and the [public data catalog](../../catalog.html)
+  links external-link triage. Pair static results with browser checks. A confirmed 404 blocks attestation. Bot-protected,
+  rate-limited, and transient results remain review warnings.
 - Scholar follow-up: the reviewed five-document same-directory pilot is
   implemented through immutable reservations and an unchanged hosting budget.
   [The source review](../../reports/scholar_pdf_placement_review_2026-11-05.md) and
@@ -268,10 +264,10 @@ Recurring checks below are operating obligations, not unfinished feature work.
   policy for extracted images, QA screenshots, and superseded reports
 - Acceptance: artifact remains below the safety ceiling, manifest preserves GitHub tree/raw fallbacks, and retention changes are recorded
 - Dependencies: `build_pages_artifact.py`, `docs/operations/github-pages-artifact.md`
-- Latest growth evidence (2026-11-30): the
-  [Pages growth report](../../reports/pages_artifact_growth_2026-11-30.json) and
-  [asset-size report](../../reports/asset_size_2026-11-30.json) are the current
-  size review inputs; repeat them on the monthly trigger.
+- Current growth evidence: inspect the budget and growth-report reference in
+  the [Pages manifest](../../data/pages-artifact-manifest.json) and the asset
+  audit in the [public data catalog](../../catalog.html). Repeat both measures
+  on the monthly trigger.
 
 ### DOC-012 — Retain historical reports deliberately
 
@@ -290,7 +286,7 @@ Recurring checks below are operating obligations, not unfinished feature work.
 - Owner: MAINTAINER
 - Trigger: any workflow or generator change
 - Deliverable: maintain runbooks for intake, repository classification, CV release, Pages release, live verification, retention, claims, accessibility, and visual QA
-- Acceptance: `AGENT_START.md`, `AGENTS.md`, `CLAUDE.md`, `docs/README.md`, `GENERATED.md`, and the release checklist point to the same ordered commands
+- Acceptance: `AGENT_START.md`, `AGENTS.md`, `docs/README.md`, `GENERATED.md`, and the release checklist point to the same ordered commands
 - Dependencies: generated manifest and CI workflows
 
 ### DOC-017 — Manuscript rendering, references, and editorial review

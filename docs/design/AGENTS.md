@@ -10,4 +10,4 @@ the design system whose executable half is `style.css`.
   CSS, not a checker, has to agree with.
 - Listing first: this guide is not an index of the components.
 
-Repository rules: [root guide](../AGENTS.md).
+See the [docs guide](../AGENTS.md) and [repository instructions](../../AGENTS.md).

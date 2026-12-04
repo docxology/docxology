@@ -29,8 +29,11 @@ human confirms that it belongs in the curated software table, then update
 uv run python3 code/orchestrators/regenerate_all.py --validate
 ```
 
-Never invent a publication row from a repository description. Use the
-publication-sync runbook for GitHub release + Zenodo evidence.
+A curated entry receives a generated project page under `software/`. Use the
+[project page manifest](../../data/software-project-pages-manifest.json) to check
+its route. Preserve the corresponding fragment on the catalog card. Assess
+publication claims through the [publication-sync runbook](publication-sync.md)
+and its GitHub release and Zenodo sources.
 
 ## Exclusion provenance
 
@@ -51,7 +54,8 @@ validation error rather than a quietly acknowledged row — a primary repository
 is always an individual call.
 
 The standing policy in force is the principal's 2026-08-26 decision recorded in
-`TODO.md` DOC-005: public forks stay `fork_not_curated`. A new fork appearing in
+[DOC-005](backlog.md#doc-005--classify-uncatalogued-repositories): public forks stay
+`fork_not_curated`. A new fork appearing in
 an inventory refresh may be recorded under it; anything else waits for a
 decision.
 

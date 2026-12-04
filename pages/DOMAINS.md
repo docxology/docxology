@@ -15,6 +15,14 @@ keywords: "Daniel Ari Friedman, research domains, Active Inference, entomology, 
 
 ---
 
+## Art, William Blake, and Synergetics
+
+- [Art](https://danielarifriedman.com/art.html) — Pen-and-ink drawings, themed collections, and Curio Cards.
+- [William Blake](https://danielarifriedman.com/blake-pathway.html) — Core publications, reviewed passages, and links to specific deposited editions.
+- [Synergetics](https://danielarifriedman.com/synergetics.html) — Buckminster Fuller, quadray coordinates, tetrahedral geometry, and computational tools.
+
+[Combined Art & Synergetics bibliography catalog](../domain-art-synergetics.html)
+
 ## 🐜 [Entomology & Collective Behavior](../domain-entomology.html)
 
 Ant colony behavior, physiology, transcriptomics, and computational models of collective cognition.
@@ -151,7 +159,7 @@ Narrative ecosystems, information commons, digital rhetoric, and multiagent secu
 
 ## 🎨 [Art & Synergetics](../domain-art-synergetics.html)
 
-William Blake, Buckminster Fuller, visual art, Curio Cards, quadray coordinates, and synergetics.
+Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 - Works: 17
 - Selected repositories: 6

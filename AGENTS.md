@@ -8,7 +8,8 @@
 ## Maintenance entry point
 
 Use `uv run python3 code/orchestrators/agent.py status --json` for local
-inspection and `plan --json` for the generation contract. The
+inspection and `plan --json` for the generation contract. Add
+`--step <id> --json` to `plan` to inspect a single step. The
 [interface guide](docs/operations/agent-interface.md) documents versioned JSON,
 exit codes, and the distinction between inspection, execution, and release
 evidence. Existing source ownership and landing rules apply.
@@ -25,6 +26,30 @@ uv run python code/orchestrators/build_github_readme.py --check
 Use the [documentation index](docs/README.md) to find the owning guide before
 editing. The [repository manuscript](docs/manuscript/README.md) explains the
 index. Each [paper folder](papers/) retains its own publication identity.
+
+## Editing and regeneration
+
+Run maintenance commands from the repository root with the locked `uv`
+environment. See [development](docs/operations/development.md) for setup,
+linting, and the CI test tiers.
+
+Edit the authoritative sources listed in [GENERATED.md](GENERATED.md), then
+rebuild their outputs with the ordered local driver:
+
+```sh
+uv run python3 code/orchestrators/regenerate_all.py --list
+uv run python3 code/orchestrators/regenerate_all.py --validate
+```
+
+The [generation plan](code/src/generation_plan.py) owns the writer and check
+order. The [regeneration runbook](docs/operations/regeneration.md) covers
+cached inputs, locking, and the post-commit sitemap refresh. Follow the
+[publication sync guide](docs/operations/publication-sync.md) for live source
+refreshes and retain the last dated snapshot when a provider is unavailable.
+Run report pruning separately according to the retention policy.
+
+For interactive changes, follow the [site runtime](docs/operations/site-runtime.md)
+contracts and run the [browser validation tier](docs/operations/development.md#verification-sequence).
 
 ## Agent Roles
 
@@ -176,7 +201,7 @@ The completed maintenance record is kept in [docs/operations/maintenance-log.md]
 ## Active operating preferences
 
 - Keep the entire public site crawlable: `robots.txt` uses `Allow: /` with no `Disallow` rules; index discipline via sitemap + canonicals + targeted `noindex` on redirect stubs—not robots blocking.
-- Bibliography primary index target: `works/{citation_key}.html`; `papers/{folder}/` pages use `noindex, follow` with canonical to the matching work page.
+- The canonical bibliography route is `works/{citation_key}.html`. Keep published citation keys and numeric IDs stable when metadata changes, and leave retired numeric IDs unused. Paper folder pages use `noindex, follow` and point to the matching work. See the [canonical policy](docs/seo/canonical-policy.md).
 - Prefer apex site URLs `https://danielarifriedman.com/` for HTML canonicals, `og:url`, and sitemap `loc` entries so they match `CNAME` and reduce www/apex mismatch issues in Search Console.
 - Omit redirect-only stub pages from `sitemap.xml` when their canonical is the homepage; keep the stub files for inbound links but avoid listing them so crawl signals are not contradictory.
 - Keep Wikidata anchored on `https://www.wikidata.org/wiki/Q138781444`: Person JSON-LD in `index.html` must list this URL first in `sameAs`, and body copy (`rel="me"`), `README.md` snippets, LINKS/WIKIPEDIA tables, and anywhere else must use **Q138781444** rather than merged duplicate **Q85887463**.

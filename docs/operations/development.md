@@ -30,11 +30,11 @@ before reporting its status.
 
 | Source or policy | Owned projection | Boundary |
 | --- | --- | --- |
-| [`pages/BIBLIOGRAPHY.md`](../../pages/BIBLIOGRAPHY.md) and [`data/work-identifiers.json`](../../data/work-identifiers.json) | Citation exports, work records, permanent work pages | Title/year edits preserve registered identities; public discovery alone does not replace curated rows |
-| [`pages/SOFTWARE.md`](../../pages/SOFTWARE.md) | Curated software catalog | The complete cached [`GitHub inventory`](../../data/github-repositories.json) is a separate surface and review queue |
+| [`pages/BIBLIOGRAPHY.md`](../../pages/BIBLIOGRAPHY.md), [`data/work-identifiers.json`](../../data/work-identifiers.json), and [reviewed publication history](../../data/work-publication-history.json) | Citation exports, work records, permanent work pages, and [publication-year archives](../../works/years/) | Preserve registered identities when correcting titles or dates. Use the intake runbook to review source evidence before changing curated rows. |
+| [`pages/SOFTWARE.md`](../../pages/SOFTWARE.md) and [`data/software-project-media.json`](../../data/software-project-media.json) | Curated catalog and [`software/` project profiles](../../data/software-project-pages-manifest.json) | The cached [GitHub inventory](../../data/github-repositories.json) supplies repository facts and candidates for separate catalog review. Project visuals require source, rights, and byte evidence. |
 | [`papers/`](../../papers/) | Source PDFs, extracted text, folder documentation, paper pages | Literal extraction text and archived source bytes need source custody; availability is not a license or scientific replication claim |
 | [`data/scholar-snapshot.json`](../../data/scholar-snapshot.json) and its [`receipt`](../../data/scholar-verification-receipt.json) | Snapshot-backed claim and CV metrics | Revisions require direct authenticated observation and an exact snapshot hash; [`record_scholar_observation.py`](../../code/orchestrators/record_scholar_observation.py) writes both files together |
-| [`resume/source.json`](../../resume/source.json) | Structured, HTML, plaintext, and PDF CV | Public release fields and claim evidence are checked separately from rendering |
+| [`resume/source.json`](../../resume/source.json) and [declared public data inputs](../../code/src/resume_data.py) | Structured, HTML, plaintext, and PDF CV | [CV release checks](cv-release.md) cover provenance, privacy, and rendered output. |
 | [`data/artworks.json`](../../data/artworks.json) and cached YouTube data | Gallery/video indexes and generated detail pages | Compact browser indexes are projections; externally hosted media remains subject to provider availability |
 | [`CHANGELOG.md`](../../CHANGELOG.md) | Updates page | Completed public maintenance; current unfinished work stays in TODO |
 | [`docs/manuscript/`](../manuscript/README.md) | Repository-methods narrative | Structural manuscript validation does not render or publish a research paper |
@@ -130,11 +130,12 @@ uv run python3 -m pytest code/tests -q -m "not browser and not manuscript_render
 uv run --group lint ruff check code
 ```
 
-When regeneration creates new dated reports, review and stage those specific
-report paths, then repeat regeneration before running `settle.py`. Report
-discovery uses the Git index, so a newly admitted report can change the catalog,
-discovery, search, and manifest outputs. Check for new report files when the
-UTC report date changes during a maintenance session.
+Review and stage specific new public files before final validation. Report
+discovery and the Pages projection use the Git index. A new dated report can
+change catalog, discovery, search, and manifest outputs, so repeat regeneration
+after staging. Check for new report files if the UTC date changes during a
+maintenance session. For a large route addition, check the projected byte count
+before the full gate using `build_pages_artifact.py --check-size-only`.
 
 The pytest command above explicitly selects the core suite. Deselected browser and
 native-render tests are outside that command's evidence. Default pytest
@@ -158,10 +159,11 @@ uv run --no-sync python3 -m pytest code/tests -q -m lighthouse
 These two marker selections are disjoint and cover the complete collection.
 Alternatively, `uv run --all-extras python3 -m pytest code/tests -q` selects
 everything serially. Browser tests retain fresh contexts and mutable site
-copies. CI runs the core suite in parallel, browser interactions on two workers,
-then Lighthouse serially. The native manuscript integration has explicit
-external toolchain inputs and is exercised in the full local command; the
-ordinary hosted site jobs explicitly deselect it.
+copies. The [Pages deployment workflow](github-pages-artifact.md) runs core
+checks in parallel and calls browser acceptance. That job uses two interaction
+workers and then runs Lighthouse serially. The full local command exercises
+the native manuscript integration with its explicit external toolchain inputs.
+The hosted site jobs deselect that integration.
 
 The session fixture automatically bounds Git discovery at each worker's
 temporary root. Non-repository fixtures cannot inherit the SSD manager repo;
