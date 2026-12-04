@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:14:13Z",
+  "generated_at": "2026-12-04T16:20:07Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -111,6 +111,8 @@
         "pages/BIBLIOGRAPHY.md",
         "data/work-identifiers.json",
         "data/work-authors.json",
+        "data/work-publication-history.json",
+        "papers/*/metadata.json",
         "code/src/author_entities.py",
         "data/current-counts.json",
         "papers/*/README.md",
@@ -142,6 +144,8 @@
         "pages/BIBLIOGRAPHY.md",
         "data/work-identifiers.json",
         "data/work-authors.json",
+        "data/work-publication-history.json",
+        "papers/*/metadata.json",
         "papers/*/README.md",
         "papers/*/AGENTS.md",
         "papers/*/SKILL.md",
@@ -421,12 +425,31 @@
         "data/github-repositories.json",
         "code/src/biblio_table.py",
         "code/src/software_table.py",
+        "code/src/software_project_pages.py",
         "code/src/work_identifiers.py",
         "code/src/site_nav.py",
         "code/templates/software.html.tmpl",
         "code/orchestrators/sync_software_html.py"
       ],
       "command": "python3 code/orchestrators/sync_software_html.py --apply"
+    },
+    {
+      "name": "Software project pages",
+      "outputs": [
+        "software/*.html",
+        "data/software-project-pages-manifest.json"
+      ],
+      "sources": [
+        "data/works.json",
+        "data/github-repositories.json",
+        "data/software-project-media.json",
+        "pages/SOFTWARE.md",
+        "assets/software-projects/*",
+        "code/src/software_project_pages.py",
+        "code/templates/software-project.html.tmpl",
+        "code/orchestrators/build_software_project_pages.py"
+      ],
+      "command": "python3 code/orchestrators/build_software_project_pages.py"
     },
     {
       "name": "Full GitHub repository inventory",
@@ -544,6 +567,8 @@
         "pages/BIBLIOGRAPHY.md",
         "pages/SOFTWARE.md",
         "code/src/software_table.py",
+        "code/src/software_project_pages.py",
+        "code/orchestrators/build_work_years.py",
         "code/src/scholar_pdf_projection.py",
         "data/works.json",
         "data/publishing-status.json",
@@ -565,6 +590,7 @@
         ".gitignore",
         "code/orchestrators/build_work_pages.py",
         "code/src/paper_artifacts.py",
+        "code/src/paper_gallery.py",
         "code/src/publication_revisions.py",
         "code/src/archive_projection.py",
         "data/pages-archive-documents.json",
@@ -574,6 +600,19 @@
         "code/src/build_stamp.py"
       ],
       "command": "python3 code/orchestrators/build_work_pages.py"
+    },
+    {
+      "name": "Publication year archives",
+      "outputs": [
+        "works/years/*.html"
+      ],
+      "sources": [
+        "data/works.json",
+        "code/src/site_nav.py",
+        "code/src/build_stamp.py",
+        "code/orchestrators/build_work_years.py"
+      ],
+      "command": "python3 code/orchestrators/build_work_years.py"
     },
     {
       "name": "Scholar prerequisite audit",
@@ -667,6 +706,7 @@
         ".gitignore",
         "code/orchestrators/build_paper_pages.py",
         "code/src/paper_artifacts.py",
+        "code/src/paper_gallery.py",
         "code/src/publication_revisions.py",
         "code/src/archive_projection.py",
         "data/pages-archive-documents.json",
@@ -924,6 +964,10 @@
       ],
       "sources": [
         "works/*.html",
+        "data/works.json",
+        "pages/SOFTWARE.md",
+        "code/src/software_project_pages.py",
+        "code/orchestrators/build_work_years.py",
         "code/src/sitemap_policy.py",
         "code/orchestrators/build_sitemap.py"
       ],
