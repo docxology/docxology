@@ -27,6 +27,8 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.biblio_table import BiblioRow, iter_bibliography_rows  # noqa: E402
 from docxology_tools.bibliography_links import canonical_link_url  # noqa: E402
+from docxology_tools.citation_metadata import publication_chronology  # noqa: E402
+from docxology_tools.paper_artifacts import read_source_text, source_file  # noqa: E402
 
 from docxology_tools.report_paths import generated_timestamp, stable_generated_at  # noqa: E402
 from docxology_tools.work_identifiers import (  # noqa: E402
@@ -104,6 +106,8 @@ class Work:
     # the Authors column, which fetch_work_authors.py fills from the DOI's own
     # registration agency. Empty where no registry record confirmed the list.
     authors: list[str] = field(default_factory=list)
+    publication_date: str | None = None
+    latest_update_date: str | None = None
 
 
 def clean_text(value: str) -> str:
@@ -156,8 +160,18 @@ def row_to_work(
     *,
     visible_source_paths: frozenset[str],
     registry: dict | None = None,
+    metadata: dict | None = None,
+    publication_history: dict | None = None,
 ) -> Work:
     url = canonical_link_url(row.link_cell, row.venue)
+    doi = doi_from_url(url)
+    key = citation_key(row, registry=registry)
+    title = clean_text(row.title)
+    initial_date, update_date = publication_chronology(
+        {"citation_key": key, "year": row.year, "doi": doi, "url": url, "title": title},
+        metadata or {},
+        (publication_history or {}).get(key),
+    )
     domain = row.domain.strip()
     docs = docs_path(row)
     # Check only Git-visible source for full_text.md, images, and per-paper
@@ -183,17 +197,17 @@ def row_to_work(
         has_readme = f"{paper_root}/README.md" in visible_source_paths
     return Work(
         num=row.num,
-        citation_key=citation_key(row, registry=registry),
+        citation_key=key,
         year=int(row.year) if row.year.isdigit() else row.year,
         domain=domain,
         domain_name=DOMAIN_NAMES.get(
             domain, DOMAIN_NAMES.get(domain.rstrip("\ufe0f"), "Other")
         ),
         type=row.typ,
-        title=clean_text(row.title),
+        title=title,
         venue=clean_text(row.venue),
         url=url,
-        doi=doi_from_url(url),
+        doi=doi,
         docs_path=docs,
         has_paper_folder=bool(row.folder),
         has_full_text=has_ft,
@@ -203,7 +217,45 @@ def row_to_work(
         has_readme=has_readme,
         full_text_url=full_text_url,
         authors=list(row.authors),
+        publication_date=initial_date,
+        latest_update_date=update_date,
     )
+
+
+def project_works(
+    rows: list[BiblioRow],
+    *,
+    registry: dict | None = None,
+    repo_root: Path = REPO_ROOT,
+) -> list[Work]:
+    """Load source metadata once per row and share chronology with the website."""
+    visible = source_paths(repo_root)
+    if registry is None:
+        registry = load_registry(repo_root / "data/work-identifiers.json", repo_root=repo_root)
+
+    def source_object(path: str) -> dict:
+        file = source_file(repo_root, path, visible)
+        if file is None:
+            return {}
+        value = json.loads(read_source_text(file, limit=2_097_152))
+        if not isinstance(value, dict):
+            raise ValueError(f"Bibliography source must be a JSON object: {path}")
+        return value
+
+    history = source_object("data/work-publication-history.json")
+    if history and (history.get("schema_version") != 1 or not isinstance(history.get("works"), dict)):
+        raise ValueError("Invalid work publication history")
+    publication_history = history.get("works", {})
+    return [
+        row_to_work(
+            row,
+            visible_source_paths=visible,
+            registry=registry,
+            metadata=source_object(f"{docs_path(row)}metadata.json") if row.folder else None,
+            publication_history=publication_history,
+        )
+        for row in rows
+    ]
 
 
 def author_names(work: Work) -> list[str]:
@@ -424,17 +476,13 @@ def main() -> None:
     if args.check and args.register_new_identifiers:
         parser.error("--check cannot write new identifier reservations")
 
-    visible_source_paths = source_paths()
     rows = list(iter_bibliography_rows())
     if args.register_new_identifiers:
         allocated = register_new_rows(rows)
         print(f"registered {len(allocated)} new permanent work identifiers")
     registry = load_registry()
     validate_catalog(rows, registry)
-    works = [
-        row_to_work(r, visible_source_paths=visible_source_paths, registry=registry)
-        for r in rows
-    ]
+    works = project_works(rows, registry=registry)
     works_path = REPO_ROOT / "data" / "works.json"
     generated_at = existing_generated_at(works_path) if args.check else None
     if not args.check:

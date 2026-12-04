@@ -13,6 +13,7 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
 
 
 from docxology_tools.biblio_table import BiblioRow  # noqa: E402
+from docxology_tools.citation_metadata import publication_chronology  # noqa: E402
 from export_bibliography import row_to_work, source_paths  # noqa: E402
 
 
@@ -63,3 +64,67 @@ def test_ignored_paper_images_cannot_change_the_work_projection(tmp_path: Path):
     refreshed = row_to_work(row, visible_source_paths=source_paths(tmp_path))
     assert refreshed.has_full_text is True
     assert refreshed.full_text_url == "/papers/2026_Example/full_text.md"
+
+
+def test_work_projection_uses_reviewed_publication_chronology():
+    doi = "10.5281/zenodo.1000000"
+    row = BiblioRow(
+        1,
+        "2026",
+        "🧠",
+        "Paper",
+        "Example",
+        "Zenodo",
+        f"[{doi}](https://doi.org/{doi})",
+        "",
+    )
+    registry = {"identifiers": {"1": {"citation_key": "Example001", "status": "active"}}}
+    metadata = {
+        "doi": doi,
+        "artifact_doi": "10.5281/zenodo.1000001",
+        "publication_date": "2026-10-14",
+        "resource_type": {"type": "publication"},
+        "citation_metadata": {"doi": doi, "publication_date": "2025-11"},
+        "updated_at": "2026-12-02T12:30:00Z",
+    }
+    work = row_to_work(
+        row,
+        visible_source_paths=frozenset(),
+        registry=registry,
+        metadata=metadata,
+    )
+    assert work.year == 2026
+    assert work.publication_date == "2025-11"
+    assert work.latest_update_date == "2026-10-14"
+
+
+def test_selected_edition_does_not_invent_initial_day_or_update():
+    doi = "10.5281/zenodo.1000000"
+    work = {"citation_key": "Example001", "year": 2026, "doi": doi}
+    metadata = {
+        "doi": doi,
+        "record_id": "1000001",
+        "publication_date": "2026-11-19",
+        "resource_type": {"type": "publication"},
+        "checked_at": "2026-12-03",
+    }
+    assert publication_chronology(work, metadata) == ("2026", None)
+    assert publication_chronology(
+        work,
+        {**metadata, "resource_type": {"type": "software"}},
+        {
+            "identity": doi,
+            "initial": {"date": "2026-10", "source_url": "https://example.test/first"},
+            "updates": [{"date": "2026-11", "source_url": "https://example.test/revised"}],
+        },
+    ) == ("2026-10", "2026-11")
+
+
+def test_unknown_or_mismatched_publication_metadata_does_not_supply_dates():
+    work = {"citation_key": "Example001", "year": "n.d.", "doi": "10.5281/zenodo.1000000"}
+    assert publication_chronology(
+        work, {"doi": "10.5281/zenodo.1000001", "publication_date": "2026-02-20"}
+    ) == (None, None)
+    assert publication_chronology(
+        work, {"doi": work["doi"], "publication_date": "2026-02-30"}
+    ) == (None, None)

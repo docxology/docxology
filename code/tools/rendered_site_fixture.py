@@ -136,6 +136,7 @@ def copy_site(tmp_path: Path) -> Path:
             "js",
             "data",
             "works",
+            "software",
             "videos",
             "artworks",
             "assets",

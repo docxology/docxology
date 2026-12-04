@@ -41,6 +41,7 @@ CRITICAL_PATHS = {
     "search.html",
     "publications.html",
     "software.html",
+    "sitemap.xml",
     "art.html",
     "videos.html",
     "style.css",
@@ -270,10 +271,10 @@ def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]
     if missing:
         raise ValueError("missing critical assets: " + ", ".join(sorted(missing)))
     scholar = scholar_pdf_contracts(manifest, by_path)
-    works = [
+    detail_pages = [
         item
         for item in files
-        if item["path"].startswith("works/")
+        if item["path"].startswith(("works/", "software/"))
         and item["path"].endswith(".html")
         and item["path"] != "works/index.html"
     ]
@@ -282,10 +283,10 @@ def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]
         for item in files
         if item["path"].startswith("papers/") and item["path"].lower().endswith(".pdf")
     ]
-    if not works or not pdfs:
+    if not any(item["path"].startswith("works/") for item in detail_pages) or not pdfs:
         raise ValueError("empty work-page or paper-PDF acceptance scope")
     html = sorted(
-        works + [by_path[path] for path in sorted(CRITICAL_PATHS)],
+        detail_pages + [by_path[path] for path in sorted(CRITICAL_PATHS)],
         key=lambda item: item["path"],
     )
     # Deterministic samples spread across the archive, independent of filenames.

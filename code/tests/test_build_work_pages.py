@@ -80,6 +80,29 @@ def test_unsigned_science_item_uses_its_reviewed_issue_date():
     assert '<meta name="citation_author"' not in head
 
 
+def test_first_and_latest_dates_preserve_precision_and_the_selected_citation():
+    work = _work(
+        num=1,
+        type="Paper",
+        domain_name="Ecology",
+        publication_date="2025-11",
+        latest_update_date="2026-02-22",
+        _catalog_software=[("Example", "repo-docxology--example")],
+    )
+    page = bwp.render_work_page(work)
+    assert 'First published <time datetime="2025-11">2025-11</time>' in page
+    assert 'Latest documented update <time datetime="2026-02-22">2026-02-22</time>' in page
+    assert 'href="years/2025.html">2025 publication archive</a>' in page
+    assert 'href="../software/docxology--example.html">Example software page</a>' in page
+    assert '<meta name="citation_publication_date" content="2026">' in page
+    schema = json.loads(bwp.json_ld(work))
+    assert schema["datePublished"] == "2025-11"
+    assert schema["dateModified"] == "2026-02-22"
+    work["latest_update_date"] = None
+    assert "dateModified" not in json.loads(bwp.json_ld(work))
+    assert "Latest documented update" not in bwp.render_work_page(work)
+
+
 @pytest.mark.parametrize("num", [157, 163, 164])
 def test_work_with_unverified_source_keeps_catalog_title_without_citation_tags(num):
     work = next(work for work in bwp.load_works() if int(work["num"]) == num)

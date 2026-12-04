@@ -37,11 +37,10 @@ from docxology_tools.collection_jsonld import (  # noqa: E402
     display_paths,
     replace_inline_collection_ld,
 )
-from export_bibliography import row_to_work, source_paths  # noqa: E402
+from export_bibliography import project_works  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
 from docxology_tools.site_nav import canonical_work_key  # noqa: E402
-from docxology_tools.work_identifiers import load_registry  # noqa: E402
 from docxology_tools.author_entities import (  # noqa: E402
     author_entity as source_author_entity,
     load_author_records,
@@ -129,16 +128,7 @@ def source_works_by_num(rows: list[BiblioRow]) -> dict[int, dict]:
     paper directories, while ``export_bibliography.py --check`` independently
     verifies the JSON export.
     """
-    visible_source_paths = source_paths()
-    registry = load_registry()
-    works = [
-        asdict(
-            row_to_work(
-                row, visible_source_paths=visible_source_paths, registry=registry
-            )
-        )
-        for row in rows
-    ]
+    works = [asdict(work) for work in project_works(rows)]
     by_num = {work["num"]: work for work in works}
     if len(by_num) != len(
         rows
@@ -158,7 +148,7 @@ def main_entity_object(
         "@type": schema_type_for_row(row.typ),
         "name": row.title,
         "headline": row.title,
-        "datePublished": row.year,
+        "datePublished": (work or {}).get("publication_date") or row.year,
         (work or {}).get("contributor_role", "author"): _author_block(
             row.authors, author_types
         ),
@@ -182,6 +172,8 @@ def main_entity_object(
     if work:
         from build_work_pages import citation_text
 
+        if work.get("latest_update_date"):
+            obj["dateModified"] = work["latest_update_date"]
         cite = citation_text(work)
         if cite:
             obj["citation"] = cite
@@ -366,6 +358,13 @@ def type_badge_class(t: str) -> str:
     return f"type-{t_clean}" if t_clean else "type-other"
 
 
+def date_cell(value: str | None, missing_label: str) -> str:
+    if value:
+        date_text = html.escape(value, quote=True)
+        return f'<time datetime="{date_text}">{date_text}</time>'
+    return f'<span aria-label="{missing_label}" class="text-muted">—</span>'
+
+
 def render_static_tbody(works: list[dict]) -> str:
     rows_html = []
     for p in works:
@@ -405,14 +404,17 @@ def render_static_tbody(works: list[dict]) -> str:
 
         domain = p.get("domain", "")
         domain_label = DOMAIN_LABELS.get(domain, domain)
+        first_published = date_cell(p.get("publication_date"), "First publication date unavailable")
+        latest_update = date_cell(p.get("latest_update_date"), "No dated update recorded")
 
         row_str = (
             "<tr>"
             f'<td class="td-num">{p.get("num", "")}</td>'
-            f'<td class="td-year">{p.get("year", "")}</td>'
             f'<td class="td-domain">{html.escape(domain_label)}</td>'
             f'<td class="td-type"><span class="type-badge {type_badge_class(p.get("type", ""))}">{html.escape(p.get("type", ""))}</span></td>'
             f'<td class="td-title">{title_cell}</td>'
+            f'<td class="td-date">{first_published}</td>'
+            f'<td class="td-date">{latest_update}</td>'
             f'<td class="td-venue">{html.escape(p.get("venue", ""))}</td>'
             f'<td class="td-doi">{primary}{docs}{ft}{img}</td>'
             "</tr>"

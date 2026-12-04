@@ -654,6 +654,20 @@ Then continue with the regeneration and validation commands below.
 
 ## Regenerate Dependent Surfaces
 
+The bibliography export carries `publication_date` and `latest_update_date`
+as ISO calendar strings (`YYYY`, `YYYY-MM`, or `YYYY-MM-DD`) or null.
+The bibliography year is the fallback when no more precise first-publication
+date is established. Matching publisher citation metadata can establish a
+more precise date. A dated archive tied to a separate edition can establish
+a later update when earlier publication is already supported.
+
+Use [work publication history](../../data/work-publication-history.json) for
+first or later edition dates that need an explicit reviewed source. Key each
+record by its permanent citation key and bind its `identity` to the catalog
+DOI, or to the exact publication URL for a DOI-less work. Record the observed
+date and source URL for each edition. A repository commit date, catalog intake
+date, or software-only release does not establish a publication date.
+
 After any apply or manual curation, rebuild the generated layer with the single
 dependency-ordered driver. It runs two ordered local passes by default to refresh
 consumers of later-produced projections, then `--validate` checks the result:

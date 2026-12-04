@@ -1,0 +1,5 @@
+Frontier Studio
+Copyright 2026 Daniel Ari Friedman
+
+Licensed under the Apache License, Version 2.0. This covers the studio, the engine, the tools,
+the documents, and the games, art, text and data under games/ and templates/.

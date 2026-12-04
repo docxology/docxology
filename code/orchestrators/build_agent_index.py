@@ -151,6 +151,8 @@ SCHEMAS = {
             "num": "integer; immutable catalog identity, with retired gaps preserved",
             "citation_key": "string; stable URL and BibTeX key",
             "year": "integer",
+            "publication_date": "string or null; initial publication date with recorded ISO precision",
+            "latest_update_date": "string or null; latest dated published edition after the initial publication",
             "domain": "string; domain emoji code",
             "domain_name": "string; human-readable domain",
             "type": "string; Paper, Book, Course, Presentation, Playbook, Series, or Report",
