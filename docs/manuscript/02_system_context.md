@@ -12,7 +12,7 @@ The [unified bibliography](../../pages/BIBLIOGRAPHY.md) is the curated works aut
 
 [Work identity reservations](../../data/work-identifiers.json) preserve permanent citation keys and work-page URLs as titles or years change. [Canonical policy](../seo/canonical-policy.md) connects generated `works/` landing pages with paper-folder routes and redirects. A work page may offer source-PDF and GitHub-folder links when the corresponding archive objects exist; a missing source remains an availability limitation.
 
-Archived PDF bytes and literal extracted text under [papers/](../../papers/) require custody checks when replaced. A digest binds bytes to an identified object. It does not prove that extraction selected every paragraph correctly, that a document is licensed for redistribution, or that its research results were replicated.
+Archived PDF bytes and literal extracted text under [the paper archive](../../papers/) require custody checks when replaced. A digest binds bytes to an identified object. It does not prove that extraction selected every paragraph correctly, that a document is licensed for redistribution, or that its research results were replicated.
 
 ## Responsibility and object states
 

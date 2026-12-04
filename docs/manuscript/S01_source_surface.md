@@ -31,7 +31,7 @@ This supplement maps statements to the source owners that should be inspected wh
 
 - **Package identity and dependency boundary.** Source: [package bootstrap](../../code/src/docxology_tools/__init__.py), [project metadata](../../pyproject.toml). Verification: [namespace tests](../../code/tests/test_package_namespace.py), [package guide](../../code/src/README.md).
 
-- **Reader selections and citation exports.** Source: [generator](../../code/orchestrators/build_research_tools.py), [collection runtime](../../js/collections.js), [state-aware auditor](../../code/src/content_audit.py). Verification: [core model/export tests](../../code/tests/test_research_tools.py), [browser workflows](../../code/tests/test_research_tools_browser.py).
+- **Reader selections and citation exports.** Source: [generator](../../code/orchestrators/build_research_tools.py), [collection runtime](../../js/collections.js), [state-aware auditor](../../code/src/content_audit.py). Verification: [collection model and citation export tests](../../code/tests/test_research_tools.py), [browser workflows](../../code/tests/test_research_tools_browser.py).
 
 - **Explained discovery and teaching.** Source: [relationship policy](../../code/src/research_connections.py), [trail source](../../data/research-trails-source.json), [map runtime](../../js/research-map.js), [model implementation](../../js/probability-lab.js). Verification: [research-tools guide](../operations/research-tools.md), numerical oracles and real browser acceptance.
 
@@ -51,7 +51,7 @@ This supplement maps statements to the source owners that should be inspected wh
 
 - **Selected credits, typed graph nodes and legacy links.** Source: [research generator](../../code/orchestrators/build_research_tools.py), [relationship policy](../../code/src/research_connections.py), [map runtime](../../js/research-map.js). Verification: [credit-consumer regressions](../../code/tests/test_research_credit_consumers.py), including actual browser ambiguity and history recovery.
 
-- **Reviewed-authority cache invalidation.** Source: [generation inputs](../../code/src/generation_plan.py). Verification: [cold/warm/mutation cache regressions](../../code/tests/test_generation_cache_sources.py); semantic authority checks remain separate.
+- **Reviewed-authority cache invalidation.** Source: [generation inputs](../../code/src/generation_plan.py). Verification: [cold and warm cache tests with source changes](../../code/tests/test_generation_cache_sources.py); semantic authority checks remain separate.
 
 ## Expansion checklist
 
