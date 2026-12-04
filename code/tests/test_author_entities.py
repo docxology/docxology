@@ -110,6 +110,7 @@ def test_work_renderer_reads_author_registry_once_per_load(monkeypatch):
         bwp, "load_author_records", lambda root: loaded.append(root) or records
     )
     monkeypatch.setattr(bwp, "load_publishing_status", lambda: {})
+    monkeypatch.setattr(bwp, "load_published_editions", lambda root, works: {})
     # Existing source loader is read-only; substitute only its small JSON input.
     from io import StringIO
     import builtins

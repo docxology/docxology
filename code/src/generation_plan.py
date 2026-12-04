@@ -413,6 +413,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/scholar_pdf_projection.py",
             "data/work-authors.json",
             "data/publishing-status.json",
+            "data/published-editions.json",
             "data/blake-index.json",
             "bibliography.bib",
             "papers/paper_metadata.json",

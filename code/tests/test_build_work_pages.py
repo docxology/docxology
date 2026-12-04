@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -32,6 +33,88 @@ def _work(**overrides: object) -> dict:
     }
     work.update(overrides)
     return work
+
+
+def test_reviewed_leanpub_listing_adds_a_link_without_changing_citations():
+    work = next(
+        work for work in bwp.load_works()
+        if work["citation_key"] == "Friedman2026WhiteLineTypedLedger202"
+    )
+    without_listing = {key: value for key, value in work.items() if key != "_leanpub_url"}
+    url = "https://leanpub.com/white-line"
+    assert f'href="{url}">View on Leanpub</a>' in bwp.render_work_page(work)
+    assert url not in bwp.render_work_page(without_listing)
+    assert bwp.page_head(work) == bwp.page_head(without_listing)
+    assert bwp.citation_text(work) == bwp.citation_text(without_listing)
+
+
+@pytest.fixture
+def edition_registry(tmp_path):
+    subprocess.run(
+        ["git", "init", "--quiet", str(tmp_path)], check=True, stdin=subprocess.DEVNULL
+    )
+    path = tmp_path / "data" / "published-editions.json"
+    path.parent.mkdir()
+    return path
+
+
+def _edition(**overrides):
+    work = _work()
+    return {
+        "citation_key": work["citation_key"],
+        "doi": work["doi"],
+        "provider": "leanpub",
+        "url": "https://leanpub.com/example-work",
+        **overrides,
+    }
+
+
+@pytest.mark.parametrize(
+    ("entries", "error"),
+    [
+        ([_edition(citation_key="UnknownWork")], "Unknown citation key"),
+        ([_edition(doi="10.5281/zenodo.999")], "DOI mismatch"),
+        ([_edition(provider="unreviewed")], "provider or URL"),
+        ([_edition(url="http://leanpub.com/example-work")], "provider or URL"),
+        ([_edition(url="https://leanpub.com@other.test/example-work")], "provider or URL"),
+        ([_edition(url="https://leanpub.com/example-work?download=secret")], "provider or URL"),
+        ([_edition(url="https://leanpub.com/store/example-work")], "provider or URL"),
+        ([_edition(url="https://leanpub.com:443/example-work")], "provider or URL"),
+        ([_edition(extra="unexpected")], "Invalid published edition association"),
+        ([_edition(), _edition()], "Duplicate published edition association"),
+        (
+            [_edition(), _edition(url="https://leanpub.com/other-slug")],
+            "Duplicate published edition association",
+        ),
+        (
+            [_edition(), _edition(citation_key="OtherWork", doi="10.5281/zenodo.789")],
+            "Duplicate published edition association",
+        ),
+    ],
+)
+def test_published_edition_registry_rejects_unbound_or_unsafe_links(
+    edition_registry, entries, error
+):
+    edition_registry.write_text(
+        json.dumps({"schema_version": 1, "editions": entries}), encoding="utf-8"
+    )
+    works = [_work(), _work(citation_key="OtherWork", doi="10.5281/zenodo.789")]
+    with pytest.raises(ValueError, match=error):
+        bwp.load_published_editions(edition_registry.parent.parent, works)
+
+
+@pytest.mark.parametrize(
+    "payload",
+    [
+        '{"schema_version":true,"editions":[]}',
+        '{"schema_version":1,"editions":{}}',
+        '{"schema_version":1,"editions":[],"editions":[]}',
+    ],
+)
+def test_published_edition_registry_rejects_malformed_schema(edition_registry, payload):
+    edition_registry.write_text(payload, encoding="utf-8")
+    with pytest.raises(ValueError, match="published edition"):
+        bwp.load_published_editions(edition_registry.parent.parent, [_work()])
 
 
 def test_citation_text_includes_doi_and_full_url():

@@ -48,6 +48,7 @@ from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
 from docxology_tools.paper_artifacts import (  # noqa: E402
     PaperResources,
     ReleasePDF,
+    read_source_text,
     source_file,
     source_paths,
 )
@@ -128,13 +129,65 @@ def _blake_pathway_keys() -> frozenset[str]:
     return _BLAKE_KEYS
 
 
+def _unique_edition_fields(pairs: list[tuple[str, object]]) -> dict[str, object]:
+    fields = dict(pairs)
+    if len(fields) != len(pairs):
+        raise ValueError("Duplicate published edition JSON field")
+    return fields
+
+
+def load_published_editions(root: Path, works: list[dict]) -> dict[str, str]:
+    """Read reviewed Leanpub listings bound to the current citation identities."""
+    path = source_file(root, "data/published-editions.json")
+    if path is None:
+        return {}
+    payload = json.loads(
+        read_source_text(path, limit=65536), object_pairs_hook=_unique_edition_fields
+    )
+    if (
+        not isinstance(payload, dict)
+        or set(payload) != {"schema_version", "editions"}
+        or type(payload["schema_version"]) is not int
+        or payload["schema_version"] != 1
+        or not isinstance(payload["editions"], list)
+    ):
+        raise ValueError("Invalid published editions registry")
+    canonical_dois = {work["citation_key"]: work.get("doi") for work in works}
+    links: dict[str, str] = {}
+    seen_urls: set[str] = set()
+    for entry in payload["editions"]:
+        if (
+            not isinstance(entry, dict)
+            or set(entry) != {"citation_key", "doi", "provider", "url"}
+            or any(not isinstance(value, str) or not value for value in entry.values())
+        ):
+            raise ValueError("Invalid published edition association")
+        key, url = entry["citation_key"], entry["url"]
+        if key not in canonical_dois:
+            raise ValueError("Unknown citation key in published editions registry")
+        if entry["doi"] != canonical_dois[key]:
+            raise ValueError(f"Published edition DOI mismatch for {key}")
+        if entry["provider"] != "leanpub" or not re.fullmatch(
+            r"https://leanpub\.com/[a-z0-9]+(?:-[a-z0-9]+)*", url
+        ):
+            raise ValueError(f"Unsupported published edition provider or URL for {key}")
+        if key in links or url in seen_urls:
+            raise ValueError(f"Duplicate published edition association for {key}")
+        links[key] = url
+        seen_urls.add(url)
+    return links
+
+
 def load_works() -> list[dict]:
     with open(REPO_ROOT / "data" / "works.json", encoding="utf-8") as f:
         works = json.load(f)["works"]
     pub = load_publishing_status()
+    editions = load_published_editions(REPO_ROOT, works)
     author_records = load_author_records(REPO_ROOT)
     for work in works:
         work["publishing"] = pub.get(work.get("docs_path", ""), {})
+        if edition := editions.get(work["citation_key"]):
+            work["_leanpub_url"] = edition
         work["_author_types"] = verified_author_types(work, author_records)
     return works
 
@@ -1201,6 +1254,8 @@ def render_work_page(work: dict) -> str:
         actions.append(
             f'<a class="btn btn-outline" href="{h(primary)}">Publication source</a>'
         )
+    if leanpub := work.get("_leanpub_url"):
+        actions.append(f'<a class="btn btn-outline" href="{h(leanpub)}">View on Leanpub</a>')
     if resources.github_url:
         actions.append(
             f'<a class="btn btn-outline" href="{h(resources.github_url)}">Paper folder on GitHub</a>'

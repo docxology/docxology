@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — Leanpub editions
+
+- Link the published Leanpub edition of *White Line* from its canonical work page.
+- Use a reviewed edition registry to add storefront links alongside the original DOI and archival downloads.
+
 ## 2026-12-04 — Subject pages and maintenance guides
 
 - Give Art, William Blake, and Synergetics separate entries in the GitHub profile, home page, and domain directory. Keep the combined bibliography route available for existing links.
