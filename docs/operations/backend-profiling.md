@@ -9,11 +9,11 @@ commit, deployment, or release attestation runs.
 
 ```bash
 uv sync --locked --all-extras --group lint
-uv run python3 code/orchestrators/profile_backend.py seo --repeats 3 \
+uv run --no-sync python3 code/orchestrators/profile_backend.py seo --repeats 3 \
   --output /tmp/docxology-seo-timing.json
-uv run python3 code/orchestrators/profile_backend.py seo --mode tracing --repeats 1 \
+uv run --no-sync python3 code/orchestrators/profile_backend.py seo --mode tracing --repeats 1 \
   --output /tmp/docxology-seo-trace.json
-uv run python3 code/orchestrators/profile_backend.py fingerprints --repeats 3
+uv run --no-sync python3 code/orchestrators/profile_backend.py fingerprints --repeats 3
 ```
 
 Choose a new external output filename for each capture. Existing files are never
@@ -94,9 +94,9 @@ memoization or release validation shortcut was added.
 Pillow 13 is the supported Python 3.15 floor (see its
 [release notes](https://pillow.readthedocs.io/en/stable/releasenotes/13.0.0.html)).
 Pillow, greenlet and PyMuPDF require prebuilt wheels under the project uv
-configuration, qualified on macOS arm64 and Linux x86-64. PyYAML currently has no
-CPython 3.15 wheel; its source installation remains allowed. The repository uses
-`safe_load`/`SafeLoader` and qualifies the pure-Python parser under Python 3.15. CI sets `UV_LOCKED=1`, so lock
+configuration, qualified on macOS arm64 and Linux x86-64. The lock permits a
+PyYAML source install. The repository uses `safe_load`/`SafeLoader` and qualifies
+the pure-Python parser under Python 3.15. CI sets `UV_LOCKED=1`, so lock
 drift fails before validation. Missing required native wheels fail before an
 incidental source build. The project requires uv 0.13.5 or later; CI bootstraps
 the qualified 0.13.5 version. Python-running workflow jobs select `.python-version`

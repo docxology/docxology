@@ -10,11 +10,11 @@ This site is served by GitHub Pages at `https://danielarifriedman.com/`, with `C
 - Keep source Markdown paths in GitHub links, but use apex URLs for public HTML pages.
 - **Full public crawl:** `robots.txt` uses `Allow: /` with no `Disallow` rules. Sitemap lists index-priority URLs only; `llms.txt` documents the full public path inventory.
 - **Publication canonicals:** `works/{citation_key}.html` is the primary index target; `papers/{folder}/` pages use `noindex, follow` and canonical to the matching work page.
-- **Catalog routes:** `works/years/` and its year pages link to the permanent work pages. `software/{owner}--{repository}.html` is the on-site page for each curated software project and links to its public source repository.
+- **Catalog routes:** `works/years/` and `works/years/{year}.html` browse works by first publication year and link to their permanent work pages. Each curated project has a `software/{owner}--{repository}.html` URL with casefolded owner and repository names. The [project manifest](../../data/software-project-pages-manifest.json) records those routes.
 - **Internal query links:** canonical URLs never carry a query string, so every internal link that does (`search.html?q=`, `collections.html?add=`, `research-map.html?node=`, `art.html?q=`, `publications.html?domain=`) carries `rel="nofollow"`. Generators must not emit one followable parameter URL per item.
 - **Homepage links:** link the homepage as the site root (`./`, `../`, or `/#section`), never `index.html`, so crawlers do not record `/index.html` as a duplicate. Shared navigation uses `site_nav.home_href()`.
 - **Video dates:** VideoObject `uploadDate` carries an explicit time-zone offset (the cached YouTube day is published as `T00:00:00+00:00`).
-- These three rules are enforced by `seo_invariants.check_crawl_hygiene` inside `validate_repo.py`.
+- The crawl hygiene checks in [seo_invariants.py](../../code/src/seo_invariants.py) run inside `validate_repo.py`.
 
 ## Work URLs are a permanent contract
 
@@ -41,7 +41,9 @@ redirects, so a changed key = a 404 (or a forever-maintained meta-refresh stub).
 - Homepage: `https://danielarifriedman.com/`
 - Bibliography: `https://danielarifriedman.com/publications.html`
 - Works index: `https://danielarifriedman.com/works/`
+- Browse works by their first publication year. [Publication years](https://danielarifriedman.com/works/years/)
 - Domains: `https://danielarifriedman.com/domains.html`
+- The domain page links to three distinct topical pages. [Art & Synergetics domain](https://danielarifriedman.com/domain-art-synergetics.html) · [Art](https://danielarifriedman.com/art.html) · [William Blake Pathway](https://danielarifriedman.com/blake-pathway.html) · [Synergetics](https://danielarifriedman.com/synergetics.html)
 - Software: `https://danielarifriedman.com/software.html`
 - Discovery: `https://danielarifriedman.com/discovery.html`
 - Citation: `https://danielarifriedman.com/cite-verify.html`

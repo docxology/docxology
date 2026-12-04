@@ -112,8 +112,8 @@ live routes, and expected deployed objects separately.
 
 ## Conventions
 
-- Edit *sources*, run the matching orchestrator; never hand-edit a generated
-  artifact (see `../CLAUDE.md` → "Source → generated").
+- Edit the authoritative sources and rebuild with the corresponding orchestrator.
+  Follow the [editing and regeneration guide](../AGENTS.md#editing-and-regeneration).
 - New tracked files ripple through the check onion (asset report → agent index
   → site facts → Pages manifest → release integrity): run `regenerate_all.py
   --validate`, then after committing regenerate `build_sitemap.py` (lastmod

@@ -27,13 +27,19 @@ chain immediately, so later passes and optional validation cannot present a
 partial render as successful. Two passes address the known dependencies;
 `validate_repo.py` remains the authority for stale outputs.
 
-The bibliography export supplies initial publication and latest dated edition
-to the publications table, work pages, and `works/years/` archives. The
-software catalog supplies `software/` project pages. To add a project visual,
-record its pinned source, attribution, license, alt text, and asset checksum in
-`data/software-project-media.json`. The project renderer checks those records
-and the image bytes before emitting public pages. The sitemap and Pages checks
-cover both route families.
+The bibliography export supplies first-publication and latest-update dates to
+the publications table and work pages. [Publication-year archives](../../works/years/)
+group by first-publication year and link to permanent work pages. The curated
+software catalog supplies project pages under `software/`. To add a project
+visual, record its pinned source, attribution, license, alt text, and asset
+checksum in [`data/software-project-media.json`](../../data/software-project-media.json).
+The project renderer checks those fields and image bytes before writing pages.
+
+For a focused no-write check, run `build_work_years.py --check` and
+`build_software_project_pages.py --check` under `code/orchestrators/`. Before
+final validation, review and stage newly generated public routes so the Pages
+projection includes them. Sitemap coverage, search exports, and the Pages
+manifest are checked in the full gate.
 
 ## Single-writer contract
 

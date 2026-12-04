@@ -751,6 +751,18 @@ def payload() -> dict:
                 "kind": "collection",
             },
             {
+                "id": "blake-pathway",
+                "path": "/blake-pathway.html",
+                "format": "text/html",
+                "kind": "collection",
+            },
+            {
+                "id": "synergetics",
+                "path": "/synergetics.html",
+                "format": "text/html",
+                "kind": "collection",
+            },
+            {
                 "id": "videos",
                 "path": "/videos.html",
                 "format": "text/html",

@@ -9,8 +9,15 @@ and references live in topic subdirectories; point-in-time snapshots are archive
 For the public research index, start at the [website](https://danielarifriedman.com/start-here.html)
 or the [GitHub landing page](https://github.com/docxology/docxology/blob/main/.github/README.md). Use the [development guide](operations/development.md)
 to set up the checkout and the [manuscript guide](manuscript/README.md) to verify
-the index's architecture. The [per-work archive](../papers/) has the individual
-publication sources and their own guides.
+the index's architecture. The [paper archive](../papers/) holds individual
+publication sources and their guides.
+
+Browse [publications by year](../works/years/), [curated software](../software.html),
+and [research domains](../domains.html) from the public catalog. The
+[software page manifest](../data/software-project-pages-manifest.json) lists
+the generated project pages. The [Art & Synergetics domain](../domain-art-synergetics.html)
+links to [Art](../art.html), the [William Blake Pathway](../blake-pathway.html),
+and [Synergetics](../synergetics.html).
 
 Agents: see [`AGENTS.md`](AGENTS.md) for operational guidance (bibliography ↔ folders,
 generated-layer rebuild ordering, canonical/reports). This README is the human map.
@@ -24,7 +31,7 @@ generated-layer rebuild ordering, canonical/reports). This README is the human m
 | **Backlog** | [`operations/backlog.md`](operations/backlog.md) | Active unfinished release, evidence, accessibility, Pages, and operating-model work; no completed history |
 | **Operations** | [`operations/settle.md`](operations/settle.md) | One-command settle driver: tiered gate battery, payload/control-tail commit split, push/PR |
 | **Operations** | [`operations/publication-sync.md`](operations/publication-sync.md) | GitHub + Zenodo publication intake, Zenodo-only backfill, and software-only GitHub record triage |
-| **Operations** | [`operations/github-pages-artifact.md`](operations/github-pages-artifact.md) | Bounded GitHub Pages deployment projection, 1 GiB limit, and repository-vs-site asset policy |
+| **Operations** | [`operations/github-pages-artifact.md`](operations/github-pages-artifact.md) | Bounded GitHub Pages projection, CI size gate, and asset custody |
 | **Operations** | [`operations/asset-strategy-adr.md`](operations/asset-strategy-adr.md) | ADR: repository-vs-Pages artifact asset strategy, paper binaries, and art-gallery imagery ownership |
 | **Operations** | [`operations/release-integrity.md`](operations/release-integrity.md) | Source hashes, CV privacy, Pages artifact, deployment, live verification, and report retention gates |
 | **Operations** | [`operations/report-retention.md`](operations/report-retention.md) | Review-record format and provenance rules before superseded report artifacts leave the checkout |
@@ -35,8 +42,9 @@ generated-layer rebuild ordering, canonical/reports). This README is the human m
 | **Operations** | [`operations/accessibility-qa.md`](operations/accessibility-qa.md) | Static accessibility, browser behavior, responsive, reduced-motion, forced-colors, and visual QA |
 | **Operations** | [`operations/site-runtime.md`](operations/site-runtime.md) | Progressive search, bounded offline caching, transfer budgets, and mandatory browser/Lighthouse acceptance |
 | **Operations** | [`operations/live-verification.md`](operations/live-verification.md) | Post-deployment route, JSON-count, Pages-status, and propagation checks |
-| **SEO** | [`seo/canonical-policy.md`](seo/canonical-policy.md) | Redirect + canonical URL policy; permanent work-URL contract (GitHub Pages) |
+| **SEO** | [`seo/canonical-policy.md`](seo/canonical-policy.md) | Canonical work, year and software routes, redirect policy, and sitemap rules |
 | **SEO** | [`seo/gsc-followup.md`](seo/gsc-followup.md) | Google Search Console manual follow-up runbook |
+| **SEO** | [`seo/scholar-inclusion.md`](seo/scholar-inclusion.md) | Scholar citation metadata and reviewed PDF placement |
 | **Design** | [`design/design-system.md`](design/design-system.md) | Color/type tokens, accessibility, layout, nav source-of-truth |
 | **Design** | [`design/components/`](design/components/README.md) | Local component-preview library; `/design-sync` source for the Claude Design project |
 | **Design** | [`design/animations.md`](design/animations.md) | Animation system: scroll-reveal, reduced-motion policy, interaction transitions |
@@ -56,7 +64,5 @@ generated-layer rebuild ordering, canonical/reports). This README is the human m
 - Keep public security/transparency artifacts (`/canary.txt`, `/.well-known/security.txt`)
   documented under [`security/`](security/).
 - Keep `TODO.md` limited to unfinished work. Do not copy completed maintenance-log entries into it.
-
-- [Scholar citation review and prerequisite audit](seo/scholar-inclusion.md): bounded source proposals, reviewed same-directory PDF reservations and hash-bound findings, separate from actual indexing.
 
 - [Backend profiling](operations/backend-profiling.md): bounded Python 3.15 timing/tracing, stable source/runtime bindings and measured optimization scope.

@@ -24,7 +24,10 @@ Check generated work and paper pages with a long title at 320 and 412 pixels,
 with and without JavaScript. The breadcrumb stays in the page flow below the
 masthead so it can wrap without covering the heading or byline. Verify the
 desktop view as well, and confirm that the mobile menu can still open over the
-page and return focus when it closes.
+page and return focus when it closes. On a route addition, follow the native
+links from the bibliography to a year archive and from the software catalog
+to a project profile with JavaScript disabled. Check the visible first and
+latest dates, source links, keyboard focus, and layout on a narrow viewport.
 
 Check long update entries for horizontal overflow on mobile. Keep multiple
 links in an export card as separate anchors inside a non-link container so

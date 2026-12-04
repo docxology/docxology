@@ -173,6 +173,8 @@ def render_markdown(payload: dict) -> str:
         "",
         "[Complete bibliography](BIBLIOGRAPHY.md) · [Styled pathway page](../blake-pathway.html) · [Current catalog totals](../reports/current_counts.md) · [Machine-readable pathway](../data/blake-index.json) · [Blake corpus and search repository](https://github.com/docxology/blake)",
         "",
+        "Explore the [Art gallery](https://danielarifriedman.com/art.html) and the [Synergetics publications and software](https://danielarifriedman.com/synergetics.html).",
+        "",
         "This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.",
         "",
         f"The current scan covers **{counts['catalog_works']} catalog works** and **{counts['scanned_full_texts']} local full texts**: **{counts['title_matches']} Blake-titled works**, **{counts['additional_text_matches']} additional William Blake text matches**, and **{counts['needs_review']} unclassified matches**. These are indexing counts, not counts of papers read.",
@@ -368,6 +370,7 @@ def render_html(payload: dict) -> str:
     </header>
     <main id="main" class="main">
         <section class="section">
+            <p>Explore the <a href="art.html">Art gallery</a> and follow the overlap with Buckminster Fuller in <a href="synergetics.html">Synergetics</a>.</p>
             <p>This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.</p>
             <p>The current scan covers <strong>{counts["catalog_works"]} catalog works</strong> and <strong>{counts["scanned_full_texts"]} local full texts</strong>: <strong>{counts["title_matches"]} Blake-titled works</strong>, <strong>{counts["additional_text_matches"]} additional William Blake text matches</strong>, and <strong>{counts["needs_review"]} unclassified matches</strong>. These are indexing counts, not counts of papers read.</p>
             <h2>Core treatments</h2>

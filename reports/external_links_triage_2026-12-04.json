@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:41:46Z",
+  "generated_at": "2026-12-04T16:53:50Z",
   "source": "reports/external_links_2026-12-04.json",
   "checked_urls": 1154,
   "ok": 650,
@@ -56,6 +56,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"
@@ -113,6 +114,7 @@
           "insect-cognition.html",
           "neurosymbolic-ai.html",
           "publications.html",
+          "synergetics.html",
           "videos.html"
         ],
         "error": "curl: (56) CONNECT tunnel failed, response 403"
@@ -410,6 +412,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"
@@ -5934,6 +5937,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"
@@ -6206,6 +6210,8 @@
           "software.html",
           "start-here.html",
           "start-here.html",
+          "synergetics.html",
+          "synergetics.html",
           "trails.html",
           "trails.html",
           "updates.html",
@@ -6294,6 +6300,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"
@@ -7068,6 +7075,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"
@@ -7477,6 +7485,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"
@@ -7611,6 +7620,7 @@
           "search.html",
           "software.html",
           "start-here.html",
+          "synergetics.html",
           "trails.html",
           "updates.html",
           "videos.html"

@@ -3,8 +3,9 @@
 The static site progressively enhances readable HTML with navigation, search,
 clipboard actions, and an optional offline worker. The declared behavior lives
 in [`js/`](../../js/), [`style.css`](../../style.css), and
-[`sw.js`](../../sw.js). Source changes require shared-script cache-tag updates,
-generated-page rebuilding, and browser acceptance before publication.
+[`sw.js`](../../sw.js). When runtime asset bytes change, update the cache tag on
+its authored and generated consumers. Rebuild the affected pages and run
+browser acceptance before publication.
 
 The synchronous head asset [`nav-toggle.js`](../../js/nav-toggle.js) attaches
 the working mobile control as the header is parsed, then collapses its links
@@ -84,6 +85,15 @@ rows. “Load more” adds another batch and focuses the first newly added title
 link. Filtering or changing sort resets the batch; the button is hidden when
 all matches are shown, including empty results. Row counts describe the current
 matching catalog rather than treating the rendered batch as the full index.
+The first-publication and latest-update columns retain source precision.
+Sorting keeps missing dates last in either direction. Year filtering uses the
+first-publication year, and the native [year archive](../../works/years/) links
+straight to canonical work pages without catalog hydration.
+
+The [software catalog](../../software.html) links to static project profiles
+with public repository, release, and related work links. New route tests can
+use the [bounded browser copy](../../code/tools/rendered_site_fixture.py), which
+serves both year and project pages with their CSS and script dependencies.
 
 ## Accessible video browsing
 
@@ -149,7 +159,9 @@ data are not installation downloads. Successful visited content survives shell
 updates until entry eviction or browser storage reclamation; offline availability
 is therefore a convenience, not a durable archive guarantee.
 
-Bump `CACHE_NAME` when changing shell assets or worker behavior. Activation
+Bump `CACHE_NAME` when changing shell assets or worker behavior. Use a new
+versioned URL for changed static assets so returning visitors can fetch the
+updated bytes on the first online request. Activation
 removes old caches owned by this worker while preserving its bounded runtime
 cache and unrelated applications' caches. Keep advertised source downloads
 independent of browser caching and the Pages projection policy.

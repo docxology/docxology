@@ -37,6 +37,7 @@ DOMAIN_FILES = [
     "domain-computational.html",
     "domain-entomology.html",
     "domain-presentations-media.html",
+    "synergetics.html",
 ]
 
 
@@ -76,7 +77,7 @@ def test_build_domain_pages_check_runs_cleanly_without_rewriting_the_repository(
         text=True,
         check=True,
     )
-    assert "checked 10 domain pages" in res.stdout
+    assert "checked 11 domain pages" in res.stdout
     for name in DOMAIN_FILES:
         path = REPO_ROOT / name
         assert path.is_file(), f"Expected domain page {name} to exist"
@@ -104,6 +105,34 @@ def test_domain_pages_and_markdown_follow_the_same_curated_order():
             for work in selected[:6]
         ]
         assert md_positions == sorted(md_positions)
+
+
+def test_art_blake_and_synergetics_have_distinct_topic_routes():
+    outputs = build_domain_pages.render_outputs()
+    domain_index = outputs[REPO_ROOT / "domains.html"]
+    combined = outputs[REPO_ROOT / "domain-art-synergetics.html"]
+    markdown = outputs[REPO_ROOT / "pages" / "DOMAINS.md"]
+    topics = [
+        ("Art", "art.html"),
+        ("William Blake", "blake-pathway.html"),
+        ("Synergetics", "synergetics.html"),
+    ]
+    for label, path in topics:
+        card_link = f'<h2><a href="{path}">{label}</a></h2>'
+        assert card_link in domain_index
+        assert card_link in combined
+        assert f"[{label}](https://danielarifriedman.com/{path})" in markdown
+    assert 'href="domain-art-synergetics.html"' in domain_index
+
+    synergetics = outputs[REPO_ROOT / "synergetics.html"]
+    assert '<link rel="canonical" href="https://danielarifriedman.com/synergetics.html">' in synergetics
+    assert '<h1>Synergetics</h1>' in synergetics
+    assert 'href="works/Friedman2025QuadMathAnalyticalReview4D018.html"' in synergetics
+    assert 'href="works/Friedman2026FourfoldVisionWilliamBlake196.html"' in synergetics
+    assert 'href="software/docxology--quadmath.html"' in synergetics
+    assert 'href="software/docxology--cascadian_synergetics.html"' in synergetics
+    assert 'href="blake-pathway.html"' in synergetics
+    assert "Friedman2024WritingCurioCardsNFT044.html" not in synergetics
 
 
 def test_domain_recent_work_links_are_canonical_and_follow_catalog_addition_order():

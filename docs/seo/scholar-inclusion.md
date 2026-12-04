@@ -14,6 +14,9 @@ for journal title, volume, issue, ISSN, and page range. Crossref enrichment must
 match the curated DOI and title before adoption; Zenodo deposits are not
 invented as journal publications. Full citation dates must be valid and agree
 with the curated citation year and DOI. Otherwise year-only precision is kept.
+The work-page chronology and year archive use the first-publication date and
+documented update separately. They may reflect a different edition from the
+date in the citation tags.
 `seo_invariants.check_work_citations` verifies title, all authors in order,
 DOI, date, journal fields, and the actual eligible primary PDF against sources.
 

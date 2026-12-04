@@ -1,3 +1,10 @@
-# seo
+# Search discovery
 
-SEO documentation for the docxology site. See `AGENTS.md` here.
+- [Canonical policy](canonical-policy.md) covers stable work and software URLs,
+  year archives, redirects, and sitemap membership.
+- [Search Console follow-up](gsc-followup.md) covers signed-in indexing checks
+  after deployment.
+- [Scholar inclusion](scholar-inclusion.md) covers article and PDF metadata,
+  source review, and deployment evidence.
+
+See [AGENTS.md](AGENTS.md) for maintenance.

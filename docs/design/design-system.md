@@ -100,10 +100,16 @@ this generated-page rule in
   layout. Filenames and citation identifiers wrap on small screens. A real
   browser regression checks download bytes, exact citation copying, 320px
   layout, enlarged text, and serious/critical accessibility violations.
-- Publications: `.pub-table`, `.filter-row`, `.domain-pill`
-- The publication catalog and server-rendered links are usable before optional
-  abstract/keyword enrichment loads. A nonempty query requests that enrichment;
-  pending and incomplete search remain explicit and retryable.
+- The publication table shows first publication and latest documented update
+  in separate sortable columns. Dates keep their source precision, and an
+  em dash marks a missing date. Server-rendered links reach the year archive
+  and canonical work pages before optional abstract or keyword search loads.
+- Work-page dates and figure previews use the same static layout as the
+  citation links. Each work gallery limits its lazy previews and links the
+  archived figures and their edition provenance where recorded.
+- Curated software cards lead to project pages with companion works and source
+  links. Project figures carry captions, source links, and attribution when the
+  preview is hosted here.
 - The artwork grid filters and sorts the complete compact catalog, renders
   48-item batches, and focuses the first newly revealed tile on “Show more.”
   Reused source tiles keep their images and canonical artwork-page hrefs even
@@ -146,7 +152,10 @@ Shared HTML nav: [`code/src/site_nav.py`](../../code/src/site_nav.py).
 - **Work pages:** `render_nav(active=..., depth=1)` — regenerate with `python3 code/orchestrators/build_work_pages.py`
 - **Domain pages:** `render_nav_domain(active="domains")` — regenerate with `python3 code/orchestrators/build_domain_pages.py`
 
-Hand-maintained pages (e.g. `publications.html`, `index.html`) may use extended link sets; keep href prefixes consistent with [`seo/canonical-policy.md`](../seo/canonical-policy.md) (apex canonical URLs).
+Keep relative nav links correct at each page depth, including `works/years/`
+and individual software project pages. Edit publications navigation in its
+[template](../../code/templates/publications.html.tmpl), then regenerate the
+page. Follow the [canonical URL policy](../seo/canonical-policy.md).
 
 ## Component library (local + Claude Design sync)
 

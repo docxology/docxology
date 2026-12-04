@@ -1,6 +1,10 @@
 # Google Search Console — manual follow-up runbook
 
-Site-side SEO fixes are live on [danielarifriedman.com](https://danielarifriedman.com/) (sitemap includes priority hubs, canonical `works/` pages, per-video `videos/<id>.html` pages, open crawl, and the `exports.html` hub). **IndexNow does not notify Google.** These steps require a signed-in browser with owner or full-user access to the GSC property.
+Use this runbook after verifying the relevant Pages deployment. The sitemap
+promotes canonical hubs, permanent work and video pages, publication-year
+archives, and curated software project pages. These steps require a signed-in
+browser with owner or full-user access to Search Console. IndexNow submits
+sitemap URLs to participating search engines.
 
 **Property:** [https://danielarifriedman.com/](https://danielarifriedman.com/) (apex, not `www`)
 
@@ -27,7 +31,9 @@ Site-side SEO fixes are live on [danielarifriedman.com](https://danielarifriedma
 
 ## Step 1 — Resubmit the sitemap
 
-**Why:** Google should discover the slimmed sitemap (`papers/` removed; high-value hubs and work pages retained).
+Submit the canonical sitemap to help Google discover the current hubs and
+detail pages. The `papers/` source folders remain crawlable and point to
+canonical work pages.
 
 1. Open [Sitemaps](https://search.google.com/search-console/sitemaps?resource_id=https://danielarifriedman.com/).
 2. Under **Add a new sitemap**, enter `sitemap.xml` and click **Submit**.
@@ -67,7 +73,9 @@ Use [URL Inspection](https://search.google.com/search-console/inspect?resource_i
 
 Per URL: paste URL → Enter → **Request indexing** (daily quota applies; spread across days if needed).
 
-**Do not request indexing** for `noindex` pages (the `videos/` index) or for the redirect stubs listed in Step 3; they are excluded on purpose. For video and work detail pages, request indexing selectively on indexable pages that are in the sitemap (`videos/<id>.html`, `works/<key>.html`), spread across days for the quota.
+Reserve requests for canonical, indexable sitemap entries. After the priority
+hubs, inspect changed publication-year pages, software project pages, topical
+pages, or canonical video and work details selectively within the quota.
 
 ---
 
@@ -150,11 +158,13 @@ Meaningful count changes often take **1–4 weeks**.
 
 ## Observation log
 
-Dated Search Console observations (what was read, what was requested, the next recheck) live in `reports/gsc_observations_<date>.md`, not in this runbook. Latest: [gsc_observations_2026-11-19.md](../../reports/gsc_observations_2026-11-19.md).
+Record Search Console observations and requests in
+`reports/gsc_observations_<date>.md`. The [November 19 observation](../../reports/gsc_observations_2026-11-19.md)
+records a completed follow-up. Use the dated records to compare future checks.
 
 ---
 
-## Related automation (not Google)
+## Related automation
 
 ```bash
 uv run python3 code/orchestrators/submit_indexnow.py   # Bing, Yandex, Naver

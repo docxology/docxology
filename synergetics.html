@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synergetics — Daniel Ari Friedman</title>
+    <meta name="description" content="Publications and software on Buckminster Fuller’s Synergetics, quadray coordinates, the isotropic vector matrix, tetrahedral geometry, and Dymaxion mapping.">
+    <meta name="author" content="Daniel Ari Friedman">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://danielarifriedman.com/synergetics.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Daniel Ari Friedman updates">
+
+    <link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="Daniel Ari Friedman">
+    <link rel="alternate" type="application/json" href="/search-index.json" title="Site search index">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="me" href="https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en">
+    <link rel="me" href="https://orcid.org/0000-0001-6232-9096">
+    <link rel="me" href="https://github.com/docxology">
+    <link rel="me" href="https://linkedin.com/in/danielarifriedman">
+    <link rel="me" href="https://youtube.com/@danielarifriedman">
+    <link rel="me" href="https://www.wikidata.org/wiki/Q138781444">
+    <link rel="me" href="https://bsky.app/profile/danielarifriedman.com" title="Bluesky">
+    <link rel="me" href="https://www.flickr.com/photos/daniel_friedman/" title="Flickr">
+    <link rel="alternate" type="application/json" href="/data/agent-index.json" title="Agent route manifest">
+    <script src="/js/nav-toggle.js?v=nav-20261002"></script>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Synergetics — Daniel Ari Friedman">
+    <meta property="og:description" content="Publications and software on Buckminster Fuller’s Synergetics, quadray coordinates, the isotropic vector matrix, tetrahedral geometry, and Dymaxion mapping.">
+    <meta property="og:url" content="https://danielarifriedman.com/synergetics.html">
+    <meta property="og:image" content="https://danielarifriedman.com/og-publications.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Synergetics — Daniel Ari Friedman">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Synergetics — Daniel Ari Friedman">
+    <meta name="twitter:description" content="Publications and software on Buckminster Fuller’s Synergetics, quadray coordinates, the isotropic vector matrix, tetrahedral geometry, and Dymaxion mapping.">
+    <meta name="twitter:image" content="https://danielarifriedman.com/og-publications.jpg">
+    <meta name="twitter:image:alt" content="Synergetics — Daniel Ari Friedman">
+    <link rel="stylesheet" href="style.css?v=site-20261103a">
+    <meta name="theme-color" content="#0c0c0e">
+    <style>
+        .domain-hero{max-width:980px;margin:0 auto;text-align:center;padding:7rem 2rem 3rem}
+        .domain-hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin-bottom:1rem}
+        .domain-hero p{color:var(--text-secondary);max-width:760px;margin:0 auto;line-height:1.7}
+        .mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+        .mini-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem}
+        .mini-card h2,.mini-card h3{font-size:1rem;margin-bottom:.35rem;font-weight:700}
+        .mini-card p,.mini-card li{font-size:.86rem;color:var(--text-secondary);line-height:1.6}
+        .work-list{display:grid;gap:.75rem}
+        .work-row{display:grid;grid-template-columns:4.5rem 1fr auto;gap:1rem;align-items:start;padding:.9rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:8px}
+        .work-row .year{color:var(--gold);font-weight:700}
+        .work-row .venue{color:var(--text-muted);font-size:.8rem}
+        .work-desc{font-size:.84rem;color:var(--text-secondary);margin-top:.35rem;line-height:1.5}
+        .work-meta-links{margin-top:.4rem;display:flex;gap:.75rem;font-size:.78rem;flex-wrap:wrap}
+        .work-meta-links a{color:var(--silver-bright);text-decoration:none}
+        .work-meta-links a:hover{text-decoration:underline;color:var(--gold)}
+        .repo-meta-links{margin-top:.5rem;display:flex;gap:.75rem;font-size:.8rem;flex-wrap:wrap}
+        .repo-meta-links a{color:var(--silver-bright);text-decoration:none}
+        .repo-meta-links a:hover{text-decoration:underline;color:var(--gold)}
+        .api-card{display:flex;flex-direction:column;justify-content:space-between}
+        @media(max-width:760px){.work-row{grid-template-columns:1fr}}
+        .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
+    </style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://danielarifriedman.com/synergetics.html#page",
+    "name": "Synergetics — Daniel Ari Friedman",
+    "description": "Publications and software on Buckminster Fuller’s Synergetics, quadray coordinates, the isotropic vector matrix, tetrahedral geometry, and Dymaxion mapping.",
+    "url": "https://danielarifriedman.com/synergetics.html",
+    "isPartOf": {
+        "@id": "https://danielarifriedman.com/#website"
+    },
+    "about": {
+        "@type": "DefinedTerm",
+        "name": "Synergetics"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://danielarifriedman.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Domains",
+            "item": "https://danielarifriedman.com/domains.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Synergetics",
+            "item": "https://danielarifriedman.com/synergetics.html"
+        }
+    ]
+}
+    </script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <nav aria-label="Main navigation">
+        <a href="./" class="nav-logo">Daniel Ari Friedman</a>
+        <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="works/">Works</a></li>
+            <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+            <li><a href="software.html">Software</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="art.html" class="nav-art-link">Art</a></li>
+            <li>
+                <details class="nav-more">
+                    <summary>More</summary>
+                    <ul class="nav-more-panel">
+                    <li><a href="start-here.html">Start Here</a></li>
+                    <li><a href="collections.html">Reading lists</a></li>
+                    <li><a href="trails.html">Research trails</a></li>
+                    <li><a href="research-map.html">Research map</a></li>
+                    <li><a href="lab.html">Probability lab</a></li>
+                    <li><a href="./#about">About</a></li>
+                    <li><a href="./#research">Research</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="projections.html">Projections</a></li>
+                    <li><a href="collaborators.html">Collaborators</a></li>
+                    <li><a href="resume/resume.html">CV</a></li>
+                    <li><a href="search.html">Search</a></li>
+                    <li><a href="catalog.html">Data Catalog</a></li>
+                    <li><a href="evidence.html">Evidence</a></li>
+                    <li><a href="reproducibility.html">Reproducibility</a></li>
+                    <li><a href="cite-verify.html">Cite</a></li>
+                    <li><a href="discovery.html">Discovery</a></li>
+                    <li><a href="data/agent-index.json">Agent Map</a></li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol><li><a href="./">Home</a></li><li><a href="domains.html">Domains</a></li><li aria-current="page">Synergetics</li></ol>
+    </nav>
+
+    <header class="domain-hero">
+        <h1>Synergetics</h1>
+        <p>Publications and software on Buckminster Fuller’s Synergetics, quadray coordinates, the isotropic vector matrix, tetrahedral geometry, and Dymaxion mapping.</p>
+    </header>
+    <main id="main" class="main">
+        <section class="section">
+            <div class="mini-grid">
+                <article class="mini-card">
+                    <h2>Publications</h2>
+                    <ul>
+                    <li><a href="works/Friedman2025QuadMathAnalyticalReview4D018.html">QuadMath: An Analytical Review of 4D and Quadray Coordinates</a> <span class="text-muted">(2025)</span></li>
+                    <li><a href="works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html">Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting</a> <span class="text-muted">(2025)</span></li>
+                    <li><a href="works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html">Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</a> <span class="text-muted">(2026)</span></li>
+                    <li><a href="works/Friedman2026RenderingH3CellsMercator246.html">Rendering H3 Cells on Mercator and Dymaxion Maps</a> <span class="text-muted">(2026)</span></li>
+                    <li><a href="works/Friedman2026OPHFEPSynergeticsExecutable238.html">Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics</a> <span class="text-muted">(2026)</span></li>
+                    <li><a href="works/Friedman2023WilliamBlakeBuckminsterFuller065.html">William Blake &amp; Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)</a> <span class="text-muted">(2023)</span></li>
+                    <li><a href="works/Friedman2026FourfoldVisionWilliamBlake196.html">Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing</a> <span class="text-muted">(2026)</span></li>
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h2>Software and demonstrations</h2>
+                    <ul>
+                    <li><a href="software/docxology--quadmath.html">QuadMath</a></li>
+                    <li><a href="software/docxology--symergetics.html">symergetics</a></li>
+                    <li><a href="software/docxology--ivm-xyz.html">ivm-xyz</a></li>
+                    <li><a href="software/docxology--godel_ivm.html">godel_ivm</a></li>
+                    <li><a href="software/docxology--quadcraft.html">QuadCraft</a></li>
+                    <li><a href="software/docxology--cascadian_synergetics.html">Cascadian_Synergetics</a></li>
+                    <li><a href="software/docxology--h3-dymaxion.html">h3-dymaxion</a></li>
+                    <li><a href="software/docxology--oph-fep-synergetics.html">OPH-FEP-Synergetics</a></li>
+                    </ul>
+                </article>
+            </div>
+            <p class="text-center mt-2">
+                <a href="art.html" class="btn btn-outline">Art</a>
+                <a href="blake-pathway.html" class="btn btn-outline">William Blake</a>
+                <a href="domain-art-synergetics.html" class="btn btn-outline">Combined bibliography catalog</a>
+            </p>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div class="footer-rule" aria-hidden="true"></div>
+        <p>Daniel Ari Friedman, PhD · <a href="https://activeinference.institute/">Active Inference Institute</a> · <a href="https://danielarifriedman.com/">danielarifriedman.com</a></p>
+        <div class="footer-links">
+            <a href="publications.html">Publications</a>
+            <a href="software.html">Software</a>
+            <a href="search.html">Search</a>
+            <a href="discovery.html">Discovery</a>
+            <a href="cite-verify.html">Cite &amp; Verify</a>
+            <a href="https://github.com/docxology/docxology">Source Repo</a>
+        </div>
+        <p class="text-center text-sm text-muted mt-1">© 2026 Daniel Ari Friedman. All rights reserved. · Data refreshed December 2026</p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/08beb4121">build 08beb4121 2026-12-04 · generated 2026-12-04T16:56:53Z</a></p>
+    </footer>
+<script src="/js/search-utils.js?v=site-20261103a"></script>
+<script src="/js/tts-controls.js?v=20260813" defer></script>
+<script src="/js/interactive.js?v=site-20261103a" defer></script>
+<script src="/js/menu-esc.js?v=20260813" defer></script></body>
+</html>

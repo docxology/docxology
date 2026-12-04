@@ -568,12 +568,13 @@ ARTIFACTS = [
     },
     {
         "name": "Domain pages",
-        "outputs": ["domains.html", "domain-*.html", "pages/DOMAINS.md"],
+        "outputs": ["domains.html", "domain-*.html", "synergetics.html", "pages/DOMAINS.md"],
         "sources": [
             "data/works.json",
             "data/work-enrichment.json",
             "data/software.json",
             "code/src/software_table.py",
+            "code/src/software_project_pages.py",
             "code/orchestrators/build_domain_pages.py",
         ],
         "command": "python3 code/orchestrators/build_domain_pages.py",

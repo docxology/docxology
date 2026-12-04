@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Subject pages and maintenance guides
+
+- Give Art, William Blake, and Synergetics separate entries in the GitHub profile, home page, and domain directory. Keep the combined bibliography route available for existing links.
+- Index the Synergetics page in search and the sitemap. Verify all three topic pages after deployment.
+- Consolidate repository instructions in `AGENTS.md` and bring active documentation up to date with the current site and publishing workflow.
+
 ## 2026-12-04 — Publication years and project pages
 
 - Add publication year archives and sort the bibliography by first publication or latest dated edition.

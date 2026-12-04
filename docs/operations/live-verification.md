@@ -19,11 +19,9 @@ deployment to match the candidate, a clean source tree, a completed successful
 main-branch run, and the declared Pages workflow name and path. Wrong or stale
 run identities fail even if every route marker passes.
 
-The `workflow_run` follow-up checks out the triggering `head_sha` and supplies
-the triggering run ID. A queued job therefore cannot float to a newer main
-commit. Manual follow-ups are restricted to main. IndexNow likewise reads the
-deployed candidate's sitemap rather than whichever commit is newest when its
-job starts.
+The `workflow_run` follow-up uses the triggering `head_sha` and run ID.
+Manual follow-ups are restricted to main. When enabled, IndexNow reads the
+deployed candidate's sitemap for its submission.
 
 Require `overall_ok: true`, every configured route passing, current JSON-level
 counts, a `built` Pages status, and successful candidate/run binding for a
@@ -61,10 +59,13 @@ fresh probe and cannot be combined with `--check`.
 This verifier establishes route markers, public JSON contracts, and deployment
 identity. The Pages deployment's separate
 [`verify_deployed_artifact.py`](../../code/orchestrators/verify_deployed_artifact.py)
-receipt checks manifest, work-page, and critical-asset byte hashes, archived-PDF
-response contracts, and sample PDF byte hashes against the candidate. Those
-targeted technical checks remain distinct from
-whole-artifact coverage and human-reviewed release attestation. Preserve older
+receipt checks the deployed manifest and critical bytes, including the sitemap,
+the Art, William Blake Pathway, and Synergetics pages, and the generated work,
+year-archive, and software project detail pages. It also checks archived PDF
+response contracts, sampled PDF hashes, and the reviewed Scholar PDF copies.
+Read the Deploy and Verify steps and the candidate-bound acceptance receipt in
+the Pages run when the local network cannot access the deployment domain.
+These technical checks support separate human-reviewed release attestation. Preserve older
 dated receipts, and add the current receipt to the release envelope only after
 its actual deployment commit and workflow run are confirmed.
 

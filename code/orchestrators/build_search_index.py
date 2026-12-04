@@ -216,7 +216,15 @@ def static_pages() -> list[tuple[str, str, str, str, str, list[str]]]:
             "William Blake Publication Pathway",
             "/blake-pathway.html",
             "Source-bound reading pathway through William Blake treatments, quotations, and citations across the bibliography.",
-            ["blake", "william blake", "art", "synergetics", "pathway"],
+            ["blake", "william blake", "poetry", "pathway"],
+        ),
+        (
+            "synergetics",
+            "page",
+            "Synergetics",
+            "/synergetics.html",
+            "Research and software on Buckminster Fuller’s geometry, quadrays, the isotropic vector matrix, and Dymaxion mapping.",
+            ["synergetics", "buckminster fuller", "quadrays", "ivm", "dymaxion"],
         ),
         (
             "cognitive-security-pillar",

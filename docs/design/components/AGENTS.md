@@ -5,9 +5,14 @@ Local component-preview library for danielarifriedman.com — the **local** side
 
 ## Rules
 
-- Each `*.html` is a **standalone** preview: it inlines the real token `:root` values from
-  [`../../../style.css`](../../../style.css) so it renders in isolation. Do not depend on
-  `style.css` at runtime.
+- Each `*.html` is a standalone preview. Inline the relevant tokens and effective
+  component rules from [`../../../style.css`](../../../style.css), including later
+  overrides and the applicable breakpoint. The preview should open without a
+  runtime stylesheet, script, or font request.
+- Match the preview markup to the owning source. Shared navigation comes from
+  [`site_nav.py`](../../../code/src/site_nav.py), and publication controls come from
+  the [publications template](../../../code/templates/publications.html.tmpl).
+  Document any no-script behavior displayed in the specimen.
 - The **first line** must be `<!-- @dsCard group="…" title="…" -->` — the Design System pane
   builds its card index from this marker.
 - Tokens are mirrored from `style.css`; when those change, update the affected preview here,

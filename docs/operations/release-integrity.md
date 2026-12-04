@@ -50,10 +50,11 @@ ordered gate's receipts to already exist.
 6. Verify the deployed site with `verify_live_site.py` after the Pages deployment
    for the source commit being released; require all checked routes, current
    JSON-level counts, Pages status `built`, and a successful deployment run.
-   The Pages workflow additionally retains a SHA-bound technical acceptance
-   receipt from `verify_deployed_artifact.py` as an Actions artifact. That
-   automated hash/HEAD evidence does not substitute for step 7's browser,
-   source, link, and human visual review or its full release attestation.
+   The Pages workflow retains a SHA-bound technical acceptance receipt from
+   `verify_deployed_artifact.py` as an Actions artifact. This covers the sitemap,
+   topical landing pages, work and year archives, project pages, and selected
+   PDF contracts. Step 7 establishes the separate browser, source, link,
+   human visual review, and full release attestation evidence.
 7. After Pages reports the candidate SHA as built, re-run the affected browser,
    visual, raw-link, and live-site evidence against that exact SHA. Inspect the
    pending `reports/visual-qa/<date>/*.png` set, then approve that same set with

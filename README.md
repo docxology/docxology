@@ -4,7 +4,7 @@ I study how systems make sense of the world, from [harvester ant colonies](domai
 
 [Research website](https://danielarifriedman.com/) · [Search](search.html) · [Publications](publications.html) · [Software](software.html) · [CV](resume/resume.pdf)
 
-[Research domains](#research-domains) · [Featured projects](#featured-projects) · [Interactive tools](#interactive-tools) · [Reading trails](#reading-trails) · [Teaching and media](#teaching-and-media) · [Art](#art) · [Sources and reuse](#sources-and-reuse)
+[Research domains](#research-domains) · [Featured projects](#featured-projects) · [Interactive tools](#interactive-tools) · [Reading trails](#reading-trails) · [Teaching and media](#teaching-and-media) · [Art](#art) · [William Blake](#william-blake) · [Synergetics](#synergetics) · [Sources and reuse](#sources-and-reuse)
 
 ## Start exploring
 
@@ -24,7 +24,9 @@ built and checked.
 | [Entomology and collective behavior](domain-entomology.html) | [Dopamine and collective regulation of foraging](works/Friedman2018RoleDopamineCollectiveRegulation100.html) · [Gene expression in forager brains](works/Friedman2020GeneExpressionVariationBrains086.html) | [Ants and collectives trail](trails.html#ants-and-collectives) · [Foraging research on the map](research-map.html?node=work%3AFriedman2018RoleDopamineCollectiveRegulation100) |
 | [Active Inference](domain-active-inference.html) | [Free Energy Principle literature analysis](works/Friedman2022FreeEnergyPrincipleActive073.html) · [Federated inference and belief sharing](works/Friedman2024FederatedInferenceBeliefSharing036.html) | [Foundations trail](trails.html#active-inference-foundations) · [Active Inference on the map](research-map.html?node=domain%3Aactive%20inference) |
 | [Cognitive security](domain-cognitive-security.html) | [Memes and narrative information ecosystems](works/Friedman2024BridgingGapsImageMeme031.html) · [Narrative information ecosystems and conflict](works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | [Information commons trail](trails.html#cognitive-security) · [Cognitive Security and Education Forum](pages/PROFILE.md#cogsecorg-cognitive-security-and-education-forum) |
-| [Art and Synergetics](domain-art-synergetics.html) | [William Blake and Buckminster Fuller](works/Friedman2023WilliamBlakeBuckminsterFuller065.html) · [Fourfold vision and William Blake](works/Friedman2026FourfoldVisionWilliamBlake196.html) | [William Blake publication pathway](blake-pathway.html) · [Artwork gallery](art.html) |
+| [Art](art.html) | [Ants and collective behavior drawings](art-collections/collective-behavior-ants.html) | [Curio Cards](art.html#curio-cards) |
+| [William Blake](blake-pathway.html) | [Fourfold vision and William Blake](works/Friedman2026FourfoldVisionWilliamBlake196.html) | [William Blake and Buckminster Fuller](works/Friedman2023WilliamBlakeBuckminsterFuller065.html) |
+| [Synergetics](synergetics.html) | [QuadMath and quadray coordinates](works/Friedman2025QuadMathAnalyticalReview4D018.html) | [Cascadian Synergetics](works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html) · [Combined research domain](domain-art-synergetics.html) |
 | [Computational methods](domain-computational.html) | [A template for reproducible research](works/Friedman2026TemplateApproachReproducibleGenerative001.html) · [Discovery Engine](works/Friedman2025DiscoveryEngineAIDriven026.html) | [Reproducibility trail](trails.html#reproducible-research) · [Software catalog](software.html) |
 | [Genetics and biomedicine](domain-biomedicine.html) | [Coding sequence change in honey bees](works/Friedman2015LargeScaleCodingSequence108.html) · [Nuclear structure and radiation damage](works/Friedman2016InfluenceNuclearStructureFormation105.html) | [Genetics and biomedicine on the map](research-map.html?node=domain%3Agenetics%20%26%20biomedical) |
 | [Active Inference Institute ecosystem](domain-aii-ecosystem.html) | [Active Inference Institute overview](works/Friedman2025ActiveInferenceInstituteActive024.html) · [Coordinating the field](works/Friedman2026CoordinatingFieldCaseEcosystem224.html) | [Institute programs](pages/PROFILE.md#active-inference-institute) · [Institute software](software.html) |
@@ -69,7 +71,7 @@ built and checked.
 
 ## Art
 
-[Pen-and-ink gallery](art.html) · [Curio Cards](art.html#curio-cards) · [Blake and Fuller](works/Friedman2023WilliamBlakeBuckminsterFuller065.html)
+Browse the [pen-and-ink gallery](art.html) for drawings of ants, geometry, and Americana, and see how three drawings became [Curio Cards](art.html#curio-cards).
 
 <details>
 <summary>See the pen-and-ink ant</summary>
@@ -79,6 +81,14 @@ built and checked.
 *Pen and ink by Daniel Ari Friedman.*
 
 </details>
+
+## William Blake
+
+The [William Blake publication pathway](blake-pathway.html) brings together writing on fourfold vision, perception, and political imagination. Start with [States Change](works/Friedman2026StatesChangeBlakeanFederalism234.html) for Blake’s account of persons, states, and federation.
+
+## Synergetics
+
+The [Synergetics collection](synergetics.html) traces Buckminster Fuller’s geometry through tetrahedra, quadray coordinates, and code. [QuadCraft](https://github.com/docxology/QuadCraft) turns those constructions into interactive models.
 
 ## Sources and reuse
 

@@ -245,8 +245,6 @@ git status --short --branch
 
 If other work is present, layer the publication-sync changes on top without reverting or normalizing unrelated files.
 
-## Refresh Public Sources
-
 ## Flickr Artwork Sync
 
 The gallery export [`data/artworks.json`](../../data/artworks.json) is refreshed from the
@@ -340,9 +338,10 @@ Run `uv run python3 code/orchestrators/build_artwork_pages.py --prune-owned` onl
 were **removed** from Flickr: it is the one manual step that deletes generated pages for ids
 no longer in the export (the rebuild only reports them as orphans).
 
-The runbook continues with the bibliographic intake flow below.
+## Refresh Public Sources
 
-Run these when you need the public-source snapshots and GitHub inventory current before a pairing decision or software-catalog review:
+Refresh the public-source snapshots and GitHub inventory before a pairing
+decision or software-catalog review:
 
 ```bash
 GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/refresh_public_sources.py
@@ -650,7 +649,9 @@ uv run python3 code/orchestrators/export_agent_data.py
 uv run python3 code/orchestrators/render_github_inventory.py
 ```
 
-Then continue with the regeneration and validation commands below.
+Review the generated project profile linked from the catalog. A curated
+repository has a `software/<owner>--<repository>.html` route. Add project visuals
+through the source and license records described in [regeneration.md](regeneration.md).
 
 ## Regenerate Dependent Surfaces
 
@@ -733,9 +734,11 @@ cite specific ones as provenance.
 Before committing or pushing, confirm:
 
 - [`publications.html`](../../publications.html) includes each new or updated work.
-- [`data/works.json`](../../data/works.json) includes the canonical DOI and paper-folder path.
+- [`data/works.json`](../../data/works.json) includes the canonical DOI, paper-folder path, and date values at supported precision.
+- The [publication-year archive](../../works/years/) links to the permanent work page under its first-publication year. A later edition appears as an update date.
 - Each publication folder has `README.md`, `AGENTS.md`, `SKILL.md`, `metadata.json`, `CITATION.cff`, and a reviewed local or remote artifact link when a PDF exists. A remote primary has exact source evidence; historical local PDF links still resolve.
 - [`papers/<folder>/index.html`](../../papers/) exists for every bibliography row with a docs path.
+- The curated [software catalog](../../software.html) links to any new project profile, and the profile links back to verified related works and source releases where available.
 - [`sitemap.xml`](../../sitemap.xml), [`search-index.json`](../../search-index.json), [`GENERATED.md`](../../GENERATED.md), and [`data/generated-manifest.json`](../../data/generated-manifest.json) reflect the new public URLs.
 
 After push, verify representative live URLs:
