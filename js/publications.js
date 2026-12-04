@@ -45,6 +45,8 @@ let currentDomainFilter = 'all';
 let currentYearFilter = 'all';
 let currentVenueFilter = 'all';
 let currentSort = { col: 'num', dir: 1 };
+const DATE_SORTS = ['publication_date', 'latest_update_date'];
+const SORT_COLUMNS = ['num', 'year', 'domain', 'type', 'title', 'venue', 'doi', ...DATE_SORTS];
 
 // Client-side pagination. The first SSR_FLOOR_ROWS rows are already
 // server-rendered into the page for crawlers; everything beyond that renders
@@ -83,9 +85,8 @@ function restorePublicationURL() {
     currentYearFilter = params.get('year') || 'all'; currentVenueFilter = params.get('venue') || 'all';
     for (const key of ['doi', 'docs']) { document.getElementById(key + '-filter').checked = params.get(key) === '1'; if (params.has(key) && params.get(key) !== '1') invalid = true; }
     const column = params.get('sort') || 'num';
-    const allowed = ['num', 'year', 'domain', 'type', 'title', 'venue', 'doi'];
-    currentSort = {col: allowed.includes(column) ? column : 'num', dir: params.get('dir') === 'desc' ? -1 : 1};
-    if (!allowed.includes(column) || params.has('dir') && !['asc', 'desc'].includes(params.get('dir')) || (params.get('q') || '').length > 500) invalid = true;
+    currentSort = {col: SORT_COLUMNS.includes(column) ? column : 'num', dir: params.get('dir') === 'desc' ? -1 : 1};
+    if (!SORT_COLUMNS.includes(column) || params.has('dir') && !['asc', 'desc'].includes(params.get('dir')) || (params.get('q') || '').length > 500) invalid = true;
     currentLimit = PAGE_SIZE; publicationURLMode = 'replace';
     document.getElementById('pub-url-status')?.replaceChildren(document.createTextNode(invalid ? 'Invalid URL filter values were normalized. Check the visible controls before sharing.' : ''));
     if (catalogLoaded) validatePublicationURLFilters();
@@ -104,6 +105,10 @@ function writePublicationURL() {
     const share = document.getElementById('pub-share-url'); if (share) share.value = url.href;
 }
 
+function catalogDate(value) {
+    return typeof value === 'string' && /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(value) ? value : '';
+}
+
 function workToPub(work) {
     const url = work.url || '';
     const citationKey = work.citation_key || '';
@@ -114,9 +119,12 @@ function workToPub(work) {
             ? `https://github.com/docxology/docxology/tree/main/${docsPath}`
             : '';
     const fullTextUrl = work.has_full_text && docsPath ? `/${docsPath}/full_text.md` : '';
+    const firstPublished = catalogDate(work.publication_date === undefined ? String(work.year) : work.publication_date);
     return {
         num: work.num,
-        year: work.year,
+        year: firstPublished.slice(0, 4) || String(work.year || ''),
+        publication_date: firstPublished,
+        latest_update_date: catalogDate(work.latest_update_date),
         domain: work.domain,
         domainName: work.domain_name || '',
         citationKey,
@@ -148,6 +156,8 @@ function buildSearchIndex(pub, enrichment) {
         pub.type,
         pub.doi,
         pub.year,
+        pub.publication_date,
+        pub.latest_update_date,
         pub.domain,
         pub.domainName,
         pub.citationKey,
@@ -194,6 +204,13 @@ function populateFilterSelects() {
 }
 
 function cmpSort(a, b, col, dir) {
+    if (DATE_SORTS.includes(col)) {
+        const left = a[col];
+        const right = b[col];
+        // ISO dates keep their original precision. Missing dates sort last in both directions.
+        if (!left || !right) return Number(!left) - Number(!right) || a.num - b.num;
+        return (left < right ? -1 : left > right ? 1 : 0) * dir || a.num - b.num;
+    }
     let va;
     let vb;
     if (col === 'num' || col === 'year') {
@@ -228,6 +245,10 @@ function updateSortUI() {
             icon.textContent = '\u2195';
         }
     });
+}
+
+function dateCell(value, missingLabel) {
+    return value ? `<time datetime="${value}">${value}</time>` : `<span aria-label="${missingLabel}" class="text-muted">—</span>`;
 }
 
 function renderTable() {
@@ -293,10 +314,11 @@ function renderTable() {
                 return (
                     '<tr>' +
                     `<td class="td-num">${p.num}</td>` +
-                    `<td class="td-year">${p.year}</td>` +
                     `<td class="td-domain">${esc(DOMAIN_LABELS[p.domain] || p.domain)}</td>` +
                     `<td class="td-type"><span class="type-badge ${typeClass(p.type)}">${esc(p.type)}</span></td>` +
                     `<td class="td-title">${titleCell}</td>` +
+                    `<td class="td-date">${dateCell(p.publication_date, 'First publication date unavailable')}</td>` +
+                    `<td class="td-date">${dateCell(p.latest_update_date, 'No dated update recorded')}</td>` +
                     `<td class="td-venue">${esc(p.venue)}</td>` +
                     `<td class="td-doi">${primary}${docs}${ft}${img}${collect}</td>` +
                     '</tr>'
@@ -453,9 +475,7 @@ function resetFilters() {
 }
 
 function defaultDirForCol(col) {
-    if (col === 'year') return -1;
-    if (col === 'num') return 1;
-    return 1;
+    return col === 'year' || DATE_SORTS.includes(col) ? -1 : 1;
 }
 
 function sortBy(col) {

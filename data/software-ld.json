@@ -20,6 +20,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--folio.html",
             "dateCreated": "2026-12-03T23:56:18Z",
             "dateModified": "2026-12-04T00:17:35Z"
         },
@@ -34,6 +35,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--h3-dymaxion.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-03-18T14:29:12Z",
             "dateModified": "2026-12-03T21:01:10Z"
@@ -49,6 +51,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--frontier_studio.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-11-24T17:12:48Z",
             "dateModified": "2026-12-03T22:49:40Z",
@@ -66,6 +69,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--csa-site.html",
             "dateCreated": "2026-12-03T20:55:52Z",
             "dateModified": "2026-12-04T00:29:32Z",
             "url": "https://docxology.github.io/csa-site/"
@@ -81,6 +85,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--mhh.html",
             "dateCreated": "2025-09-18T14:45:00Z",
             "dateModified": "2026-12-04T00:21:47Z",
             "keywords": "portfolio-research"
@@ -96,6 +101,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ntqr_llm_personas.html",
             "dateCreated": "2026-06-12T13:49:42Z",
             "dateModified": "2026-12-03T22:08:59Z"
         },
@@ -109,6 +115,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cram.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-11-30T17:16:21Z",
             "dateModified": "2026-12-04T00:25:50Z"
@@ -124,6 +131,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--oph-fep-synergetics.html",
             "dateCreated": "2026-11-12T01:05:25Z",
             "dateModified": "2026-12-04T00:35:02Z",
             "keywords": "active-inference, free-energy-principle, holography, markov-blanket, quadray-coordinates, reproducible-research, synergetics"
@@ -139,6 +147,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--crosstalk-study.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-11-17T16:14:38Z",
             "dateModified": "2026-12-04T00:33:40Z",
@@ -155,6 +164,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cascadian_synergetics.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-11-23T22:45:14Z",
             "dateModified": "2026-12-03T01:37:12Z",
@@ -172,6 +182,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--py-cipro.html",
             "license": "https://spdx.org/licenses/GPL-3.0.html",
             "dateCreated": "2026-11-17T17:47:19Z",
             "dateModified": "2026-12-04T00:34:09Z",
@@ -189,6 +200,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-18T16:48:46Z",
             "dateModified": "2026-12-04T00:36:23Z",
@@ -206,6 +218,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--codomyrmex.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-16T17:45:28Z",
             "dateModified": "2026-12-03T17:43:44Z",
@@ -223,6 +236,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--metainformant.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2022-01-08T18:33:36Z",
             "dateModified": "2026-12-03T21:30:32Z",
@@ -239,6 +253,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "JavaScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--quadcraft.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-03-19T15:05:45Z",
             "dateModified": "2026-12-04T00:19:42Z",
@@ -257,6 +272,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cogsecskills.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-06-18T23:40:37Z",
             "dateModified": "2026-11-28T23:51:53Z",
@@ -274,6 +290,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--timeline_generator.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-03T16:01:58Z",
             "dateModified": "2026-12-04T00:22:26Z",
@@ -291,6 +308,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cognitive-engine.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-03-10T01:11:46Z",
             "dateModified": "2026-12-04T00:16:58Z",
@@ -307,6 +325,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--opentir.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-06-24T15:57:52Z",
             "dateModified": "2026-12-03T20:37:06Z",
@@ -325,6 +344,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--markov_blanket_detection.html",
             "dateCreated": "2025-03-13T21:48:13Z",
             "dateModified": "2026-12-04T00:16:16Z",
             "keywords": "active-inference, causal-inference, free-energy-principle, information-theory, markov-blanket, python, pytorch, time-series"
@@ -340,6 +360,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--literature.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-12-12T17:51:06Z",
             "dateModified": "2026-12-04T00:21:41Z",
@@ -358,6 +379,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Rich Text Format",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--formindex.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-10-08T12:18:49Z",
             "dateModified": "2026-12-04T00:19:28Z",
@@ -376,6 +398,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--crescent-city.html",
             "dateCreated": "2026-02-09T00:53:52Z",
             "dateModified": "2026-11-11T05:01:58Z",
             "keywords": "archived, california, civic-tech, community, crescent-city, government, legal-tech, municipal-code, open-data, open-source, rag, web-scraping",
@@ -392,6 +415,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--quadmath.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-10T23:07:49Z",
             "dateModified": "2026-12-03T17:07:24Z",
@@ -410,6 +434,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--active_inference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-10-27T15:31:10Z",
             "dateModified": "2026-12-04T00:23:30Z",
@@ -426,6 +451,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ageint.html",
             "dateCreated": "2026-05-24T23:28:57Z",
             "dateModified": "2026-12-04T00:18:07Z",
             "keywords": "agentic-ai, ai-alignment, ai-governance, ai-safety, cognitive-security, curriculum, intelligence-analysis, mermaid, open-access, open-education, python, textbook",
@@ -442,6 +468,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_autoscientists.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-03T22:21:44Z",
             "dateModified": "2026-12-04T00:19:16Z",
@@ -461,6 +488,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ivm-xyz.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-03-13T16:31:42Z",
             "dateModified": "2026-12-04T00:16:08Z",
@@ -477,6 +505,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--agenticmesh.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-01-30T00:59:00Z",
             "dateModified": "2026-12-04T00:20:55Z",
@@ -493,6 +522,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--curriculum.html",
             "dateCreated": "2025-12-09T22:26:44Z",
             "dateModified": "2026-12-03T12:12:44Z",
             "keywords": "active-inference, biology, course-generator, course-materials, curriculum, curriculum-design, ecology, education, llm, mermaid, open-education, python, static-site, teaching",
@@ -510,6 +540,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--lean_niche.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-08-22T19:56:27Z",
             "dateModified": "2026-12-04T00:16:28Z",
@@ -526,6 +557,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--obsidian-construction-from-text.html",
             "dateCreated": "2025-03-13T22:02:29Z",
             "dateModified": "2026-12-04T00:17:07Z",
             "keywords": "knowledge-graph, markdown, named-entity-recognition, networkx, nlp, obsidian, python, research-notes, spacy"
@@ -541,6 +573,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--qr_live_protocol.html",
             "dateCreated": "2025-06-16T18:24:06Z",
             "dateModified": "2026-12-03T20:59:17Z",
             "keywords": "blockchain, cryptography, flask, livestream, obs-studio, opentimestamps, provenance, python, qr-code, socketio, timestamping, verification",
@@ -558,6 +591,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ultralink-docx.html",
             "dateCreated": "2025-03-04T01:03:57Z",
             "dateModified": "2026-12-04T00:20:44Z",
             "keywords": "d3js, graphml, javascript, knowledge-graph, nodejs, npm, obsidian, semantic-search, vector-embeddings"
@@ -573,6 +607,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Rust",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--steganographer.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-06T17:51:21Z",
             "dateModified": "2026-12-04T00:14:48Z",
@@ -591,6 +626,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--itrace.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-01T21:23:23Z",
             "dateModified": "2026-12-03T21:14:29Z",
@@ -609,6 +645,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--biology_textbook.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-05-21T22:57:17Z",
             "dateModified": "2026-11-29T01:43:35Z",
@@ -626,6 +663,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--enactive_inference_model.html",
             "dateCreated": "2026-11-30T17:16:23Z",
             "dateModified": "2026-12-04T00:22:40Z"
         },
@@ -640,6 +678,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--snake.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-11-06T20:24:21Z",
             "dateModified": "2026-12-04T00:16:41Z",
@@ -656,6 +695,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--synthobs.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-11T03:21:55Z",
             "dateModified": "2026-12-04T00:16:23Z",
@@ -674,6 +714,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_newspaper.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-03T22:21:57Z",
             "dateModified": "2026-12-03T16:41:33Z",
@@ -693,6 +734,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ntqr_llm.html",
             "dateCreated": "2026-06-01T20:35:49Z",
             "dateModified": "2026-12-03T07:55:06Z",
             "keywords": "algebraic-geometry, benchmarking, ensembles, llm-evaluation, ntqr, python, unsupervised-evaluation",
@@ -710,6 +752,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--coasys.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-12T17:39:12Z",
             "dateModified": "2026-12-03T20:32:11Z",
@@ -726,6 +769,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_madlib.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-21T16:45:37Z",
             "dateModified": "2026-12-04T00:19:23Z",
@@ -744,6 +788,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--active_torchference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-10-04T01:17:52Z",
             "dateModified": "2026-12-04T00:20:39Z",
@@ -760,6 +805,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ant-pheromone.html",
             "dateCreated": "2021-12-17T16:27:17Z",
             "dateModified": "2026-12-03T02:13:42Z",
             "keywords": "ants, behavioral-ecology, entomology, foraging, myrmecology, pheromone, python, recruitment, simulation"
@@ -775,6 +821,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ant_stack.html",
             "dateCreated": "2025-09-30T22:57:53Z",
             "dateModified": "2026-11-27T04:45:35Z",
             "keywords": "ants, complexity, embodied-ai, energetics, entomology, latex, pandoc, python, reproducible-research, robotics",
@@ -791,6 +838,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cohereants.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-19T15:16:02Z",
             "dateModified": "2026-12-04T00:32:49Z",
@@ -809,6 +857,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ento_linguistics.html",
             "dateCreated": "2026-04-14T17:24:32Z",
             "dateModified": "2026-12-03T10:16:57Z",
             "keywords": "ants, arxiv, discourse-analysis, entomology, linguistics, networkx, philosophy-of-science, pubmed, python, text-mining",
@@ -826,6 +875,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cognitive_case_diagrams.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-03-15T15:58:51Z",
             "dateModified": "2026-12-03T01:12:24Z",
@@ -843,6 +893,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Julia",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--autonomous-drone-navigation-in-airsim-with-active-inference.html",
             "dateCreated": "2025-04-25T18:03:08Z",
             "dateModified": "2026-11-11T05:01:49Z",
             "keywords": "active-inference, airsim, bayesian-inference, drone, free-energy-principle, julia, navigation, robotics, rxinfer, simulation"
@@ -858,6 +909,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--biol-1.html",
             "dateCreated": "2026-01-30T00:33:49Z",
             "dateModified": "2026-12-03T02:46:04Z",
             "keywords": "biology, community-college, course-materials, education, general-biology, labs, open-education, slides, teaching"
@@ -873,6 +925,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--biol-8.html",
             "dateCreated": "2026-01-02T16:53:56Z",
             "dateModified": "2026-12-03T21:48:45Z",
             "keywords": "anatomy, community-college, course-materials, education, labs, open-education, physiology, slides, teaching"
@@ -888,6 +941,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cascadia.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-08-26T13:48:30Z",
             "dateModified": "2026-12-04T00:28:17Z",
@@ -904,6 +958,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--course.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-09-30T10:30:34Z",
             "dateModified": "2026-12-04T00:15:10Z",
@@ -920,6 +975,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--evojump.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-09-29T15:00:20Z",
             "dateModified": "2026-12-04T00:16:33Z",
@@ -938,6 +994,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--flick.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-03-30T21:34:16Z",
             "dateModified": "2026-12-04T00:17:24Z",
@@ -954,6 +1011,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--godel_ivm.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-10-13T16:39:59Z",
             "dateModified": "2026-12-04T00:16:56Z",
@@ -970,6 +1028,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Go",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--goference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-09-22T13:41:58Z",
             "dateModified": "2026-12-04T00:21:34Z",
@@ -986,6 +1045,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--hhs-opendata.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-02-14T20:13:03Z",
             "dateModified": "2026-12-04T00:17:32Z",
@@ -1002,6 +1062,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--grateful_data.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-01T01:50:32Z",
             "dateModified": "2026-12-03T07:33:13Z",
@@ -1020,6 +1081,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "JavaScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--infra-calc.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-06T19:09:29Z",
             "dateModified": "2026-12-04T00:21:27Z",
@@ -1036,6 +1098,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--markdown_decision_process.html",
             "dateCreated": "2025-04-24T21:53:54Z",
             "dateModified": "2026-12-03T17:44:00Z",
             "keywords": "document-analysis, markdown, markov-decision-process, networkx, pandoc, pomdp, python, reinforcement-learning",
@@ -1052,6 +1115,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--mdkv.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-08-09T23:15:48Z",
             "dateModified": "2026-12-04T00:18:04Z",
@@ -1070,6 +1134,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--p3if.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-03-17T22:37:41Z",
             "dateModified": "2026-12-04T00:14:25Z",
@@ -1088,6 +1153,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--service.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-21T17:30:18Z",
             "dateModified": "2026-12-04T00:16:35Z",
@@ -1104,6 +1170,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_textbook.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-06-03T18:30:48Z",
             "dateModified": "2026-12-03T16:09:53Z",
@@ -1123,6 +1190,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blake_jiang.html",
             "dateCreated": "2026-05-12T19:51:37Z",
             "dateModified": "2026-12-03T07:17:29Z",
             "keywords": "active-inference, ai-alignment, cognitive-science, cognitive-security, education, essay, four-zoas, free-energy-principle, jiang-xueqin, latex, manuscript, markov-blanket, newtons-sleep, pandoc, philosophy, python, rapid-publication, reproducible-research, scholarly-communication, william-blake"
@@ -1138,6 +1206,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--symergetics.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2025-09-09T15:07:52Z",
             "dateModified": "2026-12-04T00:16:43Z",
@@ -1156,6 +1225,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--transformer.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-10-04T01:18:14Z",
             "dateModified": "2026-12-03T17:44:02Z",
@@ -1172,6 +1242,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--daf-jev.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-17T17:13:42Z",
             "dateModified": "2026-12-03T11:13:38Z",
@@ -1190,6 +1261,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--realizing_emptiness.html",
             "dateCreated": "2026-06-13T15:57:37Z",
             "dateModified": "2026-12-04T00:21:58Z",
             "keywords": "active-inference, bayesian-model-reduction, buddhism, consciousness, criticality, free-energy-principle, pymdp, python, quantum-reference-frames",
@@ -1207,6 +1279,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_active_inference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T18:34:18Z",
             "dateModified": "2026-12-03T03:36:05Z",
@@ -1226,6 +1299,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--entofile.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-11T15:44:33Z",
             "dateModified": "2026-12-03T22:33:23Z",
@@ -1244,6 +1318,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--ntqr_allotment.html",
             "dateCreated": "2026-06-30T22:05:14Z",
             "dateModified": "2026-12-03T18:27:34Z",
             "keywords": "algebraic-geometry, classifiers, evaluation, llm-evaluation, python, sortition, sympy, unsupervised-evaluation",
@@ -1261,6 +1336,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blake.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-09-15T17:49:35Z",
             "dateModified": "2026-12-03T20:34:36Z",
@@ -1278,6 +1354,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "JavaScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--active-inference-pocket-lab.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-20T20:09:58Z",
             "dateModified": "2026-12-03T09:34:48Z",
@@ -1295,6 +1372,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--sunspot.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-04-27T15:50:00Z",
             "dateModified": "2026-12-04T00:21:19Z",
@@ -1311,6 +1389,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_data_descriptor.html",
             "dateCreated": "2026-07-10T19:14:21Z",
             "dateModified": "2026-12-04T00:16:51Z",
             "keywords": "data-publishing, data-quality, fair-data, jsonschema, metadata, pytest, python, reproducible-research, research-template, uv, zenodo",
@@ -1328,6 +1407,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_methods_paper.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-30T23:00:16Z",
             "dateModified": "2026-12-03T15:54:02Z",
@@ -1347,6 +1427,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_search_project.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-12T13:52:34Z",
             "dateModified": "2026-12-03T15:42:05Z",
@@ -1365,6 +1446,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TeX",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--digi-pppip.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-23T20:21:28Z",
             "dateModified": "2026-12-04T00:25:11Z",
@@ -1383,6 +1465,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--beestack.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-13T15:40:32Z",
             "dateModified": "2026-12-03T08:56:27Z",
@@ -1401,6 +1484,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--thalia.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-01T21:39:18Z",
             "dateModified": "2026-12-03T15:42:05Z",
@@ -1419,6 +1503,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--millennium_audit.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-02T18:26:47Z",
             "dateModified": "2026-12-03T12:14:15Z",
@@ -1435,6 +1520,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--cognitive_integrity.html",
             "dateCreated": "2026-01-27T23:23:02Z",
             "dateModified": "2026-11-29T23:10:33Z",
             "keywords": "ai-safety, cognitive-security, formal-methods, multi-agent-systems, security-architecture"
@@ -1450,6 +1536,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--entolaw.html",
             "dateCreated": "2026-07-02T16:48:35Z",
             "dateModified": "2026-12-04T00:18:52Z",
             "keywords": "entomology, forensic-entomology, insects, law, legal-tech, python, reference, regulation, yaml",
@@ -1466,6 +1553,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--duckrabbit.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-17T20:22:15Z",
             "dateModified": "2026-12-03T11:31:04Z",
@@ -1484,6 +1572,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--alphacogant.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-26T01:37:45Z",
             "dateModified": "2026-12-03T12:55:41Z",
@@ -1502,6 +1591,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--democreate.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-05T21:21:23Z",
             "dateModified": "2026-12-04T00:15:19Z",
@@ -1520,6 +1610,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template-pitch-deck.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-09T14:30:57Z",
             "dateModified": "2026-12-03T20:24:18Z",
@@ -1538,6 +1629,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_autopoiesis.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-06T23:04:03Z",
             "dateModified": "2026-12-04T00:19:06Z",
@@ -1556,6 +1648,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_autoresearch_project.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T18:34:15Z",
             "dateModified": "2026-12-04T00:19:06Z",
@@ -1575,6 +1668,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_code_project.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T17:31:44Z",
             "dateModified": "2026-12-04T00:22:05Z",
@@ -1594,6 +1688,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_eda_notebook.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-30T22:46:30Z",
             "dateModified": "2026-12-04T00:19:14Z",
@@ -1613,6 +1708,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_formal.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-10T19:14:23Z",
             "dateModified": "2026-12-03T12:27:24Z",
@@ -1631,6 +1727,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_gold_refinement.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-26T13:50:56Z",
             "dateModified": "2026-12-03T22:06:09Z",
@@ -1649,6 +1746,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TeX",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_literature_meta_analysis.html",
             "dateCreated": "2026-06-26T13:51:02Z",
             "dateModified": "2026-12-04T00:19:16Z",
             "keywords": "bibliometrics, literature-review, meta-analysis, openalex, pubmed, pytest, python, reproducible-research, research-template, semantic-scholar, topic-modeling, uv",
@@ -1667,6 +1765,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_pools_rules_tools.html",
             "dateCreated": "2026-07-10T19:14:26Z",
             "dateModified": "2026-12-03T17:43:13Z",
             "keywords": "jsonschema, provenance, pytest, python, reproducible-research, research-infrastructure, research-template, uv, validation",
@@ -1684,6 +1783,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_prose_project.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T18:34:13Z",
             "dateModified": "2026-12-03T16:19:56Z",
@@ -1703,6 +1803,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_redacted_report.html",
             "dateCreated": "2026-07-10T19:14:29Z",
             "dateModified": "2026-12-04T00:19:24Z",
             "keywords": "classification, disclosure, foia, privacy, pytest, python, redaction, reproducible-research, research-template, uv",
@@ -1720,6 +1821,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_registered_report.html",
             "dateCreated": "2026-07-10T19:14:31Z",
             "dateModified": "2026-12-04T00:22:36Z",
             "keywords": "metascience, open-science, preregistration, pytest, python, registered-report, replication, reproducible-research, research-template, uv",
@@ -1737,6 +1839,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_sia.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-14T19:54:36Z",
             "dateModified": "2026-12-04T00:19:30Z",
@@ -1756,6 +1859,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_storybook.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-03T18:13:35Z",
             "dateModified": "2026-12-04T00:19:30Z",
@@ -1774,6 +1878,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_template.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-05-27T21:32:50Z",
             "dateModified": "2026-12-03T16:07:15Z",
@@ -1793,6 +1898,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_bioinformatics_project.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-14T23:31:40Z",
             "dateModified": "2026-12-03T21:48:44Z",
@@ -1811,6 +1917,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-07T20:39:23Z",
             "dateModified": "2026-12-04T00:14:41Z",
@@ -1828,6 +1935,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--line_set.html",
             "dateCreated": "2026-07-28T11:45:46Z",
             "dateModified": "2026-12-03T21:21:23Z",
             "keywords": "audit, cli, governance, python, registry, research-integrity, validation",
@@ -1844,6 +1952,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--black_line.html",
             "dateCreated": "2026-07-28T11:45:37Z",
             "dateModified": "2026-12-03T21:21:23Z",
             "keywords": "audit, best-practices, evaluation, governance, ledger, python, research-integrity",
@@ -1860,6 +1969,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--white_line.html",
             "dateCreated": "2026-07-28T11:45:42Z",
             "dateModified": "2026-12-04T00:14:33Z",
             "keywords": "audit, epistemics, governance, ledger, python, research-integrity, uncertainty",
@@ -1877,6 +1987,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--golden_line.html",
             "dateCreated": "2026-07-28T11:45:40Z",
             "dateModified": "2026-12-03T21:21:23Z",
             "keywords": "aspirations, audit, governance, ledger, python, research-integrity, values",
@@ -1893,6 +2004,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--red_line.html",
             "dateCreated": "2026-07-28T11:45:34Z",
             "dateModified": "2026-12-03T19:06:08Z",
             "keywords": "ai-safety, dual-use, ethics, governance, python, research-integrity, responsible-ai, warrant-canary",
@@ -1910,6 +2022,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--witness_register.html",
             "dateCreated": "2026-08-02T04:26:38Z",
             "dateModified": "2026-12-03T06:56:15Z",
             "keywords": "accountability, append-only, audit, cli, governance, provenance, python, research-integrity",
@@ -1926,6 +2039,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blue_line.html",
             "dateCreated": "2026-09-05T19:06:02Z",
             "dateModified": "2026-12-03T10:37:52Z",
             "keywords": "docxology-line-set, python, reproducible-research, research-instrument",
@@ -1943,6 +2057,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--green_line.html",
             "dateCreated": "2026-09-05T19:07:53Z",
             "dateModified": "2026-12-02T18:42:27Z",
             "keywords": "docxology-line-set, python, reproducible-research, research-instrument",
@@ -1960,6 +2075,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--silver_line.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-05T19:02:53Z",
             "dateModified": "2026-12-03T16:50:51Z",
@@ -1977,6 +2093,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--template_advanced_literature_review.html",
             "dateCreated": "2026-07-23T16:24:06Z",
             "dateModified": "2026-12-04T00:19:05Z",
             "keywords": "arxiv, bibliometrics, literature-review, networkx, openalex, pytest, python, reproducible-research, research-template, uv",
@@ -1994,6 +2111,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--crescent-city-intel.html",
             "dateCreated": "2026-07-23T00:29:46Z",
             "dateModified": "2026-12-03T19:45:05Z",
             "keywords": "bun, california, chromadb, civic-tech, local-government, municipal-code, noaa, open-data, playwright, rag, tsunami",
@@ -2011,6 +2129,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--region-intel.html",
             "dateCreated": "2026-10-30T21:57:19Z",
             "dateModified": "2026-12-03T21:30:31Z",
             "keywords": "civic-tech, open-data, osint, rag, regional-intelligence, typescript"
@@ -2026,6 +2145,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TeX",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--davis-ca-intel.html",
             "dateCreated": "2026-10-30T21:54:41Z",
             "dateModified": "2026-12-03T19:57:39Z",
             "keywords": "civic-tech, davis-california, open-data, regional-intelligence, yolo-county",
@@ -2042,6 +2162,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--rikishi.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-10-20T00:57:09Z",
             "dateModified": "2026-12-03T11:12:22Z",
@@ -2060,6 +2181,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--math4wisdom-superhuman-docs-archive.html",
             "dateCreated": "2026-08-09T01:50:44Z",
             "dateModified": "2026-12-03T02:13:42Z",
             "keywords": "archival, content-addressing, data-extraction, documentation, mcp, nodejs, web-scraping"
@@ -2075,6 +2197,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--docxplus.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-13T17:50:20Z",
             "dateModified": "2026-12-02T16:18:16Z",
@@ -2093,6 +2216,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TeX",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--agentic_os_security.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-11T01:04:26Z",
             "dateModified": "2026-12-04T00:18:08Z",
@@ -2110,6 +2234,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--fractiskills.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-10T21:10:46Z",
             "dateModified": "2026-12-03T18:05:05Z",
@@ -2128,6 +2253,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--multi-time.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-25T17:38:44Z",
             "dateModified": "2026-12-04T00:16:30Z",
@@ -2144,6 +2270,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--dicklesworthstone_meta_operator.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-03T15:48:34Z",
             "dateModified": "2026-11-27T04:19:37Z",
@@ -2161,6 +2288,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--skillarum.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-09T00:28:24Z",
             "dateModified": "2026-11-27T02:28:39Z",
@@ -2178,6 +2306,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--nockchain-migration.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-08T21:29:18Z",
             "dateModified": "2026-12-03T02:27:44Z",
@@ -2194,6 +2323,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--omnilatticetextbook.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-09-08T22:27:05Z",
             "dateModified": "2026-12-03T19:59:17Z",
@@ -2210,6 +2340,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--antropy.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-10-09T19:12:20Z",
             "dateModified": "2026-12-04T00:21:30Z",
@@ -2228,6 +2359,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--reason.html",
             "dateCreated": "2026-10-10T00:32:03Z",
             "dateModified": "2026-12-03T16:41:34Z",
             "keywords": "peer-review, philosophy-of-science, reasoning, scientific-review"
@@ -2243,6 +2375,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--daf-okn.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-09-26T00:34:45Z",
             "dateModified": "2026-12-03T11:45:14Z",
@@ -2260,6 +2393,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--active_inference_meta_pragmatic.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-06-12T13:44:26Z",
             "dateModified": "2026-12-03T18:34:48Z",
@@ -2277,6 +2411,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--activeinferencesynthetic.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-07-08T15:43:38Z",
             "dateModified": "2026-12-03T20:37:17Z",
@@ -2293,6 +2428,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--active_assembly_theory_and_practice.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-13T15:57:18Z",
             "dateModified": "2026-12-03T10:13:33Z",
@@ -2310,6 +2446,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--thanks_for_nothing.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-10-22T21:11:49Z",
             "dateModified": "2026-12-03T21:30:31Z",
@@ -2327,6 +2464,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blakean_entomology.html",
             "dateCreated": "2026-10-28T17:35:41Z",
             "dateModified": "2026-12-04T00:18:07Z",
             "keywords": "corpus-analysis, digital-humanities, entomology, invertebrates, literary-studies, reproducible-research, william-blake"
@@ -2342,6 +2480,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blakean_federalism.html",
             "dateCreated": "2026-10-23T22:04:12Z",
             "dateModified": "2026-12-04T00:18:13Z",
             "keywords": "corpus-analysis, digital-humanities, federalism, non-domination, political-theory, reproducible-research, william-blake"
@@ -2357,6 +2496,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TeX",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blake_bimetalism.html",
             "dateCreated": "2026-06-12T13:45:46Z",
             "dateModified": "2026-12-03T23:04:35Z"
         },
@@ -2371,6 +2511,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--blake_fourfold_synergetics.html",
             "dateCreated": "2026-07-15T12:57:38Z",
             "dateModified": "2026-12-04T00:33:13Z"
         },
@@ -2385,6 +2526,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--pragmatism_blake.html",
             "dateCreated": "2026-06-12T13:49:51Z",
             "dateModified": "2026-12-03T07:08:59Z"
         },
@@ -2399,6 +2541,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--reno-nv-intel.html",
             "dateCreated": "2026-11-01T23:05:35Z",
             "dateModified": "2026-12-03T02:27:44Z",
             "keywords": "civic-tech, open-data, regional-intelligence, reno-nevada",
@@ -2415,6 +2558,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--wislim-audit.html",
             "dateCreated": "2026-11-03T16:40:47Z",
             "dateModified": "2026-12-02T22:16:35Z",
             "keywords": "audit, critical-review, python, red-team, research-integrity"
@@ -2430,6 +2574,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-a_view_to_a_kill.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:25:39Z",
             "dateModified": "2026-11-27T02:16:54Z",
@@ -2446,6 +2591,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-api.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:25:46Z",
             "dateModified": "2026-12-04T00:18:14Z",
@@ -2462,6 +2608,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-casino_royale_1967.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:31Z",
             "dateModified": "2026-12-04T00:18:14Z",
@@ -2478,6 +2625,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-casino_royale_2006.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:38Z",
             "dateModified": "2026-11-30T11:38:06Z",
@@ -2494,6 +2642,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-cli.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:25:54Z",
             "dateModified": "2026-11-27T02:11:46Z",
@@ -2510,6 +2659,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-coordinator.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:01Z",
             "dateModified": "2026-12-04T00:18:21Z",
@@ -2526,6 +2676,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-diamonds_are_forever.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:46Z",
             "dateModified": "2026-12-04T00:18:21Z",
@@ -2542,6 +2693,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-die_another_day.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:53Z",
             "dateModified": "2026-11-27T02:17:00Z",
@@ -2558,6 +2710,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-dr_no.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:01Z",
             "dateModified": "2026-11-30T14:35:18Z",
@@ -2574,6 +2727,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-for_your_eyes_only.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:09Z",
             "dateModified": "2026-12-01T23:51:14Z",
@@ -2590,6 +2744,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-from_russia_with_love.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:18Z",
             "dateModified": "2026-12-04T00:18:22Z",
@@ -2606,6 +2761,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-goldeneye.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:26Z",
             "dateModified": "2026-12-04T00:18:29Z",
@@ -2622,6 +2778,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-goldfinger.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:33Z",
             "dateModified": "2026-11-30T14:31:39Z",
@@ -2638,6 +2795,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-licence_to_kill.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:41Z",
             "dateModified": "2026-12-04T00:18:29Z",
@@ -2654,6 +2812,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-live_and_let_die.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:49Z",
             "dateModified": "2026-11-30T14:35:24Z",
@@ -2670,6 +2829,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-moonraker.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:27:56Z",
             "dateModified": "2026-12-04T00:18:30Z",
@@ -2686,6 +2846,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-never_say_never_again.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:04Z",
             "dateModified": "2026-12-04T00:24:12Z",
@@ -2702,6 +2863,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-no_time_to_die.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:13Z",
             "dateModified": "2026-12-04T00:18:39Z",
@@ -2718,6 +2880,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-octopussy.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:20Z",
             "dateModified": "2026-11-27T02:19:15Z",
@@ -2734,6 +2897,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-on_her_majestys_secret_service.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:28Z",
             "dateModified": "2026-11-27T02:19:15Z",
@@ -2750,6 +2914,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-ops.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:09Z",
             "dateModified": "2026-11-30T11:38:24Z",
@@ -2766,6 +2931,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-orchestrator.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:17Z",
             "dateModified": "2026-12-04T00:18:40Z",
@@ -2782,6 +2948,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-quantum_of_solace.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:36Z",
             "dateModified": "2026-11-30T14:31:50Z",
@@ -2798,6 +2965,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-skyfall.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:45Z",
             "dateModified": "2026-11-30T11:38:29Z",
@@ -2814,6 +2982,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-spectre.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:28:52Z",
             "dateModified": "2026-12-04T00:18:39Z",
@@ -2830,6 +2999,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-the_living_daylights.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:00Z",
             "dateModified": "2026-11-27T02:19:21Z",
@@ -2846,6 +3016,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-the_man_with_the_golden_gun.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:07Z",
             "dateModified": "2026-11-30T11:38:39Z",
@@ -2862,6 +3033,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-the_spy_who_loved_me.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:15Z",
             "dateModified": "2026-12-04T00:18:46Z",
@@ -2878,6 +3050,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-the_world_is_not_enough.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:23Z",
             "dateModified": "2026-11-30T11:38:45Z",
@@ -2894,6 +3067,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-thunderball.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:33Z",
             "dateModified": "2026-11-27T02:19:28Z",
@@ -2910,6 +3084,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-tomorrow_never_dies.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:42Z",
             "dateModified": "2026-11-30T11:38:51Z",
@@ -2926,6 +3101,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-utilities.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:26:24Z",
             "dateModified": "2026-12-04T00:18:46Z",
@@ -2942,6 +3118,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/docxology--bond-you_only_live_twice.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-11T23:29:50Z",
             "dateModified": "2026-11-27T02:19:30Z",
@@ -2958,6 +3135,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--activeinferencejournal.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-11-07T14:26:39Z",
             "dateModified": "2026-12-01T00:15:38Z",
@@ -2977,6 +3155,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--fundamentals.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-03-19T17:35:28Z",
             "dateModified": "2026-12-03T23:02:15Z",
@@ -2994,6 +3173,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--generalized_notation_notation.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2023-04-02T19:45:34Z",
             "dateModified": "2026-12-03T22:51:44Z",
@@ -3012,6 +3192,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--activeblockference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2022-02-18T17:54:38Z",
             "dateModified": "2026-11-30T21:03:33Z",
@@ -3028,6 +3209,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_inferants.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2024-04-04T19:21:29Z",
             "dateModified": "2026-12-03T01:03:00Z",
@@ -3045,6 +3227,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--cognitive.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-02-17T17:46:31Z",
             "dateModified": "2026-12-01T11:05:41Z",
@@ -3061,6 +3244,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--geo_infer.html",
             "license": "https://spdx.org/licenses/AGPL-3.0.html",
             "dateCreated": "2025-05-13T14:17:56Z",
             "dateModified": "2026-12-02T15:25:43Z",
@@ -3078,6 +3262,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_ontology.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2021-03-01T16:12:21Z",
             "dateModified": "2026-12-03T19:20:53Z",
@@ -3095,6 +3280,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--cerebrum.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2025-04-07T22:46:41Z",
             "dateModified": "2026-12-02T23:14:33Z",
@@ -3113,6 +3299,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--symposium.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-11-05T19:42:21Z",
             "dateModified": "2026-12-01T01:39:01Z",
@@ -3130,6 +3317,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--courses.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-02-08T19:49:40Z",
             "dateModified": "2026-12-02T23:00:12Z",
@@ -3146,6 +3334,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--journal_utilities.html",
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2022-11-07T14:21:08Z",
             "dateModified": "2026-12-02T15:36:18Z",
@@ -3163,6 +3352,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--activeinferencecategorytheory.html",
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2023-05-12T16:23:23Z",
             "dateModified": "2026-12-03T11:30:56Z",
@@ -3179,6 +3369,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--aeos.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-03-01T00:25:54Z",
             "dateModified": "2026-12-03T10:57:25Z",
@@ -3196,6 +3387,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Julia",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--parr_et_al_2022_actinf_textbook.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-04-29T13:45:33Z",
             "dateModified": "2026-12-01T00:16:55Z",
@@ -3212,6 +3404,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--research-discovery-engine.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2025-03-14T16:00:58Z",
             "dateModified": "2026-12-01T01:42:17Z",
@@ -3231,6 +3424,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--start.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2024-12-15T22:23:59Z",
             "dateModified": "2026-12-03T22:56:29Z",
@@ -3248,6 +3442,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--act_inf_metaanalysis.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-04-07T20:10:34Z",
             "dateModified": "2026-12-01T00:17:28Z",
@@ -3265,6 +3460,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Jupyter Notebook",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--knowledge-engineering.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-02-09T13:07:24Z",
             "dateModified": "2026-12-03T10:47:35Z",
@@ -3283,6 +3479,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--fep_formal.html",
             "dateCreated": "2026-04-14T13:33:35Z",
             "dateModified": "2026-12-03T22:11:17Z",
             "keywords": "active-inference, bayesian-mechanics, formal-verification, free-energy-principle, information-geometry, lean4, theorem-proving",
@@ -3300,6 +3497,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--biofirm.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-10-31T14:24:22Z",
             "dateModified": "2026-12-01T01:47:13Z",
@@ -3316,6 +3514,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--pymcp.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-05-12T14:40:06Z",
             "dateModified": "2026-12-03T22:21:29Z",
@@ -3333,6 +3532,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--policy_entanglement.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-05-27T21:43:07Z",
             "dateModified": "2026-12-01T01:41:42Z",
@@ -3351,6 +3551,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--on_policy_distillation.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-18T12:10:13Z",
             "dateModified": "2026-12-03T13:23:22Z",
@@ -3368,6 +3569,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--actinf_rxinfer.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-02-15T14:09:56Z",
             "dateModified": "2026-11-30T21:21:37Z",
@@ -3384,6 +3586,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--cogant.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-06-15T15:28:56Z",
             "dateModified": "2026-12-03T10:34:12Z",
@@ -3401,6 +3604,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_skillference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:27:58Z",
             "dateModified": "2026-12-01T01:39:58Z",
@@ -3419,6 +3623,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--noorg.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2025-04-22T12:27:15Z",
             "dateModified": "2026-12-03T22:56:22Z",
@@ -3435,6 +3640,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Jupyter Notebook",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--gen24.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-08-19T19:09:18Z",
             "dateModified": "2026-11-30T12:16:54Z",
@@ -3451,6 +3657,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Jupyter Notebook",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--activeinferenceimplementations.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-11-09T13:10:36Z",
             "dateModified": "2026-12-01T00:15:26Z",
@@ -3467,6 +3674,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--atlas.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2024-08-21T20:33:41Z",
             "dateModified": "2026-12-02T15:13:56Z",
@@ -3482,6 +3690,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--bots.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2022-12-31T19:59:14Z",
             "dateModified": "2026-12-01T00:14:20Z",
@@ -3498,6 +3707,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--garden-of-iris.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2023-04-15T17:32:25Z",
             "dateModified": "2026-12-03T10:52:36Z",
@@ -3513,6 +3723,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--gen25.html",
             "license": "https://spdx.org/licenses/CC0-1.0.html",
             "dateCreated": "2025-03-14T16:00:39Z",
             "dateModified": "2026-11-25T01:02:51Z",
@@ -3529,6 +3740,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--isss.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2024-03-22T16:46:52Z",
             "dateModified": "2026-11-19T21:08:29Z",
@@ -3545,6 +3757,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_fractal_rabbit.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-13T01:15:55Z",
             "dateModified": "2026-12-01T01:41:59Z",
@@ -3563,6 +3776,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--fep_evolution.html",
             "license": "https://spdx.org/licenses/Apache-2.0.html",
             "dateCreated": "2026-11-29T18:48:46Z",
             "dateModified": "2026-12-03T23:52:59Z",
@@ -3581,6 +3795,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--step_by_step_active_inference.html",
             "license": "https://spdx.org/licenses/GPL-2.0.html",
             "dateCreated": "2026-11-30T04:42:05Z",
             "dateModified": "2026-12-03T01:19:54Z",
@@ -3599,6 +3814,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "HTML",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_fedference.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-08-09T19:00:08Z",
             "dateModified": "2026-12-03T22:56:38Z",
@@ -3616,6 +3832,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_power.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-07-30T01:13:17Z",
             "dateModified": "2026-12-01T01:34:52Z",
@@ -3633,6 +3850,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_un0.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-07-17T19:13:52Z",
             "dateModified": "2026-12-01T00:14:31Z",
@@ -3648,6 +3866,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--working_groups.html",
             "license": "https://spdx.org/licenses/CC-BY-4.0.html",
             "dateCreated": "2026-09-25T20:09:48Z",
             "dateModified": "2026-12-01T00:17:17Z",
@@ -3665,6 +3884,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "Python",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_language_model.html",
             "dateCreated": "2026-09-28T00:12:03Z",
             "dateModified": "2026-12-03T22:51:38Z",
             "keywords": "active-inference, bayesian-inference, claims-ledger, computational-linguistics, discrete-state-space, free-energy-principle, gate-audit, generalized-notation-notation, generative-model, gnn, language-model, lean4, phonology, pymdp, reproducibility",
@@ -3681,6 +3901,7 @@
                 "name": "Daniel Ari Friedman"
             },
             "programmingLanguage": "TypeScript",
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_battleship.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-10-23T15:55:50Z",
             "dateModified": "2026-12-03T22:58:53Z",
@@ -3698,6 +3919,7 @@
                 "@type": "Person",
                 "name": "Daniel Ari Friedman"
             },
+            "mainEntityOfPage": "https://danielarifriedman.com/software/activeinferenceinstitute--.github.html",
             "license": "https://spdx.org/licenses/MIT.html",
             "dateCreated": "2026-11-05T16:40:30Z",
             "dateModified": "2026-12-03T05:09:59Z",

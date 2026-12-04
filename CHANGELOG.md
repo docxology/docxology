@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Publication years and project pages
+
+- Add publication year archives and sort the bibliography by first publication or latest dated edition.
+- Give curated software projects their own pages with release, citation, and documentation links. Show source-backed screenshots and figures where available.
+- Include the year archives and project pages in generation, search, and sitemap validation. Verify their deployed HTML and the sitemap against the Pages artifact.
+
 ## 2026-12-03 — Publications, software releases, and discovery
 
 - Add publication records for FOLIO, h3-dymaxion, Frontier Studio, and The Frontier Handbook, with versioned source and citation links.

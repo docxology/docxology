@@ -96,10 +96,12 @@ SOFTWARE_CATALOG_INPUTS = (
     "pages/BIBLIOGRAPHY.md",
     "data/work-identifiers.json",
     "code/src/software_table.py",
+    "code/src/software_project_pages.py",
     "code/src/work_identifiers.py",
     "code/templates/software.html.tmpl",
     "data/github-repositories.json",
 )
+WORK_DATE_INPUTS = ("data/work-publication-history.json", "papers/*/metadata.json")
 
 LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
     # In-place source projection: output bytes cannot also be cache inputs.
@@ -112,6 +114,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Bibliography exports and works projection",
         (
+            *WORK_DATE_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -130,6 +133,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Publication HTML and JSON-LD",
         (
+            *WORK_DATE_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -330,6 +334,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Bibliography exports after paper documents",
         (
+            *WORK_DATE_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -350,6 +355,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Publication HTML and JSON-LD after paper documents",
         (
+            *WORK_DATE_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -367,6 +373,29 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ),
     ),
     GenerationStep(
+        "work-year-pages",
+        "build_work_years.py",
+        (),
+        ("--check",),
+        "Publication year archives",
+        ("data/works.json", "code/src/site_nav.py", "code/src/build_stamp.py"),
+    ),
+    GenerationStep(
+        "software-project-pages",
+        "build_software_project_pages.py",
+        (),
+        ("--check",),
+        "Curated software project pages and route manifest",
+        (
+            "data/works.json",
+            "data/github-repositories.json",
+            "data/software-project-media.json",
+            "pages/SOFTWARE.md",
+            "code/templates/software-project.html.tmpl",
+            "assets/software-projects/*",
+        ),
+    ),
+    GenerationStep(
         "work-pages",
         "build_work_pages.py",
         (),
@@ -376,6 +405,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "data/works.json",
             "pages/SOFTWARE.md",
             "code/src/software_table.py",
+            "code/src/software_project_pages.py",
+            "code/orchestrators/build_work_years.py",
             "data/scholar-pdf-projections.json",
             "data/work-identifiers.json",
             "pages/BIBLIOGRAPHY.md",
@@ -398,6 +429,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             ".gitignore",
             "code/orchestrators/build_work_pages.py",
             "code/src/paper_artifacts.py",
+            "code/src/paper_gallery.py",
             "code/src/publication_revisions.py",
             "code/src/archive_projection.py",
             "data/pages-archive-documents.json",
@@ -509,6 +541,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             ".gitignore",
             "code/orchestrators/build_paper_pages.py",
             "code/src/paper_artifacts.py",
+            "code/src/paper_gallery.py",
             "code/src/publication_revisions.py",
             "code/src/archive_projection.py",
             "data/pages-archive-documents.json",

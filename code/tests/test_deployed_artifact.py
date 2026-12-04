@@ -127,6 +127,15 @@ def test_changed_live_work_is_a_failure(deployed):
     assert failed == ["works/example.html"]
 
 
+def test_year_archives_and_software_detail_pages_enter_acceptance(deployed):
+    _, manifest_path, _ = deployed
+    manifest = json.loads(manifest_path.read_text())
+    pages = {"works/years/index.html", "works/years/2026.html", "software/docxology--example.html"}
+    manifest["included_files"].extend({"path": path, "bytes": 1, "sha256": "a" * 64} for path in pages)
+    planned, _, _ = verifier.acceptance_plan(manifest)
+    assert pages | {"sitemap.xml"} <= {item["path"] for item in planned}
+
+
 @pytest.mark.parametrize("target", RESEARCH_DESK_TARGETS)
 def test_changed_research_desk_asset_fails_live_acceptance(deployed, target):
     root, manifest_path, origin = deployed

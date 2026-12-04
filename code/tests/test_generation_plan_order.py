@@ -99,6 +99,8 @@ OUTPUTS: dict[str, tuple[str, ...]] = {
     ),
     "citation-cff": ("papers/*/CITATION.cff",),
     "work-pages": ("works/*.html", "data/work-enrichment.json"),
+    "work-year-pages": ("works/years/*.html",),
+    "software-project-pages": ("software/*.html", "data/software-project-pages-manifest.json"),
     "video-pages": (
         "videos/*.html",
         "data/videos.json",
@@ -242,6 +244,8 @@ def test_folded_in_steps_sit_in_dependency_order() -> None:
     assert POSITIONS["paper-documents"] < POSITIONS["export-bibliography-final"]
     assert POSITIONS["paper-documents"] < POSITIONS["sync-publications-final"]
     assert POSITIONS["current-counts"] < POSITIONS["sync-publications-final"]
+    assert POSITIONS["export-bibliography-final"] < POSITIONS["work-year-pages"] < POSITIONS["sitemap"]
+    assert POSITIONS["export-bibliography-final"] < POSITIONS["software-project-pages"] < POSITIONS["sitemap"]
 
 
 def test_integrity_tail_matches_the_documented_order() -> None:

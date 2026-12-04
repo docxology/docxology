@@ -25,6 +25,9 @@ from docxology_tools.artwork_pages import page_rel_path, sitemap_paths  # noqa: 
 
 from docxology_tools.report_paths import report_date_string  # noqa: E402
 from docxology_tools.redirect_stubs import declared_stubs  # noqa: E402
+from docxology_tools.software_project_pages import software_project_path  # noqa: E402
+from docxology_tools.software_table import iter_software_rows  # noqa: E402
+from build_work_years import year_archive_paths  # noqa: E402
 
 
 def loc(rel: str) -> str:
@@ -127,6 +130,20 @@ def generated_url_entry(
     return f"  <url><loc>{html.escape(loc(rel_path))}</loc><lastmod>{lastmod}</lastmod><changefreq>{changefreq}</changefreq><priority>{priority}</priority></url>"
 
 
+def catalog_routes(repo_root: Path) -> list[tuple[str, str, str]]:
+    """Promote only year and project routes produced from the public catalogs."""
+    routes: list[tuple[str, str, str]] = []
+    works = repo_root / "data/works.json"
+    if works.is_file():
+        paths = year_archive_paths(json.loads(works.read_text(encoding="utf-8"))["works"])
+        routes.extend((path, "monthly", "0.6") for path in paths)
+    software = repo_root / "pages/SOFTWARE.md"
+    if software.is_file():
+        paths = {software_project_path(row.url) for row in iter_software_rows(software)}
+        routes.extend((path, "monthly", "0.45") for path in sorted(paths - {""}))
+    return routes
+
+
 def sitemap_locs(
     lastmod: str | None = None, *, repo_root: Path = REPO_ROOT
 ) -> list[str]:
@@ -135,6 +152,7 @@ def sitemap_locs(
     _ = date
     redirects = declared_stubs()
     locs = [loc(rel_path) for rel_path, _, _ in INDEX_PRIORITY_STATIC]
+    locs.extend(loc(rel_path) for rel_path, _, _ in catalog_routes(repo_root))
     works_dir = repo_root / "works"
     if works_dir.exists():
         for path in sorted(works_dir.glob("*.html")):
@@ -176,6 +194,7 @@ def render(lastmod: str | None = None, *, repo_root: Path = REPO_ROOT) -> str:
     entries = [
         url_entry(*row, date, repo_root=repo_root) for row in INDEX_PRIORITY_STATIC
     ]
+    entries.extend(url_entry(*row, date, repo_root=repo_root) for row in catalog_routes(repo_root))
     works_dir = repo_root / "works"
     if works_dir.exists():
         for path in sorted(works_dir.glob("*.html")):

@@ -23,6 +23,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.site_facts import generated_date  # noqa: E402
+from docxology_tools.software_project_pages import software_project_path  # noqa: E402
 from docxology_tools.software_table import (  # noqa: E402
     SoftwareRow,
     material_links,
@@ -160,6 +161,8 @@ def main_entity_object(
     }
     if row.language:
         obj["programmingLanguage"] = row.language
+    if project := software_project_path(row.url):
+        obj["mainEntityOfPage"] = f"https://danielarifriedman.com/{project}"
     repo = (repos_by_url or {}).get((row.url or "").rstrip("/"))
     if repo:
         spdx = repo.get("license")
@@ -239,7 +242,16 @@ def render_repo_card(row: SoftwareRow, *, show_updated: bool, work_url: str = ""
     fragment = software_catalog_fragment(row.url)
     card_id = f' id="{fragment}"' if fragment else ""
     description = description_html(row.description_raw, work_url=work_url)
-    return f"""            <div class=\"repo-card\"{card_id}>\n                <div class=\"repo-header\">\n                    <a href=\"{html.escape(row.url, quote=True)}\" class=\"repo-title\">{html.escape(row.name)}</a>\n                    <span class=\"repo-stars\">⭐ {row.stars}</span>\n                </div>\n                <p class=\"repo-desc\">{description}</p>\n                <div class=\"repo-meta\"><span class=\"repo-lang\"><span class=\"lang-dot lang-{lang_class}\"></span>{html.escape(lang)}</span>{updated}</div>\n            </div>"""
+    project = software_project_path(row.url)
+    source = f'<a href="{html.escape(row.url, quote=True)}" aria-label="{html.escape(row.name, quote=True)} on GitHub">GitHub</a>' if project else ""
+    return f"""            <div class=\"repo-card\"{card_id}>
+                <div class=\"repo-header\">
+                    <a href=\"{html.escape(project or row.url, quote=True)}\" class=\"repo-title\">{html.escape(row.name)}</a>
+                    <span class=\"repo-stars\">⭐ {row.stars}</span>
+                </div>
+                <p class=\"repo-desc\">{description}</p>
+                <div class=\"repo-meta\"><span class=\"repo-lang\"><span class=\"lang-dot lang-{lang_class}\"></span>{html.escape(lang)}</span>{updated}{source}</div>
+            </div>"""
 
 
 def render_grid(

@@ -1,0 +1,117 @@
+{
+  "schema_version": "SoftwareProjectMedia.v1",
+  "projects": {
+    "docxology/Frontier_Studio": [
+      {
+        "path": "assets/software-projects/frontier-studio-three-views.png",
+        "source": "https://github.com/docxology/Frontier_Studio/blob/83b1e2606f3a9f406da1af59fb1853c4a6c1379a/docs/manuscript/Frontier_Studio_Architecture/output/figures/fig_triple.png",
+        "alt": "Three views show the same pixel-art crossroads from above, behind the player, and at eye level.",
+        "caption": "Top-down, chase, and first-person views of the same Frontier Studio simulation state.",
+        "license": "Apache-2.0",
+        "license_source": "https://github.com/docxology/Frontier_Studio/blob/83b1e2606f3a9f406da1af59fb1853c4a6c1379a/LICENSE",
+        "license_path": "assets/software-projects/licenses/frontier-studio.txt",
+        "attribution": "Copyright 2026 Daniel Ari Friedman",
+        "width": 1840,
+        "height": 462,
+        "sha256": "1b0c3ea1b4cbd48fcb50c2b739d3b7397bfb080bb403075dce820d15b2d4ca6e"
+      },
+      {
+        "source": "https://github.com/docxology/Frontier_Studio/blob/83b1e2606f3a9f406da1af59fb1853c4a6c1379a/docs/manuscript/Frontier_Studio_Architecture/output/figures/fig_ar_plate2.png",
+        "caption": "The Frontier Studio architecture paper maps one exploration value to five visual parameters."
+      }
+    ],
+    "docxology/Cascadian_Synergetics": [
+      {
+        "path": "assets/software-projects/cascadian-synergetics-lookout-rise.webp",
+        "source": "https://github.com/docxology/Cascadian_Synergetics/blob/6e45e00aa744ce2a95f56e363c36ded32aaad5e1/docs/images/field-station-lookout.jpg",
+        "alt": "At Lookout Rise, a mountain rises above the fog and a ranger's lantern glows near a redwood.",
+        "caption": "The field station patrol at Lookout Rise, captured from the released browser game.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/Cascadian_Synergetics/blob/6e45e00aa744ce2a95f56e363c36ded32aaad5e1/LICENSE",
+        "license_path": "assets/software-projects/licenses/cascadian-synergetics.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 1440,
+        "height": 900,
+        "sha256": "791dfa54fe65a891d6ec0710e2c00dda187a6e9ce9181e500cf8d61cc8c8b024",
+        "source_sha256": "6778d3b995406b13ddc1df4e173dd22674e4aabcf58bd21fd6c9dff054757950"
+      },
+      {
+        "source": "https://github.com/docxology/Cascadian_Synergetics/blob/6e45e00aa744ce2a95f56e363c36ded32aaad5e1/docs/images/storybook-lattice.jpg",
+        "caption": "The storybook patrol at Cathedral Ring, with a tetrahedron marked in the lattice."
+      }
+    ],
+    "docxology/h3-dymaxion": [
+      {
+        "path": "assets/software-projects/h3-dymaxion-map-routes.webp",
+        "source": "https://github.com/docxology/h3-dymaxion/blob/90cf4cebbde493521f62861540dcb40287d786cf/docs/manuscript/figures/map-routes.png",
+        "alt": "One resolution-zero H3 cell appears as a polygon in geographic coordinates and as colored pieces across the Dymaxion net.",
+        "caption": "The manuscript compares a cell's geographic vertices with its projected path, split at a Dymaxion seam.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/h3-dymaxion/blob/90cf4cebbde493521f62861540dcb40287d786cf/LICENSE",
+        "license_path": "assets/software-projects/licenses/h3-dymaxion.txt",
+        "attribution": "Copyright (c) 2024 H3-Dymaxion Contributors",
+        "width": 1440,
+        "height": 552,
+        "sha256": "18a24cddd3bd36f34018f2b662469430561cac0ef6a92103de453aeef8f1feb3",
+        "source_sha256": "fbe49072112fec408b9e84f850adb835826e21c5a715026cbe7594e7261230e8"
+      }
+    ],
+    "ActiveInferenceInstitute/Generalized_Notation_Notation": [
+      {
+        "path": "assets/software-projects/gnn-graphical-abstract.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/blob/574a43ed25670d52e1e6c0a8418ab25cb2f47041/output/figures/gnn_graphical_abstract.png",
+        "alt": "A pipeline diagram connects a plain-text GNN model to parsing, validation, rendering, execution, analysis, and interchange.",
+        "caption": "The v6.0.0 graphical abstract traces the path from a GNN document to backend artifacts and cross-repository checks.",
+        "license": "CC-BY-4.0",
+        "license_source": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/blob/574a43ed25670d52e1e6c0a8418ab25cb2f47041/LICENSES/CC-BY-4.0.txt",
+        "license_path": "assets/software-projects/licenses/gnn.txt",
+        "attribution": "Copyright 2023–2026 Daniel Ari Friedman",
+        "width": 1440,
+        "height": 625,
+        "sha256": "4d70404b9ece9166345b1bc9a195ae6253aa0e56aa9ee8b76a498f57a5b912a0",
+        "source_sha256": "5061f8713737f4efc76299f1808deb544b0b73b92b1e2138a4f04ea8ae71c189"
+      }
+    ],
+    "docxology/py-CIPro": [
+      {
+        "path": "assets/software-projects/py-cipro-graphical-abstract.webp",
+        "source": "https://github.com/docxology/py-CIPro/blob/2d1dc2eef1a2ba9777b488a0c8617ec1a19e271c/src/py_cipro/research_data/graphical-abstract.png",
+        "alt": "Two Calabi–Yau threefold records share Hodge numbers and have different line-bundle index greatest common divisors.",
+        "caption": "The graphical abstract illustrates how py-CIPro distinguishes two matched records in the CIPro archive.",
+        "license": "GPL-3.0-only",
+        "license_source": "https://github.com/docxology/py-CIPro/blob/2d1dc2eef1a2ba9777b488a0c8617ec1a19e271c/LICENSE",
+        "license_path": "assets/software-projects/licenses/py-cipro.txt",
+        "attribution": "Daniel Ari Friedman, py-CIPro v0.9.3",
+        "width": 1440,
+        "height": 967,
+        "sha256": "ca53cc006bc5c2fd5be6f926ed51fee4ac7b103940f72ae2664146930677ff92",
+        "source_sha256": "05e13e6812be405b9a69ee221e2e5c3f91148c9d69791dcef6edf5038fa2e8fe"
+      }
+    ],
+    "docxology/Digi-PPPiP": [
+      {
+        "path": "assets/software-projects/digi-pppip-coupled-dynamics.png",
+        "source": "https://github.com/docxology/Digi-PPPiP/blob/b385f0e8f7e94f64117421412f9278c16d575877/web-app/screenshots/02-metrics-dashboard.png",
+        "alt": "The Coupled Dynamics panel displays bar indicators for variational free energy, inter-brain synchrony, and narrative entropy.",
+        "caption": "The metrics panel uses simulated example values for the drawing demo.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/Digi-PPPiP/blob/b385f0e8f7e94f64117421412f9278c16d575877/LICENSE",
+        "license_path": "assets/software-projects/licenses/digi-pppip.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 320,
+        "height": 280,
+        "sha256": "bd6be206b25211e50947fb4803ea4f07946d73d8771e988bd7d2d882151da00c"
+      },
+      {
+        "source": "https://github.com/docxology/Digi-PPPiP/blob/b385f0e8f7e94f64117421412f9278c16d575877/web-app/screenshots/01-main-canvas.png",
+        "caption": "The drawing canvas pairs pen controls with a panel of illustrative simulated values."
+      }
+    ],
+    "docxology/FOLIO": [
+      {
+        "source": "https://github.com/docxology/FOLIO/blob/e076f35ba1d0813de5ad3173a01fe10ae2387e77/docs/figures/folio-architecture-overview.svg",
+        "caption": "FOLIO architecture overview on GitHub"
+      }
+    ]
+  }
+}

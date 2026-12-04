@@ -40,6 +40,7 @@ COMMON_INPUTS = (
     "papers/Example/manuscript.PDF",
     "papers/Example/images/page1.png",
     "code/src/paper_artifacts.py",
+    "code/src/paper_gallery.py",
     "code/src/site_nav.py",
     "code/src/archive_projection.py",
     "data/pages-archive-documents.json",
@@ -60,6 +61,8 @@ def _seed_page_inputs(tmp_path, step):
         "code/src/author_entities.py",
         "pages/SOFTWARE.md",
         "code/src/software_table.py",
+        "code/src/software_project_pages.py",
+        "code/orchestrators/build_work_years.py",
         "code/src/metadata_templates.py",
         f"code/orchestrators/{step.script}",
     ):

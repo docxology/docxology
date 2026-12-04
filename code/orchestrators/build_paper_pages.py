@@ -9,7 +9,6 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
@@ -35,6 +34,7 @@ from docxology_tools.site_nav import (  # noqa: E402
 )
 
 from docxology_tools.paper_artifacts import PaperResources, source_paths  # noqa: E402
+from docxology_tools.paper_gallery import figure_gallery_html  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_html  # noqa: E402
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
 from build_work_pages import abstract_source_html, enrichment_map, release_pdf_list_item  # noqa: E402
@@ -138,58 +138,7 @@ def image_gallery_link(
     resources = resources or PaperResources.load(
         REPO_ROOT, folder.relative_to(REPO_ROOT).as_posix()
     )
-    img_files = resources.images
-    if not img_files:
-        return ""
-    count = len(img_files)
-    historical = resources.historical_image_source
-    # Show up to 6 thumbnail previews
-    thumbs = img_files[:6]
-    # Alt text names the work itself (not the folder id) so screen-reader
-    # users hear what the figure belongs to.
-    folder_title = work_title.strip() or folder.name
-    thumb_html = '<div class="image-thumbs">'
-    for img in thumbs:
-        # Extract page number from filename like "page10_img1.png" or "slide1_img1.png"
-        page_match = __import__("re").search(r"(page|slide)(\d+)", img.name)
-        if historical:
-            alt_text = (
-                f"Historical figure from {folder_title}, edition {historical['edition']}, "
-                f"source {historical['source_pdf']}"
-            )
-        else:
-            alt_text = f"Figure from {folder_title}"
-        if page_match:
-            alt_text += f", {page_match.group(1)} {page_match.group(2)}"
-        else:
-            alt_text += f" ({img.stem})"
-        raw_url = (
-            "https://raw.githubusercontent.com/docxology/docxology/main/"
-            + "/".join(
-                quote(part)
-                for part in (*folder.relative_to(REPO_ROOT).parts, "images", img.name)
-            )
-        )
-        tree_url = "https://github.com/docxology/docxology/tree/main/" + "/".join(
-            quote(part) for part in (*folder.relative_to(REPO_ROOT).parts, "images")
-        )
-        thumb_html += f'<a href="{h(tree_url)}" class="thumb-link"><img src="{h(raw_url)}" alt="{h(alt_text)}" loading="lazy"></a>'
-    thumb_html += "</div>"
-    more = f' <span class="muted">+{count - 6} more</span>' if count > 6 else ""
-    tree_url = "https://github.com/docxology/docxology/tree/main/" + "/".join(
-        quote(part) for part in (*folder.relative_to(REPO_ROOT).parts, "images")
-    )
-    label = "Extracted Images"
-    source_note = ""
-    if historical:
-        label = f"Historical figures (edition {historical['edition']})"
-        extraction = resources.file(historical["file"])
-        source_note = (
-            f'<span class="muted"> Source PDF: {h(historical["source_pdf"])}; '
-            f'extraction: <a href="{h(resources.url(extraction, prefix="../../"))}">'
-            f'{h(historical["file"])}</a>.</span>'
-        )
-    return f'<a class="btn btn-outline" href="{h(tree_url)}">{h(label)} ({count}) — GitHub</a>{more}{source_note}{thumb_html}'
+    return figure_gallery_html(resources, work_title)
 
 
 def required_links(folder: Path, resources: PaperResources | None = None) -> str:

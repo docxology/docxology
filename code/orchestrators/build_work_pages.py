@@ -51,6 +51,8 @@ from docxology_tools.paper_artifacts import (  # noqa: E402
     source_file,
     source_paths,
 )
+from docxology_tools.paper_gallery import figure_gallery_html  # noqa: E402
+from docxology_tools.software_project_pages import software_project_path_from_fragment  # noqa: E402
 from docxology_tools.software_table import iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
 from docxology_tools.citation_metadata import (  # noqa: E402
     citation_evidence_gap,
@@ -62,6 +64,7 @@ from docxology_tools.author_entities import (  # noqa: E402
     load_author_records,
     verified_author_types,
 )
+from build_work_years import archive_year_for  # noqa: E402
 
 
 def h(value: object) -> str:
@@ -803,6 +806,25 @@ def related_works_html(work: dict) -> str:
         </section>"""
 
 
+def initial_publication_date(work: dict, resources: PaperResources) -> str | None:
+    """Use the projected first-publication date before older citation-only data."""
+    if "publication_date" in work:
+        return work["publication_date"]
+    return publication_date(work, resources.metadata or {})
+
+
+def work_dates_html(work: dict, resources: PaperResources) -> str:
+    """Expose precision-preserving dates and the first-publication year route."""
+    items = []
+    if initial := initial_publication_date(work, resources):
+        items.append(f'First published <time datetime="{h(initial)}">{h(initial)}</time>')
+    if latest := work.get("latest_update_date"):
+        items.append(f'Latest documented update <time datetime="{h(latest)}">{h(latest)}</time>')
+    if year := archive_year_for(work):
+        items.append(f'<a href="years/{h(year)}.html">{h(year)} publication archive</a>')
+    return '<p class="muted work-dates">' + " · ".join(items) + "</p>" if items else ""
+
+
 def json_ld(work: dict) -> str:
     typ = (
         "ScholarlyArticle"
@@ -824,7 +846,6 @@ def json_ld(work: dict) -> str:
         "@id": f"https://danielarifriedman.com/works/{work['citation_key']}.html#work",
         "name": work["title"],
         "headline": work["title"],
-        "datePublished": publication_date(work, resources_for(work).metadata or {}),
         "url": f"https://danielarifriedman.com/works/{work['citation_key']}.html",
         "mainEntityOfPage": f"https://danielarifriedman.com/works/{work['citation_key']}.html",
         "isPartOf": {"@id": "https://danielarifriedman.com/#website"},
@@ -837,6 +858,11 @@ def json_ld(work: dict) -> str:
         "sameAs": same_as,
         "image": "https://danielarifriedman.com/og-publications.jpg",
     }
+    resources = resources_for(work)
+    if initial := initial_publication_date(work, resources):
+        data["datePublished"] = initial
+    if latest := work.get("latest_update_date"):
+        data["dateModified"] = latest
     if author := author_ld(work):
         data[work.get("contributor_role", "author")] = author
     if work.get("doi"):
@@ -880,7 +906,6 @@ def json_ld(work: dict) -> str:
     if work.get("license"):
         data["license"] = work["license"]
 
-    resources = resources_for(work)
     if resources.github_url:
         data["hasPart"] = {
             "@type": "CreativeWork",
@@ -1094,8 +1119,10 @@ def pdf_downloads_html(resources: PaperResources) -> str:
     if remote := resources.remote_primary_pdf:
         rows.append(
             f'<li><a href="{h(remote.url)}" type="application/pdf">{h(remote.name)}</a>'
-            f'<span class="muted"> PDF · Zenodo version {h(remote.version)} · '
-            f"{remote.bytes / (1024 * 1024):.2f} MiB</span></li>"
+            f'<span class="muted"> PDF · <a href="https://zenodo.org/records/{h(remote.record_id)}">'
+            f'Zenodo version {h(remote.version)}</a> · {remote.bytes / (1024 * 1024):.2f} MiB</span>'
+            f'<details><summary>PDF checksum</summary><p class="muted">SHA-256 '
+            f'<code>{h(remote.sha256)}</code></p></details></li>'
         )
     for pdf in resources.pdfs:
         size = pdf.stat().st_size / (1024 * 1024)
@@ -1195,32 +1222,22 @@ def render_work_page(work: dict) -> str:
         extras.append(
             f'<a class="btn btn-outline" href="{h(resources.docs_url)}">Paper documentation</a>'
         )
-    if resources.images:
-        historical = resources.historical_image_source
-        label = (
-            f"Historical figures (edition {historical['edition']}) on GitHub"
-            if historical
-            else "Figures on GitHub"
-        )
-        extras.append(
-            f'<a class="btn btn-outline" href="{h(resources.github_url + "/images")}">{h(label)}</a>'
-        )
-        if historical:
-            extraction = resources.file(historical["file"])
-            extras.append(
-                f'<span class="muted">Image source: {h(historical["source_pdf"])}; '
-                f'<a href="{h(resources.url(extraction))}">{h(historical["file"])}</a>.</span>'
-            )
+    figures_html = ""
+    if gallery := figure_gallery_html(resources, work["title"], work_page=True):
+        figures_html = f"""
+        <section class="section" id="figures" aria-labelledby="work-figures-title">
+            <div class="section-header"><h2 id="work-figures-title">Figure previews</h2><div class="section-divider"></div></div>
+            <div class="work-detail">{gallery}</div>
+        </section>"""
+        extras.append('<a class="btn btn-outline" href="#figures">Figure previews</a>')
     source_repo = source_repository_url(work.get("docs_path", ""), resources)
     if source_repo:
         extras.append(
             f'<a class="btn btn-outline" href="{h(source_repo)}">Associated software repository</a>'
         )
     for name, fragment in work.get("_catalog_software", ()):
-        extras.append(
-            f'<a class="btn btn-outline" href="../software.html#{h(fragment)}">'
-            f'{h(name)} in the software catalog</a>'
-        )
+        path = software_project_path_from_fragment(fragment) or f"software.html#{fragment}"
+        extras.append(f'<a class="btn btn-outline" href="../{h(path)}">{h(name)} software page</a>')
     extras_html = (
         '<div class="work-actions" role="group" aria-label="Documentation and related resources">'
         + "\n".join(extras)
@@ -1323,15 +1340,17 @@ def render_work_page(work: dict) -> str:
         + f"""
 {render_breadcrumb(breadcrumb_trail(work), depth=1)}
     <header class="work-hero">
-        <p class="eyebrow">{h(work["domain_name"])} · {h(work["type"])} · {h(work["year"])}</p>
+        <p class="eyebrow">{h(work["domain_name"])} · {h(work["type"])}</p>
         <h1>{h(work["title"])}</h1>
 {byline_html(work)}
         <p class="sub">{h(work.get("venue") or "Curated bibliography entry")}</p>
+{work_dates_html(work, resources)}
 {actions_html}
     </header>
     <main id="main" class="main">
 {detail_sections}
 {pdf_downloads_html(resources)}
+{figures_html}
         <section class="section section-alt">
             <div class="section-header"><h2>Citation</h2><p>Citation metadata follows the unified bibliography.</p><div class="section-divider"></div></div>
             <div class="cite-box">{h(citation_text(work))}</div>
@@ -1477,11 +1496,15 @@ def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
     visible = source_paths(REPO_ROOT)
     citations = load_bibtex_entries()
     software_by_paper: dict[str, list[tuple[str, str]]] = {}
+    software_by_repo: dict[str, tuple[str, str]] = {}
     for row in iter_software_rows():
         path = paper_path(row.description_raw)
         fragment = software_catalog_fragment(row.url)
-        if path and fragment:
-            software_by_paper.setdefault(path, []).append((row.name, fragment))
+        if fragment:
+            project = (row.name, fragment)
+            software_by_repo[row.url.rstrip("/").casefold()] = project
+            if path:
+                software_by_paper.setdefault(path, []).append(project)
     works = [
         {
             **work,
@@ -1510,7 +1533,11 @@ def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
     }
     relationships = related_catalog(works, enrichments, repositories)
     for w in works:
-        w["related"] = relationships[w["citation_key"]]
+        key = w["citation_key"]
+        w["related"] = relationships[key]
+        project = software_by_repo.get(repositories[key].casefold())
+        if project and project not in w["_catalog_software"]:
+            w["_catalog_software"] = (*w["_catalog_software"], project)
     outputs = {WORKS_DIR / "index.html": mark_generated_page(render_index(works))}
     html_outputs: list[Path] = [WORKS_DIR / "index.html"]
     # citation_key is the permanent public URL primitive (works/{key}.html). It must be

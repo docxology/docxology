@@ -82,6 +82,8 @@ def test_explicit_historical_gallery_labels_both_consumers_and_thumbnail_alts(ga
     assert "Historical figures (edition 0.1.0) on GitHub" in page
     assert "old.pdf" in page
     assert "full_text_v0.1.md" in page
+    assert 'href="https://zenodo.org/records/501">Zenodo version 0.5.0</a>' in page
+    assert '<summary>PDF checksum</summary>' in page
     assert {path.name: path.read_bytes() for path in (folder / "images").iterdir()} == before
 
 
@@ -98,6 +100,25 @@ def test_remote_primary_alone_does_not_assign_an_edition_to_images(gallery, monk
     page = _work_page(gallery, monkeypatch)
     assert ">Figures on GitHub</a>" in page
     assert "Historical figures" not in page
+
+
+def test_work_previews_are_bounded_and_link_each_exact_archived_image(gallery, monkeypatch):
+    _, folder, _ = gallery
+    images = folder / "images"
+    (images / "page00_img1.png").write_bytes(b"x" * (256 * 1024 + 1))
+    (images / "page12_img1.png").write_bytes(b"x")
+    (images / "page13_img1.png").write_bytes(b"x")
+
+    page = _work_page(gallery, monkeypatch)
+    gallery_section = page.split('id="figures"', 1)[1].split("</section>", 1)[0]
+    assert gallery_section.count('loading="lazy"') == 3
+    assert "page00_img1.png" not in gallery_section
+    assert "page13_img1.png" not in gallery_section
+    raw = "https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_Example/images"
+    assert f'href="{raw}/page10_img1.png"' in gallery_section
+    assert f'src="{raw}/page10_img1.png"' in gallery_section
+    assert 'alt="Historical figure from Example, edition 0.1.0, source old.pdf, page 10"' in gallery_section
+    assert 'href="https://github.com/docxology/docxology/tree/main/papers/2026_Example/images"' in gallery_section
 
 
 @pytest.mark.parametrize("failure", ("changed-text", "missing-text", "unsafe-path", "ambiguous-source", "unsafe-pdf"))

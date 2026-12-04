@@ -28,6 +28,8 @@ def publication_site(tmp_path_factory):
         {
             "num": number,
             "year": 2027 - number,
+            "publication_date": {1: "2026-01", 2: "2025-06-10", 3: "2024"}[number],
+            "latest_update_date": {1: None, 2: "2026-04-15", 3: "2025-05"}[number],
             "citation_key": name + "2026",
             "title": "Catalog " + name,
             "authors": ["Public Author"],
@@ -97,6 +99,52 @@ def _record_requests(page):
         lambda request: requests.append(request.url.split("/")[-1].split("?")[0]),
     )
     return requests
+
+
+def test_publication_date_and_update_sort_preserve_precision(publication_site):
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page(service_workers="block")
+        page.goto(publication_site + "/publications.html?sort=publication_date&dir=asc")
+        _wait_catalog(page)
+        titles = page.locator("#pub-tbody .td-title")
+        assert titles.all_text_contents() == ["Catalog gamma", "Catalog beta", "Catalog alpha"]
+        assert page.locator('#pub-tbody time[datetime="2026-01"]').inner_text() == "2026-01"
+
+        latest = page.locator('[data-sort-by="latest_update_date"]')
+        latest.click()
+        assert titles.all_text_contents() == ["Catalog beta", "Catalog gamma", "Catalog alpha"]
+        assert "sort=latest_update_date&dir=desc" in page.url
+        latest.click()
+        assert titles.all_text_contents() == ["Catalog gamma", "Catalog beta", "Catalog alpha"]
+        assert page.locator('#pub-tbody [aria-label="No dated update recorded"]').count() == 1
+        page.goto(publication_site + "/publications.html?sort=year&dir=desc")
+        _wait_catalog(page)
+        assert titles.all_text_contents() == ["Catalog alpha", "Catalog beta", "Catalog gamma"]
+        browser.close()
+
+
+def test_year_and_project_pages_are_linked_without_javascript(real_site):
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page(java_script_enabled=False, viewport={"width": 320, "height": 800})
+        page.goto(real_site + "/publications.html")
+        page.get_by_role("link", name="Browse by publication year", exact=True).click()
+        assert page.url.endswith("/works/years/")
+        page.locator('main a[href="2026.html"]').click()
+        assert page.get_by_role("heading", name="Publications from 2026").is_visible()
+        page.locator('main a[href^="../Friedman"]').first.click()
+        assert page.get_by_role("heading", level=1).is_visible()
+
+        page.goto(real_site + "/software.html")
+        page.locator('.repo-title[href="software/docxology--folio.html"]').click()
+        assert page.get_by_role("heading", name="FOLIO", exact=True).is_visible()
+        assert page.locator('a[href="https://github.com/docxology/FOLIO"]').first.is_visible()
+        browser.close()
 
 
 def _observe_enrichment_consumption(page):

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:40:13Z",
+  "generated_at": "2026-12-04T16:17:38Z",
   "source": "pages/BIBLIOGRAPHY.md",
   "schema_ref": "/data/agent-index.json#schemas/Work",
   "count": 243,
@@ -25,7 +25,9 @@
       "full_text_url": "/papers/2026_ReproducibleResearch/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 2,
@@ -46,7 +48,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 3,
@@ -69,7 +73,9 @@
       "full_text_url": "/papers/2026_BeforePragmatism/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 4,
@@ -92,7 +98,9 @@
       "full_text_url": "/papers/2026_Bimetalism/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 5,
@@ -115,7 +123,9 @@
       "full_text_url": "/papers/2026_CognitiveIntegrity/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 6,
@@ -136,7 +146,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 7,
@@ -159,7 +171,9 @@
       "full_text_url": "/papers/2026_DoorsOfPerception/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 8,
@@ -221,7 +235,9 @@
         "Newell, Dave",
         "Huembeli, Patrick",
         "Ramstead, Maxwell"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 9,
@@ -246,7 +262,9 @@
         "Die Schwarze Katze",
         "Djuwidja, Andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 10,
@@ -269,7 +287,9 @@
       "full_text_url": "/papers/2025_CEREBRUM/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 11,
@@ -292,7 +312,9 @@
       "full_text_url": "/papers/2025_AntStackComplexity/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 12,
@@ -315,7 +337,9 @@
       "full_text_url": "/papers/2025_EvoJump/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 13,
@@ -339,7 +363,9 @@
       "authors": [
         "Mikhailova, Alexandra",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 14,
@@ -362,7 +388,9 @@
       "full_text_url": "/papers/2025_MDKV/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 15,
@@ -385,7 +413,9 @@
       "full_text_url": "/papers/2025_MarkdownDecisionProcess/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 16,
@@ -408,7 +438,9 @@
       "full_text_url": "/papers/2025_CognitiveArtScience/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 17,
@@ -431,7 +463,9 @@
       "full_text_url": "/papers/2025_OnTime/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2025-04-07",
+      "latest_update_date": null
     },
     {
       "num": 18,
@@ -454,7 +488,9 @@
       "full_text_url": "/papers/2025_QuadMath/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 19,
@@ -481,7 +517,9 @@
         "Rahman, Shagor",
         "Baulin, Vladimir",
         "Pashea, Andrew"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 20,
@@ -504,7 +542,9 @@
       "full_text_url": "/papers/2025_Symergetics/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 21,
@@ -527,7 +567,9 @@
       "full_text_url": "/papers/2025_AgentAndNiche/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 22,
@@ -550,7 +592,9 @@
       "full_text_url": "/papers/2025_SystemsProcesses/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 23,
@@ -579,7 +623,9 @@
         "Murphy, Rachael",
         "Friedman, Daniel",
         "Pincus, David"
-      ]
+      ],
+      "publication_date": "2025-09-03",
+      "latest_update_date": null
     },
     {
       "num": 24,
@@ -632,7 +678,9 @@
         "David, Scott",
         "Alvarado, Sebastian",
         "Baker, Zach"
-      ]
+      ],
+      "publication_date": "2025-12-18",
+      "latest_update_date": null
     },
     {
       "num": 25,
@@ -655,7 +703,9 @@
       "full_text_url": "/papers/2025_AntStack/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 26,
@@ -684,7 +734,9 @@
         "Pashea, Andrew",
         "Rahman, Shagor",
         "Waldeck, Benedikt"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 27,
@@ -710,7 +762,9 @@
         "Zamora-López, Gorka",
         "Friedman, Daniel Ari",
         "Patow, Gustavo"
-      ]
+      ],
+      "publication_date": "2025-04-24",
+      "latest_update_date": null
     },
     {
       "num": 28,
@@ -734,7 +788,9 @@
       "authors": [
         "Iennaco, Maria Luiza",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 29,
@@ -770,7 +826,9 @@
         "Smékal, Jakub",
         "Tickles, Dean",
         "Vyatkin, Alex"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 31,
@@ -795,7 +853,9 @@
         "Mascarenhas, Mridula",
         "Friedman, Daniel Ari",
         "Cordes, Richard J"
-      ]
+      ],
+      "publication_date": "2024-05-16",
+      "latest_update_date": null
     },
     {
       "num": 32,
@@ -822,7 +882,9 @@
         "Harrison, Mark",
         "McMahon, Dino P.",
         "Buellesbach, Jan"
-      ]
+      ],
+      "publication_date": "2024-07-31",
+      "latest_update_date": null
     },
     {
       "num": 33,
@@ -845,7 +907,9 @@
       "full_text_url": "/papers/2024_DigitalTwins/full_text.md",
       "authors": [
         "Cordes, RJ"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 34,
@@ -869,7 +933,9 @@
       "authors": [
         "Dehouche, Nassim",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 35,
@@ -900,7 +966,9 @@
         "Jassal, Parishrut",
         "Trois, Celio",
         "Minchin, Jonathan"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 36,
@@ -933,7 +1001,9 @@
         "Ramstead, Maxwell",
         "Clippinger, John",
         "Frith, Christopher D."
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 37,
@@ -957,7 +1027,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Tickles, Dean"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 38,
@@ -980,7 +1052,9 @@
       "full_text_url": "/papers/2024_MathArtBlake/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 39,
@@ -1003,7 +1077,9 @@
       "full_text_url": "/papers/2024_SensemakingFederation/full_text.md",
       "authors": [
         "Sensemaking Scenius"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 40,
@@ -1031,7 +1107,9 @@
         "Friedman, Daniel Ari",
         "Friston, Karl",
         "Ramstead, Maxwell J. D."
-      ]
+      ],
+      "publication_date": "2024-03-29",
+      "latest_update_date": null
     },
     {
       "num": 41,
@@ -1084,7 +1162,9 @@
         "David, Scott",
         "Alvarado, Sebastian",
         "Baker, Zach"
-      ]
+      ],
+      "publication_date": "2024-11-12",
+      "latest_update_date": null
     },
     {
       "num": 42,
@@ -1107,7 +1187,9 @@
       "full_text_url": "/papers/2024_InfiniteImaginarium/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 43,
@@ -1131,7 +1213,9 @@
       "authors": [
         "Tickles, Dean",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 44,
@@ -1155,7 +1239,9 @@
       "authors": [
         "Friedman, D. A.",
         "Ripley, O. C."
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 45,
@@ -1179,7 +1265,9 @@
       "authors": [
         "Rahmjoo, Ali",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 46,
@@ -1203,7 +1291,9 @@
       "authors": [
         "Saund, Eric",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 47,
@@ -1231,7 +1321,9 @@
         "Freund, Matthias",
         "Keough, Nicole Weronika",
         "Johnson, Brian"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 48,
@@ -1260,7 +1352,9 @@
         "Fields, Chris",
         "Parr, Thomas",
         "Campbell, John O."
-      ]
+      ],
+      "publication_date": "2023-06-21",
+      "latest_update_date": null
     },
     {
       "num": 50,
@@ -1283,7 +1377,9 @@
       "full_text_url": "/papers/2023_AccountActiveInference/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 51,
@@ -1306,7 +1402,9 @@
       "full_text_url": "/papers/2023_CognitiveSovereignty/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 52,
@@ -1332,7 +1430,9 @@
         "Abu-Ghazaleh, Jumana",
         "Friedman, Daniel",
         "Cordes, RJ"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 53,
@@ -1360,7 +1460,9 @@
         "Ramstead, Maxwell James",
         "Friedman, Daniel",
         "Constant, Axel"
-      ]
+      ],
+      "publication_date": "2023-10-17",
+      "latest_update_date": null
     },
     {
       "num": 54,
@@ -1383,7 +1485,9 @@
       "full_text_url": "/papers/2023_NSFReporting/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 55,
@@ -1408,7 +1512,9 @@
         "Friedman, Daniel  A.",
         "Wexler, Judith R.",
         "Alvarado, Sebastian"
-      ]
+      ],
+      "publication_date": "2023-02-10",
+      "latest_update_date": null
     },
     {
       "num": 56,
@@ -1432,7 +1538,9 @@
       "authors": [
         "Smékal, Jakub",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 57,
@@ -1456,7 +1564,9 @@
       "authors": [
         "Friedman, Daniel",
         "Smékal, Jakub"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 58,
@@ -1479,7 +1589,9 @@
       "full_text_url": "/papers/2023_AntsAging/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 59,
@@ -1503,7 +1615,9 @@
       "authors": [
         "Tamari, Ronen",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2023-05-03",
+      "latest_update_date": null
     },
     {
       "num": 60,
@@ -1526,7 +1640,9 @@
       "full_text_url": "/papers/2023_PostdocReview/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 61,
@@ -1569,7 +1685,9 @@
         "Tamari, Ronen",
         "Tickles, Dean",
         "Vyatkin, Alex"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 62,
@@ -1595,7 +1713,9 @@
         "Cordes, RJ",
         "David, Scott",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 63,
@@ -1619,7 +1739,9 @@
       "authors": [
         "Tickles, Dean",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 64,
@@ -1657,7 +1779,9 @@
         "Tennant, Ian",
         "Tolchinsky, Alexey",
         "Active Inference Institute"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 65,
@@ -1680,7 +1804,9 @@
       "full_text_url": "/papers/2023_BlakeFuller/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 66,
@@ -1716,7 +1842,9 @@
         "Smékal, Jakub",
         "Caleb, Tuttle.",
         "Vyatkin, Alexander"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 67,
@@ -1740,7 +1868,9 @@
       "authors": [
         "Smékal, Jakub",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 68,
@@ -1767,7 +1897,9 @@
         "Fischer, William",
         "Hebert, Lauren",
         "Shahaf, Dafna"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 69,
@@ -1792,7 +1924,9 @@
         "Sapolsky, Robert",
         "Mikhailova, Alexandra",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 70,
@@ -1816,7 +1950,9 @@
       "authors": [
         "O'Connor, Sean",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 71,
@@ -1842,6 +1978,8 @@
         "Cordes, R.J.",
         "Friedman, Daniel A."
       ],
+      "publication_date": "2022",
+      "latest_update_date": null,
       "contributor_role": "editor"
     },
     {
@@ -1866,7 +2004,9 @@
       "authors": [
         "Smékal, Jakub",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 73,
@@ -1891,7 +2031,9 @@
         "Knight, Virginia Bleu",
         "Cordes, RJ",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 74,
@@ -1916,7 +2058,9 @@
         "Cordes, R.J.",
         "David, Scott",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 75,
@@ -1943,7 +2087,9 @@
         "Ramstead, Maxwell J. D.",
         "Friston, Karl",
         "Constant, Axel"
-      ]
+      ],
+      "publication_date": "2021-06-24",
+      "latest_update_date": null
     },
     {
       "num": 76,
@@ -1968,7 +2114,9 @@
         "David, Scott",
         "Cordes, Richard J.",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 77,
@@ -1993,7 +2141,9 @@
         "Mascarenhas, Mridula",
         "Cordes, Richard J.",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 78,
@@ -2018,7 +2168,9 @@
         "Kang, Monica H.",
         "Cordes, RJ",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 79,
@@ -2043,6 +2195,8 @@
         "Cordes, Richard J.",
         "Friedman, Daniel A."
       ],
+      "publication_date": "2021",
+      "latest_update_date": null,
       "contributor_role": "editor"
     },
     {
@@ -2070,7 +2224,9 @@
         "Friedman, Daniel Ari",
         "Knight, Virginia Bleu",
         "Mikhailova, Alexandra"
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 81,
@@ -2094,7 +2250,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Cordes, Richard J."
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 82,
@@ -2121,7 +2279,9 @@
         "Mikhailova, Alexandra",
         "Cordes, RJ",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 83,
@@ -2142,7 +2302,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 84,
@@ -2167,7 +2329,9 @@
         "Friedman, D.A.",
         "Johnson, B.R.",
         "Linksvayer, T.A."
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 85,
@@ -2191,7 +2355,9 @@
       "authors": [
         "Cordes, Richard J.",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 86,
@@ -2217,7 +2383,9 @@
         "York, Ryan Alexander",
         "Hilliard, Austin Travis",
         "Gordon, Deborah M."
-      ]
+      ],
+      "publication_date": "2020-03-05",
+      "latest_update_date": null
     },
     {
       "num": 87,
@@ -2238,7 +2406,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 88,
@@ -2264,7 +2434,9 @@
         "Friedman, Daniel A.",
         "Gordon, Deborah M.",
         "Venton, B. Jill"
-      ]
+      ],
+      "publication_date": "2020-01-07",
+      "latest_update_date": null
     },
     {
       "num": 89,
@@ -2289,6 +2461,8 @@
         "Friedman, Daniel A.",
         "Cordes, Richard J."
       ],
+      "publication_date": "2020",
+      "latest_update_date": null,
       "contributor_role": "editor"
     },
     {
@@ -2314,7 +2488,9 @@
         "Cordes, Richard J.",
         "Friedman, Daniel A.",
         "Phelan, Steven E."
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 91,
@@ -2339,7 +2515,9 @@
         "Hanks, Timothy",
         "Mikhailova, Alexandra",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 92,
@@ -2364,7 +2542,9 @@
         "Dennett, Daniel",
         "Fleig-Goldstein, Brendan",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2019",
+      "latest_update_date": null
     },
     {
       "num": 93,
@@ -2387,7 +2567,9 @@
       "full_text_url": "/papers/2019_PhDDissertation/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2019",
+      "latest_update_date": null
     },
     {
       "num": 94,
@@ -2411,7 +2593,9 @@
       "authors": [
         "Friedman, Daniel A.",
         "Søvik, Eirik"
-      ]
+      ],
+      "publication_date": "2019-02-12",
+      "latest_update_date": null
     },
     {
       "num": 95,
@@ -2436,7 +2620,9 @@
         "Friedman, Daniel A.",
         "Greene, Michael J.",
         "Gordon, Deborah M."
-      ]
+      ],
+      "publication_date": "2019-03-26",
+      "latest_update_date": null
     },
     {
       "num": 96,
@@ -2466,7 +2652,9 @@
         "MacArthur-Waltz, Dylan J.",
         "McCarty, Aidan D.",
         "Gordon, Deborah M."
-      ]
+      ],
+      "publication_date": "2018-08-09",
+      "latest_update_date": null
     },
     {
       "num": 97,
@@ -2489,7 +2677,9 @@
       "full_text_url": "/papers/2018_MVEE/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2018",
+      "latest_update_date": null
     },
     {
       "num": 98,
@@ -2514,7 +2704,9 @@
         "Friston, Karl",
         "Fortier, Martin",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2018",
+      "latest_update_date": null
     },
     {
       "num": 99,
@@ -2538,7 +2730,9 @@
       "authors": [
         "Mikhailova, Alexandra",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2018-08-13",
+      "latest_update_date": null
     },
     {
       "num": 100,
@@ -2567,7 +2761,9 @@
         "Parker, Jacqueline W.",
         "Hirsh, Jay",
         "Gordon, Deborah M."
-      ]
+      ],
+      "publication_date": "2018",
+      "latest_update_date": null
     },
     {
       "num": 101,
@@ -2592,7 +2788,9 @@
         "Friedman, Daniel A.",
         "Gordon, Deborah M.",
         "Luo, Liqun"
-      ]
+      ],
+      "publication_date": "2017",
+      "latest_update_date": null
     },
     {
       "num": 102,
@@ -2616,7 +2814,9 @@
       "authors": [
         "Gordon, D. M.",
         "Friedman, D. A."
-      ]
+      ],
+      "publication_date": "2017",
+      "latest_update_date": null
     },
     {
       "num": 103,
@@ -2640,7 +2840,9 @@
       "authors": [
         "Friedman, D.A.",
         "Gordon, D.M."
-      ]
+      ],
+      "publication_date": "2016-07-08",
+      "latest_update_date": null
     },
     {
       "num": 104,
@@ -2668,7 +2870,9 @@
         "Greene, Michael",
         "Kahler, John",
         "Peteru, Swetha"
-      ]
+      ],
+      "publication_date": "2016-08-31",
+      "latest_update_date": null
     },
     {
       "num": 105,
@@ -2693,7 +2897,9 @@
         "Friedman, Daniel A.",
         "Tait, Lauren",
         "Vaughan, Andrew T. M."
-      ]
+      ],
+      "publication_date": "2016-02-26",
+      "latest_update_date": null
     },
     {
       "num": 106,
@@ -2718,7 +2924,9 @@
         "Marcus, Alexander W.",
         "Ebel, Emily R.",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2015-08-07",
+      "latest_update_date": null
     },
     {
       "num": 107,
@@ -2743,7 +2951,9 @@
         "Kallick, Charles A.",
         "Friedman, Daniel A.",
         "Nyindo, Mramba B.A."
-      ]
+      ],
+      "publication_date": "2015",
+      "latest_update_date": null
     },
     {
       "num": 108,
@@ -2771,7 +2981,9 @@
         "Friedman, Daniel",
         "Chiu, Joanna C.",
         "Johnson, Brian R."
-      ]
+      ],
+      "publication_date": "2014-10-28",
+      "latest_update_date": null
     },
     {
       "num": 109,
@@ -2795,7 +3007,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Chambers, Tucker Cahill"
-      ]
+      ],
+      "publication_date": "2026-04-15",
+      "latest_update_date": "2026-10-10"
     },
     {
       "num": 110,
@@ -2819,7 +3033,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Dietz, Joel"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 111,
@@ -2844,7 +3060,9 @@
         "Kavi, Prakash Chandra",
         "Friedman, Daniel Ari",
         "Patow, Gustavo"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 112,
@@ -2867,7 +3085,9 @@
       "full_text_url": "/papers/2026_CognitiveCaseDiagrams/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 113,
@@ -2890,7 +3110,9 @@
       "full_text_url": "/papers/2026_FEPLean/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": "2026-10-24"
     },
     {
       "num": 114,
@@ -2914,7 +3136,9 @@
       "authors": [
         "Cordes, Richard J.",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 115,
@@ -2937,7 +3161,9 @@
       "full_text_url": "/papers/2026_BlakeJiang/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 116,
@@ -2960,7 +3186,9 @@
       "full_text_url": "/papers/2026_CrescentCity/full_text.md",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 117,
@@ -2983,7 +3211,9 @@
       "full_text_url": "/papers/2026_BiologyTextbook/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 119,
@@ -3006,7 +3236,9 @@
       "full_text_url": "/papers/2026_PolicyEntanglementActive/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 120,
@@ -3029,7 +3261,9 @@
       "full_text_url": "/papers/2026_BoundedAutoResearchTiny/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 121,
@@ -3052,7 +3286,9 @@
       "full_text_url": "/papers/2026_ConvergenceAnalysisGradient/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 122,
@@ -3075,7 +3311,9 @@
       "full_text_url": "/papers/2026_EditorialQualityAt/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 123,
@@ -3098,7 +3336,9 @@
       "full_text_url": "/papers/2026_TemplateApproachReproducible/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 124,
@@ -3121,7 +3361,9 @@
       "full_text_url": "/papers/2026_ActiveInferenceMulti/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 125,
@@ -3145,7 +3387,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Chambers, Tucker Cahill"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 126,
@@ -3169,7 +3413,9 @@
       "authors": [
         "Chambers, Tucker",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 127,
@@ -3192,7 +3438,9 @@
       "full_text_url": "/papers/2026_SelfImprovementAgent/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 128,
@@ -3217,7 +3465,9 @@
         "John Clippinger",
         "Pashea, Andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 129,
@@ -3241,7 +3491,9 @@
       "authors": [
         "Djuwidja, Andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 130,
@@ -3265,7 +3517,9 @@
       "authors": [
         "djuwidja, andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 131,
@@ -3289,7 +3543,9 @@
       "authors": [
         "djuwidja, andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 132,
@@ -3313,7 +3569,9 @@
       "authors": [
         "djuwidja, andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 133,
@@ -3337,7 +3595,9 @@
       "authors": [
         "djuwidja, andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2025",
+      "latest_update_date": null
     },
     {
       "num": 134,
@@ -3360,7 +3620,9 @@
       "full_text_url": "/papers/2024_PushPull/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 135,
@@ -3406,7 +3668,9 @@
         "Kehler, Thomas",
         "Knight, Virginia Bleu",
         "Nakayama, Yasuhide"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 136,
@@ -3435,7 +3699,9 @@
         "Penland, Andrew",
         "Young, Sam",
         "Zacharias, Colten"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 137,
@@ -3460,7 +3726,9 @@
         "Peters, Megan A. K.",
         "Bradford, Nora",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 138,
@@ -3484,7 +3752,9 @@
       "authors": [
         "Claros, Andrew",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 139,
@@ -3507,7 +3777,9 @@
       "full_text_url": "/papers/2023_SlidesIris/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 140,
@@ -3531,7 +3803,9 @@
       "authors": [
         "Isomura, Takuya",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 141,
@@ -3559,7 +3833,9 @@
         "Tennant, Ian",
         "Tickles, Dean",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 142,
@@ -3585,7 +3861,9 @@
         "Douglass, David S",
         "Sillett, Stephen",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 143,
@@ -3611,7 +3889,9 @@
         "Rahmjoo, Ali",
         "Smékal, Jakub",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 144,
@@ -3637,7 +3917,9 @@
         "Tickles, Dean",
         "Knight, Bleu",
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 145,
@@ -3664,7 +3946,9 @@
         "Knight, Bleu",
         "Murphy, Sarah",
         "Friedman, Daniel A."
-      ]
+      ],
+      "publication_date": "2022",
+      "latest_update_date": null
     },
     {
       "num": 146,
@@ -3695,7 +3979,9 @@
         "Metelkin, Ivan",
         "Vyatkin, Alex",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 147,
@@ -3719,7 +4005,9 @@
       "authors": [
         "Cordes, Richard J.",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 148,
@@ -3744,7 +4032,9 @@
         "Cordes, Richard J.",
         "Friedman, Daniel Ari",
         "Maron, Mikel"
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 149,
@@ -3768,7 +4058,9 @@
       "authors": [
         "Friedman, Daniel",
         "Cordes, RJ"
-      ]
+      ],
+      "publication_date": "2020",
+      "latest_update_date": null
     },
     {
       "num": 150,
@@ -3791,7 +4083,9 @@
       "full_text_url": "/papers/2026_MusicNeverStopped/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 151,
@@ -3814,7 +4108,9 @@
       "full_text_url": "/papers/2026_DeterministicTestbedSelf/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 152,
@@ -3837,7 +4133,9 @@
       "full_text_url": "/papers/2026_RecoveringLLMPersona/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 153,
@@ -3860,7 +4158,9 @@
       "full_text_url": "/papers/2026_Triplicate/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 154,
@@ -3883,7 +4183,9 @@
       "full_text_url": "/papers/2026_TemplateTextbook/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 155,
@@ -3906,7 +4208,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2016",
+      "latest_update_date": null
     },
     {
       "num": 156,
@@ -3927,7 +4231,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2016-05-20",
+      "latest_update_date": null
     },
     {
       "num": 157,
@@ -3948,7 +4254,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 158,
@@ -3997,7 +4305,9 @@
         "Ali, Basant A.",
         "de Oliveira, Benedito Alves",
         "Sojli, Elvira"
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 159,
@@ -4024,7 +4334,9 @@
         "Singh, Amit Kumar",
         "Damaty, Shady El",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2023",
+      "latest_update_date": null
     },
     {
       "num": 160,
@@ -4049,7 +4361,9 @@
         "Kavi, Prakash Chandra",
         "Zamora-López, Gorka",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 161,
@@ -4073,7 +4387,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Cordes, Richard J."
-      ]
+      ],
+      "publication_date": "2021",
+      "latest_update_date": null
     },
     {
       "num": 162,
@@ -4096,7 +4412,9 @@
       "full_text_url": "",
       "authors": [
         "Cordes, RJ"
-      ]
+      ],
+      "publication_date": "2024",
+      "latest_update_date": null
     },
     {
       "num": 163,
@@ -4117,7 +4435,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2017",
+      "latest_update_date": null
     },
     {
       "num": 164,
@@ -4138,7 +4458,9 @@
       "has_agents_md": false,
       "has_readme": false,
       "full_text_url": "",
-      "authors": []
+      "authors": [],
+      "publication_date": "2016",
+      "latest_update_date": null
     },
     {
       "num": 165,
@@ -4161,7 +4483,9 @@
       "full_text_url": "/papers/2026_ITrace/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 166,
@@ -4184,7 +4508,9 @@
       "full_text_url": "/papers/2026_DemoCreate/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 167,
@@ -4207,7 +4533,9 @@
       "full_text_url": "/papers/2026_ENTO/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 168,
@@ -4230,7 +4558,9 @@
       "full_text_url": "/papers/2026_GeneralizedNotationNotationGNN/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 169,
@@ -4253,7 +4583,9 @@
       "full_text_url": "/papers/2026_COGANT/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 170,
@@ -4276,7 +4608,9 @@
       "full_text_url": "/papers/2026_AGEINT/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 171,
@@ -4299,7 +4633,9 @@
       "full_text_url": "/papers/2026_PolicyDistillationAs/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 172,
@@ -4322,7 +4658,9 @@
       "full_text_url": "/papers/2026_TemplateMadlib/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 173,
@@ -4345,7 +4683,9 @@
       "full_text_url": "/papers/2026_CaliforniaPublicRecords/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 174,
@@ -4368,7 +4708,9 @@
       "full_text_url": "/papers/2026_CogSecSkills/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 175,
@@ -4391,7 +4733,9 @@
       "full_text_url": "/papers/2026_RealizingEmptiness/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 176,
@@ -4414,7 +4758,9 @@
       "full_text_url": "/papers/2026_LivingMetaAnalysis/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 177,
@@ -4437,7 +4783,9 @@
       "full_text_url": "/papers/2026_RefinementGold/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 178,
@@ -4461,7 +4809,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Tucker Cahill Chambers"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 179,
@@ -4484,7 +4834,9 @@
       "full_text_url": "/papers/2026_MappingWilliamBlake/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": "2026-11-03"
     },
     {
       "num": 180,
@@ -4507,7 +4859,9 @@
       "full_text_url": "/papers/2026_SortitionUpstreamNTQR/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 181,
@@ -4530,7 +4884,9 @@
       "full_text_url": "/papers/2026_ExploratoryDataAnalysis/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 182,
@@ -4553,7 +4909,9 @@
       "full_text_url": "/papers/2026_DomainLanguageSpecifying/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 183,
@@ -4576,7 +4934,9 @@
       "full_text_url": "/papers/2026_EntomologicalLaw/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 184,
@@ -4599,7 +4959,9 @@
       "full_text_url": "/papers/2026_ShapeBetween/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 185,
@@ -4622,7 +4984,9 @@
       "full_text_url": "/papers/2026_AutopoieticProjectGeneration/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 186,
@@ -4645,7 +5009,9 @@
       "full_text_url": "/papers/2026_TemplatePitchDeck/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 187,
@@ -4668,7 +5034,9 @@
       "full_text_url": "/papers/2026_ReproducibleLiteratureSynthesis/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 188,
@@ -4691,7 +5059,9 @@
       "full_text_url": "/papers/2026_RegisteredReportTemplate/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 189,
@@ -4714,7 +5084,9 @@
       "full_text_url": "/papers/2026_RedactedReportTemplate/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 190,
@@ -4737,7 +5109,9 @@
       "full_text_url": "/papers/2026_PoolsRulesTools/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 191,
@@ -4760,7 +5134,9 @@
       "full_text_url": "/papers/2026_IllegalStatesMostly/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 192,
@@ -4783,7 +5159,9 @@
       "full_text_url": "/papers/2026_DataDescriptorTemplate/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 194,
@@ -4806,7 +5184,9 @@
       "full_text_url": "/papers/2026_PriorCognitiveArt/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 195,
@@ -4829,7 +5209,9 @@
       "full_text_url": "/papers/2026_ActiveFractalRabbit/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 196,
@@ -4852,7 +5234,9 @@
       "full_text_url": "/papers/2026_FourfoldVision/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 197,
@@ -4875,7 +5259,9 @@
       "full_text_url": "/papers/2026_DuckRabbit/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 198,
@@ -4898,7 +5284,9 @@
       "full_text_url": "/papers/2026_SynthOBSFractiSynth/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 199,
@@ -4921,7 +5309,9 @@
       "full_text_url": "/papers/2026_ActiveInferencePower/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 200,
@@ -4944,7 +5334,9 @@
       "full_text_url": "/papers/2026_WitnessRegister/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 201,
@@ -4967,7 +5359,9 @@
       "full_text_url": "/papers/2026_LineSet/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 202,
@@ -4990,7 +5384,9 @@
       "full_text_url": "/papers/2026_WhiteLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 203,
@@ -5013,7 +5409,9 @@
       "full_text_url": "/papers/2026_PersonalRedLines/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 204,
@@ -5036,7 +5434,9 @@
       "full_text_url": "/papers/2026_GoldenLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 205,
@@ -5059,7 +5459,9 @@
       "full_text_url": "/papers/2026_BlackLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 206,
@@ -5082,7 +5484,9 @@
       "full_text_url": "/papers/2026_Codomyrmex/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 207,
@@ -5105,7 +5509,9 @@
       "full_text_url": "/papers/2026_THALIA/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 208,
@@ -5128,7 +5534,9 @@
       "full_text_url": "/papers/2026_PROJECTBONDSpecial/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 209,
@@ -5154,7 +5562,9 @@
         "Goh, Evelyn C.",
         "Alexandra Mikhailova",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 210,
@@ -5177,7 +5587,9 @@
       "full_text_url": "/papers/2026_RobustBeliefSharing/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 211,
@@ -5200,7 +5612,9 @@
       "full_text_url": "/papers/2026_ActiveSkillference/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 212,
@@ -5223,7 +5637,9 @@
       "full_text_url": "/papers/2026_DocxplusIntelligentDocument/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 213,
@@ -5246,7 +5662,9 @@
       "full_text_url": "/papers/2026_CognitiveIntegrityFramework/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 214,
@@ -5269,7 +5687,9 @@
       "full_text_url": "/papers/2026_CognitiveIntegrityFramework2/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 215,
@@ -5292,7 +5712,9 @@
       "full_text_url": "/papers/2026_MillenniumAudit/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 216,
@@ -5315,7 +5737,9 @@
       "full_text_url": "/papers/2026_Skillarum/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 217,
@@ -5338,7 +5762,9 @@
       "full_text_url": "/papers/2026_FractiSkills/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 218,
@@ -5361,7 +5787,9 @@
       "full_text_url": "/papers/2026_AgenticSecurityOperating/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 219,
@@ -5384,7 +5812,9 @@
       "full_text_url": "/papers/2026_JevPractice/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 220,
@@ -5407,7 +5837,9 @@
       "full_text_url": "/papers/2026_GreenLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 221,
@@ -5430,7 +5862,9 @@
       "full_text_url": "/papers/2026_BlueLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 222,
@@ -5453,7 +5887,9 @@
       "full_text_url": "/papers/2026_VioletLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 223,
@@ -5476,7 +5912,9 @@
       "full_text_url": "/papers/2026_SilverLine/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 224,
@@ -5506,7 +5944,9 @@
         "Friedman, Daniel",
         "Sabine, Alexander",
         "Safron, Adam"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 225,
@@ -5530,7 +5970,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Alexandra Mikhailova"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": "2026-10-15"
     },
     {
       "num": 226,
@@ -5553,7 +5995,9 @@
       "full_text_url": "/papers/2026_Antropy/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 227,
@@ -5576,7 +6020,9 @@
       "full_text_url": "/papers/2026_ActiveInferenceAs/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 228,
@@ -5599,7 +6045,9 @@
       "full_text_url": "/papers/2026_ActiveAssemblyTheory/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 229,
@@ -5622,7 +6070,9 @@
       "full_text_url": "/papers/2026_ThanksNothing/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 230,
@@ -5658,7 +6108,9 @@
         "Visser, Maarten Antonie",
         "Anirudha, Kale Arnav",
         "de La Fournière, Brieuc"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 231,
@@ -5681,7 +6133,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 232,
@@ -5704,7 +6158,9 @@
       "full_text_url": "/papers/2026_GNNBasedActive/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 233,
@@ -5727,7 +6183,9 @@
       "full_text_url": "/papers/2026_BlakeanEntomology/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 234,
@@ -5750,7 +6208,9 @@
       "full_text_url": "/papers/2026_StatesChange/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 235,
@@ -5779,7 +6239,9 @@
         "Cassie, Ben",
         "Nguyen, Peter",
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": "2026-11-12"
     },
     {
       "num": 236,
@@ -5802,7 +6264,9 @@
       "full_text_url": "/papers/2026_Rikishi/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 237,
@@ -5877,7 +6341,9 @@
         "Vitalii Shapovalov",
         "Vitória de Souza",
         "Xin Sun"
-      ]
+      ],
+      "publication_date": "2026-11-05",
+      "latest_update_date": "2026-11-21"
     },
     {
       "num": 238,
@@ -5900,7 +6366,9 @@
       "full_text_url": "/papers/2026_OPHFEP_Synergetics/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026-11-15",
+      "latest_update_date": null
     },
     {
       "num": 239,
@@ -5923,7 +6391,9 @@
       "full_text_url": "/papers/2026_CrossTalk_on_the_Page/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 240,
@@ -5946,7 +6416,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 241,
@@ -5969,7 +6441,9 @@
       "full_text_url": "/papers/2026_CascadianSynergetics/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026",
+      "latest_update_date": null
     },
     {
       "num": 242,
@@ -5992,7 +6466,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026-11-29",
+      "latest_update_date": null
     },
     {
       "num": 243,
@@ -6015,7 +6491,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026-11-29",
+      "latest_update_date": null
     },
     {
       "num": 244,
@@ -6039,7 +6517,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Mendez, Pru"
-      ]
+      ],
+      "publication_date": "2026-11-30",
+      "latest_update_date": null
     },
     {
       "num": 245,
@@ -6063,7 +6543,9 @@
       "authors": [
         "Friedman, Daniel Ari",
         "Mendez, Pru"
-      ]
+      ],
+      "publication_date": "2026-11-30",
+      "latest_update_date": null
     },
     {
       "num": 246,
@@ -6086,7 +6568,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026-12-03",
+      "latest_update_date": null
     },
     {
       "num": 247,
@@ -6109,7 +6593,9 @@
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
-      ]
+      ],
+      "publication_date": "2026-12-03",
+      "latest_update_date": null
     }
   ]
 }

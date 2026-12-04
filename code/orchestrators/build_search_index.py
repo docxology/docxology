@@ -45,6 +45,7 @@ from docxology_tools.artwork_pages import (  # noqa: E402
     plain_text,
 )
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
+from docxology_tools.software_project_pages import software_project_path  # noqa: E402
 
 
 def _latest_url(pattern: str, _fallback: str) -> str:
@@ -128,6 +129,14 @@ def static_pages() -> list[tuple[str, str, str, str, str, list[str]]]:
             "/domains.html",
             "Domain landing pages and learning paths.",
             ["domains"],
+        ),
+        (
+            "work-years",
+            "page",
+            "Publications by Year",
+            "/works/years/",
+            "Browse canonical works by their first publication year.",
+            ["works", "publication date", "year archives"],
         ),
         (
             "software",
@@ -529,11 +538,12 @@ def work_item(work: dict, enrichments: dict[str, dict]) -> dict:
 
 
 def software_item(repo: dict) -> dict:
+    project = software_project_path(repo["url"])
     return {
         "id": f"software:{repo['owner']}:{repo['name']}",
         "type": "software",
         "title": repo["name"],
-        "url": repo["url"],
+        "url": f"/{project}" if project else repo["url"],
         "summary": repo["description"],
         "domain": repo["catalog_section"],
         "tags": ["software", repo.get("language", ""), repo["owner"]],

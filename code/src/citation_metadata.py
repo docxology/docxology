@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from datetime import date
 from html.parser import HTMLParser
+import re
+from urllib.parse import urlsplit
 
 
 # Science's published issue contents date this unsigned introduction and list
@@ -75,6 +77,111 @@ def publication_date(work: dict, metadata: dict) -> str:
     except ValueError:
         return year
     return value if str(parsed.year) == year else year
+
+
+def iso_publication_date(value: object) -> str | None:
+    """Validate reduced-precision calendar dates without exporting invented days."""
+    if not isinstance(value, str) or not re.fullmatch(
+        r"[0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?", value
+    ):
+        return None
+    try:
+        date.fromisoformat(value + {4: "-01-01", 7: "-01", 10: ""}[len(value)])
+    except ValueError:
+        return None
+    return value
+
+
+def _confirmed_edition_date(observation: object) -> str:
+    if not isinstance(observation, dict):
+        raise ValueError("Publication history needs a dated source observation")
+    value = iso_publication_date(observation.get("date"))
+    source_url = observation.get("source_url")
+    if not isinstance(source_url, str) or re.search(r"\s", source_url):
+        raise ValueError("Publication history needs an exact HTTPS source")
+    source = urlsplit(source_url)
+    if (
+        value is None
+        or source.scheme != "https"
+        or not source.hostname
+        or source.username
+        or source.password
+    ):
+        raise ValueError("Publication history needs a valid date and HTTPS source")
+    return value
+
+
+def _dated_separate_edition(doi: str, metadata: dict) -> bool:
+    artifact = metadata.get("artifact_doi")
+    record_id = metadata.get("record_id")
+    return bool(
+        (isinstance(artifact, str) and artifact and artifact.casefold() != doi)
+        or (
+            doi.startswith("10.5281/zenodo.")
+            and record_id
+            and doi != "10.5281/zenodo." + str(record_id)
+        )
+    )
+
+
+def _strictly_later(candidate: str, initial: str) -> bool:
+    # A date within the same unknown year/month does not prove a later edition.
+    return candidate > initial and not candidate.startswith(initial + "-")
+
+
+def publication_chronology(
+    work: dict, metadata: dict, history: dict | None = None
+) -> tuple[str | None, str | None]:
+    """Project the first publication and a later published edition independently."""
+    catalog_year = iso_publication_date(str(work["year"]))
+    if citation_evidence_gap(work):
+        return catalog_year, None
+
+    doi = _doi(work)
+    citation = _citation(metadata)
+    initial = (
+        iso_publication_date(citation.get("publication_date"))
+        if doi and doi == _doi(citation)
+        else None
+    )
+    same_source = (doi and doi == _doi(metadata)) or (
+        not doi
+        and not _doi(metadata)
+        and work.get("url")
+        and work["url"] == metadata.get("github_release_url")
+    )
+    source_date = (
+        iso_publication_date(metadata.get("publication_date")) if same_source else None
+    )
+    separate_edition = bool(source_date and _dated_separate_edition(doi, metadata))
+    if initial is None and not separate_edition:
+        initial = source_date
+    if initial is None:
+        initial = _CITATION_DATES_WITHOUT_PAPER_FOLDER.get((doi, work.get("title")))
+
+    updates = []
+    if history is not None:
+        expected_identity = doi or work.get("url")
+        identity = history.get("identity") if isinstance(history, dict) else None
+        if not expected_identity or identity != expected_identity:
+            raise ValueError(f"Publication history identity mismatch for {work['citation_key']}")
+        if "initial" in history:
+            initial = _confirmed_edition_date(history["initial"])
+        updates = [_confirmed_edition_date(entry) for entry in history.get("updates", [])]
+
+    initial = initial or catalog_year
+    if initial and any(_strictly_later(initial, update) for update in updates):
+        raise ValueError(f"Publication update precedes initial publication for {work['citation_key']}")
+    resource = metadata.get("resource_type")
+    if (
+        separate_edition
+        and initial
+        and isinstance(resource, dict)
+        and resource.get("type") == "publication"
+        and _strictly_later(source_date, initial)
+    ):
+        updates.append(source_date)
+    return initial, max(updates, default=None)
 
 
 def journal_fields(work: dict, metadata: dict) -> dict[str, str]:

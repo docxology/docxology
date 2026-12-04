@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "works": {
+    "Friedman2026EntoLinguisticsLanguageAmbiguity109": {
+      "identity": "10.5281/zenodo.19574117",
+      "initial": {
+        "date": "2026-04-15",
+        "source_url": "https://zenodo.org/records/19574118"
+      },
+      "updates": [
+        {
+          "date": "2026-10-10",
+          "source_url": "https://zenodo.org/records/23287623"
+        }
+      ]
+    },
+    "Friedman2026TowardsLean4Formalization113": {
+      "identity": "10.5281/zenodo.19699233",
+      "updates": [
+        {
+          "date": "2026-10-24",
+          "source_url": "https://zenodo.org/records/23607007",
+          "preceding_edition_url": "https://zenodo.org/records/22072956"
+        }
+      ]
+    },
+    "Friedman2026MappingWilliamBlakeS179": {
+      "identity": "10.5281/zenodo.21047573",
+      "updates": [
+        {
+          "date": "2026-11-03",
+          "source_url": "https://zenodo.org/records/23921364",
+          "preceding_edition_url": "https://zenodo.org/records/21047574"
+        }
+      ]
+    },
+    "Friedman2026ActiveInferenceSyntheticOverview225": {
+      "identity": "10.5281/zenodo.23321280",
+      "updates": [
+        {
+          "date": "2026-10-15",
+          "source_url": "https://zenodo.org/records/23396307",
+          "preceding_edition_url": "https://zenodo.org/records/23321281"
+        }
+      ]
+    },
+    "Friedman2026ObserversAreAllYou235": {
+      "identity": "10.5281/zenodo.18288113",
+      "updates": [
+        {
+          "date": "2026-11-12",
+          "source_url": "https://zenodo.org/records/24151588",
+          "preceding_edition_url": "https://zenodo.org/records/23719196"
+        }
+      ]
+    },
+    "Friedman20262026ActiveInferenceSymposium237": {
+      "identity": "10.5281/zenodo.23986504",
+      "initial": {
+        "date": "2026-11-05",
+        "source_url": "https://zenodo.org/records/23986505"
+      },
+      "updates": [
+        {
+          "date": "2026-11-21",
+          "source_url": "https://github.com/ActiveInferenceInstitute/Symposium/releases/tag/v3.4.0"
+        }
+      ]
+    },
+    "Friedman2026RecoveringClassicalEvolutionaryEcology242": {
+      "identity": "10.5281/zenodo.24522522",
+      "initial": {
+        "date": "2026-11-29",
+        "source_url": "https://github.com/ActiveInferenceInstitute/FEP_Evolution/releases/tag/v0.1.0"
+      }
+    },
+    "Friedman2026StepByStepActiveInference243": {
+      "identity": "10.5281/zenodo.24664985",
+      "initial": {
+        "date": "2026-11-29",
+        "source_url": "https://doi.org/10.5281/zenodo.24664985"
+      }
+    },
+    "Friedman2026FrontierStudio244": {
+      "identity": "10.5281/zenodo.24690125",
+      "initial": {
+        "date": "2026-11-30",
+        "source_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0"
+      }
+    },
+    "Friedman2026FrontierHandbook245": {
+      "identity": "10.5281/zenodo.24690127",
+      "initial": {
+        "date": "2026-11-30",
+        "source_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0"
+      }
+    }
+  }
+}
