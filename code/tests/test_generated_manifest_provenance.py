@@ -83,7 +83,7 @@ def test_page_manifest_discloses_resource_selection_and_citation_sources():
     }
     assert common.issubset(_artifact("Work pages")["sources"])
     assert common.issubset(_artifact("Paper folder pages")["sources"])
-    assert {"data/publishing-status.json", "bibliography.bib"}.issubset(
+    assert {"data/publishing-status.json", "data/published-editions.json", "bibliography.bib"}.issubset(
         _artifact("Work pages")["sources"]
     )
     assert "data/work-enrichment.json" not in _artifact("Work pages")["sources"]

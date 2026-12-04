@@ -653,6 +653,19 @@ Review the generated project profile linked from the catalog. A curated
 repository has a `software/<owner>--<repository>.html` route. Add project visuals
 through the source and license records described in [regeneration.md](regeneration.md).
 
+## Storefront editions
+
+The [published editions registry](../../data/published-editions.json) adds
+storefront links to canonical work pages. For each verified public listing,
+record the permanent `citation_key`, the bibliography’s canonical `doi`, the
+`provider` and the public book `url`. Check that the listing matches the work by
+title and author. Use the public book page once its edition is available.
+
+The original DOI, dates and archival downloads still govern citation. Keep
+publisher credentials, draft links, pricing decisions and rights records in
+the publishing workflow. Regenerate work pages and validate the site after
+changing the registry.
+
 ## Regenerate Dependent Surfaces
 
 The bibliography export carries `publication_date` and `latest_update_date`

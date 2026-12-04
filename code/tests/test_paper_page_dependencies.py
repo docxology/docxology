@@ -55,6 +55,7 @@ def _seed_page_inputs(tmp_path, step):
     for relative in (
         *COMMON_INPUTS,
         "data/publishing-status.json",
+        "data/published-editions.json",
         "data/blake-index.json",
         "data/work-authors.json",
         "bibliography.bib",
@@ -103,6 +104,7 @@ def test_abstract_display_boundary_is_an_explicit_page_generation_input(identifi
     "changed_path",
     [
         "data/publishing-status.json",
+        "data/published-editions.json",
         "bibliography.bib",
         "data/work-authors.json",
         "code/src/author_entities.py",

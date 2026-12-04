@@ -606,6 +606,7 @@ ARTIFACTS = [
             "code/src/scholar_pdf_projection.py",
             "data/works.json",
             "data/publishing-status.json",
+            "data/published-editions.json",
             "data/work-authors.json",
             "code/src/author_entities.py",
             "code/src/citation_metadata.py",

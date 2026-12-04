@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "editions": [
+    {
+      "citation_key": "Friedman2026WhiteLineTypedLedger202",
+      "doi": "10.5281/zenodo.24069433",
+      "provider": "leanpub",
+      "url": "https://leanpub.com/white-line"
+    }
+  ]
+}
