@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T18:26:10Z",
-  "source_commit_at_generation": "c6b314a1c4272c58ac3b5fe65d8e1ea5a968853b",
+  "generated_at": "2026-12-04T20:46:59Z",
+  "source_commit_at_generation": "50a2faa098c0c9308f79ab5eed77ce2b26fc3332",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 970780908,
+    "source_bytes": 970780946,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
     "artifact_file_count": 6625,
-    "artifact_bytes": 971955864
+    "artifact_bytes": 971955902
   },
   "included_files": [
     {
@@ -12431,8 +12431,8 @@
     },
     {
       "path": "docs/manuscript/02_system_context.md",
-      "bytes": 3876,
-      "sha256": "c07560ad9fe64b619640503834e68cc2b87f53249cb9c06a41be777e92375055"
+      "bytes": 3886,
+      "sha256": "ec546eeaa7818ff42243c5103e0de72bf5ec773db3bc6d21179cfbd2a55cb878"
     },
     {
       "path": "docs/manuscript/03_methods.md",
@@ -12481,8 +12481,8 @@
     },
     {
       "path": "docs/manuscript/S01_source_surface.md",
-      "bytes": 7553,
-      "sha256": "fee5919b8a0e8a8d887ae1f11eed6d6a5565a37c49723a14b907645c4fd7f0e5"
+      "bytes": 7581,
+      "sha256": "c301eab39249360c8f10b689f6e224c1a7837fb8dcbf7279d3ca72613a7f8730"
     },
     {
       "path": "docs/manuscript/SYNTAX.md",
