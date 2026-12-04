@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T19:10:26Z",
+  "generated_at": "2026-12-04T00:40:28Z",
   "source": "papers/paper_metadata.json, papers/*/metadata.json, README.md and SKILL.md",
-  "count": 239,
+  "count": 243,
   "works": {
     "Friedman2026TemplateApproachReproducibleGenerative001": {
       "citation_key": "Friedman2026TemplateApproachReproducibleGenerative001",
@@ -9192,6 +9192,108 @@
       "sources": {},
       "source": "",
       "abstract_provenance": {},
+      "summary_provenance": {}
+    },
+    "Friedman2026FrontierStudio244": {
+      "citation_key": "Friedman2026FrontierStudio244",
+      "source_revision_review": null,
+      "abstract": "The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.",
+      "keywords": [
+        "browser games",
+        "simulation architecture",
+        "interactive narrative"
+      ],
+      "findings": [],
+      "methods": [],
+      "concepts": [],
+      "sources": {
+        "abstract": "papers/paper_metadata.json",
+        "keywords": "papers/paper_metadata.json"
+      },
+      "source": "papers/paper_metadata.json",
+      "abstract_provenance": {
+        "source": "catalog overview from the publisher release and identified PDF",
+        "kind": "summary",
+        "url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0"
+      },
+      "summary_provenance": {}
+    },
+    "Friedman2026FrontierHandbook245": {
+      "citation_key": "Friedman2026FrontierHandbook245",
+      "source_revision_review": null,
+      "abstract": "An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.",
+      "keywords": [
+        "interactive narrative",
+        "player handbook",
+        "storybook",
+        "browser games"
+      ],
+      "findings": [],
+      "methods": [],
+      "concepts": [],
+      "sources": {
+        "abstract": "papers/paper_metadata.json",
+        "keywords": "papers/paper_metadata.json"
+      },
+      "source": "papers/paper_metadata.json",
+      "abstract_provenance": {
+        "source": "catalog overview from the publisher release and identified PDF",
+        "kind": "summary",
+        "url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0"
+      },
+      "summary_provenance": {}
+    },
+    "Friedman2026RenderingH3CellsMercator246": {
+      "citation_key": "Friedman2026RenderingH3CellsMercator246",
+      "source_revision_review": null,
+      "abstract": "The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.",
+      "keywords": [
+        "H3",
+        "cartography",
+        "Mercator",
+        "Dymaxion",
+        "map distortion",
+        "geospatial sampling"
+      ],
+      "findings": [],
+      "methods": [],
+      "concepts": [],
+      "sources": {
+        "abstract": "papers/paper_metadata.json",
+        "keywords": "papers/paper_metadata.json"
+      },
+      "source": "papers/paper_metadata.json",
+      "abstract_provenance": {
+        "source": "catalog overview from the publisher release and identified PDF",
+        "kind": "summary",
+        "url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1"
+      },
+      "summary_provenance": {}
+    },
+    "Friedman2026FOLIOExactCitationTraceable247": {
+      "citation_key": "Friedman2026FOLIOExactCitationTraceable247",
+      "source_revision_review": null,
+      "abstract": "The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.",
+      "keywords": [
+        "exact citation",
+        "provenance",
+        "scholarly annotation",
+        "P3IF",
+        "research software"
+      ],
+      "findings": [],
+      "methods": [],
+      "concepts": [],
+      "sources": {
+        "abstract": "papers/paper_metadata.json",
+        "keywords": "papers/paper_metadata.json"
+      },
+      "source": "papers/paper_metadata.json",
+      "abstract_provenance": {
+        "source": "catalog overview from the publisher release and identified PDF",
+        "kind": "summary",
+        "url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1"
+      },
       "summary_provenance": {}
     }
   }

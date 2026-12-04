@@ -1,0 +1,54 @@
+{
+  "title": "Frontier Studio",
+  "version": "0.1.0",
+  "publication_date": "2026-11-30",
+  "doi": "10.5281/zenodo.24690125",
+  "doi_url": "https://doi.org/10.5281/zenodo.24690125",
+  "github_repo": "docxology/Frontier_Studio",
+  "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+  "release_tag": "v0.1.0",
+  "domain": "💻",
+  "resource_type": {
+    "title": "Paper",
+    "type": "publication"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Mendez, Pru"
+    }
+  ],
+  "description": "The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.",
+  "keywords": [
+    "browser games",
+    "simulation architecture",
+    "interactive narrative"
+  ],
+  "source": "Public GitHub release and verified PDF cover",
+  "document_title": "Frontier Studio",
+  "pdf_sha256": "37a000ee1960c8e4ae255d03ebf00a2033a143d78043e5195505c49c1b50a46b",
+  "pages": 49,
+  "files": [
+    {
+      "name": "Frontier_Studio_Architecture-0.1.0.pdf",
+      "size_bytes": 2624818,
+      "checksum": "sha256:37a000ee1960c8e4ae255d03ebf00a2033a143d78043e5195505c49c1b50a46b",
+      "download_url": "https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Architecture-0.1.0.pdf",
+      "edition_label": "Architecture paper v0.1.0",
+      "edition_doi": "10.5281/zenodo.24690126"
+    }
+  ],
+  "abstract_provenance": {
+    "source": "catalog overview from the publisher release and identified PDF",
+    "url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+    "kind": "summary"
+  },
+  "artifact_doi": "10.5281/zenodo.24690126",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24690126",
+  "related_papers": [
+    "2026_FrontierHandbook"
+  ]
+}

@@ -6,7 +6,35 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:42:04 +0000</lastBuildDate>
+    <item>
+      <title>Rendering H3 Cells on Mercator and Dymaxion Maps</title>
+      <link>https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html</link>
+      <guid isPermaLink="false">work-Friedman2026RenderingH3CellsMercator246</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>FOLIO for Exact Citation and Traceable Review</title>
+      <link>https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html</link>
+      <guid isPermaLink="false">work-Friedman2026FOLIOExactCitationTraceable247</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Frontier Studio</title>
+      <link>https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html</link>
+      <guid isPermaLink="false">work-Friedman2026FrontierStudio244</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>The Frontier Handbook</title>
+      <link>https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html</link>
+      <guid isPermaLink="false">work-Friedman2026FrontierHandbook245</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Book · Zenodo · Computational · 2026</description>
+    </item>
     <item>
       <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
       <link>https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html</link>
@@ -120,13 +148,6 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation</title>
-      <link>https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html</link>
-      <guid isPermaLink="false">work-Friedman2026JevPracticeComposablePython219</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference</title>
       <link>https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html</link>
       <guid isPermaLink="false">work-Friedman2026CoordinatingFieldCaseEcosystem224</guid>
@@ -134,32 +155,11 @@
       <description>Paper · Zenodo · AII Ecosystem · 2026</description>
     </item>
     <item>
-      <title>The Violet Line: A Consent Ledger of Affected Parties</title>
-      <link>https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html</link>
-      <guid isPermaLink="false">work-Friedman2026VioletLineConsentLedger222</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
-    </item>
-    <item>
       <title>The Silver Line: A Memory-and-Succession Instrument</title>
       <link>https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html</link>
       <guid isPermaLink="false">work-Friedman2026SilverLineMemorySuccession223</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Green Line: a capacity-under-development instrument</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html</link>
-      <guid isPermaLink="false">work-Friedman2026GreenLineCapacityUnder220</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>The Blue Line: A Stewardship Instrument for Maintained Commitments</title>
-      <link>https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html</link>
-      <guid isPermaLink="false">work-Friedman2026BlueLineStewardshipInstrument221</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
       <title>Repository inventory and evidence layer refreshed</title>

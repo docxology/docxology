@@ -50,6 +50,29 @@ def test_every_software_row_has_name_github_and_optional_paths():
             assert "zenodo" in zenodo.lower()
 
 
+def test_software_export_requires_a_versioned_release_from_the_same_repository():
+    repository = "https://github.com/docxology/research-tool"
+    tag = "v1.2.3"
+    release = f"{repository}/releases/tag/{tag}"
+    row = SoftwareRow(
+        "research-tool", repository, "docxology", "docxology", "", "Python", 1, "2026"
+    )
+    source = (
+        f"[Manuscript release {tag}]({release}) · "
+        f"[Release {tag}](https://github.com/docxology/another-project/releases/tag/{tag}) · "
+        f"[GitHub release v1.0.0]({release}) · "
+        f"[Tag {tag}]({repository}/tree/{tag})"
+    )
+    unversioned = software_rows_to_dict(row._replace(description_raw=source))
+    assert "release_tag" not in unversioned
+
+    exported = software_rows_to_dict(
+        row._replace(description_raw=source + f" · [GitHub release {tag}]({release})")
+    )
+    assert exported["release_tag"] == tag
+    assert exported["release_url"] == release
+
+
 def test_description_html_paper_and_zenodo_links():
     raw = (
         "Open generative biology textbook — archived at "

@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 239. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 243. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -15,7 +15,7 @@ Audited works: 239. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 47 |
+| no_selected_local_pdf | 51 |
 | pdf_directory_differs_from_abstract | 187 |
 | pdf_exceeds_byte_limit | 41 |
 
@@ -264,3 +264,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games](../works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html) | individual work | — | no_selected_local_pdf |
 | [Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference](../works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html) | individual work | — | no_selected_local_pdf |
 | [Step-by-Step Active Inference: A modular course in Generalized Notation Notation](../works/Friedman2026StepByStepActiveInference243.html) | course | — | no_selected_local_pdf |
+| [Frontier Studio](../works/Friedman2026FrontierStudio244.html) | individual work | — | no_selected_local_pdf |
+| [The Frontier Handbook](../works/Friedman2026FrontierHandbook245.html) | individual work | — | no_selected_local_pdf |
+| [Rendering H3 Cells on Mercator and Dymaxion Maps](../works/Friedman2026RenderingH3CellsMercator246.html) | individual work | — | no_selected_local_pdf |
+| [FOLIO for Exact Citation and Traceable Review](../works/Friedman2026FOLIOExactCitationTraceable247.html) | individual work | — | no_selected_local_pdf |

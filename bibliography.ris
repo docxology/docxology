@@ -3367,3 +3367,53 @@ KW  - Active Inference
 KW  - Course
 N1  - Catalog row 243; docs: not available
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+AU  - Mendez, Pru
+PY  - 2026
+TI  - Frontier Studio
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24690125
+UR  - https://doi.org/10.5281/zenodo.24690125
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 244; docs: papers/2026_FrontierStudio/
+ER  -
+
+TY  - BOOK
+AU  - Friedman, Daniel Ari
+AU  - Mendez, Pru
+PY  - 2026
+TI  - The Frontier Handbook
+T2  - Zenodo
+DO  - 10.5281/zenodo.24690127
+UR  - https://doi.org/10.5281/zenodo.24690127
+KW  - Computational
+KW  - Book
+N1  - Catalog row 245; docs: papers/2026_FrontierHandbook/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Rendering H3 Cells on Mercator and Dymaxion Maps
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24796567
+UR  - https://doi.org/10.5281/zenodo.24796567
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 246; docs: papers/2026_H3Dymaxion/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - FOLIO for Exact Citation and Traceable Review
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24803915
+UR  - https://doi.org/10.5281/zenodo.24803915
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 247; docs: papers/2026_FOLIO/
+ER  -

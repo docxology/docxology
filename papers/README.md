@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (220)
+## Papers (224)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -235,6 +235,10 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 218 | [2026_CrossTalk_on_the_Page](2026_CrossTalk_on_the_Page/) | [Zenodo PDF](https://zenodo.org/api/records/24297224/files/CrossTalk-on-the-Page-v0.1.0.pdf/content) | 2026 | CrossTalk_on_the_Page |
 | 219 | [2026_PyCIPro](2026_PyCIPro/) | [Zenodo PDF](https://zenodo.org/api/records/24352380/files/py-CIPro-manuscript.pdf/content) | 2026 | PyCIPro |
 | 220 | [2026_CascadianSynergetics](2026_CascadianSynergetics/) | [Zenodo PDF](https://zenodo.org/api/records/24511763/files/Cascadian_Synergetics-0.5.1.pdf/content) | 2026 | Cascadian Synergetics |
+| 221 | [2026_FrontierStudio](2026_FrontierStudio/) | [Release PDF](https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Architecture-0.1.0.pdf) | 2026 | Frontier Studio |
+| 222 | [2026_FrontierHandbook](2026_FrontierHandbook/) | [Release PDF](https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Player_Handbook-0.1.0.pdf) | 2026 | The Frontier Handbook |
+| 223 | [2026_H3Dymaxion](2026_H3Dymaxion/) | [Release PDF](https://github.com/docxology/h3-dymaxion/releases/download/manuscript-v1/h3-dymaxion.pdf) | 2026 | Rendering H3 Cells on Mercator and Dymaxion Maps |
+| 224 | [2026_FOLIO](2026_FOLIO/) | [Release PDF](https://github.com/docxology/FOLIO/releases/download/manuscript-v1/FOLIO-Manuscript.pdf) | 2026 | FOLIO for Exact Citation and Traceable Review |
 
 ## Scripts
 

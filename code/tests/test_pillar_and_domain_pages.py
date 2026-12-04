@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import subprocess
 import sys
+from dataclasses import replace
 from pathlib import Path
 
 # docxology_tools owns the canonical bootstrap; this locate makes the package importable.
@@ -103,6 +104,67 @@ def test_domain_pages_and_markdown_follow_the_same_curated_order():
             for work in selected[:6]
         ]
         assert md_positions == sorted(md_positions)
+
+
+def test_domain_recent_work_links_are_canonical_and_follow_catalog_addition_order():
+    config = replace(build_domain_pages.DOMAINS[0], featured_work_numbers=(8,))
+    domain = config.domains[0]
+    works = [
+        {
+            "num": number,
+            "citation_key": f"Work{number}",
+            "domain": domain,
+            "title": f"Work {number}",
+            "year": 2020 if number == 7 else 2026,
+            "venue": "Example",
+            "type": "Paper",
+            "url": f"https://example.org/{number}",
+        }
+        for number in (2, 7, 1, 6, 4, 5, 8, 3)
+    ]
+    works.append({**works[0], "num": 9, "domain": "Other", "citation_key": "Work9"})
+
+    page = build_domain_pages.render_domain_page(config, works, [])
+    section = page.split('id="recent-works"', 1)[1].split("</section>", 1)[0]
+    positions = [
+        section.index(f'href="works/Work{number}.html"') for number in (7, 6, 5, 4, 3)
+    ]
+    assert positions == sorted(positions)
+    assert section.count('href="works/') == 5
+
+
+def test_domain_software_links_catalog_card_companion_work_and_exact_release():
+    config = replace(
+        build_domain_pages.DOMAINS[0], featured_work_numbers=(1,), repo_names=("Sample",)
+    )
+    work = {
+        "num": 1,
+        "citation_key": "CompanionWork",
+        "domain": config.domains[0],
+        "title": "Companion work",
+        "year": 2026,
+        "venue": "Example",
+        "type": "Paper",
+        "url": "https://example.org/work",
+        "docs_path": "papers/sample/",
+    }
+    repo = {
+        "name": "Sample",
+        "owner": "Example",
+        "url": "https://github.com/Example/Sample",
+        "description": "Companion software.",
+        "language": "Python",
+        "stars": 0,
+        "paper_path": "papers/sample",
+        "release_tag": "v1.2.3",
+        "release_url": "https://github.com/Example/Sample/releases/tag/v1.2.3",
+    }
+
+    page = build_domain_pages.render_domain_page(config, [work], [repo])
+    section = page.split("<h2>Related Software</h2>", 1)[1].split("</section>", 1)[0]
+    assert '<a href="software.html#repo-example--sample">Sample</a>' in section
+    assert '<a href="works/CompanionWork.html">Companion Paper</a>' in section
+    assert f'<a href="{repo["release_url"]}">Release v1.2.3</a>' in section
 
 
 # Hardcoded repository links that the inventory does not list but that the

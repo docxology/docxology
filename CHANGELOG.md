@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Publications, software releases, and discovery
+
+- Add publication records for FOLIO, h3-dymaxion, Frontier Studio, and The Frontier Handbook, with versioned source and citation links.
+- Refresh the public GitHub inventory and add verified release links to the curated software catalog.
+- Make recent catalog additions available directly from Publications and the subject pages. Connect software catalog cards and permanent work pages in both directions.
+
 ## 2026-11-21 — GitHub profile research guide
 
 - Add tables for the eight research domains, selected paper and software pairs, interactive tools, reading trails, and teaching materials.

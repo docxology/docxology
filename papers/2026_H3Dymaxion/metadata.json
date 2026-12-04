@@ -1,0 +1,49 @@
+{
+  "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+  "version": "manuscript-v1",
+  "publication_date": "2026-12-03",
+  "doi": "10.5281/zenodo.24796567",
+  "doi_url": "https://doi.org/10.5281/zenodo.24796567",
+  "github_repo": "docxology/h3-dymaxion",
+  "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
+  "release_tag": "manuscript-v1",
+  "domain": "💻",
+  "resource_type": {
+    "title": "Paper",
+    "type": "publication"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.",
+  "keywords": [
+    "H3",
+    "cartography",
+    "Mercator",
+    "Dymaxion",
+    "map distortion",
+    "geospatial sampling"
+  ],
+  "source": "Public GitHub release and verified PDF cover",
+  "document_title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+  "pdf_sha256": "a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff",
+  "pages": 10,
+  "files": [
+    {
+      "name": "h3-dymaxion.pdf",
+      "size_bytes": 2552622,
+      "checksum": "sha256:a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff",
+      "download_url": "https://github.com/docxology/h3-dymaxion/releases/download/manuscript-v1/h3-dymaxion.pdf",
+      "edition_label": "Manuscript edition 1"
+    }
+  ],
+  "abstract_provenance": {
+    "source": "catalog overview from the publisher release and identified PDF",
+    "url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
+    "kind": "summary"
+  },
+  "source_commit": "90cf4cebbde493521f62861540dcb40287d786cf"
+}

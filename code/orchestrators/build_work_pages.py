@@ -45,7 +45,13 @@ from docxology_tools.site_nav import (  # noqa: E402
 from docxology_tools.report_paths import generated_timestamp  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_html  # noqa: E402
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
-from docxology_tools.paper_artifacts import PaperResources, source_file, source_paths  # noqa: E402
+from docxology_tools.paper_artifacts import (  # noqa: E402
+    PaperResources,
+    ReleasePDF,
+    source_file,
+    source_paths,
+)
+from docxology_tools.software_table import iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
 from docxology_tools.citation_metadata import (  # noqa: E402
     citation_evidence_gap,
     journal_fields,
@@ -915,6 +921,17 @@ def json_ld(work: dict) -> str:
         for pdf in resources.pdfs
         if pdf != resources.primary_pdf
     ]
+    attachments.extend(
+        {
+            "@type": "MediaObject",
+            "encodingFormat": "application/pdf",
+            "name": pdf.label,
+            "contentUrl": pdf.url,
+            "contentSize": f"{pdf.bytes} bytes",
+            **({"identifier": f"https://doi.org/{pdf.doi}"} if pdf.doi else {}),
+        }
+        for pdf in resources.release_pdfs
+    )
     if resources.full_text:
         text_encoding = {
             "@type": "TextObject",
@@ -1051,8 +1068,19 @@ def page_head(work: dict) -> str:
 """
 
 
+def release_pdf_list_item(pdf: ReleasePDF) -> str:
+    edition = (
+        f' · <a href="https://doi.org/{h(pdf.doi)}">Edition DOI</a>' if pdf.doi else ""
+    )
+    return (
+        f'<li><a href="{h(pdf.url)}" type="application/pdf">{h(pdf.label)}</a>'
+        f'<span class="muted"> PDF · GitHub release · {pdf.bytes:,} bytes{edition}</span></li>'
+    )
+
+
 def pdf_downloads_html(resources: PaperResources) -> str:
-    if not resources.pdfs and not resources.remote_primary_pdf:
+    release_pdfs = resources.release_pdfs
+    if not resources.pdfs and not resources.remote_primary_pdf and not release_pdfs:
         return ""
     rows = []
     if projection := resources.scholar_pdf:
@@ -1080,6 +1108,7 @@ def pdf_downloads_html(resources: PaperResources) -> str:
             f'<li><a href="{h(resources.url(pdf))}" download="{h(pdf.name)}" type="application/pdf">'
             f'{h(pdf.name)}</a><span class="muted"> PDF · {size:.2f} MiB{h(basis)}</span></li>'
         )
+    rows.extend(release_pdf_list_item(pdf) for pdf in release_pdfs)
     for item in resources.archive_documents:
         rows.append(
             f'<li><a href="{h(item["url"])}">Original {h(Path(item["path"]).suffix[1:].upper())} source (pinned GitHub archive)</a></li>'
@@ -1092,11 +1121,12 @@ def pdf_downloads_html(resources: PaperResources) -> str:
             else "These files may be different versions or companion documents. The archive does not identify a latest edition."
         )
     note_html = f'<p class="muted">{h(note)}</p>' if note else ""
-    description = (
-        "The selected PDF is hosted at Zenodo; local files remain preserved archives."
-        if resources.remote_primary_pdf
-        else "PDFs are hosted here; supporting sources may use pinned archives."
-    )
+    if release_pdfs:
+        description = "PDF editions are identified by their publication source and release."
+    elif resources.remote_primary_pdf:
+        description = "The selected PDF is hosted at Zenodo; local files remain preserved archives."
+    else:
+        description = "PDFs are hosted here; supporting sources may use pinned archives."
     return f"""<section class="section" id="downloads" aria-labelledby="downloads-title">
             <div class="section-header"><h2 id="downloads-title">Document downloads</h2><p>{description}</p><div class="section-divider"></div></div>
             <div class="work-detail"><ul class="download-list">{"".join(rows)}</ul>{note_html}</div>
@@ -1138,6 +1168,8 @@ def render_work_page(work: dict) -> str:
         )
     elif resources.pdfs:
         actions.append('<a class="btn btn-gold" href="#downloads">PDF downloads</a>')
+    elif resources.release_pdfs:
+        actions.append('<a class="btn btn-gold" href="#downloads">Read release PDF</a>')
     if primary:
         actions.append(
             f'<a class="btn btn-outline" href="{h(primary)}">Publication source</a>'
@@ -1183,6 +1215,11 @@ def render_work_page(work: dict) -> str:
     if source_repo:
         extras.append(
             f'<a class="btn btn-outline" href="{h(source_repo)}">Associated software repository</a>'
+        )
+    for name, fragment in work.get("_catalog_software", ()):
+        extras.append(
+            f'<a class="btn btn-outline" href="../software.html#{h(fragment)}">'
+            f'{h(name)} in the software catalog</a>'
         )
     extras_html = (
         '<div class="work-actions" role="group" aria-label="Documentation and related resources">'
@@ -1439,6 +1476,12 @@ def existing_generated_at(path: Path) -> str | None:
 def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
     visible = source_paths(REPO_ROOT)
     citations = load_bibtex_entries()
+    software_by_paper: dict[str, list[tuple[str, str]]] = {}
+    for row in iter_software_rows():
+        path = paper_path(row.description_raw)
+        fragment = software_catalog_fragment(row.url)
+        if path and fragment:
+            software_by_paper.setdefault(path, []).append((row.name, fragment))
     works = [
         {
             **work,
@@ -1446,6 +1489,9 @@ def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
                 REPO_ROOT, work.get("docs_path", ""), visible
             ),
             "_bibtex": citations.get(work["citation_key"], ""),
+            "_catalog_software": software_by_paper.get(
+                work.get("docs_path", "").rstrip("/") + "/", ()
+            ),
         }
         for work in load_works()
     ]

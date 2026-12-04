@@ -32,8 +32,12 @@ from docxology_tools.software_table import (  # noqa: E402
     doi_role_label_errors,
     iter_software_rows,
     lang_css_class,
+    paper_path,
     software_archive_url,
+    software_catalog_fragment,
+    software_release,
 )
+from docxology_tools.biblio_table import iter_bibliography_rows  # noqa: E402
 from docxology_tools.collection_jsonld import (  # noqa: E402
     display_paths,
     inline_collection_ld_marker_block,
@@ -42,7 +46,8 @@ from docxology_tools.collection_jsonld import (  # noqa: E402
 )
 from docxology_tools.count_consistency import parse_software_catalog_counts  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
-from docxology_tools.site_nav import render_nav  # noqa: E402
+from docxology_tools.site_nav import canonical_work_key, render_nav  # noqa: E402
+from docxology_tools.work_identifiers import key_for_num, load_registry  # noqa: E402
 
 SOFTWARE_HTML = REPO_ROOT / "software.html"
 SOFTWARE_LD_JSON = REPO_ROOT / "data" / "software-ld.json"
@@ -173,6 +178,9 @@ def main_entity_object(
         obj["url"] = destinations["homepage"]
     if destinations.get("install_url"):
         obj["installUrl"] = destinations["install_url"]
+    release = software_release(row)
+    if release:
+        obj["version"] = release["release_tag"].removeprefix("v")
     zenodo = software_archive_url(row.description_raw)
     if zenodo:
         obj["sameAs"] = zenodo
@@ -205,7 +213,22 @@ def build_collection_page(rows: list[SoftwareRow]) -> dict:
     }
 
 
-def render_repo_card(row: SoftwareRow, *, show_updated: bool) -> str:
+def companion_work_urls() -> dict[str, str]:
+    """Resolve unambiguous software paper links to permanent work URLs."""
+    registry = load_registry()
+    by_folder: dict[str, set[str]] = {}
+    for work in iter_bibliography_rows():
+        if work.folder:
+            key = canonical_work_key(key_for_num(work.num, registry))
+            by_folder.setdefault(f"papers/{work.folder}/", set()).add(key)
+    return {
+        folder: f"works/{next(iter(keys))}.html"
+        for folder, keys in by_folder.items()
+        if len(keys) == 1
+    }
+
+
+def render_repo_card(row: SoftwareRow, *, show_updated: bool, work_url: str = "") -> str:
     lang = row.language or "—"
     lang_class = lang_css_class(row.language)
     updated = (
@@ -213,15 +236,23 @@ def render_repo_card(row: SoftwareRow, *, show_updated: bool) -> str:
         if show_updated
         else ""
     )
-    return f"""            <div class=\"repo-card\">\n                <div class=\"repo-header\">\n                    <a href=\"{html.escape(row.url, quote=True)}\" class=\"repo-title\">{html.escape(row.name)}</a>\n                    <span class=\"repo-stars\">⭐ {row.stars}</span>\n                </div>\n                <p class=\"repo-desc\">{description_html(row.description_raw)}</p>\n                <div class=\"repo-meta\"><span class=\"repo-lang\"><span class=\"lang-dot lang-{lang_class}\"></span>{html.escape(lang)}</span>{updated}</div>\n            </div>"""
+    fragment = software_catalog_fragment(row.url)
+    card_id = f' id="{fragment}"' if fragment else ""
+    description = description_html(row.description_raw, work_url=work_url)
+    return f"""            <div class=\"repo-card\"{card_id}>\n                <div class=\"repo-header\">\n                    <a href=\"{html.escape(row.url, quote=True)}\" class=\"repo-title\">{html.escape(row.name)}</a>\n                    <span class=\"repo-stars\">⭐ {row.stars}</span>\n                </div>\n                <p class=\"repo-desc\">{description}</p>\n                <div class=\"repo-meta\"><span class=\"repo-lang\"><span class=\"lang-dot lang-{lang_class}\"></span>{html.escape(lang)}</span>{updated}</div>\n            </div>"""
 
 
-def render_docx_grid(rows: list[SoftwareRow]) -> str:
-    return "\n".join(render_repo_card(r, show_updated=True) for r in rows)
-
-
-def render_aii_grid(rows: list[SoftwareRow]) -> str:
-    return "\n".join(render_repo_card(r, show_updated=False) for r in rows)
+def render_grid(
+    rows: list[SoftwareRow], work_urls: dict[str, str], *, show_updated: bool
+) -> str:
+    return "\n".join(
+        render_repo_card(
+            row,
+            show_updated=show_updated,
+            work_url=work_urls.get(paper_path(row.description_raw), ""),
+        )
+        for row in rows
+    )
 
 
 def render_docx_footer(docx_count: int) -> str:
@@ -391,11 +422,14 @@ def render_outputs_from_template(
     )
     html_out = replace_head_meta(html_out, len(docx), len(aii), github_counts)
     html_out = re.sub(r'<meta name="revised" content="[^"]+">', f'<meta name="revised" content="{generated_date()}">', html_out)
+    work_urls = companion_work_urls()
     html_out = replace_between_markers(
-        html_out, DOCX_GRID_BEGIN, DOCX_GRID_END, render_docx_grid(docx)
+        html_out, DOCX_GRID_BEGIN, DOCX_GRID_END,
+        render_grid(docx, work_urls, show_updated=True),
     )
     html_out = replace_between_markers(
-        html_out, AII_GRID_BEGIN, AII_GRID_END, render_aii_grid(aii)
+        html_out, AII_GRID_BEGIN, AII_GRID_END,
+        render_grid(aii, work_urls, show_updated=False),
     )
     html_out = replace_between_markers(
         html_out,

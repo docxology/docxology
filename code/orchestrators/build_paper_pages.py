@@ -37,7 +37,7 @@ from docxology_tools.site_nav import (  # noqa: E402
 from docxology_tools.paper_artifacts import PaperResources, source_paths  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_html  # noqa: E402
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
-from build_work_pages import abstract_source_html, enrichment_map  # noqa: E402
+from build_work_pages import abstract_source_html, enrichment_map, release_pdf_list_item  # noqa: E402
 
 
 def h(value: object) -> str:
@@ -101,7 +101,8 @@ def pdf_rows(folder: Path, resources: PaperResources | None = None) -> str:
     resources = resources or PaperResources.load(
         REPO_ROOT, folder.relative_to(REPO_ROOT).as_posix()
     )
-    if not resources.pdfs and not resources.remote_primary_pdf:
+    release_pdfs = resources.release_pdfs
+    if not resources.pdfs and not resources.remote_primary_pdf and not release_pdfs:
         return '<li class="muted">No PDF file is archived in this folder.</li>'
     rows = []
     if remote := resources.remote_primary_pdf:
@@ -120,6 +121,7 @@ def pdf_rows(folder: Path, resources: PaperResources | None = None) -> str:
             f'<li><a href="{h(resources.url(path, prefix="../../"))}" download="{h(path.name)}" type="application/pdf">'
             f'{h(path.name)}</a> <span class="muted">{path.stat().st_size:,} bytes{h(label)}</span></li>'
         )
+    rows.extend(release_pdf_list_item(pdf) for pdf in release_pdfs)
     for item in resources.archive_documents:
         rows.append(
             f'<li><a href="{h(item["url"])}">Original Office source (pinned GitHub archive)</a></li>'
@@ -246,11 +248,12 @@ def render_page(work: dict) -> str:
         if domain_href
         else h(work["domain_name"])
     )
-    artifact_description = (
-        "Tracked documentation, preserved local archives, and the selected Zenodo edition."
-        if resources.remote_primary_pdf
-        else "Tracked documentation and PDFs served directly from this folder."
-    )
+    if resources.release_pdfs:
+        artifact_description = "Tracked documentation and PDFs identified by their publisher releases."
+    elif resources.remote_primary_pdf:
+        artifact_description = "Tracked documentation, preserved local archives, and the selected Zenodo edition."
+    else:
+        artifact_description = "Tracked documentation and PDFs served directly from this folder."
     return (
         f"""<!DOCTYPE html>
 <html lang="en">

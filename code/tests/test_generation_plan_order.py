@@ -236,6 +236,9 @@ def test_folded_in_steps_sit_in_dependency_order() -> None:
     assert POSITIONS["site-facts-final"] < POSITIONS["search-index"]
     assert POSITIONS["current-counts"] < POSITIONS["search-index"]
     # The re-export/re-render pairs trail the steps whose outputs they consume.
+    assert POSITIONS["sync-software"] < POSITIONS["current-counts"] < POSITIONS["sync-software-final"]
+    software_final = LOCAL_GENERATION_STEPS[POSITIONS["sync-software-final"]]
+    assert "data/current-counts.json" in software_final.inputs
     assert POSITIONS["paper-documents"] < POSITIONS["export-bibliography-final"]
     assert POSITIONS["paper-documents"] < POSITIONS["sync-publications-final"]
     assert POSITIONS["current-counts"] < POSITIONS["sync-publications-final"]

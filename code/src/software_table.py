@@ -27,6 +27,7 @@ ZENODO_RECORD_URL_RE = re.compile(
 )
 CANONICAL_DOI_LABEL_RE = re.compile(r"\b(?:canonical|citation)\b", re.I)
 ARTIFACT_DOI_LABEL_RE = re.compile(r"\b(?:artifact|version|download)\b", re.I)
+RELEASE_LABEL_RE = re.compile(r"(?:GitHub )?release (v?\d+(?:\.\d+)+)", re.I)
 
 
 class SoftwareRow(NamedTuple):
@@ -70,6 +71,15 @@ def paper_path(description_raw: str) -> str:
     path = m.group(1).strip()
     path = path.replace("../", "")
     return path if path.endswith("/") else f"{path}/"
+
+
+def software_catalog_fragment(url: str) -> str:
+    """Return the card ID for a full GitHub repository URL."""
+    match = re.fullmatch(r"https://github\.com/([\w.-]+)/([\w.-]+)/?", url, re.ASCII | re.I)
+    if not match or any(part in {".", ".."} for part in match.groups()):
+        return ""
+    owner, name = match.groups()
+    return f"repo-{owner.casefold()}--{name.casefold()}"
 
 
 def _is_zenodo_url(url: str) -> bool:
@@ -229,7 +239,7 @@ def _rewrite_paper_href(href: str) -> str:
     return href
 
 
-def description_html(description_raw: str) -> str:
+def description_html(description_raw: str, *, work_url: str = "") -> str:
     """Convert SOFTWARE.md description cell markdown to card-safe HTML."""
     text = description_raw.strip()
     # Escape all prose first and reconstruct only the small, explicitly
@@ -244,8 +254,8 @@ def description_html(description_raw: str) -> str:
         if label == "📄" and (
             href.startswith("../papers/") or href.startswith("papers/")
         ):
-            href = _rewrite_paper_href(href)
-            label = "paper"
+            href = work_url or _rewrite_paper_href(href)
+            label = "Companion publication" if work_url else "paper"
         elif not href.startswith("https://"):
             chunks.append(html.escape(label))
             cursor = match.end()
@@ -304,6 +314,18 @@ def iter_software_rows(software_path: Path | None = None) -> Iterator[SoftwareRo
             )
 
 
+def software_release(row: SoftwareRow) -> dict[str, str]:
+    """Return the versioned GitHub release explicitly linked for this repository."""
+    prefix = f"{row.url.rstrip('/')}/releases/tag/"
+    for label, url in MARKDOWN_LINK_RE.findall(row.description_raw):
+        match = RELEASE_LABEL_RE.fullmatch(label)
+        if match:
+            tag = match.group(1)
+            if url == f"{prefix}{tag}":
+                return {"release_tag": tag, "release_url": url}
+    return {}
+
+
 def software_rows_to_dict(row: SoftwareRow) -> dict:
     return {
         "name": row.name,
@@ -312,6 +334,7 @@ def software_rows_to_dict(row: SoftwareRow) -> dict:
         "catalog_section": row.catalog_section,
         "description": description_plain(row.description_raw),
         **material_links(row.description_raw),
+        **software_release(row),
         "language": row.language,
         "stars": row.stars,
         "updated_or_year": row.updated_or_year,

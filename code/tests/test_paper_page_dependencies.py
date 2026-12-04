@@ -58,6 +58,8 @@ def _seed_page_inputs(tmp_path, step):
         "data/work-authors.json",
         "bibliography.bib",
         "code/src/author_entities.py",
+        "pages/SOFTWARE.md",
+        "code/src/software_table.py",
         "code/src/metadata_templates.py",
         f"code/orchestrators/{step.script}",
     ):
@@ -101,9 +103,11 @@ def test_abstract_display_boundary_is_an_explicit_page_generation_input(identifi
         "bibliography.bib",
         "data/work-authors.json",
         "code/src/author_entities.py",
+        "pages/SOFTWARE.md",
+        "code/src/software_table.py",
     ],
 )
-def test_work_platform_and_citation_changes_invalidate_page_generation(
+def test_work_platform_citation_and_software_changes_invalidate_page_generation(
     tmp_path, changed_path
 ):
     test_paper_resource_changes_invalidate_page_generation(

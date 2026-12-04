@@ -15885,11 +15885,11 @@
       "category": "ok"
     },
     {
-      "url": "[non-public repository]",
+      "url": "https://github.com/docxology/rsv-forecast-hub",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "[non-public repository]",
+      "final_url": "https://github.com/docxology/rsv-forecast-hub",
       "error": "",
       "elapsed_ms": 852,
       "sources": [

@@ -40,6 +40,7 @@ from docxology_tools.collection_jsonld import (  # noqa: E402
 from export_bibliography import row_to_work, source_paths  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
+from docxology_tools.site_nav import canonical_work_key  # noqa: E402
 from docxology_tools.work_identifiers import load_registry  # noqa: E402
 from docxology_tools.author_entities import (  # noqa: E402
     author_entity as source_author_entity,
@@ -59,11 +60,13 @@ PUBLICATIONS_TEMPLATE = REPO_ROOT / "code" / "templates" / "publications.html.tm
 # starting from these SSR rows.  The floor keeps raw-HTML weight bounded as the
 # bibliography grows without ever replacing server rendering.
 SSR_FLOOR_ROWS = 50
+RECENT_CATALOG_ROWS = 6
 
 LD_SYNC_BEGIN = "<!-- <PUBLICATIONS_LD_SYNC_BEGIN> -->"
 LD_SYNC_END = "<!-- <PUBLICATIONS_LD_SYNC_END> -->"
 PUBLICATIONS_TEMPLATE_TOKENS = (
     "{{PUBLICATIONS_INLINE_LD}}",
+    "{{PUBLICATIONS_RECENT_WORKS}}",
     "{{PUBLICATIONS_STATIC_TBODY}}",
 )
 
@@ -431,6 +434,27 @@ def replace_tbody(html_content: str, works: list[dict]) -> str:
     return replaced
 
 
+def replace_recent_works(html_content: str, works: dict[int, dict]) -> str:
+    recent = sorted(works, reverse=True)[:RECENT_CATALOG_ROWS]
+    links = []
+    for number in recent:
+        work = works[number]
+        key = html.escape(canonical_work_key(work["citation_key"]), quote=True)
+        title = html.escape(work["title"])
+        links.append(f'                <li><a href="works/{key}.html">{title}</a></li>')
+    list_open = '<ul id="pub-recent-list" class="related-list">'
+    list_body = "\n".join(links)
+    replaced, count = re.subn(
+        re.escape(list_open) + r"[\s\S]*?</ul>",
+        lambda _: f"{list_open}\n{list_body}\n            </ul>",
+        html_content,
+        count=1,
+    )
+    if count != 1:
+        raise ValueError("Missing generated recent works list #pub-recent-list")
+    return replaced
+
+
 def render_outputs_from_template(
     rows: list[BiblioRow] | None,
     html_template: str,
@@ -458,6 +482,7 @@ def render_outputs_from_template(
         compact=True,
     )
     html_out = replace_head_meta(html_out, len(rows))
+    html_out = replace_recent_works(html_out, works_by_num)
     html_out = replace_tbody(
         html_out, [works_by_num[row.num] for row in rows[:SSR_FLOOR_ROWS]]
     )

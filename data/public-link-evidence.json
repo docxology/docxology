@@ -10,7 +10,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_content-external-links-2026-10-21.json",
-      "projection_sha256": "82cdf272c71895871b5f8be018f5c1066c05bec0746a1d4f2def465c02d1545c"
+      "projection_sha256": "c24f31a2e03632892984fd962b28beabd8b3cdceb56f69a1677d749fdfcfca3c"
     },
     {
       "path": "reports/external_links_2026-05-13.json",
@@ -324,7 +324,7 @@
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_github_inventory_observation_2026-11-05.json",
-      "projection_sha256": "976626ca6b1ebffa8fcbc6a8012fd0a98137935e8e2cf7dfc8236bc1254e8111"
+      "projection_sha256": "2300dba7831a35bea1192a56276a2c377a985930ac665e2d131ce5ae6964b6c6"
     },
     {
       "path": "reports/paired_publications_2026-07-17.json",

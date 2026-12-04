@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T19:09:39Z",
+  "generated_at": "2026-12-04T00:40:13Z",
   "source": "pages/BIBLIOGRAPHY.md",
   "schema_ref": "/data/agent-index.json#schemas/Work",
-  "count": 239,
+  "count": 243,
   "works": [
     {
       "num": 1,
@@ -6012,6 +6012,100 @@
       "has_skill_md": false,
       "has_agents_md": false,
       "has_readme": false,
+      "full_text_url": "",
+      "authors": [
+        "Friedman, Daniel Ari"
+      ]
+    },
+    {
+      "num": 244,
+      "citation_key": "Friedman2026FrontierStudio244",
+      "year": 2026,
+      "domain": "💻",
+      "domain_name": "Computational",
+      "type": "Paper",
+      "title": "Frontier Studio",
+      "venue": "Zenodo (preprint)",
+      "url": "https://doi.org/10.5281/zenodo.24690125",
+      "doi": "10.5281/zenodo.24690125",
+      "docs_path": "papers/2026_FrontierStudio/",
+      "has_paper_folder": true,
+      "has_full_text": false,
+      "has_images": false,
+      "has_skill_md": true,
+      "has_agents_md": true,
+      "has_readme": true,
+      "full_text_url": "",
+      "authors": [
+        "Friedman, Daniel Ari",
+        "Mendez, Pru"
+      ]
+    },
+    {
+      "num": 245,
+      "citation_key": "Friedman2026FrontierHandbook245",
+      "year": 2026,
+      "domain": "💻",
+      "domain_name": "Computational",
+      "type": "Book",
+      "title": "The Frontier Handbook",
+      "venue": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24690127",
+      "doi": "10.5281/zenodo.24690127",
+      "docs_path": "papers/2026_FrontierHandbook/",
+      "has_paper_folder": true,
+      "has_full_text": false,
+      "has_images": false,
+      "has_skill_md": true,
+      "has_agents_md": true,
+      "has_readme": true,
+      "full_text_url": "",
+      "authors": [
+        "Friedman, Daniel Ari",
+        "Mendez, Pru"
+      ]
+    },
+    {
+      "num": 246,
+      "citation_key": "Friedman2026RenderingH3CellsMercator246",
+      "year": 2026,
+      "domain": "💻",
+      "domain_name": "Computational",
+      "type": "Paper",
+      "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+      "venue": "Zenodo (preprint)",
+      "url": "https://doi.org/10.5281/zenodo.24796567",
+      "doi": "10.5281/zenodo.24796567",
+      "docs_path": "papers/2026_H3Dymaxion/",
+      "has_paper_folder": true,
+      "has_full_text": false,
+      "has_images": false,
+      "has_skill_md": true,
+      "has_agents_md": true,
+      "has_readme": true,
+      "full_text_url": "",
+      "authors": [
+        "Friedman, Daniel Ari"
+      ]
+    },
+    {
+      "num": 247,
+      "citation_key": "Friedman2026FOLIOExactCitationTraceable247",
+      "year": 2026,
+      "domain": "💻",
+      "domain_name": "Computational",
+      "type": "Paper",
+      "title": "FOLIO for Exact Citation and Traceable Review",
+      "venue": "Zenodo (preprint)",
+      "url": "https://doi.org/10.5281/zenodo.24803915",
+      "doi": "10.5281/zenodo.24803915",
+      "docs_path": "papers/2026_FOLIO/",
+      "has_paper_folder": true,
+      "has_full_text": false,
+      "has_images": false,
+      "has_skill_md": true,
+      "has_agents_md": true,
+      "has_readme": true,
       "full_text_url": "",
       "authors": [
         "Friedman, Daniel Ari"
