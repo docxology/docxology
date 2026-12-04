@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**239 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**243 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**215** Papers · **8** Presentations · **7** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
+**218** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
 
-> **239** works in the table below **·** **220** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
+> **243** works in the table below **·** **224** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
 
 ---
 
@@ -283,6 +283,10 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 241 | 2026 | 💻 | Paper | Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games | *Zenodo* | [10.5281/zenodo.24508082](https://doi.org/10.5281/zenodo.24508082) | [📁](../papers/2026_CascadianSynergetics/) | Friedman, Daniel Ari |
 | 242 | 2026 | 🧠 | Book | Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference | *Zenodo* | [10.5281/zenodo.24522522](https://doi.org/10.5281/zenodo.24522522) | — | Friedman, Daniel Ari |
 | 243 | 2026 | 🧠 | Course | Step-by-Step Active Inference: A modular course in Generalized Notation Notation | *Zenodo* | [10.5281/zenodo.24664985](https://doi.org/10.5281/zenodo.24664985) | — | Friedman, Daniel Ari |
+| 244 | 2026 | 💻 | Paper | Frontier Studio | *Zenodo (preprint)* | [10.5281/zenodo.24690125](https://doi.org/10.5281/zenodo.24690125) | [📁](../papers/2026_FrontierStudio/) | Friedman, Daniel Ari; Mendez, Pru |
+| 245 | 2026 | 💻 | Book | The Frontier Handbook | *Zenodo* | [10.5281/zenodo.24690127](https://doi.org/10.5281/zenodo.24690127) | [📁](../papers/2026_FrontierHandbook/) | Friedman, Daniel Ari; Mendez, Pru |
+| 246 | 2026 | 💻 | Paper | Rendering H3 Cells on Mercator and Dymaxion Maps | *Zenodo (preprint)* | [10.5281/zenodo.24796567](https://doi.org/10.5281/zenodo.24796567) | [📁](../papers/2026_H3Dymaxion/) | Friedman, Daniel Ari |
+| 247 | 2026 | 💻 | Paper | FOLIO for Exact Citation and Traceable Review | *Zenodo (preprint)* | [10.5281/zenodo.24803915](https://doi.org/10.5281/zenodo.24803915) | [📁](../papers/2026_FOLIO/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index

@@ -6364,6 +6364,42 @@
           "orcid": "0000-0001-6232-9096"
         }
       ]
+    },
+    "Friedman2026FrontierStudio244": {
+      "num": 244,
+      "doi": "10.5281/zenodo.24690125",
+      "title": "Frontier Studio",
+      "status": "doi_unresolved",
+      "registration_agency": null,
+      "source": "papers/2026_FrontierStudio/metadata.json",
+      "note": "The publisher release PDF supplied the catalog byline. Registry access was unavailable during intake."
+    },
+    "Friedman2026FrontierHandbook245": {
+      "num": 245,
+      "doi": "10.5281/zenodo.24690127",
+      "title": "The Frontier Handbook",
+      "status": "doi_unresolved",
+      "registration_agency": null,
+      "source": "papers/2026_FrontierHandbook/metadata.json",
+      "note": "The publisher release PDF supplied the catalog byline. Registry access was unavailable during intake."
+    },
+    "Friedman2026RenderingH3CellsMercator246": {
+      "num": 246,
+      "doi": "10.5281/zenodo.24796567",
+      "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+      "status": "doi_unresolved",
+      "registration_agency": null,
+      "source": "papers/2026_H3Dymaxion/metadata.json",
+      "note": "The publisher release PDF supplied the catalog byline. Registry access was unavailable during intake."
+    },
+    "Friedman2026FOLIOExactCitationTraceable247": {
+      "num": 247,
+      "doi": "10.5281/zenodo.24803915",
+      "title": "FOLIO for Exact Citation and Traceable Review",
+      "status": "doi_unresolved",
+      "registration_agency": null,
+      "source": "papers/2026_FOLIO/metadata.json",
+      "note": "The publisher release PDF supplied the catalog byline. Registry access was unavailable during intake."
     }
   }
 }

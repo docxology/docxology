@@ -22,6 +22,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     HEAD_EXTRAS,
     INTERACTIVE_SCRIPTS,
     MENU_ESC_SCRIPT,
+    SITE_ORIGIN,
     breadcrumb_list_jsonld,
     clip_description,
     render_breadcrumb,
@@ -29,6 +30,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     social_meta_tags,
 )
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
+from docxology_tools.software_table import software_catalog_fragment  # noqa: E402
 
 
 @dataclass(frozen=True)
@@ -92,6 +94,7 @@ DOMAINS = [
             "Active_InferAnts",
             "Generalized_Notation_Notation",
             "fep_formal",
+            "OPH-FEP-Synergetics",
             "CEREBRUM",
             "cognitive",
         ),
@@ -147,6 +150,7 @@ DOMAINS = [
             "ivm-xyz",
             "godel_ivm",
             "symergetics",
+            "OPH-FEP-Synergetics",
         ),
         learning_path=(
             "Browse the curated visual archive on the <a href='art.html'>Visual Art Gallery</a> (940+ catalogued pen-and-ink drawings).",
@@ -180,6 +184,7 @@ DOMAINS = [
             "steganographer",
             "timeline_generator",
             "codomyrmex",
+            "CRAM",
             "biology_textbook",
             "biol-1",
             "biol-8",
@@ -430,6 +435,35 @@ def select_featured_works(config: DomainConfig, domain_works: list[dict]) -> lis
     return [by_number[number] for number in numbers]
 
 
+def select_recent_works(config: DomainConfig, domain_works: list[dict]) -> list[dict]:
+    """Use the append-only bibliography IDs to find the latest additions."""
+    works = (
+        work
+        for work in domain_works
+        if work.get("citation_key") and work["num"] not in config.featured_work_numbers
+    )
+    return sorted(works, key=lambda work: work["num"], reverse=True)[:5]
+
+
+def render_recent_works(works: list[dict]) -> str:
+    if not works:
+        return ""
+    items = "\n".join(
+        f'                    <li><a href="{h(work_link(work))}">{h(work["title"])}</a>'
+        f' <span class="text-muted">({h(work["year"])})</span></li>'
+        for work in works
+    )
+    return f"""        <section class="section" id="recent-works">
+            <div class="section-header">
+                <h2>Recent bibliography additions</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="mini-card"><ul>
+{items}
+            </ul></div>
+        </section>"""
+
+
 def render_domain_page(
     config: DomainConfig,
     works: list[dict],
@@ -442,7 +476,13 @@ def render_domain_page(
     domain_works = [w for w in works if w["domain"] in config.domains]
 
     selected = select_featured_works(config, domain_works)
+    recent_works_html = render_recent_works(select_recent_works(config, domain_works))
     domain_repos = select_repositories(repos, config.repo_names)
+    canonical_by_paper_path = {
+        work["docs_path"].rstrip("/"): work_link(work)
+        for work in works
+        if work.get("docs_path") and work.get("citation_key")
+    }
 
     # Count extraction stats for this domain
     domain_ft_count = sum(1 for w in domain_works if w.get("has_full_text"))
@@ -499,10 +539,16 @@ def render_domain_page(
 
     repos_rows = []
     for r in domain_repos:
+        fragment = software_catalog_fragment(r["url"])
+        title_href = f"software.html#{fragment}" if fragment else r["url"]
         repo_links = [f'<a href="{h(r["url"])}">GitHub Repo</a>']
         if r.get("paper_path"):
+            path = r["paper_path"].rstrip("/")
+            companion_href = canonical_by_paper_path.get(path, f"{path}/")
+            repo_links.append(f'<a href="{h(companion_href)}">Companion Paper</a>')
+        if r.get("release_url") and r.get("release_tag"):
             repo_links.append(
-                f'<a href="{h(r["paper_path"].rstrip("/"))}/">Companion Paper</a>'
+                f'<a href="{h(r["release_url"])}">Release {h(r["release_tag"])}</a>'
             )
         if r.get("zenodo_url"):
             repo_links.append(f'<a href="{h(r["zenodo_url"])}">Zenodo Release</a>')
@@ -510,7 +556,7 @@ def render_domain_page(
 
         repos_rows.append(
             f"""                <article class="mini-card">
-                    <h3><a href="{h(r["url"])}">{h(r["name"])}</a></h3>
+                    <h3><a href="{h(title_href)}">{h(r["name"])}</a></h3>
                     <p>{h(r["description"])}</p>
                     <p class="text-muted">{h(r["language"] or "Unspecified")} · ⭐ {h(r["stars"])} · Updated {h(r.get("updated_or_year", ""))}</p>
                     {repo_links_html}
@@ -567,7 +613,7 @@ def render_domain_page(
         <section class="section section-alt">
             <div class="section-header">
                 <h2>Selected Works</h2>
-                <p>Newest and most relevant entries for this domain with abstracts and full-text links.</p>
+                <p>Selected works with abstracts and full-text links where available.</p>
                 <div class="section-divider"></div>
             </div>
             <div class="work-list">
@@ -575,6 +621,7 @@ def render_domain_page(
             </div>
             <p class="text-center mt-2"><a href="publications.html" class="btn btn-gold">Open full bibliography</a></p>
         </section>
+{recent_works_html}
         <section class="section">
             <div class="section-header">
                 <h2>Related Software</h2>
@@ -741,6 +788,13 @@ def render_domains_md(works: list[dict], repos: list[dict]) -> str:
         lines.extend(["", "**Selected works**", ""])
         for w in select_featured_works(config, domain_works)[:6]:
             lines.append(f"- {w['year']} — [{w['title']}]({w['url']})")
+        recent = select_recent_works(config, domain_works)
+        if recent:
+            lines.extend(["", "**Recent bibliography additions**", ""])
+            for w in recent:
+                lines.append(
+                    f"- {w['year']} — [{w['title']}]({SITE_ORIGIN}{work_link(w)})"
+                )
         lines.extend(["", "**Selected repositories**", ""])
         for r in domain_repos[:8]:
             lines.append(f"- [{r['name']}]({r['url']}) — {r['description']}")

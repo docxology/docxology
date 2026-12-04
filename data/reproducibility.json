@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:11:46Z",
+  "generated_at": "2026-12-04T00:41:33Z",
   "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
   "sources": [
     "data/works.json",
@@ -61,18 +61,18 @@
     }
   ],
   "max_score": 6,
-  "work_count": 239,
+  "work_count": 243,
   "signal_totals": {
-    "persistent_id": 222,
-    "public_archive": 180,
+    "persistent_id": 226,
+    "public_archive": 184,
     "open_full_text": 214,
-    "source_documents": 220,
-    "executable_code": 93,
-    "agent_readable": 220
+    "source_documents": 224,
+    "executable_code": 97,
+    "agent_readable": 224
   },
   "band_counts": {
-    "independently reproducible": 176,
-    "independently checkable": 44,
+    "independently reproducible": 179,
+    "independently checkable": 45,
     "citable only": 10,
     "unverified": 9
   },
@@ -81,11 +81,11 @@
     "1": 4,
     "2": 6,
     "3": 11,
-    "4": 33,
-    "5": 88,
-    "6": 88
+    "4": 34,
+    "5": 90,
+    "6": 89
   },
-  "mean_score": 4.808,
+  "mean_score": 4.811,
   "works": [
     {
       "num": 3,
@@ -274,6 +274,27 @@
       },
       "repositories": [
         "symergetics"
+      ]
+    },
+    {
+      "num": 21,
+      "citation_key": "Friedman2025SynthesisAgentNiche021",
+      "title": "Synthesis of Agent and Niche",
+      "year": 2025,
+      "domain_name": "Art & Synergetics",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "mhh"
       ]
     },
     {
@@ -693,7 +714,8 @@
         "agent_readable": true
       },
       "repositories": [
-        "ntqr_llm"
+        "ntqr_llm",
+        "ntqr_llm_personas"
       ]
     },
     {
@@ -2094,25 +2116,6 @@
       "title": "ResNei: Solution Design Document",
       "year": 2025,
       "domain_name": "Computational",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": true,
-        "source_documents": true,
-        "executable_code": false,
-        "agent_readable": true
-      },
-      "repositories": []
-    },
-    {
-      "num": 21,
-      "citation_key": "Friedman2025SynthesisAgentNiche021",
-      "title": "Synthesis of Agent and Niche",
-      "year": 2025,
-      "domain_name": "Art & Synergetics",
       "type": "Paper",
       "score": 5,
       "band": "independently reproducible",
@@ -3620,6 +3623,69 @@
       ]
     },
     {
+      "num": 244,
+      "citation_key": "Friedman2026FrontierStudio244",
+      "title": "Frontier Studio",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 5,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "Frontier_Studio"
+      ]
+    },
+    {
+      "num": 246,
+      "citation_key": "Friedman2026RenderingH3CellsMercator246",
+      "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 5,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "h3-dymaxion"
+      ]
+    },
+    {
+      "num": 247,
+      "citation_key": "Friedman2026FOLIOExactCitationTraceable247",
+      "title": "FOLIO for Exact Citation and Traceable Review",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 5,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "FOLIO"
+      ]
+    },
+    {
       "num": 23,
       "citation_key": "Friedman2025TemporalDepthCoherentSelf023",
       "title": "Temporal depth in a coherent self and in depersonalization: theoretical model",
@@ -4240,6 +4306,25 @@
         "persistent_id": true,
         "public_archive": false,
         "open_full_text": true,
+        "source_documents": true,
+        "executable_code": false,
+        "agent_readable": true
+      },
+      "repositories": []
+    },
+    {
+      "num": 245,
+      "citation_key": "Friedman2026FrontierHandbook245",
+      "title": "The Frontier Handbook",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Book",
+      "score": 4,
+      "band": "independently checkable",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": false,
         "source_documents": true,
         "executable_code": false,
         "agent_readable": true

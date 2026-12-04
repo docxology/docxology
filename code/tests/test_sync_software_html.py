@@ -19,6 +19,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.count_consistency import parse_software_catalog_counts  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
+from docxology_tools.software_table import SoftwareRow, software_catalog_fragment  # noqa: E402
 from sync_software_html import (  # noqa: E402
     SOFTWARE_HTML,
     SOFTWARE_LD_JSON,
@@ -28,6 +29,7 @@ from sync_software_html import (  # noqa: E402
     load_rows,
     render_outputs,
     render_outputs_from_template,
+    render_repo_card,
     validate_rows,
 )
 
@@ -120,7 +122,7 @@ def test_render_and_check_detect_stale_repo_card_and_json_ld(tmp_path: Path):
     write_output_texts(targets, repo_root=tmp_path)
 
     stale_card = canonical_html.replace(
-        '<div class="repo-card">', '<div class="repo-card stale-card">', 1
+        '<div class="repo-card"', '<div class="repo-card stale-card"', 1
     )
     assert stale_card != canonical_html
     assert (
@@ -149,6 +151,21 @@ def test_render_and_check_detect_stale_repo_card_and_json_ld(tmp_path: Path):
         finally:
             for path, content in original.items():
                 path.write_text(content, encoding="utf-8")
+
+
+def test_repo_cards_have_owner_qualified_fragments_and_canonical_work_links():
+    url = "https://github.com/Docxology/Example"
+    row = SoftwareRow(
+        "Example", url, "Docxology", "docxology",
+        "Description · [📄](../papers/2026_Example/)", "Python", 0, "2026-12",
+    )
+    card = render_repo_card(row, show_updated=True, work_url="works/Entry.html")
+    assert 'id="repo-docxology--example"' in card
+    assert 'href="works/Entry.html">Companion publication</a>' in card
+    assert software_catalog_fragment(url + "/") == "repo-docxology--example"
+    assert software_catalog_fragment("https://github.com/Another/Example") != software_catalog_fragment(url)
+    assert software_catalog_fragment(url + "/releases") == ""
+    assert 'href="papers/2026_Example/">paper</a>' in render_repo_card(row, show_updated=True)
 
 
 def test_source_owned_template_detects_hand_authored_body_framing_drift(tmp_path: Path):

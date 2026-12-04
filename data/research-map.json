@@ -1407,6 +1407,12 @@
       "url": ""
     },
     {
+      "id": "person:mendez, pru",
+      "kind": "person",
+      "label": "Mendez, Pru",
+      "url": ""
+    },
+    {
       "id": "person:metelkin, ivan",
       "kind": "person",
       "label": "Metelkin, Ivan",
@@ -2361,16 +2367,34 @@
       "url": "https://github.com/docxology/EntoLaw"
     },
     {
+      "id": "software:https://github.com/docxology/folio",
+      "kind": "software",
+      "label": "docxology/FOLIO",
+      "url": "https://github.com/docxology/FOLIO"
+    },
+    {
       "id": "software:https://github.com/docxology/fractiskills",
       "kind": "software",
       "label": "docxology/FractiSkills",
       "url": "https://github.com/docxology/FractiSkills"
     },
     {
+      "id": "software:https://github.com/docxology/frontier_studio",
+      "kind": "software",
+      "label": "docxology/Frontier_Studio",
+      "url": "https://github.com/docxology/Frontier_Studio"
+    },
+    {
       "id": "software:https://github.com/docxology/grateful_data",
       "kind": "software",
       "label": "docxology/grateful_data",
       "url": "https://github.com/docxology/grateful_data"
+    },
+    {
+      "id": "software:https://github.com/docxology/h3-dymaxion",
+      "kind": "software",
+      "label": "docxology/h3-dymaxion",
+      "url": "https://github.com/docxology/h3-dymaxion"
     },
     {
       "id": "software:https://github.com/docxology/itrace",
@@ -3814,6 +3838,13 @@
       "year": 2026
     },
     {
+      "id": "work:Friedman2026FOLIOExactCitationTraceable247",
+      "kind": "work",
+      "label": "FOLIO for Exact Citation and Traceable Review",
+      "url": "/works/Friedman2026FOLIOExactCitationTraceable247.html",
+      "year": 2026
+    },
+    {
       "id": "work:Friedman2026ForensicAuditMillenniumLeanClay215",
       "kind": "work",
       "label": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
@@ -3832,6 +3863,20 @@
       "kind": "work",
       "label": "FractiSkills: One Portable Agent Skill per Page",
       "url": "/works/Friedman2026FractiSkillsOnePortableAgent217.html",
+      "year": 2026
+    },
+    {
+      "id": "work:Friedman2026FrontierHandbook245",
+      "kind": "work",
+      "label": "The Frontier Handbook",
+      "url": "/works/Friedman2026FrontierHandbook245.html",
+      "year": 2026
+    },
+    {
+      "id": "work:Friedman2026FrontierStudio244",
+      "kind": "work",
+      "label": "Frontier Studio",
+      "url": "/works/Friedman2026FrontierStudio244.html",
       "year": 2026
     },
     {
@@ -4049,6 +4094,13 @@
       "kind": "work",
       "label": "Registered Report Template: Preregistration, Deviations, and Claim Boundaries",
       "url": "/works/Friedman2026RegisteredReportTemplatePreregistration188.html",
+      "year": 2026
+    },
+    {
+      "id": "work:Friedman2026RenderingH3CellsMercator246",
+      "kind": "work",
+      "label": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+      "url": "/works/Friedman2026RenderingH3CellsMercator246.html",
       "year": 2026
     },
     {
@@ -10652,6 +10704,90 @@
       "target": "person:friedman, daniel ari",
       "relation": "Recorded author",
       "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FrontierStudio244",
+      "target": "domain:computational",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026FrontierStudio244",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FrontierStudio244",
+      "target": "person:mendez, pru",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FrontierStudio244",
+      "target": "software:https://github.com/docxology/frontier_studio",
+      "relation": "Associated software",
+      "provenance": "papers/2026_FrontierStudio/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026FrontierHandbook245",
+      "target": "domain:computational",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026FrontierHandbook245",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FrontierHandbook245",
+      "target": "person:mendez, pru",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FrontierHandbook245",
+      "target": "software:https://github.com/docxology/frontier_studio",
+      "relation": "Associated software",
+      "provenance": "papers/2026_FrontierHandbook/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026RenderingH3CellsMercator246",
+      "target": "domain:computational",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026RenderingH3CellsMercator246",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026RenderingH3CellsMercator246",
+      "target": "software:https://github.com/docxology/h3-dymaxion",
+      "relation": "Associated software",
+      "provenance": "papers/2026_H3Dymaxion/metadata.json"
+    },
+    {
+      "source": "work:Friedman2026FOLIOExactCitationTraceable247",
+      "target": "domain:computational",
+      "relation": "Catalog domain",
+      "provenance": "pages/BIBLIOGRAPHY.md"
+    },
+    {
+      "source": "work:Friedman2026FOLIOExactCitationTraceable247",
+      "target": "person:friedman, daniel ari",
+      "relation": "Recorded author",
+      "provenance": "data/work-authors.json"
+    },
+    {
+      "source": "work:Friedman2026FOLIOExactCitationTraceable247",
+      "target": "software:https://github.com/docxology/folio",
+      "relation": "Associated software",
+      "provenance": "papers/2026_FOLIO/metadata.json"
     }
   ]
 }

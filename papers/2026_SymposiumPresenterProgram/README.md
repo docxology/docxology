@@ -33,6 +33,7 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - Zenodo record: [https://zenodo.org/records/23986505](https://zenodo.org/records/23986505)
 - Current PDF (Zenodo, version 3.2.0): [Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf](https://zenodo.org/api/records/23986505/files/Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
+- PDF download: [Active-Inference-Symposium-2026-Presenter-Program-v3.4.0.pdf](https://github.com/ActiveInferenceInstitute/Symposium/releases/download/v3.4.0/Active-Inference-Symposium-2026-Presenter-Program-v3.4.0.pdf)
 - PDF SHA-256: cbb841093377dbeacdae95e8ac035c12be81d41bd59c66bdb6edf679febbf4a8
 
 ## Citation

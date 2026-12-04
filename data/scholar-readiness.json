@@ -4,14 +4,14 @@
   "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
   "pdf_byte_limit": 5000000,
   "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-  "works_sha256": "35ddee4671b8cb9ea7b2b124daaa7314b22e8be5c78dfffe6723dd384cadbf45",
+  "works_sha256": "094b0a5c152018b2b6d2828674d23b899ae4bb4ef137132447c8b8cdf6289fab",
   "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
   "network_checked": false,
   "indexing_verified": false,
   "summary": {
-    "works": 239,
+    "works": 243,
     "local_status": {
-      "blocked": 234,
+      "blocked": 238,
       "requires_review": 5
     },
     "blockers": {
@@ -20,7 +20,7 @@
       "missing_citation_doi": 1,
       "missing_citation_publication_date": 3,
       "missing_citation_title": 3,
-      "no_selected_local_pdf": 47,
+      "no_selected_local_pdf": 51,
       "pdf_directory_differs_from_abstract": 187,
       "pdf_exceeds_byte_limit": 41
     }
@@ -112,7 +112,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BeforePragmatismHadName003.html",
-      "page_sha256": "a154fcb3c20e999bc2d68385fea6550fabca368d3d58d42fe62a748d5bc3df8a",
+      "page_sha256": "cbe630c9493a78153a3d830376f494bcd103b03aadb814d8d199a58cb8e901dd",
       "citation_tags": {
         "citation_title": [
           "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology"
@@ -160,7 +160,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html",
-      "page_sha256": "ec5ad11a1f2410e1dc2205dc1ab400a928bb2d25006397eaf36e4e5289a259bf",
+      "page_sha256": "9f43ce51666784a8f1ac8be582e967cef4f0bfe875df1782b65abf557f5bd5cd",
       "citation_tags": {
         "citation_title": [
           "The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value"
@@ -208,7 +208,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html",
-      "page_sha256": "5eff0f3b52020166ddff13497138b34164580b63081ec9c94c47c1b07e4c052a",
+      "page_sha256": "b3a9929484cf266bae33eb71bcd19f9a4a03419751c5176e980247a2c9cd0353",
       "citation_tags": {
         "citation_title": [
           "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
@@ -466,7 +466,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html",
-      "page_sha256": "04acf1f68cefe2f625a52e403f2277b0e3ee9c177c0c93bdc6b6cb0a783a08e3",
+      "page_sha256": "0c8c80116fc0c56f5df8abd6f0f01ca80ed84927a07e8a2c9114ca2e0bec8f01",
       "citation_tags": {
         "citation_title": [
           "CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling"
@@ -562,7 +562,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModelingEvolutionary012.html",
-      "page_sha256": "cbc0ce65efdbd194ceeac5dee075229a48d14b3339b6d1669042bc47e221ffa7",
+      "page_sha256": "8b6e4ce398b16ffc6c158ed983de89ee46448098d210dfb97bfe0eb9ea054ac4",
       "citation_tags": {
         "citation_title": [
           "EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories"
@@ -660,7 +660,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025MDKVMultitrackMarkdownContainer014.html",
-      "page_sha256": "dddb75532832fdd716cd26bca3e6295dcd1b664d2f7e8f3fd405046c10eeff6f",
+      "page_sha256": "4647aded5184d07fb87922d10f2c9b68b718ca555176809af582a0e478ab99b7",
       "citation_tags": {
         "citation_title": [
           "MDKV: A Multitrack Markdown Container for Structured, Portable Documents"
@@ -708,7 +708,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025MarkdownDecisionProcessFramework015.html",
-      "page_sha256": "335fcf425722247a899d6dfdceb69e01968d0fe09d69f0276789beac9d2115a0",
+      "page_sha256": "a637ef479c5b0521f4c5531468b3ecf47ebc3003040ce7bb97e11a4a5b85a8b3",
       "citation_tags": {
         "citation_title": [
           "Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization"
@@ -852,7 +852,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html",
-      "page_sha256": "a94b93070e048e5a3f45bc1cf3138b9a28fa8195f02916b63d4567da2ee48df9",
+      "page_sha256": "04c1a024475db1cc335b88c644d54e3e8da7eb1c24b63b0c06695ed048160500",
       "citation_tags": {
         "citation_title": [
           "QuadMath: An Analytical Review of 4D and Quadray Coordinates"
@@ -953,7 +953,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html",
-      "page_sha256": "a229f06185b45e6b71f709d5f0bb9667c8dd127b354059c6bf4fd2a18a1b7578",
+      "page_sha256": "077fd8d7f5f6f74374e9b36bcc0fe7878048dfe9afe1271380a1ddfe046d2dfd",
       "citation_tags": {
         "citation_title": [
           "Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting"
@@ -1002,7 +1002,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html",
-      "page_sha256": "2d4ab3a058bd1ec1267c14e3f2c000dacb3abdc463ff549ce9b1dd0b5c4104f1",
+      "page_sha256": "6e59835c9ab0572137db3977b77eb4ef767037998c05476b575cc1ab9bd95380",
       "citation_tags": {
         "citation_title": [
           "Synthesis of Agent and Niche"
@@ -1240,7 +1240,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025AntStack025.html",
-      "page_sha256": "4a8540d8e2b589d050c52453dd6033acb511b821c118bb7b5b0f7f90e60b4af3",
+      "page_sha256": "839bce2d79a542730fcc3c0284cb0bbf86718d6c526419699e7a87b7a90693a1",
       "citation_tags": {
         "citation_title": [
           "The Ant Stack"
@@ -1342,7 +1342,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html",
-      "page_sha256": "92787712a7bb17d058b47ac1939d67a76700d69672ba98f80353a485a444a0ec",
+      "page_sha256": "40f9e47fa79354a91ff3a40535b1df18350cec73beb16ca5a6a1e969f547e30a",
       "citation_tags": {
         "citation_title": [
           "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States"
@@ -3243,7 +3243,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2023P3IFPropertiesProcessesPerspectives062.html",
-      "page_sha256": "74114d955f27fb9d294f5bf1bb7195c31308d8d00af31cc5a04e2488c17a0b7c",
+      "page_sha256": "a3981d1582ced30459a450b3703d71b1fca1f6bd53e2a9575bf930cb359073b7",
       "citation_tags": {
         "citation_title": [
           "The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security"
@@ -3907,7 +3907,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html",
-      "page_sha256": "b28856523e66a94e7ac2929a40ca1efbdf80094f3623dceaaa68dcfed3e015ee",
+      "page_sha256": "2e8053080b220dad554e1b2e781c0e9c57ec3e251fa237d8c5e7290cfd8d1264",
       "citation_tags": {
         "citation_title": [
           "Active Inferants: An Active Inference Framework for Ant Colony Behavior"
@@ -4272,7 +4272,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html",
-      "page_sha256": "497e2502c6c1cf0e659dfd82826915afb291044065633eb9af8f7d241633dc67",
+      "page_sha256": "b5913ecb92282e6f686c8edd7d0caa4da753d53284fe4ac44d69cbf0471bcc7e",
       "citation_tags": {
         "citation_title": [
           "Active Inference & Behavior Engineering for Teams"
@@ -5904,7 +5904,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html",
-      "page_sha256": "acacf96e9aff9217c8ab788a130b4a036056bbcedf17f9c454e4b0d36049b8b5",
+      "page_sha256": "6cf0f3cbe5cea74f3545c125a41f08b5840a614b9d355d0f705d6d2fef0688d4",
       "citation_tags": {
         "citation_title": [
           "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology"
@@ -6042,7 +6042,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html",
-      "page_sha256": "c6451eae62929702ec9ac83f83ec99adee364488fc563810242c5a2ae190447f",
+      "page_sha256": "2fe8b2029ed216e8cfa00e9907745f66dfbec62be63fb0b5139a6a0aec96b393",
       "citation_tags": {
         "citation_title": [
           "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case"
@@ -6082,7 +6082,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html",
-      "page_sha256": "dbea343f8914705ce835e3fb58b6f89b2b5cdebb48cbf6310d789ca155c72860",
+      "page_sha256": "3ccc168124e35711a8121f7f7f57c358ab395851eddd4c463b0285fdea683440",
       "citation_tags": {
         "citation_title": [
           "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics"
@@ -6180,7 +6180,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html",
-      "page_sha256": "e06d70dc55a45526057ac4f53781685cb77596f3be27aa7ab16bf168fb02b7ca",
+      "page_sha256": "5bb9abb499843fa782491ba753ce5fe09302fd2ac332e08c3469d7bc797ae2e1",
       "citation_tags": {
         "citation_title": [
           "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision"
@@ -6277,7 +6277,7 @@
       "type": "Book",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026IntroductionBiologyGenerativeApproach117.html",
-      "page_sha256": "cb36d9948c12c100d0c441778da0aa233265e16b58d78288793e4da2e54efd6d",
+      "page_sha256": "f239a61704102d6f80c185f6b4cb951b7b7304ce9a6d79abac739a8a16e11ecf",
       "citation_tags": {
         "citation_title": [
           "Introduction to Biology: A Generative Approach"
@@ -6326,7 +6326,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html",
-      "page_sha256": "b952e8920287f6696c9c22b1df69d70f94f70bb5a232a8ff845499c129b21600",
+      "page_sha256": "7f2ad83e6e77e1bfc3112dae1ff91a1a71c10479731619868d0edf606dde1015",
       "citation_tags": {
         "citation_title": [
           "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary"
@@ -6375,7 +6375,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html",
-      "page_sha256": "ca871e9efeb96f0bd82abe1e466fe80a1d711148ccf6b0159c469a642a134548",
+      "page_sha256": "414a855be6e7fbcc65b4fcaee99b4e14db26718bdc43d401dd9ce0c9151c54ba",
       "citation_tags": {
         "citation_title": [
           "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task"
@@ -6423,7 +6423,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html",
-      "page_sha256": "12a305d61c6034a2068c7d1b3ca43ff5d06427dd043a24a2a5a26dd92f80c439",
+      "page_sha256": "c81fff754fe10bfafcc4e0768d665adbbab612ae02232ec76d1cbedb07abb403",
       "citation_tags": {
         "citation_title": [
           "Convergence Analysis of Gradient Descent Optimization"
@@ -6471,7 +6471,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html",
-      "page_sha256": "497f6542ca1d4a50a0ec8567535f2a574883ebd473573a4c226ef13f66e550e3",
+      "page_sha256": "addeb8ffbccfb4ab2877f18a6f6cb5b2361f627a08b02755e41f555158f7303d",
       "citation_tags": {
         "citation_title": [
           "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline"
@@ -6519,7 +6519,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html",
-      "page_sha256": "71e7838b5ea138a09a5a5ab59e813b5abd818308b4ab58219c88718fc9798cd5",
+      "page_sha256": "bd19db332a19862a0d4aed6cfd6515460f35861211edaf3c295457d777e8db02",
       "citation_tags": {
         "citation_title": [
           "A template/ approach to Reproducible Generative Research"
@@ -6567,7 +6567,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceMultiTrack124.html",
-      "page_sha256": "3e7a6dfa7b2dc91c817ce3b562d74d84b1ae65f189ee6f1fe52f7028bd848566",
+      "page_sha256": "6a571b8dc7b88df69f6f117725a6e8c1fff4d0e4e85cbab9e7e3ec6dd1fc389c",
       "citation_tags": {
         "citation_title": [
           "Active Inference Multi-Track Exemplar"
@@ -6615,7 +6615,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html",
-      "page_sha256": "d17c2bd410b0f4f62e1c55e46e363e2a40f6fb2672082d0992a490022a927204",
+      "page_sha256": "dd52e2df6e2ba20d6827881093904a56b25a4804451b8fbd2d223d072354dbab",
       "citation_tags": {
         "citation_title": [
           "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation"
@@ -6665,7 +6665,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026WhenDoBugsSee126.html",
-      "page_sha256": "cd5defb4a157621dff4d93f2a7991a9a7f92ceb962e304da47e5a6a2a1b1f103",
+      "page_sha256": "da0e0f6462a70b9428ee7c049dae4b7dbec040443fc882663ea7a0dbcaca9c32",
       "citation_tags": {
         "citation_title": [
           "When do bugs see (infra)red?"
@@ -6715,7 +6715,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarness127.html",
-      "page_sha256": "4d310197d9c69f646e5727003674df075e1fa5cc126f6cf6d2bddaa3bf31e73c",
+      "page_sha256": "f8510f2678c52de34e439fdfcddf95c078b39b22e9e4c284a3a8992661b7cca8",
       "citation_tags": {
         "citation_title": [
           "Self-Improvement Agent Harness: A Deterministic SIA Exemplar"
@@ -7736,7 +7736,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html",
-      "page_sha256": "158968e338be2342ea8df57ef7d36f539735284e9c7145c57085865e311d8c89",
+      "page_sha256": "58185c59f46560b85daa99f3a08578ff71d7926a7d26eca7538bbdfc6dc911bc",
       "citation_tags": {
         "citation_title": [
           "Reimagining Maps"
@@ -7835,7 +7835,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html",
-      "page_sha256": "47510887c6afcbffaf7fc050e9ef8cfe9d878c0fda5e6eb6c453072d2f7fe0a0",
+      "page_sha256": "b24f83f37011c66c7fed1b6815ffe42df9989f52cf7c49d7f760e2db87623cc7",
       "citation_tags": {
         "citation_title": [
           "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation"
@@ -7883,7 +7883,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html",
-      "page_sha256": "63219901dd5765a236840f21ae1f4e7759e2085eedb2998cf5c9702af923c68e",
+      "page_sha256": "c29e35b3bceac62da40eb7dee5a12b2d7aa05f87cc84ea502ca8f4b349b28f4c",
       "citation_tags": {
         "citation_title": [
           "A Deterministic Testbed for Self-Organizing Agent-Team Coordination"
@@ -7931,7 +7931,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html",
-      "page_sha256": "2c16ba41f5513315d76d8d899b0512694c0806c9ccc52388c4e07ec59bbad651",
+      "page_sha256": "ef2011fccf540716121cc241495e2fb416a3b235a8245d77bbd1053a729e379c",
       "citation_tags": {
         "citation_title": [
           "Recovering LLM-Persona Accuracies from Unlabeled Votes"
@@ -7979,7 +7979,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html",
-      "page_sha256": "d23f6d96d8e6a499884cb25f7801e81c0dc33338066c58baa5efeb615889f038",
+      "page_sha256": "3ba663f70bb4dab6dbaa97f36d350ad0ace2fefcc25b943632b5f9baa75ef30d",
       "citation_tags": {
         "citation_title": [
           "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine"
@@ -8027,7 +8027,7 @@
       "type": "Book",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html",
-      "page_sha256": "9e7037c7e2a1a37de74fa2d182732019e08d61c3720df417de5f8d5f8d038a33",
+      "page_sha256": "a917b240019ac17e44216752935e5f6e989e9e19e8d89bf5776675c96e496d64",
       "citation_tags": {
         "citation_title": [
           "The Template Textbook"
@@ -8447,7 +8447,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ITraceVerificationFirstWebcam165.html",
-      "page_sha256": "328cd125edeb411bd2a0263541c8cbfbfa53f2bcc255ec48146e1baba321a130",
+      "page_sha256": "edadc59e39d058cf9fa468b672817235f5da3ec8d3ce1c6df88297d21f9ce20c",
       "citation_tags": {
         "citation_title": [
           "iTrace: verification-first webcam eye-movement analysis (corrected manuscript)"
@@ -8496,7 +8496,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudioVisual166.html",
-      "page_sha256": "d60fbe8c2bc872b3716fc4aeea350c7034a282ec5ec81b6aa065c0d6b38ad219",
+      "page_sha256": "fea0dffdaaa13fb8b3cb8b23091461da8e07e81b30f17b39da4c76c41ee51945",
       "citation_tags": {
         "citation_title": [
           "DemoCreate: Declarative Audio-Visual Demo Generation for Software"
@@ -8544,7 +8544,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html",
-      "page_sha256": "c7d89334dd511e264bcfbefd04e4114dac9dad8471482bc1dac038aad6974dc5",
+      "page_sha256": "2e7682102622e4be730f247df889d51e0993713ae10246ca9c607966273574b0",
       "citation_tags": {
         "citation_title": [
           "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data"
@@ -8592,7 +8592,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html",
-      "page_sha256": "f78cdd88104e6be13d40b1cad4ab65cc2395c0c55d24df83561beb0943413c99",
+      "page_sha256": "81063d97489ad6e0521a590fb4fa3a4baf7e47e004f05030b8115099b4d6bcff",
       "citation_tags": {
         "citation_title": [
           "Generalized_Notation_Notation (GNN)"
@@ -8640,7 +8640,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html",
-      "page_sha256": "d204f6f09d0456d3d2096a53200a5f9fac6629137278e038ab4a23f727417599",
+      "page_sha256": "7408490134d6cfbcff74d6d1b976aaafb39d14e204d763ddf63d2cecb6fc6001",
       "citation_tags": {
         "citation_title": [
           "COGANT: Deterministic Codebase-to-GNN Translation"
@@ -8688,7 +8688,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html",
-      "page_sha256": "c84b4f3ead726158e4c271c13147979ec57c4221fa00734a157546833017ad0d",
+      "page_sha256": "1b01b74cf99a806c3da50651f465d6407f3b067b922c4fc4388c779d76f7affc",
       "citation_tags": {
         "citation_title": [
           "AGEINT: Agentic Intelligence"
@@ -8737,7 +8737,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html",
-      "page_sha256": "542cbbd123f06cb3ad87cb1c53eb94af6d8a7a1c30af87646a3aa0c750ebcf79",
+      "page_sha256": "789963b363c33ccfda2598f0521ae957fddad347e57ee1d1e4d9345750d26feb",
       "citation_tags": {
         "citation_title": [
           "On-Policy Distillation as Active Inference in Finite Variational Models"
@@ -8786,7 +8786,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html",
-      "page_sha256": "c5db5b05a2055e0790f1a36509fa43e6e9594c3021e2c8f12a69ce48ec53cb36",
+      "page_sha256": "b5589491f1cea8a71d8e0163540520d87fa5989234986bda818e3fbec1050c33",
       "citation_tags": {
         "citation_title": [
           "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts"
@@ -8882,7 +8882,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
-      "page_sha256": "79ba6cdbb7c16f2e67cfaf114745b08758f280e7be8a37183838e3b7db278009",
+      "page_sha256": "5c21ceb9a4b886bab1eab7aa85b52e0b4a438b7b4631adb4045bbe8c91161b4e",
       "citation_tags": {
         "citation_title": [
           "CogSecSkills: Multiharness Agentic Skills for Cognitive Security"
@@ -8930,7 +8930,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperationalSurrogates175.html",
-      "page_sha256": "2a5c8931f8c9699c998fe641017a056a9ca7c3ff9f4060088690f78d9b469e77",
+      "page_sha256": "4b0341e5ceb4d731495ac43a0adee0b6a521203c1f1bcebac17cd4b314ce724a",
       "citation_tags": {
         "citation_title": [
           "Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction"
@@ -8979,7 +8979,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html",
-      "page_sha256": "f5453e8a82ec0b1d185d931e4a2c1b9d97983cb414ce1f0553222a12e825259f",
+      "page_sha256": "2f478ca5cbd41334987259f9f86a73fe328b506b15c4e5d187e5335b497dcb3e",
       "citation_tags": {
         "citation_title": [
           "A Living Meta-Analysis of the Modafinil Literature"
@@ -9068,7 +9068,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html",
-      "page_sha256": "19a9468ab79ce8b4a6665719a05c96067997e25fa4df8ac9280ae71b6b3d9a69",
+      "page_sha256": "3bd32d2665b2cfedb0a2d04b0137fafa77b2ed774e4099879a068eba4b9a1b60",
       "citation_tags": {
         "citation_title": [
           "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference"
@@ -9117,7 +9117,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html",
-      "page_sha256": "17f4c19f7abc9263751c5ff0b0c43926be3cf0c06fde0e21db2d63145647e9aa",
+      "page_sha256": "c1a753330aeaacbec815b64ead07f868a67640a43c4ff9f126fbb6530f6415dc",
       "citation_tags": {
         "citation_title": [
           "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls"
@@ -9157,7 +9157,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html",
-      "page_sha256": "6f780b5774f1c54c0fcb0e69c0e65db427ea29ec068b6e145201416db8bd6b67",
+      "page_sha256": "b51a65dc9f1adfc8459c65d940ca0d8ddf725766f44a5323005b40d73ad87e55",
       "citation_tags": {
         "citation_title": [
           "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation"
@@ -9205,7 +9205,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html",
-      "page_sha256": "b805aaed629a6528160303ffbc873498dab927eda3cf52b77cc5a94106f08910",
+      "page_sha256": "a48114b873609ee3903382984779cc743430aaa9e3175a9d7c266eab456e7f29",
       "citation_tags": {
         "citation_title": [
           "Exploratory Data Analysis: A Reproducible Notebook Template"
@@ -9253,7 +9253,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html",
-      "page_sha256": "30bff16a7555293543e3243d57ed84c8800bff1df113f20d17cf6377fd8bf353",
+      "page_sha256": "bcee72c23d51a4d75e29e86da957810084549fcd2613e0272e54f2a409a3266d",
       "citation_tags": {
         "citation_title": [
           "A Domain Language for Specifying Controlled Methods"
@@ -9301,7 +9301,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html",
-      "page_sha256": "ea971121fc08fcbae19692cc0454ad02eea52ceb10848fa5b4927b29c931566a",
+      "page_sha256": "e977b43385bcca032cd305d95e5ed1591bd7e4ff0861a749b2c7e77c8ff33a57",
       "citation_tags": {
         "citation_title": [
           "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon"
@@ -9349,7 +9349,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html",
-      "page_sha256": "52c2593ee0c74caf369d7740521b23529c5545f523e76cda34fb16b7dbd5e9e2",
+      "page_sha256": "dd20c3c5e7ef888fe25c40fe2e995b7c6a4785b4a52d8b3b2e01ebc362cebbe8",
       "citation_tags": {
         "citation_title": [
           "The Shape Between: A Full-Page Illustrated Storybook Template"
@@ -9397,7 +9397,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html",
-      "page_sha256": "0b40271712ac70bb30808b43ecebf196ba5dfb50e15bf89b321f1125676cef8d",
+      "page_sha256": "9263762d0f89b183606c0438abb8504818237d79cace5006d6514742fc5cc7df",
       "citation_tags": {
         "citation_title": [
           "Autopoietic Project Generation"
@@ -9445,7 +9445,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproducible186.html",
-      "page_sha256": "ae983a60182af14aa85c676985bca8e16a7374f152e3808f86bd7034a45e3c1b",
+      "page_sha256": "4dab661e6a56f9b8f51f2bf8532760ba949c7bec40d58f933740b4a93036cdde",
       "citation_tags": {
         "citation_title": [
           "template_pitch_deck: Reproducible, Validated Pitch-Deck Generation"
@@ -9733,7 +9733,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html",
-      "page_sha256": "89fe86c49a7c094870ffaf6a6e69e258b92c7ba4f96d3dd0f137705239e42645",
+      "page_sha256": "abad7aeecb20f4d49c2432085a3cccafa4d40a159cd8ecb887f69d13e2277827",
       "citation_tags": {
         "citation_title": [
           "Data Descriptor Template: Schema, Provenance, and Release Readiness"
@@ -9829,7 +9829,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSyntheticBenchmark195.html",
-      "page_sha256": "82845c9bb42a00ff002444a6ee6b5368aa81af753af4b7d6a4d990e346bc6408",
+      "page_sha256": "b311e3f54b9de1bbbb425719fce0c69f23ec7e6b11e42c77ae6db52736fa0a04",
       "citation_tags": {
         "citation_title": [
           "Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations"
@@ -9878,7 +9878,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html",
-      "page_sha256": "9311079fd87b8ff61885a60b39a232b6e7290fe6ceb70bcad2ab8fd274bd6626",
+      "page_sha256": "647bf48db5d69f1befadc661352e61e0a32acca2af1785ebc2d430151b405a73",
       "citation_tags": {
         "citation_title": [
           "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing"
@@ -9927,7 +9927,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html",
-      "page_sha256": "fc9f89edfbc254b24ad3ed11d0cfff5a6527ef3b961f0ffe2a3f855a00db4718",
+      "page_sha256": "c40337702611185d527d4515e23e297b51da32fac9ee5bf5c8ab005e95eec042",
       "citation_tags": {
         "citation_title": [
           "DuckRabbit: Typed Multimodal Illusion Generator"
@@ -10023,7 +10023,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite199.html",
-      "page_sha256": "e4d743b61e0d1e0e23f015e270662ff0549f363d04e748b7ca4d1e06c0ba7d9b",
+      "page_sha256": "48f702c4492a9d55061230c7b98e85a78edf2f04175850e64c1bd375e25f807f",
       "citation_tags": {
         "citation_title": [
           "Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings"
@@ -10072,7 +10072,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html",
-      "page_sha256": "8b1f427b0d44c27787eb9b7188e9c8cfe557c9fd5fc693691bf8f25b6a982607",
+      "page_sha256": "d59ca873cf76da95789ad80fd149d18fb39f38e66b27d70c51c4e92a24845d3a",
       "citation_tags": {
         "citation_title": [
           "The Witness Register: Co-Registration Without Aggregation"
@@ -10112,7 +10112,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html",
-      "page_sha256": "ed3a9152485d112db9ff7400b77ecdcb151f1b77f1e227821f8a6f88da54529a",
+      "page_sha256": "d71d8c6dd3dbff82e9de39e5c9f4927efff04e6cc37db4638b882831f24d5a3a",
       "citation_tags": {
         "citation_title": [
           "The Line Set: Holding Instruments Apart"
@@ -10152,7 +10152,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026WhiteLineTypedLedger202.html",
-      "page_sha256": "8cb4894c8db0775b0b22ef9ff548fd2eeb68edf0c5443908a48c1401f9d15286",
+      "page_sha256": "435608351f17684a3fd3b9e712968e6658123d8ebf7ef37a306dbe6522724ca6",
       "citation_tags": {
         "citation_title": [
           "White Line: A Typed Ledger for the Edge of the Claim"
@@ -10200,7 +10200,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026PersonalRedLinesDevelopment203.html",
-      "page_sha256": "98f10c1d265a90b320b9092c1d918665ada9a1e480f0661286d48fcd723592b9",
+      "page_sha256": "606cd125a3fe18d006e454e88f8247aa7236d582ddd0214fc3e38aa4800ade25",
       "citation_tags": {
         "citation_title": [
           "Personal Red Lines for Development"
@@ -10249,7 +10249,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html",
-      "page_sha256": "25314d59d09a882e3278e0f1886a3bcda3412f224b29ceeec81a97358fcc6fdd",
+      "page_sha256": "8fa3ebdbed74da826b6d9d3867cd0cbf0bc141da6cdfd37f212b996309dcc946",
       "citation_tags": {
         "citation_title": [
           "Golden Line: Toward What Matters"
@@ -10289,7 +10289,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html",
-      "page_sha256": "50b917ff7199b575c643cbf0447eaa94d1b6b507fcc2c1fb43a0cb5799416a44",
+      "page_sha256": "d8ed3ab7895a5b1506cd60123bca7397cd2792dad2479e840cf16f5b06be6f2b",
       "citation_tags": {
         "citation_title": [
           "Black Line: Strong Work in Public"
@@ -10329,7 +10329,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html",
-      "page_sha256": "47b061a94839b05b70cb8597cb555aee47b21a2782c60fc69d444dad9f39ee0a",
+      "page_sha256": "dde1be62b7979be8d56d69c1f845acd6567ed6d6a19d3ee62dd982e3e15e65f5",
       "citation_tags": {
         "citation_title": [
           "Codomyrmex: An Artificial Ecology for Agentic Software Development"
@@ -10378,7 +10378,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html",
-      "page_sha256": "4ac7a3c9eb12dd0cdc57492e25fe11678c92e5d045da6ed21abb477b3d4fbdcd",
+      "page_sha256": "fb286b7f8cc05373a94601c3f33375cbef51a36d6961303394f4b775e1d8d3c9",
       "citation_tags": {
         "citation_title": [
           "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture"
@@ -10427,7 +10427,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html",
-      "page_sha256": "cbd2d25f26a00003cb981d080e8fa48c96c4845b8d14b7e829a06978e308a6a4",
+      "page_sha256": "bceddc642a5e744f1c386a23db58883eb0d7bf86900c23342912dbb7b81d510e",
       "citation_tags": {
         "citation_title": [
           "PROJECT BOND — The Special-Agent Operations Compendium"
@@ -10476,7 +10476,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html",
-      "page_sha256": "65394cf09bf3effca5f70e5ed26e6307c3da03b11608a2524ab14d9797701439",
+      "page_sha256": "94475e9bd62bb67f6660cd4944514fdadb6673d0eca8daac885cb5ddc911b5ff",
       "citation_tags": {
         "citation_title": [
           "DigiPPPiP: Digital Partner Pen Play in Parallel"
@@ -10528,7 +10528,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html",
-      "page_sha256": "05ea61a67591742e2f1fa2e5b5e8d1c3a7ac84b2abe4ebafeca0753e3f1e0f7c",
+      "page_sha256": "9eb753e8505cb5fe4a1f44987284f20dd58f03d756132e154a722451d1610a87",
       "citation_tags": {
         "citation_title": [
           "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
@@ -10568,7 +10568,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidatedPrerequisite211.html",
-      "page_sha256": "adeea990e333153ebf7e114870ce3ad20bbcc4a1e42e68a2a509e012a810a045",
+      "page_sha256": "7d0caf0e8b4b87cc2f9cc52366373c297d4d148d2126d1866e430b1e4e349ea2",
       "citation_tags": {
         "citation_title": [
           "Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract"
@@ -10617,7 +10617,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html",
-      "page_sha256": "6d72c0a92c68741c70cf7bbe6906d7046d3cb7d5edc137fb114e2b21384ec4c4",
+      "page_sha256": "b97cb039f364e7393d94fad70d7c27481141b4de5327546ddc7c970357633d49",
       "citation_tags": {
         "citation_title": [
           "docxplus — the Intelligent Document Container"
@@ -10761,7 +10761,7 @@
       "type": "Report",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html",
-      "page_sha256": "6c1a8e4db42167509c0dcb504ee501945533fd83fdebf77366ddfc167b9f3203",
+      "page_sha256": "f01159f8eaf1c0ecb49d630537d836de4a9ee5ae2038e98ccf5e8b644ad59538",
       "citation_tags": {
         "citation_title": [
           "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)"
@@ -10801,7 +10801,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html",
-      "page_sha256": "b725284fca4569f79f342f2bc3abf0da31a9c4816a504623e71d91228b46f761",
+      "page_sha256": "8c8702d7c3980f8c23a1cc424d7fb03b4be198293b4f2245c602e454242e0355",
       "citation_tags": {
         "citation_title": [
           "Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation"
@@ -10841,7 +10841,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html",
-      "page_sha256": "6b94873be459976b39d0e53582e7eafa032cc24436a6beddad25501e0b5cc126",
+      "page_sha256": "f9c1cee5682dc7202437054936905ab027839eca44cc29439afd61b0425be1bf",
       "citation_tags": {
         "citation_title": [
           "FractiSkills: One Portable Agent Skill per Page"
@@ -10889,7 +10889,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html",
-      "page_sha256": "b63ad149ad9c9b0a50c1922cd38abb92ee210be3b98a5f26bebda14cfc21c062",
+      "page_sha256": "e6cb873d7b96a3af43773a9431257bc4b37243035adf8e9d79c214dcb057e6f4",
       "citation_tags": {
         "citation_title": [
           "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security"
@@ -10937,7 +10937,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html",
-      "page_sha256": "2e114e3816a6b71cfcf4cca033492a85e8fb809e4b54b469402fb21a80bf1ece",
+      "page_sha256": "bbaa1aed85a52b3940e95349df9e5e404358b9b41aeeb050d21a08998b2e1247",
       "citation_tags": {
         "citation_title": [
           "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation"
@@ -10985,7 +10985,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html",
-      "page_sha256": "2f2b3a6bbeb231696e68ea3eb479168ff53f5e9b958823ac9f62c5ffb7389095",
+      "page_sha256": "795a3f7c26acb49ed321a3c88b14e4b3ad0faea8317b3eaab84ad6df6e1ed120",
       "citation_tags": {
         "citation_title": [
           "Green Line: a capacity-under-development instrument"
@@ -11033,7 +11033,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html",
-      "page_sha256": "3c59b4bff3246265ac03cadf03840f2cf01c970c17c86123ed99a51848ae6836",
+      "page_sha256": "7ff8f4fc54ee05734d5ab74485ec40e2aea3e889fc0c4c521fc9957fc6e2835e",
       "citation_tags": {
         "citation_title": [
           "The Blue Line: A Stewardship Instrument for Maintained Commitments"
@@ -11129,7 +11129,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html",
-      "page_sha256": "28fb8657cac6f20506538e9601561ed06528fa9b69f6494d1b4512ecbfddad94",
+      "page_sha256": "bfbd22f3b1f085636fec37d8e292629fe9e16901425965ff4945856a573b3c60",
       "citation_tags": {
         "citation_title": [
           "The Silver Line: A Memory-and-Succession Instrument"
@@ -11177,7 +11177,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html",
-      "page_sha256": "448c92bc9f42327dff0a6d9062a64c7c12c228d00f15999f0bcb51fe62f772af",
+      "page_sha256": "47059d457c9ead0b46c457ba286b01df798df8da28891809d6611a5d5e7be699",
       "citation_tags": {
         "citation_title": [
           "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference"
@@ -11232,7 +11232,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html",
-      "page_sha256": "9d8ebb9dec9b21b9eee849f81cef20515dcdb02af5f66949c67c442072fe2b2d",
+      "page_sha256": "aca302f1e4f77973ab4f22f6d2b883a5152d87ed2eb38ec52ba73e2106fed3b3",
       "citation_tags": {
         "citation_title": [
           "Active Inference -- A Synthetic Overview"
@@ -11281,7 +11281,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html",
-      "page_sha256": "5302931d168ce2a78ca281d8a54d64067ebc92c5690cfe1a0bb796666eb0a559",
+      "page_sha256": "be8867a8158815e4af448f423f52f1c48b48b532c0b9fbf0d040452e24868f61",
       "citation_tags": {
         "citation_title": [
           "antropy: native multidimensional entropy and configurable complexity analysis"
@@ -11329,7 +11329,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html",
-      "page_sha256": "5cac31587f9abc7e0535aa0cab29053688dfa2609465407a97aafb4ce43d98bf",
+      "page_sha256": "c455a46a9ee47a85f22899faad82d8235a0ede4b56b7a6d892318cddbbf94da4",
       "citation_tags": {
         "citation_title": [
           "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision"
@@ -11378,7 +11378,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html",
-      "page_sha256": "ed65c98dd92afe201564e43a8067a9daa9b1cb5a58c93d6201882364f5e11053",
+      "page_sha256": "df2381f4f35230d59517a6eef996d36b2203101a4a0e6f078b52a544138a7fd4",
       "citation_tags": {
         "citation_title": [
           "Active Assembly Theory and Practice"
@@ -11427,7 +11427,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html",
-      "page_sha256": "8bdf61f9894f9ef5a35e54fd27b50167af107a6796a72f089d9dec118773ac05",
+      "page_sha256": "59e9f2e158408dfe3abd6c54e04a486ddce07a03a23b235ca411195cc86e6be3",
       "citation_tags": {
         "citation_title": [
           "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness"
@@ -11534,7 +11534,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html",
-      "page_sha256": "7265f6569e7b42ec977072adb88c87f22b110f7f7c78e2e51863c638793acc32",
+      "page_sha256": "2468299447f368ea401c4726d2662d991d8b1411a9084fd190f7d7fa2296e97f",
       "citation_tags": {
         "citation_title": [
           "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method"
@@ -11583,7 +11583,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html",
-      "page_sha256": "2962c7e684a97af821f105df13f63991c22b2e8a87f55ff68c425497b2288009",
+      "page_sha256": "e7693eab1f59abb4dc986bda6c204df3c289aec64c75e15f0d3cafefc70eb884",
       "citation_tags": {
         "citation_title": [
           "GNN-based active inference for Battleship"
@@ -11623,7 +11623,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html",
-      "page_sha256": "a809a359789baa2e2e9eb90369f8e87156ce6412ccd28a0ea4ecb6548406c7cc",
+      "page_sha256": "5feda4b2372cb35257ddeb1e5fc121b9ebe91d75a7fb79a5c5a98b5fc2e9e705",
       "citation_tags": {
         "citation_title": [
           "Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention"
@@ -11663,7 +11663,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html",
-      "page_sha256": "d2abf6b72b4771ac3f08c1123c5f43c15232942901382f8f44ac1000e1efc390",
+      "page_sha256": "90710d4a0422efb6a7f5ddc1a5dab77fd7bf859f3f16790914fefb2913a0177c",
       "citation_tags": {
         "citation_title": [
           "States Change: Blakean Federalism and composition without capture"
@@ -11749,7 +11749,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html",
-      "page_sha256": "a955d59c926e4ab8c12d822d13d6bbbb870af0f1f1820c1a40d1efb18a6ad204",
+      "page_sha256": "5a7e1185d7a7d020b22382a924771691c69cfea31b29e5e406c81c79ab24214c",
       "citation_tags": {
         "citation_title": [
           "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology"
@@ -11789,7 +11789,7 @@
       "type": "Book",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html",
-      "page_sha256": "5e519eb22444743e5247e9d0386fa33200d47ba6c51942d89801d77c66555a58",
+      "page_sha256": "8c03ae1274ca621a53395d24bfb98a5544d335fca23c13eb785cdd9f16e822bf",
       "citation_tags": {
         "citation_title": [
           "2026 Active Inference Symposium — Presenter Program"
@@ -11926,7 +11926,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html",
-      "page_sha256": "ec4005f9257b93f461c96bffaa1d94e30bdbf3e4289f0df5b0cad5931d0a5189",
+      "page_sha256": "4fc09ea0a3d026fd21e081384871f7a5eb899e88b8802b459ebf9a6c1e35e1d4",
       "citation_tags": {
         "citation_title": [
           "CrossTalk on the Page"
@@ -11966,7 +11966,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html",
-      "page_sha256": "7929f9231ce23f7a7225098b47b4151620a3adda36d8d045d16d8170636e49b7",
+      "page_sha256": "25df4a334cd07f56570b225284ed57a16a052a3980594020a652404a6469af5b",
       "citation_tags": {
         "citation_title": [
           "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds"
@@ -12006,7 +12006,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
-      "page_sha256": "992f7333f14ff7c73475924705eb7581251dd35ad3050763b79e4f03f88446ca",
+      "page_sha256": "309c7c06d5a6a4b1df0fa2bfacb10ebb365618e2b913c6785b6202233dc9eefd",
       "citation_tags": {
         "citation_title": [
           "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games"
@@ -12096,6 +12096,156 @@
         ],
         "citation_doi": [
           "10.5281/zenodo.24664985"
+        ]
+      },
+      "primary_pdf": null,
+      "selection_issue": "",
+      "local_status": "blocked",
+      "blockers": [
+        "no_selected_local_pdf"
+      ],
+      "visible_complete_author_abstract": null,
+      "reviewed_prerequisites": {},
+      "projection": null,
+      "unverified_requirements": [
+        "searchable_pdf",
+        "scholarly_content",
+        "complete_author_written_abstract_or_full_text",
+        "actual_scholar_indexing"
+      ]
+    },
+    {
+      "citation_key": "Friedman2026FrontierStudio244",
+      "title": "Frontier Studio",
+      "type": "Paper",
+      "citation_scope": "individual_work",
+      "abstract_url": "https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html",
+      "page_sha256": "a78e281b14ae38c9e764db150f59beeadd83c2cb3bfd433525f365f4d0a53499",
+      "citation_tags": {
+        "citation_title": [
+          "Frontier Studio"
+        ],
+        "citation_publication_date": [
+          "2026/11/30"
+        ],
+        "citation_author": [
+          "Daniel Ari Friedman",
+          "Pru Mendez"
+        ],
+        "citation_doi": [
+          "10.5281/zenodo.24690125"
+        ]
+      },
+      "primary_pdf": null,
+      "selection_issue": "",
+      "local_status": "blocked",
+      "blockers": [
+        "no_selected_local_pdf"
+      ],
+      "visible_complete_author_abstract": null,
+      "reviewed_prerequisites": {},
+      "projection": null,
+      "unverified_requirements": [
+        "searchable_pdf",
+        "scholarly_content",
+        "complete_author_written_abstract_or_full_text",
+        "actual_scholar_indexing"
+      ]
+    },
+    {
+      "citation_key": "Friedman2026FrontierHandbook245",
+      "title": "The Frontier Handbook",
+      "type": "Book",
+      "citation_scope": "individual_work",
+      "abstract_url": "https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html",
+      "page_sha256": "b276434a10602db4da43b7e58fb491e8222608b08da7c94acf189e2e548b18cd",
+      "citation_tags": {
+        "citation_title": [
+          "The Frontier Handbook"
+        ],
+        "citation_publication_date": [
+          "2026/11/30"
+        ],
+        "citation_author": [
+          "Daniel Ari Friedman",
+          "Pru Mendez"
+        ],
+        "citation_doi": [
+          "10.5281/zenodo.24690127"
+        ]
+      },
+      "primary_pdf": null,
+      "selection_issue": "",
+      "local_status": "blocked",
+      "blockers": [
+        "no_selected_local_pdf"
+      ],
+      "visible_complete_author_abstract": null,
+      "reviewed_prerequisites": {},
+      "projection": null,
+      "unverified_requirements": [
+        "searchable_pdf",
+        "scholarly_content",
+        "complete_author_written_abstract_or_full_text",
+        "actual_scholar_indexing"
+      ]
+    },
+    {
+      "citation_key": "Friedman2026RenderingH3CellsMercator246",
+      "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+      "type": "Paper",
+      "citation_scope": "individual_work",
+      "abstract_url": "https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html",
+      "page_sha256": "3887fbdf0242e223177140335955825397a89f4ba492e79eaf4420e7b89324c0",
+      "citation_tags": {
+        "citation_title": [
+          "Rendering H3 Cells on Mercator and Dymaxion Maps"
+        ],
+        "citation_publication_date": [
+          "2026/12/03"
+        ],
+        "citation_author": [
+          "Daniel Ari Friedman"
+        ],
+        "citation_doi": [
+          "10.5281/zenodo.24796567"
+        ]
+      },
+      "primary_pdf": null,
+      "selection_issue": "",
+      "local_status": "blocked",
+      "blockers": [
+        "no_selected_local_pdf"
+      ],
+      "visible_complete_author_abstract": null,
+      "reviewed_prerequisites": {},
+      "projection": null,
+      "unverified_requirements": [
+        "searchable_pdf",
+        "scholarly_content",
+        "complete_author_written_abstract_or_full_text",
+        "actual_scholar_indexing"
+      ]
+    },
+    {
+      "citation_key": "Friedman2026FOLIOExactCitationTraceable247",
+      "title": "FOLIO for Exact Citation and Traceable Review",
+      "type": "Paper",
+      "citation_scope": "individual_work",
+      "abstract_url": "https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html",
+      "page_sha256": "d65bd75da35cdd12640ec093776025c33697affd41df7068737356236e350ac7",
+      "citation_tags": {
+        "citation_title": [
+          "FOLIO for Exact Citation and Traceable Review"
+        ],
+        "citation_publication_date": [
+          "2026/12/03"
+        ],
+        "citation_author": [
+          "Daniel Ari Friedman"
+        ],
+        "citation_doi": [
+          "10.5281/zenodo.24803915"
         ]
       },
       "primary_pdf": null,

@@ -29,6 +29,38 @@ def resolve(repo):
     return PaperResources.load(root, folder.relative_to(root).as_posix())
 
 
+def test_release_pdfs_offer_the_exact_publisher_edition(repo):
+    _, folder = repo
+    release = "https://github.com/docxology/Example/releases/download/v2/paper.pdf"
+    pdf = {
+        "name": "paper.pdf",
+        "download_url": release,
+        "size_bytes": 184,
+        "checksum": "sha256:" + "a" * 64,
+        "edition_label": "Publisher edition v2",
+        "edition_doi": "10.5281/zenodo.1234",
+    }
+    (folder / "metadata.json").write_text(
+        json.dumps(
+            {
+                "github_repo": "docxology/Example",
+                "files": [
+                    pdf,
+                    {**pdf, "download_url": release + "?download=1"},
+                    {**pdf, "download_url": release.replace("/Example/", "/Other/")},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    resources = resolve(repo)
+    assert [item.url for item in resources.release_pdfs] == [release]
+    html = bwp.pdf_downloads_html(resources)
+    assert "Publisher edition v2" in html
+    assert "https://doi.org/10.5281/zenodo.1234" in html
+    assert resources.primary_pdf_url == ""
+
+
 def test_lone_pdf_and_encoded_url(repo):
     _, folder = repo
     pdf = folder / "A paper #1 & β.PDF"

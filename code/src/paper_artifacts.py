@@ -163,6 +163,16 @@ class RemotePrimaryPDF:
 
 
 @dataclass(frozen=True)
+class ReleasePDF:
+    """A PDF linked from its publisher's exact GitHub release."""
+
+    url: str
+    bytes: int
+    label: str
+    doi: str
+
+
+@dataclass(frozen=True)
 class PaperResources:
     repo_root: Path
     docs_path: str = ""
@@ -329,6 +339,59 @@ class PaperResources:
         if self.scholar_pdf:
             return self.scholar_pdf.url
         return self.absolute_url(self.primary_pdf) if self.primary_pdf else ""
+
+    @property
+    def release_pdfs(self) -> tuple[ReleasePDF, ...]:
+        """Read checksum-bound PDF links from the recorded publisher's releases."""
+        metadata = self.metadata or {}
+        repo = metadata.get("github_repo")
+        files = metadata.get("files")
+        if (
+            not isinstance(repo, str)
+            or not re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+", repo)
+            or repo.rsplit("/", 1)[-1] in {".", ".."}
+            or not isinstance(files, list)
+        ):
+            return ()
+        prefix = f"https://github.com/{repo}/releases/download/"
+        local_names = {pdf.name for pdf in self.pdfs}
+        pdfs = {}
+        for item in files:
+            if not isinstance(item, dict):
+                continue
+            name, url = item.get("name"), item.get("download_url")
+            size, checksum = item.get("size_bytes"), item.get("checksum")
+            if (
+                not isinstance(name, str)
+                or not re.fullmatch(r"[A-Za-z0-9_. -]+\.pdf", name, re.I)
+                or name in local_names
+                or not isinstance(url, str)
+                or not url.startswith(prefix)
+                or isinstance(size, bool)
+                or not isinstance(size, int)
+                or size <= 0
+                or not isinstance(checksum, str)
+                or not re.fullmatch(r"sha256:[a-fA-F0-9]{64}", checksum)
+            ):
+                continue
+            tag, separator, filename = url.removeprefix(prefix).partition("/")
+            if (
+                not separator
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", tag)
+                or filename != quote(name, safe="")
+            ):
+                continue
+            label = item.get("edition_label")
+            doi = item.get("edition_doi")
+            pdfs[url] = ReleasePDF(
+                url,
+                size,
+                label if isinstance(label, str) and label.strip() else name,
+                doi
+                if isinstance(doi, str) and re.fullmatch(r"10\.5281/zenodo\.[0-9]+", doi)
+                else "",
+            )
+        return tuple(pdfs.values())
 
     @property
     def images(self) -> tuple[Path, ...]:

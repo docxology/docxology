@@ -2,7 +2,7 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Daniel Ari Friedman Publications",
-    "description": "Complete bibliography of 239 works by Daniel Ari Friedman across Active Inference, entomology, cognitive security, art, computational biology, and genetics.",
+    "description": "Complete bibliography of 243 works by Daniel Ari Friedman across Active Inference, entomology, cognitive security, art, computational biology, and genetics.",
     "author": {
         "@type": "Person",
         "name": "Daniel Ari Friedman",
@@ -10040,6 +10040,150 @@
             },
             "sameAs": "https://doi.org/10.5281/zenodo.24664985",
             "citation": "Friedman, Daniel Ari. 2026. Step-by-Step Active Inference: A modular course in Generalized Notation Notation. Zenodo. DOI: 10.5281/zenodo.24664985. URL: https://doi.org/10.5281/zenodo.24664985."
+        },
+        {
+            "@type": "ScholarlyArticle",
+            "name": "Frontier Studio",
+            "headline": "Frontier Studio",
+            "datePublished": "2026",
+            "author": [
+                {
+                    "@type": "Person",
+                    "@id": "https://danielarifriedman.com/#person",
+                    "name": "Daniel Ari Friedman",
+                    "sameAs": [
+                        "https://orcid.org/0000-0001-6232-9096",
+                        "https://www.wikidata.org/wiki/Q138781444",
+                        "https://www.flickr.com/photos/daniel_friedman/"
+                    ]
+                },
+                {
+                    "name": "Pru Mendez",
+                    "@type": "Person"
+                }
+            ],
+            "publisher": {
+                "@type": "Organization",
+                "name": "Zenodo (preprint)"
+            },
+            "keywords": "💻",
+            "@id": "https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html#work",
+            "url": "https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html",
+            "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html",
+            "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.5281/zenodo.24690125",
+                "url": "https://doi.org/10.5281/zenodo.24690125"
+            },
+            "sameAs": "https://doi.org/10.5281/zenodo.24690125",
+            "citation": "Friedman, Daniel Ari; Mendez, Pru. 2026. Frontier Studio. Zenodo (preprint). DOI: 10.5281/zenodo.24690125. URL: https://doi.org/10.5281/zenodo.24690125."
+        },
+        {
+            "@type": "Book",
+            "name": "The Frontier Handbook",
+            "headline": "The Frontier Handbook",
+            "datePublished": "2026",
+            "author": [
+                {
+                    "@type": "Person",
+                    "@id": "https://danielarifriedman.com/#person",
+                    "name": "Daniel Ari Friedman",
+                    "sameAs": [
+                        "https://orcid.org/0000-0001-6232-9096",
+                        "https://www.wikidata.org/wiki/Q138781444",
+                        "https://www.flickr.com/photos/daniel_friedman/"
+                    ]
+                },
+                {
+                    "name": "Pru Mendez",
+                    "@type": "Person"
+                }
+            ],
+            "publisher": {
+                "@type": "Organization",
+                "name": "Zenodo"
+            },
+            "keywords": "💻",
+            "@id": "https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html#work",
+            "url": "https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html",
+            "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html",
+            "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.5281/zenodo.24690127",
+                "url": "https://doi.org/10.5281/zenodo.24690127"
+            },
+            "sameAs": "https://doi.org/10.5281/zenodo.24690127",
+            "citation": "Friedman, Daniel Ari; Mendez, Pru. 2026. The Frontier Handbook. Zenodo. DOI: 10.5281/zenodo.24690127. URL: https://doi.org/10.5281/zenodo.24690127."
+        },
+        {
+            "@type": "ScholarlyArticle",
+            "name": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+            "headline": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+            "datePublished": "2026",
+            "author": [
+                {
+                    "@type": "Person",
+                    "@id": "https://danielarifriedman.com/#person",
+                    "name": "Daniel Ari Friedman",
+                    "sameAs": [
+                        "https://orcid.org/0000-0001-6232-9096",
+                        "https://www.wikidata.org/wiki/Q138781444",
+                        "https://www.flickr.com/photos/daniel_friedman/"
+                    ]
+                }
+            ],
+            "publisher": {
+                "@type": "Organization",
+                "name": "Zenodo (preprint)"
+            },
+            "keywords": "💻",
+            "@id": "https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html#work",
+            "url": "https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html",
+            "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html",
+            "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.5281/zenodo.24796567",
+                "url": "https://doi.org/10.5281/zenodo.24796567"
+            },
+            "sameAs": "https://doi.org/10.5281/zenodo.24796567",
+            "citation": "Friedman, Daniel Ari. 2026. Rendering H3 Cells on Mercator and Dymaxion Maps. Zenodo (preprint). DOI: 10.5281/zenodo.24796567. URL: https://doi.org/10.5281/zenodo.24796567."
+        },
+        {
+            "@type": "ScholarlyArticle",
+            "name": "FOLIO for Exact Citation and Traceable Review",
+            "headline": "FOLIO for Exact Citation and Traceable Review",
+            "datePublished": "2026",
+            "author": [
+                {
+                    "@type": "Person",
+                    "@id": "https://danielarifriedman.com/#person",
+                    "name": "Daniel Ari Friedman",
+                    "sameAs": [
+                        "https://orcid.org/0000-0001-6232-9096",
+                        "https://www.wikidata.org/wiki/Q138781444",
+                        "https://www.flickr.com/photos/daniel_friedman/"
+                    ]
+                }
+            ],
+            "publisher": {
+                "@type": "Organization",
+                "name": "Zenodo (preprint)"
+            },
+            "keywords": "💻",
+            "@id": "https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html#work",
+            "url": "https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html",
+            "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html",
+            "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.5281/zenodo.24803915",
+                "url": "https://doi.org/10.5281/zenodo.24803915"
+            },
+            "sameAs": "https://doi.org/10.5281/zenodo.24803915",
+            "citation": "Friedman, Daniel Ari. 2026. FOLIO for Exact Citation and Traceable Review. Zenodo (preprint). DOI: 10.5281/zenodo.24803915. URL: https://doi.org/10.5281/zenodo.24803915."
         }
     ]
 }

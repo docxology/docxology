@@ -194,6 +194,8 @@ SCHEMAS = {
             "updated_or_year": "string; API snapshot month/year or source year",
             "homepage": "optional string; curated public site or demo",
             "install_url": "optional string; curated package installation destination",
+            "release_tag": "optional string; exact tag of the curated GitHub software release",
+            "release_url": "optional string; permalink to the curated GitHub software release",
             "paper_path": "string or empty",
             "zenodo_url": "string or empty",
         },

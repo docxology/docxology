@@ -1,0 +1,48 @@
+{
+  "title": "FOLIO for Exact Citation and Traceable Review",
+  "version": "manuscript-v1",
+  "publication_date": "2026-12-03",
+  "doi": "10.5281/zenodo.24803915",
+  "doi_url": "https://doi.org/10.5281/zenodo.24803915",
+  "github_repo": "docxology/FOLIO",
+  "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
+  "release_tag": "manuscript-v1",
+  "domain": "💻",
+  "resource_type": {
+    "title": "Paper",
+    "type": "publication"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.",
+  "keywords": [
+    "exact citation",
+    "provenance",
+    "scholarly annotation",
+    "P3IF",
+    "research software"
+  ],
+  "source": "Public GitHub release and verified PDF cover",
+  "document_title": "FOLIO for Exact Citation and Traceable Review",
+  "pdf_sha256": "5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8",
+  "pages": 96,
+  "files": [
+    {
+      "name": "FOLIO-Manuscript.pdf",
+      "size_bytes": 1533012,
+      "checksum": "sha256:5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8",
+      "download_url": "https://github.com/docxology/FOLIO/releases/download/manuscript-v1/FOLIO-Manuscript.pdf",
+      "edition_label": "Manuscript edition 1"
+    }
+  ],
+  "abstract_provenance": {
+    "source": "catalog overview from the publisher release and identified PDF",
+    "url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
+    "kind": "summary"
+  },
+  "source_commit": "e076f35ba1d0813de5ad3173a01fe10ae2387e77"
+}

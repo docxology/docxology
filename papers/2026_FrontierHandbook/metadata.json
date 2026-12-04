@@ -1,0 +1,55 @@
+{
+  "title": "The Frontier Handbook",
+  "version": "0.1.0",
+  "publication_date": "2026-11-30",
+  "doi": "10.5281/zenodo.24690127",
+  "doi_url": "https://doi.org/10.5281/zenodo.24690127",
+  "github_repo": "docxology/Frontier_Studio",
+  "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+  "release_tag": "v0.1.0",
+  "domain": "💻",
+  "resource_type": {
+    "title": "Book",
+    "type": "publication"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Mendez, Pru"
+    }
+  ],
+  "description": "An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.",
+  "keywords": [
+    "interactive narrative",
+    "player handbook",
+    "storybook",
+    "browser games"
+  ],
+  "source": "Public GitHub release and verified PDF cover",
+  "document_title": "The Frontier Handbook",
+  "pdf_sha256": "ff9af109618d2a68283cae57bcbe4e7292d3ec0f904d4117176f35ce10196971",
+  "pages": 53,
+  "files": [
+    {
+      "name": "Frontier_Studio_Player_Handbook-0.1.0.pdf",
+      "size_bytes": 4469679,
+      "checksum": "sha256:ff9af109618d2a68283cae57bcbe4e7292d3ec0f904d4117176f35ce10196971",
+      "download_url": "https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Player_Handbook-0.1.0.pdf",
+      "edition_label": "Player handbook v0.1.0",
+      "edition_doi": "10.5281/zenodo.24690128"
+    }
+  ],
+  "abstract_provenance": {
+    "source": "catalog overview from the publisher release and identified PDF",
+    "url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+    "kind": "summary"
+  },
+  "artifact_doi": "10.5281/zenodo.24690128",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24690128",
+  "related_papers": [
+    "2026_FrontierStudio"
+  ]
+}

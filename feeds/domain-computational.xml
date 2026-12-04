@@ -4,9 +4,37 @@
     <title>Computational Methods &amp; Open Science — RSS</title>
     <link>https://danielarifriedman.com/domain-computational.html</link>
     <description>Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.</description>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-computational.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>FOLIO for Exact Citation and Traceable Review</title>
+      <link>https://doi.org/10.5281/zenodo.24803915</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24803915</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Rendering H3 Cells on Mercator and Dymaxion Maps</title>
+      <link>https://doi.org/10.5281/zenodo.24796567</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24796567</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Frontier Studio</title>
+      <link>https://doi.org/10.5281/zenodo.24690125</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24690125</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari, Mendez, Pru</description>
+    </item>
+    <item>
+      <title>The Frontier Handbook</title>
+      <link>https://doi.org/10.5281/zenodo.24690127</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24690127</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Book — Zenodo — Friedman, Daniel Ari, Mendez, Pru</description>
+    </item>
     <item>
       <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
       <link>https://doi.org/10.5281/zenodo.24508082</link>
@@ -187,34 +215,6 @@
       <link>https://doi.org/10.5281/zenodo.21750800</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.21750800</guid>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>SynthOBS &amp; FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer</title>
-      <link>https://doi.org/10.5281/zenodo.21418782</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.21418782</guid>
-      <pubDate>Fri, 17 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>ActInf GuestStream 128.1: Active Inference as the Test-Time Scaling Law for Physical AI Agents</title>
-      <link>https://danielarifriedman.com/videos/institute-vjtYYbO9jCY.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-vjtYYbO9jCY.html</guid>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>DuckRabbit: Typed Multimodal Illusion Generator</title>
-      <link>https://doi.org/10.5281/zenodo.21419693</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.21419693</guid>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Redacted Report Template: Disclosure Control and Release Audit</title>
-      <link>https://doi.org/10.5281/zenodo.21298890</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.21298890</guid>
-      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
     </item>
   </channel>

@@ -239,6 +239,14 @@
   ],
   "files": [
     {
+      "name": "Active-Inference-Symposium-2026-Presenter-Program-v3.4.0.pdf",
+      "size_bytes": 6700872,
+      "checksum": "sha256:abda5e07496aa4c78558fd45a7700ddcdcca126f50207db74b0a181cb1a4db5c",
+      "download_url": "https://github.com/ActiveInferenceInstitute/Symposium/releases/download/v3.4.0/Active-Inference-Symposium-2026-Presenter-Program-v3.4.0.pdf",
+      "edition_label": "Final presenter program v3.4.0",
+      "edition_doi": "10.5281/zenodo.24409077"
+    },
+    {
       "name": "publication.json",
       "size_bytes": 1592,
       "checksum": "md5:9ff5c7070150bc5f99a22170907c019f",

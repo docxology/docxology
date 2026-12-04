@@ -91,6 +91,16 @@ ASSET_AUDIT_INPUTS_EXCLUDE: tuple[str, ...] = (
     "data/release-integrity.json",
 )
 
+SOFTWARE_CATALOG_INPUTS = (
+    "pages/SOFTWARE.md",
+    "pages/BIBLIOGRAPHY.md",
+    "data/work-identifiers.json",
+    "code/src/software_table.py",
+    "code/src/work_identifiers.py",
+    "code/templates/software.html.tmpl",
+    "data/github-repositories.json",
+)
+
 LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
     # In-place source projection: output bytes cannot also be cache inputs.
     GenerationStep("public-source-links", "project_public_source_links.py", (), ("--check",), "Public inventory boundary for newly imported source links"),
@@ -137,11 +147,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--apply",),
         ("--check",),
         "Software HTML and JSON-LD",
-        (
-            "pages/SOFTWARE.md",
-            "code/templates/software.html.tmpl",
-            "data/github-repositories.json",
-        ),
+        SOFTWARE_CATALOG_INPUTS,
     ),
     GenerationStep(
         "github-inventory-pages",
@@ -166,6 +172,16 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         (),
         ("--check",),
         "Volatile count report",
+    ),
+    # The first pass provides JSON-LD counts; the final pass publishes the
+    # revision date from the resulting current-counts snapshot.
+    GenerationStep(
+        "sync-software-final",
+        "sync_software_html.py",
+        ("--apply",),
+        ("--check",),
+        "Software revision after catalog counts",
+        (*SOFTWARE_CATALOG_INPUTS, "data/current-counts.json"),
     ),
     GenerationStep(
         "blake-index",
@@ -358,6 +374,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         "Per-work landing pages",
         (
             "data/works.json",
+            "pages/SOFTWARE.md",
+            "code/src/software_table.py",
             "data/scholar-pdf-projections.json",
             "data/work-identifiers.json",
             "pages/BIBLIOGRAPHY.md",

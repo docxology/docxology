@@ -19,11 +19,14 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
+from docxology_tools.site_nav import canonical_work_key  # noqa: E402
+from docxology_tools.work_identifiers import key_for_num, load_registry  # noqa: E402
 from export_bibliography import render_outputs as render_bibliography, row_to_work, source_paths  # noqa: E402
 from sync_publications_html import (  # noqa: E402
     PUBLICATIONS_HTML,
     PUBLICATIONS_LD_JSON,
     PUBLICATIONS_TEMPLATE,
+    RECENT_CATALOG_ROWS,
     build_collection_page,
     canonical_link_url,
     load_source_template,
@@ -101,6 +104,19 @@ def test_generated_publications_surfaces():
     for entity in ld["mainEntity"]:
         assert entity.get("headline")
         assert entity.get("@type")
+
+
+def test_recent_works_are_static_canonical_links():
+    rows = load_rows()
+    registry = load_registry()
+    rendered = render_outputs(rows)[PUBLICATIONS_HTML]
+    recent_list = rendered.split('id="pub-recent-list"', 1)[1].split('</ul>', 1)[0]
+    expected = [
+        f"works/{canonical_work_key(key_for_num(row.num, registry))}.html"
+        for row in list(reversed(rows))[:RECENT_CATALOG_ROWS]
+    ]
+    assert re.findall(r'href="([^"]+)"', recent_list) == expected
+    assert render_outputs_from_template(rows, rendered)[PUBLICATIONS_HTML] == rendered
 
 
 def _temporary_publication_outputs(

@@ -4554,5 +4554,81 @@
     ],
     "doi": "10.5281/zenodo.24508082",
     "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1"
+  },
+  "2026_FrontierStudio": {
+    "year": "2026",
+    "topic": "FrontierStudio",
+    "name": "Frontier Studio",
+    "description": "The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.",
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Mendez, Pru"
+    ],
+    "abstract": "The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.",
+    "keywords": [
+      "browser games",
+      "simulation architecture",
+      "interactive narrative"
+    ],
+    "doi": "10.5281/zenodo.24690125",
+    "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0"
+  },
+  "2026_FrontierHandbook": {
+    "year": "2026",
+    "topic": "FrontierHandbook",
+    "name": "The Frontier Handbook",
+    "description": "An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.",
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Mendez, Pru"
+    ],
+    "abstract": "An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.",
+    "keywords": [
+      "interactive narrative",
+      "player handbook",
+      "storybook",
+      "browser games"
+    ],
+    "doi": "10.5281/zenodo.24690127",
+    "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0"
+  },
+  "2026_H3Dymaxion": {
+    "year": "2026",
+    "topic": "H3Dymaxion",
+    "name": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+    "description": "The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.",
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "abstract": "The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.",
+    "keywords": [
+      "H3",
+      "cartography",
+      "Mercator",
+      "Dymaxion",
+      "map distortion",
+      "geospatial sampling"
+    ],
+    "doi": "10.5281/zenodo.24796567",
+    "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1"
+  },
+  "2026_FOLIO": {
+    "year": "2026",
+    "topic": "FOLIO",
+    "name": "FOLIO for Exact Citation and Traceable Review",
+    "description": "The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.",
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "abstract": "The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.",
+    "keywords": [
+      "exact citation",
+      "provenance",
+      "scholarly annotation",
+      "P3IF",
+      "research software"
+    ],
+    "doi": "10.5281/zenodo.24803915",
+    "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1"
   }
 }

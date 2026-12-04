@@ -1,0 +1,42 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 FOLIO for Exact Citation and Traceable Review
+
+**Daniel Ari Friedman** (2026) · *Zenodo (preprint)*
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24803915-blue)](https://doi.org/10.5281/zenodo.24803915)
+
+---
+
+## Abstract
+
+> The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.
+
+## Keywords
+
+`exact citation` · `provenance` · `scholarly annotation` · `P3IF` · `research software`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+_No paper-specific findings have been summarized yet; see the abstract and the full text._
+
+## Artifacts
+
+- GitHub repository: [docxology/FOLIO](https://github.com/docxology/FOLIO)
+- GitHub release: [manuscript-v1](https://github.com/docxology/FOLIO/releases/tag/manuscript-v1)
+- DOI: [10.5281/zenodo.24803915](https://doi.org/10.5281/zenodo.24803915)
+- PDF download: [FOLIO-Manuscript.pdf](https://github.com/docxology/FOLIO/releases/download/manuscript-v1/FOLIO-Manuscript.pdf)
+- PDF SHA-256: 5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8
+
+## Citation
+
+> Daniel Ari Friedman (2026). *FOLIO for Exact Citation and Traceable Review*. Zenodo (preprint). DOI: 10.5281/zenodo.24803915. URL: https://doi.org/10.5281/zenodo.24803915.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T19:14:49Z",
+  "generated_at": "2026-12-04T00:43:04Z",
   "schema_ref": "/data/agent-index.json#schemas/ClaimWithEvidence",
   "claims": [
     {
       "id": "curated-work-count",
-      "claim": "The curated bibliography contains 239 works.",
+      "claim": "The curated bibliography contains 243 works.",
       "status": "curated-local",
       "sources": [
         "pages/BIBLIOGRAPHY.md",
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-12-02T19:14:47+00:00",
+      "checked_at": "2026-12-04T00:43:02+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -19,13 +19,13 @@
     },
     {
       "id": "paper-folder-count",
-      "claim": "The repository contains 220 per-paper documentation folders.",
+      "claim": "The repository contains 224 per-paper documentation folders.",
       "status": "curated-local",
       "sources": [
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-12-02T19:14:47+00:00",
+      "checked_at": "2026-12-04T00:43:02+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",

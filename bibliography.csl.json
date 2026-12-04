@@ -7957,5 +7957,113 @@
     "publisher": "Zenodo",
     "DOI": "10.5281/zenodo.24664985",
     "URL": "https://doi.org/10.5281/zenodo.24664985"
+  },
+  {
+    "id": "Friedman2026FrontierStudio244",
+    "type": "article-journal",
+    "title": "Frontier Studio",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      },
+      {
+        "family": "Mendez",
+        "given": "Pru"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Paper",
+    "keyword": "Computational; Paper",
+    "note": "Catalog row 244; docs: papers/2026_FrontierStudio/",
+    "container-title": "Zenodo (preprint)",
+    "publisher": "Zenodo (preprint)",
+    "DOI": "10.5281/zenodo.24690125",
+    "URL": "https://doi.org/10.5281/zenodo.24690125"
+  },
+  {
+    "id": "Friedman2026FrontierHandbook245",
+    "type": "book",
+    "title": "The Frontier Handbook",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      },
+      {
+        "family": "Mendez",
+        "given": "Pru"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Book",
+    "keyword": "Computational; Book",
+    "note": "Catalog row 245; docs: papers/2026_FrontierHandbook/",
+    "container-title": "Zenodo",
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.24690127",
+    "URL": "https://doi.org/10.5281/zenodo.24690127"
+  },
+  {
+    "id": "Friedman2026RenderingH3CellsMercator246",
+    "type": "article-journal",
+    "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Paper",
+    "keyword": "Computational; Paper",
+    "note": "Catalog row 246; docs: papers/2026_H3Dymaxion/",
+    "container-title": "Zenodo (preprint)",
+    "publisher": "Zenodo (preprint)",
+    "DOI": "10.5281/zenodo.24796567",
+    "URL": "https://doi.org/10.5281/zenodo.24796567"
+  },
+  {
+    "id": "Friedman2026FOLIOExactCitationTraceable247",
+    "type": "article-journal",
+    "title": "FOLIO for Exact Citation and Traceable Review",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Paper",
+    "keyword": "Computational; Paper",
+    "note": "Catalog row 247; docs: papers/2026_FOLIO/",
+    "container-title": "Zenodo (preprint)",
+    "publisher": "Zenodo (preprint)",
+    "DOI": "10.5281/zenodo.24803915",
+    "URL": "https://doi.org/10.5281/zenodo.24803915"
   }
 ]
