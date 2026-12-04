@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:23:58Z",
+  "generated_at": "2026-12-04T01:14:13Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -194,8 +194,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-02.json",
-        "reports/source_coverage_2026-12-02.md"
+        "reports/source_coverage_2026-12-04.json",
+        "reports/source_coverage_2026-12-04.md"
       ],
       "sources": [
         "data/works.json",
@@ -338,7 +338,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-03.json"
+        "reports/pages_artifact_growth_2026-12-04.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -415,8 +415,13 @@
       ],
       "sources": [
         "pages/SOFTWARE.md",
+        "pages/BIBLIOGRAPHY.md",
+        "data/work-identifiers.json",
+        "data/current-counts.json",
         "data/github-repositories.json",
+        "code/src/biblio_table.py",
         "code/src/software_table.py",
+        "code/src/work_identifiers.py",
         "code/src/site_nav.py",
         "code/templates/software.html.tmpl",
         "code/orchestrators/sync_software_html.py"
@@ -505,7 +510,9 @@
       ],
       "sources": [
         "data/works.json",
+        "data/work-enrichment.json",
         "data/software.json",
+        "code/src/software_table.py",
         "code/orchestrators/build_domain_pages.py"
       ],
       "command": "python3 code/orchestrators/build_domain_pages.py"
@@ -535,6 +542,8 @@
         "data/scholar-pdf-projections.json",
         "data/work-identifiers.json",
         "pages/BIBLIOGRAPHY.md",
+        "pages/SOFTWARE.md",
+        "code/src/software_table.py",
         "code/src/scholar_pdf_projection.py",
         "data/works.json",
         "data/publishing-status.json",
@@ -774,7 +783,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-02.json"
+        "reports/external_links_2026-12-04.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -824,18 +833,18 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-02.json",
-        "reports/external_links_triage_2026-12-02.md"
+        "reports/external_links_triage_2026-12-04.json",
+        "reports/external_links_triage_2026-12-04.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-02.json"
+        "reports/external_links_2026-12-04.json"
       ],
       "command": "python3 code/orchestrators/build_external_link_triage.py"
     },
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-02.json"
+        "reports/asset_size_2026-12-04.json"
       ],
       "sources": [
         "root HTML pages",
@@ -849,7 +858,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-02.json"
+        "reports/accessibility_static_2026-12-04.json"
       ],
       "sources": [
         "root HTML pages",
