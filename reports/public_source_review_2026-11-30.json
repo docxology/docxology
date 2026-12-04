@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-02T19:14:49Z",
+      "generated_at": "2026-12-04T00:43:04Z",
       "path": "data/claims.json",
-      "sha256": "2b24deacd3227ce2e432bb07930ed404b27046bc696f5c68334bd32348023dcb",
+      "sha256": "8ebc51394f11358ec40e3140cd1e02540a83be0954a4511ee4e987597218a1dc",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "2134ae63b1470f9eb07ed1a49d3187f306f2572b"
     },
     "repository_classification": {
-      "generated_at": "2026-12-02T19:09:42Z",
+      "generated_at": "2026-12-04T00:40:04Z",
       "path": "data/repository-classification.json",
-      "sha256": "31630c068849f0342ee1e5ec8ef9d50cb53c2e6236f01a750034130be79c4953",
+      "sha256": "939d6b3701a87fdcf2d2554589a2461a1b9a6453137c8f16098817464bdc1450",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1806,6 +1806,25 @@
     },
     {
       "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/rsv-forecast-hub",
+        "html_url": "https://github.com/docxology/rsv-forecast-hub",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/rsv-forecast-hub",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "acknowledged_reason": "test_repo",
         "archived": false,
         "catalog_role": "acknowledged_not_curated",
@@ -1910,12 +1929,12 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "248312319fb60a4d8c5694bd042205ba40f1e129",
-  "source_tree_sha": "e1aa42031adb87ece8c942111227edf92f96a1e0",
+  "source_commit": "60b3f840bb45819bb5103c6c46e31316ca2064a9",
+  "source_tree_sha": "939320b02c9d80b9be1e65fc0a508bfc1851d1e5",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 86,
+    "applied": 87,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
@@ -1933,7 +1952,7 @@
         "rejected": 0
       },
       "repository_classification": {
-        "applied": 12,
+        "applied": 13,
         "deferred": 2,
         "rejected": 0
       },
@@ -1949,7 +1968,7 @@
       }
     },
     "deferred": 10,
-    "items": 96,
+    "items": 97,
     "rejected": 0,
     "review_required": true
   }
