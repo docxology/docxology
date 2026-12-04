@@ -83,6 +83,18 @@
       "kind": "collection"
     },
     {
+      "id": "blake-pathway",
+      "path": "/blake-pathway.html",
+      "format": "text/html",
+      "kind": "collection"
+    },
+    {
+      "id": "synergetics",
+      "path": "/synergetics.html",
+      "format": "text/html",
+      "kind": "collection"
+    },
+    {
       "id": "videos",
       "path": "/videos.html",
       "format": "text/html",
@@ -1686,11 +1698,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 972556762,
+        "source_bytes": 970772980,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
-        "artifact_file_count": 6629,
-        "artifact_bytes": 973732306
+        "artifact_file_count": 6624,
+        "artifact_bytes": 971947773
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -6617,7 +6629,7 @@
     "artworks": "c301e510179c71a95484200248a033e0ed166c8f1b0e1e6bb648e4a36d5f6d13",
     "videos": "ccb2e59cfda91fc29c4d95e088d73d6d2686488dda7e0e80ca64aa5eaaaa2a3f",
     "videos_index": "4d0ca2f7925b6835b03d0f2125c1482e00535d0bbfdf72147994109379f23b4d",
-    "search": "daf7c851d14156d1aab9d4c1ace9d6f08d7529e5eefcf0c04313ba5d1ee1841a",
+    "search": "067dfc2c2b236c69bf2ab2d022679c80c91dc0cb68b1f2c6d9977dcf8d6d49a9",
     "claims": "8ebc51394f11358ec40e3140cd1e02540a83be0954a4511ee4e987597218a1dc",
     "scholar_verification_receipt": "889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d",
     "coverage_exceptions": "06ad68b0eedfcce4c1d98892a57e1f89807e188b85ce6c9a0e5ac9d2911e7c8c",
@@ -6633,7 +6645,7 @@
     "catalog": "bcc010796ceb93f95a786005308be8d03565cbf89d6c356ab2acd0c5dea23f2f",
     "reconciliation": "c8f1d2a55075adc66678c0ccb4b421211afbb64c01a821666dcbf9d22b01be91",
     "reproducibility": "59faf063a394697737f61714d15ccb485e094fcf608c9f5366b817591c716bc9",
-    "generated_manifest": "c3b8c96c78928bc0b9c09f469b1ffc5bae61792e65e2f18feb57f23a9a22eaaa",
+    "generated_manifest": "4a47eb0ccb9803f38d6f3f9f21d05d51eb1e11e56dd490c59299bf3c1be3f72a",
     "current_counts": "a2f9c5cb6f8bf67b2162a3b5f18701deb725de44eaddc5957fc79aefa60e2e07"
   },
   "source_provenance": {

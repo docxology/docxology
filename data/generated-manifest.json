@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:20:07Z",
+  "generated_at": "2026-12-04T16:56:31Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -529,6 +529,7 @@
       "outputs": [
         "domains.html",
         "domain-*.html",
+        "synergetics.html",
         "pages/DOMAINS.md"
       ],
       "sources": [
@@ -536,6 +537,7 @@
         "data/work-enrichment.json",
         "data/software.json",
         "code/src/software_table.py",
+        "code/src/software_project_pages.py",
         "code/orchestrators/build_domain_pages.py"
       ],
       "command": "python3 code/orchestrators/build_domain_pages.py"
