@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T17:07:30Z",
-  "source_commit_at_generation": "68fdc52a672822bf3c94af22adcbaf2d00860227",
+  "generated_at": "2026-12-04T18:26:10Z",
+  "source_commit_at_generation": "c6b314a1c4272c58ac3b5fe65d8e1ea5a968853b",
   "canonical_origin": "https://danielarifriedman.com/",
   "github_fallback": {
     "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -22,11 +22,11 @@
     "release_hard_ceiling_bytes": 996147200,
     "safety_ceiling_bytes": 996147200,
     "warning_bytes": 975175680,
-    "source_bytes": 970772980,
+    "source_bytes": 970780908,
     "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
     "manifest_bytes_excluded_from_source_bytes": true,
-    "artifact_file_count": 6624,
-    "artifact_bytes": 971947773
+    "artifact_file_count": 6625,
+    "artifact_bytes": 971955864
   },
   "included_files": [
     {
@@ -81,8 +81,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 169587,
-      "sha256": "11156dcfd2d4d6d316d0c2d451a7c567aa81bef0346dad09bd4d860759eccfc4"
+      "bytes": 169816,
+      "sha256": "2dabeb4070f2ab126e3de3ec7bfeb1babf917059341e5c36ffde211ea3b3b8bc"
     },
     {
       "path": "CITATION.cff",
@@ -10401,8 +10401,8 @@
     },
     {
       "path": "code/orchestrators/build_generated_manifest.py",
-      "bytes": 46708,
-      "sha256": "aad324a6043b2ed6fe62e79dc958adfa8fff488174167e976e751b7ef6e97cff"
+      "bytes": 46752,
+      "sha256": "2f11372b597e947ab9f32b355d20df1bc47a293cd2b37679f6a605ee0939ad4d"
     },
     {
       "path": "code/orchestrators/build_github_inventory.py",
@@ -10491,8 +10491,8 @@
     },
     {
       "path": "code/orchestrators/build_work_pages.py",
-      "bytes": 67222,
-      "sha256": "c77d0031a6da58408925382014270250ad5927cf356ba4bc6f96545c46058105"
+      "bytes": 69673,
+      "sha256": "6b05218657ceb145dc4117f2f34a12a50ead12a95062e1c3ee4eae3f484cef93"
     },
     {
       "path": "code/orchestrators/build_work_years.py",
@@ -10846,8 +10846,8 @@
     },
     {
       "path": "code/src/generation_plan.py",
-      "bytes": 49168,
-      "sha256": "f3135a64e9086556c6282656958b2924e70cb19458e16b25730bfa7df2e663ea"
+      "bytes": 49212,
+      "sha256": "f186f0bffdadccb2d37addf0b35b9f59ab186e6b8d6282d2174ac2bd5f90dc14"
     },
     {
       "path": "code/src/manuscript_figures.py",
@@ -11176,8 +11176,8 @@
     },
     {
       "path": "code/tests/test_author_entities.py",
-      "bytes": 6589,
-      "sha256": "2e3ab88e18e14063526b90d7a37d1373a42699cfaa6204ded3678f36477442b0"
+      "bytes": 6669,
+      "sha256": "90eae90863abbfcbbd2cc6ef7d16b2df1a437bb06e834796da8a6d6f56b75ebc"
     },
     {
       "path": "code/tests/test_axe_smoke.py",
@@ -11236,8 +11236,8 @@
     },
     {
       "path": "code/tests/test_build_work_pages.py",
-      "bytes": 9929,
-      "sha256": "7d8bcc401c11546ca0cb28e9911a4006dc5489663440d2390c6bcf5e2802def5"
+      "bytes": 13202,
+      "sha256": "0ec6e73902d7a03530efa4a9e8ae60c8bdd5d0db426e6dbd9adbc9ff99c1a107"
     },
     {
       "path": "code/tests/test_build_work_years.py",
@@ -11391,8 +11391,8 @@
     },
     {
       "path": "code/tests/test_generated_manifest_provenance.py",
-      "bytes": 7043,
-      "sha256": "689f9ba8dad4f919ac45deb9e68330a2daac706957914ceb638f43e919a96cf7"
+      "bytes": 7075,
+      "sha256": "0d740fcfc254f8fdc0607faafcda91e7093e2b4d97e67642b57510d674fddd1c"
     },
     {
       "path": "code/tests/test_generated_output_safety.py",
@@ -11536,8 +11536,8 @@
     },
     {
       "path": "code/tests/test_paper_page_dependencies.py",
-      "bytes": 4483,
-      "sha256": "a70e9c9347e82f3484bbc222660e80cf13cfd9c6c320303e8c77ee6c1a0adcc6"
+      "bytes": 4563,
+      "sha256": "62c50ee0880f6592f7a1111fe0462d9b1ed60ac80a6884664136b799d903ce8d"
     },
     {
       "path": "code/tests/test_paper_pages.py",
@@ -12150,6 +12150,11 @@
       "sha256": "44e9fd0e30fef62f1f9572b60a2e4324602d4a838076e15100e861feb8f2c8da"
     },
     {
+      "path": "data/published-editions.json",
+      "bytes": 235,
+      "sha256": "e38a45b8b60a3a337f5cf8e55448a8a3260b21306c58ea1672f7f3eb6de4d64d"
+    },
+    {
       "path": "data/publishing-status.json",
       "bytes": 287027,
       "sha256": "dfd33d9b55f43a15e25747573d18212e23ec7921d53f47d0f37b07291489f010"
@@ -12207,7 +12212,7 @@
     {
       "path": "data/scholar-readiness.json",
       "bytes": 464306,
-      "sha256": "08a693a4f202431b6f096125b8ca546336e787e411a530a4d04028150760b8c7"
+      "sha256": "a6a9b59a4e01207977ead5190f6b7354869857562a9fdead63ed585b99bd1b9c"
     },
     {
       "path": "data/scholar-snapshot.json",
@@ -12571,8 +12576,8 @@
     },
     {
       "path": "docs/operations/publication-sync.md",
-      "bytes": 50183,
-      "sha256": "6cbd2f4d48adaddfd212e8bf7818420106fae1f881da1e8ee157fdf980126d17"
+      "bytes": 50843,
+      "sha256": "8fad00a26c8efb8ea275e4901905a413b5eafa5ee523b547d8b72d89c347f4be"
     },
     {
       "path": "docs/operations/regeneration.md",
@@ -24632,7 +24637,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 474977,
-      "sha256": "021b2e07e8b3383c7a120c61e09d5b11cfff1d5d3db0d61a4882610dcf9dde42"
+      "sha256": "6d40c4a0b1eb4dc3792f9f96ed24f1430641b790ae7fcb347404a8265e446ce7"
     },
     {
       "path": "software.html",
@@ -25781,8 +25786,8 @@
     },
     {
       "path": "updates.html",
-      "bytes": 263346,
-      "sha256": "41f8674696d7a947b8c4c76d4c7353839d39e343ef6c7e43ea2683c3542f1a61"
+      "bytes": 264061,
+      "sha256": "37ee97e6d93f92c457a72776b125670feba589c414c2faa4ce657d5560d89738"
     },
     {
       "path": "uv.lock",
@@ -33001,8 +33006,8 @@
     },
     {
       "path": "works/Friedman2026WhiteLineTypedLedger202.html",
-      "bytes": 23564,
-      "sha256": "cc6b05b495d2f66dd7e6056e0993964ea1d93de4f72c5f1a7ffad41257dbdc70"
+      "bytes": 23649,
+      "sha256": "0b6673824076d52a7b316745653d123cde147cfd5a6c6f2f299b05c16ef38417"
     },
     {
       "path": "works/Friedman2026WitnessRegisterCoRegistration200.html",
