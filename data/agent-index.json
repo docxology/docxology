@@ -1698,11 +1698,11 @@
         "release_hard_ceiling_bytes": 996147200,
         "safety_ceiling_bytes": 996147200,
         "warning_bytes": 975175680,
-        "source_bytes": 970772980,
+        "source_bytes": 970780908,
         "budget_scope": "published content files plus this manifest; control metadata files are listed but excluded to avoid self-referential hashes",
         "manifest_bytes_excluded_from_source_bytes": true,
-        "artifact_file_count": 6624,
-        "artifact_bytes": 971947773
+        "artifact_file_count": 6625,
+        "artifact_bytes": 971955864
       },
       "github_fallback": {
         "tree_template": "https://github.com/docxology/docxology/tree/{commit}/{path}",
@@ -6641,11 +6641,11 @@
     "collection_catalog": "0e1b8fcf1e1f321b7fc9c043b10a71a595fead9bd74f00693cb657fb8766c2e7",
     "research_map": "123babfd108819115501403db0f063d1cb86d9941a29cc137dc2b34b413fba17",
     "research_trails": "2e6a76a3974b495906a1764725835ffa3ef47065a304c812f7756fb17166d34e",
-    "scholar_readiness": "08a693a4f202431b6f096125b8ca546336e787e411a530a4d04028150760b8c7",
+    "scholar_readiness": "a6a9b59a4e01207977ead5190f6b7354869857562a9fdead63ed585b99bd1b9c",
     "catalog": "bcc010796ceb93f95a786005308be8d03565cbf89d6c356ab2acd0c5dea23f2f",
     "reconciliation": "c8f1d2a55075adc66678c0ccb4b421211afbb64c01a821666dcbf9d22b01be91",
     "reproducibility": "59faf063a394697737f61714d15ccb485e094fcf608c9f5366b817591c716bc9",
-    "generated_manifest": "4a47eb0ccb9803f38d6f3f9f21d05d51eb1e11e56dd490c59299bf3c1be3f72a",
+    "generated_manifest": "d3de008e7628228c7dcfdc132a4eb63fb4b04554cb4f34faf12a71b606b8afbb",
     "current_counts": "a2f9c5cb6f8bf67b2162a3b5f18701deb725de44eaddc5957fc79aefa60e2e07"
   },
   "source_provenance": {
