@@ -276,7 +276,7 @@ def main() -> None:
     payload = collect_counts()
     payload = preserve_timestamp_when_unchanged(payload)
 
-    json_text = json.dumps(payload, indent=2, sort_keys=True) + "\n"
+    json_text = json.dumps(payload, separators=(",", ":"), sort_keys=True) + "\n"
     markdown = render_markdown(payload)
 
     if args.check:

@@ -72,8 +72,8 @@ Ant colony behavior, physiology, transcriptomics, and computational models of co
 
 Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.
 
-- Works: 51
-- Selected repositories: 10
+- Works: 53
+- Selected repositories: 14
 - Collaborator context: Karl Friston, Thomas Parr, Maxwell J. D. Ramstead, Conor Heins, Tim Verbelen
 
 **Learning path**
@@ -98,11 +98,11 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 
 **Recent bibliography additions**
 
-- 2026 — [Step-by-Step Active Inference: A modular course in Generalized Notation Notation](https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html)
-- 2026 — [Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference](https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html)
+- 2026 — [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics](https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html)
 - 2026 — [Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision](https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html)
 - 2026 — [Active Inference -- A Synthetic Overview](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html)
 - 2026 — [The Violet Line: A Consent Ledger of Affected Parties](https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html)
+- 2026 — [The Blue Line: A Stewardship Instrument for Maintained Commitments](https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html)
 
 **Selected repositories**
 
@@ -207,8 +207,8 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 78
-- Selected repositories: 10
+- Works: 81
+- Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
 **Learning path**
@@ -227,15 +227,15 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 - 2025 — [Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization](https://doi.org/10.5281/zenodo.17244386)
 - 2025 — [MDKV: A Multitrack Markdown Container for Structured, Portable Documents](https://doi.org/10.5281/zenodo.16790554)
 - 2026 — [Codomyrmex: An Artificial Ecology for Agentic Software Development](https://doi.org/10.5281/zenodo.21750800)
-- 2026 — [Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference](https://doi.org/10.5281/zenodo.21298894)
+- 2026 — [CrossTalk on the Page](https://doi.org/10.5281/zenodo.24297223)
 
 **Recent bibliography additions**
 
-- 2026 — [FOLIO for Exact Citation and Traceable Review](https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html)
 - 2026 — [Rendering H3 Cells on Mercator and Dymaxion Maps](https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html)
 - 2026 — [The Frontier Handbook](https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html)
-- 2026 — [Frontier Studio](https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html)
 - 2026 — [Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games](https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html)
+- 2026 — [Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology](https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html)
+- 2026 — [Observers are all you need](https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html)
 
 **Selected repositories**
 

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24878255",
+    "concept_doi": "10.5281/zenodo.24878254",
+    "artifact_doi": "10.5281/zenodo.24878255",
+    "version": "0.3.0",
+    "url": "https://zenodo.org/api/records/24878255/files/FieldShifter.pdf/content",
+    "name": "FieldShifter.pdf",
+    "bytes": 4574557,
+    "sha256": "685e2d87105bece951012f897089a5dca6e2fac6540974abd940597e0979b6fe",
+    "md5": "0c3abe44421cdde6d77412d24cd2b00e",
+    "pages": 16,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24878255",
+    "doi": "10.5281/zenodo.24878255",
+    "conceptdoi": "10.5281/zenodo.24878254",
+    "title": "FieldShifter: Directed research transfer across 31 fields",
+    "publication_date": "2026-12-06",
+    "version": "0.3.0",
+    "license": null,
+    "record_json_sha256": "b9509907ba33c65a7dc5118ea06c3d59ea438e9b231fb4474295a709a407810a",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": null,
+    "source_pdf_sha256": "685e2d87105bece951012f897089a5dca6e2fac6540974abd940597e0979b6fe",
+    "omitted_reason": "ActiveInferenceInstitute/FieldShifter RIGHTS.md reserves all rights in the manuscript, figures, and study material; full_text.md is omitted while versioned Zenodo and GitHub release links remain active."
+  },
+  "rights_observation": {
+    "status": "restricted_full_text_omitted",
+    "note": "ActiveInferenceInstitute/FieldShifter RIGHTS.md reserves all rights in the manuscript, figures, and study material; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
+    "observed": "2026-12-07"
+  }
+}

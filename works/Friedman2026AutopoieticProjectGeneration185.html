@@ -51,120 +51,7 @@
         .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
     </style>
     <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "@id": "https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html#work",
-    "name": "Autopoietic Project Generation",
-    "headline": "Autopoietic Project Generation",
-    "url": "https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html",
-    "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html",
-    "isPartOf": {
-        "@id": "https://danielarifriedman.com/#website"
-    },
-    "about": [
-        {
-            "@type": "DefinedTerm",
-            "name": "Computational"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "Paper"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "autopoiesis"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "combinatoric grammar"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "deterministic generation"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "project synthesis"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "reproducible research"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "infrastructure automation"
-        }
-    ],
-    "genre": "Paper",
-    "inLanguage": "en",
-    "sameAs": [
-        "https://doi.org/10.5281/zenodo.21227869",
-        "https://doi.org/10.5281/zenodo.21227869"
-    ],
-    "image": "https://danielarifriedman.com/og-publications.jpg",
-    "datePublished": "2026",
-    "author": {
-        "@type": "Person",
-        "@id": "https://danielarifriedman.com/#person",
-        "name": "Daniel Ari Friedman",
-        "url": "https://danielarifriedman.com/",
-        "sameAs": [
-            "https://orcid.org/0000-0001-6232-9096",
-            "https://www.wikidata.org/wiki/Q138781444",
-            "https://www.flickr.com/photos/daniel_friedman/"
-        ]
-    },
-    "identifier": [
-        {
-            "@type": "PropertyValue",
-            "propertyID": "DOI",
-            "value": "10.5281/zenodo.21227869",
-            "url": "https://doi.org/10.5281/zenodo.21227869"
-        },
-        {
-            "@type": "PropertyValue",
-            "propertyID": "Citation key",
-            "value": "Friedman2026AutopoieticProjectGeneration185"
-        }
-    ],
-    "publisher": {
-        "@type": "Organization",
-        "name": "Zenodo"
-    },
-    "abstract": "template_autopoiesis is a combinatoric grammar that deterministically generates\nwhole runnable projects — not files or snippets, but complete, independently\ntestable child repositories with their own kernel source, tests, analysis\nentry point, and manuscript. A single integer seed plus a grammar of orthogonal\nslots (primitive domain, analytical track, section set, and three\npresentation/provenance slots) selects one child from a combinatoric product\nspace of 360 nominal (45 content-distinct)\nconfigurations, via a SHA-256 digest of the seed and slot identity — with no\nrandom-number generator anywhere in the expansion path.\n\nProject generators routinely claim completeness, determinism, and\ntraceability without making any of the three independently checkable. This\nexemplar treats each claim as a structural property to verify rather than a\nrhetorical one to assert: verify_child() recomputes a tree hash from the\nfiles actually on disk and compares it against the recorded provenance,\nrather than trusting a value the same run wrote down; a honesty manifest\ninspects the live source AST to confirm every claim in this manuscript\nresolves to a real function in a real file; and a per-domain mutation gate\nchecks that the acceptance tests reject a constant-success stub before\ntrusting that they accept the real kernel. The same discipline governs this\ndocument itself — every number below is substituted at render time from a\nlive measurement rather than hand-typed as a literal.\n\nAcross 5 heterogeneous primitive domains\n(- optimization\n- dynamics\n- statistics\n- signal\n- graph), 493 tests exercise both fixed ground-truth\nchecks and Hypothesis-driven property invariants at 96.28% branch\ncoverage, with an explicit negative control per domain distinguishing the\nreal kernel from a deliberately-wrong one.\n\nGeneration pipeline\n\nGrammar product space\n\n- Domain count: 5\n- Effective product size: 45\n- Total product size: 360\n- Reserved slots: 3 (figure_profile, qr_profile, integrity_profile)\n- Grammar hash: f84a8f9dbcb18e37\n- Tests: 493 · Coverage: 96.28%\n\n---\nAssociated artifacts\nGitHub release: Autopoietic Project Generation (v1.0.1) — improved abstract (https://github.com/docxology/template/releases/tag/v1.0.1)\nDOI: https://doi.org/10.5281/zenodo.21227869\nZenodo: https://zenodo.org/records/21227869\nPDF SHA-256: 84145371f10c7ee97a75c53d78917d247fd6bd987d2c1764ee437b6fbdef8f51",
-    "keywords": [
-        "autopoiesis",
-        "combinatoric grammar",
-        "deterministic generation",
-        "project synthesis",
-        "reproducible research",
-        "infrastructure automation"
-    ],
-    "description": "The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported. The paper aims to make completeness, determinism and traceability of generated projects structurally verifiable by re-running code rather than asserting them in prose. On the example input, iterative gradient descent and the closed-form minimiser agree to within 1e-4. The reported build has 493 tests at 96.28% coverage, with values injected from a live measurement at render time. A stated limitation: reserved slots do not yet affect materialization, so distinct seeds can yield different spec hashes but byte-identical children. Combinatoric",
-    "citation": "Friedman, Daniel Ari. 2026. Autopoietic Project Generation. Zenodo. DOI: 10.5281/zenodo.21227869. URL: https://doi.org/10.5281/zenodo.21227869.",
-    "hasPart": {
-        "@type": "CreativeWork",
-        "name": "Paper documentation and source files",
-        "url": "https://github.com/docxology/docxology/tree/main/papers/2026_AutopoieticProjectGeneration"
-    },
-    "encoding": [
-        {
-            "@type": "MediaObject",
-            "encodingFormat": "application/pdf",
-            "contentUrl": "https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/Friedman_2026_Autopoietic_84145371.pdf",
-            "url": "https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/Friedman_2026_Autopoietic_84145371.pdf",
-            "name": "Friedman_2026_Autopoietic_84145371.pdf",
-            "contentSize": "497314 bytes"
-        },
-        {
-            "@type": "TextObject",
-            "encodingFormat": "text/markdown",
-            "url": "https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/full_text.md",
-            "name": "Full text (extracted)"
-        }
-    ]
-}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html#work","name":"Autopoietic Project Generation","headline":"Autopoietic Project Generation","url":"https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html","mainEntityOfPage":"https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html","isPartOf":{"@id":"https://danielarifriedman.com/#website"},"about":[{"@type":"DefinedTerm","name":"Computational"},{"@type":"DefinedTerm","name":"Paper"},{"@type":"DefinedTerm","name":"autopoiesis"},{"@type":"DefinedTerm","name":"combinatoric grammar"},{"@type":"DefinedTerm","name":"deterministic generation"},{"@type":"DefinedTerm","name":"project synthesis"},{"@type":"DefinedTerm","name":"reproducible research"},{"@type":"DefinedTerm","name":"infrastructure automation"}],"genre":"Paper","inLanguage":"en","sameAs":["https://doi.org/10.5281/zenodo.21227869","https://doi.org/10.5281/zenodo.21227869"],"image":"https://danielarifriedman.com/og-publications.jpg","datePublished":"2026","author":{"@type":"Person","@id":"https://danielarifriedman.com/#person","name":"Daniel Ari Friedman","url":"https://danielarifriedman.com/","sameAs":["https://orcid.org/0000-0001-6232-9096","https://www.wikidata.org/wiki/Q138781444","https://www.flickr.com/photos/daniel_friedman/"]},"identifier":[{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.21227869","url":"https://doi.org/10.5281/zenodo.21227869"},{"@type":"PropertyValue","propertyID":"Citation key","value":"Friedman2026AutopoieticProjectGeneration185"}],"publisher":{"@type":"Organization","name":"Zenodo"},"abstract":"template_autopoiesis is a combinatoric grammar that deterministically generates\nwhole runnable projects — not files or snippets, but complete, independently\ntestable child repositories with their own kernel source, tests, analysis\nentry point, and manuscript. A single integer seed plus a grammar of orthogonal\nslots (primitive domain, analytical track, section set, and three\npresentation/provenance slots) selects one child from a combinatoric product\nspace of 360 nominal (45 content-distinct)\nconfigurations, via a SHA-256 digest of the seed and slot identity — with no\nrandom-number generator anywhere in the expansion path.\n\nProject generators routinely claim completeness, determinism, and\ntraceability without making any of the three independently checkable. This\nexemplar treats each claim as a structural property to verify rather than a\nrhetorical one to assert: verify_child() recomputes a tree hash from the\nfiles actually on disk and compares it against the recorded provenance,\nrather than trusting a value the same run wrote down; a honesty manifest\ninspects the live source AST to confirm every claim in this manuscript\nresolves to a real function in a real file; and a per-domain mutation gate\nchecks that the acceptance tests reject a constant-success stub before\ntrusting that they accept the real kernel. The same discipline governs this\ndocument itself — every number below is substituted at render time from a\nlive measurement rather than hand-typed as a literal.\n\nAcross 5 heterogeneous primitive domains\n(- optimization\n- dynamics\n- statistics\n- signal\n- graph), 493 tests exercise both fixed ground-truth\nchecks and Hypothesis-driven property invariants at 96.28% branch\ncoverage, with an explicit negative control per domain distinguishing the\nreal kernel from a deliberately-wrong one.\n\nGeneration pipeline\n\nGrammar product space\n\n- Domain count: 5\n- Effective product size: 45\n- Total product size: 360\n- Reserved slots: 3 (figure_profile, qr_profile, integrity_profile)\n- Grammar hash: f84a8f9dbcb18e37\n- Tests: 493 · Coverage: 96.28%\n\n---\nAssociated artifacts\nGitHub release: Autopoietic Project Generation (v1.0.1) — improved abstract (https://github.com/docxology/template/releases/tag/v1.0.1)\nDOI: https://doi.org/10.5281/zenodo.21227869\nZenodo: https://zenodo.org/records/21227869\nPDF SHA-256: 84145371f10c7ee97a75c53d78917d247fd6bd987d2c1764ee437b6fbdef8f51","keywords":["autopoiesis","combinatoric grammar","deterministic generation","project synthesis","reproducible research","infrastructure automation"],"description":"The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported. The paper aims to make completeness, determinism and traceability of generated projects structurally verifiable by re-running code rather than asserting them in prose. On the example input, iterative gradient descent and the closed-form minimiser agree to within 1e-4. The reported build has 493 tests at 96.28% coverage, with values injected from a live measurement at render time. A stated limitation: reserved slots do not yet affect materialization, so distinct seeds can yield different spec hashes but byte-identical children. Combinatoric","citation":"Friedman, Daniel Ari. 2026. Autopoietic Project Generation. Zenodo. DOI: 10.5281/zenodo.21227869. URL: https://doi.org/10.5281/zenodo.21227869.","hasPart":{"@type":"CreativeWork","name":"Paper documentation and source files","url":"https://github.com/docxology/docxology/tree/main/papers/2026_AutopoieticProjectGeneration"},"encoding":[{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/Friedman_2026_Autopoietic_84145371.pdf","url":"https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/Friedman_2026_Autopoietic_84145371.pdf","name":"Friedman_2026_Autopoietic_84145371.pdf","contentSize":"497314 bytes"},{"@type":"TextObject","encodingFormat":"text/markdown","url":"https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/full_text.md","name":"Full text (extracted)"}]}
     </script>
     <script type="application/ld+json">
 {
@@ -295,7 +182,7 @@
     <footer role="contentinfo">
         <div class="footer-rule" aria-hidden="true"></div>
         <p>Daniel Ari Friedman, PhD · <a href="../publications.html">Unified bibliography</a> · <a href="../cite-verify.html">Cite &amp; Verify</a></p>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/60b3f840b">build 60b3f840b 2026-12-03 · generated 2026-12-04T16:17:59Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/7cb495fd5">build 7cb495fd5 2026-12-07 · generated 2026-12-07T22:34:59Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

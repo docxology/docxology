@@ -333,7 +333,7 @@ def payload_body(payload: dict) -> str:
     """Serialized body without the volatile ``generated_at`` stamp."""
     body = dict(payload)
     body.pop("generated_at", None)
-    return json.dumps(body, indent=2, ensure_ascii=False, sort_keys=False)
+    return json.dumps(body, separators=(",", ":"), ensure_ascii=False, sort_keys=False)
 
 
 def render(payload: dict, *, existing_generated_at: str | None) -> str:
@@ -348,7 +348,7 @@ def render(payload: dict, *, existing_generated_at: str | None) -> str:
         # file; a fresh body gets today's date, matching other generated exports.
     final = dict(payload)
     final["generated_at"] = stamp
-    return json.dumps(final, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(final, separators=(",", ":"), ensure_ascii=False) + "\n"
 
 
 def on_disk_payload() -> dict | None:
@@ -400,7 +400,7 @@ def drift_body(payload: dict) -> str:
             else record
             for record in body["artworks"]
         ]
-    return json.dumps(body, indent=2, ensure_ascii=False, sort_keys=False)
+    return json.dumps(body, separators=(",", ":"), ensure_ascii=False, sort_keys=False)
 
 
 def _records_by_id(payload: object) -> dict[str, dict]:

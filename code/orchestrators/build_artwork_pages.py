@@ -558,7 +558,7 @@ def render_manifest(paths: set[str]) -> str:
         "schema_version": ARTWORK_PAGES_MANIFEST_VERSION,
         "pages": sorted(paths),
     }
-    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
 
 
 def expected_page_paths(rendered_outputs: dict[Path, str]) -> set[str]:

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms"
+version: "0.20.0"
+date-released: 2026-12-06
+doi: 10.5281/zenodo.24910333
+url: "https://doi.org/10.5281/zenodo.24910333"
+repository-code: "https://github.com/docxology/SEMWEFT"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24910333"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24910333"
+    description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.24910334"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24910334"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/24910334"
+    description: "Version/download landing page (Zenodo artifact)"
+  - type: url
+    value: "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0"
+    description: "GitHub release"

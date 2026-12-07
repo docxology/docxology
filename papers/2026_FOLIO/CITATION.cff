@@ -4,8 +4,8 @@ type: article
 title: "FOLIO for Exact Citation and Traceable Review"
 version: "manuscript-v1"
 date-released: 2026-12-03
-doi: 10.5281/zenodo.24803915
-url: "https://doi.org/10.5281/zenodo.24803915"
+doi: 10.5281/zenodo.24803914
+url: "https://doi.org/10.5281/zenodo.24803914"
 repository-code: "https://github.com/docxology/FOLIO"
 authors:
   - family-names: "Friedman"
@@ -13,11 +13,20 @@ authors:
     orcid: "https://orcid.org/0000-0001-6232-9096"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24803915"
+    value: "10.5281/zenodo.24803914"
     description: "Canonical citation DOI"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.24803915"
+    value: "https://doi.org/10.5281/zenodo.24803914"
     description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.24803915"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24803915"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/24803915"
+    description: "Version/download landing page (Zenodo artifact)"
   - type: url
     value: "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1"
     description: "GitHub release"

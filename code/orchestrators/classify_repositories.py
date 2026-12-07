@@ -352,7 +352,7 @@ def main() -> None:
     args = parser.parse_args()
     payload = build_payload()
     payload = preserve_timestamp_when_unchanged(payload)
-    rendered = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    rendered = json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
     if args.check:
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != rendered:
             raise SystemExit(

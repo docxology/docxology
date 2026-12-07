@@ -8,7 +8,7 @@ Explore the [Art gallery](https://danielarifriedman.com/art.html) and the [Syner
 
 This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.
 
-The current scan covers **243 catalog works** and **216 local full texts**: **8 Blake-titled works**, **15 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
+The current scan covers **248 catalog works** and **228 local full texts**: **8 Blake-titled works**, **16 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
 
 ## Core treatments
 
@@ -36,6 +36,7 @@ The relation describes the located passage, including short quotations, referenc
 | --- | --- | --- |
 | [Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier](../works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | Epigraph attributed to William Blake, Jerusalem 11. | [text, line 96](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/full_text.md?plain=1#L96) |
 | [Postdoc review (2020-2023) ~ September 25, 2023](../works/Friedman2023PostdocReview20202023060.html) | Bibliographic slide lists Lives in Juxtaposition and version record 7519132. | [text, line 479](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/full_text.md?plain=1#L479) |
+| [Transcript of Chris Fields, "Physics as Information Processing" course in 2023](../works/Friedman2023TranscriptChrisFieldsPhysics064.html) | Transcript quotes William Blake: “do what you will, this life’s a fiction and is made up of contradiction.” | [text, line 3055](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/full_text.md?plain=1#L3055) |
 | [Four-fold Fields of Quantum Dreams](../works/Friedman2024FourFoldFieldsQuantum037.html) | Visual phenomenology passage invokes Blake’s seeing through the eye. | [text, line 75](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/full_text.md?plain=1#L75) |
 | [The Active Inference Institute & Active Inference Ecosystem](../works/Friedman2024ActiveInferenceInstituteActive041.html) | Program overview mentions Blake among discussion topics. | [text, line 3310](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/full_text.md?plain=1#L3310) |
 | [On Cognitive Art & Science: Toward Wholeness From Both Sides](../works/Friedman2025CognitiveArtScienceToward016.html) | Three passages attribute quotations to William Blake (reasoning, ratio, and contraries). | [text, line 124](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/full_text.md?plain=1#L124) |
@@ -47,7 +48,7 @@ The relation describes the located passage, including short quotations, referenc
 | [Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon](../works/Friedman2026EntomologicalLawFieldMap183.html) | Closing discussion quotes One law for the lion and ox; reference lists The Marriage of Heaven and Hell (1790). | [text, line 1160](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/full_text.md?plain=1#L1160) |
 | [Introduction to Biology: A Generative Approach](../works/Friedman2026IntroductionBiologyGenerativeApproach117.html) | Opening epigraph attributes a quotation about nature and imagination to William Blake. | [text, line 37](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/full_text.md?plain=1#L37) |
 
-The pathway classifies **11 core treatments** and **12 related or peripheral works**. Core classification and title matching are separate fields in the JSON.
+The pathway classifies **11 core treatments** and **13 related or peripheral works**. Core classification and title matching are separate fields in the JSON.
 
 ## Deposited versions and printed DOI discrepancies
 
@@ -64,9 +65,11 @@ Printed cover or slide identifiers are preserved in the extraction. They can dif
 ## Exclusions and search gaps
 
 - [Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021](../works/Friedman2021TranscriptKarlFriston1st146.html): Reference is A. Blake and A. Yuille, Active Vision, not William Blake.
+- [Active Inference at the Card Table](../works/Friedman2026ActiveInferenceAtCard250.html): Bibliography cites Charlie Blake and Ian P. Gent (2026) on Klondike solitaire winnability, not William Blake.
 - [Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method](../works/Friedman2026ActiveInferenceLanguageModel231.html): Reference is Barry J. Blake (2001), Case (Cambridge University Press), not William Blake.
 - [Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case](../works/Friedman2026CognitiveDiagramsReviewingCategorical112.html): No whole-word Blake match occurs in the current selected extraction. The prior Barry J. Blake reference belongs to the retained earlier extraction; this classification does not establish absence from text that extraction may have omitted.
 - [Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast](../works/Friedman2026CrescentCityLivingWaves116.html): References cite Eric S. Blake and colleagues on storms and coastal hazards, not William Blake.
+- [Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference](../works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html): Bibliography cites Blake Pollard (2016) and Blake Matthews et al., not William Blake.
 - [Prior Cognitive Art](../works/Friedman2026PriorCognitiveArt194.html): No whole-word Blake match in this extracted version; the title alone does not establish a Blake citation.
 
 ## Evidence and verification boundaries

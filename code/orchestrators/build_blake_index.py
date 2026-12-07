@@ -432,7 +432,7 @@ def main() -> int:
     html_body = reuse_on_disk_stamp(render_html(payload), existing_html)
     outputs = {
         REPO_ROOT / "data/blake-index.json": json.dumps(
-            payload, indent=2, ensure_ascii=False
+            payload, separators=(",", ":"), ensure_ascii=False
         )
         + "\n",
         REPO_ROOT / "pages/BLAKE.md": render_markdown(payload),

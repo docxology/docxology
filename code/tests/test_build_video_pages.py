@@ -224,7 +224,7 @@ def test_render_video_page_uses_local_page_and_youtube_embed():
     )
     assert "https://www.youtube-nocookie.com/embed/abc123" in html
     assert "Generalized Notation Notation" in html
-    assert '"@type": "VideoObject"' in html
+    assert '"@type":"VideoObject"' in html or '"@type": "VideoObject"' in html
     assert "transcript body" in html
 
 
@@ -375,7 +375,10 @@ def test_rendered_search_links_are_nofollow_and_upload_date_has_timezone():
     html = build_video_pages.render_video_page(video, transcript="")
     for match in re.finditer(r'<a href="\.\./search\.html\?[^"]*"([^>]*)>', html):
         assert 'rel="nofollow"' in match.group(1)
-    assert '"uploadDate": "2026-06-01T00:00:00+00:00"' in html
+    assert (
+        '"uploadDate":"2026-06-01T00:00:00+00:00"' in html
+        or '"uploadDate": "2026-06-01T00:00:00+00:00"' in html
+    )
     assert (
         build_video_pages.upload_datetime("2026-06-01") == "2026-06-01T00:00:00+00:00"
     )

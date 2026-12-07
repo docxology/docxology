@@ -5,7 +5,8 @@ description: "The preprint introduces the Frame-Oriented Library of Inquiry Obje
 tags: ["exact-citation", "provenance", "scholarly-annotation", "p3if", "research-software"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *FOLIO for Exact Citation and Traceable Review*. Zenodo (preprint)."
-doi: "10.5281/zenodo.24803915"
+doi: "10.5281/zenodo.24803914"
+artifact_doi: "10.5281/zenodo.24803915"
 ---
 
 # FOLIO for Exact Citation and Traceable Review
@@ -36,10 +37,11 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 
 Verification points for this work:
 
-- Canonical DOI: 10.5281/zenodo.24803915
+- Canonical DOI: 10.5281/zenodo.24803914
 - PDF SHA-256: 5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8
-- Pairing confidence: unknown
-- Last checked: 2026-12-06T00:00:00Z
+- Pairing confidence: strong
+- Last checked: 2026-12-07T22:00:00Z
+- Artifact DOI: 10.5281/zenodo.24803915
 
 ## Prerequisites
 
@@ -51,6 +53,6 @@ Verification points for this work:
 
 When working with this paper:
 
-1. Reference the DOI for citation: `10.5281/zenodo.24803915`
+1. Reference the DOI for citation: `10.5281/zenodo.24803914`
 2. Consult the published source for the methods before reusing this work.
 3. Check reported findings against the published source and metadata.

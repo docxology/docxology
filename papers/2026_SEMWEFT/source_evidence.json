@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24910334",
+    "concept_doi": "10.5281/zenodo.24910333",
+    "artifact_doi": "10.5281/zenodo.24910334",
+    "version": "0.20.0",
+    "url": "https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content",
+    "name": "SEMWEFT.pdf",
+    "bytes": 13409249,
+    "sha256": "9e9d1db24d67ed2c6aecaef13b85d40d3e07404dbd5d68c2d3f8b60ead0ee7b0",
+    "md5": "39c9b53ffc3c55c4b6607bf6e23a5bb3",
+    "pages": 95,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24910334",
+    "doi": "10.5281/zenodo.24910334",
+    "conceptdoi": "10.5281/zenodo.24910333",
+    "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+    "publication_date": "2026-12-06",
+    "version": "0.20.0",
+    "license": {
+      "id": "mit-license"
+    },
+    "record_json_sha256": "1638ba13d5af28f5ebdfd119c1cc51de7a5d87d90d84e74d030716a6e6c705fc",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "dccff1e0f46d8a03c50ac427d49bc7a882195aa99cd2c494e9a3e26d7c9a5c2c",
+    "source_pdf_sha256": "9e9d1db24d67ed2c6aecaef13b85d40d3e07404dbd5d68c2d3f8b60ead0ee7b0",
+    "tool": "PyMuPDF",
+    "method": "All 95 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24910334 declares MIT; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

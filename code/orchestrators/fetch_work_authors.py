@@ -1070,7 +1070,7 @@ def main() -> int:
         "works": dict(sorted(resolved.items(), key=lambda item: item[1]["num"])),
     }
     OUTPUT.write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
     print(f"\nwrote {OUTPUT.relative_to(REPO_ROOT)}")
     return audit(payload)

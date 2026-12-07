@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-07T05:00:15+00:00`
+Generated: `2026-12-07T22:34:40+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -30,18 +30,18 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ## Counts
 
-- Bibliography works: `243`
-- Paper-folder docs: `224`
-- Full-text extractions: `216`
+- Bibliography works: `248`
+- Paper-folder docs: `233`
+- Full-text extractions: `228`
 - Papers with image galleries: `146`
 - Total extracted images: `9004`
-- Bibliography docs links: `224`
+- Bibliography docs links: `233`
 
 ### Types
 
 - Books: `8`
 - Courses: `4`
-- Papers: `218`
+- Papers: `223`
 - Playbooks: `2`
 - Presentations: `8`
 - Reports: `1`
@@ -50,42 +50,42 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 ### Domains
 
 - Entomology: `24`
-- Active Inference: `51`
+- Active Inference: `53`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
-- Computational: `78`
+- Computational: `81`
 - AII Ecosystem: `7`
 - Presentations & Media: `15`
 - Genetics & Biomedical: `13`
 
 ### Software
 
-- docxology_owned: `177`
-- active_inference_institute: `45`
-- curated_total: `222`
+- docxology_owned: `180`
+- active_inference_institute: `48`
+- curated_total: `228`
 
 ### Generated Exports
 
-- data_works_json: `243`
-- data_software_json: `222`
-- data_publications_ld_main_entity: `243`
-- data_software_ld_main_entity: `222`
+- data_works_json: `248`
+- data_software_json: `228`
+- data_publications_ld_main_entity: `248`
+- data_software_ld_main_entity: `228`
 
 ### GitHub Inventory
 
-- total: `237`
-- docxology: `188`
-- ActiveInferenceInstitute: `49`
-- curated: `222`
-- uncataloged: `15`
+- total: `242`
+- docxology: `190`
+- ActiveInferenceInstitute: `52`
+- curated: `228`
+- uncataloged: `14`
 - forks: `8`
-- archived: `7`
-- public: `237`
+- archived: `9`
+- public: `242`
 - private: `0`
-- recently_updated: `237`
-- primary_total: `229`
-- primary_docxology: `182`
-- primary_ActiveInferenceInstitute: `47`
+- recently_updated: `242`
+- primary_total: `234`
+- primary_docxology: `184`
+- primary_ActiveInferenceInstitute: `50`
 - fork_docxology: `6`
 - fork_ActiveInferenceInstitute: `2`
 

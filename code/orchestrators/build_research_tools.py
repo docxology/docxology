@@ -278,7 +278,7 @@ def render_outputs() -> dict[Path, str]:
         ("research-trails", {"schema_version": 1, "trails": trails}),
     ):
         outputs[REPO_ROOT / "data" / (name + ".json")] = (
-            json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+            json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
         )
     return outputs
 

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "5034809",
+    "concept_doi": "10.5281/zenodo.5034808",
+    "artifact_doi": "10.5281/zenodo.5034809",
+    "version": "v1.0",
+    "url": "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content",
+    "name": "KnowledgeManagementArchipelago_1_0.pdf",
+    "bytes": 1029707,
+    "sha256": "d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691",
+    "md5": "1b1b9a19f0c7c7f40b3cb279f4ec464b",
+    "pages": 42,
+    "storage": "remote primary; acquired review copy not committed",
+    "review_scope": "Streamed size and MD5 match against the registry manifest, PDF header check and all-page extraction; no independent verification of the document's claims."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "2a962a973938c88f36cc99161f8e373dd545b0ac725368b2402e2ed300149d3b",
+    "source_pdf_sha256": "d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF)",
+    "method": "All 42 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "registry_observation": {
+    "record_id": "5034809",
+    "doi": "10.5281/zenodo.5034809",
+    "conceptdoi": "10.5281/zenodo.5034808",
+    "title": "Knowledge Management Archipelago",
+    "publication_date": "2021-06-26",
+    "version": "v1.0",
+    "creators": [
+      {
+        "name": "Daniel Ari Friedman",
+        "affiliation": "University of California, Davis, Department of Entomology",
+        "orcid": "0000-0001-6232-9096"
+      },
+      {
+        "name": "Richard J. Cordes",
+        "affiliation": "Atlantic Council GeoTech Center",
+        "orcid": "0000-0002-9913-7159"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "related_identifiers": [],
+    "files": [
+      {
+        "key": "KnowledgeManagementArchipelago_1_0.pdf",
+        "size": 1029707,
+        "checksum": "md5:1b1b9a19f0c7c7f40b3cb279f4ec464b"
+      }
+    ],
+    "record_json_sha256": "63b98724f02a5687244b52508ae4112866a53e320a47e7575235d070d962c203",
+    "record_json_serialization": "UTF-8 canonical JSON, sort_keys=True, separators comma/colon, ensure_ascii=False; exact GET https://zenodo.org/api/records/5034809 on 2026-12-01."
+  },
+  "description_review": {
+    "status": "candidate_pending_owner_review",
+    "source": "Zenodo record 5034809 metadata.description (depositor text, cc-by-4.0)",
+    "observed": "2026-12-01",
+    "note": "Imported as the paper's candidate abstract. It is the depositor's own record text, not a publisher abstract, and awaits the owner's review before it counts as approved."
+  }
+}

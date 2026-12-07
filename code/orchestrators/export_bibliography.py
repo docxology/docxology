@@ -467,12 +467,12 @@ def _render_from_roles(
                 )
                 for w in works
             ],
-            indent=2,
+            separators=(",", ":"),
             ensure_ascii=False,
         )
         + "\n",
         data_dir / "works.json": json.dumps(
-            _works_payload(works, roles, generated_at), indent=2, ensure_ascii=False
+            _works_payload(works, roles, generated_at), separators=(",", ":"), ensure_ascii=False
         )
         + "\n",
     }

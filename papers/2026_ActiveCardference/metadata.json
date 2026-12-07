@@ -1,0 +1,123 @@
+{
+  "title": "Active Inference at the Card Table",
+  "version": "v1",
+  "doi": "10.5281/zenodo.24837981",
+  "doi_url": "https://doi.org/10.5281/zenodo.24837981",
+  "artifact_doi": "10.5281/zenodo.24837982",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24837982",
+  "zenodo_record": "https://zenodo.org/records/24837982",
+  "record_id": "24837982",
+  "publication_date": "2026-12-03",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "domain": "Active Inference",
+  "type": "Paper",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet. Rule checks and a separate arithmetic audit establish what the implementation computes. Matched-deal comparisons of fixed GNN, rule-based policies, uniform play, and neural reinforcement learning show why payoff and matchup conclusions depend on the game and tested peers. Joint likelihood and transition learning yields mixed held-out mean contrasts, with most pointwise intervals including zero. Executable declarations, a tensor inspector, and archived outcomes let readers trace the calculations and reproduce the comparisons.\n\nGitHub repository: https://github.com/ActiveInferenceInstitute/Active_Cardference",
+  "abstract": "A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet. Rule checks and a separate arithmetic audit establish what the implementation computes. Matched-deal comparisons of fixed GNN, rule-based policies, uniform play, and neural reinforcement learning show why payoff and matchup conclusions depend on the game and tested peers. Joint likelihood and transition learning yields mixed held-out mean contrasts, with most pointwise intervals including zero. Executable declarations, a tensor inspector, and archived outcomes let readers trace the calculations and reproduce the comparisons.\n\nGitHub repository: https://github.com/ActiveInferenceInstitute/Active_Cardference",
+  "abstract_provenance": {
+    "source": "deposited_registry_description",
+    "url": "https://zenodo.org/records/24837982",
+    "date": "2026-12-07",
+    "kind": "deposited_abstract"
+  },
+  "keywords": [
+    "active inference",
+    "card games",
+    "Generalized Notation Notation",
+    "Bayesian inference",
+    "Kuhn poker",
+    "game replay"
+  ],
+  "files": [
+    {
+      "name": "SHA256SUMS",
+      "size_bytes": 210,
+      "checksum": "md5:687bf3beb2d0b16476297986ee72ddb0",
+      "download_url": "https://zenodo.org/api/records/24837982/files/SHA256SUMS/content"
+    },
+    {
+      "name": "active_cardference_paper_v1_source_reader.zip",
+      "size_bytes": 30911621,
+      "checksum": "md5:dab0637668c6ce2b55ecf7246bd3beed",
+      "download_url": "https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1_source_reader.zip/content"
+    },
+    {
+      "name": "active_cardference_paper_v1.pdf",
+      "size_bytes": 8377135,
+      "checksum": "md5:db62d488afbfee9b79751d4763a0d411",
+      "download_url": "https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/Active_Cardference"
+    },
+    {
+      "type": "release",
+      "url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/Active_Cardference",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
+  "release_tag": "paper-v1",
+  "remote_primary_pdf": {
+    "name": "active_cardference_paper_v1.pdf",
+    "url": "https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content",
+    "version": "v1",
+    "record_id": "24837982",
+    "bytes": 8377135,
+    "sha256": "c815b934055f5e3ac1f2e980f431149da0faa4c57063dddec31362981a9fa737"
+  },
+  "pages": 71,
+  "pdf_sha256": "c815b934055f5e3ac1f2e980f431149da0faa4c57063dddec31362981a9fa737",
+  "license": "MIT",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "zenodo_related_identifier_mentions_release",
+    "github_release_verified"
+  ],
+  "checked_at": "2026-12-07T22:00:00Z",
+  "methods": [
+    {
+      "name": "Replayable seat-level card engine linked to GNN encoders",
+      "description": "Separates hidden card deals from per-seat legal observations and actions in a deterministic replay engine wired to executable Generalized Notation Notation models.",
+      "evidence": "Its engine records replayable transitions and supplies each acting seat with the observations and actions permitted by the rules. An encoder connects that interface to an executable model in Generalized Notation Notation (GNN)."
+    },
+    {
+      "name": "Matched-deal cross-game evaluation and independent decision verification",
+      "description": "Independently verifies 423 decisions across 15 game/seat configurations and contrasts fixed/learned GNN policies against deterministic, stochastic, random, and neural baselines.",
+      "evidence": "Comparisons with deterministic rules, stochastic rules, uniform random play, and neural reinforcement learning use 12,800 matched focal episodes and 6,400 head-to-head episodes."
+    }
+  ],
+  "key_findings": [
+    "Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.",
+    "In Five-card Draw, fixed GNN earned 64.1% of available score directly against the neural policy even though the roster-wide fitted rating assigned that pairing 44.0%.",
+    "Across 11,520 training and 50,816 held-out episodes, joint likelihood/transition learning had positive mean contrasts in 7 configurations (pointwise intervals included zero in 14 of 15)."
+  ],
+  "key_findings_evidence": [
+    "An indepen- dent calculation checks beliefs and policy scores for 423 decisions across 15 game and seat configurations.",
+    "In Five-card Draw, fixed GNN earned 64.1% of the available score against the neural policy. The rating fitted to the whole roster assigned that pairing 44.0% for GNN",
+    "The learning study records 11,520 training episodes and 50,816 held-out episodes."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "computational modeling manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  },
+  "related_software": [
+    "ActiveInferenceInstitute/Active_Cardference"
+  ],
+  "license_url": "https://opensource.org/licenses/MIT"
+}

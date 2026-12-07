@@ -532,4 +532,4 @@ def render_text(payload: dict[str, Any], variant: str) -> str:
 
 
 def json_dumps(payload: dict[str, Any]) -> str:
-    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
