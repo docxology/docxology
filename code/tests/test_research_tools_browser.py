@@ -470,8 +470,9 @@ def test_no_javascript_trails_and_model_definitions_remain_readable(site, browse
     context = browser.new_context(java_script_enabled=False)
     page = context.new_page()
     page.goto(site[0] + "/trails.html")
-    assert page.locator(".trail-steps").count() == 4
-    assert page.get_by_text("Prerequisites:", exact=False).count() == 4
+    trail_count = len(json.loads((REPO_ROOT / "data/research-trails.json").read_text())["trails"])
+    assert page.locator(".trail-steps").count() == trail_count
+    assert page.get_by_text("Prerequisites:", exact=False).count() == trail_count
     assert page.locator('.trail-steps a[href^="/works/"]').count() >= 8
     page.goto(site[0] + "/lab.html")
     assert "posterior of 0.50" in page.locator("#bayes").inner_text()
