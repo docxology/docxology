@@ -7,10 +7,30 @@
       "summary": "Start with a small update rule, then distinguish that teaching example from broader accounts of cognition and Bayesian mechanics.",
       "prerequisites": "Basic fractions; familiarity with conditional probability helps with the final paper.",
       "steps": [
-        {"kind": "demo", "ref": "bayes", "minutes": 10, "goal": "Change a prior and likelihoods. Explain why an observation changes the posterior and identify impossible evidence."},
-        {"kind": "work", "ref": "Friedman2018WoodliceMenBayesianAccount098", "minutes": 25, "goal": "Read the interview for conceptual context. Separate discussion of the Free Energy Principle from experimental evidence."},
-        {"kind": "video", "ref": "/videos/institute-7UbCTp7BAUQ.html", "minutes": 30, "goal": "Sample the Fundamentals onboarding discussion and note unfamiliar terms to revisit in the monograph."},
-        {"kind": "work", "ref": "Friedman2022WorkedExampleBayesianMechanics143", "minutes": 40, "goal": "Inspect the worked example's assumptions and equations; identify the extra structure beyond the binary update."}
+        {
+          "kind": "demo",
+          "ref": "bayes",
+          "minutes": 10,
+          "goal": "Change a prior and likelihoods. Explain why an observation changes the posterior and identify impossible evidence."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2018WoodliceMenBayesianAccount098",
+          "minutes": 25,
+          "goal": "Read the interview for conceptual context. Separate discussion of the Free Energy Principle from experimental evidence."
+        },
+        {
+          "kind": "video",
+          "ref": "/videos/institute-7UbCTp7BAUQ.html",
+          "minutes": 30,
+          "goal": "Sample the Fundamentals onboarding discussion and note unfamiliar terms to revisit in the monograph."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2022WorkedExampleBayesianMechanics143",
+          "minutes": 40,
+          "goal": "Inspect the worked example's assumptions and equations; identify the extra structure beyond the binary update."
+        }
       ]
     },
     {
@@ -19,11 +39,36 @@
       "summary": "Compare an abstract reinforcement process with empirical measurements and specific models of ant behavior.",
       "prerequisites": "Introductory biology and probability; no programming required for the first three steps.",
       "steps": [
-        {"kind": "demo", "ref": "urn", "minutes": 10, "goal": "Repeat a seed, vary reinforcement, and explain which biological mechanisms the urn leaves out."},
-        {"kind": "work", "ref": "Friedman2020GeneExpressionVariationBrains086", "minutes": 30, "goal": "Identify the measured variables and distinguish reported associations from causal mechanisms."},
-        {"kind": "work", "ref": "Friedman2023SinglePheromoneModelAccounts046", "minutes": 35, "goal": "Compare a specific pheromone model's assumptions and outputs with the abstract urn."},
-        {"kind": "video", "ref": "/videos/institute-SNbfAkOokAI.html", "minutes": 25, "goal": "Sample the Active Inferants discussion and list the modeling choices that need their own empirical validation."},
-        {"kind": "software", "ref": "https://github.com/docxology/MetaInformAnt", "minutes": 20, "goal": "Inspect the repository's data workflow and evidence boundaries before considering a local run."}
+        {
+          "kind": "demo",
+          "ref": "urn",
+          "minutes": 10,
+          "goal": "Repeat a seed, vary reinforcement, and explain which biological mechanisms the urn leaves out."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2020GeneExpressionVariationBrains086",
+          "minutes": 30,
+          "goal": "Identify the measured variables and distinguish reported associations from causal mechanisms."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2023SinglePheromoneModelAccounts046",
+          "minutes": 35,
+          "goal": "Compare a specific pheromone model's assumptions and outputs with the abstract urn."
+        },
+        {
+          "kind": "video",
+          "ref": "/videos/institute-SNbfAkOokAI.html",
+          "minutes": 25,
+          "goal": "Sample the Active Inferants discussion and list the modeling choices that need their own empirical validation."
+        },
+        {
+          "kind": "software",
+          "ref": "https://github.com/docxology/MetaInformAnt",
+          "minutes": 20,
+          "goal": "Inspect the repository's data workflow and evidence boundaries before considering a local run."
+        }
       ]
     },
     {
@@ -32,10 +77,30 @@
       "summary": "Move from narrative ecosystems to standards and operational agent skills, keeping conceptual and implementation claims distinct.",
       "prerequisites": "Interest in information systems, governance or security; basic repository navigation for the final step.",
       "steps": [
-        {"kind": "work", "ref": "Friedman2021NarrativeInformationEcosystemsConflict079", "minutes": 30, "goal": "Identify the framework's units of analysis and its account of conflict and trust."},
-        {"kind": "work", "ref": "Friedman2022StructuringInformationCommonsOpen071", "minutes": 30, "goal": "Compare the role of open standards with the preceding narrative perspective."},
-        {"kind": "work", "ref": "Friedman2023P3IFPropertiesProcessesPerspectives062", "minutes": 35, "goal": "Follow the distinctions among properties, processes and perspectives in the proposed framework."},
-        {"kind": "work", "ref": "Friedman2026CogSecSkillsMultiharnessAgenticSkills174", "minutes": 25, "goal": "Inspect the skill architecture and follow its associated software link; distinguish packaged guidance from demonstrated security outcomes."}
+        {
+          "kind": "work",
+          "ref": "Friedman2021NarrativeInformationEcosystemsConflict079",
+          "minutes": 30,
+          "goal": "Identify the framework's units of analysis and its account of conflict and trust."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2022StructuringInformationCommonsOpen071",
+          "minutes": 30,
+          "goal": "Compare the role of open standards with the preceding narrative perspective."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2023P3IFPropertiesProcessesPerspectives062",
+          "minutes": 35,
+          "goal": "Follow the distinctions among properties, processes and perspectives in the proposed framework."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2026CogSecSkillsMultiharnessAgenticSkills174",
+          "minutes": 25,
+          "goal": "Inspect the skill architecture and follow its associated software link; distinguish packaged guidance from demonstrated security outcomes."
+        }
       ]
     },
     {
@@ -44,9 +109,62 @@
       "summary": "Connect research organization with an executable document pipeline and inspect the source before running it.",
       "prerequisites": "Comfort reading a repository README; Python and shell experience for any later local execution.",
       "steps": [
-        {"kind": "work", "ref": "Friedman2023GenerativeResearchTeamsActive057", "minutes": 25, "goal": "Read the proposed team composition and distinguish an organizational model from measured team outcomes."},
-        {"kind": "work", "ref": "Friedman2026TemplateApproachReproducibleGenerative001", "minutes": 35, "goal": "Trace configuration, computation and publication boundaries through the described architecture."},
-        {"kind": "software", "ref": "https://github.com/docxology/template", "minutes": 30, "goal": "Inspect installation requirements, example inputs and validation commands before choosing a bounded reproduction."}
+        {
+          "kind": "work",
+          "ref": "Friedman2023GenerativeResearchTeamsActive057",
+          "minutes": 25,
+          "goal": "Read the proposed team composition and distinguish an organizational model from measured team outcomes."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2026TemplateApproachReproducibleGenerative001",
+          "minutes": 35,
+          "goal": "Trace configuration, computation and publication boundaries through the described architecture."
+        },
+        {
+          "kind": "software",
+          "ref": "https://github.com/docxology/template",
+          "minutes": 30,
+          "goal": "Inspect installation requirements, example inputs and validation commands before choosing a bounded reproduction."
+        }
+      ]
+    },
+    {
+      "id": "exact-provenance-and-geometry",
+      "title": "Exact citation, cartographic projection, and fiber interpretability",
+      "summary": "Move from cryptographic record references and traceable exact quotation to exact geometric invariants and semantic fiber decompositions.",
+      "prerequisites": "Familiarity with Python CLI tools, coordinate transforms, and linear-algebra notation.",
+      "steps": [
+        {
+          "kind": "work",
+          "ref": "Friedman2026PortableRecordReferencesCallSigner248",
+          "minutes": 25,
+          "goal": "Examine how CallSigner derives HMAC-SHA-256 record references and verifies them against SHA-256-pinned offline registries."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2026FOLIOExactCitationTraceable247",
+          "minutes": 30,
+          "goal": "Trace exact quotation binding and replay checks in FOLIO before reviewing closed-license release boundaries."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2026RenderingH3CellsMercator246",
+          "minutes": 25,
+          "goal": "Compare Mercator and unfolded Dymaxion seams and separate local Jacobian distortion from bounded viewport sampling recall."
+        },
+        {
+          "kind": "work",
+          "ref": "Friedman2026SEMWEFTSemanticEmbeddingMaps251",
+          "minutes": 35,
+          "goal": "Distinguish 2D calibration chart coordinates from off-chart fiber terms in contextual LLM hidden states."
+        },
+        {
+          "kind": "software",
+          "ref": "https://github.com/docxology/FOLIO",
+          "minutes": 20,
+          "goal": "Inspect the CLI workspace, citation metadata, and pinned package release before testing locally."
+        }
       ]
     }
   ]

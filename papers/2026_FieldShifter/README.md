@@ -1,0 +1,48 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 FieldShifter: Directed research transfer across 31 fields
+
+**Daniel Ari Friedman** (2026) · *Zenodo (preprint)*
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24878254-blue)](https://doi.org/10.5281/zenodo.24878254)
+
+---
+
+## Abstract
+
+> Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.
+>
+> The completed corpus contains 961 field shifts, 961 outlines, 961 dissertation drafts and 961 grant proposals. Source and target averages left 73.4% of squared word-count dispersion in the remainder for dissertation drafts and 88.8% for grant proposals. The analysis also compares reciprocal directions and the length distributions of cross-field and within-field drafts.
+>
+> The corpus makes the progression from a proposed analogy to a research plan available for inspection. The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves the testability of a proposal.
+
+## Keywords
+
+`domain shifting` · `research software` · `research ideation` · `reproducibility`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+_No paper-specific findings have been summarized yet; see the abstract and the full text._
+
+## Artifacts
+
+- GitHub repository: [ActiveInferenceInstitute/FieldShifter](https://github.com/ActiveInferenceInstitute/FieldShifter)
+- GitHub release: [v0.3.0](https://github.com/ActiveInferenceInstitute/FieldShifter/releases/tag/v0.3.0)
+- DOI: [10.5281/zenodo.24878254](https://doi.org/10.5281/zenodo.24878254)
+- Artifact DOI: [10.5281/zenodo.24878255](https://doi.org/10.5281/zenodo.24878255)
+- Zenodo record: [https://zenodo.org/records/24878255](https://zenodo.org/records/24878255)
+- Current PDF (Zenodo, version 0.3.0): [FieldShifter.pdf](https://zenodo.org/api/records/24878255/files/FieldShifter.pdf/content)
+- PDF SHA-256: 685e2d87105bece951012f897089a5dca6e2fac6540974abd940597e0979b6fe
+
+## Citation
+
+> Daniel Ari Friedman (2026). *FieldShifter: Directed research transfer across 31 fields*. Zenodo (preprint). DOI: 10.5281/zenodo.24878254. URL: https://doi.org/10.5281/zenodo.24878254.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)

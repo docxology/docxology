@@ -6,7 +6,28 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:42:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:36:01 +0000</lastBuildDate>
+    <item>
+      <title>SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms</title>
+      <link>https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html</link>
+      <guid isPermaLink="false">work-Friedman2026SEMWEFTSemanticEmbeddingMaps251</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Portable Record References with CallSigner</title>
+      <link>https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html</link>
+      <guid isPermaLink="false">work-Friedman2026PortableRecordReferencesCallSigner248</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>FieldShifter: Directed research transfer across 31 fields</title>
+      <link>https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html</link>
+      <guid isPermaLink="false">work-Friedman2026FieldShifterDirectedResearchTransfer252</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
     <item>
       <title>Rendering H3 Cells on Mercator and Dymaxion Maps</title>
       <link>https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html</link>
@@ -22,6 +43,20 @@
       <description>Paper · Zenodo (preprint) · Computational · 2026</description>
     </item>
     <item>
+      <title>Chess as Generative Models</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html</link>
+      <guid isPermaLink="false">work-Friedman2026ChessAsGenerativeModels249</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
+    </item>
+    <item>
+      <title>Active Inference at the Card Table</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html</link>
+      <guid isPermaLink="false">work-Friedman2026ActiveInferenceAtCard250</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
+    </item>
+    <item>
       <title>Frontier Studio</title>
       <link>https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html</link>
       <guid isPermaLink="false">work-Friedman2026FrontierStudio244</guid>
@@ -34,6 +69,20 @@
       <guid isPermaLink="false">work-Friedman2026FrontierHandbook245</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Book · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Step-by-Step Active Inference: A modular course in Generalized Notation Notation</title>
+      <link>https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html</link>
+      <guid isPermaLink="false">work-Friedman2026StepByStepActiveInference243</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Course · Zenodo · Active Inference · 2026</description>
+    </item>
+    <item>
+      <title>Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference</title>
+      <link>https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html</link>
+      <guid isPermaLink="false">work-Friedman2026RecoveringClassicalEvolutionaryEcology242</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Book · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
       <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
@@ -127,41 +176,6 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Active Inference -- A Synthetic Overview</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html</link>
-      <guid isPermaLink="false">work-Friedman2026ActiveInferenceSyntheticOverview225</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html</link>
-      <guid isPermaLink="false">work-Friedman2026ActiveInferenceAsMeta227</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>antropy: native multidimensional entropy and configurable complexity analysis</title>
-      <link>https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html</link>
-      <guid isPermaLink="false">work-Friedman2026AntropyNativeMultidimensionalEntropy226</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference</title>
-      <link>https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html</link>
-      <guid isPermaLink="false">work-Friedman2026CoordinatingFieldCaseEcosystem224</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · AII Ecosystem · 2026</description>
-    </item>
-    <item>
-      <title>The Silver Line: A Memory-and-Succession Instrument</title>
-      <link>https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html</link>
-      <guid isPermaLink="false">work-Friedman2026SilverLineMemorySuccession223</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Repository inventory and evidence layer refreshed</title>
       <link>https://danielarifriedman.com/repositories.html</link>
       <guid isPermaLink="false">site-update-2026-05-15-repositories</guid>
@@ -181,20 +195,6 @@
       <guid isPermaLink="false">site-update-2026-05-13-discovery</guid>
       <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
       <description>New machine-readable exports, evidence ledger, domain pages, and agentic discovery metadata.</description>
-    </item>
-    <item>
-      <title>Step-by-Step Active Inference: A modular course in Generalized Notation Notation</title>
-      <link>https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html</link>
-      <guid isPermaLink="false">work-Friedman2026StepByStepActiveInference243</guid>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <description>Course · Zenodo · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference</title>
-      <link>https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html</link>
-      <guid isPermaLink="false">work-Friedman2026RecoveringClassicalEvolutionaryEcology242</guid>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <description>Book · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
       <title>Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics</title>

@@ -1336,7 +1336,7 @@ def main() -> None:
         "--check", action="store_true", help="Fail if the manifest is stale"
     )
     args = parser.parse_args()
-    rendered = json.dumps(payload(), indent=2, ensure_ascii=False) + "\n"
+    rendered = json.dumps(payload(), separators=(",", ":"), ensure_ascii=False) + "\n"
     if args.check:
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != rendered:
             raise SystemExit(f"stale agent manifest: {OUT.relative_to(REPO_ROOT)}")

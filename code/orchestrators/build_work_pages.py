@@ -1040,7 +1040,7 @@ def json_ld(work: dict) -> str:
         data["encoding"] = encodings
     if attachments:
         data["associatedMedia"] = attachments
-    return json.dumps(data, indent=4, ensure_ascii=False).replace("<", "\\u003c")
+    return json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
 
 
 def work_page_title(work: dict, max_len: int = 100) -> str:
@@ -1637,7 +1637,7 @@ def _render_from_context(
     outputs[ENRICHMENT_OUT] = (
         json.dumps(
             _enrichment_payload(enrichments, generated_at),
-            indent=2,
+            separators=(",", ":"),
             ensure_ascii=False,
         )
         + "\n"

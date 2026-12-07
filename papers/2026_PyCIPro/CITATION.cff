@@ -9,7 +9,7 @@ url: "https://doi.org/10.5281/zenodo.24352379"
 repository-code: "https://github.com/docxology/py-CIPro"
 authors:
   - family-names: "Friedman"
-    given-names: "Daniel"
+    given-names: "Daniel Ari"
     orcid: "https://orcid.org/0000-0001-6232-9096"
 identifiers:
   - type: doi

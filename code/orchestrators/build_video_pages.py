@@ -656,7 +656,7 @@ def video_json_ld(video: dict, transcript: str) -> str:
         payload["transcript"] = clip_description(transcript, 5000)
     return json.dumps(
         {key: value for key, value in payload.items() if value},
-        indent=4,
+        separators=(",", ":"),
         ensure_ascii=False,
     )
 
@@ -1002,7 +1002,7 @@ def render_video_page_manifest(paths: set[str]) -> str:
         "schema_version": VIDEO_PAGE_MANIFEST_VERSION,
         "pages": sorted(_validate_page_manifest_path(path) for path in paths),
     }
-    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
 
 
 def load_video_page_manifest(
@@ -1153,8 +1153,8 @@ def outputs(generated_at: str | None = None) -> dict[Path, str]:
     payload = build_records(generated_at)
     index = compact_index(payload)
     out = {
-        DATA_OUT: json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-        INDEX_OUT: json.dumps(index, indent=2, ensure_ascii=False) + "\n",
+        DATA_OUT: json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n",
+        INDEX_OUT: json.dumps(index, separators=(",", ":"), ensure_ascii=False) + "\n",
         VIDEO_DIR / "index.html": render_index(payload),
     }
     # Stamp-reuse (generated_at pattern): keep the on-disk footer stamp when it

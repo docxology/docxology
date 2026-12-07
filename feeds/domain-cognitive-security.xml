@@ -197,6 +197,13 @@
       <description>Paper — Zenodo — Cordes, Richard J., Applegate-Swanson, Shaun, Friedman, Daniel Ari, Knight, Virginia Bleu, Mikhailova, Alexandra</description>
     </item>
     <item>
+      <title>Knowledge Management Archipelago</title>
+      <link>https://doi.org/10.5281/zenodo.5034808</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.5034808</guid>
+      <pubDate>Sat, 26 Jun 2021 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari, Cordes, Richard J.</description>
+    </item>
+    <item>
       <title>Collaborative Writing for Catechism-Based Teams</title>
       <link>https://doi.org/10.5281/zenodo.4624298</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.4624298</guid>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://doi.org/10.1126/science.abg0904</guid>
       <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
       <description>Paper — Science — Protzko, John, Tanner, Isaac Z., Dedyo, Morgan Daly, Fu, JiaJia, Perma, Bhavya, Friedman, Daniel Ari, Blidner, Ada Gabriela, Johnston, Juliet Tegan, Srivastava, Anant Kumar, Ruscher, Roland, Kupz, Andreas, Tarselli, Michael A., Beardsley, Felicia, Jensen, Mark Martin, Konstantinides, Nikos, Agarwal, Divyansh, Yuen, Julia, Gopinath, Suchitra D., Duong, Michael Tran, Strong, Michael, Soták, Matúš, Burnette, Katie, Kirshner, Samuel Nathan, Nikolaou, Athanasia, Ali, Basant A., de Oliveira, Benedito Alves, Sojli, Elvira</description>
-    </item>
-    <item>
-      <title>Disinforge</title>
-      <link>https://www.science.org/doi/10.1126/science.abg0904</link>
-      <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.abg0904</guid>
-      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
-      <description>Paper — Science</description>
     </item>
   </channel>
 </rss>

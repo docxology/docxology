@@ -4,9 +4,37 @@
     <title>Active Inference &amp; Free Energy Principle — RSS</title>
     <link>https://danielarifriedman.com/domain-active-inference.html</link>
     <description>Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.</description>
-    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-active-inference.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Active Inference at the Card Table</title>
+      <link>https://doi.org/10.5281/zenodo.24837981</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24837981</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Chess as Generative Models</title>
+      <link>https://doi.org/10.5281/zenodo.24837995</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24837995</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference</title>
+      <link>https://doi.org/10.5281/zenodo.24522521</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24522521</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Book — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Step-by-Step Active Inference: A modular course in Generalized Notation Notation</title>
+      <link>https://doi.org/10.5281/zenodo.24664984</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24664984</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Course — Zenodo — Friedman, Daniel Ari</description>
+    </item>
     <item>
       <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics</title>
       <link>https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0</link>
@@ -187,34 +215,6 @@
       <link>https://danielarifriedman.com/videos/institute-sXyUfpGHXNI.html</link>
       <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-sXyUfpGHXNI.html</guid>
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 9, Session 40) August 28, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-jnOck__J8vk.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-jnOck__J8vk.html</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 9, Session 39) August 25, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-jDXo1J9kIwY.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-jDXo1J9kIwY.html</guid>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 8, Session 38) August 21, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-WaH-PjeLs9I.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-WaH-PjeLs9I.html</guid>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 8, Session 37) August 18, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-oOd1XOpuNw8.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-oOd1XOpuNw8.html</guid>
-      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
       <description>Video — Active Inference Institute</description>
     </item>
   </channel>

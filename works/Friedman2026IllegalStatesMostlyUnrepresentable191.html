@@ -51,130 +51,7 @@
         .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
     </style>
     <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "@id": "https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html#work",
-    "name": "Illegal States, Mostly Unrepresentable",
-    "headline": "Illegal States, Mostly Unrepresentable",
-    "url": "https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html",
-    "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html",
-    "isPartOf": {
-        "@id": "https://danielarifriedman.com/#website"
-    },
-    "about": [
-        {
-            "@type": "DefinedTerm",
-            "name": "Entomology"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "Paper"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "strongly typed programming"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "session types"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "algebraic data types"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "category theory"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "active inference"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "multiagent systems"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "affine types"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "illegal state unrepresentable"
-        }
-    ],
-    "genre": "Paper",
-    "inLanguage": "en",
-    "sameAs": [
-        "https://doi.org/10.5281/zenodo.21298885",
-        "https://doi.org/10.5281/zenodo.21298885"
-    ],
-    "image": "https://danielarifriedman.com/og-publications.jpg",
-    "datePublished": "2026",
-    "author": {
-        "@type": "Person",
-        "@id": "https://danielarifriedman.com/#person",
-        "name": "Daniel Ari Friedman",
-        "url": "https://danielarifriedman.com/",
-        "sameAs": [
-            "https://orcid.org/0000-0001-6232-9096",
-            "https://www.wikidata.org/wiki/Q138781444",
-            "https://www.flickr.com/photos/daniel_friedman/"
-        ]
-    },
-    "identifier": [
-        {
-            "@type": "PropertyValue",
-            "propertyID": "DOI",
-            "value": "10.5281/zenodo.21298885",
-            "url": "https://doi.org/10.5281/zenodo.21298885"
-        },
-        {
-            "@type": "PropertyValue",
-            "propertyID": "Citation key",
-            "value": "Friedman2026IllegalStatesMostlyUnrepresentable191"
-        }
-    ],
-    "publisher": {
-        "@type": "Organization",
-        "name": "Zenodo"
-    },
-    "abstract": "This paper presents a strongly-typed, decentralized multiagent simulation — an ant-robot colony — as the computational exemplar of the Research Project Template (https://github.com/docxology/template). Each colony member is an Agent that owns exactly one real, on-disk SQLite database and one in-process, fault-injectable protocol endpoint; no agent ever touches another agent's storage or network state. The implementation lives under projects/templates/template_formal/src/template_formal/; the demo pipeline is orchestrated by scripts/02_run_analysis.py. The paper's central claim is methodological, not a typing-features showcase: static typing's honest value in Python is edit-time/CI-time error prevention on structurally representable invariants, and nothing more. Nominal identifiers (AgentId, MessageId, TxnId as distinct NewType wrappers), a tagged-union Result[T, E] ADT with match-exhaustiveness, and a session-typed protocol state machine (IdleSession → HandshakingSession → EstablishedSession → ClosedSession) each make an illegal program a type error, verified by a real mypy --strict subprocess run against six known-bad negative-control fixtures plus three known-good positive-control fixtures (tests/mypy_fixtures/). Where the type system cannot help — reusing a consumed transaction handle, reusing a consumed protocol-phase instance, or receiving malformed bytes off an untyped network boundary — the implementation runtime-guards instead, and the manuscript says so explicitly rather than eliding the distinction. We also frame, without over-claiming, two additional lenses: the per-agent storage schema as a functor $\\mathrm{Schema} \\to \\mathbf{Set}$ in the sense of @fong2018seven, and each agent's per-tick decision as an approximate minimizer of a closed-form expected-free-energy quantity in the spirit of @friston2005theory, bridged to collective organization via the Memory Evolutive Systems framework of . Both framings are declared as design lenses, not machine-checked mathematical results — the paper is explicit about which of its claims are proofs and which are analogies. Contributions are architectural, epistemic, and empirical. Architecturally: a zero-mock test suite (tests/) covering ADT exhaustiveness, affine-handle reuse, session-type phase transitions, seeded fault injection over a real in-process bus, and a three-agent colony integration test exhibiting a real stigmergic positive-feedback mechanism (deliberately not overclaimed as \"emergence\" — see @sec:results-discussion). Epistemically: an explicit \"What mypy --strict proves vs. what is a runtime discipline\" section (@sec:honesty-line) that pins every strong claim to the ISC (Ideal-State Criterion) number of its paired negative-control test, so the claim-to-evidence mapping is auditable rather than asserted. Empirically: eight pre-registered analyses grouped across three experiment families, falsifiable experiments (@sec:results-discussion) — a decay-rate sweep revealing a real, non-monotonic threshold effect (near-zero convergence below decay $\\approx 0.35$, a $100\\%$ plateau at moderate decay, and a measurable decline at total evaporation); a random-choice null-model comparison showing the real mechanism's Wilson-bounded convergence rate ($93.3\\%$) does not overlap a chance baseline's ($0.67\\%$); and a heterogeneity-magnitude sweep showing convergence rate decreases strictly monotonically as agent preferences spread wider — each stated with its falsification criterion before its real, seeded result, using genuinely new stdlib-only infrastructure (colony/nullmodel.py, colony/sweep.py) rather than one-off scripts. Keywords: strongly typed programming, session types, algebraic data types, category theory, Active Inference, multiagent systems, affine types, illegal state unrepresentable.",
-    "keywords": [
-        "strongly typed programming",
-        "session types",
-        "algebraic data types",
-        "category theory",
-        "active inference",
-        "multiagent systems",
-        "affine types",
-        "illegal state unrepresentable"
-    ],
-    "description": "In the tested calibrated configuration, the stigmergic mechanism beat a random-choice null model: its Wilson lower bound (0.8816) clears the null model's upper bound (0.0368). Disabling only pheromone deposit collapsed convergence to chance level, attributing the mechanism's advantage to the stigmergic channel in this configuration. Convergence versus decay showed a threshold rather than a monotonic slope, with 0/60 trials converging at decay 0.10 and 0.30. Convergence decreased strictly as preference heterogeneity widened (1.0000 > 0.9333 > 0.2500 > 0.0333). An audit found a defect the src-only mypy gate missed (a Protocol a frozen dataclass could not satisfy), fixed with read-only properti",
-    "citation": "Friedman, Daniel Ari. 2026. Illegal States, Mostly Unrepresentable. Zenodo. DOI: 10.5281/zenodo.21298885. URL: https://doi.org/10.5281/zenodo.21298885.",
-    "hasPart": {
-        "@type": "CreativeWork",
-        "name": "Paper documentation and source files",
-        "url": "https://github.com/docxology/docxology/tree/main/papers/2026_IllegalStatesMostly"
-    },
-    "encoding": [
-        {
-            "@type": "MediaObject",
-            "encodingFormat": "application/pdf",
-            "contentUrl": "https://danielarifriedman.com/papers/2026_IllegalStatesMostly/Friedman_2026_Illegal_5bda439c.pdf",
-            "url": "https://danielarifriedman.com/papers/2026_IllegalStatesMostly/Friedman_2026_Illegal_5bda439c.pdf",
-            "name": "Friedman_2026_Illegal_5bda439c.pdf",
-            "contentSize": "551781 bytes"
-        },
-        {
-            "@type": "TextObject",
-            "encodingFormat": "text/markdown",
-            "url": "https://danielarifriedman.com/papers/2026_IllegalStatesMostly/full_text.md",
-            "name": "Full text (extracted)"
-        }
-    ]
-}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html#work","name":"Illegal States, Mostly Unrepresentable","headline":"Illegal States, Mostly Unrepresentable","url":"https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html","mainEntityOfPage":"https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html","isPartOf":{"@id":"https://danielarifriedman.com/#website"},"about":[{"@type":"DefinedTerm","name":"Entomology"},{"@type":"DefinedTerm","name":"Paper"},{"@type":"DefinedTerm","name":"strongly typed programming"},{"@type":"DefinedTerm","name":"session types"},{"@type":"DefinedTerm","name":"algebraic data types"},{"@type":"DefinedTerm","name":"category theory"},{"@type":"DefinedTerm","name":"active inference"},{"@type":"DefinedTerm","name":"multiagent systems"},{"@type":"DefinedTerm","name":"affine types"},{"@type":"DefinedTerm","name":"illegal state unrepresentable"}],"genre":"Paper","inLanguage":"en","sameAs":["https://doi.org/10.5281/zenodo.21298885","https://doi.org/10.5281/zenodo.21298885"],"image":"https://danielarifriedman.com/og-publications.jpg","datePublished":"2026","author":{"@type":"Person","@id":"https://danielarifriedman.com/#person","name":"Daniel Ari Friedman","url":"https://danielarifriedman.com/","sameAs":["https://orcid.org/0000-0001-6232-9096","https://www.wikidata.org/wiki/Q138781444","https://www.flickr.com/photos/daniel_friedman/"]},"identifier":[{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.21298885","url":"https://doi.org/10.5281/zenodo.21298885"},{"@type":"PropertyValue","propertyID":"Citation key","value":"Friedman2026IllegalStatesMostlyUnrepresentable191"}],"publisher":{"@type":"Organization","name":"Zenodo"},"abstract":"This paper presents a strongly-typed, decentralized multiagent simulation — an ant-robot colony — as the computational exemplar of the Research Project Template (https://github.com/docxology/template). Each colony member is an Agent that owns exactly one real, on-disk SQLite database and one in-process, fault-injectable protocol endpoint; no agent ever touches another agent's storage or network state. The implementation lives under projects/templates/template_formal/src/template_formal/; the demo pipeline is orchestrated by scripts/02_run_analysis.py. The paper's central claim is methodological, not a typing-features showcase: static typing's honest value in Python is edit-time/CI-time error prevention on structurally representable invariants, and nothing more. Nominal identifiers (AgentId, MessageId, TxnId as distinct NewType wrappers), a tagged-union Result[T, E] ADT with match-exhaustiveness, and a session-typed protocol state machine (IdleSession → HandshakingSession → EstablishedSession → ClosedSession) each make an illegal program a type error, verified by a real mypy --strict subprocess run against six known-bad negative-control fixtures plus three known-good positive-control fixtures (tests/mypy_fixtures/). Where the type system cannot help — reusing a consumed transaction handle, reusing a consumed protocol-phase instance, or receiving malformed bytes off an untyped network boundary — the implementation runtime-guards instead, and the manuscript says so explicitly rather than eliding the distinction. We also frame, without over-claiming, two additional lenses: the per-agent storage schema as a functor $\\mathrm{Schema} \\to \\mathbf{Set}$ in the sense of @fong2018seven, and each agent's per-tick decision as an approximate minimizer of a closed-form expected-free-energy quantity in the spirit of @friston2005theory, bridged to collective organization via the Memory Evolutive Systems framework of . Both framings are declared as design lenses, not machine-checked mathematical results — the paper is explicit about which of its claims are proofs and which are analogies. Contributions are architectural, epistemic, and empirical. Architecturally: a zero-mock test suite (tests/) covering ADT exhaustiveness, affine-handle reuse, session-type phase transitions, seeded fault injection over a real in-process bus, and a three-agent colony integration test exhibiting a real stigmergic positive-feedback mechanism (deliberately not overclaimed as \"emergence\" — see @sec:results-discussion). Epistemically: an explicit \"What mypy --strict proves vs. what is a runtime discipline\" section (@sec:honesty-line) that pins every strong claim to the ISC (Ideal-State Criterion) number of its paired negative-control test, so the claim-to-evidence mapping is auditable rather than asserted. Empirically: eight pre-registered analyses grouped across three experiment families, falsifiable experiments (@sec:results-discussion) — a decay-rate sweep revealing a real, non-monotonic threshold effect (near-zero convergence below decay $\\approx 0.35$, a $100\\%$ plateau at moderate decay, and a measurable decline at total evaporation); a random-choice null-model comparison showing the real mechanism's Wilson-bounded convergence rate ($93.3\\%$) does not overlap a chance baseline's ($0.67\\%$); and a heterogeneity-magnitude sweep showing convergence rate decreases strictly monotonically as agent preferences spread wider — each stated with its falsification criterion before its real, seeded result, using genuinely new stdlib-only infrastructure (colony/nullmodel.py, colony/sweep.py) rather than one-off scripts. Keywords: strongly typed programming, session types, algebraic data types, category theory, Active Inference, multiagent systems, affine types, illegal state unrepresentable.","keywords":["strongly typed programming","session types","algebraic data types","category theory","active inference","multiagent systems","affine types","illegal state unrepresentable"],"description":"In the tested calibrated configuration, the stigmergic mechanism beat a random-choice null model: its Wilson lower bound (0.8816) clears the null model's upper bound (0.0368). Disabling only pheromone deposit collapsed convergence to chance level, attributing the mechanism's advantage to the stigmergic channel in this configuration. Convergence versus decay showed a threshold rather than a monotonic slope, with 0/60 trials converging at decay 0.10 and 0.30. Convergence decreased strictly as preference heterogeneity widened (1.0000 > 0.9333 > 0.2500 > 0.0333). An audit found a defect the src-only mypy gate missed (a Protocol a frozen dataclass could not satisfy), fixed with read-only properti","citation":"Friedman, Daniel Ari. 2026. Illegal States, Mostly Unrepresentable. Zenodo. DOI: 10.5281/zenodo.21298885. URL: https://doi.org/10.5281/zenodo.21298885.","hasPart":{"@type":"CreativeWork","name":"Paper documentation and source files","url":"https://github.com/docxology/docxology/tree/main/papers/2026_IllegalStatesMostly"},"encoding":[{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://danielarifriedman.com/papers/2026_IllegalStatesMostly/Friedman_2026_Illegal_5bda439c.pdf","url":"https://danielarifriedman.com/papers/2026_IllegalStatesMostly/Friedman_2026_Illegal_5bda439c.pdf","name":"Friedman_2026_Illegal_5bda439c.pdf","contentSize":"551781 bytes"},{"@type":"TextObject","encodingFormat":"text/markdown","url":"https://danielarifriedman.com/papers/2026_IllegalStatesMostly/full_text.md","name":"Full text (extracted)"}]}
     </script>
     <script type="application/ld+json">
 {
@@ -290,7 +167,8 @@
             <div class="meta-grid"><div class="meta-card"><strong>Catalog row</strong><a href="../publications.html">191</a></div>
 <div class="meta-card"><strong>Citation key</strong>Friedman2026IllegalStatesMostlyUnrepresentable191</div>
 <div class="meta-card"><strong>DOI</strong><a href="https://doi.org/10.5281/zenodo.21298885">10.5281/zenodo.21298885</a></div></div><div class="work-actions" role="group" aria-label="Documentation and related resources"><a class="btn btn-outline" href="../papers/2026_IllegalStatesMostly/">Paper documentation</a>
-<a class="btn btn-outline" href="#figures">Figure previews</a></div>
+<a class="btn btn-outline" href="#figures">Figure previews</a>
+<a class="btn btn-outline" href="../software/docxology--template_formal.html">template_formal software page</a></div>
         </section>
 
         <section class="section">
@@ -302,7 +180,7 @@
     <footer role="contentinfo">
         <div class="footer-rule" aria-hidden="true"></div>
         <p>Daniel Ari Friedman, PhD · <a href="../publications.html">Unified bibliography</a> · <a href="../cite-verify.html">Cite &amp; Verify</a></p>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/60b3f840b">build 60b3f840b 2026-12-03 · generated 2026-12-04T16:17:59Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/7cb495fd5">build 7cb495fd5 2026-12-07 · generated 2026-12-07T22:34:59Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

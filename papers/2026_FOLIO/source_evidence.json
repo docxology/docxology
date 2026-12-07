@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24803915",
+    "concept_doi": "10.5281/zenodo.24803914",
+    "artifact_doi": "10.5281/zenodo.24803915",
+    "version": "1",
+    "url": "https://zenodo.org/api/records/24803915/files/FOLIO-Manuscript.pdf/content",
+    "name": "FOLIO-Manuscript.pdf",
+    "bytes": 1533012,
+    "sha256": "5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8",
+    "md5": "d6570922dd091269cd20058f3a72736e",
+    "pages": 96,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24803915",
+    "doi": "10.5281/zenodo.24803915",
+    "conceptdoi": "10.5281/zenodo.24803914",
+    "title": "FOLIO for Exact Citation and Traceable Review",
+    "publication_date": "2026-12-03",
+    "version": "1",
+    "license": {
+      "id": "other-closed"
+    },
+    "record_json_sha256": "712b48e9101656a941b09d75437b8da2c859cdbf96b47ec3924b8bc9f0c74ca2",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": null,
+    "source_pdf_sha256": "5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8",
+    "omitted_reason": "Zenodo record 24803915 declares other-closed and the repository LICENSE reserves rights; full_text.md is omitted while versioned Zenodo and GitHub release links remain active."
+  },
+  "rights_observation": {
+    "status": "restricted_full_text_omitted",
+    "note": "Zenodo record 24803915 declares other-closed and the repository LICENSE reserves rights; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
+    "observed": "2026-12-07"
+  }
+}

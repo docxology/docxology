@@ -245,7 +245,7 @@ def main() -> None:
     payload["generated_at"] = (
         stable_generated_at(OUT, payload) or payload["generated_at"]
     )
-    rendered = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    rendered = json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
     if args.require_deployed:
         raise SystemExit(
             "release deployment is verified only by a post-deploy attestation; run "

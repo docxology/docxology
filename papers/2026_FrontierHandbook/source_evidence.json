@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24690128",
+    "concept_doi": "10.5281/zenodo.24690127",
+    "artifact_doi": "10.5281/zenodo.24690128",
+    "version": "0.1.0",
+    "url": "https://zenodo.org/api/records/24690128/files/Frontier_Studio_Player_Handbook-0.1.0.pdf/content",
+    "name": "Frontier_Studio_Player_Handbook-0.1.0.pdf",
+    "bytes": 4469679,
+    "sha256": "ff9af109618d2a68283cae57bcbe4e7292d3ec0f904d4117176f35ce10196971",
+    "md5": "4562b72d6dee9be8d4e8f0827f512a5b",
+    "pages": 53,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24690128",
+    "doi": "10.5281/zenodo.24690128",
+    "conceptdoi": "10.5281/zenodo.24690127",
+    "title": "The Frontier Handbook: A Storybook for Playing the Reveal",
+    "publication_date": "2026-11-30",
+    "version": "0.1.0",
+    "license": {
+      "id": "apache2.0"
+    },
+    "record_json_sha256": "e3e3ef8d789aa8826567f5a2ae685e91fe3f5fd7d42b313e10b6b0b867e98b1a",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "2867d77bbf961242b97833cda16cebf996ac76e471f7cf2cf11f3258925ea62b",
+    "source_pdf_sha256": "ff9af109618d2a68283cae57bcbe4e7292d3ec0f904d4117176f35ce10196971",
+    "tool": "PyMuPDF",
+    "method": "All 53 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24690128 declares Apache-2.0; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

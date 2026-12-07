@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24908940",
+    "concept_doi": "10.5281/zenodo.24908939",
+    "artifact_doi": "10.5281/zenodo.24908940",
+    "version": "1.0.0",
+    "url": "https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content",
+    "name": "CallSigner-1.0.0.pdf",
+    "bytes": 8103218,
+    "sha256": "1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d",
+    "md5": "4bf25ecef54e505d5bad3e548d3481de",
+    "pages": 64,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24908940",
+    "doi": "10.5281/zenodo.24908940",
+    "conceptdoi": "10.5281/zenodo.24908939",
+    "title": "Portable Record References with CallSigner",
+    "publication_date": "2026-12-06",
+    "version": "1.0.0",
+    "license": {
+      "id": "mit-license"
+    },
+    "record_json_sha256": "616c0c1545a3681c0ba9828788303506e4b2c597b067e97bd7b3a5115ac74f0b",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "6c1d1ef7341958a831ace26086cc784dffa035348555760898e60b9b06875605",
+    "source_pdf_sha256": "1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d",
+    "tool": "PyMuPDF",
+    "method": "All 64 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24908940 declares MIT; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

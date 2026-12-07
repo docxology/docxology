@@ -52,5 +52,44 @@
     "2026_FrontierHandbook"
   ],
   "type": "Paper",
-  "checked_at": "2026-12-06T00:00:00Z"
+  "checked_at": "2026-12-07T22:00:00Z",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "pairing_confidence": "strong",
+  "remote_primary_pdf": {
+    "name": "Frontier_Studio_Architecture-0.1.0.pdf",
+    "url": "https://zenodo.org/api/records/24690126/files/Frontier_Studio_Architecture-0.1.0.pdf/content",
+    "version": "0.1.0",
+    "record_id": "24690126",
+    "bytes": 2624818,
+    "sha256": "37a000ee1960c8e4ae255d03ebf00a2033a143d78043e5195505c49c1b50a46b"
+  },
+  "methods": [
+    {
+      "name": "Single-writer fixed-step simulation across three read-only camera views",
+      "description": "Separates all mutable game state into one fixed-step simulation while driving top-down, chase, and first-person views strictly as pure read functions of that state.",
+      "evidence": "One simulation advances the game in fixed steps and is the only writer of the state. Three views only read that state."
+    },
+    {
+      "name": "Unified reveal ramp and layer-enforced TypeScript architecture",
+      "description": "Maps per-tile exploration through one pure reveal contract into five appearance and sound parameters across 228 TypeScript files in 18 import-checked layers.",
+      "evidence": "The source is 228 TypeScript files in 18 layers whose imports a gate enforces; 12 of the layers run in Node without a browser, so tests draw all three views and compare them."
+    }
+  ],
+  "key_findings": [
+    "Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.",
+    "Stored verification covers deterministic state-digest replays, 60 golden scenes, a >=1,000-state parity test, and byte-exact comparison against a slow reference renderer.",
+    "Frame-budget measurements show all three views meet budget on fully explored scenes while exceeding budget on partly explored scenes."
+  ],
+  "key_findings_evidence": [
+    "The paper gives each part as formal statements, 49 in all: definitions of the state, the step, the views and the reveal, invariants of the reveal, and propositions about layering, determinism, replay and capture",
+    "There are 60 golden scenes: every combination of a view, one of 5 exploration levels spread across the stages, and one of 3 places on the starter’s road",
+    "All three views meet their frame budget on a fully explored scene and exceed it on a partly explored one"
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "software architecture manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

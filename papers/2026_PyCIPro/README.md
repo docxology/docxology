@@ -1,6 +1,6 @@
 # py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
 
-**Daniel Friedman** (2026) · *Zenodo*
+**Daniel Ari Friedman** (2026) · *Zenodo*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24352379.svg)](https://doi.org/10.5281/zenodo.24352379)
 

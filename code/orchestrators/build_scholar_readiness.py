@@ -30,7 +30,7 @@ def main() -> int:
     report = build_report(REPO_ROOT)
     outputs = {
         REPO_ROOT / "data/scholar-readiness.json": json.dumps(
-            report, indent=2, ensure_ascii=False
+            report, separators=(",", ":"), ensure_ascii=False
         )
         + "\n",
         REPO_ROOT / "reports/scholar_readiness.md": render_markdown(report),

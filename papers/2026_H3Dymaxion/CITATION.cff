@@ -4,8 +4,8 @@ type: article
 title: "Rendering H3 Cells on Mercator and Dymaxion Maps"
 version: "manuscript-v1"
 date-released: 2026-12-03
-doi: 10.5281/zenodo.24796567
-url: "https://doi.org/10.5281/zenodo.24796567"
+doi: 10.5281/zenodo.24796566
+url: "https://doi.org/10.5281/zenodo.24796566"
 repository-code: "https://github.com/docxology/h3-dymaxion"
 authors:
   - family-names: "Friedman"
@@ -13,11 +13,20 @@ authors:
     orcid: "https://orcid.org/0000-0001-6232-9096"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24796567"
+    value: "10.5281/zenodo.24796566"
     description: "Canonical citation DOI"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.24796567"
+    value: "https://doi.org/10.5281/zenodo.24796566"
     description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.24796567"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24796567"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/24796567"
+    description: "Version/download landing page (Zenodo artifact)"
   - type: url
     value: "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1"
     description: "GitHub release"

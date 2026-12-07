@@ -1,0 +1,103 @@
+{
+  "title": "Knowledge Management Archipelago",
+  "version": "v1.0",
+  "doi": "10.5281/zenodo.5034808",
+  "doi_url": "https://doi.org/10.5281/zenodo.5034808",
+  "zenodo_record": "https://zenodo.org/records/5034808",
+  "record_id": "5034809",
+  "publication_date": "2021-06-26",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Daniel Ari Friedman",
+      "affiliation": "University of California, Davis, Department of Entomology",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Richard J. Cordes",
+      "affiliation": "Atlantic Council GeoTech Center",
+      "orcid": "0000-0002-9913-7159"
+    }
+  ],
+  "description": "<p>The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as &ldquo;islands&rdquo;, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.</p>",
+  "abstract": "The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management. Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized. The results show variable couplings and differential prevalence of keywords, and serve as a starting point for targeted analyses and next steps.",
+  "abstract_provenance": {
+    "source": "papers/paper_metadata.json",
+    "date": "2026-12-07",
+    "kind": "verified_paper_abstract",
+    "basis": "Verified character-for-character against Page 1 A B S T R A C T of KnowledgeManagementArchipelago_1_0.pdf (Zenodo record 5034809, CC-BY-4.0).",
+    "review_scope": "Owner-dispositioned integration from PR #114: abstract text corroborated verbatim against extracted Page 1 PDF text; no independent scientific reproduction."
+  },
+  "keywords": [
+    "Knowledge Management",
+    "Information Management",
+    "Bibliometrics",
+    "Library Science",
+    "Intellectual Capital Management",
+    "Command and Control Systems",
+    "SCADA",
+    "Data Fusion",
+    "Information Fusion"
+  ],
+  "files": [
+    {
+      "name": "KnowledgeManagementArchipelago_1_0.pdf",
+      "size_bytes": 1029707,
+      "checksum": "md5:1b1b9a19f0c7c7f40b3cb279f4ec464b",
+      "download_url": "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content"
+    }
+  ],
+  "related_resources": [],
+  "github_repo": "",
+  "source": "zenodo-only",
+  "checked_at": "2026-12-07T22:00:00Z",
+  "remote_primary_pdf": {
+    "name": "KnowledgeManagementArchipelago_1_0.pdf",
+    "url": "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content",
+    "version": "v1.0",
+    "record_id": "5034809",
+    "bytes": 1029707,
+    "sha256": "d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691"
+  },
+  "artifact_doi": "10.5281/zenodo.5034809",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.5034809",
+  "pages": 42,
+  "pdf_sha256": "d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691",
+  "domain": "Cognitive Security",
+  "type": "Paper",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "pairing_confidence": "manually_reviewed",
+  "methods": [
+    {
+      "name": "Three-part domain-selection and bibliometric workflow",
+      "description": "Structures the analysis into collection preparation, Google Scholar keyword co-occurrence collection across seven information-management domains, and directed-graph visualization.",
+      "evidence": "This study was conducted in three parts: (i) collection preparation, (ii) data collection, and (iii) data analysis and visualization."
+    },
+    {
+      "name": "Three-graph bibliometric co-occurrence modeling",
+      "description": "Constructs raw co-occurrence, percentage co-occurrence (7 nodes, 40 edges), and search-strings-as-nodes (65 nodes, 180 edges) directed graphs in Gephi.",
+      "evidence": "The third, titled “Search-Strings as Nodes”, was a directed multigraph of 65 nodes and 180 weighted edges, where nodes represented either chosen domains or the search-strings that were used to conduct searches"
+    }
+  ],
+  "key_findings": [
+    "Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).",
+    "Three-domain intersections were led by Knowledge Management–Information Management–Library Science (11,800 results).",
+    "No co-occurrence was observed between Intellectual Capital Management and SCADA Systems (IC-SC), identifying the widest terminology separation in the sampled literature."
+  ],
+  "key_findings_evidence": [
+    "the domains were: IC (76%), DF (71%), KM (32%), C2 (30%), IM (28%), LS (29%), and SC (15%) (see Figures 3-9).",
+    "Among searches which included 3 domains, the highest-volume domain crossovers were KM-IM-LS (11,800 results)",
+    "The only domain pairing that was absent entirely was IC-SC, suggesting that these two are the most diverged or isolated from each other in terms of approaches, concerns, and ontology."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "bibliometric review",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
+}
