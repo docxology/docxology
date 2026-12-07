@@ -292,7 +292,7 @@
   "github_release_url": "https://github.com/ActiveInferenceInstitute/Symposium/releases/tag/v3.2.0",
   "release_tag": "v3.2.0",
   "source_commit": "f2dbc37a40f5039b07622d2838befdfd8e4970fb",
-  "domain": "🎥",
+  "domain": "Presentations & Media",
   "remote_primary_pdf": {
     "name": "Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf",
     "url": "https://zenodo.org/api/records/23986505/files/Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf/content",
@@ -328,5 +328,34 @@
     "date": "2026-11-06",
     "kind": "publisher_description",
     "review_scope": "Pre-event program description, not a claim of a completed event or a research-study abstract."
+  },
+  "type": "Book",
+  "methods": [
+    {
+      "name": "Compiled presenter-program curation with explicit public-abstract status tracking",
+      "description": "Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.",
+      "evidence": "This working program collection contains approved public abstracts and explicitly marks entries awaiting an abstract. Inclusion does not assert that a presentation has occurred or that a recording has been received."
+    },
+    {
+      "name": "Cross-session thematic organization across workshops, panels, and talks",
+      "description": "Structures 57 scheduled contributions spanning interactive workshops, working-group charter sessions, livestreamed panels, and pre-recorded research talks.",
+      "evidence": "Working Groups Sessions (2 sessions: Opening & Charter; Outcomes & Next Steps)"
+    }
+  ],
+  "key_findings": [
+    "The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).",
+    "Session 7 schedules two dedicated Working Groups sessions (Opening & Charter on November 12; Outcomes & Next Steps on November 13) aligned with the Coordinating the Field working-group proposal.",
+    "Contributions span computational psychiatry, continuous-state cpomdp workshops, embodied language modeling, formal consciousness comparison, and Active Inference governance."
+  ],
+  "key_findings_evidence": [
+    "Event dates: 2026-11-12 to 2026-11-13. This working program collection contains approved public abstracts and explicitly marks entries awaiting an abstract.",
+    "The first symposium session (Opening & Charter, November 12) will introduce the concept, recap the paper and reason for the groups, and solicit suggested domains and participants.",
+    "To address this gap, this study provides a proof-of-concept, hierarchical active inference model of sensorimotor contributions to sentence comprehension."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "book / presenter program",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
   }
 }

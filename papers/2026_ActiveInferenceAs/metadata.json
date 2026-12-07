@@ -142,5 +142,6 @@
     "source_pdf": "active_inference_meta_pragmatic-1.0.0.pdf",
     "source_pdf_sha256": "36495911a7b249d52145d8feaec5d82b846b5d3016c66a43a951c16a5ab2a9a7",
     "extraction_sha256": "f88cf7402fecf313686e0736b6f1b5b907a21e55feacb75c9bf3a0a5589b9111"
-  }
+  },
+  "type": "Paper"
 }

@@ -272,6 +272,48 @@ def datasets() -> list[tuple[str, str, str, str]]:
             "Offline per-work citation tags, hash-bound PDF placement and byte-size findings; content suitability and actual indexing remain unverified.",
         ),
         (
+            "reproducibility",
+            "Reproducibility Ledger",
+            "data/reproducibility.json",
+            "Per-work artifact availability signals, score bands, and provenance across the curated bibliography.",
+        ),
+        (
+            "blake-index",
+            "William Blake Pathway Index",
+            "data/blake-index.json",
+            "Topical projection of William Blake treatments, hash-bound passage matches, and edition caveats.",
+        ),
+        (
+            "work-identifiers",
+            "Work Identifier Registry",
+            "data/work-identifiers.json",
+            "Reviewed permanent catalog IDs, citation keys, and retired reservations.",
+        ),
+        (
+            "coverage-exceptions",
+            "Source Coverage Exceptions",
+            "data/coverage-exceptions.json",
+            "Explicit bibliography coverage gaps and review statuses without inferring invalid records.",
+        ),
+        (
+            "repository-classification",
+            "Repository Classification Queue",
+            "data/repository-classification.json",
+            "Uncatalogued public GitHub repositories with fork/archive states and manual review provenance.",
+        ),
+        (
+            "pages-artifact-manifest",
+            "Pages Artifact Manifest",
+            "data/pages-artifact-manifest.json",
+            "Bounded GitHub Pages projection file list, SHA-256 hashes, byte budget, and GitHub fallbacks.",
+        ),
+        (
+            "release-integrity",
+            "Release Integrity Envelope",
+            "data/release-integrity.json",
+            "Source hashes, generator pipeline hashes, artifact summary, deployment, and privacy verification.",
+        ),
+        (
             "search",
             "Search Index",
             "search-index.json",

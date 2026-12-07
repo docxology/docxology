@@ -156,5 +156,7 @@
     "scientific_or_runtime_reproduction": false,
     "historical_text_file": "full_text_before_2026-11-06.md"
   },
-  "document_title": "Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation"
+  "document_title": "Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation",
+  "domain": "Computational",
+  "type": "Paper"
 }

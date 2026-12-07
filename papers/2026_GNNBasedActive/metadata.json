@@ -237,5 +237,7 @@
     "scientific_or_runtime_reproduction": false,
     "historical_text_file": null
   },
-  "document_title": "GNN-based active inference for Battleship"
+  "document_title": "GNN-based active inference for Battleship",
+  "domain": "Computational",
+  "type": "Paper"
 }

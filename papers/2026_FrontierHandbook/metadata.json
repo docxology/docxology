@@ -7,7 +7,7 @@
   "github_repo": "docxology/Frontier_Studio",
   "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
   "release_tag": "v0.1.0",
-  "domain": "💻",
+  "domain": "Computational",
   "resource_type": {
     "title": "Book",
     "type": "publication"
@@ -51,5 +51,7 @@
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24690128",
   "related_papers": [
     "2026_FrontierStudio"
-  ]
+  ],
+  "type": "Book",
+  "checked_at": "2026-12-06T00:00:00Z"
 }

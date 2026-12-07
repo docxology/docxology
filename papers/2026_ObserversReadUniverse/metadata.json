@@ -153,5 +153,8 @@
     "commit": "f50e4da10533b8f5d3bf92a711c07bf6d563fe74",
     "document": "flagship/from_observer_consensus_to_standard_physics.tex",
     "summary": "The current subtitle is Finite Consensus and the Reconstruction of Standard Physics. All fourteen authors and their order agree with the existing r2052 catalog. The abstract and Introduction retain explicit mathematical-premise and physical-identification limits."
-  }
+  },
+  "type": "Paper",
+  "venue": "PhilPapers (preprint)",
+  "checked_at": "2026-12-06T00:00:00Z"
 }

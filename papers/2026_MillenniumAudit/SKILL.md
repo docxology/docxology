@@ -3,7 +3,7 @@
 name: "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)"
 description: "This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem sta..."
 tags: ["lean-4", "formal-verification", "millennium-prize-problems", "claim-audit", "adversarial-review", "evidence-first"]
-domain: "🔍"
+domain: "Other"
 citation: "Daniel Ari Friedman (2026). *Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)*. Zenodo."
 doi: "10.5281/zenodo.22243472"
 artifact_doi: "10.5281/zenodo.22243473"
@@ -11,11 +11,11 @@ artifact_doi: "10.5281/zenodo.22243473"
 
 # Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
 
-**Daniel Ari Friedman** (2026) · 🔍
+**Daniel Ari Friedman** (2026) · Other
 
 ## Context
 
-This work addresses topics in **🔍**: lean-4, formal-verification, millennium-prize-problems, claim-audit.
+This work addresses topics in **Other**: lean-4, formal-verification, millennium-prize-problems, claim-audit.
 
 ## Methods
 
@@ -50,7 +50,7 @@ Verification points for this work:
 ## Prerequisites
 
 - Familiarity with lean-4, formal-verification, millennium-prize-problems
-- Background in 🔍 fundamentals
+- Background in Other fundamentals
 - Access to source repository: docxology/millennium_audit
 
 ## Instructions

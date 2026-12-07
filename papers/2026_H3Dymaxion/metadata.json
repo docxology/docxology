@@ -7,7 +7,7 @@
   "github_repo": "docxology/h3-dymaxion",
   "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
   "release_tag": "manuscript-v1",
-  "domain": "💻",
+  "domain": "Computational",
   "resource_type": {
     "title": "Paper",
     "type": "publication"
@@ -45,5 +45,7 @@
     "url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
     "kind": "summary"
   },
-  "source_commit": "90cf4cebbde493521f62861540dcb40287d786cf"
+  "source_commit": "90cf4cebbde493521f62861540dcb40287d786cf",
+  "type": "Paper",
+  "checked_at": "2026-12-06T00:00:00Z"
 }

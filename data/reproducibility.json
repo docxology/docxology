@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:41:33Z",
+  "generated_at": "2026-12-07T05:01:13Z",
   "schema_ref": "/data/agent-index.json#schemas/ReproducibilityLedger",
   "sources": [
     "data/works.json",
@@ -65,7 +65,7 @@
   "signal_totals": {
     "persistent_id": 226,
     "public_archive": 184,
-    "open_full_text": 214,
+    "open_full_text": 216,
     "source_documents": 224,
     "executable_code": 97,
     "agent_readable": 224
@@ -82,10 +82,10 @@
     "2": 6,
     "3": 11,
     "4": 34,
-    "5": 90,
-    "6": 89
+    "5": 88,
+    "6": 91
   },
-  "mean_score": 4.811,
+  "mean_score": 4.819,
   "works": [
     {
       "num": 3,
@@ -1707,6 +1707,27 @@
       ]
     },
     {
+      "num": 224,
+      "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
+      "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
+      "year": 2026,
+      "domain_name": "AII Ecosystem",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "Working_Groups"
+      ]
+    },
+    {
       "num": 225,
       "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
       "title": "Active Inference -- A Synthetic Overview",
@@ -1809,6 +1830,27 @@
       },
       "repositories": [
         "thanks_for_nothing"
+      ]
+    },
+    {
+      "num": 231,
+      "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
+      "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+      "year": 2026,
+      "domain_name": "Computational",
+      "type": "Paper",
+      "score": 6,
+      "band": "independently reproducible",
+      "signals": {
+        "persistent_id": true,
+        "public_archive": true,
+        "open_full_text": true,
+        "source_documents": true,
+        "executable_code": true,
+        "agent_readable": true
+      },
+      "repositories": [
+        "active_inference_language_model"
       ]
     },
     {
@@ -3539,48 +3581,6 @@
         "agent_readable": true
       },
       "repositories": []
-    },
-    {
-      "num": 224,
-      "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
-      "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
-      "year": 2026,
-      "domain_name": "AII Ecosystem",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": false,
-        "source_documents": true,
-        "executable_code": true,
-        "agent_readable": true
-      },
-      "repositories": [
-        "Working_Groups"
-      ]
-    },
-    {
-      "num": 231,
-      "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
-      "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
-      "year": 2026,
-      "domain_name": "Computational",
-      "type": "Paper",
-      "score": 5,
-      "band": "independently reproducible",
-      "signals": {
-        "persistent_id": true,
-        "public_archive": true,
-        "open_full_text": false,
-        "source_documents": true,
-        "executable_code": true,
-        "agent_readable": true
-      },
-      "repositories": [
-        "active_inference_language_model"
-      ]
     },
     {
       "num": 235,

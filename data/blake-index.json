@@ -18,11 +18,11 @@
   "count": 23,
   "counts": {
     "catalog_works": 243,
-    "scanned_full_texts": 214,
+    "scanned_full_texts": 216,
     "title_matches": 8,
     "core_subjects": 11,
     "additional_text_matches": 15,
-    "excluded_or_no_match": 4,
+    "excluded_or_no_match": 5,
     "needs_review": 0
   },
   "needs_review": [],
@@ -2813,6 +2813,33 @@
       ],
       "evidence_lines": [
         2472
+      ],
+      "citation_sources_independently_checked": false
+    },
+    {
+      "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
+      "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+      "year": 2026,
+      "work_url": "/works/Friedman2026ActiveInferenceLanguageModel231.html",
+      "citation_doi": "10.5281/zenodo.22409418",
+      "citation_url": "https://doi.org/10.5281/zenodo.22409418",
+      "record_id": "22409419",
+      "version_doi": "10.5281/zenodo.22409419",
+      "record_url": "https://zenodo.org/records/22409419",
+      "version": "1.0.0",
+      "primary_metadata_matched": true,
+      "relation": "other_person",
+      "note": "Reference is Barry J. Blake (2001), Case (Cambridge University Press), not William Blake.",
+      "edition_note": null,
+      "full_text_path": "papers/2026_ActiveInferenceLanguage/full_text.md",
+      "full_text_sha256": "b03957e868424604e70ee7380f26d2c1c6425e008690b3a103eb29fdc0fec365",
+      "matching_lines": [
+        879,
+        1350,
+        10346
+      ],
+      "evidence_lines": [
+        879
       ],
       "citation_sources_independently_checked": false
     },

@@ -129,5 +129,7 @@
       "policy": "public-owned-repositories-v1",
       "original_report_sha256": "265636a68bc9f03574578ee378d4f4f4a6bfa0602f0a560907086411b3072c22"
     }
-  }
+  },
+  "domain": "Cognitive Security",
+  "type": "Paper"
 }
