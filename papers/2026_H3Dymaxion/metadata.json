@@ -2,8 +2,8 @@
   "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
   "version": "manuscript-v1",
   "publication_date": "2026-12-03",
-  "doi": "10.5281/zenodo.24796567",
-  "doi_url": "https://doi.org/10.5281/zenodo.24796567",
+  "doi": "10.5281/zenodo.24796566",
+  "doi_url": "https://doi.org/10.5281/zenodo.24796566",
   "github_repo": "docxology/h3-dymaxion",
   "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
   "release_tag": "manuscript-v1",
@@ -47,5 +47,48 @@
   },
   "source_commit": "90cf4cebbde493521f62861540dcb40287d786cf",
   "type": "Paper",
-  "checked_at": "2026-12-06T00:00:00Z"
+  "checked_at": "2026-12-07T22:00:00Z",
+  "license": "MIT",
+  "license_url": "https://opensource.org/licenses/MIT",
+  "pairing_confidence": "strong",
+  "artifact_doi": "10.5281/zenodo.24796567",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24796567",
+  "zenodo_record": "https://zenodo.org/records/24796567",
+  "record_id": "24796567",
+  "remote_primary_pdf": {
+    "name": "h3-dymaxion.pdf",
+    "url": "https://zenodo.org/api/records/24796567/files/h3-dymaxion.pdf/content",
+    "version": "manuscript-v1",
+    "record_id": "24796567",
+    "bytes": 2552622,
+    "sha256": "a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff"
+  },
+  "methods": [
+    {
+      "name": "Coordinate-order interface specification and round-trip grid testing",
+      "description": "Separates Leaflet/H3 latitude-first boundaries from D3/GeoJSON longitude-first coordinates and tests point projection round-trip residuals across a 2,376-point grid and six cities.",
+      "evidence": "The two routes share the geographic boundary and use different coordinate orders, units, and rules at seams. We specify those interfaces and test point round trips and rendered seams."
+    },
+    {
+      "name": "Bounded viewport sampling comparison and spherical tangent distortion probes",
+      "description": "Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.",
+      "evidence": "We also compare a bounded grid sampler with exhaustive cell-center membership through H3 resolution 4, and estimate local map distortion with spherical tangent probes calibrated against analytic Mercator."
+    }
+  ],
+  "key_findings": [
+    "Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.",
+    "At the antimeridian at resolution 4, 101 of 121 endpoint-grid probes had centers inside the window against 3,497 reference centers (83.5% center precision, 2.89% recall; 3.46% with midpoint probes).",
+    "Distortion stencils filter step-size sensitivity (>0.001 relative Frobenius difference between h=0.05° and h=0.025°) to separate local Jacobian stretch from globe-scale cell area."
+  ],
+  "key_findings_evidence": [
+    "Over an inclusive selection from resolution 0 through 15, the total count across layers is bounded by 16 × 121 = 1,936.",
+    "At the antimeridian and resolution 4, 101 of the 121 samples have centers inside the window, and the reference contains 3,497 centers. That gives center precision of 83.5% and center recall of 2.89% under this rule.",
+    "It rejects a point when the relative Frobenius difference between the two centered matrices exceeds 0.001, using the norm of the fine matrix as the denominator."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "cartographic software manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

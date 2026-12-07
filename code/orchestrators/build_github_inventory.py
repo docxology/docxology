@@ -559,7 +559,7 @@ def write_outputs(payload: dict[str, Any]) -> None:
     require_public_inventory(payload)
     JSON_OUT.parent.mkdir(parents=True, exist_ok=True)
     JSON_OUT.write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
     write_cached_html_outputs(payload)
 
@@ -626,7 +626,7 @@ def render_cached_inventory_outputs(
     )
     if projected != payload:
         json_out.write_text(
-            json.dumps(projected, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+            json.dumps(projected, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
         )
     write_cached_html_outputs(
         projected,

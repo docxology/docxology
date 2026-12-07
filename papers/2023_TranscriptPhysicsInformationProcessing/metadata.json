@@ -1,0 +1,157 @@
+{
+  "title": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+  "version": "v1",
+  "doi": "10.5281/zenodo.10447642",
+  "doi_url": "https://doi.org/10.5281/zenodo.10447642",
+  "zenodo_record": "https://zenodo.org/records/10447642",
+  "record_id": "10447643",
+  "publication_date": "2023-12-31",
+  "resource_type": {
+    "title": "Lesson",
+    "type": "lesson"
+  },
+  "creators": [
+    {
+      "name": "Fields, Chris",
+      "affiliation": "Allen Discovery Center at Tufts University",
+      "orcid": "0000-0002-4812-0744"
+    },
+    {
+      "name": "Aguirre, Ander",
+      "affiliation": "Ohio State University",
+      "orcid": "0000-0002-6337-8292"
+    },
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Balzan, Francesco"
+    },
+    {
+      "name": "Berger, Ross"
+    },
+    {
+      "name": "Draguta, David",
+      "affiliation": "Independent",
+      "orcid": "0009-0005-3179-9286"
+    },
+    {
+      "name": "Guénin-Carlut, Avel",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-8239-7264"
+    },
+    {
+      "name": "Hurtado, Ana Magdelena",
+      "affiliation": "Arizona State University",
+      "orcid": "0000-0003-4064-1876"
+    },
+    {
+      "name": "Knight, V. Bleu",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0002-9894-1989"
+    },
+    {
+      "name": "Koles, Kate"
+    },
+    {
+      "name": "Neophytou, Haris",
+      "affiliation": "Interfusion Services",
+      "orcid": "0009-0003-0921-737X"
+    },
+    {
+      "name": "Prior, Corby"
+    },
+    {
+      "name": "Tickles, Dean",
+      "affiliation": "Professional Initiatives Programming",
+      "orcid": "0000-0003-2213-0773"
+    },
+    {
+      "name": "Tennant, Ian",
+      "affiliation": "Anglia Ruskin University",
+      "orcid": "0009-0003-2185-8620"
+    },
+    {
+      "name": "Tolchinsky, Alexey",
+      "affiliation": "George Washington University"
+    },
+    {
+      "name": "Active Inference Institute"
+    }
+  ],
+  "description": "<p>This resource is the transcript of the course \"Physics as Information Processing\" course, taught by Chris Fields in 2023 <a href=\"https://www.activeinference.org/education/Physics-Fields-2023\">at the Active Inference Institute</a>. There are 6 lectures, alternating with 6 discussions, for a total of 12 sessions.</p>\n<p>The PDF presented here is a lightly edited/improved version of an automated transcription, with added images.&nbsp;</p>\n<p>There may be inaccuracies in the transcription, please verify any quotations with the source materials. The most current version of the transcript can be found in the&nbsp;<a href=\"https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal/tree/main/Courses/PhysicsAsInformationProcessing_ChrisFields\">Active Inference Journal repository</a>.</p>",
+  "abstract": "Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course \"Physics as Information Processing\" hosted by the Active Inference Institute (https://activeinference.institute/), with course materials indexed in the Active Inference Journal repository (https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal). Comprises 6 lectures alternating with 6 discussions across 12 sessions (Historical Perspective, Why Quantum Physics?, Quantum Reference Frames, Communicating Observers, Spacetime, and Biology), plus Acknowledgments and an Appendix of Terminology.",
+  "abstract_provenance": {
+    "source": "papers/paper_metadata.json",
+    "date": "2026-12-07",
+    "kind": "pdf_grounded_course_summary",
+    "basis": "Derived from Page 1 cover, Page 2 Contents, and Pages 165-167 Acknowledgments/Appendix of ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf (Zenodo record 10447643, CC-BY-4.0); supersedes Zenodo depositor description containing two broken 404 external links.",
+    "review_scope": "Owner-dispositioned integration from PR #114: verified against 167-page transcript PDF and replaced dead external URLs with active Institute/Journal references."
+  },
+  "keywords": [
+    "Quantum",
+    "Information",
+    "Physics",
+    "Active Inference",
+    "Free Energy Principle"
+  ],
+  "files": [
+    {
+      "name": "ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf",
+      "size_bytes": 7272617,
+      "checksum": "md5:b1666af222c350f7cd9736d6773f6947",
+      "download_url": "https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content"
+    }
+  ],
+  "related_resources": [],
+  "github_repo": "",
+  "source": "zenodo-only",
+  "checked_at": "2026-12-07T22:00:00Z",
+  "remote_primary_pdf": {
+    "name": "ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf",
+    "url": "https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content",
+    "version": "v1",
+    "record_id": "10447643",
+    "bytes": 7272617,
+    "sha256": "b589ea79636e715db8f548f7e4593a4a01f01886b26c2bc333f35e416c28bd9b"
+  },
+  "artifact_doi": "10.5281/zenodo.10447643",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.10447643",
+  "pages": 167,
+  "pdf_sha256": "b589ea79636e715db8f548f7e4593a4a01f01886b26c2bc333f35e416c28bd9b",
+  "domain": "Presentations & Media",
+  "type": "Course",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "pairing_confidence": "manually_reviewed",
+  "methods": [
+    {
+      "name": "Twelve-session alternating lecture and discussion curriculum",
+      "description": "Documents six thematic lectures paired with six follow-up community discussion sessions spanning historical foundations, quantum reference frames, communicating observers, emergent spacetime, and biology.",
+      "evidence": "Lecture 1, “Historical Perspective” 3 Discussion 1, “Historical Perspective” 28 Lecture 2, “Why Quantum Physics?” 40 Discussion 2, “Why Quantum Physics?” 49 Lecture 3, “Quantum Reference Frames” 62"
+    },
+    {
+      "name": "Topological two-system boundary formalism for quantum information exchange",
+      "description": "Models interacting observers Alice and Bob exchanging discrete energy and information across a shared boundary without assuming a background spacetime geometry.",
+      "evidence": "we characterized Quantum Information Theory as a new kind of physics that describes systems that are exchanging finite amounts of discretely encoded information across some intervening boundary."
+    }
+  ],
+  "key_findings": [
+    "The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics?, Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.",
+    "The exposition frames quantum information exchange between systems as topological rather than geometric, making no background spacetime assumption.",
+    "Pages 165–167 record six named transcription contributors alongside a structured Active Inference and Free Energy Principle terminology appendix."
+  ],
+  "key_findings_evidence": [
+    "Lecture 5, “Spacetime” 104 Discussion 5, “Spacetime” 114 Lecture 6, “Biology” 127 Discussion 6, “Biology” 154 Acknowledgments 165 Appendix: Terminology 165",
+    "this new approach to physics is entirely topological. It’s not geometric. So, it doesn’t assume a particular background spacetime.",
+    "We extend gratitude to the following contributors whose expertise enhanced the quality of this transcription:"
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "course transcript compilation",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
+}

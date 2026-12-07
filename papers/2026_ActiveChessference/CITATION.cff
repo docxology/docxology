@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Chess as Generative Models"
+version: "v1"
+date-released: 2026-12-03
+doi: 10.5281/zenodo.24837995
+url: "https://doi.org/10.5281/zenodo.24837995"
+repository-code: "https://github.com/ActiveInferenceInstitute/Active_Chessference"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24837995"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24837995"
+    description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.24837996"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24837996"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/24837996"
+    description: "Version/download landing page (Zenodo artifact)"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1"
+    description: "GitHub release"

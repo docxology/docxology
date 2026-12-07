@@ -1,0 +1,126 @@
+{
+  "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+  "version": "0.20.0",
+  "doi": "10.5281/zenodo.24910333",
+  "doi_url": "https://doi.org/10.5281/zenodo.24910333",
+  "artifact_doi": "10.5281/zenodo.24910334",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24910334",
+  "zenodo_record": "https://zenodo.org/records/24910334",
+  "record_id": "24910334",
+  "publication_date": "2026-12-06",
+  "resource_type": {
+    "title": "Software",
+    "type": "software"
+  },
+  "domain": "Computational",
+  "type": "Paper",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber. A peak rule asks whether held-out states form a separate prominent density maximum for each sense along a chart axis. For a final normalized state and a specified token pair, the contribution of the off-chart part to the log-odds is exact. For an earlier raw state, a donor edit replaces that part with another prompt’s and runs the remaining decoder.\n\nIn an experiment on 8 nouns, the post-trained Qwen3-0.6B checkpoint and the base SmolLM2-135M checkpoint each received 8,192 raw completion prompts. On held-out formats and clues, 5 nouns retained sense-matched projected peaks in both checkpoints under every specified omission. Each held comparison is a binary choice between the displayed answer words, and several comparisons share a prefix. The intended displayed token won 1,574 of 2,048 such comparisons in Qwen and 1,331 in SmolLM2. In a separate crossed-material experiment on seal and bat, 14 of 16 terminal fields passed the projected full-sample rule, 8 passed the planar basin rule, and 2 of 16 planar fields kept a sense-matched pair under every format-and-clue omission. In a further donor experiment on 1,024 fresh prompts per checkpoint, adding the separately normalized chart-only and fiber-only effects predicted a different strict winner from the joint edit in 39 of 3,072 terminal donor cases, each within 0.0904 nats of a tie. On that donor battery the base release of the post-trained checkpoint passed the same peak tests and showed opposing chart and fiber allocations like those of the smaller base model. In decoders trained from 10 new matched seeds at several field weights, the advantage of true over shuffled field labels took different point estimates on the original and the newly authored grammar frames, and no step between adjacent weights changed it by an amount whose interval excluded zero. With the loss weight fixed in advance on a validation grammar, field training exceeded shuffled-label training on newly authored frames that reuse the training vocabulary by +5.50 percentage points averaged over training, with an exact interval from +2.72 to +8.39 over 10 further seeds. Together these measurements identify which conclusions depend on the chart, the wording of the alternatives, and the decoder computation at the site of an intervention.",
+  "abstract": "For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber. A peak rule asks whether held-out states form a separate prominent density maximum for each sense along a chart axis. For a final normalized state and a specified token pair, the contribution of the off-chart part to the log-odds is exact. For an earlier raw state, a donor edit replaces that part with another prompt’s and runs the remaining decoder.\n\nIn an experiment on 8 nouns, the post-trained Qwen3-0.6B checkpoint and the base SmolLM2-135M checkpoint each received 8,192 raw completion prompts. On held-out formats and clues, 5 nouns retained sense-matched projected peaks in both checkpoints under every specified omission. Each held comparison is a binary choice between the displayed answer words, and several comparisons share a prefix. The intended displayed token won 1,574 of 2,048 such comparisons in Qwen and 1,331 in SmolLM2. In a separate crossed-material experiment on seal and bat, 14 of 16 terminal fields passed the projected full-sample rule, 8 passed the planar basin rule, and 2 of 16 planar fields kept a sense-matched pair under every format-and-clue omission. In a further donor experiment on 1,024 fresh prompts per checkpoint, adding the separately normalized chart-only and fiber-only effects predicted a different strict winner from the joint edit in 39 of 3,072 terminal donor cases, each within 0.0904 nats of a tie. On that donor battery the base release of the post-trained checkpoint passed the same peak tests and showed opposing chart and fiber allocations like those of the smaller base model. In decoders trained from 10 new matched seeds at several field weights, the advantage of true over shuffled field labels took different point estimates on the original and the newly authored grammar frames, and no step between adjacent weights changed it by an amount whose interval excluded zero. With the loss weight fixed in advance on a validation grammar, field training exceeded shuffled-label training on newly authored frames that reuse the training vocabulary by +5.50 percentage points averaged over training, with an exact interval from +2.72 to +8.39 over 10 further seeds. Together these measurements identify which conclusions depend on the chart, the wording of the alternatives, and the decoder computation at the site of an intervention.",
+  "abstract_provenance": {
+    "source": "deposited_registry_description",
+    "url": "https://zenodo.org/records/24910334",
+    "date": "2026-12-07",
+    "kind": "deposited_abstract"
+  },
+  "keywords": [
+    "interpretability",
+    "language models",
+    "word senses",
+    "hidden states",
+    "kernel density"
+  ],
+  "files": [
+    {
+      "name": "SEMWEFT-0.20.0-editions.zip",
+      "size_bytes": 52300777,
+      "checksum": "md5:b3d9ccca6ba0ec8c653439d87e05b49d",
+      "download_url": "https://zenodo.org/api/records/24910334/files/SEMWEFT-0.20.0-editions.zip/content"
+    },
+    {
+      "name": "SEMWEFT.pdf",
+      "size_bytes": 13409249,
+      "checksum": "md5:39c9b53ffc3c55c4b6607bf6e23a5bb3",
+      "download_url": "https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content"
+    },
+    {
+      "name": "semweft-0.20.0-py3-none-any.whl",
+      "size_bytes": 202527,
+      "checksum": "md5:4645f5e40831f457f08a07bb690a0d14",
+      "download_url": "https://zenodo.org/api/records/24910334/files/semweft-0.20.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "semweft-0.20.0-src.tar.gz",
+      "size_bytes": 96482123,
+      "checksum": "md5:c2e7e59c916cd09881b0a1e45f4dfde4",
+      "download_url": "https://zenodo.org/api/records/24910334/files/semweft-0.20.0-src.tar.gz/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/SEMWEFT"
+    },
+    {
+      "type": "release",
+      "url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0"
+    }
+  ],
+  "github_repo": "docxology/SEMWEFT",
+  "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
+  "release_tag": "v0.20.0",
+  "remote_primary_pdf": {
+    "name": "SEMWEFT.pdf",
+    "url": "https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content",
+    "version": "0.20.0",
+    "record_id": "24910334",
+    "bytes": 13409249,
+    "sha256": "9e9d1db24d67ed2c6aecaef13b85d40d3e07404dbd5d68c2d3f8b60ead0ee7b0"
+  },
+  "pages": 95,
+  "pdf_sha256": "9e9d1db24d67ed2c6aecaef13b85d40d3e07404dbd5d68c2d3f8b60ead0ee7b0",
+  "license": "MIT",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "zenodo_related_identifier_mentions_release",
+    "github_release_verified"
+  ],
+  "checked_at": "2026-12-07T22:00:00Z",
+  "methods": [
+    {
+      "name": "Calibration-fitted coordinate charts with explicit fiber decomposition",
+      "description": "Projects contextual LLM hidden states onto 2D calibration charts while isolating the off-chart fiber contribution via exact terminal log-odds decomposition and raw-state donor edits.",
+      "evidence": "The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber."
+    },
+    {
+      "name": "Multi-noun density-peak robustness and crossed answer-vocabulary battery",
+      "description": "Evaluates held-out sense peaks and downstream decoder choices across 8,192 prompts per checkpoint (Qwen3-0.6B and SmolLM2-135M), 3,072 donor edits, and 10 matched decoder seeds.",
+      "evidence": "In an experiment on 8 nouns, the post-trained Qwen3-0.6B checkpoint and the base SmolLM2-135M checkpoint each received 8,192 raw completion prompts."
+    }
+  ],
+  "key_findings": [
+    "On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.",
+    "Across 8 nouns, 5 retained sense-matched projected density peaks in both checkpoints under every held-out format and clue omission; the intended token won 1,574 of 2,048 comparisons in Qwen and 1,331 in SmolLM2.",
+    "In decoders trained from 10 fresh seeds at fixed loss weight, field-label training outperformed shuffled labels by +5.50 percentage points (+2.72 to +8.39 exact interval) on new grammar frames."
+  ],
+  "key_findings_evidence": [
+    "For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them.",
+    "On held-out formats and clues, 5 nouns retained sense-matched projected peaks in both check- points under every specified omission.",
+    "field training exceeded shuffled-label training on newly authored frames that reuse the training vocabulary by +5.50 percentage points averaged over training, with an exact interval from +2.72 to +8.39 over 10 further seeds."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "interpretability research manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  },
+  "related_software": [
+    "docxology/SEMWEFT"
+  ],
+  "license_url": "https://opensource.org/licenses/MIT"
+}

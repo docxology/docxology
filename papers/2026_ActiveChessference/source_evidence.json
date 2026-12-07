@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24837996",
+    "concept_doi": "10.5281/zenodo.24837995",
+    "artifact_doi": "10.5281/zenodo.24837996",
+    "version": "v1",
+    "url": "https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content",
+    "name": "active_chessference_paper_v1.pdf",
+    "bytes": 13522684,
+    "sha256": "d2174cccac78b2080853ba9a13c9063505b206d4be99bb2e4003018b7216755e",
+    "md5": "d17aa547d8f105a5b8da5eabbe7e686d",
+    "pages": 68,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24837996",
+    "doi": "10.5281/zenodo.24837996",
+    "conceptdoi": "10.5281/zenodo.24837995",
+    "title": "Chess as Generative Models",
+    "publication_date": "2026-12-03",
+    "version": "v1",
+    "license": {
+      "id": "mit-license"
+    },
+    "record_json_sha256": "c3333bc0352bbf6f0f6e8a203aa1905698e2f58fc22f6dbee66702cdaf5d00de",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "d69d87283a8638e4ecb4f7d4265b87260b02518414c1175a706095c2bda02c36",
+    "source_pdf_sha256": "d2174cccac78b2080853ba9a13c9063505b206d4be99bb2e4003018b7216755e",
+    "tool": "PyMuPDF",
+    "method": "All 68 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24837996 declares MIT; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

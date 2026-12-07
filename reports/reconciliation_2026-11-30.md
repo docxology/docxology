@@ -8,12 +8,12 @@ This report compares curated local counts against public authority/source indexe
 
 | Comparison | Local | Public | Relationship | Interpretation |
 | --- | ---: | ---: | --- | --- |
-| Curated bibliography vs ORCID work groups | 243 | 20 | not expected to match | The local bibliography intentionally includes presentations, courses, books, software-linked works, and local documentation. ORCID groups external works by identifier/version. |
-| Curated bibliography vs PubMed exact author records | 243 | 8 | subset | PubMed only covers biomedical/indexed literature and is a strict subset of the curated bibliography. |
-| Curated bibliography vs Crossref ORCID DOI records | 243 | 15 | subset | Crossref captures DOI records attached to the ORCID; Zenodo, books, courses, and non-DOI works may be absent or represented elsewhere. |
-| Curated bibliography vs Zenodo ORCID-linked records | 243 | 205 | overlapping sets | Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table. |
-| Catalogued docxology software vs GitHub public repository count | 177 | 178 | curated subset | SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncatalogued experiments. |
-| Catalogued AII contributions vs AII GitHub public repository count | 45 | 49 | curated subset | SOFTWARE.md lists AII repositories with docxology contributions, not every public AII repository. |
+| Curated bibliography vs ORCID work groups | 248 | 20 | not expected to match | The local bibliography intentionally includes presentations, courses, books, software-linked works, and local documentation. ORCID groups external works by identifier/version. |
+| Curated bibliography vs PubMed exact author records | 248 | 8 | subset | PubMed only covers biomedical/indexed literature and is a strict subset of the curated bibliography. |
+| Curated bibliography vs Crossref ORCID DOI records | 248 | 15 | subset | Crossref captures DOI records attached to the ORCID; Zenodo, books, courses, and non-DOI works may be absent or represented elsewhere. |
+| Curated bibliography vs Zenodo ORCID-linked records | 248 | 205 | overlapping sets | Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table. |
+| Catalogued docxology software vs GitHub public repository count | 180 | 178 | curated subset | SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncatalogued experiments. |
+| Catalogued AII contributions vs AII GitHub public repository count | 48 | 49 | curated subset | SOFTWARE.md lists AII repositories with docxology contributions, not every public AII repository. |
 
 ## Maintenance Use
 

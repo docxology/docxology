@@ -148,7 +148,7 @@ def main() -> None:
     args = parser.parse_args()
     payload = build_payload()
     payload = preserve_timestamp_when_unchanged(payload)
-    json_text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    json_text = json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
     markdown = render_report(payload)
     stale = []
     if args.check:

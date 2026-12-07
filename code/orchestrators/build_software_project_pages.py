@@ -425,7 +425,7 @@ def render_outputs(root: Path = REPO_ROOT) -> dict[Path, str]:
         "schema_version": "SoftwareProjectPages.v1",
         "pages": sorted(path.relative_to(root).as_posix() for path in outputs),
     }
-    outputs[root / MANIFEST_PATH] = json.dumps(manifest, indent=2) + "\n"
+    outputs[root / MANIFEST_PATH] = json.dumps(manifest, separators=(",", ":")) + "\n"
     return outputs
 
 

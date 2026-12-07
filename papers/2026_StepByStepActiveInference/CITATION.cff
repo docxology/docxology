@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Step-by-Step Active Inference: A modular course in Generalized Notation Notation"
+version: "1.0.0"
+date-released: 2026-11-29
+doi: 10.5281/zenodo.24664984
+url: "https://doi.org/10.5281/zenodo.24664984"
+repository-code: "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24664984"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24664984"
+    description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.24664985"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24664985"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/24664985"
+    description: "Version/download landing page (Zenodo artifact)"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference/releases/tag/v1.0.0"
+    description: "GitHub release"

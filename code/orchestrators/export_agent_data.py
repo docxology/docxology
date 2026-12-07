@@ -750,7 +750,7 @@ def render_outputs(
     generated_at: str | None = None, *, enforce_stale_checks: bool = True
 ) -> dict[Path, str]:
     return {
-        path: json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+        path: json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
         for path, payload in _render_payloads(
             generated_at, enforce_stale_checks=enforce_stale_checks
         ).items()
@@ -780,7 +780,7 @@ def main() -> None:
             for payload in payloads.values():
                 payload["generated_at"] = stamp
         outputs = {
-            path: json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+            path: json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
             for path, payload in payloads.items()
         }
     stale: list[str] = []

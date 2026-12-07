@@ -491,7 +491,7 @@ def outputs(
     ledger = _preserve_generated_at(build_ledger(), json_out=json_out)
     existing_html = html_out.read_text(encoding="utf-8") if html_out.exists() else None
     return {
-        json_out: json.dumps(ledger, indent=2, ensure_ascii=False) + "\n",
+        json_out: json.dumps(ledger, separators=(",", ":"), ensure_ascii=False) + "\n",
         html_out: reuse_on_disk_stamp(render_html(ledger), existing_html),
         md_out: render_md(ledger),
     }

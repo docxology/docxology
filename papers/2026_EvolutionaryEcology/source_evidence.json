@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24522522",
+    "concept_doi": "10.5281/zenodo.24522521",
+    "artifact_doi": "10.5281/zenodo.24522522",
+    "version": "0.1.0",
+    "url": "https://zenodo.org/api/records/24522522/files/fep_evolution-0.1.0.pdf/content",
+    "name": "fep_evolution-0.1.0.pdf",
+    "bytes": 2744905,
+    "sha256": "f0ba39cf43565b5a48aa2bd3f4f1512389893bab9043a2805382e0d000d883e7",
+    "md5": "d866587bad06c4795e3ac2d1c688e143",
+    "pages": 242,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24522522",
+    "doi": "10.5281/zenodo.24522522",
+    "conceptdoi": "10.5281/zenodo.24522521",
+    "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+    "publication_date": "2026-11-29",
+    "version": "0.1.0",
+    "license": {
+      "id": "apache2.0"
+    },
+    "record_json_sha256": "f42a98cfc9514091f8ae24368e404a63937ecdaec73cdf25c15270300decd9fc",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "394434358160ef8da78cd6d31f746d1f5f9563a2ac553702e36681b9961cff47",
+    "source_pdf_sha256": "f0ba39cf43565b5a48aa2bd3f4f1512389893bab9043a2805382e0d000d883e7",
+    "tool": "PyMuPDF",
+    "method": "All 242 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24522522 declares Apache-2.0; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

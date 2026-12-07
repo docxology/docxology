@@ -1,0 +1,123 @@
+{
+  "title": "Chess as Generative Models",
+  "version": "v1",
+  "doi": "10.5281/zenodo.24837995",
+  "doi_url": "https://doi.org/10.5281/zenodo.24837995",
+  "artifact_doi": "10.5281/zenodo.24837996",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24837996",
+  "zenodo_record": "https://zenodo.org/records/24837996",
+  "record_id": "24837996",
+  "publication_date": "2026-12-03",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "domain": "Active Inference",
+  "type": "Paper",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations. A pinned parser and family checks connect the declarations to executable agents. The measurements compare move choice, computational effort, posterior forecasts, and internal ratings within the recorded synthetic opponents and schedules.\n\nGitHub repository: https://github.com/ActiveInferenceInstitute/Active_Chessference",
+  "abstract": "Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations. A pinned parser and family checks connect the declarations to executable agents. The measurements compare move choice, computational effort, posterior forecasts, and internal ratings within the recorded synthetic opponents and schedules.\n\nGitHub repository: https://github.com/ActiveInferenceInstitute/Active_Chessference",
+  "abstract_provenance": {
+    "source": "deposited_registry_description",
+    "url": "https://zenodo.org/records/24837996",
+    "date": "2026-12-07",
+    "kind": "deposited_abstract"
+  },
+  "keywords": [
+    "active inference",
+    "chess",
+    "Generalized Notation Notation",
+    "Kriegspiel",
+    "epistemic foraging",
+    "Markov decision process"
+  ],
+  "files": [
+    {
+      "name": "SHA256SUMS",
+      "size_bytes": 212,
+      "checksum": "md5:7995af67a36b5001e12aacaf553c3d22",
+      "download_url": "https://zenodo.org/api/records/24837996/files/SHA256SUMS/content"
+    },
+    {
+      "name": "active_chessference_paper_v1.pdf",
+      "size_bytes": 13522684,
+      "checksum": "md5:d17aa547d8f105a5b8da5eabbe7e686d",
+      "download_url": "https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content"
+    },
+    {
+      "name": "active_chessference_paper_v1_source_reader.zip",
+      "size_bytes": 38886494,
+      "checksum": "md5:f3db939d976d5aa9e53d3dcaeda37d3c",
+      "download_url": "https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1_source_reader.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/Active_Chessference"
+    },
+    {
+      "type": "release",
+      "url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/Active_Chessference",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
+  "release_tag": "paper-v1",
+  "remote_primary_pdf": {
+    "name": "active_chessference_paper_v1.pdf",
+    "url": "https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content",
+    "version": "v1",
+    "record_id": "24837996",
+    "bytes": 13522684,
+    "sha256": "d2174cccac78b2080853ba9a13c9063505b206d4be99bb2e4003018b7216755e"
+  },
+  "pages": 68,
+  "pdf_sha256": "d2174cccac78b2080853ba9a13c9063505b206d4be99bb2e4003018b7216755e",
+  "license": "MIT",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "zenodo_related_identifier_mentions_release",
+    "github_release_verified"
+  ],
+  "checked_at": "2026-12-07T22:00:00Z",
+  "methods": [
+    {
+      "name": "Twelve-family GNN chess hierarchy with digest-pinned rules oracle",
+      "description": "Specifies Hexapawn, tablebase endgames (KPK/KRK/KQK), noisy perception, Kriegspiel, and full-board opponent-type models in Generalized Notation Notation backed by a digest-pinned rules oracle.",
+      "evidence": "We express these problems as a family of generative models in Generalized Notation Notation (GNN), from Hexapawn and tablebase endgames to full chess, Kriegspiel, and noisy perception."
+    },
+    {
+      "name": "Differential rule verification, objective ablations, and closed-pool ratings",
+      "description": "Audits 74,843 plies against the rules oracle, ablates KL risk vs. expected cost, and evaluates epistemic probing, metareasoning, and search cost in closed-pool matches.",
+      "evidence": "Every number is bound to a recorded run (sec. 13). The failure modes concern Kullback-Leibler risk in a win/draw/loss outcome space, and they motivate the objective the full-board model declares (sec. 6.4)."
+    }
+  ],
+  "key_findings": [
+    "Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).",
+    "In restricted Kriegspiel KRK endgames, adding epistemic information gain yielded 19 vs. 2 mates out of 30 against a seeded uniform defender.",
+    "In the closed pool, search depth spanned 382 internal Elo (99% of between-cell variance), with selective metareasoning reaching 1,052 Elo vs. 932 at fixed horizon two."
+  ],
+  "key_findings_evidence": [
+    "0 mismatches in 74,843 plies; 20 perft checks",
+    "19 vs 2 mates of 30 without information gain",
+    "In the closed rating pool, the second ply gained 299 internal Elo along the tested depth sequence."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "computational modeling manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  },
+  "related_software": [
+    "ActiveInferenceInstitute/Active_Chessference"
+  ],
+  "license_url": "https://opensource.org/licenses/MIT"
+}

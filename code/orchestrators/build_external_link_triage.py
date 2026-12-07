@@ -135,7 +135,7 @@ def outputs(
     date = source_date(repo_root / payload["source"])
     return {
         repo_root / "reports" / f"external_links_triage_{date}.json": json.dumps(
-            payload, indent=2, ensure_ascii=False
+            payload, separators=(",", ":"), ensure_ascii=False
         )
         + "\n",
         repo_root / "reports" / f"external_links_triage_{date}.md": markdown,

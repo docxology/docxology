@@ -223,7 +223,7 @@ def render(generated_at: str | None = None) -> str:
         "passing": sum(1 for r in results if r["ok"]),
         "results": results,
     }
-    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
 
 
 def main() -> None:

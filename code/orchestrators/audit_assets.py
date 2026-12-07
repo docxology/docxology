@@ -131,7 +131,7 @@ def render(generated_at: str | None = None) -> str:
         "largest": sorted(assets, key=lambda item: item["bytes"], reverse=True)[:20],
         "over_budget": warnings,
     }
-    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
 
 
 def main() -> None:

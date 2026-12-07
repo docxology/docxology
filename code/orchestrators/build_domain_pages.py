@@ -85,7 +85,7 @@ DOMAINS = [
         short_title="Active Inference",
         description="Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.",
         domains=("🧠",),
-        featured_work_numbers=(73, 36, 40, 113, 56, 143, 98, 48, 23, 110, 210, 238),
+        featured_work_numbers=(73, 36, 40, 113, 56, 143, 98, 48, 242, 243, 249, 250),
         repo_names=(
             "active_inference",
             "active_torchference",
@@ -98,6 +98,10 @@ DOMAINS = [
             "OPH-FEP-Synergetics",
             "CEREBRUM",
             "cognitive",
+            "FEP_Evolution",
+            "Step_By_Step_Active_Inference",
+            "Active_Chessference",
+            "Active_Cardference",
         ),
         learning_path=(
             "Read the comprehensive <a href='active-inference.html'>Active Inference &amp; Free Energy Principle Tutorial</a>.",
@@ -177,7 +181,7 @@ DOMAINS = [
         short_title="Computational",
         description="Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.",
         domains=("💻",),
-        featured_work_numbers=(1, 26, 15, 14, 206, 187, 188, 192, 151, 152, 212, 239),
+        featured_work_numbers=(1, 26, 15, 14, 206, 239, 240, 244, 247, 248, 251, 252),
         repo_names=(
             "template",
             "mdkv",
@@ -189,6 +193,13 @@ DOMAINS = [
             "biology_textbook",
             "biol-1",
             "biol-8",
+            "FOLIO",
+            "h3-dymaxion",
+            "Frontier_Studio",
+            "py-CIPro",
+            "CallSigner",
+            "SEMWEFT",
+            "FieldShifter",
         ),
         learning_path=(
             "Explore the principles of verifiable open research in <a href='cite-verify.html'>AI Provenance &amp; Verification Architecture</a>.",
@@ -293,6 +304,7 @@ SYNERGETICS_REPOSITORIES = (
     "Cascadian_Synergetics",
     "h3-dymaxion",
     "OPH-FEP-Synergetics",
+    "py-CIPro",
 )
 
 
@@ -343,7 +355,7 @@ def page_head(
         crumb_html = "\n" + render_breadcrumb(breadcrumb)
         blocks.append(breadcrumb_list_jsonld(breadcrumb))
     jsonld_html = "".join(
-        f'    <script type="application/ld+json">\n{json.dumps(b, indent=4, ensure_ascii=False)}\n    </script>\n'
+        f'    <script type="application/ld+json">\n{json.dumps(b, separators=(",", ":"), ensure_ascii=False)}\n    </script>\n'
         for b in blocks
     )
     return f"""<!DOCTYPE html>

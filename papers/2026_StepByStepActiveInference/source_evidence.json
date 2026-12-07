@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24664985",
+    "concept_doi": "10.5281/zenodo.24664984",
+    "artifact_doi": "10.5281/zenodo.24664985",
+    "version": "1.0.0",
+    "url": "https://zenodo.org/api/records/24664985/files/step-by-step-active-inference.pdf/content",
+    "name": "step-by-step-active-inference.pdf",
+    "bytes": 5159564,
+    "sha256": "b3e9aad7417685032a53aade7a50fbe362d5b9b8c291d7b41e2d2e156e708880",
+    "md5": "8a5f17a73a4c1d0d90a0fe4f90a7c2c2",
+    "pages": 61,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24664985",
+    "doi": "10.5281/zenodo.24664985",
+    "conceptdoi": "10.5281/zenodo.24664984",
+    "title": "Step-by-Step Active Inference: A modular course in Generalized Notation Notation",
+    "publication_date": "2026-11-29",
+    "version": "1.0.0",
+    "license": {
+      "id": "cc-by-nc-sa-4.0"
+    },
+    "record_json_sha256": "a51e303c6e75bf046178cc9786dd4e77be08f2f52d3dd272c82c8936dc610605",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "044d6a09cb8c5d0b6b386df5c5f40e8140dc4c787620a84c9060844c1332010a",
+    "source_pdf_sha256": "b3e9aad7417685032a53aade7a50fbe362d5b9b8c291d7b41e2d2e156e708880",
+    "tool": "PyMuPDF",
+    "method": "All 61 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24664985 declares CC-BY-NC-SA-4.0; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

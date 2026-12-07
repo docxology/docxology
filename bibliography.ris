@@ -966,7 +966,7 @@ DO  - 10.5281/zenodo.10447642
 UR  - https://doi.org/10.5281/zenodo.10447642
 KW  - Media & Teaching
 KW  - Course
-N1  - Catalog row 64; docs: not available
+N1  - Catalog row 64; docs: papers/2023_TranscriptPhysicsInformationProcessing/
 ER  -
 
 TY  - JOUR
@@ -2318,7 +2318,7 @@ DO  - 10.5281/zenodo.5034808
 UR  - https://doi.org/10.5281/zenodo.5034808
 KW  - Cognitive Security
 KW  - Paper
-N1  - Catalog row 161; docs: not available
+N1  - Catalog row 161; docs: papers/2021_KnowledgeManagementArchipelago/
 ER  -
 
 TY  - JOUR
@@ -3321,7 +3321,7 @@ N1  - Catalog row 239; docs: papers/2026_CrossTalk_on_the_Page/
 ER  -
 
 TY  - JOUR
-AU  - Friedman, Daniel
+AU  - Friedman, Daniel Ari
 PY  - 2026
 TI  - py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
 T2  - Zenodo
@@ -3349,11 +3349,11 @@ AU  - Friedman, Daniel Ari
 PY  - 2026
 TI  - Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
 T2  - Zenodo
-DO  - 10.5281/zenodo.24522522
-UR  - https://doi.org/10.5281/zenodo.24522522
+DO  - 10.5281/zenodo.24522521
+UR  - https://doi.org/10.5281/zenodo.24522521
 KW  - Active Inference
 KW  - Book
-N1  - Catalog row 242; docs: not available
+N1  - Catalog row 242; docs: papers/2026_EvolutionaryEcology/
 ER  -
 
 TY  - ELEC
@@ -3361,11 +3361,11 @@ AU  - Friedman, Daniel Ari
 PY  - 2026
 TI  - Step-by-Step Active Inference: A modular course in Generalized Notation Notation
 T2  - Zenodo
-DO  - 10.5281/zenodo.24664985
-UR  - https://doi.org/10.5281/zenodo.24664985
+DO  - 10.5281/zenodo.24664984
+UR  - https://doi.org/10.5281/zenodo.24664984
 KW  - Active Inference
 KW  - Course
-N1  - Catalog row 243; docs: not available
+N1  - Catalog row 243; docs: papers/2026_StepByStepActiveInference/
 ER  -
 
 TY  - JOUR
@@ -3399,8 +3399,8 @@ AU  - Friedman, Daniel Ari
 PY  - 2026
 TI  - Rendering H3 Cells on Mercator and Dymaxion Maps
 T2  - Zenodo (preprint)
-DO  - 10.5281/zenodo.24796567
-UR  - https://doi.org/10.5281/zenodo.24796567
+DO  - 10.5281/zenodo.24796566
+UR  - https://doi.org/10.5281/zenodo.24796566
 KW  - Computational
 KW  - Paper
 N1  - Catalog row 246; docs: papers/2026_H3Dymaxion/
@@ -3411,9 +3411,69 @@ AU  - Friedman, Daniel Ari
 PY  - 2026
 TI  - FOLIO for Exact Citation and Traceable Review
 T2  - Zenodo (preprint)
-DO  - 10.5281/zenodo.24803915
-UR  - https://doi.org/10.5281/zenodo.24803915
+DO  - 10.5281/zenodo.24803914
+UR  - https://doi.org/10.5281/zenodo.24803914
 KW  - Computational
 KW  - Paper
 N1  - Catalog row 247; docs: papers/2026_FOLIO/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Portable Record References with CallSigner
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24908939
+UR  - https://doi.org/10.5281/zenodo.24908939
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 248; docs: papers/2026_CallSigner/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Chess as Generative Models
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24837995
+UR  - https://doi.org/10.5281/zenodo.24837995
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 249; docs: papers/2026_ActiveChessference/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Active Inference at the Card Table
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24837981
+UR  - https://doi.org/10.5281/zenodo.24837981
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 250; docs: papers/2026_ActiveCardference/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24910333
+UR  - https://doi.org/10.5281/zenodo.24910333
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 251; docs: papers/2026_SEMWEFT/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - FieldShifter: Directed research transfer across 31 fields
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.24878254
+UR  - https://doi.org/10.5281/zenodo.24878254
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 252; docs: papers/2026_FieldShifter/
 ER  -

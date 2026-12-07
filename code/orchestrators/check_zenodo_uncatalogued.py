@@ -100,6 +100,10 @@ KNOWN_STALE_RECORD_IDS = {
     "22667290",  # EvoJump v0.5.2 canonical curated deposit per R80 (software-catalog acceptance); work represented by the software row and paper row #12 (concept 10.5281/zenodo.17229924)
     "22667291",  # EvoJump v0.5.2 GitHub-Zenodo automated integration archive per R81 (superseded); kept record is 22667290
     "22760881",  # CCD software revision archive v2.6.0 (supplement to paper row #112, concept 10.5281/zenodo.19695259); code catalogued as cognitive_case_diagrams — same class as 22666981
+    "24948911",  # docxology v2026.12.07 self-archive software release; excluded profile repo, intentionally no bibliography row.
+    "24636916",  # template_advanced_literature_review v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
+    "24625811",  # template_bioinformatics_project v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
+    "24638642",  # thanks_for_nothing v0.11.1 GitHub-Zenodo automated integration archive duplicating kept paper row #229 (concept 10.5281/zenodo.23402516).
 }
 
 # These records are intentionally cited by their version DOI because each is
@@ -578,7 +582,7 @@ def write_report(
     )
     out = repo_root / "reports" / OUT.name
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    out.write_text(json.dumps(report, separators=(",", ":")) + "\n", encoding="utf-8")
     return out
 
 

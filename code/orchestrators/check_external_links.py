@@ -499,7 +499,7 @@ def main() -> None:
     payload = build_report(args.timeout, args.workers, args.limit or None)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
     print(f"wrote external link report: {payload['ok']}/{payload['checked_urls']} ok")
 

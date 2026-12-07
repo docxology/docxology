@@ -5,7 +5,8 @@ description: "The preprint compares how the same H3 cells are drawn on tiled Mer
 tags: ["h3", "cartography", "mercator", "dymaxion", "map-distortion", "geospatial-sampling"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Rendering H3 Cells on Mercator and Dymaxion Maps*. Zenodo (preprint)."
-doi: "10.5281/zenodo.24796567"
+doi: "10.5281/zenodo.24796566"
+artifact_doi: "10.5281/zenodo.24796567"
 ---
 
 # Rendering H3 Cells on Mercator and Dymaxion Maps
@@ -20,13 +21,18 @@ This work addresses topics in **Computational**: H3, cartography, Mercator, Dyma
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Coordinate-order interface specification and round-trip grid testing** — Separates Leaflet/H3 latitude-first boundaries from D3/GeoJSON longitude-first coordinates and tests point projection round-trip residuals across a 2,376-point grid and six cities.
+- **Bounded viewport sampling comparison and spherical tangent distortion probes** — Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.
+- At the antimeridian at resolution 4, 101 of 121 endpoint-grid probes had centers inside the window against 3,497 reference centers (83.5% center precision, 2.89% recall; 3.46% with midpoint probes).
+- Distortion stencils filter step-size sensitivity (>0.001 relative Frobenius difference between h=0.05° and h=0.025°) to separate local Jacobian stretch from globe-scale cell area.
+
+Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
 ## Related Works
 
@@ -36,10 +42,11 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 
 Verification points for this work:
 
-- Canonical DOI: 10.5281/zenodo.24796567
+- Canonical DOI: 10.5281/zenodo.24796566
 - PDF SHA-256: a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff
-- Pairing confidence: unknown
-- Last checked: 2026-12-06T00:00:00Z
+- Pairing confidence: strong
+- Last checked: 2026-12-07T22:00:00Z
+- Artifact DOI: 10.5281/zenodo.24796567
 
 ## Prerequisites
 
@@ -51,6 +58,6 @@ Verification points for this work:
 
 When working with this paper:
 
-1. Reference the DOI for citation: `10.5281/zenodo.24796567`
-2. Consult the published source for the methods before reusing this work.
+1. Reference the DOI for citation: `10.5281/zenodo.24796566`
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

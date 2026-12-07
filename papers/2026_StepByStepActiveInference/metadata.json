@@ -1,0 +1,118 @@
+{
+  "title": "Step-by-Step Active Inference: A modular course in Generalized Notation Notation",
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.24664984",
+  "doi_url": "https://doi.org/10.5281/zenodo.24664984",
+  "artifact_doi": "10.5281/zenodo.24664985",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24664985",
+  "zenodo_record": "https://zenodo.org/records/24664985",
+  "record_id": "24664985",
+  "publication_date": "2026-11-29",
+  "resource_type": {
+    "title": "Lesson",
+    "type": "lesson"
+  },
+  "domain": "Active Inference",
+  "type": "Course",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Step-by-Step Active Inference is a runnable course that follows Smith, Friston, and Whyte's 2022 tutorial on active inference (Journal of Mathematical Psychology 107, 102632). It starts with two hidden causes and one observation, then works through explore–exploit decisions, learning, hierarchical auditory inference, and behavioral model fitting. Every model is written in Generalized Notation Notation (GNN), and the manuscript links each calculation to its model inputs and inference traces.\n\nThe record holds the PDF edition and the complete course bundle: the HTML edition, GNN models, figures, tables, inference traces, summaries, and the reference outputs used to check the Python implementation against the pinned SPM12 solver in GNU Octave.\n\nLicense. The course text, models, figures, tables, traces, and summaries are licensed under CC BY-NC-SA 4.0. The software in the bundle is licensed under GPL-2.0-or-later. The source tutorial is published under CC BY-NC-ND 4.0 and remains its authors' work; these licenses cover the course's own text, models, and figures, not the article or the authors' scripts.\n\nSource. The repository that builds this edition is https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference; release v1.0.0 carries the same PDF and bundle as this record.",
+  "abstract": "Step-by-Step Active Inference is a runnable course that follows Smith, Friston, and Whyte's 2022 tutorial on active inference (Journal of Mathematical Psychology 107, 102632). It starts with two hidden causes and one observation, then works through explore–exploit decisions, learning, hierarchical auditory inference, and behavioral model fitting. Every model is written in Generalized Notation Notation (GNN), and the manuscript links each calculation to its model inputs and inference traces.\n\nThe record holds the PDF edition and the complete course bundle: the HTML edition, GNN models, figures, tables, inference traces, summaries, and the reference outputs used to check the Python implementation against the pinned SPM12 solver in GNU Octave.\n\nLicense. The course text, models, figures, tables, traces, and summaries are licensed under CC BY-NC-SA 4.0. The software in the bundle is licensed under GPL-2.0-or-later. The source tutorial is published under CC BY-NC-ND 4.0 and remains its authors' work; these licenses cover the course's own text, models, and figures, not the article or the authors' scripts.\n\nSource. The repository that builds this edition is https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference; release v1.0.0 carries the same PDF and bundle as this record.",
+  "abstract_provenance": {
+    "source": "deposited_registry_description",
+    "url": "https://zenodo.org/records/24664985",
+    "date": "2026-12-07",
+    "kind": "deposited_abstract"
+  },
+  "keywords": [
+    "active inference",
+    "free energy principle",
+    "Generalized Notation Notation",
+    "partially observable Markov decision process",
+    "computational psychiatry",
+    "course",
+    "reproducible research",
+    "SPM12"
+  ],
+  "files": [
+    {
+      "name": "step-by-step-gnn.zip",
+      "size_bytes": 36732944,
+      "checksum": "md5:6db28cf90074362378dbe6e7a9941d7b",
+      "download_url": "https://zenodo.org/api/records/24664985/files/step-by-step-gnn.zip/content"
+    },
+    {
+      "name": "step-by-step-active-inference.pdf",
+      "size_bytes": 5159564,
+      "checksum": "md5:8a5f17a73a4c1d0d90a0fe4f90a7c2c2",
+      "download_url": "https://zenodo.org/api/records/24664985/files/step-by-step-active-inference.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference"
+    },
+    {
+      "type": "release",
+      "url": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference/releases/tag/v1.0.0"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/Step_By_Step_Active_Inference",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference/releases/tag/v1.0.0",
+  "release_tag": "v1.0.0",
+  "remote_primary_pdf": {
+    "name": "step-by-step-active-inference.pdf",
+    "url": "https://zenodo.org/api/records/24664985/files/step-by-step-active-inference.pdf/content",
+    "version": "1.0.0",
+    "record_id": "24664985",
+    "bytes": 5159564,
+    "sha256": "b3e9aad7417685032a53aade7a50fbe362d5b9b8c291d7b41e2d2e156e708880"
+  },
+  "pages": 61,
+  "pdf_sha256": "b3e9aad7417685032a53aade7a50fbe362d5b9b8c291d7b41e2d2e156e708880",
+  "license": "CC-BY-NC-SA-4.0",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "zenodo_related_identifier_mentions_release",
+    "github_release_verified"
+  ],
+  "checked_at": "2026-12-07T22:00:00Z",
+  "methods": [
+    {
+      "name": "GNN-validated progressive discrete active-inference modules",
+      "description": "Translates the Smith, Friston, and Whyte (2022) tutorial progression into normalized Generalized Notation Notation (GNN) models with JSON Lines step traces and dimension checks.",
+      "evidence": "The pinned GNN extractor reads the model declarations and checks that every likelihood, transition, and prior is a normalized distribution."
+    },
+    {
+      "name": "Pinned Octave SPM parity crosswalk and controlled parameter/model recovery",
+      "description": "Maps every course formula and trace back to the pinned SPM solver, compares fixed vs. free learning-rate evidence, and diagnoses identifiability via parameter and model recovery.",
+      "evidence": "The parity appendix identifies the quanti- ties, matching inputs, and tolerances used in comparisons with the pinned SPM solver in Octave [Smith et al., 2021]."
+    }
+  ],
+  "key_findings": [
+    "On the reversal-learning demonstration history, freeing the learning-rate parameter improved mode log-likelihood (-13.65 vs. -13.75) while lowering approximate log evidence (-17.34 vs. -17.29).",
+    "Scaling initial context prior concentrations 4x from (0.25, 0.25) to (1, 1) slowed trial-2 prior adaptation from 0.75 to 0.60 and changed hint counts from 24 to 26 under replayed RNG variates.",
+    "Course modules cover static Bayesian inversion, two-step policy selection, Dirichlet learning, hierarchical auditory inference, and parametric empirical Bayes group averaging."
+  ],
+  "key_findings_evidence": [
+    "On the default demonstration history the log likelihood at the fitted mode is about −13.75 with a fixed rate and −13.65 with the rate fitted. The approximate log evidences are about −17.29 and −17.34, respectively.",
+    "In the supplied example both models start at 0.5 for the left context. On trial 2 their priors are about 0.75 for the baseline and 0.60 for the edited model. The full histories contain 24 and 26 hints, respectively.",
+    "The source passes the six three-parameter first-level posteriors to PEB."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "executable educational course",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  },
+  "related_software": [
+    "ActiveInferenceInstitute/Step_By_Step_Active_Inference"
+  ],
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+}

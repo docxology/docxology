@@ -4,7 +4,7 @@
 
 **Daniel Ari Friedman** (2026) · *Zenodo (preprint)*
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24803915-blue)](https://doi.org/10.5281/zenodo.24803915)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24803914-blue)](https://doi.org/10.5281/zenodo.24803914)
 
 ---
 
@@ -28,13 +28,16 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 
 - GitHub repository: [docxology/FOLIO](https://github.com/docxology/FOLIO)
 - GitHub release: [manuscript-v1](https://github.com/docxology/FOLIO/releases/tag/manuscript-v1)
-- DOI: [10.5281/zenodo.24803915](https://doi.org/10.5281/zenodo.24803915)
+- DOI: [10.5281/zenodo.24803914](https://doi.org/10.5281/zenodo.24803914)
+- Artifact DOI: [10.5281/zenodo.24803915](https://doi.org/10.5281/zenodo.24803915)
+- Zenodo record: [https://zenodo.org/records/24803915](https://zenodo.org/records/24803915)
+- Current PDF (Zenodo, version 1): [FOLIO-Manuscript.pdf](https://zenodo.org/api/records/24803915/files/FOLIO-Manuscript.pdf/content)
 - PDF download: [FOLIO-Manuscript.pdf](https://github.com/docxology/FOLIO/releases/download/manuscript-v1/FOLIO-Manuscript.pdf)
 - PDF SHA-256: 5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8
 
 ## Citation
 
-> Daniel Ari Friedman (2026). *FOLIO for Exact Citation and Traceable Review*. Zenodo (preprint). DOI: 10.5281/zenodo.24803915. URL: https://doi.org/10.5281/zenodo.24803915.
+> Daniel Ari Friedman (2026). *FOLIO for Exact Citation and Traceable Review*. Zenodo (preprint). DOI: 10.5281/zenodo.24803914. URL: https://doi.org/10.5281/zenodo.24803914.
 
 ## Related
 
