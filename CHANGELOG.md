@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 (`2026.12.07.1`) — Thin-work enrichment, new Zenodo/GitHub releases, and JSON compaction
+
+- Catalog new Zenodo and GitHub releases across Active Inference, computational geometry, and provenance tooling: works #242 (`2026_EvolutionaryEcology`), #243 (`2026_StepByStepActiveInference`), #248 (`2026_CallSigner`), #249 (`2026_ActiveChessference`), #250 (`2026_ActiveCardference`), #251 (`2026_SEMWEFT`), and #252 (`2026_FieldShifter`), expanding the bibliography to 248 works, curated software to 228 entries, and indexed paper folders to 233.
+- Integrate and verify thin works #161 (`2021_KnowledgeManagementArchipelago`) and #64 (`2023_TranscriptPhysicsInformationProcessing`) from PDF primary sources (superseding PR #114) and add literal page-indexed `full_text.md` and `source_evidence.json` for #240 (`2026_PyCIPro`), #244 (`2026_FrontierStudio`), #245 (`2026_FrontierHandbook`), and #246 (`2026_H3Dymaxion`).
+- Add the `exact-provenance-and-geometry` guided research trail, register permanent work identifiers and verified DataCite/document authors (`data/work-authors.json`), resolve 2026 William Blake text reviews (`data/blake-review.json`), and refresh `public_source_snapshot_2026-12-07.json`, `reconciliation_2026-12-07.md`, and `external_links_triage_2026-12-07.*`.
+- Compact generated JSON/JSON-LD outputs (`separators=(",", ":")`) across work/video/artwork/software/external-link exporters to hold the Pages projection at `929.6 MiB` (`928.47 MiB` artifact budget) below the `930 MiB` threshold, and update release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`).
+
 ## 2026-12-07 — 2026 full-text extraction, schema parity, and discovery updates
 
 - Extract literal page-indexed full text and verified methods, findings, and domain classifications for 2026 papers (`2026_ActiveInferenceLanguage` and `2026_CoordinatingField` `full_text.md`, plus updated `metadata.json` across 2026 works), bringing local full-text coverage to 216 of 243 works.
