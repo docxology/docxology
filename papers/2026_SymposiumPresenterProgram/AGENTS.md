@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Compiled presenter-program curation with explicit public-abstract status tracking, Cross-session thematic organization across workshops, panels, and talks
+- Identifies findings: The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC)., Session 7 schedules two dedicated Working Groups sessions (Opening & Charter on November 12; Outcomes & Next Steps on November 13) aligned with the Coordinating the Field working-group proposal., Contributions span computational psychiatry, continuous-state cpomdp workshops, embodied language modeling, formal consciousness comparison, and Active Inference governance.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

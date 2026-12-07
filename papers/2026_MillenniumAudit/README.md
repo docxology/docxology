@@ -1,6 +1,6 @@
 <!-- docxology:generated-document README.md; ownership=explicit-manifest -->
 
-# 📄 Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
+# 🔍 Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 

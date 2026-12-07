@@ -72,5 +72,35 @@
   "primary_pdf": "active_assembly_theory_and_practice_combined.pdf",
   "pdf_sha256": "b561d54eb82b309ab32e3ef13e6ad1e5aec99eeb11b6ce033b64d88be6ccf99c",
   "artifact_doi": "10.5281/zenodo.23484108",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.23484108"
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.23484108",
+  "domain": "Computational",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Capstone static decode and bounded Unicorn emulation to typed observations",
+      "description": "Decodes transparent x86-64 fixtures using Capstone, executes them under bounded Unicorn emulation, and maps outputs to typed observations distinguishing missing, unseen, and unsupported evidence.",
+      "evidence": "transparent x86-64 fixtures are decoded with Capstone, traced under bounded Unicorn emulation, and mapped to typed observations that distinguish missing, unseen, and unsupported evidence."
+    },
+    {
+      "name": "Dual-backend GNN specification in pymdp and native Julia/RxInfer",
+      "description": "Specifies passive-phase and prospective sensor models in Generalized Notation Notation (GNN) whose tensors drive both pymdp execution and a native categorical Julia/RxInfer companion.",
+      "evidence": "Two Generalized Notation Notation (GNN) specifications define passive-phase and prospective sensor models whose tensors drive real pymdp execution. A native categorical Julia/RxInfer companion consumes the passive model’s same parameters"
+    }
+  ],
+  "key_findings": [
+    "In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation.",
+    "For the normalized categorical tree model, the native Julia/RxInfer Bethe free energy matches the exact scaled-forward negative log evidence, and stepwise register/flag checks agree across 4 of 4 steps and 12 of 12 modeled flag comparisons.",
+    "Under the fixed informative likelihood over the 10-fixture corpus, the memoryless per-step decoder outperforms the temporal filter, whereas temporal filtering shows advantages only under synthetic observation ambiguity; the quotient benchmark spans 64 transformation families and 4,096 rows."
+  ],
+  "key_findings_evidence": [
+    "Panel A shows the first policy probabilities: idle = 0.263, static = 0.261, dynamic = 0.476. The deterministic Agent selects dynamic before acquisition.",
+    "For this normalized tree model, the resulting Bethe free energy agrees with the independent scaled-forward value",
+    "At the fixed informative likelihood, the memoryless decoder outperforms the temporal filter; temporal advantages appear under synthetic observation ambiguity."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "software methods manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

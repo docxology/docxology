@@ -8,7 +8,7 @@ Each item has a stable ID, priority, owner, trigger, deliverable, acceptance
 criteria, and dependencies. Re-review this file before each public release.
 
 - Status: active backlog
-- Last reviewed: 2026-11-30; only unfinished work and recurring checks remain.
+- Last reviewed: 2026-12-06; only unfinished work and recurring checks remain.
   Completed implementation and source-review history lives in CHANGELOG.md and
   the linked dated reports. Effort estimates below are separate from priority.
 
@@ -133,7 +133,12 @@ Recurring checks below are operating obligations, not unfinished feature work.
   extract and summarize from those sources. Direct publisher/registry checks
   found no accessible licensed full text. Distribution copies remain unavailable;
   do not infer redistribution permission. Unsupported seed content has been
-  cleared; the meditation chapter retains a labeled publisher synopsis.
+  cleared; the meditation chapter retains a labeled publisher synopsis. Several
+  newly cataloged 2026 software-linked/preprint works (`2026_FOLIO`, `2026_PyCIPro`,
+  `2026_FrontierStudio`, `2026_FrontierHandbook`, `2026_H3Dymaxion`,
+  `2026_RenderingH3CellsMercator`) also await source full-text extraction in
+  `reports/source_coverage_*.md`; 2026 papers with committed full-text extractions
+  now carry verified `metadata.json` methods, findings, and domain classifications.
 - Authorship questions for **#29** SUMO and **#33** Digital Twins are resolved:
   retain Scott Ryan Maybell in the registered SUMO creators and R.J. Cordes
   as Digital Twins first author. The representative list is not inferred to
@@ -240,10 +245,10 @@ Recurring checks below are operating obligations, not unfinished feature work.
   - Submit **Validate fix** for the 404 bucket once the retired-key work stubs
     (049, 193) are confirmed live. The three pruned QA manifests are accepted
     permanent 404s.
-  - Editorial: about 20 work pages without in-repository full text have fewer
-    than 350 words; enrich them only from acquired, reviewed sources. Decide
-    whether domain pages should surface the newest catalogue additions (their
-    "Selected Works" order currently favours lower identifiers within a year).
+  - Editorial: work pages without in-repository full text (tracked in
+    `reports/source_coverage_*.md`) remain thin when only bibliography metadata is
+    present (domain-page "Selected Works" order currently favours lower identifiers
+    within a year).
   - Continue selective **Request indexing** for indexable canonical work and
     video pages, spread across days for the quota; never the noindex `videos/`
     index or redirect stubs. Recheck Page indexing weekly and retain the

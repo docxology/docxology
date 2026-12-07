@@ -7,7 +7,7 @@
 > Wikidata: https://www.wikidata.org/wiki/Q138781444
 > This repository is the public research and software index for Daniel Ari Friedman. It collects a curated bibliography, paper folders with README/AGENTS/SKILL documentation, software catalogs, collaborator maps, media references, public identifiers, and website metadata.
 
-Each paper folder under `papers/` may contain `full_text.md` (full page-level text extraction from the PDF or ODT/DOCX/PPTX source) and an `images/` subdirectory (extracted figures and images). Current totals are generated in `data/current-counts.json`; the latest snapshot records 224 paper folders, 214 full-text extractions, 145 image galleries, and 8,959 extracted images. Use `full_text.md` for full-text search, reading, and citation within agent workflows.
+Each paper folder under `papers/` may contain `full_text.md` (full page-level text extraction from the PDF or ODT/DOCX/PPTX source) and an `images/` subdirectory (extracted figures and images). Current totals are generated in `data/current-counts.json`; the latest snapshot records 224 paper folders, 216 full-text extractions, 146 image galleries, and 9,004 extracted images. Use `full_text.md` for full-text search, reading, and citation within agent workflows.
 
 ## Use These Pages First
 
@@ -16,7 +16,7 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Media & Talks: https://danielarifriedman.com/media.html
 - Agentic discovery map: https://danielarifriedman.com/discovery.html
 - Stable agent route manifest: https://danielarifriedman.com/data/agent-index.json
-- Manifest schema registry: `data/agent-index.json` → `schemas` (manifest 1.5, registry 1.5); it documents Work, SoftwareRepository, Repository, ArtworkIndex, VisualArtwork, VideoIndex, VideoObject, Person, Organization, ResumeData, WorkEnrichment, DataCatalog, ClaimWithEvidence, SearchResult, ScholarVerificationReceipt, CoverageException, RepositoryClassification, ReconciliationReport, GeneratedManifest, ReproducibilityLedger, GeneratedReport, PagesArtifactManifest, and ReleaseIntegrity fields. Every `datasets` entry now resolves to a documented schema, and the machine manifest is a superset of the human export hub at `/exports.html`.
+- Manifest schema registry: `data/agent-index.json` → `schemas` (manifest 1.6, registry 1.6); it documents Work, SoftwareRepository, Repository, ArtworkIndex, VisualArtwork, VideoIndex, VideoObject, Person, Organization, ResumeData, WorkEnrichment, DataCatalog, ClaimWithEvidence, SearchResult, ScholarVerificationReceipt, CoverageException, RepositoryClassification, ReconciliationReport, GeneratedManifest, ReproducibilityLedger, GeneratedReport, PagesArtifactManifest, and ReleaseIntegrity fields. Every `datasets` entry resolves to a documented schema, and the machine manifest mirrors the export catalog at `/exports.html` and `/catalog.html`.
 - Human search page: https://danielarifriedman.com/search.html
 - OpenSearch descriptor: https://danielarifriedman.com/opensearch.xml
 - Agent start guide: https://github.com/docxology/docxology/blob/main/AGENT_START.md
@@ -44,6 +44,8 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Art collection — Active Inference: https://danielarifriedman.com/art-collections/active-inference.html
 - Art collection — Americana & Seals: https://danielarifriedman.com/art-collections/americana-seals.html
 - Per-work pages index: https://danielarifriedman.com/works/
+- Per-work year archives: https://danielarifriedman.com/works/years/
+- Reproducibility ledger: https://danielarifriedman.com/reproducibility.html
 - Bibliography source table: https://github.com/docxology/docxology/blob/main/pages/BIBLIOGRAPHY.md
 - Software catalog: https://danielarifriedman.com/software.html
 - Full repository inventory: https://danielarifriedman.com/repositories.html
@@ -86,6 +88,12 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Claims JSON: https://danielarifriedman.com/data/claims.json
 - Resume JSON: https://danielarifriedman.com/data/resume.json
 - Reconciliation JSON: https://danielarifriedman.com/data/reconciliation.json
+- Work identifiers JSON: https://danielarifriedman.com/data/work-identifiers.json
+- Reproducibility ledger JSON: https://danielarifriedman.com/data/reproducibility.json
+- Coverage exceptions JSON: https://danielarifriedman.com/data/coverage-exceptions.json
+- Repository classification JSON: https://danielarifriedman.com/data/repository-classification.json
+- Pages artifact manifest JSON: https://danielarifriedman.com/data/pages-artifact-manifest.json
+- Release integrity JSON: https://danielarifriedman.com/data/release-integrity.json
 - Work enrichment JSON: https://danielarifriedman.com/data/work-enrichment.json
 - Generated-file manifest: https://danielarifriedman.com/GENERATED.md
 - Generated-file manifest JSON: https://danielarifriedman.com/data/generated-manifest.json
@@ -97,10 +105,10 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Public-source snapshot: https://github.com/docxology/docxology/blob/main/reports/public_source_snapshot_2026-11-30.json
 - Public-source inventory: https://github.com/docxology/docxology/blob/main/reports/public_source_inventory_2026-11-30.json
 - Reconciliation report: https://github.com/docxology/docxology/blob/main/reports/reconciliation_2026-11-30.md
-- External-link report: https://github.com/docxology/docxology/blob/main/reports/external_links_2026-12-04.json
-- External-link triage: https://github.com/docxology/docxology/blob/main/reports/external_links_triage_2026-12-04.md
-- Asset-size report: https://github.com/docxology/docxology/blob/main/reports/asset_size_2026-12-04.json
-- Static accessibility report: https://github.com/docxology/docxology/blob/main/reports/accessibility_static_2026-12-04.json
+- External-link report: https://github.com/docxology/docxology/blob/main/reports/external_links_2026-12-07.json
+- External-link triage: https://github.com/docxology/docxology/blob/main/reports/external_links_triage_2026-12-07.md
+- Asset-size report: https://github.com/docxology/docxology/blob/main/reports/asset_size_2026-12-07.json
+- Static accessibility report: https://github.com/docxology/docxology/blob/main/reports/accessibility_static_2026-12-07.json
 - Visual QA manifest: https://github.com/docxology/docxology/blob/main/reports/visual-qa/2026-10-05/manifest.json
 
 ## Public Crawl Policy

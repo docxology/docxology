@@ -197,7 +197,7 @@ def run_report() -> dict:
 
             def no_javascript_fallback() -> dict:
                 routes = {
-                    "publications.html": "canonical work index",
+                    "publications.html": "publication year archives",
                     "art.html": "full artwork data export",
                     "videos.html": "static video index",
                 }

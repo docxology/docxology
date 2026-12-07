@@ -120,5 +120,35 @@
     "title_overlap"
   ],
   "primary_pdf": "ActiveInferenceSynthetic_Revised.pdf",
-  "scientific_package_version": "0.5.0"
+  "scientific_package_version": "0.5.0",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Executable finite categorical and continuous Gaussian dynamical models",
+      "description": "Implements compact Python and GNN demonstrations contrasting variational free energy belief descent against exact closed-form Bayes, expected free energy policy scoring, and equilibrium versus non-equilibrium Ornstein-Uhlenbeck drift regimes.",
+      "evidence": "Finite categorical examples make Bayesian conditioning, variational free energy, expected free energy, policy planning, and observation-contingent commitments executable."
+    },
+    {
+      "name": "Pinned Lean 4 formal import verification (FepSketches / fep_formal)",
+      "description": "Imports checked real-valued theorems on orthogonal solenoidal flow, detailed balance, entropy production, and finite KL/VFE/EFE bounds from a pinned revision of ActiveInferenceInstitute/fep_formal.",
+      "evidence": "The immutable FepSketches dependency remains revision 99276926 of ActiveInferenceInstitute/fep_formal."
+    }
+  ],
+  "key_findings": [
+    "Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.",
+    "Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies.",
+    "Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production."
+  ],
+  "key_findings_evidence": [
+    "Along the same descent the free energy 𝐹 [𝑞𝑡] falls monotonically to the surprise − ln 𝑝(𝑠) (dashed) that it bounds; the shaded gap is exactly KL [𝑞𝑡‖𝑝(𝑥 ∣ 𝑠)], the belief’s error, which closes as inference completes.",
+    "A decision-value example separates information gain in nats from improved expected utility and observation cost.",
+    "Gaussian examples distinguish deterministic relaxing paths from stationary ensemble probability current, and marginal dependence from conditional independence."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "tutorial / preprint",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:11:07Z",
+  "generated_at": "2026-12-07T05:00:50Z",
   "source_files": [
     "code/data/youtube_personal.json",
     "code/data/youtube_institute.json"
@@ -1035,11 +1035,11 @@
           "url": "/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
         },
         {
-          "title": "docxplus — the Intelligent Document Container",
-          "citation_key": "Friedman2026DocxplusIntelligentDocumentContainer212",
+          "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+          "citation_key": "Friedman2026ThanksNothingGratitudeModel229",
           "year": 2026,
           "domain": "Computational",
-          "url": "/works/Friedman2026DocxplusIntelligentDocumentContainer212.html"
+          "url": "/works/Friedman2026ThanksNothingGratitudeModel229.html"
         }
       ]
     },
@@ -4321,6 +4321,20 @@
       ],
       "related_works": [
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
@@ -4333,20 +4347,6 @@
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
-        },
-        {
-          "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
-          "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
-        },
-        {
-          "title": "docxplus — the Intelligent Document Container",
-          "citation_key": "Friedman2026DocxplusIntelligentDocumentContainer212",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026DocxplusIntelligentDocumentContainer212.html"
         }
       ]
     },
@@ -4953,6 +4953,13 @@
           "url": "/works/Friedman2022SystemsModelingCognitiveAudits072.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
@@ -4965,13 +4972,6 @@
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
-        },
-        {
-          "title": "Personal Red Lines for Development",
-          "citation_key": "Friedman2026PersonalRedLinesDevelopment203",
-          "year": 2026,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2026PersonalRedLinesDevelopment203.html"
         }
       ]
     },
@@ -5857,18 +5857,18 @@
           "url": "/works/Friedman2025ResNeiSolutionDesignDocument019.html"
         },
         {
-          "title": "DuckRabbit: Typed Multimodal Illusion Generator",
-          "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
           "year": 2026,
           "domain": "Computational",
-          "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
         },
         {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
           "year": 2026,
           "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
         }
       ]
     },
@@ -5933,11 +5933,11 @@
           "url": "/works/Friedman20255thAppliedActiveInference008.html"
         },
         {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
           "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
         }
       ]
     },
@@ -6555,18 +6555,18 @@
           "url": "/works/Friedman2026ConvergenceAnalysisGradientDescent121.html"
         },
         {
+          "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
+          "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
+          "year": 2026,
+          "domain": "AII Ecosystem",
+          "url": "/works/Friedman2026CoordinatingFieldCaseEcosystem224.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -8775,18 +8775,18 @@
           "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
         },
         {
+          "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
+          "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
+          "year": 2026,
+          "domain": "AII Ecosystem",
+          "url": "/works/Friedman2026CoordinatingFieldCaseEcosystem224.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -8830,6 +8830,13 @@
       ],
       "related_works": [
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
           "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
           "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
           "year": 2026,
@@ -8849,13 +8856,6 @@
           "year": 2018,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2018PartnerPenPlayParallel099.html"
-        },
-        {
-          "title": "Reimagining Maps",
-          "citation_key": "Friedman2020ReimaginingMaps148",
-          "year": 2020,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2020ReimaginingMaps148.html"
         }
       ]
     },
@@ -9800,6 +9800,13 @@
       ],
       "related_works": [
         {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
@@ -9819,13 +9826,6 @@
           "year": 2026,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2026PersonalRedLinesDevelopment203.html"
-        },
-        {
-          "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
-          "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
         }
       ]
     },
@@ -10283,6 +10283,13 @@
       ],
       "related_works": [
         {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
@@ -10302,13 +10309,6 @@
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
-        },
-        {
-          "title": "docxplus — the Intelligent Document Container",
-          "citation_key": "Friedman2026DocxplusIntelligentDocumentContainer212",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026DocxplusIntelligentDocumentContainer212.html"
         }
       ]
     },
@@ -16409,6 +16409,13 @@
           "url": "/works/Friedman20255thAppliedActiveInference008.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "A Living Meta-Analysis of the Modafinil Literature",
           "citation_key": "Friedman2026LivingMetaAnalysisModafinil176",
           "year": 2026,
@@ -16421,13 +16428,6 @@
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -16622,6 +16622,13 @@
       ],
       "related_works": [
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
           "title": "Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement",
           "citation_key": "Friedman2018PartnerPenPlayParallel099",
           "year": 2018,
@@ -16641,13 +16648,6 @@
           "year": 2023,
           "domain": "Active Inference",
           "url": "/works/Friedman2023GuidedTourThroughSpaces045.html"
-        },
-        {
-          "title": "The Active Inference Institute and Active Inference Ecosystem",
-          "citation_key": "Friedman2023ActiveInferenceInstituteActive061",
-          "year": 2023,
-          "domain": "AII Ecosystem",
-          "url": "/works/Friedman2023ActiveInferenceInstituteActive061.html"
         }
       ]
     },
@@ -17527,6 +17527,13 @@
           "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         },
         {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Active Inference in Modeling Conflict",
           "citation_key": "Friedman2021ActiveInferenceModelingConflict076",
           "year": 2021,
@@ -17539,13 +17546,6 @@
           "year": 2022,
           "domain": "Active Inference",
           "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
-        },
-        {
-          "title": "Interoception as modeling, allostasis as control",
-          "citation_key": "Friedman2022InteroceptionAsModelingAllostasis141",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
         }
       ]
     },
@@ -17953,6 +17953,13 @@
           "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         },
         {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Active Inference in Modeling Conflict",
           "citation_key": "Friedman2021ActiveInferenceModelingConflict076",
           "year": 2021,
@@ -17965,13 +17972,6 @@
           "year": 2022,
           "domain": "Active Inference",
           "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
-        },
-        {
-          "title": "Interoception as modeling, allostasis as control",
-          "citation_key": "Friedman2022InteroceptionAsModelingAllostasis141",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
         }
       ]
     },
@@ -19330,6 +19330,13 @@
           "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         },
         {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Active Inference in Modeling Conflict",
           "citation_key": "Friedman2021ActiveInferenceModelingConflict076",
           "year": 2021,
@@ -19342,13 +19349,6 @@
           "year": 2022,
           "domain": "Active Inference",
           "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
-        },
-        {
-          "title": "Interoception as modeling, allostasis as control",
-          "citation_key": "Friedman2022InteroceptionAsModelingAllostasis141",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
         }
       ]
     },
@@ -20242,11 +20242,11 @@
           "url": "/works/Friedman2023DistributedScienceScientificProcess053.html"
         },
         {
-          "title": "Canonical neural networks perform active inference",
-          "citation_key": "Friedman2022CanonicalNeuralNetworksPerform140",
-          "year": 2022,
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
           "domain": "Active Inference",
-          "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
         }
       ]
     },
@@ -20989,6 +20989,13 @@
           "url": "/works/Friedman2025ActiveInferenceInstituteActive024.html"
         },
         {
+          "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
+          "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
+          "year": 2026,
+          "domain": "AII Ecosystem",
+          "url": "/works/Friedman2026CoordinatingFieldCaseEcosystem224.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
@@ -21001,13 +21008,6 @@
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
-        },
-        {
-          "title": "Exploratory Data Analysis: A Reproducible Notebook Template",
-          "citation_key": "Friedman2026ExploratoryDataAnalysisReproducible181",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ExploratoryDataAnalysisReproducible181.html"
         }
       ]
     },
@@ -23813,11 +23813,11 @@
           "url": "/works/Friedman2023DistributedScienceScientificProcess053.html"
         },
         {
-          "title": "Canonical neural networks perform active inference",
-          "citation_key": "Friedman2022CanonicalNeuralNetworksPerform140",
-          "year": 2022,
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
           "domain": "Active Inference",
-          "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
         }
       ]
     },
@@ -26017,11 +26017,11 @@
           "url": "/works/Friedman2023DistributedScienceScientificProcess053.html"
         },
         {
-          "title": "Canonical neural networks perform active inference",
-          "citation_key": "Friedman2022CanonicalNeuralNetworksPerform140",
-          "year": 2022,
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
           "domain": "Active Inference",
-          "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
         }
       ]
     },
@@ -32992,25 +32992,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -33065,25 +33065,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -33452,25 +33452,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -33817,25 +33817,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -34109,25 +34109,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -34268,25 +34268,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -34414,25 +34414,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -36897,25 +36897,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -37059,18 +37059,18 @@
           "url": "/works/Friedman20255thAppliedActiveInference008.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024",
           "citation_key": "Friedman2025BiofirmDevelopmentFirstPrinciples128",
           "year": 2025,
           "domain": "Active Inference",
           "url": "/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html"
-        },
-        {
-          "title": "Active Inference & Behavior Engineering for Teams",
-          "citation_key": "Friedman2020ActiveInferenceBehaviorEngineering082",
-          "year": 2020,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2020ActiveInferenceBehaviorEngineering082.html"
         }
       ]
     },
@@ -37125,25 +37125,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -38242,25 +38242,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -38680,25 +38680,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -39260,25 +39260,25 @@
           "url": "/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology",
           "citation_key": "Friedman2026BeforePragmatismHadName003",
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
-          "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026GeneralizedNotationNotationGNN168.html"
-        },
-        {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
         }
       ]
     },
@@ -39486,18 +39486,18 @@
           "url": "/works/Friedman20255thAppliedActiveInference008.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024",
           "citation_key": "Friedman2025BiofirmDevelopmentFirstPrinciples128",
           "year": 2025,
           "domain": "Active Inference",
           "url": "/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html"
-        },
-        {
-          "title": "Active Inference & Behavior Engineering for Teams",
-          "citation_key": "Friedman2020ActiveInferenceBehaviorEngineering082",
-          "year": 2020,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2020ActiveInferenceBehaviorEngineering082.html"
         }
       ]
     },
@@ -46822,11 +46822,11 @@
           "url": "/works/Friedman2025ActiveInferenceInstituteActive024.html"
         },
         {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
+          "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
+          "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
+          "year": 2026,
+          "domain": "AII Ecosystem",
+          "url": "/works/Friedman2026CoordinatingFieldCaseEcosystem224.html"
         }
       ]
     },
@@ -47335,18 +47335,18 @@
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
         },
         {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -47404,18 +47404,18 @@
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
         },
         {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -47473,18 +47473,18 @@
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
         },
         {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -47542,18 +47542,18 @@
           "url": "/works/Friedman2026BeforePragmatismHadName003.html"
         },
         {
+          "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+          "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
           "title": "DuckRabbit: Typed Multimodal Illusion Generator",
           "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
-        },
-        {
-          "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
-          "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         }
       ]
     },
@@ -52002,11 +52002,11 @@
           "url": "/works/Friedman2023DistributedScienceScientificProcess053.html"
         },
         {
-          "title": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
-          "citation_key": "Friedman2026ActiveInferenceAsMeta227",
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
           "year": 2026,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2026ActiveInferenceAsMeta227.html"
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
         }
       ]
     },
@@ -53030,11 +53030,11 @@
           "url": "/works/Friedman20255thAppliedActiveInference008.html"
         },
         {
-          "title": "Active Inference & Behavior Engineering for Teams",
-          "citation_key": "Friedman2020ActiveInferenceBehaviorEngineering082",
-          "year": 2020,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2020ActiveInferenceBehaviorEngineering082.html"
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
         }
       ]
     },
@@ -55022,11 +55022,11 @@
           "url": "/works/Friedman2022TranscriptDiscussionsCommunicationAs144.html"
         },
         {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
         }
       ]
     },
@@ -56805,11 +56805,11 @@
           "url": "/works/Friedman20255thAppliedActiveInference008.html"
         },
         {
-          "title": "Active Inference & Behavior Engineering for Teams",
-          "citation_key": "Friedman2020ActiveInferenceBehaviorEngineering082",
-          "year": 2020,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2020ActiveInferenceBehaviorEngineering082.html"
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
         }
       ]
     },
@@ -64808,11 +64808,11 @@
           "url": "/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
         },
         {
-          "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
-          "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
+          "title": "Observers are all you need",
+          "citation_key": "Friedman2026ObserversAreAllYou235",
           "year": 2026,
           "domain": "Computational",
-          "url": "/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
+          "url": "/works/Friedman2026ObserversAreAllYou235.html"
         }
       ]
     },
@@ -68705,11 +68705,11 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
+          "title": "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference",
+          "citation_key": "Friedman2026CoordinatingFieldCaseEcosystem224",
+          "year": 2026,
+          "domain": "AII Ecosystem",
+          "url": "/works/Friedman2026CoordinatingFieldCaseEcosystem224.html"
         }
       ]
     },
@@ -70116,11 +70116,11 @@
           "url": "/works/Friedman2024FourFoldFieldsQuantum037.html"
         },
         {
-          "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
-          "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
-          "year": 2018,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2018WoodliceMenBayesianAccount098.html"
+          "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+          "citation_key": "Friedman2026ThanksNothingGratitudeModel229",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ThanksNothingGratitudeModel229.html"
         }
       ]
     },
@@ -74410,6 +74410,13 @@
       ],
       "related_works": [
         {
+          "title": "Active Inference -- A Synthetic Overview",
+          "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+          "year": 2026,
+          "domain": "Active Inference",
+          "url": "/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+        },
+        {
           "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
           "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
           "year": 2018,
@@ -74429,13 +74436,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -74655,6 +74655,13 @@
       ],
       "related_works": [
         {
+          "title": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology",
+          "citation_key": "Friedman2026RikishiReproducibleOperationAnalysis236",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026RikishiReproducibleOperationAnalysis236.html"
+        },
+        {
           "title": "Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement",
           "citation_key": "Friedman2018PartnerPenPlayParallel099",
           "year": 2018,
@@ -74674,13 +74681,6 @@
           "year": 2022,
           "domain": "Active Inference",
           "url": "/works/Friedman2022ActiveInferenceOntologyDecentralized066.html"
-        },
-        {
-          "title": "A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”",
-          "citation_key": "Friedman2023GuidedTourThroughSpaces045",
-          "year": 2023,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2023GuidedTourThroughSpaces045.html"
         }
       ]
     },
@@ -78186,11 +78186,11 @@
           "url": "/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html"
         },
         {
-          "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
-          "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
           "year": 2026,
           "domain": "Computational",
-          "url": "/works/Friedman2026ActiveInferenceLanguageModel231.html"
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
         }
       ]
     },
@@ -79218,6 +79218,20 @@
       ],
       "related_works": [
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+          "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveInferenceLanguageModel231.html"
+        },
+        {
           "title": "Generalized_Notation_Notation (GNN)",
           "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
           "year": 2026,
@@ -79230,20 +79244,6 @@
           "year": 2023,
           "domain": "Active Inference",
           "url": "/works/Friedman2023GeneralizedNotationNotationActive056.html"
-        },
-        {
-          "title": "Computational Complexity and Energetics of the Ant Stack",
-          "citation_key": "Friedman2025ComputationalComplexityEnergeticsAnt011",
-          "year": 2025,
-          "domain": "Entomology",
-          "url": "/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html"
-        },
-        {
-          "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
-          "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ActiveInferenceLanguageModel231.html"
         }
       ]
     },
@@ -80227,6 +80227,13 @@
       ],
       "related_works": [
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
           "title": "Generalized Notation Notation for Active Inference Models",
           "citation_key": "Friedman2023GeneralizedNotationNotationActive056",
           "year": 2023,
@@ -80246,13 +80253,6 @@
           "year": 2025,
           "domain": "AII Ecosystem",
           "url": "/works/Friedman2025ActiveInferenceInstituteActive024.html"
-        },
-        {
-          "title": "Active Assembly Theory and Practice",
-          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
         }
       ]
     },
@@ -80376,18 +80376,18 @@
           "url": "/works/Friedman2025QuadMathAnalyticalReview4D018.html"
         },
         {
-          "title": "Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting",
-          "citation_key": "Friedman2025SymergeticsSymbolicSynergeticsRational020",
-          "year": 2025,
-          "domain": "Art & Synergetics",
-          "url": "/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html"
-        },
-        {
           "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
           "citation_key": "Friedman2026CascadianSynergeticsSynergeticGeometry241",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html"
+        },
+        {
+          "title": "Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting",
+          "citation_key": "Friedman2025SymergeticsSymbolicSynergeticsRational020",
+          "year": 2025,
+          "domain": "Art & Synergetics",
+          "url": "/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html"
         },
         {
           "title": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
@@ -82373,11 +82373,11 @@
           "url": "/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html"
         },
         {
-          "title": "Active Inference & Behavior Engineering for Teams",
-          "citation_key": "Friedman2020ActiveInferenceBehaviorEngineering082",
-          "year": 2020,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2020ActiveInferenceBehaviorEngineering082.html"
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
         }
       ]
     },
@@ -83416,18 +83416,18 @@
           "url": "/works/Friedman2026DocxplusIntelligentDocumentContainer212.html"
         },
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
           "title": "Autopoietic Project Generation",
           "citation_key": "Friedman2026AutopoieticProjectGeneration185",
           "year": 2026,
           "domain": "Computational",
           "url": "/works/Friedman2026AutopoieticProjectGeneration185.html"
-        },
-        {
-          "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
-          "citation_key": "Friedman2026CogSecSkillsMultiharnessAgenticSkills174",
-          "year": 2026,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
         }
       ]
     },
@@ -84998,6 +84998,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
           "citation_key": "Friedman2021TranscriptKarlFriston1st146",
           "year": 2021,
@@ -85017,13 +85024,6 @@
           "year": 2022,
           "domain": "Active Inference",
           "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
-        },
-        {
-          "title": "Interoception as modeling, allostasis as control",
-          "citation_key": "Friedman2022InteroceptionAsModelingAllostasis141",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
         }
       ]
     },
@@ -85078,6 +85078,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Introduction to Biology: A Generative Approach",
           "citation_key": "Friedman2026IntroductionBiologyGenerativeApproach117",
           "year": 2026,
@@ -85090,13 +85097,6 @@
           "year": 2026,
           "domain": "Art & Synergetics",
           "url": "/works/Friedman2026ArchitectureFalseGodsWilliam115.html"
-        },
-        {
-          "title": "The Great Preset: Remote Teams and Operational Art",
-          "citation_key": "Friedman2020GreatPresetRemoteTeams089",
-          "year": 2020,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
         }
       ]
     },
@@ -85151,6 +85151,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85163,13 +85170,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -85224,6 +85224,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85236,13 +85243,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -85297,6 +85297,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85309,13 +85316,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -85363,6 +85363,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Introduction to Biology: A Generative Approach",
           "citation_key": "Friedman2026IntroductionBiologyGenerativeApproach117",
           "year": 2026,
@@ -85382,13 +85389,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
-          "citation_key": "Friedman2021TranscriptKarlFriston1st146",
-          "year": 2021,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         }
       ]
     },
@@ -85436,6 +85436,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Introduction to Biology: A Generative Approach",
           "citation_key": "Friedman2026IntroductionBiologyGenerativeApproach117",
           "year": 2026,
@@ -85455,13 +85462,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
-          "citation_key": "Friedman2021TranscriptKarlFriston1st146",
-          "year": 2021,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         }
       ]
     },
@@ -85509,6 +85509,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
           "citation_key": "Friedman2021TranscriptKarlFriston1st146",
           "year": 2021,
@@ -85528,13 +85535,6 @@
           "year": 2022,
           "domain": "Active Inference",
           "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
-        },
-        {
-          "title": "Interoception as modeling, allostasis as control",
-          "citation_key": "Friedman2022InteroceptionAsModelingAllostasis141",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
         }
       ]
     },
@@ -85589,6 +85589,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85601,13 +85608,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -85752,6 +85752,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85764,13 +85771,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -85825,6 +85825,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85837,13 +85844,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -85898,6 +85898,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -85910,13 +85917,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -86048,6 +86048,13 @@
           "url": "/works/Friedman2025TowardsScienceConsciousnessSocial028.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
           "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
           "year": 2026,
@@ -86060,13 +86067,6 @@
           "year": 2020,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2020GreatPresetRemoteTeams089.html"
-        },
-        {
-          "title": "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier",
-          "citation_key": "Friedman2021NarrativeInformationEcosystemsConflict079",
-          "year": 2021,
-          "domain": "Cognitive Security",
-          "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
         }
       ]
     },
@@ -86121,6 +86121,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86133,13 +86140,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -86284,6 +86284,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86296,13 +86303,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -86357,6 +86357,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86369,13 +86376,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -86503,6 +86503,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86515,13 +86522,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -86722,6 +86722,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86734,13 +86741,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -86881,6 +86881,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86893,13 +86900,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -86954,6 +86954,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -86966,13 +86973,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -87027,6 +87027,13 @@
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
         },
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -87039,13 +87046,6 @@
           "year": 2021,
           "domain": "Cognitive Security",
           "url": "/works/Friedman2021NarrativeInformationEcosystemsConflict079.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -87441,6 +87441,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "AGEINT: Agentic Intelligence",
           "citation_key": "Friedman2026AGEINTAgenticIntelligence170",
           "year": 2026,
@@ -87460,13 +87467,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "Canonical neural networks perform active inference",
-          "citation_key": "Friedman2022CanonicalNeuralNetworksPerform140",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
         }
       ]
     },
@@ -87673,6 +87673,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -87692,13 +87699,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -87836,6 +87836,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -87855,13 +87862,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -87909,6 +87909,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -87928,13 +87935,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -87982,6 +87982,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88001,13 +88008,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88055,6 +88055,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88074,13 +88081,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88433,6 +88433,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88452,13 +88459,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88575,6 +88575,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88594,13 +88601,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88648,6 +88648,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88667,13 +88674,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88721,6 +88721,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88740,13 +88747,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88794,6 +88794,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88813,13 +88820,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88867,6 +88867,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88886,13 +88893,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -88940,6 +88940,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -88959,13 +88966,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89013,6 +89013,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89032,13 +89039,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89086,6 +89086,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89105,13 +89112,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89159,6 +89159,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89178,13 +89185,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89232,6 +89232,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89251,13 +89258,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89305,6 +89305,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89324,13 +89331,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89378,6 +89378,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89397,13 +89404,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89451,6 +89451,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89470,13 +89477,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89524,6 +89524,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89543,13 +89550,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89597,6 +89597,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89616,13 +89623,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89743,6 +89743,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89762,13 +89769,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89816,6 +89816,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89835,13 +89842,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -89975,6 +89975,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -89994,13 +90001,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -90194,6 +90194,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -90213,13 +90220,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -90267,6 +90267,13 @@
       ],
       "related_works": [
         {
+          "title": "2026 Active Inference Symposium — Presenter Program",
+          "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+          "year": 2026,
+          "domain": "Media & Teaching",
+          "url": "/works/Friedman20262026ActiveInferenceSymposium237.html"
+        },
+        {
           "title": "The Great Preset: Remote Teams and Operational Art",
           "citation_key": "Friedman2020GreatPresetRemoteTeams089",
           "year": 2020,
@@ -90286,13 +90293,6 @@
           "year": 2021,
           "domain": "Active Inference",
           "url": "/works/Friedman2021TranscriptKarlFriston1st146.html"
-        },
-        {
-          "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "citation_key": "Friedman2022WorkedExampleBayesianMechanics143",
-          "year": 2022,
-          "domain": "Active Inference",
-          "url": "/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         }
       ]
     },
@@ -90357,6 +90357,20 @@
       ],
       "related_works": [
         {
+          "title": "Active Assembly Theory and Practice",
+          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
+        },
+        {
+          "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+          "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
+          "year": 2026,
+          "domain": "Computational",
+          "url": "/works/Friedman2026ActiveInferenceLanguageModel231.html"
+        },
+        {
           "title": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary",
           "citation_key": "Friedman2026PolicyEntanglementActiveInference119",
           "year": 2026,
@@ -90369,20 +90383,6 @@
           "year": 2024,
           "domain": "Active Inference",
           "url": "/works/Friedman2024EnhancingPopulationBasedSearch034.html"
-        },
-        {
-          "title": "AGEINT: Agentic Intelligence",
-          "citation_key": "Friedman2026AGEINTAgenticIntelligence170",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026AGEINTAgenticIntelligence170.html"
-        },
-        {
-          "title": "Active Assembly Theory and Practice",
-          "citation_key": "Friedman2026ActiveAssemblyTheoryPractice228",
-          "year": 2026,
-          "domain": "Computational",
-          "url": "/works/Friedman2026ActiveAssemblyTheoryPractice228.html"
         }
       ]
     }

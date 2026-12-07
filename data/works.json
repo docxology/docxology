@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:17:38Z",
+  "generated_at": "2026-12-07T05:00:15Z",
   "source": "pages/BIBLIOGRAPHY.md",
   "schema_ref": "/data/agent-index.json#schemas/Work",
   "count": 243,
@@ -5929,12 +5929,12 @@
       "doi": "10.5281/zenodo.23066903",
       "docs_path": "papers/2026_CoordinatingField/",
       "has_paper_folder": true,
-      "has_full_text": false,
+      "has_full_text": true,
       "has_images": false,
       "has_skill_md": true,
       "has_agents_md": true,
       "has_readme": true,
-      "full_text_url": "",
+      "full_text_url": "/papers/2026_CoordinatingField/full_text.md",
       "authors": [
         "Ober, Edward",
         "Maren, Alianna",
@@ -6125,12 +6125,12 @@
       "doi": "10.5281/zenodo.22409418",
       "docs_path": "papers/2026_ActiveInferenceLanguage/",
       "has_paper_folder": true,
-      "has_full_text": false,
-      "has_images": false,
+      "has_full_text": true,
+      "has_images": true,
       "has_skill_md": true,
       "has_agents_md": true,
       "has_readme": true,
-      "full_text_url": "",
+      "full_text_url": "/papers/2026_ActiveInferenceLanguage/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
       ],

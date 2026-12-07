@@ -89,5 +89,35 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-10-12T18:48:30Z"
+  "checked_at": "2026-10-12T18:48:30Z",
+  "domain": "Computational",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Decoupled spatial template extraction and typed outcome semantics",
+      "description": "Separates multidimensional local spatial template construction from pair selection and estimator computation in antropy-hd 0.3.1, returning typed finite, undefined, or infinite outcomes.",
+      "evidence": "The implementation separates local spatial extraction from pair selection and estimator semantics. A common typed result preserves finite, undefined and infinite outcomes instead of collapsing them into missing numeric values."
+    },
+    {
+      "name": "Replicated multidimensional synthetic benchmark and prospective inference protocol",
+      "description": "Evaluates a 54-row baseline, a 150-field replicated Bernoulli-replacement design (1,650 estimates across 1D/2D/3D geometries), and an 18,432-record prospective simulation comparing 4 estimators under Holm correction.",
+      "evidence": "The configured replicated study contains 150 fields and 1650 scalar estimates, including native HDSE, row-major flattened sample entropy and a fixed-alphabet entropy-complexity plane."
+    }
+  ],
+  "key_findings": [
+    "Native spatial HDSE and row-major flattened sample entropy differ systematically because their template feature counts and extension geometries differ rather than merely reflecting flattening.",
+    "Retaining distinct undefined and infinite outcome denominators prevents silent bias when extended template matches vanish on finite 3D arrays (such as 6x7x8 fields at p=1, r=1.5).",
+    "A prospective simulation across 18,432 whole-field estimator records and 6,912 decisions quantifies estimator availability separately from Holm-adjusted rejection power."
+  ],
+  "key_findings_evidence": [
+    "Native spatial HDSE and row-major flattened sample entropy. Their template feature counts and extension geometries differ; the comparison does not isolate flattening alone.",
+    "A vailability and selected rejection retain separate denominators; these synthetic operating characteristics do not certify a scientific sample size.",
+    "A separate prospective simulation retains 18432 whole-field estimator records, 6912 inference de- cisions and 108 operating-characteristic cells. The configured procedure compares 4 estimators under holm multiplicity control at significance level 0.05"
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "software methods manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

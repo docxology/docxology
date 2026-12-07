@@ -81,7 +81,7 @@ BIBLIOGRAPHY = "pages/BIBLIOGRAPHY.md"
 SOFTWARE = "pages/SOFTWARE.md"
 PAPER_METADATA = "papers/paper_metadata.json"
 PAIRED_PUBLICATION_DECISIONS = "data/paired-publication-decisions.json"
-TYPE_COUNTS_ORDER = ("Paper", "Presentation", "Book", "Course", "Playbook", "Series")
+TYPE_COUNTS_ORDER = ("Paper", "Presentation", "Book", "Course", "Playbook", "Series", "Report")
 TYPE_LABELS = {
     "Paper": "Papers",
     "Presentation": "Presentations",
@@ -89,6 +89,7 @@ TYPE_LABELS = {
     "Course": "Courses",
     "Playbook": "Playbooks",
     "Series": "Series",
+    "Report": "Reports",
 }
 
 
@@ -1377,12 +1378,13 @@ def refresh_bibliography_counts(text: str) -> str:
     for row in rows:
         type_counts[row[3]] = type_counts.get(row[3], 0) + 1
     summary = " · ".join(
-        f"**{type_counts.get(typ, 0)}** {TYPE_LABELS.get(typ, typ)}"
+        f"**{type_counts.get(typ, 0)}** "
+        + ("Report" if typ == "Report" and type_counts.get(typ, 0) == 1 else TYPE_LABELS.get(typ, typ))
         for typ in TYPE_COUNTS_ORDER
         if type_counts.get(typ, 0)
     )
     text = re.sub(
-        r"\*\*\d+\*\* Papers · \*\*\d+\*\* Presentations · \*\*\d+\*\* Books · \*\*\d+\*\* Courses · \*\*\d+\*\* Playbooks · \*\*\d+\*\* Series\w*",
+        r"\*\*\d+\*\* Papers · \*\*\d+\*\* Presentations · \*\*\d+\*\* Books · \*\*\d+\*\* Courses · \*\*\d+\*\* Playbooks · \*\*\d+\*\* Series\w*(?: · \*\*\d+\*\* Reports?)?",
         summary,
         text,
         count=1,

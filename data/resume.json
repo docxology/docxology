@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:17:41Z",
+  "generated_at": "2026-12-07T05:00:17Z",
   "source_files": [
     "resume/source.json",
     "data/works.json",
@@ -88,7 +88,7 @@
     "schema_version": 1,
     "source_manifest": {
       "bytes": 737,
-      "sha256": "becc87a9aa4b88f54151669e24db9765fd02a7944d4c880f9c7da508577c9704",
+      "sha256": "85840406780629f4deaa439834c91fc4bb773a6c00453192f8efaba0b56e7d7d",
       "files": [
         {
           "path": "resume/source.json",
@@ -97,13 +97,13 @@
         },
         {
           "path": "data/works.json",
-          "bytes": 217316,
-          "sha256": "2f7431164a29415134f5573734d119fd5aa1ba23151e81b19993e1ced53b6d70"
+          "bytes": 217405,
+          "sha256": "2d786f64fbbed6a80fcb4ad356e645c0e5012977ab6f8ba2b9752250d036d34f"
         },
         {
           "path": "data/software.json",
           "bytes": 131857,
-          "sha256": "5c8d079a5470917179238dcaa6698e24243c2edf95720cfc3b8b35075539145d"
+          "sha256": "954f948b2b02b7f94bc0597e887779fd0af9cd311ea1cd95689c5cd63c36709d"
         },
         {
           "path": "data/scholar-snapshot.json",
@@ -113,7 +113,7 @@
         {
           "path": "data/claims.json",
           "bytes": 13016,
-          "sha256": "8ebc51394f11358ec40e3140cd1e02540a83be0954a4511ee4e987597218a1dc"
+          "sha256": "6b6864083a3c100a148cc5c359172e1d6fba93bbe2f53d0a9896c991d7afc4cd"
         },
         {
           "path": "data/github-repositories.json",
@@ -8237,12 +8237,12 @@
       "doi": "10.5281/zenodo.23066903",
       "docs_path": "papers/2026_CoordinatingField/",
       "has_paper_folder": true,
-      "has_full_text": false,
+      "has_full_text": true,
       "has_images": false,
       "has_skill_md": true,
       "has_agents_md": true,
       "has_readme": true,
-      "full_text_url": "",
+      "full_text_url": "/papers/2026_CoordinatingField/full_text.md",
       "authors": [
         "Ober, Edward",
         "Maren, Alianna",
@@ -8433,12 +8433,12 @@
       "doi": "10.5281/zenodo.22409418",
       "docs_path": "papers/2026_ActiveInferenceLanguage/",
       "has_paper_folder": true,
-      "has_full_text": false,
-      "has_images": false,
+      "has_full_text": true,
+      "has_images": true,
       "has_skill_md": true,
       "has_agents_md": true,
       "has_readme": true,
-      "full_text_url": "",
+      "full_text_url": "/papers/2026_ActiveInferenceLanguage/full_text.md",
       "authors": [
         "Friedman, Daniel Ari"
       ],
@@ -11822,7 +11822,7 @@
         "publications.html",
         "data/works.json"
       ],
-      "checked_at": "2026-12-04T00:43:02+00:00",
+      "checked_at": "2026-12-07T05:00:15+00:00",
       "confidence": "high",
       "verification_method": "Generated from the 8-column bibliography table and cross-checked against publications.html.",
       "maintenance_owner": "ARCHIVIST",
@@ -11836,7 +11836,7 @@
         "papers/README.md",
         "papers/paper_metadata.json"
       ],
-      "checked_at": "2026-12-04T00:43:02+00:00",
+      "checked_at": "2026-12-07T05:00:15+00:00",
       "confidence": "high",
       "verification_method": "Folder inventory and paper metadata count.",
       "maintenance_owner": "MAINTAINER",

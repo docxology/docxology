@@ -116,7 +116,7 @@
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24151588",
   "pages": 71,
   "pdf_sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
-  "domain": "💻",
+  "domain": "Computational",
   "related_papers": [
     "2026_ObserversReadUniverse"
   ],
@@ -125,8 +125,9 @@
   "rights_note": "The exact deposited record declares CC BY 4.0. Later repository manuscripts may have different terms; do not transfer those terms to this deposit.",
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-11-04",
-    "method": "Curated abstract summary checked against the acquired r2054 first-page extraction and page-2 realization caveat; no independent mathematical, empirical or visual verification."
+    "date": "2026-12-06",
+    "work_kind": "preprint",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
   },
   "source_provenance": {
     "record_url": "https://zenodo.org/records/23719196",
@@ -190,5 +191,28 @@
     "printed_date": "2026-11-11",
     "sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
     "scope": "Current PDF title page and page count checked; the older extracted text and its frozen author-verification receipt remain unchanged."
-  }
+  },
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Finite observer-patch carrier and consensus-repair formalism",
+      "description": "Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.",
+      "evidence": "Observer Patch Holography (OPH) models observers as finite patches that retain records, compare overlap readbacks, and repair disagreement."
+    },
+    {
+      "name": "Machine-checked conditional theorem chain and interval diagnostics",
+      "description": "Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics.",
+      "evidence": "The finite carrier-to-support leg is constructed from one oriented icosahedral incidence nerve: twelve carrier charts, thirty seam algebras, and twenty"
+    }
+  ],
+  "key_findings": [
+    "Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
+    "On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.",
+    "Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises."
+  ],
+  "key_findings_evidence": [
+    "On one finite regulator stage, a registered repair law, a declared clock-and-energy calibration and a refinement-uniform gap family give the four laws of thermodynamics, fluctuation relations and the Landauer bound as one machine- checked conditional theorem, and the mean entropy production of one repair step equals the relative entropy from its input state to the repaired image.",
+    "Under complete reversible port response and endogenous observer transport, the response has the local Standard Model gauge Lie type, and under a specified matrix-current and fermionic matter contract anomaly balance and tensor descent determine the charges and maximal faith- ful matter image (SU(3) × SU(2) × U(1))/Z6.",
+    "Declared screen-cell maps for the fine-structure constant have interval-certified fixed points at inverse couplings 136.994835... and 137.035660... ; an executed closure with mea- sured hadronic spectral data gives 136.3827548 on an interval that excludes the measured value; these endpoint comparisons are diagnostics."
+  ]
 }

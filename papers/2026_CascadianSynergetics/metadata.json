@@ -71,5 +71,35 @@
   },
   "artifact_doi": "10.5281/zenodo.24511763",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24511763",
-  "concept_doi": "10.5281/zenodo.24508082"
+  "concept_doi": "10.5281/zenodo.24508082",
+  "domain": "Computational",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Dual browser-game implementation over shared quadray and tetravolume code",
+      "description": "Embeds Buckminster Fuller's synergetic geometry inside a Three.js first-person field station and a 2D canvas storybook patrol running QuadCraft's quadray coordinates byte-for-byte alongside a JavaScript port of QuadMath.",
+      "evidence": "Both run QuadCraft’s quadray coordinates byte for byte [Friedman, 2026a] and a JavaScript port of QuadMath’s exact tetravolume [Friedman, 2025], held to QuadMath’s own answers on 245 tetrahedra."
+    },
+    {
+      "name": "Code-computed manuscript token injection and jitterbug parameter sweep",
+      "description": "Generates every numerical claim and figure directly from the browser games' JavaScript geometry engine, including a 1,001-point sweep of the jitterbug transformation.",
+      "evidence": "Every number in it is computed by the games’ code and injected as it renders, its figures are drawn from the same computations, and the repository’s local checks fail when a number, an imported file or this PDF drifts"
+    }
+  ],
+  "key_findings": [
+    "Any four nodes of the isotropic vector matrix span an integer tetravolume (verified across 245 tetrahedra against QuadMath), whereas 73 of 120 tetrahedra with arbitrary integer quadray coordinates yield fractional volumes.",
+    "Under the games' jitterbug parametrization, volume passes from 20 (vector equilibrium) through 5*sqrt(2)*phi^2 (~18.512, icosahedron) to 4 (octahedron), while the convex hull of its vertices initially swells to 20.44 upon leaving the vector equilibrium.",
+    "Fuller's A modules partition the regular tetrahedron into 24 equal-volume pieces of exact tetravolume 1/24 (12 of each handedness)."
+  ],
+  "key_findings_evidence": [
+    "Any four nodes of the isotropic vector matrix span a whole number of tetravolumes, and the lattice ensures it, not integer coordinates: 73 of 120 tetrahedra with arbitrary integer quadrays come out fractional.",
+    "The jitterbug’s volume runs from 20 at the vector equilibrium through 5 √ 2 𝜑2 ≈18.512 at the icosahedron to 4 at the octahedron, yet on leaving the vector equilibrium the convex hull of its vertices first swells to 20.44.",
+    "Fuller’s A modules divide the regular tetrahedron into 24 pieces of exactly 1 24, 12 of each hand."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "software methods manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

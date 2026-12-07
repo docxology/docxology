@@ -35,7 +35,7 @@ class PaperMetadata:
     # Classification
     resource_type: dict[str, Any] = field(default_factory=dict)
     domain: str | None = None  # 🐜/🧠/🛡️/🎨/💻/🌍/🎥/🧬
-    type: str | None = None  # Paper, Book, Course, Presentation, Playbook, Series
+    type: str | None = None  # Paper, Book, Course, Presentation, Playbook, Series, Report
 
     # Authors
     creators: list[dict[str, Any]] = field(default_factory=list)
@@ -59,7 +59,7 @@ class PaperMetadata:
 
     # Validation
     pdf_sha256: str = ""
-    pairing_confidence: str = "needs_review"  # strong or needs_review
+    pairing_confidence: str = "needs_review"  # strong, needs_review, or manually_reviewed
     pairing_evidence: list[str] = field(default_factory=list)
     checked_at: str | None = None
 
@@ -157,7 +157,7 @@ class PaperMetadata:
             issues.append(f"Artifact DOI does not look valid: {self.artifact_doi}")
         if self.artifact_doi and not self.doi:
             issues.append("Artifact DOI requires a canonical DOI")
-        if self.pairing_confidence not in ("strong", "needs_review"):
+        if self.pairing_confidence not in ("strong", "needs_review", "manually_reviewed"):
             issues.append(f"Invalid pairing_confidence: {self.pairing_confidence}")
         return issues
 

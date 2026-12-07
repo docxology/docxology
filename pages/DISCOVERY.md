@@ -11,7 +11,7 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 
 **Machine-readable public-source map for agents, search engines, and researchers**
 
-*Last updated: 2026-07-17 from public APIs and official profile pages*
+*Last updated: 2026-11-30 from public APIs and 2026-12-06 from curated repository indexes*
 
 [Website version](../discovery.html) · [Agent route manifest](../data/agent-index.json) · [Search](../search.html) · [Data catalog](../catalog.html) · [Updates](../updates.html) · [Curated bibliography](../publications.html) · [All links](LINKS.md)
 
@@ -68,11 +68,17 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 | Citation metadata | [CITATION.cff](../CITATION.cff) | Machine-readable citation metadata for this public research index |
 | Data catalog | [catalog.html](../catalog.html) / [data/catalog.json](../data/catalog.json) | Schema.org DataCatalog for public JSON, citation, and report exports |
 | Agent route manifest | [data/agent-index.json](../data/agent-index.json) | Stable route families, field-level schemas for works/software/repositories/claims/search/reports, current counts, freshness policy, hashes, fallbacks, and query recipes |
-| Coverage exceptions | [data/coverage-exceptions.json](../data/coverage-exceptions.json) · [source coverage report](../reports/source_coverage_2026-12-04.md) | Explicit paper-folder, full-text, DOI, canonical-URL, and non-paper coverage gaps; review queue rather than automatic rejection |
+| Coverage exceptions | [data/coverage-exceptions.json](../data/coverage-exceptions.json) · [source coverage report](../reports/source_coverage_2026-12-07.md) | Explicit paper-folder, full-text, DOI, canonical-URL, and non-paper coverage gaps; review queue rather than automatic rejection |
 | Repository classification | [data/repository-classification.json](../data/repository-classification.json) | Review queue for uncatalogued public repositories, preserving fork/archive/privacy state, description-quality triage, and manual catalog decisions |
 | Video timeline index | [data/videos-index.json](../data/videos-index.json) | Compact initial-load projection for the interactive video timeline; complete metadata remains in [data/videos.json](../data/videos.json) |
 | Pages artifact | [data/pages-artifact-manifest.json](../data/pages-artifact-manifest.json) | Published file list, SHA-256 values, bounded byte budget, omitted-image policy, and GitHub fallback templates |
 | Release integrity | [data/release-integrity.json](../data/release-integrity.json) | Source/generator hashes, Pages artifact summary, deployment metadata, live verification, and public CV privacy status |
+| Reproducibility ledger | [reproducibility.html](../reproducibility.html) · [data/reproducibility.json](../data/reproducibility.json) | Per-work artifact availability signals, score bands, and source provenance |
+| Work identifiers | [data/work-identifiers.json](../data/work-identifiers.json) | Reviewed permanent catalog numeric IDs and `citation_key` reservations |
+| William Blake pathway | [blake-pathway.html](../blake-pathway.html) · [data/blake-index.json](../data/blake-index.json) | Topical projection of William Blake treatments, hash-bound passage matches, and edition caveats |
+| Research map & trails | [data/research-map.json](../data/research-map.json) · [data/research-trails.json](../data/research-trails.json) | Domain, contributor, software metadata graph and curated reading pathways |
+| Collection catalog | [data/collection-catalog.json](../data/collection-catalog.json) | Per-work citation payloads (BibTeX, RIS, CSL JSON) for browser reading lists |
+| Scholar readiness | [data/scholar-readiness.json](../data/scholar-readiness.json) · [reports/scholar_readiness.md](../reports/scholar_readiness.md) | Offline Scholar citation-tag, PDF placement, and byte-limit audit findings |
 | Works JSON | [data/works.json](../data/works.json) | Structured bibliography export; row count in [current totals](../reports/current_counts.md) |
 | Software JSON | [data/software.json](../data/software.json) | Structured export of the curated software catalog; current count is in [`../reports/current_counts.md`](../reports/current_counts.md) |
 | GitHub repository inventory | [repositories.html](../repositories.html) / [repositories-forks.html](../repositories-forks.html) / [data/github-repositories.json](../data/github-repositories.json) | Generated public repository inventory: the primary HTML page excludes forks, forks are archived separately, and JSON remains complete for agents; current owner counts are in [`../reports/current_counts.md`](../reports/current_counts.md) |
@@ -84,17 +90,20 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 | Work enrichment JSON | [data/work-enrichment.json](../data/work-enrichment.json) | Extracted abstracts, keywords, methods, and findings used by generated work pages and search |
 | RSS feed | [feed.xml](../feed.xml) | Recent work and site-update feed |
 | Per-work pages | [works/](../works/) | Generated HTML pages for individual bibliography entries |
+| Publication year archives | [works/years/](../works/years/) | Per-year bibliography landing pages ordered by publication and revision dates |
+| Curated software pages | [software.html](../software.html) / [software/](../software/) | Project landing pages with release, citation, and figure links |
+| Public exports index | [exports.html](../exports.html) | Complete download index of citation formats, JSON datasets, and schemas |
 | Generated-file manifest | [GENERATED.md](../GENERATED.md) / [data/generated-manifest.json](../data/generated-manifest.json) | Rebuild commands and source-to-output mapping for generated artifacts |
 | Updates | [updates.html](../updates.html) / [CHANGELOG.md](../CHANGELOG.md) | Human-facing update history and source changelog |
 | Humans / security | [humans.txt](../humans.txt) / [security.txt](../.well-known/security.txt) | Contact, credits, and responsible disclosure metadata |
 | Public-source snapshot | [reports/public_source_snapshot_2026-11-30.json](../reports/public_source_snapshot_2026-11-30.json) | Latest public API freshness report |
 | Public-source inventory | [reports/public_source_inventory_2026-11-30.json](../reports/public_source_inventory_2026-11-30.json) | Paginated public-source inventory for ORCID, Crossref, PubMed, Europe PMC, Zenodo, Wikidata, Semantic Scholar, GitHub, and AII pages |
 | Reconciliation report | [reports/reconciliation_2026-11-30.md](../reports/reconciliation_2026-11-30.md) | Human-readable comparison of curated counts and public-source counts |
-| External-link report | [reports/external_links_2026-12-04.json](../reports/external_links_2026-12-04.json) | Cached scoped network check for site-critical outbound links |
-| External-link triage | [reports/external_links_triage_2026-12-04.md](../reports/external_links_triage_2026-12-04.md) | Categorized link warnings: bot-protected, transient, timeout, stale, and review |
+| External-link report | [reports/external_links_2026-12-07.json](../reports/external_links_2026-12-07.json) | Cached scoped network check for site-critical outbound links |
+| External-link triage | [reports/external_links_triage_2026-12-07.md](../reports/external_links_triage_2026-12-07.md) | Categorized link warnings: bot-protected, transient, timeout, stale, and review |
 | Live-site verification | [latest dated report](../reports/live_site_verification_2026-11-05.json) | Deployed-site checks for expected markers, JSON contracts/counts, cache headers, deployment metadata, and GitHub Pages status |
-| Asset-size audit | [reports/asset_size_2026-12-04.json](../reports/asset_size_2026-12-04.json) | Size budget report for public assets and generated exports |
-| Static accessibility report | [reports/accessibility_static_2026-12-04.json](../reports/accessibility_static_2026-12-04.json) | Static accessibility checks for root HTML pages |
+| Asset-size audit | [reports/asset_size_2026-12-07.json](../reports/asset_size_2026-12-07.json) | Size budget report for public assets and generated exports |
+| Static accessibility report | [reports/accessibility_static_2026-12-07.json](../reports/accessibility_static_2026-12-07.json) | Static accessibility checks for root HTML pages |
 | Browser smoke manifest | [reports/browser-smoke/2026-10-05/manifest.json](../reports/browser-smoke/2026-10-05/manifest.json) | Browser-rendered smoke screenshots for high-priority pages |
 | Visual QA manifest | [reports/visual-qa/2026-10-05/manifest.json](../reports/visual-qa/2026-10-05/manifest.json) | Playwright screenshot manifest for key pages and mobile/desktop viewports |
 | Citation exports | [BibTeX](../bibliography.bib) · [CSL JSON](../bibliography.csl.json) · [RIS](../bibliography.ris) | Citation-manager formats generated from `BIBLIOGRAPHY.md` |

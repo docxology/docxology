@@ -51,3 +51,14 @@ def test_schema_round_trip_preserves_the_explicit_source_pdf_choice():
     restored = PaperMetadata.from_dict(metadata.to_dict())
     assert restored.primary_pdf == "manuscript.pdf"
     assert restored.validate() == []
+
+
+def test_schema_accepts_manually_reviewed_pairing_confidence():
+    metadata = PaperMetadata.from_dict(
+        {
+            "title": "Example",
+            "venue": "Example venue",
+            "pairing_confidence": "manually_reviewed",
+        }
+    )
+    assert metadata.validate() == []

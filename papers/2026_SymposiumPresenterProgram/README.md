@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Compiled presenter-program curation with explicit public-abstract status tracking** — Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.
+- **Cross-session thematic organization across workshops, panels, and talks** — Structures 57 scheduled contributions spanning interactive workshops, working-group charter sessions, livestreamed panels, and pre-recorded research talks.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).
+- Session 7 schedules two dedicated Working Groups sessions (Opening & Charter on November 12; Outcomes & Next Steps on November 13) aligned with the Coordinating the Field working-group proposal.
+- Contributions span computational psychiatry, continuous-state cpomdp workshops, embodied language modeling, formal consciousness comparison, and Active Inference governance.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 

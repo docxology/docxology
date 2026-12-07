@@ -86,5 +86,40 @@
   "github_release_url": "https://github.com/ActiveInferenceInstitute/Working_Groups/releases/tag/v1.0.0",
   "release_tag": "v1.0.0",
   "release_name": "v1.0.0: Position paper and draft founding documents",
-  "checked_at": "2026-10-06T16:23:00Z"
+  "checked_at": "2026-10-06T16:23:00Z",
+  "domain": "AII Ecosystem",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Comparative historical review of roadmapping and working-group cases",
+      "description": "Reviews fifteen historical roadmapping and working-group coordination cases alongside seven coordination-gap cases across engineering and scientific communities.",
+      "evidence": "This paper reviews the historical record of roadmapping and working-group coordination across fifteen cases, and seven cases in which coordination gaps appear to have contributed to developmental limitations."
+    },
+    {
+      "name": "Chartered working-group pilot design with stop rules and conflict-of-interest controls",
+      "description": "Specifies a twelve-month pilot convened by the Active Inference Institute with open membership, a five-member formation floor, recusal provisions, and a self-dissolve rule.",
+      "evidence": "This proposal specifies a twelve-month pilot, named year-one products for the Field group and for each domain group, and gate conditions for groups’ continuation."
+    },
+    {
+      "name": "Terminology correspondence and implementation comparison protocol",
+      "description": "Tasks the Field Working Group with building a terminology correspondence matrix, an implementation comparison protocol with version pins, and a shared assessment framework.",
+      "evidence": "The Field Working Group holds a terminology correspondence matrix, a comparison protocol for existing implementations, and the shared assessment framework."
+    }
+  ],
+  "key_findings": [
+    "Across the reviewed historical record, independent convening, named objects of work, and public outputs are associated with durable coordination, whereas their absence is associated with fragmentation and expectation-reality gaps.",
+    "Establishing a shared comparison protocol across independently authored Active Inference implementations (with shared problems, tolerances, and version pins) is identified as a bounded year-one deliverable.",
+    "Domain working groups require at least five committed members including at least one active-inference expert and one domain practitioner, with defense and national security deferred pending ethics review procedures."
+  ],
+  "key_findings_evidence": [
+    "They show how independent convening, named objects of work, and public outputs have been associated with durable field-level coordination, and how the absence of those features has been associated with fragmentation, expectation-reality gaps, and delayed recovery.",
+    "A public, third-party, working-group-governed protocol remains useful beyond a maintainer's own validation: shared problems, tolerances, version pins, and a rule for what counts as equivalence. Establishing that protocol is a bounded technical task and a year-one object of the Field Working Group.",
+    "Among the five, at least one must be an active-inference expert and at least one must be a domain practitioner who is actively working in the domain."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "working paper",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

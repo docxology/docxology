@@ -87,5 +87,35 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-10-23T16:49:33Z"
+  "checked_at": "2026-10-23T16:49:33Z",
+  "domain": "Computational",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models",
+      "description": "Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.",
+      "evidence": "Every new categorical model and experimental design is admitted through packaged Generalized Notation Notation (GNN) declarations. The imported GNN version is 4.1.0"
+    },
+    {
+      "name": "Paired-exposure cohort protocol with stratum-preserving bootstrap intervals",
+      "description": "Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction.",
+      "evidence": "The corrected recall study contains 5120 independent agent-world units: 1024 replicates in each of 5 fixed world strata. Each unit receives the same environmental exposures under 4 paired conditions."
+    }
+  ],
+  "key_findings": [
+    "Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.",
+    "The computational framework formally separates a recorded absence (informative observation likelihood) from a missing-record sentinel (no observation likelihood) and from counterfactual valuation (which alters preference value without altering belief updates).",
+    "In finite enacted-inquiry and scene-sampling tasks, query-conditioned GNN channels show context-dependent access advantages only when paired with effective inquiry access and an explicit reference anchor."
+  ],
+  "key_findings_evidence": [
+    "Optimism shifts and predictive accuracy differ; effects depend on the world and comparator.",
+    "A no-event token can update belief; the missing-record rule supplies no likelihood. Valuing an avoided harm changes assigned value without creating favorable evidence.",
+    "Complete query-conditioned GNN channels expose a context- dependent access advantage. Already-open and uniform controls do not establish a further inquiry-specific benefit."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "preprint",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

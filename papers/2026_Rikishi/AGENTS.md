@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Source-bound SUO-KIF ontology inspection and FOL theorem prover integration, Shared finite witness bridging ontology, Lean formalization, and numerical simulation
+- Identifies findings: Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error., Permutation and rescaling invariance tests keep absolute posterior errors within declared 1e-12 ordinary and 1e-10 extreme tolerances without equating numerical checks with FOL axiomatization., The workbench explicitly separates active logical axioms from explanatory documentation strings and does not claim full SUMO consistency or an automated SUMO-to-Lean preservation theorem.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References
