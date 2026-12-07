@@ -805,7 +805,7 @@ def _manifest_payload(
     # The manifest is part of the artifact. Iterate to account for its own
     # serialized byte size without introducing a self-referential hash.
     for _ in range(5):
-        rendered = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+        rendered = json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
         artifact_bytes = source_bytes + len(rendered.encode("utf-8"))
         if payload["budget"]["artifact_bytes"] == artifact_bytes:
             break
@@ -879,7 +879,7 @@ def write_manifest(*, allow_dirty_prepayload_source_snapshot: bool = False) -> d
     payload = _manifest_payload(existing)
     ARTIFACT_MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     ARTIFACT_MANIFEST.write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
     growth = _growth_report_payload(payload)
     GROWTH_REPORT.parent.mkdir(parents=True, exist_ok=True)

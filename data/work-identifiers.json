@@ -993,6 +993,26 @@
     "247": {
       "citation_key": "Friedman2026FOLIOExactCitationTraceable247",
       "status": "active"
+    },
+    "248": {
+      "citation_key": "Friedman2026PortableRecordReferencesCallSigner248",
+      "status": "active"
+    },
+    "249": {
+      "citation_key": "Friedman2026ChessAsGenerativeModels249",
+      "status": "active"
+    },
+    "250": {
+      "citation_key": "Friedman2026ActiveInferenceAtCard250",
+      "status": "active"
+    },
+    "251": {
+      "citation_key": "Friedman2026SEMWEFTSemanticEmbeddingMaps251",
+      "status": "active"
+    },
+    "252": {
+      "citation_key": "Friedman2026FieldShifterDirectedResearchTransfer252",
+      "status": "active"
     }
   }
 }

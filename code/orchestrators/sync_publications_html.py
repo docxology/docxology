@@ -494,7 +494,7 @@ def render_outputs_from_template(
 
     return {
         PUBLICATIONS_HTML: html_out,
-        PUBLICATIONS_LD_JSON: json.dumps(collection, indent=4, ensure_ascii=False)
+        PUBLICATIONS_LD_JSON: json.dumps(collection, separators=(",", ":"), ensure_ascii=False)
         + "\n",
     }
 

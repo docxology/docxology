@@ -24,6 +24,15 @@
       "note": "Bibliographic slide lists Lives in Juxtaposition and version record 7519132.",
       "full_text_sha256": "84e3ea7daa20630f0bf13d981185434f31bbce1763d686cb68035c6f5be0b3e6"
     },
+    "2023_TranscriptPhysicsInformationProcessing": {
+      "relation": "quotation",
+      "note": "Transcript quotes William Blake: “do what you will, this life’s a fiction and is made up of contradiction.”",
+      "full_text_sha256": "cf79f12ab30c1cacc95a62fb7838cc49911e6b7cc38a603757fac916266073c1",
+      "evidence_lines": [
+        3055,
+        5559
+      ]
+    },
     "2024_AII_v2": {
       "relation": "program_mention",
       "note": "Program overview mentions Blake among discussion topics.",
@@ -69,6 +78,15 @@
         2076,
         2079,
         2081
+      ]
+    },
+    "2026_ActiveCardference": {
+      "relation": "other_person",
+      "note": "Bibliography cites Charlie Blake and Ian P. Gent (2026) on Klondike solitaire winnability, not William Blake.",
+      "full_text_sha256": "a34e1306f6687972cba81d8baaa1db37a5d280f003ebfa083875962aca7ac687",
+      "evidence_lines": [
+        757,
+        2731
       ]
     },
     "2026_ActiveInferenceAs": {
@@ -177,6 +195,15 @@
       "note": "Closing discussion quotes One law for the lion and ox; reference lists The Marriage of Heaven and Hell (1790).",
       "full_text_sha256": "0928c6442be67b5e5fd9b30c691c88b00d819c7b24c7b88a3f506ef062078242"
     },
+    "2026_EvolutionaryEcology": {
+      "relation": "other_person",
+      "note": "Bibliography cites Blake Pollard (2016) and Blake Matthews et al., not William Blake.",
+      "full_text_sha256": "22cc77649287a5b6696f437fc5684547aa11646d4ef90287c30cf6a6e6341dbd",
+      "evidence_lines": [
+        9238,
+        9646
+      ]
+    },
     "2026_FourfoldVision": {
       "relation": "title",
       "note": "William Blake is an explicit subject in the publication title and text.",
@@ -215,7 +242,7 @@
       ]
     }
   },
-  "metadata_source_sha256": "c8f6f253a3311620a7080a0ffa77fb3088ccfbaa77c4a32e3833d14f18b6dd3c",
+  "metadata_source_sha256": "c29a4204f1d298747977c21fe2740fa13188807763629e130465992fc436e108",
   "source_report_projection": {
     "policy": "public-owned-repositories-v1",
     "original_report_sha256": "db46247a829c34c630554fe205b79fbc3a8bbc9819f94b4b28dec5f4a1d9a645"

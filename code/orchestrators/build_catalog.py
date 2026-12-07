@@ -475,7 +475,7 @@ def catalog_payload(date_modified: str | None = None) -> dict:
 
 def render_json(date_modified: str | None = None) -> str:
     return (
-        json.dumps(catalog_payload(date_modified), indent=2, ensure_ascii=False) + "\n"
+        json.dumps(catalog_payload(date_modified), separators=(",", ":"), ensure_ascii=False) + "\n"
     )
 
 

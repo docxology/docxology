@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Single-writer fixed-step simulation across three read-only camera views** — Separates all mutable game state into one fixed-step simulation while driving top-down, chase, and first-person views strictly as pure read functions of that state.
+- **Unified reveal ramp and layer-enforced TypeScript architecture** — Maps per-tile exploration through one pure reveal contract into five appearance and sound parameters across 228 TypeScript files in 18 import-checked layers.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.
+- Stored verification covers deterministic state-digest replays, 60 golden scenes, a >=1,000-state parity test, and byte-exact comparison against a slow reference renderer.
+- Frame-budget measurements show all three views meet budget on fully explored scenes while exceeding budget on partly explored scenes.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
@@ -30,6 +35,8 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub release: [v0.1.0](https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.24690125](https://doi.org/10.5281/zenodo.24690125)
 - Artifact DOI: [10.5281/zenodo.24690126](https://doi.org/10.5281/zenodo.24690126)
+- Current PDF (Zenodo, version 0.1.0): [Frontier_Studio_Architecture-0.1.0.pdf](https://zenodo.org/api/records/24690126/files/Frontier_Studio_Architecture-0.1.0.pdf/content)
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF download: [Frontier_Studio_Architecture-0.1.0.pdf](https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Architecture-0.1.0.pdf)
 - PDF SHA-256: 37a000ee1960c8e4ae255d03ebf00a2033a143d78043e5195505c49c1b50a46b
 

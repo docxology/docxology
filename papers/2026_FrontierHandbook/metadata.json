@@ -53,5 +53,44 @@
     "2026_FrontierStudio"
   ],
   "type": "Book",
-  "checked_at": "2026-12-06T00:00:00Z"
+  "checked_at": "2026-12-07T22:00:00Z",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "pairing_confidence": "strong",
+  "remote_primary_pdf": {
+    "name": "Frontier_Studio_Player_Handbook-0.1.0.pdf",
+    "url": "https://zenodo.org/api/records/24690128/files/Frontier_Studio_Player_Handbook-0.1.0.pdf/content",
+    "version": "0.1.0",
+    "record_id": "24690128",
+    "bytes": 4469679,
+    "sha256": "ff9af109618d2a68283cae57bcbe4e7292d3ec0f904d4117176f35ce10196971"
+  },
+  "methods": [
+    {
+      "name": "Five-stage exploration reveal scale",
+      "description": "Explains how per-tile familiarity advances through five named perceptual stages (Unseen, Sketch, Mono, Spectrum, Metallic) starting at thresholds 0, 0.15, 0.4, 0.6, and 0.85.",
+      "evidence": "A place is known to a degree, and the degree has 5 named stages (tbl. 1). Walking and looking will take a place a long way, but only as far as one color. The later stages are earned by deeds."
+    },
+    {
+      "name": "Simultaneous three-camera player navigation and workshop guide",
+      "description": "Documents switching seamlessly among top-down, chase, and first-person views over one shared world state and introduces the Studio workshops for authoring creatures, moves, dialogue, and look.",
+      "evidence": "All three pictures are drawn from the same game state, so a creature or a signpost that is present in one is present in the others, as the three pictures in fig. 6 show."
+    }
+  ],
+  "key_findings": [
+    "Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).",
+    "Players can switch at any moment via V, keys 1–3, or gamepad without altering world state, while browser local storage persists session progress.",
+    "The Studio workshop exposes modular tabs for Creatures, Moves, Dialogue and events, Encounters, Art, Sound, and Rules and Look."
+  ],
+  "key_findings_evidence": [
+    "Stage Begins at What you see Unseen zero coarse blocks, heavy mist, gray Sketch 0.15 sharper and clearing, gray until late in the stage Mono 0.4 full detail, clear air, the region’s one color Spectrum 0.6 the other colors open outward Metallic 0.85 full color with a moving sheen",
+    "The game can be seen three ways, and you may change between them whenever you like.",
+    "Workshop What it is for Creatures The kinds of creature: hue, stats, starting moves and a picture of their own."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "illustrated player handbook",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

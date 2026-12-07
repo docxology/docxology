@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (224)
+## Papers (233)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -239,6 +239,15 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 222 | [2026_FrontierHandbook](2026_FrontierHandbook/) | [Release PDF](https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Player_Handbook-0.1.0.pdf) | 2026 | The Frontier Handbook |
 | 223 | [2026_H3Dymaxion](2026_H3Dymaxion/) | [Release PDF](https://github.com/docxology/h3-dymaxion/releases/download/manuscript-v1/h3-dymaxion.pdf) | 2026 | Rendering H3 Cells on Mercator and Dymaxion Maps |
 | 224 | [2026_FOLIO](2026_FOLIO/) | [Release PDF](https://github.com/docxology/FOLIO/releases/download/manuscript-v1/FOLIO-Manuscript.pdf) | 2026 | FOLIO for Exact Citation and Traceable Review |
+| 225 | [2021_KnowledgeManagementArchipelago](2021_KnowledgeManagementArchipelago/) | [Zenodo PDF](https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content) | 2021 | Knowledge Management Archipelago |
+| 226 | [2023_TranscriptPhysicsInformationProcessing](2023_TranscriptPhysicsInformationProcessing/) | [Zenodo PDF](https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content) | 2023 | Physics as Information Processing (2023 Transcripts) |
+| 227 | [2026_EvolutionaryEcology](2026_EvolutionaryEcology/) | [Zenodo PDF](https://zenodo.org/api/records/24522522/files/fep_evolution-0.1.0.pdf/content) | 2026 | Recovering Classical Evolutionary Ecology from Generative Models |
+| 228 | [2026_StepByStepActiveInference](2026_StepByStepActiveInference/) | [Zenodo PDF](https://zenodo.org/api/records/24664985/files/step-by-step-active-inference.pdf/content) | 2026 | Step-by-Step Active Inference |
+| 229 | [2026_CallSigner](2026_CallSigner/) | [Zenodo PDF](https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content) | 2026 | Portable Record References with CallSigner |
+| 230 | [2026_ActiveChessference](2026_ActiveChessference/) | [Zenodo PDF](https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content) | 2026 | Chess as Generative Models |
+| 231 | [2026_ActiveCardference](2026_ActiveCardference/) | [Zenodo PDF](https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content) | 2026 | Active Inference at the Card Table |
+| 232 | [2026_SEMWEFT](2026_SEMWEFT/) | [Zenodo PDF](https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content) | 2026 | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms |
+| 233 | [2026_FieldShifter](2026_FieldShifter/) | [Zenodo PDF](https://zenodo.org/api/records/24878255/files/FieldShifter.pdf/content) | 2026 | FieldShifter: Directed research transfer across 31 fields |
 
 ## Scripts
 

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24837982",
+    "concept_doi": "10.5281/zenodo.24837981",
+    "artifact_doi": "10.5281/zenodo.24837982",
+    "version": "v1",
+    "url": "https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content",
+    "name": "active_cardference_paper_v1.pdf",
+    "bytes": 8377135,
+    "sha256": "c815b934055f5e3ac1f2e980f431149da0faa4c57063dddec31362981a9fa737",
+    "md5": "db62d488afbfee9b79751d4763a0d411",
+    "pages": 71,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24837982",
+    "doi": "10.5281/zenodo.24837982",
+    "conceptdoi": "10.5281/zenodo.24837981",
+    "title": "Active Inference at the Card Table",
+    "publication_date": "2026-12-03",
+    "version": "v1",
+    "license": {
+      "id": "mit-license"
+    },
+    "record_json_sha256": "5b57ef8e48b0653d96e2188cd6a8a2a51a7c879b9f1814dca9121a4accf76d1a",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "ddf7dd1d51ef3bf778438b3eeb6cee1eb2e8c9838c0a67f04a526ba256e29d82",
+    "source_pdf_sha256": "c815b934055f5e3ac1f2e980f431149da0faa4c57063dddec31362981a9fa737",
+    "tool": "PyMuPDF",
+    "method": "All 71 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24837982 declares MIT; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

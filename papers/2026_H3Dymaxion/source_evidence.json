@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24796567",
+    "concept_doi": "10.5281/zenodo.24796566",
+    "artifact_doi": "10.5281/zenodo.24796567",
+    "version": "1",
+    "url": "https://zenodo.org/api/records/24796567/files/h3-dymaxion.pdf/content",
+    "name": "h3-dymaxion.pdf",
+    "bytes": 2552622,
+    "sha256": "a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff",
+    "md5": "e9e4200cd317b581bffbc5143e833d68",
+    "pages": 10,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24796567",
+    "doi": "10.5281/zenodo.24796567",
+    "conceptdoi": "10.5281/zenodo.24796566",
+    "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+    "publication_date": "2026-12-03",
+    "version": null,
+    "license": {
+      "id": "mit-license"
+    },
+    "record_json_sha256": "fb67f7d5afba522b9982e7c9fd7082c9d2a83231961488d385433bc2e5f5b4e4",
+    "observed": "2026-12-07"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "7b97fa6f6fff15264a5daf1632f28b54d8dd1d3cafedee601c698ea4c75c355c",
+    "source_pdf_sha256": "a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff",
+    "tool": "PyMuPDF",
+    "method": "All 10 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24796567 declares MIT; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-07"
+  }
+}

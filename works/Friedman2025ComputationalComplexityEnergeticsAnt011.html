@@ -51,121 +51,7 @@
         .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
     </style>
     <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "@id": "https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html#work",
-    "name": "Computational Complexity and Energetics of the Ant Stack",
-    "headline": "Computational Complexity and Energetics of the Ant Stack",
-    "url": "https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
-    "mainEntityOfPage": "https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
-    "isPartOf": {
-        "@id": "https://danielarifriedman.com/#website"
-    },
-    "about": [
-        {
-            "@type": "DefinedTerm",
-            "name": "Entomology"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "Paper"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "AntStack"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "complexity science"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "information theory"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "complex adaptive systems"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "ant colonies"
-        },
-        {
-            "@type": "DefinedTerm",
-            "name": "non-equilibrium thermodynamics"
-        }
-    ],
-    "genre": "Paper",
-    "inLanguage": "en",
-    "sameAs": [
-        "https://doi.org/10.5281/zenodo.17238736",
-        "https://doi.org/10.5281/zenodo.17238736",
-        "https://danielarifriedman.com/papers/2025_AntStackComplexity/"
-    ],
-    "image": "https://danielarifriedman.com/og-publications.jpg",
-    "datePublished": "2025",
-    "author": {
-        "@type": "Person",
-        "@id": "https://danielarifriedman.com/#person",
-        "name": "Daniel Ari Friedman",
-        "url": "https://danielarifriedman.com/",
-        "sameAs": [
-            "https://orcid.org/0000-0001-6232-9096",
-            "https://www.wikidata.org/wiki/Q138781444",
-            "https://www.flickr.com/photos/daniel_friedman/"
-        ]
-    },
-    "identifier": [
-        {
-            "@type": "PropertyValue",
-            "propertyID": "DOI",
-            "value": "10.5281/zenodo.17238736",
-            "url": "https://doi.org/10.5281/zenodo.17238736"
-        },
-        {
-            "@type": "PropertyValue",
-            "propertyID": "Citation key",
-            "value": "Friedman2025ComputationalComplexityEnergeticsAnt011"
-        }
-    ],
-    "publisher": {
-        "@type": "Organization",
-        "name": "Zenodo"
-    },
-    "abstract": "We present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence. Our investigation employs analytical models for contact dynamics physics, sparse spiking neural networks, and active inference to characterize complexity and energy consumption in real-time embodied systems operating at 100 Hz control frequencies. Energy efficiency has emerged as a critical constraint in embodied AI systems, yet traditional complexity analysis fails to capture the nuanced energy-performance trade-offs inherent in real-world implementations. The Ant Stack represents a biologically-inspired approach to embodied intelligence that requires systematic analysis of its computational and energetic characteristics to inform practical design decisions. We derive closed-form expressions for per-module time and space complexity in core computational loops, incorporating analytical scaling relationships from computational experiments. Our analysis bridges algorithmic complexity to detailed energy models that account for compute operations (FLOPs at 1.0 pJ each), memory hierarchy (SRAM at 0.10 pJ/byte, DRAM at 20.0 pJ/byte), neuromorphic spikes (1.0 aJ each), and physical actuation, enabling energy budgeting with bootstrap confidence intervals for uncertainty quantification. Our analysis reveals three distinct computational regimes across the Ant Stack modules with profound design implications. The AntBody exhibits O(J + C^1.5) complexity dominated by contact resolution rather than joint dynamics, where the C^1.5 scaling of Projected Gauss-Seidel solvers creates computational bottlenecks beyond 20 active contacts. This demonstrates locomotion efficiency within robotic platform ranges (CoT ≈ 1.93), though 2-6× higher than biological ants (CoT 0.1-0.3). The AntBrain scales as O(K + ρN_KC + H) with biological sparsity patterns (ρ ≈ 0.02) that prevent combinatorial explosion, enabling sub-linear energy scaling as sensory dimensionality increases. This reveals the largest optimization potential (4.2 × 10^8× theoretical minimum) through neuromorphic hardware acceleration. The AntMind demonstrates O(B H_p) complexity through bounded rationality, but exponential policy tree growth creates super-linear energy scaling that limits planning horizons to H_p ≤ 15 for computational tractability. Our work provides validated theoretical contributions to embodied AI complexity analysis, including an analytical complexity framework with solver-dependent contact dynamics analysis (PGS: O(C^1.5), LCP: O(C^3), MLCP: O(C^2.5)) incorporating biologically-motivated neural sparsity (ρ ≤ 0.02) and bounded rational active inference limits (H_p ≤ 15). We establish comprehensive energy modeling spanning FLOP-based computation, hierarchical memory access, neuromorphic spikes, and mechanical actuation, validated against Landauer limits (kT ln 2 ≈ 2.8 × 10^-21 J/bit) and thermodynamic efficiency bounds. Additional contributions include information-theoretic foundations connecting Shannon's channel capacity, Landauer's principle, and Carnot efficiency limits for embodied AI system design, with quantitative validation against biological benchmarks. We provide phase transition analysis identifying critical points in system behavior such as contact density transitions (C ≈ 20) and neural sparsity thresholds (ρ ≈ 0.02), with scaling regime classification. Our biological validation framework provides quantitative comparison with real ant energetics to establish efficiency targets and optimization potential. Finally, we present a reproducible analysis methodology featuring manifest-driven experiments with bootstrap confidence intervals (n ≥ 1000), deterministic seeding, automated figure generation, and cross-validation against established benchmarks. Our work establishes design principles for energy-efficient insect-inspired embodied AI systems, providing analytical frameworks for mechanical actuation efficiency and neural processing optimization. These findings inform hardware-software co-design strategies and provide benchmarks for energy-constrained autonomous systems, with particular relevance for mobile robotics, autonomous vehicles, and distributed sensor networks. The framework bridges theoretical complexity analysis with practical energy considerations, offering a systematic approach to understanding and optimizing the computational and energetic trade-offs in biomimetic embodied intelligence. All methods to regenerate the analysis and render the publication are in https://github.com/docxology/ant_stack",
-    "keywords": [
-        "AntStack",
-        "complexity science",
-        "information theory",
-        "complex adaptive systems",
-        "ant colonies",
-        "non-equilibrium thermodynamics"
-    ],
-    "description": "In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count. In the energy model, biological sparsity allowed 16× sensory scaling (64 to 1024 channels) with constant energy consumption. AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15. Modelled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity. The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than bio",
-    "citation": "Friedman, Daniel. 2025. Computational Complexity and Energetics of the Ant Stack. Zenodo. DOI: 10.5281/zenodo.17238736. URL: https://doi.org/10.5281/zenodo.17238736.",
-    "hasPart": {
-        "@type": "CreativeWork",
-        "name": "Paper documentation and source files",
-        "url": "https://github.com/docxology/docxology/tree/main/papers/2025_AntStackComplexity"
-    },
-    "encoding": [
-        {
-            "@type": "MediaObject",
-            "encodingFormat": "application/pdf",
-            "contentUrl": "https://danielarifriedman.com/papers/2025_AntStackComplexity/2025_AntStackComplexity.pdf",
-            "url": "https://danielarifriedman.com/papers/2025_AntStackComplexity/2025_AntStackComplexity.pdf",
-            "name": "2025_AntStackComplexity.pdf",
-            "contentSize": "2682615 bytes"
-        },
-        {
-            "@type": "TextObject",
-            "encodingFormat": "text/markdown",
-            "url": "https://danielarifriedman.com/papers/2025_AntStackComplexity/full_text.md",
-            "name": "Full text (extracted)"
-        }
-    ]
-}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html#work","name":"Computational Complexity and Energetics of the Ant Stack","headline":"Computational Complexity and Energetics of the Ant Stack","url":"https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html","mainEntityOfPage":"https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html","isPartOf":{"@id":"https://danielarifriedman.com/#website"},"about":[{"@type":"DefinedTerm","name":"Entomology"},{"@type":"DefinedTerm","name":"Paper"},{"@type":"DefinedTerm","name":"AntStack"},{"@type":"DefinedTerm","name":"complexity science"},{"@type":"DefinedTerm","name":"information theory"},{"@type":"DefinedTerm","name":"complex adaptive systems"},{"@type":"DefinedTerm","name":"ant colonies"},{"@type":"DefinedTerm","name":"non-equilibrium thermodynamics"}],"genre":"Paper","inLanguage":"en","sameAs":["https://doi.org/10.5281/zenodo.17238736","https://doi.org/10.5281/zenodo.17238736","https://danielarifriedman.com/papers/2025_AntStackComplexity/"],"image":"https://danielarifriedman.com/og-publications.jpg","datePublished":"2025","author":{"@type":"Person","@id":"https://danielarifriedman.com/#person","name":"Daniel Ari Friedman","url":"https://danielarifriedman.com/","sameAs":["https://orcid.org/0000-0001-6232-9096","https://www.wikidata.org/wiki/Q138781444","https://www.flickr.com/photos/daniel_friedman/"]},"identifier":[{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.17238736","url":"https://doi.org/10.5281/zenodo.17238736"},{"@type":"PropertyValue","propertyID":"Citation key","value":"Friedman2025ComputationalComplexityEnergeticsAnt011"}],"publisher":{"@type":"Organization","name":"Zenodo"},"abstract":"We present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence. Our investigation employs analytical models for contact dynamics physics, sparse spiking neural networks, and active inference to characterize complexity and energy consumption in real-time embodied systems operating at 100 Hz control frequencies. Energy efficiency has emerged as a critical constraint in embodied AI systems, yet traditional complexity analysis fails to capture the nuanced energy-performance trade-offs inherent in real-world implementations. The Ant Stack represents a biologically-inspired approach to embodied intelligence that requires systematic analysis of its computational and energetic characteristics to inform practical design decisions. We derive closed-form expressions for per-module time and space complexity in core computational loops, incorporating analytical scaling relationships from computational experiments. Our analysis bridges algorithmic complexity to detailed energy models that account for compute operations (FLOPs at 1.0 pJ each), memory hierarchy (SRAM at 0.10 pJ/byte, DRAM at 20.0 pJ/byte), neuromorphic spikes (1.0 aJ each), and physical actuation, enabling energy budgeting with bootstrap confidence intervals for uncertainty quantification. Our analysis reveals three distinct computational regimes across the Ant Stack modules with profound design implications. The AntBody exhibits O(J + C^1.5) complexity dominated by contact resolution rather than joint dynamics, where the C^1.5 scaling of Projected Gauss-Seidel solvers creates computational bottlenecks beyond 20 active contacts. This demonstrates locomotion efficiency within robotic platform ranges (CoT ≈ 1.93), though 2-6× higher than biological ants (CoT 0.1-0.3). The AntBrain scales as O(K + ρN_KC + H) with biological sparsity patterns (ρ ≈ 0.02) that prevent combinatorial explosion, enabling sub-linear energy scaling as sensory dimensionality increases. This reveals the largest optimization potential (4.2 × 10^8× theoretical minimum) through neuromorphic hardware acceleration. The AntMind demonstrates O(B H_p) complexity through bounded rationality, but exponential policy tree growth creates super-linear energy scaling that limits planning horizons to H_p ≤ 15 for computational tractability. Our work provides validated theoretical contributions to embodied AI complexity analysis, including an analytical complexity framework with solver-dependent contact dynamics analysis (PGS: O(C^1.5), LCP: O(C^3), MLCP: O(C^2.5)) incorporating biologically-motivated neural sparsity (ρ ≤ 0.02) and bounded rational active inference limits (H_p ≤ 15). We establish comprehensive energy modeling spanning FLOP-based computation, hierarchical memory access, neuromorphic spikes, and mechanical actuation, validated against Landauer limits (kT ln 2 ≈ 2.8 × 10^-21 J/bit) and thermodynamic efficiency bounds. Additional contributions include information-theoretic foundations connecting Shannon's channel capacity, Landauer's principle, and Carnot efficiency limits for embodied AI system design, with quantitative validation against biological benchmarks. We provide phase transition analysis identifying critical points in system behavior such as contact density transitions (C ≈ 20) and neural sparsity thresholds (ρ ≈ 0.02), with scaling regime classification. Our biological validation framework provides quantitative comparison with real ant energetics to establish efficiency targets and optimization potential. Finally, we present a reproducible analysis methodology featuring manifest-driven experiments with bootstrap confidence intervals (n ≥ 1000), deterministic seeding, automated figure generation, and cross-validation against established benchmarks. Our work establishes design principles for energy-efficient insect-inspired embodied AI systems, providing analytical frameworks for mechanical actuation efficiency and neural processing optimization. These findings inform hardware-software co-design strategies and provide benchmarks for energy-constrained autonomous systems, with particular relevance for mobile robotics, autonomous vehicles, and distributed sensor networks. The framework bridges theoretical complexity analysis with practical energy considerations, offering a systematic approach to understanding and optimizing the computational and energetic trade-offs in biomimetic embodied intelligence. All methods to regenerate the analysis and render the publication are in https://github.com/docxology/ant_stack","keywords":["AntStack","complexity science","information theory","complex adaptive systems","ant colonies","non-equilibrium thermodynamics"],"description":"In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count. In the energy model, biological sparsity allowed 16× sensory scaling (64 to 1024 channels) with constant energy consumption. AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15. Modelled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity. The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than bio","citation":"Friedman, Daniel. 2025. Computational Complexity and Energetics of the Ant Stack. Zenodo. DOI: 10.5281/zenodo.17238736. URL: https://doi.org/10.5281/zenodo.17238736.","hasPart":{"@type":"CreativeWork","name":"Paper documentation and source files","url":"https://github.com/docxology/docxology/tree/main/papers/2025_AntStackComplexity"},"encoding":[{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://danielarifriedman.com/papers/2025_AntStackComplexity/2025_AntStackComplexity.pdf","url":"https://danielarifriedman.com/papers/2025_AntStackComplexity/2025_AntStackComplexity.pdf","name":"2025_AntStackComplexity.pdf","contentSize":"2682615 bytes"},{"@type":"TextObject","encodingFormat":"text/markdown","url":"https://danielarifriedman.com/papers/2025_AntStackComplexity/full_text.md","name":"Full text (extracted)"}]}
     </script>
     <script type="application/ld+json">
 {
@@ -294,7 +180,7 @@
     <footer role="contentinfo">
         <div class="footer-rule" aria-hidden="true"></div>
         <p>Daniel Ari Friedman, PhD · <a href="../publications.html">Unified bibliography</a> · <a href="../cite-verify.html">Cite &amp; Verify</a></p>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/60b3f840b">build 60b3f840b 2026-12-03 · generated 2026-12-04T16:17:59Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/7cb495fd5">build 7cb495fd5 2026-12-07 · generated 2026-12-07T22:34:59Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

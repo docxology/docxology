@@ -2,8 +2,8 @@
   "title": "FOLIO for Exact Citation and Traceable Review",
   "version": "manuscript-v1",
   "publication_date": "2026-12-03",
-  "doi": "10.5281/zenodo.24803915",
-  "doi_url": "https://doi.org/10.5281/zenodo.24803915",
+  "doi": "10.5281/zenodo.24803914",
+  "doi_url": "https://doi.org/10.5281/zenodo.24803914",
   "github_repo": "docxology/FOLIO",
   "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
   "release_tag": "manuscript-v1",
@@ -46,5 +46,28 @@
   },
   "source_commit": "e076f35ba1d0813de5ad3173a01fe10ae2387e77",
   "type": "Paper",
-  "checked_at": "2026-12-06T00:00:00Z"
+  "checked_at": "2026-12-07T22:00:00Z",
+  "license": "other-closed",
+  "pairing_confidence": "strong",
+  "artifact_doi": "10.5281/zenodo.24803915",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24803915",
+  "zenodo_record": "https://zenodo.org/records/24803915",
+  "record_id": "24803915",
+  "remote_primary_pdf": {
+    "name": "FOLIO-Manuscript.pdf",
+    "url": "https://zenodo.org/api/records/24803915/files/FOLIO-Manuscript.pdf/content",
+    "version": "1",
+    "record_id": "24803915",
+    "bytes": 1533012,
+    "sha256": "5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8"
+  },
+  "summary_provenance": {
+    "source": "none",
+    "date": "2026-12-07",
+    "notes": "Full text is omitted because Zenodo record 24803915 is closed-license (other-closed)."
+  },
+  "rights_note": "Zenodo record 24803915 declares other-closed and the repository LICENSE reserves rights; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
+  "methods": [],
+  "key_findings": [],
+  "key_findings_evidence": []
 }

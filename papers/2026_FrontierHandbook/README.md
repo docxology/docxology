@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Five-stage exploration reveal scale** — Explains how per-tile familiarity advances through five named perceptual stages (Unseen, Sketch, Mono, Spectrum, Metallic) starting at thresholds 0, 0.15, 0.4, 0.6, and 0.85.
+- **Simultaneous three-camera player navigation and workshop guide** — Documents switching seamlessly among top-down, chase, and first-person views over one shared world state and introduces the Studio workshops for authoring creatures, moves, dialogue, and look.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).
+- Players can switch at any moment via V, keys 1–3, or gamepad without altering world state, while browser local storage persists session progress.
+- The Studio workshop exposes modular tabs for Creatures, Moves, Dialogue and events, Encounters, Art, Sound, and Rules and Look.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
@@ -30,6 +35,8 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub release: [v0.1.0](https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.24690127](https://doi.org/10.5281/zenodo.24690127)
 - Artifact DOI: [10.5281/zenodo.24690128](https://doi.org/10.5281/zenodo.24690128)
+- Current PDF (Zenodo, version 0.1.0): [Frontier_Studio_Player_Handbook-0.1.0.pdf](https://zenodo.org/api/records/24690128/files/Frontier_Studio_Player_Handbook-0.1.0.pdf/content)
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF download: [Frontier_Studio_Player_Handbook-0.1.0.pdf](https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Player_Handbook-0.1.0.pdf)
 - PDF SHA-256: ff9af109618d2a68283cae57bcbe4e7292d3ec0f904d4117176f35ce10196971
 

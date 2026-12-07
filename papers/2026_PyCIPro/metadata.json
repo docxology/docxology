@@ -12,12 +12,12 @@
   },
   "creators": [
     {
-      "name": "Friedman, Daniel",
-      "affiliation": null,
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "<p>py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann&ndash;Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data.</p>\n<p>Source code: <a href=\"https://github.com/docxology/py-CIPro\">https://github.com/docxology/py-CIPro</a> (release <a href=\"https://github.com/docxology/py-CIPro/releases/tag/v0.9.3\">v0.9.3</a>).</p>",
+  "description": "py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data. Source code: https://github.com/docxology/py-CIPro (release v0.9.3).",
   "keywords": [
     "Calabi–Yau threefolds",
     "complete intersections",
@@ -60,14 +60,14 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-11-20T22:14:02Z",
+  "checked_at": "2026-12-07T22:00:00Z",
   "remote_primary_pdf": {
     "name": "py-CIPro-manuscript.pdf",
     "url": "https://zenodo.org/api/records/24352380/files/py-CIPro-manuscript.pdf/content",
-    "bytes": 2105452,
-    "sha256": "b745abaee156668c27875150041c1f6ccd0d046dcbbf9d97c7a690bc1647028f",
+    "version": "0.9.3",
     "record_id": "24352380",
-    "version": "0.9.3"
+    "bytes": 2105452,
+    "sha256": "b745abaee156668c27875150041c1f6ccd0d046dcbbf9d97c7a690bc1647028f"
   },
   "artifact_doi": "10.5281/zenodo.24352380",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24352380",
@@ -75,5 +75,41 @@
   "license": "GPL-3.0",
   "rights_note": "The archived record declares GPL 3.0 for the deposit. The versioned manuscript remains hosted by Zenodo.",
   "domain": "Computational",
-  "type": "Paper"
+  "type": "Paper",
+  "abstract": "py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data. Source code: https://github.com/docxology/py-CIPro (release v0.9.3).",
+  "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "methods": [
+    {
+      "name": "Finite-difference fixed divisor audit of the Riemann–Roch index",
+      "description": "Evaluates the greatest common divisor of the Riemann–Roch polynomial across the full ambient divisor lattice using finite differences to distinguish configurations with identical Hodge numbers and cubic/Chern signatures.",
+      "evidence": "We obtain the gcd over the entire ambient lattice by finite differences of the Riemann–Roch polynomial."
+    },
+    {
+      "name": "Exact Euler, second Chern, and rational multiplication-map cohomology checks",
+      "description": "Recomputes Euler characteristics and second Chern pairings for all 7,890 archived CICY3 presentations and computes exact line-bundle cohomology dimensions on a specified smooth bicubic.",
+      "evidence": "We reproduce the Euler characteristics and 51,606 second Chern pairings for the pinned catalogue of 7,890 presentations."
+    }
+  ],
+  "key_findings": [
+    "Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5).",
+    "Exhaustive integration reproduces the Euler characteristics and 51,606 second Chern pairings across all 7,890 pinned presentations; equal Hodge-pair weighting shifts median Euler characteristic from -40 to -62.",
+    "Rational multiplication-map ranks on a specified smooth bicubic detect cohomology jumps away from the generic benchmark at 48 of 289 charges despite agreement on the index."
+  ],
+  "key_findings_evidence": [
+    "It refines the 50 earlier joint signatures to 51 across 7,868 non-product configurations.",
+    "Giving each non-product Hodge pair equal total weight shifts the median Euler characteristic from -40 to -62.",
+    "At 48 of 289 charges, the dimensions differ from the generic benchmark while the index agrees."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-07",
+    "work_kind": "software methods manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  },
+  "abstract_provenance": {
+    "source": "deposited_registry_description",
+    "url": "https://zenodo.org/records/24352380",
+    "date": "2026-12-07",
+    "kind": "deposited_abstract"
+  }
 }
