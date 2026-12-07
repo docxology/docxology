@@ -8,7 +8,7 @@ Explore the [Art gallery](https://danielarifriedman.com/art.html) and the [Syner
 
 This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.
 
-The current scan covers **243 catalog works** and **214 local full texts**: **8 Blake-titled works**, **15 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
+The current scan covers **243 catalog works** and **216 local full texts**: **8 Blake-titled works**, **15 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
 
 ## Core treatments
 
@@ -64,6 +64,7 @@ Printed cover or slide identifiers are preserved in the extraction. They can dif
 ## Exclusions and search gaps
 
 - [Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021](../works/Friedman2021TranscriptKarlFriston1st146.html): Reference is A. Blake and A. Yuille, Active Vision, not William Blake.
+- [Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method](../works/Friedman2026ActiveInferenceLanguageModel231.html): Reference is Barry J. Blake (2001), Case (Cambridge University Press), not William Blake.
 - [Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case](../works/Friedman2026CognitiveDiagramsReviewingCategorical112.html): No whole-word Blake match occurs in the current selected extraction. The prior Barry J. Blake reference belongs to the retained earlier extraction; this classification does not establish absence from text that extraction may have omitted.
 - [Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast](../works/Friedman2026CrescentCityLivingWaves116.html): References cite Eric S. Blake and colleagues on storms and coastal hazards, not William Blake.
 - [Prior Cognitive Art](../works/Friedman2026PriorCognitiveArt194.html): No whole-word Blake match in this extracted version; the title alone does not establish a Blake citation.

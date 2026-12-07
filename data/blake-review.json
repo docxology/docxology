@@ -76,6 +76,11 @@
       "note": "Section 3.15 and references cite Before Pragmatism and Synthesis of Agent and Niche as conceptual context.",
       "full_text_sha256": "f88cf7402fecf313686e0736b6f1b5b907a21e55feacb75c9bf3a0a5589b9111"
     },
+    "2026_ActiveInferenceLanguage": {
+      "relation": "other_person",
+      "note": "Reference is Barry J. Blake (2001), Case (Cambridge University Press), not William Blake.",
+      "full_text_sha256": "b03957e868424604e70ee7380f26d2c1c6425e008690b3a103eb29fdc0fec365"
+    },
     "2026_BeforePragmatism": {
       "relation": "title",
       "note": "William Blake is an explicit subject in the publication title and text.",

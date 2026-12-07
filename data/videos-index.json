@@ -1,6 +1,6 @@
 {
   "schema_version": "VideoIndex.v1",
-  "generated_at": "2026-12-02T19:11:07Z",
+  "generated_at": "2026-12-07T05:00:50Z",
   "source": "data/videos.json",
   "source_files": [
     "code/data/youtube_personal.json",

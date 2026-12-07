@@ -11,7 +11,7 @@ keywords: "Daniel Ari Friedman, cite, citation, verification, ORCID, bibliograph
 
 **Preferred citation metadata, public identifiers, and source-of-truth rules**
 
-*Last updated: 2026-05-13*
+*Last updated: 2026-12-06*
 
 [Website version](../cite-verify.html) · [CITATION.cff](../CITATION.cff) · [CodeMeta](../codemeta.json) · [BibTeX](../bibliography.bib) · [CSL JSON](../bibliography.csl.json) · [RIS](../bibliography.ris)
 
@@ -48,11 +48,13 @@ The unified bibliography is exported for common tools:
 | CSL JSON | [`bibliography.csl.json`](../bibliography.csl.json) | citeproc, Pandoc, Zotero-adjacent workflows |
 | RIS | [`bibliography.ris`](../bibliography.ris) | Zotero, EndNote, Mendeley-style imports |
 | Works JSON | [`data/works.json`](../data/works.json) | Agentic discovery and structured site tooling |
+| Work Identifiers | [`data/work-identifiers.json`](../data/work-identifiers.json) | Permanent numeric work IDs and `citation_key` reservations |
+| Agent Route Manifest | [`data/agent-index.json`](../data/agent-index.json) | Complete routes, schemas, dataset hashes, and freshness pointers |
 
 Regenerate them from the curated bibliography:
 
 ```bash
-python3 code/orchestrators/export_bibliography.py
+uv run --no-sync python3 code/orchestrators/export_bibliography.py
 ```
 
 ## Verification Rules

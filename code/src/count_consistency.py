@@ -30,6 +30,7 @@ TYPE_LABELS = {
     "Course": "Courses",
     "Playbook": "Playbooks",
     "Series": "Series",
+    "Report": "Reports",
 }
 
 
@@ -338,7 +339,8 @@ def _bibliography_prose_counts(errors: list[str], works: int, folders: int) -> N
         folders,
     )
     for typ, label in TYPE_LABELS.items():
-        match = re.search(rf"\*\*(\d+)\*\*\s+{re.escape(label)}", text)
+        pattern = r"\*\*(\d+)\*\*\s+Reports?" if typ == "Report" else rf"\*\*(\d+)\*\*\s+{re.escape(label)}"
+        match = re.search(pattern, text)
         _append_if_mismatch(
             errors,
             f"pages/BIBLIOGRAPHY.md type summary {label}",

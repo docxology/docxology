@@ -364,3 +364,10 @@ def test_schema_type_for_row_maps_known_types():
     assert schema_type_for_row("Course") == "Course"
     assert schema_type_for_row("Series") == "CreativeWorkSeries"
     assert schema_type_for_row("Unknown Type") == "ScholarlyArticle"
+
+
+def test_publications_template_includes_report_filter_button():
+    template = (REPO_ROOT / "code" / "templates" / "publications.html.tmpl").read_text(
+        encoding="utf-8"
+    )
+    assert 'data-type-filter="Report"' in template

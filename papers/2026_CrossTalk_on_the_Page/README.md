@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Source-linked archival inventory with native/OCR text and layout measurement** — Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.
+- **Corpus-wide AI-assisted article appraisal and cross-edition reconciliation** — Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Of 9,660 physical pages across 281 retained issues, 9,641 pages (99.80%) are searchable via native text (7,102) or admitted OCR/transcription (2,539), with 19 blank or scan-noise interleaves.
+- Exact article counts cover 270 of 281 retained issue identities (96.09%), and the register reconciles 2,719 appearances into 2,708 distinct complete AI-assisted article appraisals covering 8,160 physical pages.
+- Four pooled page-appearance clusters reproduce on held-out issue refits with 0.99-1.00 adjusted Rand agreement, while cross-edition checks recover complete article texts surviving on publisher web routes outside issue PDFs.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 

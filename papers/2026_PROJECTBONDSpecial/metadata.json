@@ -101,5 +101,7 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Very large (~340-page) generated compendium of 33 package manuscripts; summary covers the suite-level wrapper (abstract, introduction, architecture, closing), the orchestrator (DAG 00) results, and the Dr. No chapter as an example. Per-film chapters 5-33 were not individually summarized. OPERATION OMNIBUS results use deterministic reference providers.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-  }
+  },
+  "domain": "Computational",
+  "type": "Paper"
 }

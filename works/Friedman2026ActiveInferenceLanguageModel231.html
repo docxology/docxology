@@ -153,6 +153,7 @@
         "gate audit",
         "reproducibility"
     ],
+    "description": "On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed. Decoder equivalence passes with zero disagreements across the checked 13,224 of 42,820 held-out positions, while full-stream closed-vocabulary word loss stays infinite due to out-of-vocabulary tokens receiving zero probability. At the clause level, the case-only ablation fails its bigram-order gate over punctuation-typed sentences, illustrating that named linguistic state labels do not self-validate without controlled ablation. Six-level discrete Active Inference generative model i",
     "citation": "Friedman, Daniel Ari. 2026. Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method. Zenodo. DOI: 10.5281/zenodo.22409418. URL: https://doi.org/10.5281/zenodo.22409418.",
     "hasPart": {
         "@type": "CreativeWork",
@@ -167,6 +168,12 @@
             "url": "https://danielarifriedman.com/papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf",
             "name": "Active_Inference_Language_Model_1.0.0.pdf",
             "contentSize": "12557861 bytes"
+        },
+        {
+            "@type": "TextObject",
+            "encodingFormat": "text/markdown",
+            "url": "https://danielarifriedman.com/papers/2026_ActiveInferenceLanguage/full_text.md",
+            "name": "Full text (extracted)"
         }
     ]
 }
@@ -249,7 +256,8 @@
 <p class="muted work-dates">First published <time datetime="2026">2026</time> · <a href="years/2026.html">2026 publication archive</a></p>
 <div class="work-actions" role="group" aria-label="Read and download this work"><a class="btn btn-gold" href="../papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf" download="Active_Inference_Language_Model_1.0.0.pdf" type="application/pdf">Download PDF</a>
 <a class="btn btn-outline" href="https://doi.org/10.5281/zenodo.22409418">Publication source</a>
-<a class="btn btn-outline" href="https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceLanguage">Paper folder on GitHub</a></div>
+<a class="btn btn-outline" href="https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceLanguage">Paper folder on GitHub</a>
+<a class="btn btn-outline" href="../papers/2026_ActiveInferenceLanguage/full_text.md">Read extracted text</a></div>
     </header>
     <main id="main" class="main">
 
@@ -259,13 +267,17 @@
         </section>
         <section class="section section-alt">
             <div class="section-header"><h2>Methods and contributions</h2><p>Read the source for the full argument, qualifications, and evidence.</p><div class="section-divider"></div></div>
-            <div class="work-summary-grid"><div class="work-detail"><h3>Key concepts</h3><ul><li>active inference</li><li>Generalized Notation Notation</li><li>GNN</li><li>pymdp</li><li>discrete state space</li><li>language model</li><li>computational linguistics</li><li>hidden Markov model</li><li>gate audit</li><li>reproducibility</li></ul></div></div><p class="summary-sources">Summary sources: <a href="../papers/2026_ActiveInferenceLanguage/SKILL.md">Learning guide</a>.</p>
+            <div class="work-summary-grid"><div class="work-detail"><h3>Findings and contributions</h3><ul><li>On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.</li><li>Decoder equivalence passes with zero disagreements across the checked 13,224 of 42,820 held-out positions, while full-stream closed-vocabulary word loss stays infinite due to out-of-vocabulary tokens receiving zero probability.</li><li>At the clause level, the case-only ablation fails its bigram-order gate over punctuation-typed sentences, illustrating that named linguistic state labels do not self-validate without controlled ablation.</li></ul></div><div class="work-detail"><h3>Methods</h3><ul><li>Six-level discrete Active Inference generative model in GNN and pymdp — Specifies explicit discrete probability, preference, habit, and policy-precision tensors in Generalized Notation Notation (GNN) executed via pymdp across letter, phoneme, word, case-role, clause, and document-position levels without neural embeddings or transformers.</li><li>Gate-audit verification with trivial baselines, comparators, and broken controls — Evaluates thresholds against uniform/unigram rungs, typed comparators, and broken variants, and checks pymdp inference against a closed-form NumPy Markov oracle across a bounded held-out subset.</li></ul></div><div class="work-detail"><h3>Key concepts</h3><ul><li>active inference</li><li>Generalized Notation Notation</li><li>GNN</li><li>pymdp</li><li>discrete state space</li><li>language model</li><li>computational linguistics</li><li>hidden Markov model</li><li>gate audit</li><li>reproducibility</li></ul></div></div><p class="summary-sources">Summary sources: <a href="../papers/2026_ActiveInferenceLanguage/metadata.json">Paper metadata and evidence</a> · <a href="../papers/2026_ActiveInferenceLanguage/SKILL.md">Learning guide</a> · <a href="../papers/2026_ActiveInferenceLanguage/full_text.md">Extracted source text</a>.</p>
         </section>
 <section class="section" id="downloads" aria-labelledby="downloads-title">
             <div class="section-header"><h2 id="downloads-title">Document downloads</h2><p>PDFs are hosted here; supporting sources may use pinned archives.</p><div class="section-divider"></div></div>
-            <div class="work-detail"><ul class="download-list"><li><a href="../papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf" download="Active_Inference_Language_Model_1.0.0.pdf" type="application/pdf">Active_Inference_Language_Model_1.0.0.pdf</a><span class="muted"> PDF · 11.98 MiB · only archived PDF</span></li></ul></div>
+            <div class="work-detail"><ul class="download-list"><li><a href="../papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf" download="Active_Inference_Language_Model_1.0.0.pdf" type="application/pdf">Active_Inference_Language_Model_1.0.0.pdf</a><span class="muted"> PDF · 11.98 MiB · extracted-text source</span></li></ul></div>
         </section>
 
+        <section class="section" id="figures" aria-labelledby="work-figures-title">
+            <div class="section-header"><h2 id="work-figures-title">Figure previews</h2><div class="section-divider"></div></div>
+            <div class="work-detail"><a class="btn btn-outline" href="https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceLanguage/images">Figures on GitHub</a> <span class="muted">+42 more</span><div class="image-thumbs"><a href="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceLanguage/images/page113_img1.png" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceLanguage/images/page113_img1.png" alt="Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 113" loading="lazy"></a><a href="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceLanguage/images/page114_img1.png" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceLanguage/images/page114_img1.png" alt="Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 114" loading="lazy"></a><a href="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceLanguage/images/page123_img1.png" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceLanguage/images/page123_img1.png" alt="Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 123" loading="lazy"></a></div></div>
+        </section>
         <section class="section section-alt">
             <div class="section-header"><h2>Citation</h2><p>Citation metadata follows the unified bibliography.</p><div class="section-divider"></div></div>
             <div class="cite-box">Friedman, Daniel Ari. 2026. Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method. Zenodo. DOI: 10.5281/zenodo.22409418. URL: https://doi.org/10.5281/zenodo.22409418.</div>
@@ -280,6 +292,7 @@
             <div class="meta-grid"><div class="meta-card"><strong>Catalog row</strong><a href="../publications.html">231</a></div>
 <div class="meta-card"><strong>Citation key</strong>Friedman2026ActiveInferenceLanguageModel231</div>
 <div class="meta-card"><strong>DOI</strong><a href="https://doi.org/10.5281/zenodo.22409418">10.5281/zenodo.22409418</a></div></div><div class="work-actions" role="group" aria-label="Documentation and related resources"><a class="btn btn-outline" href="../papers/2026_ActiveInferenceLanguage/">Paper documentation</a>
+<a class="btn btn-outline" href="#figures">Figure previews</a>
 <a class="btn btn-outline" href="https://github.com/ActiveInferenceInstitute/active_inference_language_model">Associated software repository</a>
 <a class="btn btn-outline" href="../software/activeinferenceinstitute--active_inference_language_model.html">active_inference_language_model software page</a></div>
         </section>
@@ -293,7 +306,7 @@
     <footer role="contentinfo">
         <div class="footer-rule" aria-hidden="true"></div>
         <p>Daniel Ari Friedman, PhD · <a href="../publications.html">Unified bibliography</a> · <a href="../cite-verify.html">Cite &amp; Verify</a></p>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/60b3f840b">build 60b3f840b 2026-12-03 · generated 2026-12-04T16:17:59Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/50a2faa09">build 50a2faa09 2026-12-04 · generated 2026-12-07T05:22:47Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

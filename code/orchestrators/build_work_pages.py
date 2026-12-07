@@ -1547,7 +1547,7 @@ def existing_generated_at(path: Path) -> str | None:
         return None
 
 
-def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
+def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
     visible = source_paths(REPO_ROOT)
     citations = load_bibtex_entries()
     software_by_paper: dict[str, list[tuple[str, str]]] = {}
@@ -1593,6 +1593,23 @@ def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
         project = software_by_repo.get(repositories[key].casefold())
         if project and project not in w["_catalog_software"]:
             w["_catalog_software"] = (*w["_catalog_software"], project)
+    return works, enrichments
+
+
+def _enrichment_payload(
+    enrichments: dict[str, dict], generated_at: str | None = None
+) -> dict:
+    return {
+        "generated_at": generated_at or generated_timestamp(),
+        "source": "papers/paper_metadata.json, papers/*/metadata.json, README.md and SKILL.md",
+        "count": len(enrichments),
+        "works": enrichments,
+    }
+
+
+def _render_from_context(
+    works: list[dict], enrichments: dict[str, dict], generated_at: str | None = None
+) -> dict[Path, str]:
     outputs = {WORKS_DIR / "index.html": mark_generated_page(render_index(works))}
     html_outputs: list[Path] = [WORKS_DIR / "index.html"]
     # citation_key is the permanent public URL primitive (works/{key}.html). It must be
@@ -1619,18 +1636,18 @@ def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
             outputs[page_path] = reuse_on_disk_stamp(outputs[page_path], disk)
     outputs[ENRICHMENT_OUT] = (
         json.dumps(
-            {
-                "generated_at": generated_at or generated_timestamp(),
-                "source": "papers/paper_metadata.json, papers/*/metadata.json, README.md and SKILL.md",
-                "count": len(enrichments),
-                "works": enrichments,
-            },
+            _enrichment_payload(enrichments, generated_at),
             indent=2,
             ensure_ascii=False,
         )
         + "\n"
     )
     return outputs
+
+
+def render_outputs(generated_at: str | None = None) -> dict[Path, str]:
+    works, enrichments = _prepare_work_context()
+    return _render_from_context(works, enrichments, generated_at)
 
 
 def mark_generated_page(content: str) -> str:
@@ -1663,15 +1680,14 @@ def main() -> None:
     args = parser.parse_args()
     if args.check and args.prune_owned:
         parser.error("--prune-owned cannot be combined with --check")
-    generated_at = existing_generated_at(ENRICHMENT_OUT) if args.check else None
-    if not args.check:
-        candidate_outputs = render_outputs()
+    works, enrichments = _prepare_work_context()
+    if args.check:
+        generated_at = existing_generated_at(ENRICHMENT_OUT)
+    else:
         generated_at = stable_generated_output_timestamp(
-            REPO_ROOT,
-            ENRICHMENT_OUT,
-            json.loads(candidate_outputs[ENRICHMENT_OUT]),
+            REPO_ROOT, ENRICHMENT_OUT, _enrichment_payload(enrichments)
         )
-    outputs = render_outputs(generated_at)
+    outputs = _render_from_context(works, enrichments, generated_at)
     stale = (
         [
             str(path.relative_to(REPO_ROOT))

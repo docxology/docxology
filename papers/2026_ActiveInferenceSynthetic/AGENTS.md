@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Executable finite categorical and continuous Gaussian dynamical models, Pinned Lean 4 formal import verification (FepSketches / fep_formal)
+- Identifies findings: Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap., Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies., Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
@@ -37,5 +37,5 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |

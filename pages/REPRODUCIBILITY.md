@@ -30,12 +30,12 @@ from that computation.
 | --- | --- | --- | --- |
 | Persistent identifier | 226 / 243 | 93% | Resolve a DOI instead of trusting a live URL. |
 | Public archive | 184 / 243 | 76% | Fetch a deposited copy from a third-party archive. |
-| Open full text | 214 / 243 | 88% | Read the full text without a paywall or request. |
+| Open full text | 216 / 243 | 89% | Read the full text without a paywall or request. |
 | Source documents | 224 / 243 | 92% | Inspect the working folder behind the entry. |
 | Executable code | 97 / 243 | 40% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 224 / 243 | 92% | Parse structured guidance without scraping prose. |
 
-Mean score 4.811 of 6.
+Mean score 4.819 of 6.
 
 ## Bands
 

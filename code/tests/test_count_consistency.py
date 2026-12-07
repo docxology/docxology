@@ -64,3 +64,20 @@ def test_current_canonical_source_counts():
 
     docx, aii = parse_software_catalog_counts()
     assert (docx, aii) == (software["docxology"], software["aii"])
+
+
+def test_type_labels_and_bibliography_prose_include_report(monkeypatch, tmp_path):
+    import docxology_tools.count_consistency as cc
+
+    biblio = tmp_path / "BIBLIOGRAPHY.md"
+    biblio.write_text(
+        "# Bibliography\n**2** works\n**1** indexed paper folders\n"
+        "**1** Papers · **1** Report\nSee [current counts](../reports/current_counts.md).\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(cc, "BIBLIO_PATH", biblio)
+    monkeypatch.setattr(cc, "parse_bibliography_rows", lambda: [])
+    monkeypatch.setattr(cc, "_type_counts", lambda rows: {"Paper": 1, "Report": 1})
+    errors = []
+    cc._bibliography_prose_counts(errors, works=2, folders=1)
+    assert errors == []

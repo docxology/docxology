@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — 2026 full-text extraction, schema parity, and discovery updates
+
+- Extract literal page-indexed full text and verified methods, findings, and domain classifications for 2026 papers (`2026_ActiveInferenceLanguage` and `2026_CoordinatingField` `full_text.md`, plus updated `metadata.json` across 2026 works), bringing local full-text coverage to 216 of 243 works.
+- Align `PaperMetadata` schema validation (`Report` work type and `manually_reviewed` pairing confidence), `count_consistency` Report prose pluralization, `domain_inference` emoji mapping, and `pages/` documentation (`BLAKE.md`, `CITE_VERIFY.md`, `DISCOVERY.md`, `EVIDENCE.md`, `LINKS.md`, `REPRODUCIBILITY.md`, `docs/operations/backlog.md`).
+- Expand public discovery and agent interfaces: expose `data/reproducibility.json`, `data/work-identifiers.json`, `data/coverage-exceptions.json`, `data/repository-classification.json`, `data/pages-artifact-manifest.json`, and `data/release-integrity.json` across `catalog.html`, `exports.html`, `llms.txt`, and `data/agent-index.json` (while trimming the full per-work array from the embedded agent-index summary), stabilize `export_agent_data.py` timestamps, and add regression tests for the new contracts.
+- Refresh static accessibility, asset-size, growth, external-link, and source-coverage reports and update citation/release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`).
+
 ## 2026-12-04 — Leanpub editions
 
 - Link the published Leanpub edition of *White Line* from its canonical work page.

@@ -126,5 +126,7 @@
       }
     ],
     "scope": "Repository ZIP archive; retained manuscript PDF, extracted text and scientific summary are earlier independent editions."
-  }
+  },
+  "domain": "Computational",
+  "type": "Paper"
 }

@@ -395,9 +395,9 @@ def existing_generated_at(path: Path) -> str | None:
         return None
 
 
-def render_outputs(
-    works: list[Work], generated_at: str | None = None
-) -> dict[Path, str]:
+def _bibliography_roles(
+    works: list[Work],
+) -> tuple[dict[str, str], dict[str, list[dict] | None]]:
     from docxology_tools.author_entities import (
         load_author_records,
         reviewed_contributor_role,
@@ -412,8 +412,13 @@ def render_outputs(
     structured = {
         w.citation_key: reviewed_literal_authors(asdict(w), records) for w in works
     }
-    data_dir = REPO_ROOT / "data"
-    works_json = {
+    return roles, structured
+
+
+def _works_payload(
+    works: list[Work], roles: dict[str, str], generated_at: str | None = None
+) -> dict:
+    return {
         "generated_at": generated_at or generated_timestamp(),
         "source": "pages/BIBLIOGRAPHY.md",
         "schema_ref": "/data/agent-index.json#schemas/Work",
@@ -430,6 +435,15 @@ def render_outputs(
             for w in works
         ],
     }
+
+
+def _render_from_roles(
+    works: list[Work],
+    roles: dict[str, str],
+    structured: dict[str, list[dict] | None],
+    generated_at: str | None = None,
+) -> dict[Path, str]:
+    data_dir = REPO_ROOT / "data"
     return {
         REPO_ROOT / "bibliography.bib": "\n\n".join(
             bibtex_entry(
@@ -457,9 +471,18 @@ def render_outputs(
             ensure_ascii=False,
         )
         + "\n",
-        data_dir / "works.json": json.dumps(works_json, indent=2, ensure_ascii=False)
+        data_dir / "works.json": json.dumps(
+            _works_payload(works, roles, generated_at), indent=2, ensure_ascii=False
+        )
         + "\n",
     }
+
+
+def render_outputs(
+    works: list[Work], generated_at: str | None = None
+) -> dict[Path, str]:
+    roles, structured = _bibliography_roles(works)
+    return _render_from_roles(works, roles, structured, generated_at)
 
 
 def main() -> None:
@@ -484,12 +507,12 @@ def main() -> None:
     validate_catalog(rows, registry)
     works = project_works(rows, registry=registry)
     works_path = REPO_ROOT / "data" / "works.json"
-    generated_at = existing_generated_at(works_path) if args.check else None
-    if not args.check:
-        candidate = json.loads(render_outputs(works)[works_path])
-        generated_at = stable_generated_at(works_path, candidate)
-    outputs = render_outputs(works, generated_at)
-
+    roles, structured = _bibliography_roles(works)
+    if args.check:
+        generated_at = existing_generated_at(works_path)
+    else:
+        generated_at = stable_generated_at(works_path, _works_payload(works, roles))
+    outputs = _render_from_roles(works, roles, structured, generated_at)
     stale: list[str] = []
     for path, content in outputs.items():
         if args.check:

@@ -52,3 +52,7 @@ def test_paper_audit_rejects_emoji_domain(tmp_path, monkeypatch):
     (folder / "metadata.json").write_text(json.dumps(metadata))
     assert "domain" in audit.check_paper("paper", {"paper"})[1]
     assert audit.check_paper("missing", set())[1] == {"exists": "metadata.json not found"}
+    metadata["domain"] = "Entomology"
+    metadata["type"] = "Report"
+    (folder / "metadata.json").write_text(json.dumps(metadata))
+    assert audit.check_paper("paper", {"paper"}) == ("paper", {}, True)
