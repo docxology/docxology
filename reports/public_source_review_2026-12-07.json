@@ -1877,8 +1877,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "9ed769e92b41c55976bf20ada2f8a5319f82e0f5",
-  "source_tree_sha": "cca01914af4b25ca8b180a1fbcf0d08bcbc50a95",
+  "source_commit": "7d5e0914a0cfc3db8501967f1a4f3307915949ed",
+  "source_tree_sha": "ae37ab6890b2d4ea9605be7c2ea36f96163e99a6",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
