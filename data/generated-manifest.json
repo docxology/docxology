@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:08:46Z",
+  "generated_at": "2026-12-07T05:51:11Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -198,8 +198,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-04.json",
-        "reports/source_coverage_2026-12-04.md"
+        "reports/source_coverage_2026-12-07.json",
+        "reports/source_coverage_2026-12-07.md"
       ],
       "sources": [
         "data/works.json",
@@ -342,7 +342,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-04.json"
+        "reports/pages_artifact_growth_2026-12-07.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -826,7 +826,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-04.json"
+        "reports/external_links_2026-12-07.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -876,18 +876,18 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-04.json",
-        "reports/external_links_triage_2026-12-04.md"
+        "reports/external_links_triage_2026-12-07.json",
+        "reports/external_links_triage_2026-12-07.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-04.json"
+        "reports/external_links_2026-12-07.json"
       ],
       "command": "python3 code/orchestrators/build_external_link_triage.py"
     },
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-04.json"
+        "reports/asset_size_2026-12-07.json"
       ],
       "sources": [
         "root HTML pages",
@@ -901,7 +901,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-04.json"
+        "reports/accessibility_static_2026-12-07.json"
       ],
       "sources": [
         "root HTML pages",
