@@ -20,13 +20,18 @@ This work addresses topics in **Active Inference**: active inference, free energ
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Executable finite categorical and continuous Gaussian dynamical models** — Implements compact Python and GNN demonstrations contrasting variational free energy belief descent against exact closed-form Bayes, expected free energy policy scoring, and equilibrium versus non-equilibrium Ornstein-Uhlenbeck drift regimes.
+- **Pinned Lean 4 formal import verification (FepSketches / fep_formal)** — Imports checked real-valued theorems on orthogonal solenoidal flow, detailed balance, entropy production, and finite KL/VFE/EFE bounds from a pinned revision of ActiveInferenceInstitute/fep_formal.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.
+- Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies.
+- Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production.
+
+Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
 ## Related Works
 
@@ -52,5 +57,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.23321280`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

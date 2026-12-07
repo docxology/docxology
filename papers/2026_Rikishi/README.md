@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Source-bound SUO-KIF ontology inspection and FOL theorem prover integration** — Connects SUMO SUO-KIF axioms and Sigma KEE / E and Vampire first-order logic runs to explicit provenance records distinguishing documentation assertions from active logical formulas.
+- **Shared finite witness bridging ontology, Lean formalization, and numerical simulation** — Binds one explicitly specified probability model across SUO-KIF expressions, pinned FEP_Formal Lean statements, exact finite arithmetic checks, and permutation/rescaling controls.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.
+- Permutation and rescaling invariance tests keep absolute posterior errors within declared 1e-12 ordinary and 1e-10 extreme tolerances without equating numerical checks with FOL axiomatization.
+- The workbench explicitly separates active logical axioms from explanatory documentation strings and does not claim full SUMO consistency or an automated SUMO-to-Lean preservation theorem.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 

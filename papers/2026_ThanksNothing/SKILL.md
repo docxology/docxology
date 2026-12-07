@@ -20,13 +20,18 @@ This work addresses topics in **Computational**: gratitude, emptiness, active in
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models** — Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.
+- **Paired-exposure cohort protocol with stratum-preserving bootstrap intervals** — Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.
+- The computational framework formally separates a recorded absence (informative observation likelihood) from a missing-record sentinel (no observation likelihood) and from counterfactual valuation (which alters preference value without altering belief updates).
+- In finite enacted-inquiry and scene-sampling tasks, query-conditioned GNN channels show context-dependent access advantages only when paired with effective inquiry access and an explicit reference anchor.
+
+Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
 ## Related Works
 
@@ -52,5 +57,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.23402516`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

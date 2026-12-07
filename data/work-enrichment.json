@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:40:28Z",
+  "generated_at": "2026-12-07T05:00:33Z",
   "source": "papers/paper_metadata.json, papers/*/metadata.json, README.md and SKILL.md",
   "count": 243,
   "works": {
@@ -8585,8 +8585,16 @@
         "community governance",
         "Active Inference Institute"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Across the reviewed historical record, independent convening, named objects of work, and public outputs are associated with durable coordination, whereas their absence is associated with fragmentation and expectation-reality gaps.",
+        "Establishing a shared comparison protocol across independently authored Active Inference implementations (with shared problems, tolerances, and version pins) is identified as a bounded year-one deliverable.",
+        "Domain working groups require at least five committed members including at least one active-inference expert and one domain practitioner, with defense and national security deferred pending ethics review procedures."
+      ],
+      "methods": [
+        "Comparative historical review of roadmapping and working-group cases — Reviews fifteen historical roadmapping and working-group coordination cases alongside seven coordination-gap cases across engineering and scientific communities.",
+        "Chartered working-group pilot design with stop rules and conflict-of-interest controls — Specifies a twelve-month pilot convened by the Active Inference Institute with open membership, a five-member formation floor, recusal provisions, and a self-dissolve rule.",
+        "Terminology correspondence and implementation comparison protocol — Tasks the Field Working Group with building a terminology correspondence matrix, an implementation comparison protocol with version pins, and a shared assessment framework."
+      ],
       "concepts": [
         "active inference",
         "free energy principle",
@@ -8599,11 +8607,17 @@
       "sources": {
         "abstract": "papers/paper_metadata.json",
         "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_CoordinatingField/metadata.json",
+        "findings": "papers/2026_CoordinatingField/metadata.json",
         "concepts": "papers/2026_CoordinatingField/SKILL.md"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "working paper"
+      }
     },
     "Friedman2026ActiveInferenceSyntheticOverview225": {
       "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
@@ -8618,16 +8632,29 @@
         "self-organization",
         "synthetic intelligence"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.",
+        "Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies.",
+        "Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production."
+      ],
+      "methods": [
+        "Executable finite categorical and continuous Gaussian dynamical models — Implements compact Python and GNN demonstrations contrasting variational free energy belief descent against exact closed-form Bayes, expected free energy policy scoring, and equilibrium versus non-equilibrium Ornstein-Uhlenbeck drift regimes.",
+        "Pinned Lean 4 formal import verification (FepSketches / fep_formal) — Imports checked real-valued theorems on orthogonal solenoidal flow, detailed balance, entropy production, and finite KL/VFE/EFE bounds from a pinned revision of ActiveInferenceInstitute/fep_formal."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_ActiveInferenceSynthetic/metadata.json",
+        "findings": "papers/2026_ActiveInferenceSynthetic/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "tutorial / preprint"
+      }
     },
     "Friedman2026AntropyNativeMultidimensionalEntropy226": {
       "citation_key": "Friedman2026AntropyNativeMultidimensionalEntropy226",
@@ -8639,8 +8666,15 @@
         "complexity",
         "reproducibility"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Native spatial HDSE and row-major flattened sample entropy differ systematically because their template feature counts and extension geometries differ rather than merely reflecting flattening.",
+        "Retaining distinct undefined and infinite outcome denominators prevents silent bias when extended template matches vanish on finite 3D arrays (such as 6x7x8 fields at p=1, r=1.5).",
+        "A prospective simulation across 18,432 whole-field estimator records and 6,912 decisions quantifies estimator availability separately from Holm-adjusted rejection power."
+      ],
+      "methods": [
+        "Decoupled spatial template extraction and typed outcome semantics — Separates multidimensional local spatial template construction from pair selection and estimator computation in antropy-hd 0.3.1, returning typed finite, undefined, or infinite outcomes.",
+        "Replicated multidimensional synthetic benchmark and prospective inference protocol — Evaluates a 54-row baseline, a 150-field replicated Bernoulli-replacement design (1,650 estimates across 1D/2D/3D geometries), and an 18,432-record prospective simulation comparing 4 estimators under Holm correction."
+      ],
       "concepts": [
         "entropy",
         "HDSE",
@@ -8650,11 +8684,17 @@
       "sources": {
         "abstract": "papers/paper_metadata.json",
         "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_Antropy/metadata.json",
+        "findings": "papers/2026_Antropy/metadata.json",
         "concepts": "papers/2026_Antropy/SKILL.md"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "software methods manuscript"
+      }
     },
     "Friedman2026ActiveInferenceAsMeta227": {
       "citation_key": "Friedman2026ActiveInferenceAsMeta227",
@@ -8707,8 +8747,15 @@
         "RxInfer",
         "reproducible research"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation.",
+        "For the normalized categorical tree model, the native Julia/RxInfer Bethe free energy matches the exact scaled-forward negative log evidence, and stepwise register/flag checks agree across 4 of 4 steps and 12 of 12 modeled flag comparisons.",
+        "Under the fixed informative likelihood over the 10-fixture corpus, the memoryless per-step decoder outperforms the temporal filter, whereas temporal filtering shows advantages only under synthetic observation ambiguity; the quotient benchmark spans 64 transformation families and 4,096 rows."
+      ],
+      "methods": [
+        "Capstone static decode and bounded Unicorn emulation to typed observations — Decodes transparent x86-64 fixtures using Capstone, executes them under bounded Unicorn emulation, and maps outputs to typed observations distinguishing missing, unseen, and unsupported evidence.",
+        "Dual-backend GNN specification in pymdp and native Julia/RxInfer — Specifies passive-phase and prospective sensor models in Generalized Notation Notation (GNN) whose tensors drive both pymdp execution and a native categorical Julia/RxInfer companion."
+      ],
       "concepts": [
         "active inference",
         "assembly analysis",
@@ -8721,11 +8768,17 @@
       "sources": {
         "abstract": "papers/paper_metadata.json",
         "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_ActiveAssemblyTheory/metadata.json",
+        "findings": "papers/2026_ActiveAssemblyTheory/metadata.json",
         "concepts": "papers/2026_ActiveAssemblyTheory/SKILL.md"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "software methods manuscript"
+      }
     },
     "Friedman2026ThanksNothingGratitudeModel229": {
       "citation_key": "Friedman2026ThanksNothingGratitudeModel229",
@@ -8739,16 +8792,29 @@
         "generalized notation notation",
         "reproducible research"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.",
+        "The computational framework formally separates a recorded absence (informative observation likelihood) from a missing-record sentinel (no observation likelihood) and from counterfactual valuation (which alters preference value without altering belief updates).",
+        "In finite enacted-inquiry and scene-sampling tasks, query-conditioned GNN channels show context-dependent access advantages only when paired with effective inquiry access and an explicit reference anchor."
+      ],
+      "methods": [
+        "Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models — Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.",
+        "Paired-exposure cohort protocol with stratum-preserving bootstrap intervals — Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_ThanksNothing/metadata.json",
+        "findings": "papers/2026_ThanksNothing/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "preprint"
+      }
     },
     "Friedman2026ObserversWhoReadTheir230": {
       "citation_key": "Friedman2026ObserversWhoReadTheir230",
@@ -8804,8 +8870,15 @@
         "gate audit",
         "reproducibility"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.",
+        "Decoder equivalence passes with zero disagreements across the checked 13,224 of 42,820 held-out positions, while full-stream closed-vocabulary word loss stays infinite due to out-of-vocabulary tokens receiving zero probability.",
+        "At the clause level, the case-only ablation fails its bigram-order gate over punctuation-typed sentences, illustrating that named linguistic state labels do not self-validate without controlled ablation."
+      ],
+      "methods": [
+        "Six-level discrete Active Inference generative model in GNN and pymdp — Specifies explicit discrete probability, preference, habit, and policy-precision tensors in Generalized Notation Notation (GNN) executed via pymdp across letter, phoneme, word, case-role, clause, and document-position levels without neural embeddings or transformers.",
+        "Gate-audit verification with trivial baselines, comparators, and broken controls — Evaluates thresholds against uniform/unigram rungs, typed comparators, and broken variants, and checks pymdp inference against a closed-form NumPy Markov oracle across a bounded held-out subset."
+      ],
       "concepts": [
         "active inference",
         "Generalized Notation Notation",
@@ -8821,11 +8894,17 @@
       "sources": {
         "abstract": "papers/paper_metadata.json",
         "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_ActiveInferenceLanguage/metadata.json",
+        "findings": "papers/2026_ActiveInferenceLanguage/metadata.json",
         "concepts": "papers/2026_ActiveInferenceLanguage/SKILL.md"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "software methods manuscript"
+      }
     },
     "Friedman2026GNNBasedActiveInference232": {
       "citation_key": "Friedman2026GNNBasedActiveInference232",
@@ -8990,16 +9069,29 @@
         "Hard problem of consciousness",
         "Information and consciousness"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
+        "On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.",
+        "Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises."
+      ],
+      "methods": [
+        "Finite observer-patch carrier and consensus-repair formalism — Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.",
+        "Machine-checked conditional theorem chain and interval diagnostics — Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_ObserversAllYouNeed/metadata.json",
+        "findings": "papers/2026_ObserversAllYouNeed/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "preprint"
+      }
     },
     "Friedman2026RikishiReproducibleOperationAnalysis236": {
       "citation_key": "Friedman2026RikishiReproducibleOperationAnalysis236",
@@ -9017,12 +9109,21 @@
         "provenance",
         "Active Inference"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.",
+        "Permutation and rescaling invariance tests keep absolute posterior errors within declared 1e-12 ordinary and 1e-10 extreme tolerances without equating numerical checks with FOL axiomatization.",
+        "The workbench explicitly separates active logical axioms from explanatory documentation strings and does not claim full SUMO consistency or an automated SUMO-to-Lean preservation theorem."
+      ],
+      "methods": [
+        "Source-bound SUO-KIF ontology inspection and FOL theorem prover integration — Connects SUMO SUO-KIF axioms and Sigma KEE / E and Vampire first-order logic runs to explicit provenance records distinguishing documentation assertions from active logical formulas.",
+        "Shared finite witness bridging ontology, Lean formalization, and numerical simulation — Binds one explicitly specified probability model across SUO-KIF expressions, pinned FEP_Formal Lean statements, exact finite arithmetic checks, and permutation/rescaling controls."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_Rikishi/metadata.json",
+        "findings": "papers/2026_Rikishi/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {
@@ -9031,7 +9132,11 @@
         "kind": "complete_author_abstract",
         "url": "https://zenodo.org/records/23987671"
       },
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "software methods manuscript"
+      }
     },
     "Friedman20262026ActiveInferenceSymposium237": {
       "citation_key": "Friedman20262026ActiveInferenceSymposium237",
@@ -9044,12 +9149,21 @@
         "presenter program",
         "2026"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).",
+        "Session 7 schedules two dedicated Working Groups sessions (Opening & Charter on November 12; Outcomes & Next Steps on November 13) aligned with the Coordinating the Field working-group proposal.",
+        "Contributions span computational psychiatry, continuous-state cpomdp workshops, embodied language modeling, formal consciousness comparison, and Active Inference governance."
+      ],
+      "methods": [
+        "Compiled presenter-program curation with explicit public-abstract status tracking — Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.",
+        "Cross-session thematic organization across workshops, panels, and talks — Structures 57 scheduled contributions spanning interactive workshops, working-group charter sessions, livestreamed panels, and pre-recorded research talks."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_SymposiumPresenterProgram/metadata.json",
+        "findings": "papers/2026_SymposiumPresenterProgram/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {
@@ -9058,7 +9172,11 @@
         "kind": "publisher_description",
         "url": "https://zenodo.org/records/23986505"
       },
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "book / presenter program"
+      }
     },
     "Friedman2026OPHFEPSynergeticsExecutable238": {
       "citation_key": "Friedman2026OPHFEPSynergeticsExecutable238",
@@ -9069,16 +9187,29 @@
         "synergetics",
         "observer patch holography"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "The reduced Laplacian of the 12-port seam graph gives exactly 5,184,000 spanning trees, an automorphism group of order 120, and agreement sheaf cohomology dimensions dim H0=1 and dim H1=19.",
+        "Over 4,680 native repair attempts across the 78-state census, 120 transitions lower load energy, 600 move at constant energy, and 3,960 remain unchanged, while the first five IVM coordination shells share free-energy levels (36, 52) so neither shell index nor Euclidean free energy refines the other.",
+        "Synergetics accounting shows the twelve-around-one Voronoi cell (rhombic dodecahedron) has exact tetravolume 6 with inscribed ball packing density pi/(3*sqrt(2)) (~0.7404805), whereas the carrier's regular icosahedron has algebraic volume 18.5123 tetravolumes."
+      ],
+      "methods": [
+        "Executable pairwise correspondence probe battery over shared 12-port carrier — Evaluates 44 executable correspondence claims (19 identifications, 15 obstructions, 10 complementarities) across Observer Patch Holography, the Free Energy Principle, and Buckminster Fuller's Synergetics on a common 12-port, 30-seam, 20-face icosahedral carrier.",
+        "Graph Laplacian, sheaf cohomology, and IVM shell accounting — Computes spanning-tree determinants, sheaf cohomology dimensions, automorphism symmetries, native repair transition censuses, and exact algebraic tetravolumes across the carrier and IVM shells."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_OPHFEP_Synergetics/metadata.json",
+        "findings": "papers/2026_OPHFEP_Synergetics/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "executable correspondence study"
+      }
     },
     "Friedman2026CrossTalkPage239": {
       "citation_key": "Friedman2026CrossTalkPage239",
@@ -9091,16 +9222,29 @@
         "corpus linguistics",
         "visual analysis"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Of 9,660 physical pages across 281 retained issues, 9,641 pages (99.80%) are searchable via native text (7,102) or admitted OCR/transcription (2,539), with 19 blank or scan-noise interleaves.",
+        "Exact article counts cover 270 of 281 retained issue identities (96.09%), and the register reconciles 2,719 appearances into 2,708 distinct complete AI-assisted article appraisals covering 8,160 physical pages.",
+        "Four pooled page-appearance clusters reproduce on held-out issue refits with 0.99-1.00 adjusted Rand agreement, while cross-edition checks recover complete article texts surviving on publisher web routes outside issue PDFs."
+      ],
+      "methods": [
+        "Source-linked archival inventory with native/OCR text and layout measurement — Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.",
+        "Corpus-wide AI-assisted article appraisal and cross-edition reconciliation — Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits."
+      ],
       "concepts": [],
       "sources": {
         "abstract": "papers/paper_metadata.json",
-        "keywords": "papers/paper_metadata.json"
+        "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_CrossTalk_on_the_Page/metadata.json",
+        "findings": "papers/2026_CrossTalk_on_the_Page/metadata.json"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "archival corpus study"
+      }
     },
     "Friedman2026PyCIProExactGeometry240": {
       "citation_key": "Friedman2026PyCIProExactGeometry240",
@@ -9145,8 +9289,15 @@
         "Cascadia",
         "reproducible research"
       ],
-      "findings": [],
-      "methods": [],
+      "findings": [
+        "Any four nodes of the isotropic vector matrix span an integer tetravolume (verified across 245 tetrahedra against QuadMath), whereas 73 of 120 tetrahedra with arbitrary integer quadray coordinates yield fractional volumes.",
+        "Under the games' jitterbug parametrization, volume passes from 20 (vector equilibrium) through 5*sqrt(2)*phi^2 (~18.512, icosahedron) to 4 (octahedron), while the convex hull of its vertices initially swells to 20.44 upon leaving the vector equilibrium.",
+        "Fuller's A modules partition the regular tetrahedron into 24 equal-volume pieces of exact tetravolume 1/24 (12 of each handedness)."
+      ],
+      "methods": [
+        "Dual browser-game implementation over shared quadray and tetravolume code — Embeds Buckminster Fuller's synergetic geometry inside a Three.js first-person field station and a 2D canvas storybook patrol running QuadCraft's quadray coordinates byte-for-byte alongside a JavaScript port of QuadMath.",
+        "Code-computed manuscript token injection and jitterbug parameter sweep — Generates every numerical claim and figure directly from the browser games' JavaScript geometry engine, including a 1,001-point sweep of the jitterbug transformation."
+      ],
       "concepts": [
         "synergetics",
         "Buckminster Fuller",
@@ -9162,11 +9313,17 @@
       "sources": {
         "abstract": "papers/paper_metadata.json",
         "keywords": "papers/paper_metadata.json",
+        "methods": "papers/2026_CascadianSynergetics/metadata.json",
+        "findings": "papers/2026_CascadianSynergetics/metadata.json",
         "concepts": "papers/2026_CascadianSynergetics/SKILL.md"
       },
       "source": "papers/paper_metadata.json",
       "abstract_provenance": {},
-      "summary_provenance": {}
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-12-06",
+        "work_kind": "software methods manuscript"
+      }
     },
     "Friedman2026RecoveringClassicalEvolutionaryEcology242": {
       "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",

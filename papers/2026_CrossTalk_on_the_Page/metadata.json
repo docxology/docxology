@@ -61,9 +61,38 @@
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24297224",
   "pages": 26,
   "pdf_sha256": "286a6b3a13d333145cc78148886182d850f1112b1771df85ef985b902ed0bcef",
-  "domain": "💻",
+  "domain": "Computational",
   "document_title": "CrossTalk on the Page: How defense software engineering was written and illustrated",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "rights_note": "The exact deposited record declares CC BY 4.0 for this deposit. Source locators identify third-party CrossTalk publications that remain under their own terms; those terms are not transferred."
+  "rights_note": "The exact deposited record declares CC BY 4.0 for this deposit. Source locators identify third-party CrossTalk publications that remain under their own terms; those terms are not transferred.",
+  "type": "Paper",
+  "methods": [
+    {
+      "name": "Source-linked archival inventory with native/OCR text and layout measurement",
+      "description": "Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.",
+      "evidence": "Native text and admitted optical extraction make 9641 positions searchable, and page appearance is measured throughout the retained frame."
+    },
+    {
+      "name": "Corpus-wide AI-assisted article appraisal and cross-edition reconciliation",
+      "description": "Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits.",
+      "evidence": "The current article and reading ledgers report the distinct denominators for the retained corpus. The archival map, text measures, and visual measurements remain separately indexed so the availability of one layer cannot fill a gap in another."
+    }
+  ],
+  "key_findings": [
+    "Of 9,660 physical pages across 281 retained issues, 9,641 pages (99.80%) are searchable via native text (7,102) or admitted OCR/transcription (2,539), with 19 blank or scan-noise interleaves.",
+    "Exact article counts cover 270 of 281 retained issue identities (96.09%), and the register reconciles 2,719 appearances into 2,708 distinct complete AI-assisted article appraisals covering 8,160 physical pages.",
+    "Four pooled page-appearance clusters reproduce on held-out issue refits with 0.99-1.00 adjusted Rand agreement, while cross-edition checks recover complete article texts surviving on publisher web routes outside issue PDFs."
+  ],
+  "key_findings_evidence": [
+    "In total, 9641 physical pages are searchable (99.80%). The remaining 19 positions are verified blank or scan-noise interleaves.",
+    "Exact article counts cover 270 of 281 retained issue identities (96.09%) under their attested source scopes.",
+    "Adjusted Rand agreement on held-out pages was 0.99-1.00."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "archival corpus study",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  }
 }

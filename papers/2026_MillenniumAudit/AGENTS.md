@@ -3,7 +3,7 @@
 # AGENTS.md — Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
 
 **Paper**: Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global) (2026)
-**Domain**: 🔍
+**Domain**: Other
 **Authors**: Daniel Ari Friedman
 
 ---
@@ -18,10 +18,10 @@
 ### 🔬 RESEARCHER
 - Extracts methods: Pinned-package source and theorem-statement audit, Itemized source quotes and probe reports
 - Identifies findings: The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems., The author's stated verdict is that the package resolves none of the six problems; this remains an attributed audit conclusion.
-- Maps contributions to 🔍 literature
+- Maps contributions to Other literature
 
 ### 🎓 EDUCATOR
-- Creates learning pathways for 🔍 concepts
+- Creates learning pathways for Other concepts
 - Develops SKILL.md with executable instructions
 - Maintains prerequisite knowledge mapping
 

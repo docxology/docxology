@@ -5,7 +5,7 @@ Deep audit of metadata.json completeness across all paper folders.
 Checks:
   - metadata.json exists and parses as JSON
   - domain: present, valid name (no emoji)
-  - type: one of Paper/Presentation/Book/Course/Series/Playbook
+  - type: one of Paper/Presentation/Book/Course/Series/Playbook/Report
   - methods: a list with >= 2 entries
   - key_findings: a list with >= 1 entry
   - checked_at: present and valid ISO 8601 datetime
@@ -24,7 +24,7 @@ PAPERS_DIR = os.path.abspath(PAPERS_DIR)
 PAPER_META_PATH = os.path.join(PAPERS_DIR, "paper_metadata.json")
 
 VALID_TYPES = frozenset(
-    {"Paper", "Presentation", "Book", "Course", "Series", "Playbook"}
+    {"Paper", "Presentation", "Book", "Course", "Series", "Playbook", "Report"}
 )
 ISO_DT_RE = re.compile(
     r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$"

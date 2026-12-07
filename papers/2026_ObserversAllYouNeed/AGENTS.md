@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Finite observer-patch carrier and consensus-repair formalism, Machine-checked conditional theorem chain and interval diagnostics
+- Identifies findings: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy., On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts., Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

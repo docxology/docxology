@@ -53,7 +53,7 @@
     "name": "Daniel Ari Friedman",
     "url": "https://danielarifriedman.com/"
   },
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-07",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "dataset": [
     {
@@ -543,7 +543,7 @@
       "@type": "Dataset",
       "@id": "https://danielarifriedman.com/catalog.html#full-text-corpus",
       "name": "Full-Text Extraction Corpus",
-      "description": "214 extracted full_text.md files with page-level text from paper PDFs and ODT/DOCX/PPTX sources, plus 145 images/ subdirectories with 8,959 extracted figures and inline image references. Path pattern: papers/{YYYY_Topic}/full_text.md and papers/{YYYY_Topic}/images/.",
+      "description": "216 extracted full_text.md files with page-level text from paper PDFs and ODT/DOCX/PPTX sources, plus 146 images/ subdirectories with 9,004 extracted figures and inline image references. Path pattern: papers/{YYYY_Topic}/full_text.md and papers/{YYYY_Topic}/images/.",
       "url": "https://danielarifriedman.com/papers/README.md",
       "encodingFormat": "text/markdown",
       "creator": {
@@ -605,6 +605,167 @@
       "distribution": {
         "@type": "DataDownload",
         "contentUrl": "https://danielarifriedman.com/data/scholar-readiness.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#reproducibility",
+      "name": "Reproducibility Ledger",
+      "description": "Per-work artifact availability signals, score bands, and provenance across the curated bibliography.",
+      "url": "https://danielarifriedman.com/data/reproducibility.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/reproducibility.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#blake-index",
+      "name": "William Blake Pathway Index",
+      "description": "Topical projection of William Blake treatments, hash-bound passage matches, and edition caveats.",
+      "url": "https://danielarifriedman.com/data/blake-index.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/blake-index.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#work-identifiers",
+      "name": "Work Identifier Registry",
+      "description": "Reviewed permanent catalog IDs, citation keys, and retired reservations.",
+      "url": "https://danielarifriedman.com/data/work-identifiers.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/work-identifiers.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#coverage-exceptions",
+      "name": "Source Coverage Exceptions",
+      "description": "Explicit bibliography coverage gaps and review statuses without inferring invalid records.",
+      "url": "https://danielarifriedman.com/data/coverage-exceptions.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/coverage-exceptions.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#repository-classification",
+      "name": "Repository Classification Queue",
+      "description": "Uncatalogued public GitHub repositories with fork/archive states and manual review provenance.",
+      "url": "https://danielarifriedman.com/data/repository-classification.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/repository-classification.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#pages-artifact-manifest",
+      "name": "Pages Artifact Manifest",
+      "description": "Bounded GitHub Pages projection file list, SHA-256 hashes, byte budget, and GitHub fallbacks.",
+      "url": "https://danielarifriedman.com/data/pages-artifact-manifest.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/pages-artifact-manifest.json",
+        "encodingFormat": "application/json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://danielarifriedman.com/catalog.html#release-integrity",
+      "name": "Release Integrity Envelope",
+      "description": "Source hashes, generator pipeline hashes, artifact summary, deployment, and privacy verification.",
+      "url": "https://danielarifriedman.com/data/release-integrity.json",
+      "encodingFormat": "application/json",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://danielarifriedman.com/#person",
+        "name": "Daniel Ari Friedman",
+        "url": "https://danielarifriedman.com/"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "includedInDataCatalog": {
+        "@id": "https://danielarifriedman.com/catalog.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://danielarifriedman.com/data/release-integrity.json",
         "encodingFormat": "application/json"
       }
     },
@@ -751,7 +912,7 @@
       "@id": "https://danielarifriedman.com/catalog.html#external-links",
       "name": "External Link Report",
       "description": "Scoped network freshness report for site-critical outbound links.",
-      "url": "https://danielarifriedman.com/reports/external_links_2026-12-04.json",
+      "url": "https://danielarifriedman.com/reports/external_links_2026-12-07.json",
       "encodingFormat": "application/json",
       "creator": {
         "@type": "Person",
@@ -765,7 +926,7 @@
       },
       "distribution": {
         "@type": "DataDownload",
-        "contentUrl": "https://danielarifriedman.com/reports/external_links_2026-12-04.json",
+        "contentUrl": "https://danielarifriedman.com/reports/external_links_2026-12-07.json",
         "encodingFormat": "application/json"
       }
     },
@@ -774,7 +935,7 @@
       "@id": "https://danielarifriedman.com/catalog.html#external-link-triage",
       "name": "External Link Triage",
       "description": "Categorized link warnings: bot-protected, transient, timeout, stale, and review.",
-      "url": "https://danielarifriedman.com/reports/external_links_triage_2026-12-04.json",
+      "url": "https://danielarifriedman.com/reports/external_links_triage_2026-12-07.json",
       "encodingFormat": "application/json",
       "creator": {
         "@type": "Person",
@@ -788,7 +949,7 @@
       },
       "distribution": {
         "@type": "DataDownload",
-        "contentUrl": "https://danielarifriedman.com/reports/external_links_triage_2026-12-04.json",
+        "contentUrl": "https://danielarifriedman.com/reports/external_links_triage_2026-12-07.json",
         "encodingFormat": "application/json"
       }
     },
@@ -797,7 +958,7 @@
       "@id": "https://danielarifriedman.com/catalog.html#asset-size",
       "name": "Asset Size Audit",
       "description": "Size report for public HTML, OG images, data exports, and runtime assets.",
-      "url": "https://danielarifriedman.com/reports/asset_size_2026-12-04.json",
+      "url": "https://danielarifriedman.com/reports/asset_size_2026-12-07.json",
       "encodingFormat": "application/json",
       "creator": {
         "@type": "Person",
@@ -811,7 +972,7 @@
       },
       "distribution": {
         "@type": "DataDownload",
-        "contentUrl": "https://danielarifriedman.com/reports/asset_size_2026-12-04.json",
+        "contentUrl": "https://danielarifriedman.com/reports/asset_size_2026-12-07.json",
         "encodingFormat": "application/json"
       }
     },
@@ -1030,7 +1191,7 @@
                 </article>
                 <article class="catalog-card" id="full-text-corpus">
                     <h2><a href="papers/README.md">Full-Text Extraction Corpus</a></h2>
-                    <p>214 extracted full_text.md files with page-level text from paper PDFs and ODT/DOCX/PPTX sources, plus 145 images/ subdirectories with 8,959 extracted figures and inline image references. Path pattern: papers/{YYYY_Topic}/full_text.md and papers/{YYYY_Topic}/images/.</p>
+                    <p>216 extracted full_text.md files with page-level text from paper PDFs and ODT/DOCX/PPTX sources, plus 146 images/ subdirectories with 9,004 extracted figures and inline image references. Path pattern: papers/{YYYY_Topic}/full_text.md and papers/{YYYY_Topic}/images/.</p>
                     <span>papers/README.md</span>
                 </article>
                 <article class="catalog-card" id="generated-manifest">
@@ -1042,6 +1203,41 @@
                     <h2><a href="data/scholar-readiness.json">Scholar Prerequisite Audit</a></h2>
                     <p>Offline per-work citation tags, hash-bound PDF placement and byte-size findings; content suitability and actual indexing remain unverified.</p>
                     <span>data/scholar-readiness.json</span>
+                </article>
+                <article class="catalog-card" id="reproducibility">
+                    <h2><a href="data/reproducibility.json">Reproducibility Ledger</a></h2>
+                    <p>Per-work artifact availability signals, score bands, and provenance across the curated bibliography.</p>
+                    <span>data/reproducibility.json</span>
+                </article>
+                <article class="catalog-card" id="blake-index">
+                    <h2><a href="data/blake-index.json">William Blake Pathway Index</a></h2>
+                    <p>Topical projection of William Blake treatments, hash-bound passage matches, and edition caveats.</p>
+                    <span>data/blake-index.json</span>
+                </article>
+                <article class="catalog-card" id="work-identifiers">
+                    <h2><a href="data/work-identifiers.json">Work Identifier Registry</a></h2>
+                    <p>Reviewed permanent catalog IDs, citation keys, and retired reservations.</p>
+                    <span>data/work-identifiers.json</span>
+                </article>
+                <article class="catalog-card" id="coverage-exceptions">
+                    <h2><a href="data/coverage-exceptions.json">Source Coverage Exceptions</a></h2>
+                    <p>Explicit bibliography coverage gaps and review statuses without inferring invalid records.</p>
+                    <span>data/coverage-exceptions.json</span>
+                </article>
+                <article class="catalog-card" id="repository-classification">
+                    <h2><a href="data/repository-classification.json">Repository Classification Queue</a></h2>
+                    <p>Uncatalogued public GitHub repositories with fork/archive states and manual review provenance.</p>
+                    <span>data/repository-classification.json</span>
+                </article>
+                <article class="catalog-card" id="pages-artifact-manifest">
+                    <h2><a href="data/pages-artifact-manifest.json">Pages Artifact Manifest</a></h2>
+                    <p>Bounded GitHub Pages projection file list, SHA-256 hashes, byte budget, and GitHub fallbacks.</p>
+                    <span>data/pages-artifact-manifest.json</span>
+                </article>
+                <article class="catalog-card" id="release-integrity">
+                    <h2><a href="data/release-integrity.json">Release Integrity Envelope</a></h2>
+                    <p>Source hashes, generator pipeline hashes, artifact summary, deployment, and privacy verification.</p>
+                    <span>data/release-integrity.json</span>
                 </article>
                 <article class="catalog-card" id="search">
                     <h2><a href="search-index.json">Search Index</a></h2>
@@ -1074,19 +1270,19 @@
                     <span>data/biographical-claim-decisions.json</span>
                 </article>
                 <article class="catalog-card" id="external-links">
-                    <h2><a href="reports/external_links_2026-12-04.json">External Link Report</a></h2>
+                    <h2><a href="reports/external_links_2026-12-07.json">External Link Report</a></h2>
                     <p>Scoped network freshness report for site-critical outbound links.</p>
-                    <span>reports/external_links_2026-12-04.json</span>
+                    <span>reports/external_links_2026-12-07.json</span>
                 </article>
                 <article class="catalog-card" id="external-link-triage">
-                    <h2><a href="reports/external_links_triage_2026-12-04.json">External Link Triage</a></h2>
+                    <h2><a href="reports/external_links_triage_2026-12-07.json">External Link Triage</a></h2>
                     <p>Categorized link warnings: bot-protected, transient, timeout, stale, and review.</p>
-                    <span>reports/external_links_triage_2026-12-04.json</span>
+                    <span>reports/external_links_triage_2026-12-07.json</span>
                 </article>
                 <article class="catalog-card" id="asset-size">
-                    <h2><a href="reports/asset_size_2026-12-04.json">Asset Size Audit</a></h2>
+                    <h2><a href="reports/asset_size_2026-12-07.json">Asset Size Audit</a></h2>
                     <p>Size report for public HTML, OG images, data exports, and runtime assets.</p>
-                    <span>reports/asset_size_2026-12-04.json</span>
+                    <span>reports/asset_size_2026-12-07.json</span>
                 </article>
                 <article class="catalog-card" id="browser-smoke">
                     <h2><a href="reports/browser-smoke/2026-10-05/manifest.json">Browser Smoke Manifest</a></h2>
@@ -1104,7 +1300,7 @@
                     <span>reports/live_site_verification_2026-11-05.json</span>
                 </article>
     </div></section></main>
-    <footer role="contentinfo"><div class="footer-rule" aria-hidden="true"></div><p>Daniel Ari Friedman, PhD · <a href="data/catalog.json">catalog.json</a></p><p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/248312319">build 248312319 2026-12-02 · generated 2026-12-04T00:45:58Z</a></p></footer>
+    <footer role="contentinfo"><div class="footer-rule" aria-hidden="true"></div><p>Daniel Ari Friedman, PhD · <a href="data/catalog.json">catalog.json</a></p><p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/50a2faa09">build 50a2faa09 2026-12-04 · generated 2026-12-07T16:35:05Z</a></p></footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>
 <script src="/js/interactive.js?v=site-20261103a" defer></script>

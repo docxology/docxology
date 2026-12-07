@@ -20,6 +20,7 @@ EMOJI_TO_DOMAIN: dict[str, str] = {
     "🧬": "Genetics & Biomedical",
     "🌍": "AII Ecosystem",
     "🎥": "Presentations & Media",
+    "🔍": "Other",
 }
 
 DOMAIN_TO_EMOJI: dict[str, str] = {

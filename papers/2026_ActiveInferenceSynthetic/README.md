@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Executable finite categorical and continuous Gaussian dynamical models** — Implements compact Python and GNN demonstrations contrasting variational free energy belief descent against exact closed-form Bayes, expected free energy policy scoring, and equilibrium versus non-equilibrium Ornstein-Uhlenbeck drift regimes.
+- **Pinned Lean 4 formal import verification (FepSketches / fep_formal)** — Imports checked real-valued theorems on orthogonal solenoidal flow, detailed balance, entropy production, and finite KL/VFE/EFE bounds from a pinned revision of ActiveInferenceInstitute/fep_formal.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.
+- Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies.
+- Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 

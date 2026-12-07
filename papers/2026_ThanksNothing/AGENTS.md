@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models, Paired-exposure cohort protocol with stratum-preserving bootstrap intervals
+- Identifies findings: Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls., The computational framework formally separates a recorded absence (informative observation likelihood) from a missing-record sentinel (no observation likelihood) and from counterfactual valuation (which alters preference value without altering belief updates)., In finite enacted-inquiry and scene-sampling tasks, query-conditioned GNN channels show context-dependent access advantages only when paired with effective inquiry access and an explicit reference anchor.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,5 +37,5 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |

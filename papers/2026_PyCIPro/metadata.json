@@ -73,5 +73,7 @@
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24352380",
   "pages": 28,
   "license": "GPL-3.0",
-  "rights_note": "The archived record declares GPL 3.0 for the deposit. The versioned manuscript remains hosted by Zenodo."
+  "rights_note": "The archived record declares GPL 3.0 for the deposit. The versioned manuscript remains hosted by Zenodo.",
+  "domain": "Computational",
+  "type": "Paper"
 }

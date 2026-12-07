@@ -714,55 +714,46 @@ def _hydrate_claim_checks(*, enforce_stale_checks: bool = True) -> list[dict]:
     return claims
 
 
-def render_outputs(
+def _render_payloads(
     generated_at: str | None = None, *, enforce_stale_checks: bool = True
-) -> dict[Path, str]:
+) -> dict[Path, dict]:
     software = parse_software()
     generated_at = generated_at or generated_timestamp()
     claims = _hydrate_claim_checks(enforce_stale_checks=enforce_stale_checks)
     return {
-        REPO_ROOT / "data" / "software.json": json.dumps(
-            {
-                "generated_at": generated_at,
-                "source": "pages/SOFTWARE.md",
-                "schema_ref": "/data/agent-index.json#schemas/SoftwareRepository",
-                "count": len(software),
-                "repositories": software,
-            },
-            indent=2,
-            ensure_ascii=False,
-        )
-        + "\n",
-        REPO_ROOT / "data" / "people.json": json.dumps(
-            {
-                "generated_at": generated_at,
-                "schema_ref": "/data/agent-index.json#schemas/Person",
-                "people": PEOPLE,
-            },
-            indent=2,
-            ensure_ascii=False,
-        )
-        + "\n",
-        REPO_ROOT / "data" / "organizations.json": json.dumps(
-            {
-                "generated_at": generated_at,
-                "schema_ref": "/data/agent-index.json#schemas/Organization",
-                "organizations": ORGANIZATIONS,
-            },
-            indent=2,
-            ensure_ascii=False,
-        )
-        + "\n",
-        REPO_ROOT / "data" / "claims.json": json.dumps(
-            {
-                "generated_at": generated_at,
-                "schema_ref": "/data/agent-index.json#schemas/ClaimWithEvidence",
-                "claims": claims,
-            },
-            indent=2,
-            ensure_ascii=False,
-        )
-        + "\n",
+        REPO_ROOT / "data" / "software.json": {
+            "generated_at": generated_at,
+            "source": "pages/SOFTWARE.md",
+            "schema_ref": "/data/agent-index.json#schemas/SoftwareRepository",
+            "count": len(software),
+            "repositories": software,
+        },
+        REPO_ROOT / "data" / "people.json": {
+            "generated_at": generated_at,
+            "schema_ref": "/data/agent-index.json#schemas/Person",
+            "people": PEOPLE,
+        },
+        REPO_ROOT / "data" / "organizations.json": {
+            "generated_at": generated_at,
+            "schema_ref": "/data/agent-index.json#schemas/Organization",
+            "organizations": ORGANIZATIONS,
+        },
+        REPO_ROOT / "data" / "claims.json": {
+            "generated_at": generated_at,
+            "schema_ref": "/data/agent-index.json#schemas/ClaimWithEvidence",
+            "claims": claims,
+        },
+    }
+
+
+def render_outputs(
+    generated_at: str | None = None, *, enforce_stale_checks: bool = True
+) -> dict[Path, str]:
+    return {
+        path: json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+        for path, payload in _render_payloads(
+            generated_at, enforce_stale_checks=enforce_stale_checks
+        ).items()
     }
 
 
@@ -773,22 +764,25 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    generated_at = (
-        _existing_generated_at(REPO_ROOT / "data" / "claims.json")
-        if args.check
-        else None
-    )
-    if not args.check:
-        candidate_outputs = render_outputs(enforce_stale_checks=False)
+    if args.check:
+        generated_at = _existing_generated_at(REPO_ROOT / "data" / "claims.json")
+        outputs = render_outputs(generated_at, enforce_stale_checks=True)
+    else:
+        payloads = _render_payloads(enforce_stale_checks=False)
         stable_values = [
-            stable_generated_at(path, json.loads(content))
-            for path, content in candidate_outputs.items()
+            stable_generated_at(path, payload)
+            for path, payload in payloads.items()
         ]
         if stable_values and all(
             value and value == stable_values[0] for value in stable_values
         ):
-            generated_at = stable_values[0]
-    outputs = render_outputs(generated_at, enforce_stale_checks=args.check)
+            stamp = stable_values[0]
+            for payload in payloads.values():
+                payload["generated_at"] = stamp
+        outputs = {
+            path: json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+            for path, payload in payloads.items()
+        }
     stale: list[str] = []
     for path, content in outputs.items():
         if args.check:

@@ -93,3 +93,66 @@ def test_agent_index_does_not_claim_historical_verification_for_candidate():
     status = payload["verification_status"]
     assert status["status"] == "pending_post_deploy_attestation"
     assert status["live_report"] is None and status["overall_ok"] is None
+
+
+def test_agent_index_schema_examples_are_bounded():
+    payload = json.loads((REPO_ROOT / "data/agent-index.json").read_text())
+    ledger_example = payload["schema_examples"]["ReproducibilityLedger"]
+    assert len(ledger_example["works"]) <= 1
+    assert (REPO_ROOT / "data/agent-index.json").stat().st_size < 200_000
+
+
+def test_public_exports_cover_key_agent_datasets():
+    _src = REPO_ROOT / "code" / "src"
+    if str(_src) not in sys.path:
+        sys.path.append(str(_src))
+    import docxology_tools  # noqa: F401
+
+    import build_catalog
+    import build_exports_page
+
+    catalog_urls = {entry[2] for entry in build_catalog.datasets()}
+    export_paths = {item[0] for item in build_exports_page.EXPORT_ROW_SPECS}
+    expected = {
+        "data/agent-index.json",
+        "data/work-identifiers.json",
+        "data/reproducibility.json",
+        "data/blake-index.json",
+        "data/coverage-exceptions.json",
+        "data/repository-classification.json",
+        "data/pages-artifact-manifest.json",
+        "data/release-integrity.json",
+    }
+    assert expected <= catalog_urls
+    assert expected <= export_paths
+
+
+def test_orchestrator_main_renders_once(monkeypatch):
+    _src = REPO_ROOT / "code" / "src"
+    if str(_src) not in sys.path:
+        sys.path.append(str(_src))
+    import docxology_tools  # noqa: F401
+    import build_work_pages as bwp
+    import export_agent_data as ead
+    import export_bibliography as eb
+
+    bwp_seen: list[int] = []
+    eb_seen: list[int] = []
+    ead_seen: list[int] = []
+    orig_bwp = bwp._render_from_context
+    orig_eb = eb._render_from_roles
+    orig_ead = ead._render_payloads
+    monkeypatch.setattr(bwp, "_render_from_context", lambda *a, **k: (bwp_seen.append(1), orig_bwp(*a, **k))[1])
+    monkeypatch.setattr(eb, "_render_from_roles", lambda *a, **k: (eb_seen.append(1), orig_eb(*a, **k))[1])
+    monkeypatch.setattr(ead, "_render_payloads", lambda *a, **k: (ead_seen.append(1), orig_ead(*a, **k))[1])
+    monkeypatch.setattr(bwp, "write_output_texts", lambda outputs, **kw: None)
+    monkeypatch.setattr(Path, "write_text", lambda self, *a, **k: 0)
+    monkeypatch.setattr(sys, "argv", ["build_work_pages.py"])
+    bwp.main()
+    assert len(bwp_seen) == 1
+    monkeypatch.setattr(sys, "argv", ["export_bibliography.py"])
+    eb.main()
+    assert len(eb_seen) == 1
+    monkeypatch.setattr(sys, "argv", ["export_agent_data.py"])
+    ead.main()
+    assert len(ead_seen) == 1

@@ -117,5 +117,7 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Framework/research-program manuscript with no participant data; all computational outputs and session traces are illustrative. Findings are the authors' framing claims and stated scope limits.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-  }
+  },
+  "domain": "Cognitive Security",
+  "type": "Paper"
 }

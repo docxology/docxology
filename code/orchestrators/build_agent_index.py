@@ -1259,7 +1259,14 @@ def payload() -> dict:
                 "schema_version": "1.0",
                 "note": "See /data/release-integrity.json for the current envelope.",
             },
-            "ReproducibilityLedger": reproducibility,
+            "ReproducibilityLedger": {
+                **{
+                    key: value
+                    for key, value in reproducibility.items()
+                    if key != "works"
+                },
+                "works": reproducibility.get("works", [])[:1],
+            },
         },
         "dataset_hashes": dataset_hashes,
         "source_provenance": {

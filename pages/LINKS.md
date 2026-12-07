@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 
 **Comprehensive directory of all public web presences, profiles, and resources**
 
-*Last updated: 2026-06-04 (fact-checked with public APIs, official profile pages, and the curated bibliography)*
+*Last updated: 2026-12-06 (fact-checked with 2026-11-30 public API snapshots, official profile pages, and the curated bibliography)*
 
 [Discovery map](DISCOVERY.md): canonical IDs, machine-readable API endpoints, query recipes, and verification notes for agentic retrieval.
 
@@ -33,7 +33,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Platform | Link | Description |
 |----------|------|-------------|
 | Google Scholar | [scholar.google.com/citations?user=DXjPFtYAAAAJ](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) | 835 citations, h-index 14, i10-index 16 (as of 2026-11-01) |
-| ORCID | [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) | Persistent researcher identifier; 20 public work groups (ORCID API, May 2026) |
+| ORCID | [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) | Persistent researcher identifier; 20 public work groups (ORCID API, 2026-11-30) |
 | ResearchGate | [researchgate.net/profile/Daniel-Friedman-2](https://www.researchgate.net/profile/Daniel-Friedman-2) | 54+ publications, metrics, full-text access |
 | DBLP | [dblp.org/pid/346/2173](https://dblp.org/pid/346/2173.html) | Computer science bibliography |
 | Frontiers Loop | [loop.frontiersin.org/people/220679](https://loop.frontiersin.org/people/220679/overview) | Frontiers author profile |
@@ -44,10 +44,10 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | SciProfiles | [sciprofiles.com/profile/447575](https://sciprofiles.com/profile/447575) | MDPI author profile |
 | ArXiv | [arxiv.org (search)](https://arxiv.org/search/?query=daniel+ari+friedman&searchtype=author) | Preprints |
 | ScholarGPS | [scholargps.com](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) | AI-curated scholar analytics |
-| PubMed | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records (NCBI E-utilities, May 2026) |
-| Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (May 2026) |
-| Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (May 2026) |
-| Zenodo | [zenodo.org](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | 40 exact-name records; ORCID-linked API query returns 98 versioned records and software archives (2026-06-09) |
+| PubMed | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records (NCBI E-utilities, 2026-11-30) |
+| Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (2026-11-30) |
+| Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (2026-11-30) |
+| Zenodo | [zenodo.org](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | 117 exact-name records; ORCID-linked API query returns 205 versioned records and software archives (2026-11-30) |
 | Santa Fe Institute | [Archived SFI events wiki page](https://web.archive.org/web/20201127180615/https://wiki.santafe.edu/index.php/Daniel_Ari_Friedman) | SFI events wiki (Wayback snapshot, 2020-11-27; live host unreachable) |
 | ISSS Wiki | [wiki.isss.org](https://wiki.isss.org/index.php/Daniel_Friedman) | International Society for the Systems Sciences (member since 2022) |
 | ALIUS Research Group | [aliusresearch.org](https://www.aliusresearch.org/) | Alterations of Consciousness research group — published 4 interviews/papers in ALIUS Bulletin |

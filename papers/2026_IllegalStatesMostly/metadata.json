@@ -89,5 +89,7 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Simulation-only template. The paper scopes all colony results to the tested configuration (8 agents, 2 locations, 30 ticks) and notes that the real-vs-null gap and zero-deposit ablation are established only at seed_base=0. The 3-agent integration test's agreement is explicitly 'guaranteed by construction', not emergence. The paper itself notes the reported decline at decay=1.00 rests on one pairwise gap whose Fisher test (p=0.1187) is not significant alone.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-  }
+  },
+  "domain": "Entomology",
+  "type": "Paper"
 }

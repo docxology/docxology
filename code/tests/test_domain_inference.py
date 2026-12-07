@@ -89,3 +89,7 @@ def test_publication_pairing_reexports_infer_domain():
 
 def test_zenodo_unknown_defaults_to_active_inference():
     assert infer_domain_emoji_zenodo("no matching keywords here") == "🧠"
+
+
+def test_infer_domain_name_maps_magnifying_glass_to_other():
+    assert infer_domain_name(bib_entry={"domain": "🔍"}) == "Other"

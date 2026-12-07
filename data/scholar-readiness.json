@@ -4,7 +4,7 @@
   "inclusion_guidance": "https://scholar.google.com/intl/en/scholar/inclusion.html",
   "pdf_byte_limit": 5000000,
   "limit_interpretation": "Conservative decimal 5 MB; archived PDFs are never rewritten by this audit.",
-  "works_sha256": "2f7431164a29415134f5573734d119fd5aa1ba23151e81b19993e1ced53b6d70",
+  "works_sha256": "2d786f64fbbed6a80fcb4ad356e645c0e5012977ab6f8ba2b9752250d036d34f",
   "projection_registry_sha256": "21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567",
   "network_checked": false,
   "indexing_verified": false,
@@ -11177,7 +11177,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html",
-      "page_sha256": "2c2de1fba7a0d726444981582c8ead57932e4c55466bc018de483ea2fc602c5f",
+      "page_sha256": "719b32ba1bb67c7e691efd035c8dbccc21d399dbfb6ea53894d6505c973d43bc",
       "citation_tags": {
         "citation_title": [
           "Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference"
@@ -11205,7 +11205,7 @@
       "primary_pdf": {
         "path": "papers/2026_CoordinatingField/Active_Inference_Coordinating_the_Field_v1.0.0.pdf",
         "url": "https://danielarifriedman.com/papers/2026_CoordinatingField/Active_Inference_Coordinating_the_Field_v1.0.0.pdf",
-        "selection_basis": "only archived PDF",
+        "selection_basis": "extracted-text source",
         "bytes": 1071578,
         "sha256": "45c67bf61bf617f917d007be74a6d01690f74b29938f91ff191b237888d0d446",
         "within_byte_limit": true,
@@ -11232,7 +11232,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html",
-      "page_sha256": "6c162ae59ee1bb4d0ab29b8929b192362294349afae9feb14e539e6cf36fbd2a",
+      "page_sha256": "3d319ddea3989a1629af25e6627cf6a5b388fc57e04e50e1da261548610df6d7",
       "citation_tags": {
         "citation_title": [
           "Active Inference -- A Synthetic Overview"
@@ -11281,7 +11281,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html",
-      "page_sha256": "fe3cb8cf538fba8df96a5d54d19cd98cde3ac6b7edcf6d51ce9967e53a3cc74b",
+      "page_sha256": "82838d7a70aa7385a58ccec414b4716323bbda96753d0b7d7a262c2f27b28a35",
       "citation_tags": {
         "citation_title": [
           "antropy: native multidimensional entropy and configurable complexity analysis"
@@ -11378,7 +11378,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html",
-      "page_sha256": "402af53dd891a5b768f37510cc20e3e4842313c8bae30855b2a4456dceeb69a1",
+      "page_sha256": "95e6dc9d6e51e298bb90ce92281dfea0173a8d213c12e1b92a3384370b8ecaec",
       "citation_tags": {
         "citation_title": [
           "Active Assembly Theory and Practice"
@@ -11427,7 +11427,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html",
-      "page_sha256": "431ac81de9ba02a59f6c7f5fed7d1d8c8922b47348d03a4a8290ef2d384f6ab0",
+      "page_sha256": "ea4909ae350e6b7610783ead8051acd80b63145d1761249670d5a0b519ef2bbe",
       "citation_tags": {
         "citation_title": [
           "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness"
@@ -11534,7 +11534,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html",
-      "page_sha256": "6258e2d7601459ca31902b5328d22f590d455ed995ad1587d83c7a426a456268",
+      "page_sha256": "332bd262409ea33c0866aa47567059e021b14c6e5ca8ee0c545f0e380b489a8d",
       "citation_tags": {
         "citation_title": [
           "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method"
@@ -11555,7 +11555,7 @@
       "primary_pdf": {
         "path": "papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf",
         "url": "https://danielarifriedman.com/papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf",
-        "selection_basis": "only archived PDF",
+        "selection_basis": "extracted-text source",
         "bytes": 12557861,
         "sha256": "61e8be6927b9879312d34a47105e359b58700d44d0857ef6ec8e0772a085f8f1",
         "within_byte_limit": false,
@@ -11703,7 +11703,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
-      "page_sha256": "f20f979a9b993aabf2d51c52cb63ea3840e0a003043a0aa92d61392478d67671",
+      "page_sha256": "b8341e417ccbea0272f833968a3f5a14248cc04621c510a20f9ddd5ccabacbe1",
       "citation_tags": {
         "citation_title": [
           "Observers are all you need"
@@ -11749,7 +11749,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html",
-      "page_sha256": "846d228591f891019219ebc53b104a10da02a99563e2efe776332c58bb24fcb8",
+      "page_sha256": "4d1b3d85d25841c66876741cae9a3e0149c658ecc4fdc844a426ff124afab837",
       "citation_tags": {
         "citation_title": [
           "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology"
@@ -11789,7 +11789,7 @@
       "type": "Book",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html",
-      "page_sha256": "763a89a23998b9de1e48cdee5f02a5fce38c385e93da49da50324f03da24e0d6",
+      "page_sha256": "94dd5092ba24d85a239e3b49cfdec3659fd71b5ad8cdbe2403085134984e3639",
       "citation_tags": {
         "citation_title": [
           "2026 Active Inference Symposium — Presenter Program"
@@ -11881,7 +11881,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
-      "page_sha256": "6d983f65470a3df4f47ad24259887cfc6a5dd31dda661cfcd5cf6e3cf813ce74",
+      "page_sha256": "8b20be9331f8209188ae67f79df660a8d3028f62f149e84f8737e5845051348b",
       "citation_tags": {
         "citation_title": [
           "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics"
@@ -11926,7 +11926,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html",
-      "page_sha256": "83fc47e464a774edb12b6b141cf93607c7a67ec72b434f81d0f0b37a51aba880",
+      "page_sha256": "cc6f7410d48a5a9b5fcb83eb3fa5160c9dece496b8eeb89c7a9a8d858b902cad",
       "citation_tags": {
         "citation_title": [
           "CrossTalk on the Page"
@@ -12006,7 +12006,7 @@
       "type": "Paper",
       "citation_scope": "individual_work",
       "abstract_url": "https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html",
-      "page_sha256": "844cbdf12a595b8341f326507a93d24967f22f0ad337f6c33fb64299bc5f4786",
+      "page_sha256": "99677d72bf085d6362858661b5fc622b4587831f6ba8ae80f948d1af33dcfa47",
       "citation_tags": {
         "citation_title": [
           "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games"

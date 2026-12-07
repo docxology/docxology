@@ -7,7 +7,7 @@
   "github_repo": "docxology/FOLIO",
   "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
   "release_tag": "manuscript-v1",
-  "domain": "💻",
+  "domain": "Computational",
   "resource_type": {
     "title": "Paper",
     "type": "publication"
@@ -44,5 +44,7 @@
     "url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
     "kind": "summary"
   },
-  "source_commit": "e076f35ba1d0813de5ad3173a01fe10ae2387e77"
+  "source_commit": "e076f35ba1d0813de5ad3173a01fe10ae2387e77",
+  "type": "Paper",
+  "checked_at": "2026-12-06T00:00:00Z"
 }

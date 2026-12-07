@@ -6,7 +6,7 @@
   "doi_url": "",
   "github_repo": "docxology/OPH-FEP-Synergetics",
   "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0",
-  "domain": "🧠",
+  "domain": "Active Inference",
   "creators": [
     {
       "name": "Friedman, Daniel Ari"
@@ -31,5 +31,36 @@
     }
   ],
   "license": null,
-  "rights_note": "No separate paper license is asserted from the repository MIT declaration."
+  "rights_note": "No separate paper license is asserted from the repository MIT declaration.",
+  "type": "Paper",
+  "checked_at": "2026-12-06T00:00:00Z",
+  "methods": [
+    {
+      "name": "Executable pairwise correspondence probe battery over shared 12-port carrier",
+      "description": "Evaluates 44 executable correspondence claims (19 identifications, 15 obstructions, 10 complementarities) across Observer Patch Holography, the Free Energy Principle, and Buckminster Fuller's Synergetics on a common 12-port, 30-seam, 20-face icosahedral carrier.",
+      "evidence": "Every claim in this paper is one correspondence: a statement about a single object, put in two or three vocabularies at once, executed by a probe that returns values rather than a verdict. The registry holds 44 such claims: 19 identifications, 15 obstructions and 10 complementarities, scoped to the pairs oph-fep (26), synergetics-oph (14), fep-synergetics (2) and three-way (2)."
+    },
+    {
+      "name": "Graph Laplacian, sheaf cohomology, and IVM shell accounting",
+      "description": "Computes spanning-tree determinants, sheaf cohomology dimensions, automorphism symmetries, native repair transition censuses, and exact algebraic tetravolumes across the carrier and IVM shells.",
+      "evidence": "Every scope is read on the same object, so the paper can compare vocabularies without first having to reconcile subjects: twelve ports, thirty seams, twenty triangular faces, every port of degree 5, spectral gap 2.763932."
+    }
+  ],
+  "key_findings": [
+    "The reduced Laplacian of the 12-port seam graph gives exactly 5,184,000 spanning trees, an automorphism group of order 120, and agreement sheaf cohomology dimensions dim H0=1 and dim H1=19.",
+    "Over 4,680 native repair attempts across the 78-state census, 120 transitions lower load energy, 600 move at constant energy, and 3,960 remain unchanged, while the first five IVM coordination shells share free-energy levels (36, 52) so neither shell index nor Euclidean free energy refines the other.",
+    "Synergetics accounting shows the twelve-around-one Voronoi cell (rhombic dodecahedron) has exact tetravolume 6 with inscribed ball packing density pi/(3*sqrt(2)) (~0.7404805), whereas the carrier's regular icosahedron has algebraic volume 18.5123 tetravolumes."
+  ],
+  "key_findings_evidence": [
+    "The reduced Laplacian of the seam graph has determinant 5184000, so the carrier has exactly that many spanning trees, and the same number is recovered from the spectrum as a product of eigenvalues.",
+    "Over 4680 attempts, 120 lower the load energy, 600 move with the energy unchanged, and 3960 leave the state unchanged.",
+    "The cell of the twelve neighbours has 14 vertices, 12 faces and 24 edges, tetravolume 6 derived from the halved squared norm at each of its vertices, and an inscribed ball of 4.442883 tetravolumes which fills density 0.7404805"
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-06",
+    "work_kind": "executable correspondence study",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  },
+  "venue": "GitHub release v0.1.0"
 }
