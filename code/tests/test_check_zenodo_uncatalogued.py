@@ -411,3 +411,15 @@ def test_software_row_without_a_paper_folder_does_not_catalogue_archives(
 def test_uncatalogued_records_without_a_software_catalog_is_unchanged():
     record = _record("501", "10.5281/zenodo.500", "demo", _SOFTWARE)
     assert uncatalogued_records([record], set()) == [record]
+
+
+def test_excluded_profile_software_concept_is_ignored(tmp_path: Path):
+    root = _software_repo(tmp_path, "unused")
+    record = _record("99999999", "10.5281/zenodo.24948910", "docxology", _SOFTWARE)
+    report = build_report(root, records=[record], records_source="cached")
+    assert report["uncatalogued_count"] == 0
+    assert report["software_catalogued"] == []
+    # A non-software publication record under an unexpected concept stays visible.
+    pub_record = _record("99999998", "10.5281/zenodo.24948910", "Paper")
+    pub_report = build_report(root, records=[pub_record], records_source="cached")
+    assert pub_report["uncatalogued_count"] == 1

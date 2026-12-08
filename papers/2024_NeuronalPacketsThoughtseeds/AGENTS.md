@@ -1,0 +1,47 @@
+<!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
+
+# AGENTS.md — From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
+
+**Paper**: From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace (2024)
+**Domain**: Active Inference
+**Authors**: Prakash Chandra Kavi, Gorka Zamora-López, Daniel Ari Friedman
+
+---
+
+## Agent Roles
+
+### 📖 ARCHIVIST
+- Maintains bibliographic metadata and cross-references
+- Tracks citation links and DOI consistency for NeuronalPacketsThoughtseeds
+- Updates related_papers links when new connections are identified
+
+### 🔬 RESEARCHER
+- Extracts methods: See paper
+- Identifies findings: See paper
+- Maps contributions to Active Inference literature
+
+### 🎓 EDUCATOR
+- Creates learning pathways for Active Inference concepts
+- Develops SKILL.md with executable instructions
+- Maintains prerequisite knowledge mapping
+
+### 🔗 INTEGRATOR
+- Connects From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace to related works in the bibliography
+- Maps paper-to-software relationships
+- Updates cross-domain connections
+
+---
+
+## Extraction Log
+
+| Source | Agent | Action | Status |
+|--------|-------|--------|--------|
+| Metadata | ARCHIVIST | Cataloged metadata | ✅ |
+| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | EDUCATOR | Generated documentation | ✅ |
+
+## Cross-References
+
+### Related Papers
+- [2025_Thoughtseeds](../2025_Thoughtseeds/)
+- [2026_FocusedAttentionMeditation](../2026_FocusedAttentionMeditation/)

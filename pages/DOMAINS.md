@@ -72,7 +72,7 @@ Ant colony behavior, physiology, transcriptomics, and computational models of co
 
 Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.
 
-- Works: 53
+- Works: 54
 - Selected repositories: 14
 - Collaborator context: Karl Friston, Thomas Parr, Maxwell J. D. Ramstead, Conor Heins, Tim Verbelen
 
@@ -98,11 +98,11 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 
 **Recent bibliography additions**
 
+- 2026 — [Persistence-linkage model: code and results](https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html)
 - 2026 — [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics](https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html)
 - 2026 — [Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision](https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html)
 - 2026 — [Active Inference -- A Synthetic Overview](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html)
 - 2026 — [The Violet Line: A Consent Ledger of Affected Parties](https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html)
-- 2026 — [The Blue Line: A Stewardship Instrument for Maintained Commitments](https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html)
 
 **Selected repositories**
 
@@ -111,7 +111,7 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 - [goference](https://github.com/docxology/goference) — Active Goference — production-ready Go framework for Active Inference autonomous agents; genuine variational inference, free energy minimization, POMDP policy planning via gonum
 - [AgenticMesh](https://github.com/docxology/AgenticMesh) — Active Inference & Agentic Mesh — modular Python infrastructure for building agentic systems using free-energy-minimizing Active Inference principles
 - [Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) — Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2
-- [Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) — GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 5.4.1 · Earlier GitHub release v5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive · GitHub release v6.0.0
+- [Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) — GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive
 - [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.1.0 · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive · Software artifact v2.1.0
 - [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics. · Manuscript release v0.1.0 · Manuscript PDF
 

@@ -4,9 +4,16 @@
     <title>Active Inference &amp; Free Energy Principle — RSS</title>
     <link>https://danielarifriedman.com/domain-active-inference.html</link>
     <description>Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-active-inference.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Persistence-linkage model: code and results</title>
+      <link>https://doi.org/10.5281/zenodo.24688362</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24688362</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Macrine, Sheila L., Friedman, Daniel A.</description>
+    </item>
     <item>
       <title>Active Inference at the Card Table</title>
       <link>https://doi.org/10.5281/zenodo.24837981</link>
@@ -208,13 +215,6 @@
       <link>https://danielarifriedman.com/videos/institute-40oviQkOjbc.html</link>
       <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-40oviQkOjbc.html</guid>
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 9, Session 41) September 1, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-sXyUfpGHXNI.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-sXyUfpGHXNI.html</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <description>Video — Active Inference Institute</description>
     </item>
   </channel>

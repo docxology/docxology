@@ -10,7 +10,11 @@
 
 ## Abstract
 
-> No abstract is recorded for this work yet; see the DOI or bibliography link.
+> Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance. The slides contrast extractive economic primitives against biomimetic firms aligned with Elinor Ostrom's commons governance design principles, social-ecological systems, and cooperative Free Energy Principle and Shapley Value incentive allocation.
+
+## Keywords
+
+`Active Inference` · `biofirm` · `bioregional finance` · `Elinor Ostrom` · `commons governance` · `Free Energy Principle` · `Shapley value`
 
 ## Methods
 

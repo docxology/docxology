@@ -1,8 +1,8 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024"
-description: "Use this guide to cite or inspect Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024."
-tags: ["biofirmdevelopmentwith"]
+description: "Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance. The slides contrast extractive economic primitives against biomimetic firms a..."
+tags: ["active-inference", "biofirm", "bioregional-finance", "elinor-ostrom", "commons-governance", "free-energy-principle", "shapley-value"]
 domain: "Active Inference"
 citation: "John Clippinger, Andrew Pashea, Daniel Friedman (2025). *Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024*. Zenodo."
 doi: "10.5281/zenodo.14861595"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.14861596"
 
 ## Context
 
-This work addresses topics in **Active Inference**: BiofirmDevelopmentWith.
+This work addresses topics in **Active Inference**: Active Inference, biofirm, bioregional finance, Elinor Ostrom.
 
 ## Methods
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with BiofirmDevelopmentWith
+- Familiarity with Active Inference, biofirm, bioregional finance
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

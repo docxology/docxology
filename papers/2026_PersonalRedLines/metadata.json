@@ -122,7 +122,7 @@
     "version": "v0.5.2",
     "publication_date": "2026-11-11",
     "github_release_url": "https://github.com/docxology/red_line/releases/tag/v0.5.2",
-    "source_report": "reports/paired_publications_2026-11-16.json",
+    "source_report": "https://github.com/docxology/docxology/blob/1b39d8fd56e17d1c68eb23dd145192e7b1e3010f/reports/paired_publications_2026-11-16.json",
     "source_report_sha256": "f07dc875526301ff8647dd0d10526eb37b71a65d0ae4e4797044830e4debd452",
     "scope": "Verified repository release and source ZIP archive; retained manuscript PDF version, extracted text and source-specific findings remain independent earlier editions.",
     "source_report_projection": {

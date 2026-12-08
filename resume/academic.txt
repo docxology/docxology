@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-07T23:00:18Z
+Generated: 2026-12-08T18:10:41Z
 
-Current public metrics: 248 curated works; 228 catalogued software repositories (180 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 190 docxology + 52 AII public repositories (234 primary, 8 forks).
+Current public metrics: 249 curated works; 228 catalogued software repositories (180 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 190 docxology + 52 AII public repositories (234 primary, 8 forks).
 
 SUMMARY
 -------
@@ -136,7 +136,7 @@ AWARDS AND FELLOWSHIPS
   - Drosophila research, $2,500.
   - Sources: UC Davis Undergraduate Research Center: https://urc.ucdavis.edu/puf
 
-WORKS AND PUBLICATIONS (248)
+WORKS AND PUBLICATIONS (249)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
@@ -386,11 +386,12 @@ WORKS AND PUBLICATIONS (248)
 [250] 2026 | Paper | Active Inference at the Card Table | Zenodo (preprint) | 10.5281/zenodo.24837981
 [251] 2026 | Paper | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms | Zenodo (preprint) | 10.5281/zenodo.24910333
 [252] 2026 | Paper | FieldShifter: Directed research transfer across 31 fields | Zenodo (preprint) | 10.5281/zenodo.24878254
+[253] 2026 | Paper | Persistence-linkage model: code and results | Zenodo | 10.5281/zenodo.24688362
 
 SOFTWARE (132)
 --------------
 docxology/SEMWEFT | HTML | https://github.com/docxology/SEMWEFT | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · Citation DOI · Software artifact v0.20.0 · Release v0.20.0 | paper: papers/2026_SEMWEFT/ | zenodo: https://doi.org/10.5281/zenodo.24910333
-docxology/CallSigner | Python | https://github.com/docxology/CallSigner | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · Citation DOI · Software artifact v1.0.0 · Release v1.0.0 | paper: papers/2026_CallSigner/ | zenodo: https://doi.org/10.5281/zenodo.24908939
+docxology/CallSigner | Python | https://github.com/docxology/CallSigner | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · Citation DOI · Software artifact v1.0.1 · Release v1.0.1 | paper: papers/2026_CallSigner/ | zenodo: https://doi.org/10.5281/zenodo.24908939
 docxology/FOLIO | Python | https://github.com/docxology/FOLIO | Frame-Oriented Library of Inquiry Objects, a local-first Python library and command-line workspace for exact citation and evidence-linked review · Citation DOI · Artifact manuscript-v1 · Package source 0.3.0 · Manuscript release | paper: papers/2026_FOLIO/ | zenodo: https://doi.org/10.5281/zenodo.24803914
 docxology/h3-dymaxion | TypeScript | https://github.com/docxology/h3-dymaxion | Browser application for inspecting H3 cells on Leaflet Mercator maps and a seam-clipped Dymaxion net · Citation DOI · Artifact manuscript-v1 · Manuscript release | paper: papers/2026_H3Dymaxion/ | zenodo: https://doi.org/10.5281/zenodo.24796566
 docxology/Frontier_Studio | TypeScript | https://github.com/docxology/Frontier_Studio | TypeScript studio and engine for authoring and playing creature-collecting adventures from one simulation in three views · GitHub release v0.1.0 · Architecture citation DOI · Architecture artifact v0.1.0 · Player Handbook · Handbook artifact v0.1.0 · Site | paper: papers/2026_FrontierStudio/ | zenodo: https://doi.org/10.5281/zenodo.24690125
@@ -494,7 +495,7 @@ docxology/blake_bimetalism | TeX | https://github.com/docxology/blake_bimetalism
 docxology/blake_fourfold_synergetics | HTML | https://github.com/docxology/blake_fourfold_synergetics | Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing — manuscript source · Citation DOI | paper: papers/2026_FourfoldVision/ | zenodo: https://doi.org/10.5281/zenodo.21388456
 docxology/pragmatism_blake | Python | https://github.com/docxology/pragmatism_blake | Before Pragmatism Had a Name: Blake's America A Prophecy — manuscript source · Citation DOI | paper: papers/2026_BeforePragmatism/ | zenodo: https://doi.org/10.5281/zenodo.18807970
 ActiveInferenceInstitute/ActiveInferenceJournal | HTML | https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal | Content hub for the Active Inference Journal — 500+ video transcripts, stream archives, and multimedia publishing infrastructure for the Institute's primary educational output · Software DOI · Site · Software DOI · GitHub release v2.0.0 | zenodo: https://doi.org/10.5281/zenodo.21074926
-ActiveInferenceInstitute/Generalized_Notation_Notation | Python | https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation | GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 5.4.1 · Earlier GitHub release v5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive · GitHub release v6.0.0 | paper: papers/2026_GeneralizedNotationNotationGNN/ | zenodo: https://doi.org/10.5281/zenodo.7803313
+ActiveInferenceInstitute/Generalized_Notation_Notation | Python | https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation | GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive | paper: papers/2026_GeneralizedNotationNotationGNN/ | zenodo: https://doi.org/10.5281/zenodo.7803313
 ActiveInferenceInstitute/Active_InferAnts | Python | https://github.com/ActiveInferenceInstitute/Active_InferAnts | Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2 | paper: papers/2021_ActiveInferants/
 ActiveInferenceInstitute/Active_Inference_Ontology | HTML | https://github.com/ActiveInferenceInstitute/Active_Inference_Ontology | Formal OWL/RDF ontology for Active Inference — defines classes, properties, and axioms for free energy principle concepts · Software DOI · Manuscript release 2026.12.03 | zenodo: https://doi.org/10.5281/zenodo.7972289
 ActiveInferenceInstitute/CEREBRUM | Python | https://github.com/ActiveInferenceInstitute/CEREBRUM | Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling — grammatical case framework for compositional cognitive models · Zenodo · Release 1.4 · Software version DOI | paper: papers/2025_CEREBRUM/ | zenodo: https://doi.org/10.5281/zenodo.15170907

@@ -162,5 +162,11 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Multi-signatory open policy letter (Active Inference Institute, Neuropsychiatry and Society Program, Boston Global Forum); no methods. Findings are the signatories' arguments and calls to action, not empirical results.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
+  },
+  "abstract": "Multi-signatory open policy letter (Active Inference Institute, Neuropsychiatry and Society Program, and Boston Global Forum, v1 released December 12, 2023) contrasting 'corpus-bound' black-box LLMs with biologically grounded intelligences studied in computational physics, biology, and neuroscience. The signatories call for distributed, mobile-capable scientific AI architectures and interdisciplinary public workshops with legislators, regulators, and stakeholders.",
+  "abstract_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-08",
+    "notes": "Catalog summary written from the 5-page policy letter full_text.md, replacing the terse Zenodo snippet."
   }
 }

@@ -1,6 +1,6 @@
 # Full Text: Portable Record References with CallSigner
 
-> Extracted from `CallSigner-1.0.0.pdf`
+> Extracted from `CallSigner-1.0.1.pdf`
 
 ---
 
@@ -10,8 +10,8 @@ Portable Record References with CallSigner
 Offline lookup and comparison across pinned project snapshots
 Daniel Ari Friedman
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.24908940
-2026-12-06
+DOI: 10.5281/zenodo.24955337
+2026-12-07
 
 ## Page 2
 
@@ -117,14 +117,13 @@ What makes a registry snapshot valid? (VALIDATE/ms8n) . . . . . . . . . . . . . 
 9.2
 How a SHA-256 digest identifies a snapshot (CANON/o6aw) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 18
-9.2.1
-Resolve the UUID to a record and its links
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-19
-9.2.2
-Bind a citation to an exact document revision . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20
 9.3
+Resolve the UUID to a record and its links (RESOLVE/q5mt) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+9.4
+Bind a citation to an exact document revision (CITATION/g9qb) . . . . . . . . . . . . . . . . . . . . . . . . . .
+20
+9.5
 When a registry expires or can be replaced (FRESH/g9zk) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21
 10 Choose which records to share (PORTFOLIO)
@@ -232,11 +231,11 @@ When a registry expires or can be replaced (FRESH/g9zk) . . . . . . . . . . . . 
 55
 20.5 Why exact lookup stays a dictionary (DECISION/z6w6)
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-57
+58
 20.6 Prior work on learned lookup and filters (RELATED/6zdr) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 59
 21 Execution evidence
-59
+60
 22 References (REFERENCES)
 60
 5
@@ -258,10 +257,10 @@ Emoji16 code reveals about 2.43 bits. In the measured workloads, decoding and lo
 exact dictionary lookup of an already decoded value.
 5
 What a shared code can tell you (SCOPE)
-A code copied from a catalogue into a review note can still be used after the note leaves the catalogue. Each reader looks
-it up against their own copy of the project files. One copy may have the document record and its links. Another may have
-only the record ID. A third may lack the registry entry for that code. fig. 2 shows the files and expected digests a sender can
-provide for a lookup.
+A code copied from a catalog into a review note can still be used after the note leaves the catalog. Each reader looks it up
+against their own copy of the project files. One copy may have the document record and its links. Another may have only the
+record ID. A third may lack the registry entry for that code. fig. 2 shows the files and expected digests a sender can provide
+for a lookup.
 CallSigner uses a UUIDv7 for record identity and a SHA-256 digest for snapshot identity. An envelope carries a scoped value
 derived from the UUID. The selected registry binds that value back to the UUID, and a project graph adds typed relations
 keyed by the UUID. These roles draw on different standards for identifiers, hash names, and canonical representation. The
@@ -293,8 +292,8 @@ reversible surfaces, and public checksum verification. We derive collision and g
 experiments and separate the value space from its encoding length. Theorem 1, Proposition 3, Proposition 6
 2. A model of selected views. We define the least roster closed under the requested records’ outgoing dependencies.
 Two packaging choices preserve the same typed records and can expose different registry bindings. We describe these
-differences using explicit status outcomes, a declared candidate catalogue, and a prior over it. Theorem 4, Proposition
-15, Theorem 3
+differences using explicit status outcomes, a declared candidate catalog, and a prior over it. Theorem 4, Proposition 15,
+Theorem 3
 6
 
 ## Page 8
@@ -821,7 +820,7 @@ corresponding average conditional min-entropy in bits is −log2 𝑃guess(𝑋�
 probability max𝑥Pr(𝑋= 𝑥).
 Theorem 3 (What report refinement can reveal).
 Fix side information 𝑍= 𝑧of positive probability and write
-𝑝𝑧(𝑢) = Pr(𝑈= 𝑢∣𝑍= 𝑧). Observe a deterministic report 𝑂= 𝑓𝑧(𝑈) from a finite catalogue. Let 𝐹𝑜be the set of identities
+𝑝𝑧(𝑢) = Pr(𝑈= 𝑢∣𝑍= 𝑧). Observe a deterministic report 𝑂= 𝑓𝑧(𝑈) from a finite catalog. Let 𝐹𝑜be the set of identities
 with positive 𝑝𝑧that map to 𝑜, and let 𝑘count the nonempty 𝐹𝑜. Then
 𝐼(𝑈; 𝑂∣𝑍= 𝑧) = 𝐻(𝑂∣𝑍= 𝑧),
 𝑃guess(𝑈∣𝑂, 𝑍= 𝑧) = ∑
@@ -839,7 +838,7 @@ The deterministic map gives 𝐻(𝑂∣𝑈, 𝑍= 𝑧) = 0. For a given 𝑜,
 probability. Multiplying the maximum posterior probability by Pr(𝑂= 𝑜∣𝑍= 𝑧) cancels the normalizer, giving the sum in
 eq. 24. The sum contains the greatest prior mass and each of its 𝑘terms is bounded by that mass. Merging classes replaces a
 sum of separate maxima by their joint maximum. It also makes the entropy of the merged report at most that of the original
-report. Averaging the success probabilities across 𝑧gives the unconditional side-information result. The uniform-catalogue
+report. Averaging the success probabilities across 𝑧gives the unconditional side-information result. The uniform-catalog
 model in Proposition 16 is a special case.
 A richer report can refine these classes. If it also yields the canonical UUID on a hit, the hit classes become singletons. If a
 separately delivered envelope and a complete selected registry already identify the UUID, its conditional uncertainty is zero by
@@ -858,10 +857,10 @@ chain rule, so the masses of the full parts determine that gain.
 To separate the retained fraction from prior mass, take 𝑚candidate identities, of which 𝑠would yield a hit, with 0 < 𝑠< 𝑚.
 Assign total probability 𝛼to hits and distribute the mass uniformly within each of the two classes. Write ℎ2(𝛼) = −𝛼log2 𝛼−
 (1 −𝛼) log2(1 −𝛼) for binary entropy, with zero terms taken by continuity. The hit/miss flag conveys ℎ2(𝛼) bits. If the report
-also shows the UUID on a hit, its information about the identity is ℎ2(𝛼)+𝛼log2 𝑠. The missed identities remain uniform in a
-class of size 𝑚−𝑠, so the latter report leaves (1 −𝛼) log2(𝑚−𝑠) bits of mean uncertainty. A uniform catalogue sets 𝛼= 𝑠/𝑚,
+also shows the UUID on a hit, its information about the identity is ℎ2(𝛼) + 𝛼log2 𝑠. The missed identities remain uniform in
+a class of size 𝑚−𝑠, so the latter report leaves (1 −𝛼) log2(𝑚−𝑠) bits of mean uncertainty. A uniform catalog sets 𝛼= 𝑠/𝑚,
 and its hit/miss information tends to zero as 𝑠/𝑚tends to zero. A prior with fixed 0 < 𝛼< 1 keeps that information positive
-even when hits occupy a vanishing fraction of the catalogue.
+even when hits occupy a vanishing fraction of the catalog.
 17
 
 ## Page 19
@@ -949,8 +948,8 @@ The tag 𝑠𝑐affects decoding and its checksum. The index consumes only the r
 The lookup consumes
 an immutable snapshot and can be reproduced using the same inputs. tbl. 2 states the distinct inputs needed for keyed
 comparison and application decisions.
-9.2.1
-Resolve the UUID to a record and its links
+9.3
+Resolve the UUID to a record and its links (RESOLVE/q5mt)
 A registry supplies the UUID bound to a scoped value. A separate project graph gives an enrolled UUID a record kind, display
 title, and outgoing relations. The four kinds are Project, Task, Document, and Entity. Entity records can represent people,
 teams, or other named actors. A graph can cover a subset of the registry and stores the canonical digest of the registry it
@@ -1023,8 +1022,8 @@ same namespace, epoch, and raw value both fail resolution or select the same typ
 select the same typed member roster.
 Argument. By Proposition 3, both decoders recover the same raw value. The scoped registry key is the same, so the lookups
 have the same outcome. If both lookups succeed, the unique graph record and its containment edges determine the result.
-9.2.2
-Bind a citation to an exact document revision
+9.4
+Bind a citation to an exact document revision (CITATION/g9qb)
 A Document UUID can identify a work or an edition according to the application’s enrollment policy.
 The application
 associates bibliographic metadata, such as a DOI or edition, with that UUID and records individual citation occurrences.
@@ -1051,7 +1050,7 @@ occurrence in those bytes.
 
 ## Page 22
 
-9.3
+9.5
 When a registry expires or can be replaced (FRESH/g9zk)
 Definition 16 (Freshness at an explicit instant). For an explicitly timezone-aware UTC instant 𝑡, the validity interval
 is left-closed and right-open.
@@ -1178,11 +1177,11 @@ resolves admitted snapshots. The source repository includes examples/_common/pro
 packaging for its worked examples.
 10.3
 What lookup status flags reveal (FLAGS/mih7)
-A retained-record count describes the file. A disclosure estimate also needs the candidate catalogue, the prior, and the fields
-a recipient actually sees. Here a public catalogue has 𝑚UUIDs and 𝑈is drawn uniformly. The experiment holds the selected
-pairs and instant fixed and tests the canonical envelope for 𝑈. The observer knows the catalogue, views, and report rule. The
+A retained-record count describes the file. A disclosure estimate also needs the candidate catalog, the prior, and the fields
+a recipient actually sees. Here a public catalog has 𝑚UUIDs and 𝑈is drawn uniformly. The experiment holds the selected
+pairs and instant fixed and tests the canonical envelope for 𝑈. The observer knows the catalog, views, and report rule. The
 observed data consists of the outcome 𝑂alone.
-Proposition 16 (Information of a deterministic report on a uniform catalogue). Partition the 𝑚candidates into
+Proposition 16 (Information of a deterministic report on a uniform catalog). Partition the 𝑚candidates into
 nonempty classes whose members give the same report 𝑂. If 𝑛𝑜is the size of the class for report 𝑜, then
 𝐼(𝑈; 𝑂) = log2 𝑚−1
 𝑚∑
@@ -1205,8 +1204,8 @@ Proposition 17 (Marginal information from a second view). For two reports 𝑂1 
 (39)
 The mutual-information chain rule gives eq. 39. Report order changes the marginal contribution and leaves the joint informa-
 tion unchanged.
-A report that includes the UUID on typed success produces a singleton per hit. With one common marker for all failures, the
-misses form one class. When the observer knows the complete catalogue and exactly one UUID can miss, even that marker
+A report that includes the UUID on typed success produces a singleton per hit. With one common marker for all failures,
+the misses form one class. When the observer knows the complete catalog and exactly one UUID can miss, even that marker
 identifies the UUID. A registry-only result that includes a UUID is a different observation and belongs in the report rule if
 the observer sees it.
 The calculation describes the chosen observation. A recipient who also holds a full registry can resolve the bindings retained
@@ -1214,7 +1213,7 @@ there. Comparing portfolios can link shared UUIDs and code values in their commo
 delivery and any further access [Saltzer and Schroeder, 1975, Saltzer et al., 1984].
 10.4
 Export the same lookups across several views (EXPORT/56b5)
-One export evaluates ordered, labelled envelopes across ordered registry and graph pairs at the same UTC instant. The title
+One export evaluates ordered, labeled envelopes across ordered registry and graph pairs at the same UTC instant. The title
 and labels describe the operator’s selection. The envelope and selected pair determine each lookup. Scope is checked before
 registry membership, and a registry hit supplies the UUID for graph lookup. The cell reports a typed result, a registry-only
 result, a registry miss, or a scope mismatch tbl. 19. Inspect typed cells for relations and join them by UUID.
@@ -1230,7 +1229,7 @@ callsigner portfolio export selection.json \
 ## Page 26
 
 The Python entry point is callsigner.portfolio.build_export. Pass the admitted snapshots as ExportColumn objects,
-the labelled envelopes as ExportRow objects, and the title and explicit UTC time. The builder returns the JSON and PNG
+the labeled envelopes as ExportRow objects, and the title and explicit UTC time. The builder returns the JSON and PNG
 bytes and their digests. See docs/portfolio-export.md in the source repository for the complete input syntax and display
 limits.
 Definition 19 (Structured portfolio export). Let 𝑥= (𝑄, 𝐶, 𝑡, 𝑎, 𝜌) comprise the ordered queries 𝑄, the ordered admitted
@@ -1396,8 +1395,8 @@ results.json. The replay script uses the source repository’s projection helper
 --emit writes the snapshot pairs and pins to a new directory for use with the installed commands.
 python examples/portfolios/replay.py --check
 Disclosure in the reported outcomes. Apply eq. 38 to a uniform draw over the seven Harbor UUIDs at the fixture instant.
-The observer sees a typed hit or a common miss and knows the complete seven-UUID catalogue. Full gives constant success.
-Field splits the catalogue into four hits and three misses, and Review splits it into six hits and one miss. Observing both flags
+The observer sees a typed hit or a common miss and knows the complete seven-UUID catalog. Full gives constant success.
+Field splits the catalog into four hits and three misses, and Review splits it into six hits and one miss. Observing both flags
 for the same identity gives three classes of sizes three, one, and three, corresponding to success in both views, Field only, and
 Review only. The joint report yields 1.449 bits under this model.
 Figure 12: Blocks group equally likely Harbor identities that give the same report. Full gives one class of seven and 0 bits.
@@ -1411,7 +1410,7 @@ If the report instead reveals a UUID on success and a common marker on failure, 
 
 ## Page 30
 
-remain one class. tbl. 10 shows the result. With the assumed complete catalogue, a single possible miss identifies its UUID.
+remain one class. tbl. 10 shows the result. With the assumed complete catalog, a single possible miss identifies its UUID.
 Review therefore gives as much identity information as Full for this richer report, even though its file has one fewer record.
 Table 10: Identity-on-success reports and one common failure marker under the uniform seven-UUID experiment. Best success
 averages over reports. The Review miss is a singleton because INSPECT is the only candidate outside that view.
@@ -1425,7 +1424,7 @@ Seven singletons
 7/7
 Field
 Four singletons and one
-triple
+class of three
 2.128
 5/7
 Review
@@ -1434,7 +1433,7 @@ Seven singletons
 7/7
 A recipient who has the full registry can resolve all seven original bindings, including the three outside Field.
 Equal images with different structured results. Consider a one-row export at the Harbor fixture instant with title FIE
-LD CHECKLIST EVIDENCE, column label FULL, and the Base32 CHECKLIST envelope in a row labelled CHECKLIST. Select the
+LD CHECKLIST EVIDENCE, column label FULL, and the Base32 CHECKLIST envelope in a row labeled CHECKLIST. Select the
 full Harbor registry and graph. Change just the graph record title from Field checklist to Field checklist (revision
 two), validate the graph, and select its new digest. The displayed callsign, kind, status, scope, and annotations are identical.
 The title and graph pin differ in the canonical JSON. The equal 𝜋(𝐽) values render identical PNG bytes. tbl. 11 records digest
@@ -1926,8 +1925,8 @@ et al., 2012]
 Which dependencies must remain and
 what can a reported result reveal?
 Compute a least roster and analyze the
-report under an explicit catalogue,
-prior, and observation model.
+report under an explicit catalog, prior,
+and observation model.
 End-to-end design and trusted updates
 [Saltzer et al., 1984, The Update
 Framework, 2026]
@@ -1981,10 +1980,10 @@ granting access, or authenticating a speaker requires the evidence and policy fo
 
 13.5
 Choose files to share with a reference (TAKEAWAY/85kg)
-The same text reference can remain useful as a catalogue, document system, or task tracker exchanges different snapshots.
-Add a registry when the recipient needs an identity, a bound graph when they need typed records and links, and a portfolio
-when they need to compare views. Carry the relevant pins and evaluation instant with each handoff. Give revision, access,
-and counterparty decisions their own evidence and authority.
+The same text reference can remain useful as a catalog, document system, or task tracker exchanges different snapshots. Add
+a registry when the recipient needs an identity, a bound graph when they need typed records and links, and a portfolio when
+they need to compare views. Carry the relevant pins and evaluation instant with each handoff. Give revision, access, and
+counterparty decisions their own evidence and authority.
 37
 
 ## Page 39
@@ -2574,7 +2573,7 @@ beginning 1f1e2436a16e.
 One lookup, four paths. For each column, replay resolves all eight row envelopes four ways and writes lookup-compariso
 n.json. The first path is the exact lookup of Definition 27. The second and third use the experimental sidecars of Definition
 29: a sorted table, and a piecewise-linear rank model with its verified window. The fourth offers a sidecar that cannot be used
-for that registry. In this fixture it is the sidecar built for the neighbouring column’s snapshot, and admission refuses it with
+for that registry. In this fixture it is the sidecar built for the neighboring column’s snapshot, and admission refuses it with
 the diagnostic stale-parent. The resolver then answers all eight lookups through the exact path, as Proposition 26 requires.
 Replay fails unless the four paths return the same identity or the same miss for every row. The two admitted sidecars answer
 every lookup with no fallback and no audit mismatch. The index is experimental and outside the installed package, and tbl. 31
@@ -2731,9 +2730,9 @@ exactly the data that 𝑉accepts, and every rejection is issued by 𝑉.
 Argument. Under the implication, 𝐹∨𝑉is equivalent to 𝑉. A rejection occurs only when 𝐹(𝑑) is false, and then 𝑉runs and
 rejects. The implication itself is argued keyword by keyword, since each compiled check is the validator’s own rule restricted
 to inputs where that rule has one reading: a pattern is searched with the same regular-expression call, a format is judged by
-the same checker object, and an integer must be a plain integer, so an integral float is left to the validator. The test suite then
-looks for a counterexample. It replaces every position of a valid registry and a valid graph with each of several dozen hostile
-values, applies structural edits, and adds several thousand compound mutations, and it requires that no mutant accepted by
+the same checker object, and an integer must be a plain integer, so an integral float is left to the validator. The test suite
+then looks for a counterexample. It replaces every position of a valid registry and a valid graph with each of 66 hostile values,
+applies structural edits, and adds 4,000 compound mutations of each document, and it requires that no mutant accepted by
 𝐹is rejected by 𝑉. That search is evidence for the implication. It is not a proof of it.
 On the registry at the byte limit the compiled check takes 76.3 ms, about one part in 19 of the full validation, and the whole
 load now takes 223.3 ms.
@@ -2790,7 +2789,15 @@ entries. At that size one dictionary lookup is a vanishing share of the admissio
 How derived and structured keys differ (GEOMETRY/p9h4)
 A learned index is a model of key geometry, which tbl. 26 measures for four populations: HMAC-derived values, a dense
 counter, sixteen clustered issuers, and timestamp-shaped values. The first is what CallSigner issues. The others are assigned
-values a registry would also accept.
+values a registry would also accept. Every population is synthetic. The workload generator experiments/lookup/corpus
+.py builds each one deterministically: the derived values with the CallSigner derivation under a published fixture seed, the
+clustered and timestamp-shaped values from SHA-256 in counter mode under the same seed, and the dense counter from a
+fixed start. The seed protects nothing, so anyone can regenerate the keys and compare them with the key digests that the
+measurement receipt records.
+54
+
+## Page 56
+
 Table 26: Largest rank residual of the single uniform line of Proposition 27, and the fraction of empty buckets in a prefix
 directory, measured. “Expected” columns are the uniform model’s theoretical values.
 Population
@@ -2823,16 +2830,6 @@ assigned-dense
 28
 0.996
 0.020
-54
-
-## Page 56
-
-Population
-Keys
-Residual max
-Expected max
-Empty prefixes
-Expected empty
 assigned-dense
 10,000
 9,999
@@ -2887,7 +2884,7 @@ scale. Each point is one deterministic population.
 Derived values follow the uniform model: at 1,000,000 keys the measured maximum is 1,135 against an expected 869. Clustered
 assigned values miss by 359,702 positions at the same size. Key geometry and query popularity are separate. The traces draw
 popularity from a fixed shuffle, so the most requested member is unrelated to the smallest value, and a skewed trace changes
-cache behaviour without changing where keys sit. Human labels are a third population. They have prefixes and suﬀixes by
+cache behavior without changing where keys sit. Human labels are a third population. They have prefixes and suﬀixes by
 design, but no lookup uses them: a label is read after a value resolves.
 20.4
 Compare exact and learned indexes at registry scale (BACKENDS/druq)
@@ -2896,12 +2893,12 @@ ends of the range and values adjacent to members. The rank models are a greedy p
 slope bounds, a recursive index over those segments in the manner of the PGM-index [Ferragina and Vinciguerra, 2020], and
 an error-bounded spline behind a radix table in the manner of RadixSpline [Kipf et al., 2020]. The declared error of eight
 positions is the setting Bourbon reports using [Dai et al., 2020]. These are pure-Python implementations compared with
-CPython’s built-in dictionary and binary search, which run in C. The comparison is the one that matters for this package
-and says nothing about native implementations.
 55
 
 ## Page 57
 
+CPython’s built-in dictionary and binary search, which run in C. The comparison is the one that matters for this package
+and says nothing about native implementations.
 Table 27: Structures on 10,000 derived keys, measured on the held-out uniform trace. Index size is 16 serialized bytes per
 key plus model parameters for compact structures. The dictionaries have no compact serialized form, so the table gives their
 resident sizes. Skewed-trace latency, resident size, and build time are in docs/research/lookup-evidence.md.
@@ -3010,16 +3007,16 @@ radix spline, 𝜀= 8
 15.5 MiB
 11,559
 8
+56
+
+## Page 58
+
 Figure 26: Bytes per key and p99 lookup latency for each exact structure at two derived population sizes, drawn on shared
 scales. The dict-hex and dict-int sizes are resident bytes per key. The other sizes are serialized bytes per key. The shaded row
 marks the shipped hex dictionary. The research-size trace omits that dictionary. Rank models use a declared error of eight
 positions. Latencies are the medians of per-run p99 values from 7 runs on one machine.
 At registry size the hexadecimal dictionary answers in 208 ns and a dictionary keyed by the integer value in 83 ns. Binary
 search over the sorted table takes 167 ns and the piecewise-linear model 333 ns. The model needs only 50 segments, but
-56
-
-## Page 58
-
 predicting a position costs a segment search and a wide multiplication, and the search it saves is a handful of comparisons. A
 sorted table does shrink the index from 1.2 MiB to 156.2 KiB. That saving is small beside the rest of the snapshot: loading
 the same registry adds 16.0 MiB of resident memory, and the validated records stay resident either way. Keying the dictionary
@@ -3073,6 +3070,10 @@ member
 83 ns
 A Bloom filter [Bloom, 1970] probe takes 792 ns and the dictionary miss it would avoid takes 83 ns. In front of a memory-
 mapped sorted file the filter does save time, 833 ns against 1.2 𝜇s, but that file is not an admitted snapshot. The learned variant
+57
+
+## Page 59
+
 follows the partitioned design [Vaidya et al., 2020, Mitzenmacher, 2018] with a density score that is cheap to compute exactly.
 For derived values the score has an AUC of 0.51, consistent with the expected null result for the output of a pseudorandom
 function. For clustered assigned values against uniform negatives the AUC is 1.00 and the false-positive rate falls to 0.00%.
@@ -3124,13 +3125,6 @@ Prefix directory
 Closed, negative result
 No faster than binary search at registry
 size
-57
-
-## Page 59
-
-Track
-Outcome
-Measured basis
 Piecewise-linear, recursive, and spline
 rank models
 Closed, negative result
@@ -3172,23 +3166,23 @@ takes 223.3 ms
 The package keeps its dictionary. The two phases worth engineering are decoding and admission, and neither is a lookup
 structure. Retaining the exact baseline is the outcome the promotion rule produces. The decision for a prospective mutable
 registry is separate and deferred until a workload exists.
-Figure 27: Authority and fallback for one lookup. The package uses the validated registry’s exact dictionary. An experimental
-sidecar can narrow the search after scope matches and must compare the complete value. When the sidecar is stale, damaged,
-over budget, or absent, the experimental resolver records the reason and uses the dictionary.
 58
 
 ## Page 60
 
+Figure 27: Authority and fallback for one lookup. The package uses the validated registry’s exact dictionary. An experimental
+sidecar can narrow the search after scope matches and must compare the complete value. When the sidecar is stale, damaged,
+over budget, or absent, the experimental resolver records the reason and uses the dictionary.
 20.6
 Prior work on learned lookup and filters (RELATED/6zdr)
 Learned indexes over immutable sorted data. Kraska et al. proposed replacing index structures with models of the key
 distribution and introduced the learned Bloom filter [Kraska et al., 2018]. The PGM-index gives an 𝜀-approximate position
 with an exact search inside ±𝜀, built from an optimal streaming piecewise-linear approximation, with worst-case space and
-time bounds [Ferragina and Vinciguerra, 2020]. RadixSpline builds an error-bounded spline in one pass with two parameters,
-evaluated on 64-bit keys [Kipf et al., 2020]. Marcus et al. benchmark learned indexes against tuned traditional baselines on
-real datasets and report size-against-latency sweeps [Marcus et al., 2021]. The structures measured here follow these designs
-at the level of their published descriptions. They use greedy segmentation and 128-bit integer arithmetic, so their segment
-counts are upper bounds on what the optimal constructions would need.
+time bounds [Ferragina and Vinciguerra, 2020]. RadixSpline builds an error-bounded spline in one pass, with the spline error
+and the radix table size as its only parameters, evaluated on 64-bit keys [Kipf et al., 2020]. Marcus et al. benchmark learned
+indexes against tuned traditional baselines on real datasets and report size-against-latency sweeps [Marcus et al., 2021]. The
+structures measured here follow these designs at the level of their published descriptions. They use greedy segmentation and
+128-bit integer arithmetic, so their segment counts are upper bounds on what the optimal constructions would need.
 Log-structured storage. The LSM-tree trades read cost for sequential writes [O’Neil et al., 1996], and WiscKey separates
 keys from values to keep the sorted structure small [Lu et al., 2016]. Bourbon adds a piecewise-linear model per file with an
 error bound of eight positions and a cost-benefit analyzer that decides whether a file will live long enough to repay training. It
@@ -3196,18 +3190,23 @@ reports lookups 1.23 to 1.78 times faster than WiscKey on read-only in-memory wo
 DobLIX [Heidari et al., 2025] and Zhao et al. [Zhao et al., 2026] revisit the integration; the latter argues for tuning the learned
 index and compaction together. The EDBT 2026 benchmark reports that gains shrink for small position boundaries and
 larger memory budgets, that rebuild cost is significant for small entries, and that some learned indexes exceed fence-pointer
-memory for short keys [Liu et al., 2026]. All of these measure a store of tens of millions of pairs under churn, on a native
-engine. A CallSigner snapshot is immutable, three orders of magnitude smaller, and read by an interpreter. The idea that
-transfers is Bourbon’s cost-benefit rule, stated for one snapshot in eq. 51.
+memory for short keys [Liu et al., 2026]. All of these serve a store under churn on a native engine, and the learned-index
+evaluations among them use datasets of 21.9 million to 800 million keys. A CallSigner snapshot is immutable, holds at most
+39,124 entries for the entry shapes in tbl. 25, and is read by an interpreter. The idea that transfers is Bourbon’s cost-benefit
+rule, stated for one snapshot in eq. 51.
 Two populations. These systems learn from keys that have structure: timestamps, identifiers, coordinates. HMAC-derived
 values have none by construction, and Proposition 27 with tbl. 26 shows the consequence: one line already fits them as well
 as the square-root law allows, and more segments buy little. Human labels do have structure, but they are not lookup keys.
 Approximate membership. Bloom filters [Bloom, 1970] and Cuckoo filters [Fan et al., 2014] answer membership with
 one-sided error. Learned variants add a classifier in front of a backup filter [Kraska et al., 2018, Mitzenmacher, 2018, Vaidya
-et al., 2020]. Naor and Yogev analyse Bloom filters against an adversary who chooses queries adaptively [Naor and Yogev,
+et al., 2020]. Naor and Yogev analyze Bloom filters against an adversary who chooses queries adaptively [Naor and Yogev,
 2015], and Almashaqbeh et al. extend that analysis to learned filters with constructions that keep secret keys the adversary
 cannot read [Almashaqbeh et al., 2025]. Those guarantees concern a filter’s false-positive rate when someone else can query
 it. A registry holder runs lookups locally and holds the whole set, so there is no such oracle to defend.
+59
+
+## Page 61
+
 Adversarial keys. Kornaropoulos et al. show that a party who chooses which keys enter a learned index can degrade it
 [Kornaropoulos et al., 2022]. CallSigner draws one design rule from that work: every model has hard limits on segments, bytes,
 and build time, and a build that reaches a limit gives up and the exact path answers.
@@ -3221,14 +3220,14 @@ its publication status and the scope of each claim. Preprints are marked as such
 Execution evidence
 The following is caller-supplied execution evidence for the exact source commit used by this build. The renderer checks the
 source binding and records the report digest; it does not independently rerun or certify the reported commands.
-Report SHA-256: f59c96c7a7981844fb969319862c2d080a5a699aa35de0aa499955ee9c514d53.
+Report SHA-256: ae65db47c0db82d0551cba97bfb190af143cfe2221302e70223ed00a1ace6a4e.
 {
-"checked_at": "2026-12-06T23:07:12+00:00",
+"checked_at": "2026-12-07T22:14:10+00:00",
 "coverage": {
 "missing_lines": 19,
 "num_branches": 524,
 "num_partial_branches": 9,
-"num_statements": 1485,
+"num_statements": 1487,
 "percent_covered": 98.61
 },
 "gates_passed": true,
@@ -3236,17 +3235,13 @@ Report SHA-256: f59c96c7a7981844fb969319862c2d080a5a699aa35de0aa499955ee9c514d53
 "command": "python scripts/check_source.py (complete local source gate)",
 "interpreter": "CPython 3.15.2, darwin arm64",
 "note": "Public fixture/test results and non-secret environment metadata only.",
-59
-
-## Page 61
-
 "runner": "GitVault qualified offline test runner (network denied except loopback)",
-"tree": "clean at 46c734b4245269b47150fe11127916e4ac5d7114"
+"tree": "clean at ffc76a4b4955363c9ab169dfdfa6fc74f87d928d"
 },
-"source_commit": "46c734b4245269b47150fe11127916e4ac5d7114",
+"source_commit": "ffc76a4b4955363c9ab169dfdfa6fc74f87d928d",
 "source_unchanged": true,
 "tests": {
-"collected_and_passed": 597,
+"collected_and_passed": 619,
 "failed": 0,
 "skipped": 0
 }
@@ -3267,6 +3262,10 @@ in Cryptology – CRYPTO 2006, volume 4117 of Lecture Notes in Computer Science,
 Mihir Bellare, Ran Canetti, and Hugo Krawczyk. Keying hash functions for message authentication. In Advances in Cryptology
 – CRYPTO ’96, volume 1109 of Lecture Notes in Computer Science, pages 1–15. Springer, 1996. doi: 10.1007/3-540-68697-
 5_1. URL https://cseweb.ucsd.edu/~mihir/papers/kmd5.pdf. Author’s extended version.
+60
+
+## Page 62
+
 David Blackwell. Equivalent comparisons of experiments. The Annals of Mathematical Statistics, 24(2):265–272, 1953. doi:
 10.1214/aoms/1177729032. URL https://doi.org/10.1214/aoms/1177729032.
 Burton H. Bloom. Space/time trade-offs in hash coding with allowable errors. Communications of the ACM, 13(7):422–426,
@@ -3296,10 +3295,6 @@ SIAM Journal on Computing, 38(1):97–139, 2008.
 doi: 10.1137/060651380.
 URL
 https://cs-web.bu.edu/fac/reyzin/papers/fuzzy.pdf.
-60
-
-## Page 62
-
 Jianzhang Du, Tilak Mudgal, Rutvi Rahul Gadre, Yukui Luo, and Chenghong Wang. Differentially private learned indexes,
 2024. Preprint.
 Cynthia Dwork, Frank McSherry, Kobbi Nissim, and Adam Smith. Calibrating noise to sensitivity in private data analysis. In
@@ -3325,6 +3320,10 @@ attacks. SIAM Journal on Computing, 17(2):281–308, 1988. doi: 10.1137/0217017.
 t/pubs/GMR88.pdf.
 Alireza Heidari, Amirhossein Ahmadi, and Wei Zhang. DobLIX: A dual-objective learned index for log-structured merge trees.
 Proceedings of the VLDB Endowment, 18(11):3965–3978, 2025. doi: 10.14778/3749646.3749667.
+61
+
+## Page 63
+
 Simon Josefsson. The Base16, Base32, and Base64 data encodings. Technical Report RFC 4648, RFC Editor, 2006. URL
 https://www.rfc-editor.org/rfc/rfc4648.html.
 Tomas Kalibera and Richard E. Jones. Rigorous benchmarking in reasonable time. In Proceedings of the 2013 International
@@ -3355,10 +3354,6 @@ Separating keys from values in SSD-conscious storage.
 In 14th USENIX Conference on File and Storage Technologies
 (FAST 16), pages 133–148, Santa Clara, CA, 2016. USENIX Association. URL https://www.usenix.org/conference/fast16
 /technical-sessions/presentation/lu.
-61
-
-## Page 63
-
 Ryan Marcus, Andreas Kipf, Alexander van Renen, Mihail Stoian, Sanchit Misra, Alfons Kemper, Thomas Neumann, and
 Tim Kraska. Benchmarking learned indexes. Proceedings of the VLDB Endowment, 14(1):1–13, 2021. doi: 10.14778/34214
 24.3421425.
@@ -3385,6 +3380,10 @@ base-32-encoding.txt. Version 0.9.4.6.
 Alfréd Rényi. On measures of entropy and information. In Proceedings of the Fourth Berkeley Symposium on Mathematical
 Statistics and Probability, volume 1, pages 547–561. University of California Press, 1961. URL https://digicoll.lib.berkeley.
 edu/record/112906.
+62
+
+## Page 64
+
 Phillip Rogaway and Thomas Shrimpton.
 Cryptographic hash-function basics: Definitions, implications, and separations
 for preimage resistance, second-preimage resistance, and collision resistance. In Bimal Roy and Willi Meier, editors, Fast
@@ -3415,10 +3414,6 @@ Technical Report SP 800-63B-4, National
 Institute of Standards and Technology, July 2025. URL https://csrc.nist.gov/pubs/sp/800/63/B/4/final.
 The Update Framework. The update framework specification, 2026. URL https://theupdateframework.github.io/specificati
 on/v1.0.37/. Version 1.0.37.
-62
-
-## Page 64
-
 Santiago Torres-Arias, Hammad Afzali, Trishank Karthik Kuppusamy, Reza Curtmola, and Justin Cappos. in-toto: Providing
 farm-to-table guarantees for bits and bytes. In 28th USENIX Security Symposium, pages 1393–1410. USENIX Association,
 August 2019. URL https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias.
@@ -3440,6 +3435,7 @@ https://github.com/bitcoin/bips/blob/master/bip-0350.mediawiki. BSD-2-Clause spe
 Guangxun Zhao, Yongjie Zhu, Charles Jaranilla, Seehwan Yoo, and Jongmoo Choi. Rethinking learned index and LSM-tree
 integration. Proceedings of the VLDB Endowment, 19(11):3034–3047, 2026. doi: 10.14778/3836663.3836671.
 63
+
 
 ---
 *Extraction method: pymupdf*

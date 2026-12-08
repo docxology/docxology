@@ -10,7 +10,7 @@
 
 ## Abstract
 
-> Letter on: "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance". v1 released on December 12, 2023.
+> Multi-signatory open policy letter (Active Inference Institute, Neuropsychiatry and Society Program, and Boston Global Forum, v1 released December 12, 2023) contrasting 'corpus-bound' black-box LLMs with biologically grounded intelligences studied in computational physics, biology, and neuroscience. The signatories call for distributed, mobile-capable scientific AI architectures and interdisciplinary public workshops with legislators, regulators, and stakeholders.
 
 ## Keywords
 

@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (233)
+## Papers (235)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -243,11 +243,13 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 226 | [2023_TranscriptPhysicsInformationProcessing](2023_TranscriptPhysicsInformationProcessing/) | [Zenodo PDF](https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content) | 2023 | Physics as Information Processing (2023 Transcripts) |
 | 227 | [2026_EvolutionaryEcology](2026_EvolutionaryEcology/) | [Zenodo PDF](https://zenodo.org/api/records/24522522/files/fep_evolution-0.1.0.pdf/content) | 2026 | Recovering Classical Evolutionary Ecology from Generative Models |
 | 228 | [2026_StepByStepActiveInference](2026_StepByStepActiveInference/) | [Zenodo PDF](https://zenodo.org/api/records/24664985/files/step-by-step-active-inference.pdf/content) | 2026 | Step-by-Step Active Inference |
-| 229 | [2026_CallSigner](2026_CallSigner/) | [Zenodo PDF](https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content) | 2026 | Portable Record References with CallSigner |
+| 229 | [2026_CallSigner](2026_CallSigner/) | [Zenodo PDF](https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content) | 2026 | Portable Record References with CallSigner |
 | 230 | [2026_ActiveChessference](2026_ActiveChessference/) | [Zenodo PDF](https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content) | 2026 | Chess as Generative Models |
 | 231 | [2026_ActiveCardference](2026_ActiveCardference/) | [Zenodo PDF](https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content) | 2026 | Active Inference at the Card Table |
 | 232 | [2026_SEMWEFT](2026_SEMWEFT/) | [Zenodo PDF](https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content) | 2026 | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms |
 | 233 | [2026_FieldShifter](2026_FieldShifter/) | [Zenodo PDF](https://zenodo.org/api/records/24878255/files/FieldShifter.pdf/content) | 2026 | FieldShifter: Directed research transfer across 31 fields |
+| 234 | [2024_NeuronalPacketsThoughtseeds](2024_NeuronalPacketsThoughtseeds/) | — | 2024 | From Neuronal Packets to Thoughtseeds (link-only arXiv record) |
+| 235 | [2026_PersistenceLinkageModel](2026_PersistenceLinkageModel/) | — | 2026 | Persistence-linkage model: code and results (CC-BY-4.0 code archive) |
 
 ## Scripts
 

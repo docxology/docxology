@@ -112,6 +112,70 @@
         "source": "https://github.com/docxology/FOLIO/blob/e076f35ba1d0813de5ad3173a01fe10ae2387e77/docs/figures/folio-architecture-overview.svg",
         "caption": "FOLIO architecture overview on GitHub"
       }
+    ],
+    "docxology/SEMWEFT": [
+      {
+        "path": "assets/software-projects/semweft-system.webp",
+        "source": "https://github.com/docxology/SEMWEFT/blob/be53f7810d591aa10cc7dc74ebd43ac75e33dc79/docs/manuscript/graphical/system.png",
+        "alt": "SEMWEFT architecture diagram showing semantic embedding maps, calibration-fitted coordinates, and off-chart fiber decomposition.",
+        "caption": "Semantic Embedding Maps With Explicit Fiber Terms (SEMWEFT) system diagram connecting contextual states, chart coordinates, and fiber decomposition.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/SEMWEFT/blob/be53f7810d591aa10cc7dc74ebd43ac75e33dc79/LICENSE",
+        "license_path": "assets/software-projects/licenses/semweft.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 1280,
+        "height": 1441,
+        "sha256": "3c158e209ff7010f0dbbf9529af0a46f28385557a11b1e6651128a106dd2e95b",
+        "source_sha256": "b0aadd3748cf09085ca71e653f864aea1f6ebd83100191e8632318fe2c7afa50"
+      }
+    ],
+    "ActiveInferenceInstitute/Active_Chessference": [
+      {
+        "path": "assets/software-projects/active-chessference-cover.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/Active_Chessference/blob/942aa1cc44fd61e5d3fdaf49eb3f7f5bc7ac96f8/output/figures/cover.png",
+        "alt": "Chess as Generative Models cover illustration showing chess pieces, belief-updating grids, and Generalized Notation Notation model structure.",
+        "caption": "Cover visualization from the Active_Chessference paper-v1 release.",
+        "license": "MIT",
+        "license_source": "https://github.com/ActiveInferenceInstitute/Active_Chessference/blob/942aa1cc44fd61e5d3fdaf49eb3f7f5bc7ac96f8/LICENSE",
+        "license_path": "assets/software-projects/licenses/active-chessference.txt",
+        "attribution": "Copyright (c) 2026 Active Inference Institute",
+        "width": 1200,
+        "height": 926,
+        "sha256": "7929bc87ac6eca3eab046b90bade7777348a2b3f99f9570daeccb79458d5ed95",
+        "source_sha256": "1e642f94f37036ab36f867b136bdd7c12088fac79d3268071f5501bb5f403ef3"
+      }
+    ],
+    "ActiveInferenceInstitute/Active_Cardference": [
+      {
+        "path": "assets/software-projects/active-cardference-atlas.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/Active_Cardference/blob/aa783d8f8cf1ec6d39bdfe10759f4b7cc1d0f1dc/output/figures/engine_atlas.png",
+        "alt": "Cardference engine atlas showing card-game decision environments, observation spaces, and belief-update policies.",
+        "caption": "Card-game environment and GNN inference engine atlas from Active_Cardference paper-v1.",
+        "license": "MIT",
+        "license_source": "https://github.com/ActiveInferenceInstitute/Active_Cardference/blob/aa783d8f8cf1ec6d39bdfe10759f4b7cc1d0f1dc/LICENSE",
+        "license_path": "assets/software-projects/licenses/active-cardference.txt",
+        "attribution": "Copyright (c) 2026 Active Inference Institute and Active_Cardference contributors",
+        "width": 1150,
+        "height": 1304,
+        "sha256": "fa8e7fef988db98fb930beaced755274a90939c3f7cd3e782fec18837f967a41",
+        "source_sha256": "7244e35c34cd9879fff8139e4337e2ebb3986402ce133daa2a214471ae5b7824"
+      }
+    ],
+    "docxology/CallSigner": [
+      {
+        "source": "https://github.com/docxology/CallSigner/blob/ffc76a4b4955363c9ab169dfdfa6fc74f87d928d/docs/figures/graphical-abstract.svg",
+        "caption": "CallSigner graphical abstract tracing scoped UUIDv7 code derivation, checksum decoding, and pinned offline registry resolution."
+      },
+      {
+        "source": "https://github.com/docxology/CallSigner/blob/ffc76a4b4955363c9ab169dfdfa6fc74f87d928d/docs/figures/lookup-tradeoff.svg",
+        "caption": "Lookup latency comparison across integer-keyed dictionaries, piecewise-linear models, and learned filters."
+      }
+    ],
+    "docxology/OPH-FEP-Synergetics": [
+      {
+        "source": "https://github.com/docxology/OPH-FEP-Synergetics/blob/052f7eaf28b29ea8fba62cf908988bb26fff8bea/docs/overview.svg",
+        "caption": "Overview diagram of executable correspondences across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics."
+      }
     ]
   }
 }

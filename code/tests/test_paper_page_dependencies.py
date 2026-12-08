@@ -65,6 +65,9 @@ def _seed_page_inputs(tmp_path, step):
         "code/src/software_project_pages.py",
         "code/orchestrators/build_work_years.py",
         "code/src/metadata_templates.py",
+        "code/src/series_catalog.py",
+        "code/data/youtube_institute.json",
+        "code/data/youtube_personal.json",
         f"code/orchestrators/{step.script}",
     ):
         path = tmp_path / relative
@@ -110,6 +113,9 @@ def test_abstract_display_boundary_is_an_explicit_page_generation_input(identifi
         "code/src/author_entities.py",
         "pages/SOFTWARE.md",
         "code/src/software_table.py",
+        "code/src/series_catalog.py",
+        "code/data/youtube_institute.json",
+        "code/data/youtube_personal.json",
     ],
 )
 def test_work_platform_citation_and_software_changes_invalidate_page_generation(

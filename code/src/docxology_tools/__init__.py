@@ -117,6 +117,7 @@ MODULES: tuple[str, ...] = (
     "resume_data",
     "scholar_verification",
     "seo_invariants",
+    "series_catalog",
     "site_facts",
     "site_nav",
     "sitemap_policy",

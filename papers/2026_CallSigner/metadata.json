@@ -1,13 +1,13 @@
 {
   "title": "Portable Record References with CallSigner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "doi": "10.5281/zenodo.24908939",
   "doi_url": "https://doi.org/10.5281/zenodo.24908939",
-  "artifact_doi": "10.5281/zenodo.24908940",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24908940",
-  "zenodo_record": "https://zenodo.org/records/24908940",
-  "record_id": "24908940",
-  "publication_date": "2026-12-06",
+  "artifact_doi": "10.5281/zenodo.24955337",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24955337",
+  "zenodo_record": "https://zenodo.org/records/24955337",
+  "record_id": "24955337",
+  "publication_date": "2026-12-07",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -25,8 +25,8 @@
   "abstract": "CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements.\n\nThe issuer uses a secret seed with HMAC-SHA-256 to derive a 128-bit value from a UUIDv7, namespace, and epoch.\n\nWe give collision and guessing bounds, derive the smallest set of records needed to keep the links from selected tasks, and measure what lookup results disclose. With a fixed scope and uniformly distributed admitted values, the byte length of an Emoji16 code reveals about 2.43 bits. In the measured workloads, decoding and loading the files each took longer than an exact dictionary lookup of an already decoded value.",
   "abstract_provenance": {
     "source": "deposited_registry_description",
-    "url": "https://zenodo.org/records/24908940",
-    "date": "2026-12-07",
+    "url": "https://zenodo.org/records/24955337",
+    "date": "2026-12-08",
     "kind": "deposited_abstract"
   },
   "keywords": [
@@ -38,16 +38,16 @@
   ],
   "files": [
     {
-      "name": "SHA256SUMS",
-      "size_bytes": 87,
-      "checksum": "md5:7d98a49641d1ea4259f48f2d511da67d",
-      "download_url": "https://zenodo.org/api/records/24908940/files/SHA256SUMS/content"
+      "name": "CallSigner-1.0.1.pdf",
+      "size_bytes": 8092398,
+      "checksum": "md5:a11a10dfe95e8685b6632b9e246d3a0b",
+      "download_url": "https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content"
     },
     {
-      "name": "CallSigner-1.0.0.pdf",
-      "size_bytes": 8103218,
-      "checksum": "md5:4bf25ecef54e505d5bad3e548d3481de",
-      "download_url": "https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content"
+      "name": "SHA256SUMS",
+      "size_bytes": 87,
+      "checksum": "md5:a5dbcbf0611ba887d27dbdac2f182ded",
+      "download_url": "https://zenodo.org/api/records/24955337/files/SHA256SUMS/content"
     }
   ],
   "related_resources": [
@@ -57,29 +57,29 @@
     },
     {
       "type": "release",
-      "url": "https://github.com/docxology/CallSigner/releases/tag/v1.0.0"
+      "url": "https://github.com/docxology/CallSigner/releases/tag/v1.0.1"
     }
   ],
   "github_repo": "docxology/CallSigner",
-  "github_release_url": "https://github.com/docxology/CallSigner/releases/tag/v1.0.0",
-  "release_tag": "v1.0.0",
+  "github_release_url": "https://github.com/docxology/CallSigner/releases/tag/v1.0.1",
+  "release_tag": "v1.0.1",
   "remote_primary_pdf": {
-    "name": "CallSigner-1.0.0.pdf",
-    "url": "https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content",
-    "version": "1.0.0",
-    "record_id": "24908940",
-    "bytes": 8103218,
-    "sha256": "1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d"
+    "name": "CallSigner-1.0.1.pdf",
+    "url": "https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content",
+    "version": "1.0.1",
+    "record_id": "24955337",
+    "bytes": 8092398,
+    "sha256": "5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e"
   },
   "pages": 64,
-  "pdf_sha256": "1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d",
+  "pdf_sha256": "5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e",
   "license": "MIT",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",
     "github_release_verified"
   ],
-  "checked_at": "2026-12-07T22:00:00Z",
+  "checked_at": "2026-12-08T16:45:00Z",
   "methods": [
     {
       "name": "HMAC-SHA-256 scoped code derivation and reversible public surfaces",

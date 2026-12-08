@@ -10,7 +10,11 @@
 
 ## Abstract
 
-> No abstract is recorded for this work yet; see the DOI or bibliography link.
+> Eight-page conceptual slide deck comparing GPT token prediction against an Active Inference generative model (A, B, C, D, E, G, and policy terms). The slides propose adding temporal hidden-state dynamics via transition matrix B and modeling speaker-differentiated attention using a nested renormalization-group formulation from Friston, Friedman et al. (2023), closing with next steps for GNN specification, visualizations, and action selection.
+
+## Keywords
+
+`Active Inference` · `generative models` · `large language models` · `renormalization group` · `Generalized Notation Notation`
 
 ## Methods
 

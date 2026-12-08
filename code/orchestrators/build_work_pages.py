@@ -65,6 +65,7 @@ from docxology_tools.author_entities import (  # noqa: E402
     load_author_records,
     verified_author_types,
 )
+from docxology_tools.series_catalog import series_hub_summary  # noqa: E402
 from build_work_years import archive_year_for  # noqa: E402
 
 
@@ -593,9 +594,26 @@ def enrichment_for(
             if candidate:
                 concepts, concept_source = candidate, origin
                 break
+    if not abstract and not folder:
+        series = series_hub_summary(REPO_ROOT, work["citation_key"])
+        if series is not None:
+            spec = series["spec"]
+            span = (
+                f" spanning {series['span_start']} to {series['span_end']}"
+                if series["span_start"] and series["span_end"]
+                else ""
+            )
+            abstract = (
+                f"{spec.overview} This local catalog indexes {series['count']} "
+                f"archived video records{span} ({series['transcript_count']} "
+                f"bundled transcript files in this repository)."
+            )
+            sources["abstract"] = series["payload_rel"]
+            if not keywords:
+                keywords = list(spec.keywords)
+                sources["keywords"] = series["payload_rel"]
     if concepts:
         sources["concepts"] = concept_source
-
     return {
         "citation_key": work["citation_key"],
         "source_revision_review": metadata.get("source_revision_review"),
@@ -712,6 +730,9 @@ def abstract_source_html(enrichment: dict, prefix: str = "../") -> str:
                 }[name]
             )
             target = target or prefix + encoded_path(origin)
+        elif origin.startswith("code/data/youtube_") and origin.endswith(".json"):
+            label = label or "Cached YouTube channel index"
+            target = target or f"{prefix}videos.html"
     if not label:
         return ""
     source = f'<a href="{h(target)}">{h(label)}</a>' if target else h(label)
@@ -858,6 +879,27 @@ def related_works_html(work: dict) -> str:
             {hub_link}
         </section>"""
 
+
+
+def series_sessions_html(work: dict) -> str:
+    """Render bounded, payload-verified session links for a catalogued video Series."""
+    if work.get("docs_path"):
+        return ""
+    series = series_hub_summary(REPO_ROOT, work["citation_key"])
+    if series is None or not series["recent"]:
+        return ""
+    items = "".join(
+        f'<li><a href="{h(item["page_href"])}">{h(item["title"])}</a>'
+        + (f'<span class="muted"> · <time datetime="{h(item["date"])}">{h(item["date"])}</time></span>' if item["date"] else "")
+        + "</li>"
+        for item in series["recent"]
+    )
+    spec = series["spec"]
+    return f"""
+        <section class="section">
+            <div class="section-header"><h2>Recent archived sessions</h2><p>{series["count"]} cataloged episodes ({h(series["span_start"])} to {h(series["span_end"])}). Browse the <a href="../videos.html">full video timeline</a> or <a href="{h(spec.platform_url)}">{h(spec.platform_label)}</a>.</p><div class="section-divider"></div></div>
+            <ul class="related-list">{items}</ul>
+        </section>"""
 
 def initial_publication_date(work: dict, resources: PaperResources) -> str | None:
     """Use the projected first-publication date before older citation-only data."""
@@ -1264,6 +1306,10 @@ def render_work_page(work: dict) -> str:
         actions.append(
             f'<a class="btn btn-outline" href="{h(resources.url(resources.full_text))}">Read extracted text</a>'
         )
+    if series_hub_summary(REPO_ROOT, work["citation_key"]) is not None:
+        actions.append(
+            '<a class="btn btn-outline" href="../videos.html">Browse video index</a>'
+        )
     actions_html = (
         '<div class="work-actions" role="group" aria-label="Read and download this work">'
         + "\n".join(actions)
@@ -1415,6 +1461,7 @@ def render_work_page(work: dict) -> str:
             <div class="section-header"><h2>Catalog details and resources</h2><div class="section-divider"></div></div>
             <div class="meta-grid">{meta_cards_html}</div>{extras_html}
         </section>
+{series_sessions_html(work)}
 {related_works_html(work)}
     </main>
     <footer role="contentinfo">

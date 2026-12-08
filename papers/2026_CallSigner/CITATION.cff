@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "Portable Record References with CallSigner"
-version: "1.0.0"
-date-released: 2026-12-06
+version: "1.0.1"
+date-released: 2026-12-07
 doi: 10.5281/zenodo.24908939
 url: "https://doi.org/10.5281/zenodo.24908939"
 repository-code: "https://github.com/docxology/CallSigner"
@@ -19,14 +19,14 @@ identifiers:
     value: "https://doi.org/10.5281/zenodo.24908939"
     description: "Canonical citation DOI resolver"
   - type: doi
-    value: "10.5281/zenodo.24908940"
+    value: "10.5281/zenodo.24955337"
     description: "Version/download DOI (Zenodo artifact)"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.24908940"
+    value: "https://doi.org/10.5281/zenodo.24955337"
     description: "Version/download DOI resolver (Zenodo artifact)"
   - type: url
-    value: "https://zenodo.org/records/24908940"
+    value: "https://zenodo.org/records/24955337"
     description: "Version/download landing page (Zenodo artifact)"
   - type: url
-    value: "https://github.com/docxology/CallSigner/releases/tag/v1.0.0"
+    value: "https://github.com/docxology/CallSigner/releases/tag/v1.0.1"
     description: "GitHub release"

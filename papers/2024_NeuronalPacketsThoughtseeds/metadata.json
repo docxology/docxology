@@ -1,0 +1,60 @@
+{
+  "title": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
+  "version": "arXiv v2",
+  "doi": "10.48550/arXiv.2408.15982",
+  "doi_url": "https://doi.org/10.48550/arXiv.2408.15982",
+  "publication_date": "2024-08-28",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Kavi, Prakash Chandra"
+    },
+    {
+      "name": "Zamora-López, Gorka"
+    },
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.",
+  "abstract": "Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.",
+  "abstract_provenance": {
+    "source": "link-only catalog record",
+    "url": "https://arxiv.org/abs/2408.15982",
+    "date": "2026-12-08",
+    "notes": "Original catalog note linking arXiv:2408.15982 without copying arXiv PDF or non-CC-BY abstract text."
+  },
+  "keywords": [
+    "thoughtseeds",
+    "Active Inference",
+    "neuronal packets",
+    "Global Workspace",
+    "meditation"
+  ],
+  "methods": [],
+  "key_findings": [],
+  "related_papers": [
+    "2025_Thoughtseeds",
+    "2026_FocusedAttentionMeditation"
+  ],
+  "related_resources": [
+    {
+      "type": "preprint",
+      "url": "https://arxiv.org/abs/2408.15982"
+    }
+  ],
+  "license": "arXiv non-exclusive distribution license 1.0",
+  "rights_note": "arXiv:2408.15982 is distributed under the non-exclusive arXiv distribution license; full_text.md is omitted while the canonical DOI and arXiv landing page remain linked.",
+  "summary_provenance": {
+    "source": "none",
+    "date": "2026-12-08",
+    "notes": "Link-only catalog record; full text is hosted at arXiv under non-exclusive distribution terms."
+  },
+  "checked_at": "2026-12-08T16:45:00Z"
+}
