@@ -358,3 +358,19 @@ def test_blake_pathway_keys_come_from_the_committed_index():
     keys = bwp.load_blake_pathway_keys()
     index = json.loads((bwp.REPO_ROOT / "data" / "blake-index.json").read_text())
     assert keys == {item["citation_key"] for item in index["works"]}
+
+
+def test_video_series_work_page_includes_payload_overview_and_recent_sessions():
+    works = bwp.load_works()
+    series_work = next(
+        work
+        for work in works
+        if work["citation_key"] == "Friedman2026ActiveInferenceJournal500002"
+    )
+    series_work["enrichment"] = bwp.enrichment_for(series_work)
+    rendered = bwp.render_work_page(series_work)
+    assert "Recent archived sessions" in rendered
+    assert "Overview source:" in rendered
+    assert "Cached YouTube channel index" in rendered
+    assert "../videos.html" in rendered
+    assert "766 archived video records" in rendered

@@ -1,0 +1,69 @@
+{
+  "title": "Persistence-linkage model: code and results",
+  "version": "1.1",
+  "doi": "10.5281/zenodo.24688362",
+  "doi_url": "https://doi.org/10.5281/zenodo.24688362",
+  "artifact_doi": "10.5281/zenodo.24804450",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24804450",
+  "zenodo_record": "https://zenodo.org/records/24804450",
+  "record_id": "24804450",
+  "publication_date": "2026-12-04",
+  "resource_type": {
+    "title": "Software",
+    "type": "software"
+  },
+  "domain": "Active Inference",
+  "type": "Paper",
+  "creators": [
+    {
+      "name": "Macrine, Sheila L.",
+      "affiliation": "University of Massachusetts Dartmouth",
+      "orcid": "0000-0002-8600-0938"
+    },
+    {
+      "name": "Friedman, Daniel A.",
+      "affiliation": "Active Inference Institute.",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S. L. Macrine and D. A. Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code. Integrity zero is now absorbing in the agent's learned model. The block test counts only agents alive at the block, and ties in choosing the blocked site are settled reproducibly. All senses are uninformative at integrity zero. Matched control experiments have been added for the block and relink tests. Expected free energy is checked against pymdp 1.0.5, and the package includes 12 regression tests. Version 1.0 is kept for reference.",
+  "abstract": "Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S. L. Macrine and D. A. Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code. Integrity zero is now absorbing in the agent's learned model. The block test counts only agents alive at the block, and ties in choosing the blocked site are settled reproducibly. All senses are uninformative at integrity zero. Matched control experiments have been added for the block and relink tests. Expected free energy is checked against pymdp 1.0.5, and the package includes 12 regression tests. Version 1.0 is kept for reference.",
+  "abstract_provenance": {
+    "source": "deposited_registry_description",
+    "url": "https://zenodo.org/records/24804450",
+    "date": "2026-12-08",
+    "kind": "deposited_abstract"
+  },
+  "keywords": [
+    "Active Inference",
+    "Free Energy",
+    "Artificial Life",
+    "Agency",
+    "Prior Preferences",
+    "Simulation",
+    "persistence linkage"
+  ],
+  "files": [
+    {
+      "name": "persistence_linkage_model_v1.1_code.zip",
+      "size_bytes": 811535,
+      "checksum": "md5:947dd4371f83755b63de8a587d25c0ea",
+      "download_url": "https://zenodo.org/api/records/24804450/files/persistence_linkage_model_v1.1_code.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "zenodo",
+      "url": "https://zenodo.org/records/24804450"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "checked_at": "2026-12-08T17:50:00Z",
+  "methods": [],
+  "key_findings": [],
+  "summary_provenance": {
+    "source": "none",
+    "date": "2026-12-08",
+    "notes": "Software and simulation results deposit (persistence_linkage_model_v1.1_code.zip, CC-BY-4.0); accompanying manuscript is in preparation by S. L. Macrine and D. A. Friedman, so PDF full_text.md is not yet present."
+  }
+}

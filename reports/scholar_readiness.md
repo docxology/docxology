@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 248. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 249. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -15,7 +15,7 @@ Audited works: 248. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 56 |
+| no_selected_local_pdf | 57 |
 | pdf_directory_differs_from_abstract | 187 |
 | pdf_exceeds_byte_limit | 41 |
 
@@ -273,3 +273,4 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Active Inference at the Card Table](../works/Friedman2026ActiveInferenceAtCard250.html) | individual work | — | no_selected_local_pdf |
 | [SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms](../works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html) | individual work | — | no_selected_local_pdf |
 | [FieldShifter: Directed research transfer across 31 fields](../works/Friedman2026FieldShifterDirectedResearchTransfer252.html) | individual work | — | no_selected_local_pdf |
+| [Persistence-linkage model: code and results](../works/Friedman2026PersistenceLinkageModel253.html) | individual work | — | no_selected_local_pdf |

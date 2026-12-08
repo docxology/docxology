@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "source_archive": {
+    "record_id": "24804450",
+    "concept_doi": "10.5281/zenodo.24688362",
+    "artifact_doi": "10.5281/zenodo.24804450",
+    "version": "1.1",
+    "url": "https://zenodo.org/api/records/24804450/files/persistence_linkage_model_v1.1_code.zip/content",
+    "name": "persistence_linkage_model_v1.1_code.zip",
+    "bytes": 811535,
+    "sha256": "7de2b9818e58c6c672fb6e9da541d113ba11d2bd1525cf4aa4011ec5b9ee10ad",
+    "md5": "947dd4371f83755b63de8a587d25c0ea",
+    "storage": "remote primary; source ZIP archive hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact ZIP bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+  },
+  "registry_observation": {
+    "record_id": "24804450",
+    "doi": "10.5281/zenodo.24804450",
+    "conceptdoi": "10.5281/zenodo.24688362",
+    "title": "Persistence-linkage model: code and results",
+    "publication_date": "2026-12-04",
+    "version": "1.1",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "record_json_sha256": "61a17e123ad6374bc55602d330c7c9db4228d32c74cfc53da6bd00291ca29071",
+    "observed": "2026-12-08"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 24804450 declares CC-BY-4.0; code and simulation results archive accompanies manuscript in preparation.",
+    "observed": "2026-12-08"
+  }
+}

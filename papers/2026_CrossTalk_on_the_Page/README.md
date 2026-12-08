@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`CrossTalk` · `software engineering` · `literature review` · `corpus linguistics` · `visual analysis`
+`CrossTalk` · `software engineering` · `literature review` · `corpus linguistics` · `visual analysis` · `reproducibility` · `provenance`
 
 ## Methods
 

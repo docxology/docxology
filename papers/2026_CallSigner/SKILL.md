@@ -2,11 +2,11 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Portable Record References with CallSigner"
 description: "CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding est..."
-tags: ["identity-codes", "hmac", "registry-integrity", "canonical-encoding", "reference-implementation"]
+tags: ["identity-codes", "hmac", "registry-integrity", "canonical-encoding", "reference-implementation", "provenance", "reproducibility", "research-software"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Portable Record References with CallSigner*. Zenodo (preprint)."
 doi: "10.5281/zenodo.24908939"
-artifact_doi: "10.5281/zenodo.24908940"
+artifact_doi: "10.5281/zenodo.24955337"
 ---
 
 # Portable Record References with CallSigner
@@ -43,10 +43,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.24908939
-- PDF SHA-256: 1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d
+- PDF SHA-256: 5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e
 - Pairing confidence: strong
-- Last checked: 2026-12-07T22:00:00Z
-- Artifact DOI: 10.5281/zenodo.24908940
+- Last checked: 2026-12-08T16:45:00Z
+- Artifact DOI: 10.5281/zenodo.24955337
 
 ## Prerequisites
 
