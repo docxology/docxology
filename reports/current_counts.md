@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-07T22:59:55+00:00`
+Generated: `2026-12-08T18:10:40+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -24,24 +24,24 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - works_export: `data/works.json`
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
-- public_source_snapshot: `reports/public_source_snapshot_2026-12-07.json`
+- public_source_snapshot: `reports/public_source_snapshot_2026-12-08.json`
 - paired_publications: `reports/paired_publications_2026-11-20.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
 
-- Bibliography works: `248`
-- Paper-folder docs: `233`
+- Bibliography works: `249`
+- Paper-folder docs: `235`
 - Full-text extractions: `228`
 - Papers with image galleries: `146`
 - Total extracted images: `9004`
-- Bibliography docs links: `233`
+- Bibliography docs links: `235`
 
 ### Types
 
 - Books: `8`
 - Courses: `4`
-- Papers: `223`
+- Papers: `224`
 - Playbooks: `2`
 - Presentations: `8`
 - Reports: `1`
@@ -50,7 +50,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 ### Domains
 
 - Entomology: `24`
-- Active Inference: `53`
+- Active Inference: `54`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
 - Computational: `81`
@@ -66,9 +66,9 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Generated Exports
 
-- data_works_json: `248`
+- data_works_json: `249`
 - data_software_json: `228`
-- data_publications_ld_main_entity: `248`
+- data_publications_ld_main_entity: `249`
 - data_software_ld_main_entity: `228`
 
 ### GitHub Inventory
@@ -91,7 +91,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Public Source Snapshot
 
-- GitHub user docxology: `190`
+- GitHub user docxology: `191`
 - GitHub user ActiveInferenceInstitute: `52`
 - ORCID work groups: `20`
 - PubMed exact author records: `8`

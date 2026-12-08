@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace"
+version: "arXiv v2"
+date-released: 2024-08-28
+doi: 10.48550/arXiv.2408.15982
+url: "https://doi.org/10.48550/arXiv.2408.15982"
+authors:
+  - family-names: "Kavi"
+    given-names: "Prakash Chandra"
+  - family-names: "Zamora-López"
+    given-names: "Gorka"
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2408.15982"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.48550/arXiv.2408.15982"
+    description: "Canonical citation DOI resolver"
+  - type: url
+    value: "https://arxiv.org/abs/2408.15982"
+    description: "arXiv abstract landing page"

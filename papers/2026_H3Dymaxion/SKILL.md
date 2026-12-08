@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Rendering H3 Cells on Mercator and Dymaxion Maps"
 description: "The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of ..."
-tags: ["h3", "cartography", "mercator", "dymaxion", "map-distortion", "geospatial-sampling"]
+tags: ["h3", "cartography", "mercator", "dymaxion", "map-distortion", "geospatial-sampling", "buckminster-fuller", "reproducibility", "research-software"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Rendering H3 Cells on Mercator and Dymaxion Maps*. Zenodo (preprint)."
 doi: "10.5281/zenodo.24796566"

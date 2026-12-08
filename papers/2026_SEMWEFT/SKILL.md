@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms"
 description: "For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embed..."
-tags: ["interpretability", "language-models", "word-senses", "hidden-states", "kernel-density"]
+tags: ["interpretability", "language-models", "word-senses", "hidden-states", "kernel-density", "reproducibility", "research-software"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms*. Zenodo (preprint)."
 doi: "10.5281/zenodo.24910333"

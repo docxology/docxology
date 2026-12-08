@@ -19,7 +19,13 @@
     }
   ],
   "description": "Some initial slides from today. For context see:&nbsp;@speakerjohnash",
-  "keywords": [],
+  "keywords": [
+    "Active Inference",
+    "generative models",
+    "large language models",
+    "renormalization group",
+    "Generalized Notation Notation"
+  ],
   "files": [
     {
       "name": "Slides for Iris April 17 2023.pdf",
@@ -81,10 +87,10 @@
     "notes": "Short 8-page slide deck (pages 6-8 image-only/blank). Content is a conceptual sketch and to-do list, not results; 'findings' are the proposals the slides state. README CONTRADICTION: README Key Findings claim 'Iris dataset analysis demonstrates reproducible visual analytics workflow' and that the format 'effectively communicates ... to diverse audiences' — the slides contain no Iris dataset or analysis ('Iris' appears only in the title) and make no claim about audience effectiveness.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
   },
-  "abstract": "",
+  "abstract": "Eight-page conceptual slide deck comparing GPT token prediction against an Active Inference generative model (A, B, C, D, E, G, and policy terms). The slides propose adding temporal hidden-state dynamics via transition matrix B and modeling speaker-differentiated attention using a nested renormalization-group formulation from Friston, Friedman et al. (2023), closing with next steps for GNN specification, visualizations, and action selection.",
   "abstract_provenance": {
-    "source": "papers/paper_metadata.json",
-    "date": "2026-10-01",
-    "basis": "No abstract recorded"
+    "source": "full_text.md",
+    "date": "2026-12-08",
+    "notes": "Catalog overview written directly from the extracted slides in full_text.md."
   }
 }

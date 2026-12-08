@@ -8,7 +8,7 @@ Each item has a stable ID, priority, owner, trigger, deliverable, acceptance
 criteria, and dependencies. Re-review this file before each public release.
 
 - Status: active backlog
-- Last reviewed: 2026-12-07; only unfinished work and recurring checks remain.
+- Last reviewed: 2026-12-08; only unfinished work and recurring checks remain.
   Completed implementation and source-review history lives in CHANGELOG.md and
   the linked dated reports. Effort estimates below are separate from priority.
 
@@ -85,11 +85,11 @@ Recurring checks below are operating obligations, not unfinished feature work.
   when their unavailable or incomplete responses permit; repeat source refreshes on their declared triggers.
   Refresh Scholar only after a direct authenticated observation. A live Flickr
   refresh needs its approved API-key workflow.
-- Latest dated evidence (2026-12-07): the
-  [public-source snapshot](../../reports/public_source_snapshot_2026-12-07.json),
-  [source inventory](../../reports/public_source_inventory_2026-11-30.json),
-  [reconciliation report](../../reports/reconciliation_2026-12-07.md), and
-  [public-source review](../../reports/public_source_review_2026-12-07.md) are
+- Latest dated evidence (2026-12-08): the
+  [public-source snapshot](../../reports/public_source_snapshot_2026-12-08.json),
+  [source inventory](../../reports/public_source_inventory_2026-12-08.json),
+  [reconciliation report](../../reports/reconciliation_2026-12-08.md), and
+  [public-source review](../../reports/public_source_review_2026-12-08.md) are
   recorded. The review's disposition table supplies the current decisions and
   counts, including public-source observations awaiting complete responses.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
@@ -134,16 +134,15 @@ Recurring checks below are operating obligations, not unfinished feature work.
   extract and summarize from those sources. Direct publisher/registry checks
   found no accessible licensed full text. Distribution copies remain unavailable;
   do not infer redistribution permission. Unsupported seed content has been
-  cleared; the meditation chapter retains a labeled publisher synopsis. Two
-  newly cataloged 2026 works (`2026_FOLIO` closed/all-rights-reserved, and
-  `2026_FieldShifter` awaiting explicit license verification) retain explicit
+  cleared; the meditation chapter retains a labeled publisher synopsis. Three
+  newly cataloged 2026 works (`2026_FOLIO` closed/all-rights-reserved,
+  `2026_FieldShifter` all-rights-reserved, and `2026_PersistenceLinkageModel` CC-BY-4.0 software archive awaiting accompanying manuscript PDF) and link-only `2024_NeuronalPacketsThoughtseeds` retain explicit
   source gaps in `reports/source_coverage_*.md`; 2026 papers with committed
   open-license full-text extractions (`2026_PyCIPro`, `2026_FrontierStudio`,
   `2026_FrontierHandbook`, `2026_H3Dymaxion`, `2026_EvolutionaryEcology`,
   `2026_StepByStepActiveInference`, `2026_CallSigner`, `2026_ActiveChessference`,
   `2026_ActiveCardference`, `2026_SEMWEFT`) carry verified `metadata.json`
   methods, findings, and domain classifications.
-- Authorship questions for **#29** SUMO and **#33** Digital Twins are resolved:
   retain Scott Ryan Maybell in the registered SUMO creators and R.J. Cordes
   as Digital Twins first author. The representative list is not inferred to
   be a byline. Current source-backed decisions are recorded in

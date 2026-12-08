@@ -1,42 +1,42 @@
 {
   "schema_version": "1.0",
   "source_pdf": {
-    "record_id": "24908940",
+    "record_id": "24955337",
     "concept_doi": "10.5281/zenodo.24908939",
-    "artifact_doi": "10.5281/zenodo.24908940",
-    "version": "1.0.0",
-    "url": "https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content",
-    "name": "CallSigner-1.0.0.pdf",
-    "bytes": 8103218,
-    "sha256": "1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d",
-    "md5": "4bf25ecef54e505d5bad3e548d3481de",
+    "artifact_doi": "10.5281/zenodo.24955337",
+    "version": "1.0.1",
+    "url": "https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content",
+    "name": "CallSigner-1.0.1.pdf",
+    "bytes": 8092398,
+    "sha256": "5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e",
+    "md5": "a11a10dfe95e8685b6632b9e246d3a0b",
     "pages": 64,
     "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
-    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest and SHA256SUMS."
   },
   "registry_observation": {
-    "record_id": "24908940",
-    "doi": "10.5281/zenodo.24908940",
+    "record_id": "24955337",
+    "doi": "10.5281/zenodo.24955337",
     "conceptdoi": "10.5281/zenodo.24908939",
     "title": "Portable Record References with CallSigner",
-    "publication_date": "2026-12-06",
-    "version": "1.0.0",
+    "publication_date": "2026-12-07",
+    "version": "1.0.1",
     "license": {
       "id": "mit-license"
     },
-    "record_json_sha256": "616c0c1545a3681c0ba9828788303506e4b2c597b067e97bd7b3a5115ac74f0b",
-    "observed": "2026-12-07"
+    "record_json_sha256": "38e91c949eacca750e4b6d5d416b1aa9f2ea271f926a141d12685bf2ab112efd",
+    "observed": "2026-12-08"
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "6c1d1ef7341958a831ace26086cc784dffa035348555760898e60b9b06875605",
-    "source_pdf_sha256": "1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d",
+    "sha256": "af412cee5df13386d8e3d791694898bd61045ae5542a2d068634cfc6f3c8d7ff",
+    "source_pdf_sha256": "5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e",
     "tool": "PyMuPDF",
     "method": "All 64 pages extracted in document order with page markers; no OCR; embedded images not extracted."
   },
   "rights_observation": {
     "status": "open_license_verified",
-    "note": "Zenodo record 24908940 declares MIT; full text extracted from versioned manuscript PDF.",
-    "observed": "2026-12-07"
+    "note": "Zenodo record 24955337 declares MIT; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-08"
   }
 }

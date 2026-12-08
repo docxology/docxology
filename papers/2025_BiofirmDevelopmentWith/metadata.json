@@ -27,7 +27,15 @@
     }
   ],
   "description": "Multiple presentations given during the Active Inference Institute's 4th annual Applying Active Inference Symposium, 2024 over the course of November 13th-15th 2024 &nbsp;",
-  "keywords": [],
+  "keywords": [
+    "Active Inference",
+    "biofirm",
+    "bioregional finance",
+    "Elinor Ostrom",
+    "commons governance",
+    "Free Energy Principle",
+    "Shapley value"
+  ],
   "files": [
     {
       "name": "BIOFIBIOFIRM_v2.pptx",
@@ -102,10 +110,10 @@
     "notes": "Slide deck (11 slides) extracted from PPTX; content is a list of design criteria and aspirations, not results. Only one framework-level method.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "abstract": "",
+  "abstract": "Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance. The slides contrast extractive economic primitives against biomimetic firms aligned with Elinor Ostrom's commons governance design principles, social-ecological systems, and cooperative Free Energy Principle and Shapley Value incentive allocation.",
   "abstract_provenance": {
-    "source": "papers/paper_metadata.json",
-    "date": "2026-10-01",
-    "basis": "No abstract recorded"
+    "source": "full_text.md",
+    "date": "2026-12-08",
+    "notes": "Catalog overview written directly from the 11 extracted slides in full_text.md."
   }
 }

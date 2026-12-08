@@ -6,18 +6,18 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:36:01 +0000</lastBuildDate>
-    <item>
-      <title>SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms</title>
-      <link>https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html</link>
-      <guid isPermaLink="false">work-Friedman2026SEMWEFTSemanticEmbeddingMaps251</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 18:00:59 +0000</lastBuildDate>
     <item>
       <title>Portable Record References with CallSigner</title>
       <link>https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html</link>
       <guid isPermaLink="false">work-Friedman2026PortableRecordReferencesCallSigner248</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms</title>
+      <link>https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html</link>
+      <guid isPermaLink="false">work-Friedman2026SEMWEFTSemanticEmbeddingMaps251</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo (preprint) · Computational · 2026</description>
     </item>
@@ -27,6 +27,13 @@
       <guid isPermaLink="false">work-Friedman2026FieldShifterDirectedResearchTransfer252</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Persistence-linkage model: code and results</title>
+      <link>https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html</link>
+      <guid isPermaLink="false">work-Friedman2026PersistenceLinkageModel253</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
       <title>Rendering H3 Cells on Mercator and Dymaxion Maps</title>
@@ -166,13 +173,6 @@
       <link>https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html</link>
       <guid isPermaLink="false">work-Friedman2026ThanksNothingGratitudeModel229</guid>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Active Assembly Theory and Practice</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html</link>
-      <guid isPermaLink="false">work-Friedman2026ActiveAssemblyTheoryPractice228</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>

@@ -2306,9 +2306,22 @@
     "name": "Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024",
     "description": "Multiple presentations given during the Active Inference Institute's 4th annual Applying Active Inference Symposium, 2024 over the course of November 13th-15th 2024 &nbsp;",
     "authors": "John Clippinger, Andrew Pashea, Daniel Friedman",
-    "abstract": "",
-    "keywords": [],
-    "doi": "10.5281/zenodo.14861596"
+    "abstract": "Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance. The slides contrast extractive economic primitives against biomimetic firms aligned with Elinor Ostrom's commons governance design principles, social-ecological systems, and cooperative Free Energy Principle and Shapley Value incentive allocation.",
+    "keywords": [
+      "Active Inference",
+      "biofirm",
+      "bioregional finance",
+      "Elinor Ostrom",
+      "commons governance",
+      "Free Energy Principle",
+      "Shapley value"
+    ],
+    "doi": "10.5281/zenodo.14861596",
+    "abstract_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-08",
+      "notes": "Catalog overview written directly from the 11 extracted slides in full_text.md."
+    }
   },
   "2025_ConCatEnate": {
     "year": "2025",
@@ -2378,14 +2391,19 @@
     "name": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
     "description": "Letter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\".&nbsp; v1 released on December 12, 2023.&nbsp;",
     "authors": "John Clippinger, Bert de Vries, Beth Noveck, Chris Fields, Cory Slater, Daniel Ari Friedman, David A. Silbersweig, Francesco Lapenta, Holly Grimm, Jeff Emmett, Joshua Shane, Karl Friston, Martin Nkafu Nkemnkia, Matthew Brown, Matthew Pirkowski, Michael Levin, Michael Zargham, Nguyen Anh Tuan, Krishnashree Achuthan, Thomas Patterson, Scott L. David, Thomas Kehler, Virginia Bleu Knight, Yasuhide Nakayama",
-    "abstract": "Letter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\".&nbsp; v1 released on December 12, 2023.&nbsp;",
+    "abstract": "Multi-signatory open policy letter (Active Inference Institute, Neuropsychiatry and Society Program, and Boston Global Forum, v1 released December 12, 2023) contrasting 'corpus-bound' black-box LLMs with biologically grounded intelligences studied in computational physics, biology, and neuroscience. The signatories call for distributed, mobile-capable scientific AI architectures and interdisciplinary public workshops with legislators, regulators, and stakeholders.",
     "keywords": [
       "Active Inference",
       "AI",
       "Natural",
       "Policy"
     ],
-    "doi": "10.5281/zenodo.10360148"
+    "doi": "10.5281/zenodo.10360148",
+    "abstract_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-08",
+      "notes": "Catalog summary written from the 5-page policy letter full_text.md, replacing the terse Zenodo snippet."
+    }
   },
   "2023_ATLAS2": {
     "year": "2023",
@@ -2432,9 +2450,20 @@
     "name": "Slides for Iris",
     "description": "Some initial slides from today. For context see:&nbsp;@speakerjohnash",
     "authors": "Daniel Ari Friedman",
-    "abstract": "",
-    "keywords": [],
-    "doi": "10.5281/zenodo.7838653"
+    "abstract": "Eight-page conceptual slide deck comparing GPT token prediction against an Active Inference generative model (A, B, C, D, E, G, and policy terms). The slides propose adding temporal hidden-state dynamics via transition matrix B and modeling speaker-differentiated attention using a nested renormalization-group formulation from Friston, Friedman et al. (2023), closing with next steps for GNN specification, visualizations, and action selection.",
+    "keywords": [
+      "Active Inference",
+      "generative models",
+      "large language models",
+      "renormalization group",
+      "Generalized Notation Notation"
+    ],
+    "doi": "10.5281/zenodo.7838653",
+    "abstract_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-08",
+      "notes": "Catalog overview written directly from the extracted slides in full_text.md."
+    }
   },
   "2022_CanonicalNeuralNetworks": {
     "year": "2022",
@@ -3055,7 +3084,14 @@
       "ArcGIS",
       "cognitive security",
       "civic technology"
-    ]
+    ],
+    "abstract": "California maintains a highly codified public-records ecosystem anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq., and extended in practice through state and local open-data portals, request platforms, API frameworks, metadata schemas, intergovernmental data-sharing surfaces, and exemption rules that determine what must be disclosed and in what form. This reference compiles that ecosystem as a machine-readable and reproducible artifact: 22 registered CPRA statute sections across 5 structural categories; 17 open-data and request portals across 7 hosting platforms and 10 subject-matter domains; 7 exemption clusters, including 1 balancing-test and 6 categorical clusters; a 8-dataset OpenJustice taxonomy; standard-library clients for programmatic API surfaces; and a Federal FOIA comparator that clarifies where California state and local access law differs from federal executive-branch disclosure, reporting, appeal, and FOIA.gov API infrastructure. Every registry-derived number in the prose is generated from the source registries, every non-token factual claim is tied to the claim ledger or a cited primary source, every figure caption is emitted from the caption registry, and the defensive security layer maps source poisoning, citation laundering, dependency compromise, build provenance, artifact tampering, live-source volatility, and secret-handling risk to explicit local controls and target posture. The result is both a technical reference for requesters, researchers, journalists, civic technologists, and public agencies, and a reproducibility contract: the same version-controlled inputs regenerate the inventories, validation reports, analytical figures, dashboard, manuscript variables, title-page cover art, and paper outputs while preserving explicit caveats around legal authority, portal completeness, live-source volatility, security posture, and remaining verification residuals.",
+    "abstract_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-08",
+      "kind": "verified_paper_abstract",
+      "basis": "Verified verbatim against Page 4 Abstract of Friedman_2026_California_8f09eac2.pdf and full_text.md."
+    }
   },
   "2026_EntomologicalLaw": {
     "year": "2026",
@@ -4506,7 +4542,9 @@
       "software engineering",
       "literature review",
       "corpus linguistics",
-      "visual analysis"
+      "visual analysis",
+      "reproducibility",
+      "provenance"
     ],
     "tags": [
       "CrossTalk",
@@ -4528,7 +4566,9 @@
       "Calabi–Yau threefolds",
       "complete intersections",
       "line-bundle cohomology",
-      "exact computation"
+      "exact computation",
+      "reproducibility",
+      "research software"
     ],
     "doi": "10.5281/zenodo.24352379",
     "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
@@ -4621,7 +4661,10 @@
       "Mercator",
       "Dymaxion",
       "map distortion",
-      "geospatial sampling"
+      "geospatial sampling",
+      "Buckminster Fuller",
+      "reproducibility",
+      "research software"
     ],
     "doi": "10.5281/zenodo.24796566",
     "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
@@ -4769,14 +4812,17 @@
       "HMAC",
       "registry integrity",
       "canonical encoding",
-      "reference implementation"
+      "reference implementation",
+      "provenance",
+      "reproducibility",
+      "research software"
     ],
     "doi": "10.5281/zenodo.24908939",
-    "github_release_url": "https://github.com/docxology/CallSigner/releases/tag/v1.0.0",
+    "github_release_url": "https://github.com/docxology/CallSigner/releases/tag/v1.0.1",
     "abstract_provenance": {
       "source": "deposited_registry_description",
-      "url": "https://zenodo.org/records/24908940",
-      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24955337",
+      "date": "2026-12-08",
       "kind": "deposited_abstract"
     }
   },
@@ -4840,7 +4886,9 @@
       "language models",
       "word senses",
       "hidden states",
-      "kernel density"
+      "kernel density",
+      "reproducibility",
+      "research software"
     ],
     "doi": "10.5281/zenodo.24910333",
     "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
@@ -4870,6 +4918,52 @@
       "source": "deposited_registry_description",
       "url": "https://zenodo.org/records/24878255",
       "date": "2026-12-07",
+      "kind": "deposited_abstract"
+    }
+  },
+  "2024_NeuronalPacketsThoughtseeds": {
+    "year": "2024",
+    "topic": "NeuronalPacketsThoughtseeds",
+    "name": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
+    "description": "Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.",
+    "authors": "Kavi, Prakash Chandra; Zamora-López, Gorka; Friedman, Daniel Ari",
+    "abstract": "Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.",
+    "keywords": [
+      "thoughtseeds",
+      "Active Inference",
+      "neuronal packets",
+      "Global Workspace",
+      "meditation"
+    ],
+    "doi": "10.48550/arXiv.2408.15982",
+    "abstract_provenance": {
+      "source": "link-only catalog record",
+      "url": "https://arxiv.org/abs/2408.15982",
+      "date": "2026-12-08",
+      "notes": "Original catalog note linking arXiv:2408.15982 without copying arXiv PDF or non-CC-BY abstract text."
+    }
+  },
+  "2026_PersistenceLinkageModel": {
+    "year": "2026",
+    "topic": "PersistenceLinkageModel",
+    "name": "Persistence-linkage model: code and results",
+    "description": "Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S. L. Macrine and D. A. Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code. Integrity zero is now absorbing in the agent's learned model. The block test counts only agents alive at the block, and ties in choosing the blocked site are settled reproducibly. All senses are uninformative at integrity zero. Matched control experiments have been added for the block and relink tests. Expected free energy is checked against pymdp 1.0.5, and the package includes 12 regression tests. Version 1.0 is kept for reference.",
+    "authors": "Macrine, Sheila L.; Friedman, Daniel A.",
+    "abstract": "Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S. L. Macrine and D. A. Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code. Integrity zero is now absorbing in the agent's learned model. The block test counts only agents alive at the block, and ties in choosing the blocked site are settled reproducibly. All senses are uninformative at integrity zero. Matched control experiments have been added for the block and relink tests. Expected free energy is checked against pymdp 1.0.5, and the package includes 12 regression tests. Version 1.0 is kept for reference.",
+    "keywords": [
+      "Active Inference",
+      "Free Energy",
+      "Artificial Life",
+      "Agency",
+      "Prior Preferences",
+      "Simulation",
+      "persistence linkage"
+    ],
+    "doi": "10.5281/zenodo.24688362",
+    "abstract_provenance": {
+      "source": "deposited_registry_description",
+      "url": "https://zenodo.org/records/24804450",
+      "date": "2026-12-08",
       "kind": "deposited_abstract"
     }
   }

@@ -434,9 +434,11 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/publication_revisions.py",
             "code/src/archive_projection.py",
             "data/pages-archive-documents.json",
-            "code/src/metadata_templates.py",
             "code/src/site_nav.py",
             "code/src/abstract_text.py",
+            "code/src/series_catalog.py",
+            "code/data/youtube_institute.json",
+            "code/data/youtube_personal.json",
         ),
     ),
     GenerationStep(
