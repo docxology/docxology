@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 (`2026.12.08`) — Modular Series hubs, CallSigner v1.0.1, software media, and persistence-linkage catalog intake
+
+- Intake work #253 (`2026_PersistenceLinkageModel`, concept DOI `10.5281/zenodo.24688362`, CC-BY-4.0 code/results archive v1.1) and add link-only paper folder `2024_NeuronalPacketsThoughtseeds` for work #160 (`arXiv:2408.15982`), expanding the bibliography to 249 works and 235 indexed paper folders while bringing `check_zenodo_uncatalogued.py` to zero uncatalogued records.
+- Add `code/src/series_catalog.py` so video Series work pages (`Friedman2026ActiveInferenceJournal500002` and `Friedman2026PersonalYouTube200Livestreams006`) dynamically derive overviews, transcript/episode totals, date spans, and recent session links directly from `code/data/youtube_*.json`, and add payload-invalidating dependency checks.
+- Update `2026_CallSigner` to verified release `v1.0.1` (`10.5281/zenodo.24955337`, 64-page SHA-256 `5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e`), highlight `Generalized_Notation_Notation` `v6.0.0` (`24801358`) in `pages/SOFTWARE.md`, add verified WebP figures and pinned license receipts for `SEMWEFT`, `Active_Chessference`, and `Active_Cardference`, add Page 4 verbatim abstract to `2026_CaliforniaPublicRecords`, enrich `2025_BiofirmDevelopmentWith`, `2023_SlidesIris`, and `2023_NaturalAIBased`, and exclude `docxology/docxology` self-archive concept `10.5281/zenodo.24948910` in `check_zenodo_uncatalogued.py`.
+- Refresh 2026-12-08 public-source, external-link, and Pages-growth snapshots (`926.9 MiB` / `6,740` tracked files), regenerate all site outputs (`build_updates_page.py`, search, feeds, manifests), and update release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.08` / `0.4.0`.
+
 ## 2026-12-07 (`2026.12.07.1`) — Thin-work enrichment, new Zenodo/GitHub releases, and JSON compaction
 
 - Catalog new Zenodo and GitHub releases across Active Inference, computational geometry, and provenance tooling: works #242 (`2026_EvolutionaryEcology`), #243 (`2026_StepByStepActiveInference`), #248 (`2026_CallSigner`), #249 (`2026_ActiveChessference`), #250 (`2026_ActiveCardference`), #251 (`2026_SEMWEFT`), and #252 (`2026_FieldShifter`), expanding the bibliography to 248 works, curated software to 228 entries, and indexed paper folders to 233.

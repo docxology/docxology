@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`H3` · `cartography` · `Mercator` · `Dymaxion` · `map distortion` · `geospatial sampling`
+`H3` · `cartography` · `Mercator` · `Dymaxion` · `map distortion` · `geospatial sampling` · `Buckminster Fuller` · `reproducibility` · `research software`
 
 ## Methods
 

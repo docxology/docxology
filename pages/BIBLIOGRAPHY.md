@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**248 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**249 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**223** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
+**224** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
 
-> **248** works in the table below **·** **233** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
+> **249** works in the table below **·** **235** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
 
 ---
 
@@ -200,7 +200,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 157 | 2021 | 🛡️ | Paper | Disinforge | *Science* | [science.org](https://www.science.org/doi/10.1126/science.abg0904) | — | — |
 | 158 | 2021 | 🛡️ | Paper | Defining events: 2020 in hindsight | *Science* | [10.1126/science.abg0904](https://doi.org/10.1126/science.abg0904) | — | Protzko, John; Tanner, Isaac Z.; Dedyo, Morgan Daly; Fu, JiaJia; Perma, Bhavya; Friedman, Daniel Ari; Blidner, Ada Gabriela; Johnston, Juliet Tegan; Srivastava, Anant Kumar; Ruscher, Roland; Kupz, Andreas; Tarselli, Michael A.; Beardsley, Felicia; Jensen, Mark Martin; Konstantinides, Nikos; Agarwal, Divyansh; Yuen, Julia; Gopinath, Suchitra D.; Duong, Michael Tran; Strong, Michael; Soták, Matúš; Burnette, Katie; Kirshner, Samuel Nathan; Nikolaou, Athanasia; Ali, Basant A.; de Oliveira, Benedito Alves; Sojli, Elvira |
 | 159 | 2023 | 🧠 | Paper | Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling | *International Workshop on Active Inference* | [10.1007/978-3-031-28719-0_10](https://doi.org/10.1007/978-3-031-28719-0_10) | — | Smékal, Jakub; Choudhury, Arhan; Singh, Amit Kumar; Damaty, Shady El; Friedman, Daniel Ari |
-| 160 | 2024 | 🧠 | Paper | From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace | *arXiv* | [arXiv:2408.15982](https://doi.org/10.48550/arXiv.2408.15982) | — | Kavi, Prakash Chandra; Zamora-López, Gorka; Friedman, Daniel Ari |
+| 160 | 2024 | 🧠 | Paper | From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace | *arXiv* | [arXiv:2408.15982](https://doi.org/10.48550/arXiv.2408.15982) | [📁](../papers/2024_NeuronalPacketsThoughtseeds/) | Kavi, Prakash Chandra; Zamora-López, Gorka; Friedman, Daniel Ari |
 | 161 | 2021 | 🛡️ | Paper | Knowledge Management Archipelago | *Zenodo* | [10.5281/zenodo.5034808](https://doi.org/10.5281/zenodo.5034808) | [📁](../papers/2021_KnowledgeManagementArchipelago/) | Friedman, Daniel Ari; Cordes, Richard J. |
 | 162 | 2024 | 🛡️ | Paper | Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 | *Zenodo* | [10.5281/zenodo.13273682](https://doi.org/10.5281/zenodo.13273682) | — | Cordes, RJ |
 | 163 | 2017 | 🧬 | Paper | Osteopathy and the Variable Variability of Health | *The Cranial Letter 70(4)* | — | — | — |
@@ -292,6 +292,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 250 | 2026 | 🧠 | Paper | Active Inference at the Card Table | *Zenodo (preprint)* | [10.5281/zenodo.24837981](https://doi.org/10.5281/zenodo.24837981) | [📁](../papers/2026_ActiveCardference/) | Friedman, Daniel Ari |
 | 251 | 2026 | 💻 | Paper | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms | *Zenodo (preprint)* | [10.5281/zenodo.24910333](https://doi.org/10.5281/zenodo.24910333) | [📁](../papers/2026_SEMWEFT/) | Friedman, Daniel Ari |
 | 252 | 2026 | 💻 | Paper | FieldShifter: Directed research transfer across 31 fields | *Zenodo (preprint)* | [10.5281/zenodo.24878254](https://doi.org/10.5281/zenodo.24878254) | [📁](../papers/2026_FieldShifter/) | Friedman, Daniel Ari |
+| 253 | 2026 | 🧠 | Paper | Persistence-linkage model: code and results | *Zenodo* | [10.5281/zenodo.24688362](https://doi.org/10.5281/zenodo.24688362) | [📁](../papers/2026_PersistenceLinkageModel/) | Macrine, Sheila L.; Friedman, Daniel A. |
 ---
 
 ## Domain Index

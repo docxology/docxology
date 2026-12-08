@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-07T22:45:56.569323+00:00",
-  "snapshot": "reports/public_source_snapshot_2026-12-07.json",
+  "generated_at": "2026-12-08T17:58:28.420427+00:00",
+  "snapshot": "reports/public_source_snapshot_2026-12-08.json",
   "claims_count": 15,
   "comparisons": [
     {
       "name": "Curated bibliography vs ORCID work groups",
-      "local_value": 248,
+      "local_value": 249,
       "public_value": 20,
       "relationship": "not expected to match",
       "interpretation": "The local bibliography intentionally includes presentations, courses, books, software-linked works, and local documentation. ORCID groups external works by identifier/version."
     },
     {
       "name": "Curated bibliography vs PubMed exact author records",
-      "local_value": 248,
+      "local_value": 249,
       "public_value": 8,
       "relationship": "subset",
       "interpretation": "PubMed only covers biomedical/indexed literature and is a strict subset of the curated bibliography."
     },
     {
       "name": "Curated bibliography vs Crossref ORCID DOI records",
-      "local_value": 248,
+      "local_value": 249,
       "public_value": 15,
       "relationship": "subset",
       "interpretation": "Crossref captures DOI records attached to the ORCID; Zenodo, books, courses, and non-DOI works may be absent or represented elsewhere."
     },
     {
       "name": "Curated bibliography vs Zenodo ORCID-linked records",
-      "local_value": 248,
+      "local_value": 249,
       "public_value": 216,
       "relationship": "overlapping sets",
       "interpretation": "Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table."
@@ -34,7 +34,7 @@
     {
       "name": "Catalogued docxology software vs GitHub public repository count",
       "local_value": 180,
-      "public_value": 190,
+      "public_value": 191,
       "relationship": "curated subset",
       "interpretation": "SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncatalogued experiments."
     },

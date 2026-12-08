@@ -1,7 +1,7 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era"
-description: "A technical and legal reference to California public-records ecosystem, anchored by the CPRA recodified by AB 473."
+description: "California maintains a highly codified public-records ecosystem anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq., and extended in practice through stat..."
 tags: ["california-public-records-act", "open-data", "ckan", "socrata", "arcgis", "cognitive-security", "civic-technology"]
 domain: "Cognitive Security"
 citation: "Daniel Ari Friedman (2026). *California Public Records: A Technical and Legal Reference for the Post-AB 473 Era*. Zenodo."

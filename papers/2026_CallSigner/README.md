@@ -18,7 +18,7 @@
 
 ## Keywords
 
-`identity codes` · `HMAC` · `registry integrity` · `canonical encoding` · `reference implementation`
+`identity codes` · `HMAC` · `registry integrity` · `canonical encoding` · `reference implementation` · `provenance` · `reproducibility` · `research software`
 
 ## Methods
 
@@ -36,13 +36,13 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [docxology/CallSigner](https://github.com/docxology/CallSigner)
-- GitHub release: [v1.0.0](https://github.com/docxology/CallSigner/releases/tag/v1.0.0)
+- GitHub release: [v1.0.1](https://github.com/docxology/CallSigner/releases/tag/v1.0.1)
 - DOI: [10.5281/zenodo.24908939](https://doi.org/10.5281/zenodo.24908939)
-- Artifact DOI: [10.5281/zenodo.24908940](https://doi.org/10.5281/zenodo.24908940)
-- Zenodo record: [https://zenodo.org/records/24908940](https://zenodo.org/records/24908940)
-- Current PDF (Zenodo, version 1.0.0): [CallSigner-1.0.0.pdf](https://zenodo.org/api/records/24908940/files/CallSigner-1.0.0.pdf/content)
+- Artifact DOI: [10.5281/zenodo.24955337](https://doi.org/10.5281/zenodo.24955337)
+- Zenodo record: [https://zenodo.org/records/24955337](https://zenodo.org/records/24955337)
+- Current PDF (Zenodo, version 1.0.1): [CallSigner-1.0.1.pdf](https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 1c2abeeedeca00e8f3236d1d751f820c9c9bc95cbba4b5306d2249dc18ace75d
+- PDF SHA-256: 5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e
 
 ## Citation
 

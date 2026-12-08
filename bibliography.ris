@@ -2305,7 +2305,7 @@ DO  - 10.48550/arXiv.2408.15982
 UR  - https://doi.org/10.48550/arXiv.2408.15982
 KW  - Active Inference
 KW  - Paper
-N1  - Catalog row 160; docs: not available
+N1  - Catalog row 160; docs: papers/2024_NeuronalPacketsThoughtseeds/
 ER  -
 
 TY  - JOUR
@@ -3476,4 +3476,17 @@ UR  - https://doi.org/10.5281/zenodo.24878254
 KW  - Computational
 KW  - Paper
 N1  - Catalog row 252; docs: papers/2026_FieldShifter/
+ER  -
+
+TY  - JOUR
+AU  - Macrine, Sheila L.
+AU  - Friedman, Daniel A.
+PY  - 2026
+TI  - Persistence-linkage model: code and results
+T2  - Zenodo
+DO  - 10.5281/zenodo.24688362
+UR  - https://doi.org/10.5281/zenodo.24688362
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 253; docs: papers/2026_PersistenceLinkageModel/
 ER  -

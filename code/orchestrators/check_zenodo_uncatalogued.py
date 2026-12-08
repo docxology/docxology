@@ -106,6 +106,23 @@ KNOWN_STALE_RECORD_IDS = {
     "24638642",  # thanks_for_nothing v0.11.1 GitHub-Zenodo automated integration archive duplicating kept paper row #229 (concept 10.5281/zenodo.23402516).
 }
 
+# Software-typed self-archives of excluded infrastructure repositories (such as
+# the profile repository itself, docxology/docxology) whose concept DOI is
+# intentionally outside the research bibliography and software catalog. Matching
+# also requires `is_software_record(record)` so a future publication record
+# under the same search is never silently hidden.
+KNOWN_EXCLUDED_CONCEPT_DOIS = {
+    "10.5281/zenodo.24948910": (
+        "docxology/docxology profile-repository GitHub-Zenodo self-archive "
+        "series; excluded per data/repository-exclusions.json."
+    ),
+}
+
+
+def is_excluded_profile_software(record: ZenodoRecord) -> bool:
+    """Return True for software-typed archives under an excluded self-archive concept."""
+    return is_software_record(record) and record.doi.casefold() in KNOWN_EXCLUDED_CONCEPT_DOIS
+
 # These records are intentionally cited by their version DOI because each is
 # a separately curated bibliographic snapshot, not merely a software release
 # superseded by its Zenodo concept record. Keep the exact identity here rather
@@ -162,6 +179,7 @@ def software_catalogued_records(
         record
         for record in records
         if record.record_id not in KNOWN_STALE_RECORD_IDS
+        and not is_excluded_profile_software(record)
         and not _in_bibliography(record, catalogued_dois)
         and is_software_record(record)
         and record.doi.casefold() in software_dois
@@ -186,6 +204,7 @@ def uncatalogued_records(
         record
         for record in records
         if record.record_id not in KNOWN_STALE_RECORD_IDS
+        and not is_excluded_profile_software(record)
         and not _in_bibliography(record, catalogued_dois)
         and record.record_id not in software_ids
         and record.record_id not in (reviewed_archive_ids or set())

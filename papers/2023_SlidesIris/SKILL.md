@@ -1,8 +1,8 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Slides for Iris"
-description: "Use this guide to cite or inspect Slides for Iris."
-tags: ["slidesiris"]
+description: "Eight-page conceptual slide deck comparing GPT token prediction against an Active Inference generative model (A, B, C, D, E, G, and policy terms). The slides propose adding temporal hidden-state dynamics via transition matrix B and modeling speaker-d..."
+tags: ["active-inference", "generative-models", "large-language-models", "renormalization-group", "generalized-notation-notation"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2023). *Slides for Iris*. Zenodo."
 doi: "10.5281/zenodo.7838652"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.7838653"
 
 ## Context
 
-This work addresses topics in **Active Inference**: SlidesIris.
+This work addresses topics in **Active Inference**: Active Inference, generative models, large language models, renormalization group.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with SlidesIris
+- Familiarity with Active Inference, generative models, large language models
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 
