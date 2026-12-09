@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (`2026.12.09`) — Per-work visual covers, graphical abstracts, and figure galleries
+
+- Add `code/src/work_visuals.py` and `code/orchestrators/build_work_covers.py` to generate deterministic 320x168 WebP cover thumbnails (`assets/work-covers/*.webp`, `data/work-covers-manifest.json`, 248 covers / 0.95 MiB across 133 paper figures, 45 document plates, 35 structural summaries, 25 manuscript figures, and 10 software figures) with QR/icon-badge filtering, domain typography, and metadata/anchor chips.
+- Add deterministic three-column pure-SVG graphical abstracts (`#graphical-abstract` across 251 work pages) pairing context, methods/archive scope, findings/summary points, and ecosystem anchor pills with full dark/light and `forced-colors` CSS styling.
+- Upgrade `code/src/paper_gallery.py` with numerical page/figure ordering and figure-preview cards across work pages (`build_work_pages.py`), publication-year archives (`build_work_years.py`), domain pages (`build_domain_pages.py`), and the recent-works grid on `publications.html`, while binding per-work `og:image` / `twitter:image` tags to each work's generated cover WebP.
+- Update `code/AGENTS.md`, `code/tests/test_work_visuals.py`, `code/tests/test_work_visuals_browser.py`, and release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.09` / `0.5.0`, while holding the bounded Pages artifact below the `930 MiB` budget gate (`928.84 MiB`).
+
 ## 2026-12-08 (`2026.12.08`) — Modular Series hubs, CallSigner v1.0.1, software media, and persistence-linkage catalog intake
 
 - Intake work #253 (`2026_PersistenceLinkageModel`, concept DOI `10.5281/zenodo.24688362`, CC-BY-4.0 code/results archive v1.1) and add link-only paper folder `2024_NeuronalPacketsThoughtseeds` for work #160 (`arXiv:2408.15982`), expanding the bibliography to 249 works and 235 indexed paper folders while bringing `check_zenodo_uncatalogued.py` to zero uncatalogued records.

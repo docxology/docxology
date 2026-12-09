@@ -1,6 +1,6 @@
 [project]
 name = "docxology"
-version = "0.4.0"
+version = "0.5.0"
 description = "Public research, software, citation, evidence, and resume export index for Daniel Ari Friedman."
 requires-python = ">=3.15"
 dependencies = [

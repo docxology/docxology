@@ -28,11 +28,12 @@ from docxology_tools.site_nav import (  # noqa: E402
     INTERACTIVE_SCRIPTS,
     MENU_ESC_SCRIPT,
     clip_description,
+    canonical_work_key,
     domain_page_href,
     render_breadcrumb,
     render_nav,
 )
-
+from docxology_tools.work_visuals import load_work_covers_manifest  # noqa: E402
 from docxology_tools.paper_artifacts import PaperResources, source_paths  # noqa: E402
 from docxology_tools.paper_gallery import figure_gallery_html  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_html  # noqa: E402
@@ -203,6 +204,32 @@ def render_page(work: dict) -> str:
         artifact_description = "Tracked documentation, preserved local archives, and the selected Zenodo edition."
     else:
         artifact_description = "Tracked documentation and PDFs served directly from this folder."
+    cover = load_work_covers_manifest(REPO_ROOT).get(canonical_work_key(work["citation_key"]))
+    og_image_url = (
+        f"https://danielarifriedman.com/{cover['path']}"
+        if cover and cover.get("path")
+        else "https://danielarifriedman.com/og-publications.jpg"
+    )
+    cover_figure = ""
+    if cover and cover.get("path"):
+        source_kind = str(cover.get("source_kind") or "VISUAL SUMMARY").title()
+        cover_figure = (
+            f'<figure class="work-cover-figure">'
+            f'<img src="../../{h(cover["path"])}" alt="Visual cover card for {h(work["title"])}" '
+            f'width="{int(cover.get("width") or 340)}" height="{int(cover.get("height") or 179)}" decoding="async">'
+            f"<figcaption>Visual cover · {h(source_kind)}</figcaption></figure>"
+        )
+    hero_copy = f"""        <div class="work-hero-copy">
+            <p class="eyebrow">{domain_label} · {h(work["type"])} · {h(work["year"])}</p>
+            <h1>{h(work["title"])}</h1>
+            <p class="sub">Documentation folder for catalog row {h(work["num"])} · <a href="../../works/{h(work["citation_key"])}.html">Canonical work page</a></p>
+            <div class="work-actions" role="group" aria-label="Paper source files"><a class="btn btn-outline" href="{h(resources.github_url)}">Paper folder on GitHub</a></div>
+        </div>"""
+    hero_body = (
+        f'<div class="work-hero-grid">\n{hero_copy}\n        {cover_figure}\n        </div>'
+        if cover_figure
+        else hero_copy
+    )
     return (
         f"""<!DOCTYPE html>
 <html lang="en">
@@ -223,11 +250,11 @@ def render_page(work: dict) -> str:
     <meta property="og:title" content="{h(work["title"])} Documentation">
     <meta property="og:description" content="{h(clip_description(summary))}">
     <meta property="og:url" content="{h(canonical)}">
-    <meta property="og:image" content="https://danielarifriedman.com/og-publications.jpg">
+    <meta property="og:image" content="{h(og_image_url)}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{h(work["title"])} Documentation">
     <meta name="twitter:description" content="{h(clip_description(summary))}">
-    <meta name="twitter:image" content="https://danielarifriedman.com/og-publications.jpg">
+    <meta name="twitter:image" content="{h(og_image_url)}">
     <meta name="twitter:image:alt" content="{h(work["title"])}">
     <style>
         {BREADCRUMB_CSS}
@@ -238,10 +265,7 @@ def render_page(work: dict) -> str:
 {render_nav(active="works", depth=2)}
 {render_breadcrumb(breadcrumb_trail(work), depth=2)}
     <header class="paper-hero">
-        <p class="eyebrow">{domain_label} · {h(work["type"])} · {h(work["year"])}</p>
-        <h1>{h(work["title"])}</h1>
-        <p class="sub">Documentation folder for catalog row {h(work["num"])} · <a href="../../works/{h(work["citation_key"])}.html">Canonical work page</a></p>
-        <div class="work-actions" role="group" aria-label="Paper source files"><a class="btn btn-outline" href="{h(resources.github_url)}">Paper folder on GitHub</a></div>
+        {hero_body}
     </header>
     <main id="main" class="main">{revision_notice_html(work.get("_enrichment", {}))}
         <section class="section">
@@ -279,6 +303,31 @@ def render_page(work: dict) -> str:
     )
 
 
+def _compact_html(text: str) -> str:
+    out: list[str] = []
+    raw_close = ""
+    for line in text.splitlines():
+        stripped = line.lstrip(" ")
+        if raw_close:
+            out.append(line)
+            if raw_close in stripped:
+                raw_close = ""
+            continue
+        if "<style" in stripped and "</style>" not in stripped:
+            raw_close = "</style>"
+            out.append(line)
+        elif "<script" in stripped and "</script>" not in stripped:
+            raw_close = "</script>"
+            out.append(line)
+        elif 'class="breadcrumb"' in stripped and "</nav>" not in stripped:
+            raw_close = "</nav>"
+            out.append(line)
+        elif stripped.startswith("<"):
+            out.append(stripped)
+        else:
+            out.append(line)
+    return "\n".join(out) + ("\n" if text.endswith("\n") else "")
+
 def render_outputs() -> dict[Path, str]:
     outputs: dict[Path, str] = {}
     failures: list[str] = []
@@ -295,7 +344,7 @@ def render_outputs() -> dict[Path, str]:
         work["_enrichment"] = enrichments[work["citation_key"]]
         try:
             path = REPO_ROOT / work["docs_path"] / "index.html"
-            outputs[path] = render_page(work)
+            outputs[path] = _compact_html(render_page(work))
         except Exception as exc:  # noqa: BLE001 - surface every render failure
             failures.append(f"{work.get('docs_path', '?')}: {exc}")
     if failures:
