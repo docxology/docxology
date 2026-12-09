@@ -104,6 +104,7 @@ KNOWN_STALE_RECORD_IDS = {
     "24636916",  # template_advanced_literature_review v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
     "24625811",  # template_bioinformatics_project v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
     "24638642",  # thanks_for_nothing v0.11.1 GitHub-Zenodo automated integration archive duplicating kept paper row #229 (concept 10.5281/zenodo.23402516).
+    "25024480",  # Journal_Utilities "export-plaintext" software archive; SOFTWARE.md cites concept 10.5281/zenodo.7752714; standalone software with no bibliography paper row.
 }
 
 # Software-typed self-archives of excluded infrastructure repositories (such as

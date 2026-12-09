@@ -21,3 +21,6 @@ identifiers:
   - type: url
     value: "https://github.com/docxology/template_code_project/releases/tag/v2.5.2"
     description: "GitHub release"
+  - type: url
+    value: "https://github.com/docxology/template_code_project/releases/tag/v3.0.0"
+    description: "GitHub release"

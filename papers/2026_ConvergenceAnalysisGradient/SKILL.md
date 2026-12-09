@@ -49,9 +49,9 @@ Methods and findings are summarized from the full text; each item is backed by a
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.20417136
-- PDF SHA-256: cd54b95893501467503fab2c4b432573306bc94f7040085550beb87d094b4e50
+- PDF SHA-256: fe79c270d3c484b77fcf201322400e48ef167a8cce6aa400fdd6288ddeac9755
 - Pairing confidence: strong
-- Last checked: 2026-09-24T18:29:54Z
+- Last checked: 2026-12-09T21:37:05Z
 
 ## Prerequisites
 

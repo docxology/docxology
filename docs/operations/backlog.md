@@ -8,7 +8,7 @@ Each item has a stable ID, priority, owner, trigger, deliverable, acceptance
 criteria, and dependencies. Re-review this file before each public release.
 
 - Status: active backlog
-- Last reviewed: 2026-12-08; only unfinished work and recurring checks remain.
+- Last reviewed: 2026-12-09; only unfinished work and recurring checks remain.
   Completed implementation and source-review history lives in CHANGELOG.md and
   the linked dated reports. Effort estimates below are separate from priority.
 
@@ -92,6 +92,12 @@ Recurring checks below are operating obligations, not unfinished feature work.
   [public-source review](../../reports/public_source_review_2026-12-08.md) are
   recorded. The review's disposition table supplies the current decisions and
   counts, including public-source observations awaiting complete responses.
+- Latest intake (2026-12-09): live GitHub/Zenodo scans are recorded in the
+  [paired-publication report](../../reports/paired_publications_2026-12-09.json)
+  and [uncatalogued-Zenodo report](../../reports/zenodo_uncatalogued_2026-12-09.json)
+  (zero uncatalogued records). Three new paper editions were applied for works
+  #121, #123, and #182, and five new software-archive versions were linked from
+  the curated software rows.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
   20-section source inventory, public repository/release inventories and
   exact-edition decisions are recorded in the
