@@ -28,7 +28,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     render_nav,
     social_meta_tags,
 )
-
+from docxology_tools.work_visuals import load_work_covers_manifest  # noqa: E402
 REPO_ROOT = Path(__file__).resolve().parents[2]
 YEAR_ARCHIVE_INDEX = "works/years/"
 ARCHIVE_HEADING = "Publications by year"
@@ -201,19 +201,28 @@ def _render_year(
         entries, key=lambda entry: (entry[1]["title"].casefold(), entry[1]["citation_key"])
     )
     entries.sort(key=lambda entry: entry[0], reverse=True)
+    covers = load_work_covers_manifest(repo_root)
     rows = []
     items = []
     for publication_date, work in entries:
         title = work["title"]
-        filename = f"{work['citation_key']}.html"
+        ckey = canonical_work_key(work["citation_key"])
+        filename = f"{ckey}.html"
         details = " · ".join(
             escape(value) for value in (work.get("type"), work.get("venue")) if value
         )
         time = f'<time datetime="{publication_date}">{publication_date}</time>'
         metadata = f"{time} · {details}" if details else time
+        cover = covers.get(ckey)
+        thumb_html = (
+            f'<a class="work-year-thumb" href="../{escape(filename)}" tabindex="-1" aria-hidden="true">'
+            f'<img src="../../{escape(cover["path"])}" alt="Cover" width="144" height="76" loading="lazy" decoding="async"></a>'
+            if cover and cover.get("path")
+            else ""
+        )
         rows.append(
             f'            <li class="mini-card"><a href="../{escape(filename)}">{escape(title)}</a>'
-            f'<p class="text-muted">{metadata}</p></li>'
+            f'<p class="text-muted">{metadata}</p>{thumb_html}</li>'
         )
         items.append((title, f"works/{filename}"))
     year_links = "\n".join(
