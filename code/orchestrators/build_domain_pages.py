@@ -487,12 +487,23 @@ def select_recent_works(config: DomainConfig, domain_works: list[dict]) -> list[
     return sorted(works, key=lambda work: work["num"], reverse=True)[:5]
 
 
-def render_recent_works(works: list[dict]) -> str:
+def render_recent_works(works: list[dict], covers: dict[str, dict] | None = None) -> str:
     if not works:
         return ""
+    covers = covers if covers is not None else load_work_covers_manifest(REPO_ROOT)
     items = "\n".join(
-        f'                    <li><a href="{h(work_link(work))}">{h(work["title"])}</a>'
-        f' <span class="text-muted">({h(work["year"])})</span></li>'
+        f'                <article class="work-row{" has-cover" if (c := covers.get(canonical_work_key(work.get("citation_key", "")))) and c.get("path") else ""}">'
+        + (
+            f'<div class="work-row-thumb" aria-hidden="true">'
+            f'<img src="{h(c["path"])}" alt="Cover" width="160" height="84" loading="lazy" decoding="async"></div>'
+            if c and c.get("path")
+            else ""
+        )
+        + f'<div class="year">{h(work["year"])}</div>'
+        + f'<div><a href="{h(work_link(work))}"><strong>{h(work["title"])}</strong></a>'
+        + f'<div class="venue">{h(work.get("venue") or "")} · {h(work.get("type") or "")}</div></div>'
+        + f'<a href="{h(work.get("url") or work_link(work))}" class="btn btn-sm btn-outline">Primary Link</a>'
+        + "</article>"
         for work in works
     )
     return f"""        <section class="section" id="recent-works">
@@ -500,9 +511,9 @@ def render_recent_works(works: list[dict]) -> str:
                 <h2>Recent bibliography additions</h2>
                 <div class="section-divider"></div>
             </div>
-            <div class="mini-card"><ul>
+            <div class="work-list">
 {items}
-            </ul></div>
+            </div>
         </section>"""
 
 
@@ -525,8 +536,9 @@ def render_domain_page(
 
     domain_works = [w for w in works if w["domain"] in config.domains]
 
+    covers = load_work_covers_manifest(REPO_ROOT)
     selected = select_featured_works(config, domain_works)
-    recent_works_html = render_recent_works(select_recent_works(config, domain_works))
+    recent_works_html = render_recent_works(select_recent_works(config, domain_works), covers)
     domain_repos = select_repositories(repos, config.repo_names)
     art_topics = ""
     if config.slug == "art-synergetics":
@@ -546,7 +558,6 @@ def render_domain_page(
     domain_ft_count = sum(1 for w in domain_works if w.get("has_full_text"))
     domain_img_count = sum(1 for w in domain_works if w.get("has_images"))
 
-    covers = load_work_covers_manifest(REPO_ROOT)
     works_rows = []
     for w in selected:
         ckey = w.get("citation_key", "")
@@ -753,9 +764,18 @@ def render_synergetics_page(works: list[dict], repos: list[dict]) -> str:
     if missing:
         raise ValueError(f"Synergetics works absent from the bibliography: {sorted(missing)}")
     selected = [works_by_number[number] for number in SYNERGETICS_WORK_NUMBERS]
+    covers = load_work_covers_manifest(REPO_ROOT)
     work_rows = "\n".join(
-        f'                    <li><a href="{h(work_link(work))}">{h(work["title"])}</a>'
-        f' <span class="text-muted">({h(work["year"])})</span></li>'
+        (
+            '                    <li class="synergetics-work-item">'
+            + (
+                '<div class="work-row-thumb" aria-hidden="true">'
+                f'<img src="{h(c["path"])}" alt="Cover" width="128" height="67" loading="lazy" decoding="async"></div>'
+                if (c := covers.get(canonical_work_key(work.get("citation_key", "")))) and c.get("path")
+                else ""
+            )
+            + f'<span><a href="{h(work_link(work))}">{h(work["title"])}</a>'
+        )
         for work in selected
     )
     repo_rows = "\n".join(

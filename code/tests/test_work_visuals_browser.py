@@ -46,9 +46,9 @@ def test_rendered_work_visuals_load_cleanly_across_desktop_mobile_and_schemes(tm
                 )
                 ctx.route(
                     "**/*",
-                    lambda req: req.continue_()
-                    if req.request.url.startswith(base + "/")
-                    else req.abort(),
+                    lambda route_req: route_req.continue_()
+                    if route_req.request.url.startswith(base + "/")
+                    else route_req.fulfill(status=204, body=b""),
                 )
                 page = ctx.new_page()
                 console_errors: list[str] = []
@@ -108,9 +108,9 @@ def test_rendered_work_visuals_load_cleanly_across_desktop_mobile_and_schemes(tm
             )
             mobile.route(
                 "**/*",
-                lambda req: req.continue_()
-                if req.request.url.startswith(base + "/")
-                else req.abort(),
+                lambda route_req: route_req.continue_()
+                if route_req.request.url.startswith(base + "/")
+                else route_req.fulfill(status=204, body=b""),
             )
             mp = mobile.new_page()
             for route in (
