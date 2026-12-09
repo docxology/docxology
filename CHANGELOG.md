@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (`2026.12.09.2`) — New paper editions, software archive links, and reviewed source coverage
+
+- Intake three new paper editions from live GitHub/Zenodo pairing: `2026_ConvergenceAnalysisGradient` v3.0.0 (Zenodo record `24987624`, PDF SHA-256 `fe79c270…`), `2026_TemplateApproachReproducible` v2.0.0 (record `24987671`, PDF SHA-256 `ca30ec30…`), and `2026_DomainLanguageSpecifying` v2.0.0 (record `24987655`, PDF SHA-256 `692cfd4a…`), replacing each paper folder's primary PDF and updating `metadata.json`, `README.md`, and `CITATION.cff` through the canonical paired-publication apply path.
+- Link five new Zenodo software archives from their curated software rows: Active_Skillference v1.0.1 (`24991940`), Active_Fedference v1.1.0 (`24991933`), `template_template` v2.0.0 (`24987713`), `template_methods_paper` v2.0.0 (`24987669`), and `template_code_project` v3.0.0 (`24987645`), and record the standalone Journal_Utilities `export-plaintext` archive (`25024480`) as an already-catalogued software release. Live `check_zenodo_uncatalogued.py` now reports zero uncatalogued records.
+- Add source-backed author metadata for works **231** and **232** (DataCite registry), **238** (document-verified title page), and **6** (website-verified official channel), and record explicit per-work notes for all 20 reviewed source-coverage gaps in `data/coverage-exceptions.json` instead of a single generic sentence.
+- Refresh the 2026-12-09 paired-publication and Zenodo-uncatalogued reports and bump release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.09.2` / `0.5.2`.
+
 ## 2026-12-09 (`2026.12.09.1`) — HiDPI work covers, scientific figure extraction, software media, and visual QA polish
 
 - Upgrade per-work WebP cover cards (`code/src/work_visuals.py`, `code/orchestrators/build_work_covers.py`) from `320x168` to `384x202` (`quality=40`, `1.24 MiB` across `248` covers: `137` paper figures, `33` document plates, `30` manuscript figures, `25` structural summaries, `23` software figures), adding nearest-neighbor binary QR/seal/dark-plaque filtering, whitespace margin trimming (`_trim_figure_margin`), vector-diagram scoring/clustering (`_pdf_vector_diagram_score`, `_crop_pdf_vector_cluster`), and yearly episode bar charts for video `Series` works.

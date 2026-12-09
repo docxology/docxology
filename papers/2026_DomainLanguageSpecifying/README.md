@@ -16,7 +16,7 @@
 > results paper, this manuscript's subject is the methodology itself: a
 > controlled vocabulary, a unit system with dimensional safety, four staged
 > validation gates, and a deterministic compiler, implemented in
-> projects/templates/template_methods_paper/src/methods_dsl/ and described
+> projects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described
 > section by section in . The domain language's vocabulary is
 > informed by BPL (Biology Programming Language,
 > ), an upstream reference that encodes laboratory protocols as
@@ -26,14 +26,14 @@
 >
 > A Method is a name, a set of typed parameters and resources, and an
 > ordered, dependent set of steps — constructed directly as frozen Python
-> dataclasses (src/methods_dsl/model.py) rather than parsed from new text
+> dataclasses (src/template_methods_paper/methods_dsl/model.py) rather than parsed from new text
 > syntax. Every Quantity carries a unit that resolves to one of
-> 18 controlled units across six dimensions, and every step
+> 18 controlled units across eight dimensions, and every step
 > names one of 9 controlled-vocabulary intents
-> (src/methods_dsl/vocabulary.py), executable on one of 3
+> (src/template_methods_paper/methods_dsl/vocabulary.py), executable on one of 3
 > backends. 4 staged gates — structural, semantic, plan, and
 > target — validate a method before compile_method
-> (src/methods_dsl/compiler.py) deterministically schedules it with Kahn's
+> (src/template_methods_paper/methods_dsl/compiler.py) deterministically schedules it with Kahn's
 > algorithm and hashes the canonical plan with SHA-256.
 >
 > We demonstrate the language on 2 worked example
@@ -46,7 +46,7 @@
 > Live re-compilation determinism check: Yes. Across both
 > methods, 8 of 8 staged-gate
 > evaluations pass. A demonstration provenance hash-chain
-> (src/methods_dsl/trust.py) of length 3 verifies as
+> (src/template_methods_paper/methods_dsl/trust.py) of length 3 verifies as
 > Yes.
 >
 > Contributions are methodological and architectural. On the methods
@@ -54,12 +54,12 @@
 > not a parsed grammar — is sufficient to reproduce BPL's core safety
 > properties (dimensional safety, staged validation, deterministic
 > compilation) at a scope appropriate for a template exemplar. On the
-> architecture side, the DSL is covered above the 90% project gate by a
-> zero-mock test suite, generates 13 artifacts
-> (1 figures, 6 data files,
-> 6 reports) per pipeline run, and injects reproducibility
-> metadata (configuration hash 23b5981d45bdc598, build timestamp
-> 2026-06-30T23:02:10Z) into .
+> architecture side, the DSL is exercised by a zero-mock test suite under the
+> repository's configured project coverage gate, generates 18 artifacts
+> (1 figures, 7 data files,
+> 10 reports) per pipeline run, and injects reproducibility
+> metadata (configuration hash 80531a993e16723d, build timestamp
+> 2026-12-08T20:41:10Z) into .
 >
 > Keywords: methods paper, domain-specific language, controlled methods, deterministic compilation, staged validation, dimensional analysis
 
@@ -88,11 +88,14 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [docxology/template_methods_paper](https://github.com/docxology/template_methods_paper)
-- GitHub release: [v1.0.0](https://github.com/docxology/template_methods_paper/releases/tag/v1.0.0)
+- GitHub release: [v2.0.0](https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0)
 - DOI: [10.5281/zenodo.21086548](https://doi.org/10.5281/zenodo.21086548)
 - Zenodo record: [https://zenodo.org/records/21086548](https://zenodo.org/records/21086548)
-- PDF: [Friedman_2026_Domain_ecd8519f.pdf](Friedman_2026_Domain_ecd8519f.pdf)
-- PDF SHA-256: ecd8519fc2a9a674bd8a4cf89f96122af76529c913e32bf880a7c842da08771a
+- Historical local PDF: [Friedman_2026_Domain_ecd8519f.pdf](Friedman_2026_Domain_ecd8519f.pdf)
+- Current PDF (Zenodo, version 2.0.0): [Friedman_2026_Domain_692cfd4a.pdf](https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
+- PDF SHA-256: 692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667
 
 ## Citation
 
