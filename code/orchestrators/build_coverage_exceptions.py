@@ -30,16 +30,76 @@ REPORT_MD = (
 )
 
 
-# Explicit reviewed overrides: citation_keys recognized as legitimate historical gaps
+# Explicit reviewed overrides: citation_key -> reviewed note for legitimate historical gaps.
+# The note travels into the emitted exception row so each gap states its own reason.
 REVIEWED_LEGITIMATE_GAPS = {
-    "Friedman2025TowardsScienceConsciousnessSocial028",
-    "Friedman2024WritingCurioCardsNFT044",
-    "Friedman2019PhDBehavioralPhysiologicalTranscriptomic093",
-    "Friedman2016LessonsFromColony155",
-    "Friedman2016FullSpeedAheadCity156",
-    "Friedman2021Disinforge157",
-    "Friedman2021DefiningEvents2020Hindsight158",
+    "Friedman2025TowardsScienceConsciousnessSocial028": (
+        "No DOI recorded; archived document and extracted text retained with document-verified authorship."
+    ),
+    "Friedman2024WritingCurioCardsNFT044": (
+        "No DOI recorded; archived book chapter. Citation metadata and source retained."
+    ),
+    "Friedman2019PhDBehavioralPhysiologicalTranscriptomic093": (
+        "No DOI recorded; PhD dissertation. Citation metadata and source retained."
+    ),
+    "Friedman2016LessonsFromColony155": (
+        "No DOI recorded; no paper folder. Source acquisition remains deferred."
+    ),
+    "Friedman2016FullSpeedAheadCity156": (
+        "Science commentary has no published author byline; DOI retained."
+    ),
+    "Friedman2021Disinforge157": (
+        "No DOI recorded; no paper folder. Source acquisition remains deferred."
+    ),
+    "Friedman2021DefiningEvents2020Hindsight158": (
+        "No DOI recorded; no paper folder. Source acquisition remains deferred."
+    ),
+    "Friedman2024WhyPaleolithicRockstarsWere043": (
+        "Publisher-licensed comment; full text is not redistributable. Citation metadata retained; acquisition remains deferred."
+    ),
+    "Friedman2023CommentOrNotComment063": (
+        "Publisher-licensed comment; full text is not redistributable. Citation metadata retained; acquisition remains deferred."
+    ),
+    "Friedman2026DynamicAttentionalAgentsFocused111": (
+        "Publisher chapter; full-text rights unavailable. Citation metadata retained."
+    ),
+    "Friedman2022ActiveBlockferenceCadCADActive159": (
+        "Publisher chapter; no local paper folder or redistributable full text. Citation metadata retained."
+    ),
+    "Friedman2024FromNeuronalPacketsThoughtseeds160": (
+        "arXiv preprint retained as link-only per source policy; no redistributable full text."
+    ),
+    "Friedman2024CommentsSubmittedByBlockScience162": (
+        "Duplicate Zenodo deposit: record 13273682 shares the same PDF bytes as #33's retained file; "
+        "represented by papers/2024_DigitalTwins. No separate folder by design."
+    ),
+    "Friedman2017OsteopathyVariableVariabilityHealth163": (
+        "No DOI or public canonical URL recorded; author-held manuscript not deposited. Coverage gap retained."
+    ),
+    "Friedman2016CellsMechanobiologyOsteopathy164": (
+        "No DOI or public canonical URL recorded; author-held manuscript not deposited. Coverage gap retained."
+    ),
+    "Friedman2026ObserversWhoReadTheir230": (
+        "No DOI recorded; work is distributed as a GitHub release preprint. Full text and paper folder are retained."
+    ),
+    "Friedman2026OPHFEPSynergeticsExecutable238": (
+        "No DOI recorded; work is distributed as a GitHub release report. Full text and paper folder are retained."
+    ),
+    "Friedman2026FOLIOExactCitationTraceable247": (
+        "FOLIO manuscript rights are closed (other-closed); no redistributable full text. Citation metadata retained."
+    ),
+    "Friedman2026FieldShifterDirectedResearchTransfer252": (
+        "FieldShifter manuscript is all-rights-reserved; no redistributable full text. Citation metadata retained."
+    ),
+    "Friedman2026PersistenceLinkageModel253": (
+        "Persistence-linkage deposit is a CC-BY-4.0 software archive without an accompanying manuscript PDF; "
+        "no full text to extract."
+    ),
 }
+
+GENERIC_GAP_NOTE = (
+    "Coverage exception is retained explicitly; do not infer that the source is missing or invalid."
+)
 
 
 def build_payload() -> dict:
@@ -70,7 +130,7 @@ def build_payload() -> dict:
                     "type": work.get("type"),
                     "reasons": reasons,
                     "review_status": "legitimate_gap" if is_legit else "needs_review",
-                    "notes": "Coverage exception is retained explicitly; do not infer that the source is missing or invalid.",
+                    "notes": REVIEWED_LEGITIMATE_GAPS.get(key, GENERIC_GAP_NOTE),
                 }
             )
     summary = {
