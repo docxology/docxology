@@ -48,6 +48,8 @@ COMMON_INPUTS = (
     "code/orchestrators/build_work_pages.py",
     "code/src/metadata_templates.py",
     "code/src/abstract_text.py",
+    "code/src/work_visuals.py",
+    "data/work-covers-manifest.json",
 )
 
 
@@ -68,6 +70,8 @@ def _seed_page_inputs(tmp_path, step):
         "code/src/series_catalog.py",
         "code/data/youtube_institute.json",
         "code/data/youtube_personal.json",
+        "data/software-project-media.json",
+        "assets/software-projects/fixture.webp",
         f"code/orchestrators/{step.script}",
     ):
         path = tmp_path / relative

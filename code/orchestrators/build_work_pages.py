@@ -9,7 +9,7 @@ import json
 import re
 import sys
 from pathlib import Path
-
+from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
 
@@ -52,7 +52,13 @@ from docxology_tools.paper_artifacts import (  # noqa: E402
     source_file,
     source_paths,
 )
-from docxology_tools.paper_gallery import figure_gallery_html  # noqa: E402
+from docxology_tools.paper_gallery import figure_gallery_html, software_gallery_html  # noqa: E402
+from docxology_tools.work_visuals import (  # noqa: E402
+    load_software_media,
+    load_work_covers_manifest,
+    render_graphical_abstract_svg,
+    software_media_for_work,
+)
 from docxology_tools.software_project_pages import software_project_path_from_fragment  # noqa: E402
 from docxology_tools.software_table import iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
 from docxology_tools.citation_metadata import (  # noqa: E402
@@ -88,6 +94,39 @@ PLATFORMS: list[tuple[str, str]] = [
     ("Full documentation", "personal-site canonical page"),
 ]
 
+
+
+def _cover_entry_for(work: dict) -> dict | None:
+    """Return verified work cover metadata for canonical work pages when available."""
+    if "_cover" in work:
+        return work["_cover"]
+    key = canonical_work_key(work["citation_key"])
+    return load_work_covers_manifest(REPO_ROOT).get(key)
+
+
+def _cover_image_meta(work: dict) -> tuple[str, int, int]:
+    """Return absolute social preview URL and dimensions for a work page."""
+    cover = _cover_entry_for(work)
+    if cover and cover.get("path"):
+        return (
+            f"https://danielarifriedman.com/{cover['path']}",
+            int(cover.get("width") or 360),
+            int(cover.get("height") or 189),
+        )
+    return "https://danielarifriedman.com/og-publications.jpg", 1200, 630
+
+
+def _software_figures_for(work: dict, resources: PaperResources, source_repo: str) -> list[dict]:
+    """Return curated software figures associated with this work."""
+    if "_software_figures" in work:
+        return work["_software_figures"]
+    media = load_software_media(REPO_ROOT)
+    rows = {
+        software_catalog_fragment(row.url): row
+        for row in iter_software_rows()
+        if software_catalog_fragment(row.url)
+    }
+    return software_media_for_work(work, resources, media, rows, source_repo)
 
 def load_publishing_status() -> dict[str, dict]:
     """Map canonical_page (== each work's docs_path) -> its publishing-status entry."""
@@ -951,7 +990,7 @@ def json_ld(work: dict) -> str:
         "genre": work["type"],
         "inLanguage": "en",
         "sameAs": same_as,
-        "image": "https://danielarifriedman.com/og-publications.jpg",
+        "image": _cover_image_meta(work)[0],
     }
     resources = resources_for(work)
     if initial := initial_publication_date(work, resources):
@@ -1118,6 +1157,7 @@ def page_head(work: dict) -> str:
     canon_url = f"https://danielarifriedman.com/works/{canonical_work_key(work['citation_key'])}.html"
     page_title = work_page_title(work)
     resources = resources_for(work)
+    og_image_url, og_width, og_height = _cover_image_meta(work)
     citation_meta = []
     if not citation_evidence_gap(work):
         citation_meta = [
@@ -1163,14 +1203,14 @@ def page_head(work: dict) -> str:
     <meta property="og:title" content="{h(work["title"])}">
     <meta property="og:description" content="{h(description)}">
     <meta property="og:url" content="{h(canon_url)}">
-    <meta property="og:image" content="https://danielarifriedman.com/og-publications.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="{h(og_image_url)}">
+    <meta property="og:image:width" content="{og_width}">
+    <meta property="og:image:height" content="{og_height}">
     <meta property="og:image:alt" content="{h(work["title"])} — Daniel Ari Friedman">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{h(work["title"])}">
     <meta name="twitter:description" content="{h(description)}">
-    <meta name="twitter:image" content="https://danielarifriedman.com/og-publications.jpg">
+    <meta name="twitter:image" content="{h(og_image_url)}">
     <meta name="twitter:image:alt" content="{h(work["title"])} — Daniel Ari Friedman">
     <link rel="stylesheet" href="../style.css?v=site-20261103a">
     <meta name="theme-color" content="#0c0c0e">
@@ -1306,7 +1346,8 @@ def render_work_page(work: dict) -> str:
         actions.append(
             f'<a class="btn btn-outline" href="{h(resources.url(resources.full_text))}">Read extracted text</a>'
         )
-    if series_hub_summary(REPO_ROOT, work["citation_key"]) is not None:
+    series = series_hub_summary(REPO_ROOT, work["citation_key"])
+    if series is not None:
         actions.append(
             '<a class="btn btn-outline" href="../videos.html">Browse video index</a>'
         )
@@ -1323,15 +1364,19 @@ def render_work_page(work: dict) -> str:
         extras.append(
             f'<a class="btn btn-outline" href="{h(resources.docs_url)}">Paper documentation</a>'
         )
+    source_repo = source_repository_url(work.get("docs_path", ""), resources)
+    software_figures = _software_figures_for(work, resources, source_repo)
+    paper_gallery = figure_gallery_html(resources, work["title"], work_page=True)
+    soft_gallery = software_gallery_html(software_figures, prefix="../")
     figures_html = ""
-    if gallery := figure_gallery_html(resources, work["title"], work_page=True):
+    if paper_gallery or soft_gallery:
         figures_html = f"""
         <section class="section" id="figures" aria-labelledby="work-figures-title">
             <div class="section-header"><h2 id="work-figures-title">Figure previews</h2><div class="section-divider"></div></div>
-            <div class="work-detail">{gallery}</div>
+            <div class="work-detail">{paper_gallery}{soft_gallery}</div>
         </section>"""
         extras.append('<a class="btn btn-outline" href="#figures">Figure previews</a>')
-    source_repo = source_repository_url(work.get("docs_path", ""), resources)
+    extras.append('<a class="btn btn-outline" href="#graphical-abstract">Graphical abstract</a>')
     if source_repo:
         extras.append(
             f'<a class="btn btn-outline" href="{h(source_repo)}">Associated software repository</a>'
@@ -1365,6 +1410,19 @@ def render_work_page(work: dict) -> str:
     methods = enrich.get("methods", [])
     concepts = enrich.get("concepts", [])
     detail_sections = revision_notice_html(enrich)
+    ga_svg, _ga_summary = render_graphical_abstract_svg(
+        work,
+        enrich,
+        resources=resources,
+        source_repo_url=source_repo,
+        software_figures=software_figures,
+        series_summary=series,
+    )
+    detail_sections += f"""
+<section class="section" id="graphical-abstract" aria-labelledby="ga-heading">
+<div class="section-header"><h2 id="ga-heading">Graphical abstract</h2><div class="section-divider"></div></div>
+<figure class="graphical-abstract-frame">{ga_svg}<figcaption>Visual summary of catalog entry {h(work.get("num", "-"))} ({h(work["citation_key"])}).</figcaption></figure>
+</section>"""
     if abstract or keywords:
         abstract_html = (
             "".join(
@@ -1381,7 +1439,7 @@ def render_work_page(work: dict) -> str:
             else ""
         )
         detail_sections += f"""
-        <section class="section">
+        <section class="section" id="overview">
             <div class="section-header"><h2>{"Complete author-written abstract" if resources.scholar_pdf else "Overview"}</h2><div class="section-divider"></div></div>
             <div class="work-detail">{abstract_html}{keyword_row}{abstract_source_html(enrich)}</div>
         </section>"""
@@ -1436,17 +1494,40 @@ def render_work_page(work: dict) -> str:
         + f'\n<a class="btn btn-outline" href="../research-map.html?node=work%3A{h(work["citation_key"])}" rel="nofollow">Explore connections</a>'
         + blake_pathway_button(work)
     )
+    cover = _cover_entry_for(work)
+    cover_figure = ""
+    if cover and cover.get("path"):
+        source_kind = str(cover.get("source_kind") or "VISUAL SUMMARY").title()
+        source_ref = str(cover.get("source_ref") or "").strip()
+        cap_text = (
+            f"Visual cover · {source_kind} ({source_ref})"
+            if source_ref
+            else f"Visual cover · {source_kind}"
+        )
+        cover_figure = (
+            f'<figure class="work-cover-figure">'
+            f'<img src="../{h(cover["path"])}" alt="Visual cover card for {h(work["title"])}" '
+            f'width="{int(cover.get("width") or 320)}" height="{int(cover.get("height") or 168)}" decoding="async">'
+            f"<figcaption>{h(cap_text)}</figcaption></figure>"
+        )
+    hero_inner = f"""        <div class="work-hero-copy">
+            <p class="eyebrow">{h(work["domain_name"])} · {h(work["type"])}</p>
+            <h1>{h(work["title"])}</h1>
+{byline_html(work)}
+            <p class="sub">{h(work.get("venue") or "Curated bibliography entry")}</p>
+{work_dates_html(work, resources)}
+{actions_html}
+        </div>"""
+    if cover_figure:
+        hero_body = f'<div class="work-hero-grid">\n{hero_inner}\n        {cover_figure}\n        </div>'
+    else:
+        hero_body = hero_inner
     return (
         page_head(work)
         + f"""
 {render_breadcrumb(breadcrumb_trail(work), depth=1)}
     <header class="work-hero">
-        <p class="eyebrow">{h(work["domain_name"])} · {h(work["type"])}</p>
-        <h1>{h(work["title"])}</h1>
-{byline_html(work)}
-        <p class="sub">{h(work.get("venue") or "Curated bibliography entry")}</p>
-{work_dates_html(work, resources)}
-{actions_html}
+        {hero_body}
     </header>
     <main id="main" class="main">
 {detail_sections}
@@ -1490,16 +1571,28 @@ def render_index(works: list[dict]) -> str:
         }
     )
     min_year, max_year = (years[0], years[-1]) if years else ("", "")
-    rows = "\n".join(
-        f"""                <article class="work-row">
-                    <div class="year">{h(w["year"])}</div>
-                    <div><a href="{h(canonical_work_key(w["citation_key"]))}.html">{h(w["title"])}</a><div class="venue">{h(w["domain_name"])} · {h(w["venue"])}</div></div>
+    covers = load_work_covers_manifest(REPO_ROOT)
+    row_chunks = []
+    for w in sorted(
+        works, key=lambda x: (int(x["year"]), -int(x["num"])), reverse=True
+    ):
+        ckey = canonical_work_key(w["citation_key"])
+        cover = covers.get(ckey)
+        thumb_html = (
+            f'<a class="work-row-thumb" href="{h(ckey)}.html" tabindex="-1" aria-hidden="true">'
+            f'<img src="../{h(cover["path"])}" alt="Cover" width="160" height="84" loading="lazy" decoding="async"></a>'
+            if cover and cover.get("path")
+            else ""
+        )
+        row_cls = "work-row has-cover" if thumb_html else "work-row"
+        row_chunks.append(
+            f"""                <article class="{row_cls}">
+                    {thumb_html}<div class="year">{h(w["year"])}</div>
+                    <div><a href="{h(ckey)}.html">{h(w["title"])}</a><div class="venue">{h(w["domain_name"])} · {h(w["venue"])}</div></div>
                     <a href="{h(w.get("url") or "../publications.html")}">Source</a>
                 </article>"""
-        for w in sorted(
-            works, key=lambda x: (int(x["year"]), -int(x["num"])), reverse=True
         )
-    )
+    rows = "\n".join(row_chunks)
     item_list_elements = json.dumps(
         [
             {
@@ -1599,10 +1692,12 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
     citations = load_bibtex_entries()
     software_by_paper: dict[str, list[tuple[str, str]]] = {}
     software_by_repo: dict[str, tuple[str, str]] = {}
+    software_rows_by_fragment: dict[str, Any] = {}
     for row in iter_software_rows():
         path = paper_path(row.description_raw)
         fragment = software_catalog_fragment(row.url)
         if fragment:
+            software_rows_by_fragment[fragment] = row
             project = (row.name, fragment)
             software_by_repo[row.url.rstrip("/").casefold()] = project
             if path:
@@ -1627,6 +1722,8 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
     ]
     from docxology_tools.research_connections import related_catalog
 
+    covers = load_work_covers_manifest(REPO_ROOT)
+    software_media = load_software_media(REPO_ROOT)
     repositories = {
         w["citation_key"]: source_repository_url(
             w.get("docs_path", ""), w["_resources"]
@@ -1640,6 +1737,14 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
         project = software_by_repo.get(repositories[key].casefold())
         if project and project not in w["_catalog_software"]:
             w["_catalog_software"] = (*w["_catalog_software"], project)
+        w["_cover"] = covers.get(canonical_work_key(key))
+        w["_software_figures"] = software_media_for_work(
+            w,
+            w["_resources"],
+            software_media,
+            software_rows_by_fragment,
+            repositories[key],
+        )
     return works, enrichments
 
 
@@ -1654,14 +1759,39 @@ def _enrichment_payload(
     }
 
 
+def _compact_html_whitespace(text: str) -> str:
+    """Trim template indentation on HTML lines while keeping CSS/JS/breadcrumb verbatim."""
+    out: list[str] = []
+    raw_close = ""
+    for line in text.splitlines():
+        stripped = line.lstrip(" ")
+        if raw_close:
+            out.append(line)
+            if raw_close in stripped:
+                raw_close = ""
+            continue
+        if "<style" in stripped and "</style>" not in stripped:
+            raw_close = "</style>"
+            out.append(line)
+        elif "<script" in stripped and "</script>" not in stripped:
+            raw_close = "</script>"
+            out.append(line)
+        elif 'class="breadcrumb"' in stripped and "</nav>" not in stripped:
+            raw_close = "</nav>"
+            out.append(line)
+        elif not stripped:
+            continue
+        elif stripped.startswith("<"):
+            out.append(stripped)
+        else:
+            out.append(line)
+    return "\n".join(out) + ("\n" if text.endswith("\n") else "")
+
 def _render_from_context(
     works: list[dict], enrichments: dict[str, dict], generated_at: str | None = None
 ) -> dict[Path, str]:
-    outputs = {WORKS_DIR / "index.html": mark_generated_page(render_index(works))}
+    outputs = {WORKS_DIR / "index.html": _compact_html_whitespace(mark_generated_page(render_index(works)))}
     html_outputs: list[Path] = [WORKS_DIR / "index.html"]
-    # citation_key is the permanent public URL primitive (works/{key}.html). It must be
-    # unique: two works mapping to the same key would silently overwrite one page (and its
-    # canonical/JSON-LD @id). Fail loud here rather than ship a clobbered/missing work.
     seen_keys: dict[str, dict] = {}
     for work in works:
         key = work["citation_key"]
@@ -1672,9 +1802,8 @@ def _render_from_context(
             )
         seen_keys[key] = work
         page_path = WORKS_DIR / f"{key}.html"
-        outputs[page_path] = mark_generated_page(render_work_page(work))
+        outputs[page_path] = _compact_html_whitespace(mark_generated_page(render_work_page(work)))
         html_outputs.append(page_path)
-    # Stamp-reuse (generated_at pattern): when a rendered page differs from the
     # on-disk page only by the footer build stamp, keep the on-disk stamp so
     # non-rendering commits do not churn (or stale-flag) every work page.
     for page_path in html_outputs:
