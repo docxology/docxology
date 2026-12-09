@@ -78,6 +78,7 @@ ASSET_AUDIT_INPUTS: tuple[str, ...] = (
     "js/probability-lab.js",
     "js/publications.js",
     "assets/hero-art/*.webp",
+    "assets/work-covers/*.webp",
 )
 
 # The audit generator itself excludes these post-audit control files from its
@@ -122,6 +123,24 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/work_identifiers.py",
         ),
     ),
+    GenerationStep(
+        "work-covers",
+        "build_work_covers.py",
+        (),
+        ("--check",),
+        "Work cover thumbnails and manifest",
+        (
+            "data/works.json",
+            "data/software-project-media.json",
+            "papers/paper_metadata.json",
+            "papers/*/metadata.json",
+            "papers/*/images/*",
+            "papers/*/*.[pP][dD][fF]",
+            "assets/software-projects/*",
+            "code/src/work_visuals.py",
+            "code/orchestrators/build_work_covers.py",
+        ),
+    ),
     # Full re-render of publications.html + publications-ld.json from the
     # curated table and template. This first pass may legally read
     # one-step-behind state (current-counts, paper-folder flags); the final
@@ -142,6 +161,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/author_entities.py",
             "code/templates/publications.html.tmpl",
             "code/orchestrators/export_bibliography.py",
+            "data/work-covers-manifest.json",
+            "code/src/work_visuals.py",
             "code/orchestrators/build_work_pages.py",
         ),
     ),
@@ -368,6 +389,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "papers/*/SKILL.md",
             "papers/*/full_text.md",
             "papers/*/images/*",
+            "data/work-covers-manifest.json",
+            "code/src/work_visuals.py",
             "code/orchestrators/export_bibliography.py",
             "code/orchestrators/build_work_pages.py",
         ),
@@ -378,7 +401,13 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         (),
         ("--check",),
         "Publication year archives",
-        ("data/works.json", "code/src/site_nav.py", "code/src/build_stamp.py"),
+        (
+            "data/works.json",
+            "data/work-covers-manifest.json",
+            "code/src/work_visuals.py",
+            "code/src/site_nav.py",
+            "code/src/build_stamp.py",
+        ),
     ),
     GenerationStep(
         "software-project-pages",
@@ -431,6 +460,10 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/orchestrators/build_work_pages.py",
             "code/src/paper_artifacts.py",
             "code/src/paper_gallery.py",
+            "code/src/work_visuals.py",
+            "data/work-covers-manifest.json",
+            "data/software-project-media.json",
+            "assets/software-projects/*",
             "code/src/publication_revisions.py",
             "code/src/archive_projection.py",
             "data/pages-archive-documents.json",
@@ -545,6 +578,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/orchestrators/build_paper_pages.py",
             "code/src/paper_artifacts.py",
             "code/src/paper_gallery.py",
+            "code/src/work_visuals.py",
+            "data/work-covers-manifest.json",
             "code/src/publication_revisions.py",
             "code/src/archive_projection.py",
             "data/pages-archive-documents.json",

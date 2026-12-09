@@ -25,10 +25,12 @@ from docxology_tools.site_nav import (  # noqa: E402
     SITE_ORIGIN,
     breadcrumb_list_jsonld,
     clip_description,
+    canonical_work_key,
     render_breadcrumb,
     render_nav_domain,
     social_meta_tags,
 )
+from docxology_tools.work_visuals import load_work_covers_manifest  # noqa: E402
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
 from docxology_tools.software_project_pages import software_project_path  # noqa: E402
 from docxology_tools.software_table import software_catalog_fragment  # noqa: E402
@@ -544,9 +546,12 @@ def render_domain_page(
     domain_ft_count = sum(1 for w in domain_works if w.get("has_full_text"))
     domain_img_count = sum(1 for w in domain_works if w.get("has_images"))
 
+    covers = load_work_covers_manifest(REPO_ROOT)
     works_rows = []
     for w in selected:
         ckey = w.get("citation_key", "")
+        canon_key = canonical_work_key(ckey)
+        cover = covers.get(canon_key)
         enrich = enrichments.get(ckey, {})
         abstract = enrich.get("abstract", "")
         findings = enrich.get("findings", [])
@@ -569,7 +574,7 @@ def render_domain_page(
             )
         if w.get("citation_key"):
             meta_links.append(
-                f'<a href="works/{h(w["citation_key"])}.html">Full Work Page &amp; Citation</a>'
+                f'<a href="works/{h(canon_key)}.html">Full Work Page &amp; Citation</a>'
             )
 
         meta_links_html = (
@@ -577,12 +582,20 @@ def render_domain_page(
             if meta_links
             else ""
         )
+        target_href = work_link(w)
+        thumb_html = (
+            f'<a class="work-row-thumb" href="{h(target_href)}" tabindex="-1" aria-hidden="true">'
+            f'<img src="{h(cover["path"])}" alt="Cover" width="160" height="84" loading="lazy" decoding="async"></a>'
+            if cover and cover.get("path")
+            else ""
+        )
+        row_cls = "work-row has-cover" if thumb_html else "work-row"
 
         works_rows.append(
-            f"""                <article class="work-row">
-                    <div class="year">{h(w["year"])}</div>
+            f"""                <article class="{row_cls}">
+                    {thumb_html}<div class="year">{h(w["year"])}</div>
                     <div>
-                        <a href="{h(work_link(w))}"><strong>{h(w["title"])}</strong></a>
+                        <a href="{h(target_href)}"><strong>{h(w["title"])}</strong></a>
                         <div class="venue">{h(w["venue"])} · {h(w["type"])}</div>
 {desc_html}
                         {meta_links_html}
@@ -590,7 +603,6 @@ def render_domain_page(
                     <a href="{h(w["url"])}" aria-label="Primary link for {h(w["title"])}" class="btn btn-sm btn-outline">Primary Link</a>
                 </article>"""
         )
-
     works_html = "\n".join(works_rows)
 
     repos_rows = []

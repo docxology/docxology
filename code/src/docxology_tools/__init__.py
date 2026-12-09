@@ -125,6 +125,7 @@ MODULES: tuple[str, ...] = (
     "software_table",
     "title_policy",
     "youtube_fetcher",
+    "work_visuals",
     "work_identifiers",
 )
 

@@ -56,6 +56,7 @@ OUTPUTS: dict[str, tuple[str, ...]] = {
         "bibliography.csl.json",
         "data/works.json",
     ),
+    "work-covers": ("assets/work-covers/*.webp", "data/work-covers-manifest.json"),
     "sync-publications": ("publications.html", "data/publications-ld.json"),
     "sync-software": ("software.html", "data/software-ld.json"),
     "github-inventory-pages": ("repositories.html", "repositories-forks.html"),

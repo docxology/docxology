@@ -41,6 +41,7 @@ from export_bibliography import project_works  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
 from docxology_tools.site_nav import canonical_work_key  # noqa: E402
+from docxology_tools.work_visuals import load_work_covers_manifest  # noqa: E402
 from docxology_tools.author_entities import (  # noqa: E402
     author_entity as source_author_entity,
     load_author_records,
@@ -438,16 +439,29 @@ def replace_tbody(html_content: str, works: list[dict]) -> str:
 
 def replace_recent_works(html_content: str, works: dict[int, dict]) -> str:
     recent = sorted(works, reverse=True)[:RECENT_CATALOG_ROWS]
+    covers = load_work_covers_manifest(REPO_ROOT)
     links = []
     for number in recent:
         work = works[number]
-        key = html.escape(canonical_work_key(work["citation_key"]), quote=True)
+        key = canonical_work_key(work["citation_key"])
+        esc_key = html.escape(key, quote=True)
         title = html.escape(work["title"])
-        links.append(f'                <li><a href="works/{key}.html">{title}</a></li>')
-    list_open = '<ul id="pub-recent-list" class="related-list">'
+        cover = covers.get(key)
+        img_html = (
+            f'<img src="{html.escape(cover["path"], quote=True)}" alt="Cover" aria-hidden="true" '
+            f'width="{int(cover.get("width") or 320)}" height="{int(cover.get("height") or 168)}" '
+            f'loading="lazy" decoding="async">'
+            if cover and cover.get("path")
+            else ""
+        )
+        links.append(
+            f'                <li><a class="recent-work-card" href="works/{esc_key}.html">'
+            f'{img_html}<span class="recent-work-title">{title}</span></a></li>'
+        )
+    list_open = '<ul id="pub-recent-list" class="related-list recent-works-grid">'
     list_body = "\n".join(links)
     replaced, count = re.subn(
-        re.escape(list_open) + r"[\s\S]*?</ul>",
+        r'<ul id="pub-recent-list" class="[^"]+">[\s\S]*?</ul>',
         lambda _: f"{list_open}\n{list_body}\n            </ul>",
         html_content,
         count=1,
@@ -455,7 +469,6 @@ def replace_recent_works(html_content: str, works: dict[int, dict]) -> str:
     if count != 1:
         raise ValueError("Missing generated recent works list #pub-recent-list")
     return replaced
-
 
 def render_outputs_from_template(
     rows: list[BiblioRow] | None,

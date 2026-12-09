@@ -1,16 +1,30 @@
-"""Render previews of archived paper figures from their GitHub source."""
+"""Render previews of archived paper figures and linked software media."""
 
 from __future__ import annotations
 
 import html
 import re
 from itertools import islice
+from pathlib import Path
+
+from PIL import Image
 
 from docxology_tools.paper_artifacts import PaperResources, encoded_path
+from docxology_tools.work_visuals import natural_image_sort_key
 
 RAW_ARCHIVE = "https://raw.githubusercontent.com/docxology/docxology/main/"
 WORK_PREVIEW_LIMIT = 3
 WORK_PREVIEW_MAX_BYTES = 256 * 1024
+
+
+def _is_tiny_or_strip_image(path: Path) -> bool:
+    """Identify tiny icons or narrow horizontal strips so real diagrams lead."""
+    try:
+        with Image.open(path) as im:
+            w0, h0 = im.size
+    except Exception:
+        return False
+    return w0 < 150 or h0 < 110 or (max(w0, h0) / max(1, min(w0, h0))) >= 4.8
 
 
 def figure_gallery_html(
@@ -23,16 +37,14 @@ def figure_gallery_html(
     historical = resources.historical_image_source
     tree_url = resources.github_url + "/images"
     title = work_title.strip() or resources.folder.name
-    thumbs = (
-        tuple(
-            islice(
-                (image for image in images if image.stat().st_size <= WORK_PREVIEW_MAX_BYTES),
-                WORK_PREVIEW_LIMIT,
-            )
-        )
-        if work_page
-        else images[:6]
-    )
+    ordered = sorted(images, key=natural_image_sort_key)
+    if work_page:
+        under_cap = [img for img in ordered if img.stat().st_size <= WORK_PREVIEW_MAX_BYTES]
+        substantial = [img for img in under_cap if not _is_tiny_or_strip_image(img)]
+        decorative = [img for img in under_cap if _is_tiny_or_strip_image(img)]
+        thumbs = tuple(islice([*substantial, *decorative], WORK_PREVIEW_LIMIT))
+    else:
+        thumbs = tuple(ordered[:6])
     thumbnails = []
     for image in thumbs:
         page = re.search(r"(page|slide)(\d+)", image.name)
@@ -44,13 +56,21 @@ def figure_gallery_html(
         else:
             alt = f"Figure from {title}"
         alt += f", {page.group(1)} {page.group(2)}" if page else f" ({image.stem})"
+        caption_txt = f"{page.group(1).title()} {page.group(2)}" if page else image.stem
         raw_url = RAW_ARCHIVE + encoded_path(image.relative_to(resources.repo_root).as_posix())
         href = raw_url if work_page else tree_url
+        caption_html = (
+            f'<span class="thumb-caption">{html.escape(caption_txt)}</span>'
+            if work_page
+            else ""
+        )
         thumbnails.append(
             f'<a href="{html.escape(href)}" class="thumb-link">'
-            f'<img src="{html.escape(raw_url)}" alt="{html.escape(alt)}" loading="lazy"></a>'
+            f'<img src="{html.escape(raw_url)}" alt="{html.escape(alt)}" loading="lazy" decoding="async">'
+            f"{caption_html}</a>"
         )
-    thumb_html = '<div class="image-thumbs">' + "".join(thumbnails) + "</div>" if thumbs else ""
+    grid_class = "image-thumbs figure-gallery-grid" if work_page else "image-thumbs"
+    thumb_html = f'<div class="{grid_class}">' + "".join(thumbnails) + "</div>" if thumbs else ""
     remaining = len(images) - len(thumbs)
     more = f' <span class="muted">+{remaining} more</span>' if remaining and thumbs else ""
     label = "Extracted Images"
@@ -77,3 +97,36 @@ def figure_gallery_html(
         f'<a class="btn btn-outline" href="{html.escape(tree_url)}">'
         f'{html.escape(archive_label)}</a>{more}{source_note}{thumb_html}'
     )
+
+
+def software_gallery_html(figures: list[dict], *, prefix: str = "../") -> str:
+    """Render verified hosted software figures and pinned upstream diagram links."""
+    if not figures:
+        return ""
+    cards = []
+    links = []
+    for figure in figures:
+        if "path" not in figure:
+            links.append(
+                f'<li><a href="{html.escape(figure["source"])}">'
+                f'{html.escape(figure["caption"])}</a></li>'
+            )
+            continue
+        cards.append(
+            '<figure class="artwork-figure work-software-figure">'
+            f'<a href="{html.escape(figure["source"])}">'
+            f'<img src="{html.escape(prefix + figure["path"])}" alt="{html.escape(figure["alt"])}" '
+            f'width="{html.escape(str(figure["width"]))}" height="{html.escape(str(figure["height"]))}" '
+            f'loading="lazy" decoding="async"></a>'
+            f'<figcaption>{html.escape(figure["caption"])} {html.escape(figure["attribution"])}. '
+            f'<a href="{html.escape(figure["source"])}">Original figure</a> · '
+            f'<a href="{html.escape(prefix + figure["license_path"])}">{html.escape(figure["license"])} copy</a> · '
+            f'<a href="{html.escape(figure["license_source"])}">Upstream license</a>'
+            "</figcaption></figure>"
+        )
+    parts = []
+    if cards:
+        parts.append('<div class="work-figure-cards">' + "".join(cards) + "</div>")
+    if links:
+        parts.append('<ul class="work-figure-links">' + "".join(links) + "</ul>")
+    return "".join(parts)
