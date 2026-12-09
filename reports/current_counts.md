@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-09T19:40:17+00:00`
+Generated: `2026-12-09T21:52:54+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -25,7 +25,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
 - public_source_snapshot: `reports/public_source_snapshot_2026-12-08.json`
-- paired_publications: `reports/paired_publications_2026-11-20.json`
+- paired_publications: `reports/paired_publications_2026-12-09.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
@@ -103,14 +103,14 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 ### Paired Publications
 
 - github_releases: `7`
-- zenodo_records: `195`
-- pairs: `7`
-- strong_pairs: `1`
+- zenodo_records: `227`
+- pairs: `13`
+- strong_pairs: `5`
 - software_catalogued: `0`
 - already_reviewed: `0`
-- needs_review: `6`
-- create_new: `0`
-- update_existing: `1`
+- needs_review: `8`
+- create_new: `1`
+- update_existing: `4`
 
 ### Paired Publication Decisions
 

@@ -1,11 +1,11 @@
 {
   "title": "A Domain Language for Specifying Controlled Methods",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "doi": "10.5281/zenodo.21086548",
   "doi_url": "https://doi.org/10.5281/zenodo.21086548",
   "zenodo_record": "https://zenodo.org/records/21086548",
-  "record_id": "21086549",
-  "publication_date": "2026",
+  "record_id": "24987655",
+  "publication_date": "2026-12-08",
   "resource_type": {
     "title": "Journal article",
     "type": "publication",
@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "This paper describes a small, tested domain language for specifying\ncontrolled methods — the methods-paper exemplar of the\nResearch Project Template (https://github.com/docxology/template). Unlike a\nresults paper, this manuscript's subject is the methodology itself: a\ncontrolled vocabulary, a unit system with dimensional safety, four staged\nvalidation gates, and a deterministic compiler, implemented in\nprojects/templates/template_methods_paper/src/methods_dsl/ and described\nsection by section in . The domain language's vocabulary is\ninformed by BPL (Biology Programming Language,\n), an upstream reference that encodes laboratory protocols as\nprograms with biology-native types, staged validation, and deterministic\ncompilation; this exemplar generalizes BPL's intent vocabulary and pipeline\nshape from wet-lab protocols to any controlled procedure.\n\nA Method is a name, a set of typed parameters and resources, and an\nordered, dependent set of steps — constructed directly as frozen Python\ndataclasses (src/methods_dsl/model.py) rather than parsed from new text\nsyntax. Every Quantity carries a unit that resolves to one of\n18 controlled units across six dimensions, and every step\nnames one of 9 controlled-vocabulary intents\n(src/methods_dsl/vocabulary.py), executable on one of 3\nbackends. 4 staged gates — structural, semantic, plan, and\ntarget — validate a method before compile_method\n(src/methods_dsl/compiler.py) deterministically schedules it with Kahn's\nalgorithm  and hashes the canonical plan with SHA-256.\n\nWe demonstrate the language on 2 worked example\nmethods spanning both domains BPL's design targets and the domains it\ngeneralizes to: a manual wet-lab preparation\n(PBSPreparation, 5 steps, target human,\nplan hash 313b9b17de98) and an automated instrument-calibration\nprocedure (SensorCalibrationSweep, 4 steps,\ntarget automated, plan hash d89cced19be6).\nLive re-compilation determinism check: Yes. Across both\nmethods, 8 of 8 staged-gate\nevaluations pass. A demonstration provenance hash-chain\n(src/methods_dsl/trust.py) of length 3 verifies as\nYes.\n\nContributions are methodological and architectural. On the methods\nside, we show that a controlled vocabulary expressed as typed dataclasses —\nnot a parsed grammar — is sufficient to reproduce BPL's core safety\nproperties (dimensional safety, staged validation, deterministic\ncompilation) at a scope appropriate for a template exemplar. On the\narchitecture side, the DSL is covered above the 90% project gate by a\nzero-mock test suite, generates 13 artifacts\n(1 figures, 6 data files,\n6 reports) per pipeline run, and injects reproducibility\nmetadata (configuration hash 23b5981d45bdc598, build timestamp\n2026-06-30T23:02:10Z) into .\n\nKeywords: methods paper, domain-specific language, controlled methods, deterministic compilation, staged validation, dimensional analysis\n\n---\nAssociated artifacts\nGitHub release: v1.0.0 (https://github.com/docxology/template_methods_paper/releases/tag/v1.0.0)\nDOI: https://doi.org/10.5281/zenodo.21086548\nZenodo: https://zenodo.org/records/21086548\nPDF SHA-256: ecd8519fc2a9a674bd8a4cf89f96122af76529c913e32bf880a7c842da08771a",
+  "description": "This paper describes a small, tested domain language for specifying\ncontrolled methods — the methods-paper exemplar of the\nResearch Project Template (https://github.com/docxology/template). Unlike a\nresults paper, this manuscript's subject is the methodology itself: a\ncontrolled vocabulary, a unit system with dimensional safety, four staged\nvalidation gates, and a deterministic compiler, implemented in\nprojects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described\nsection by section in . The domain language's vocabulary is\ninformed by BPL (Biology Programming Language,\n), an upstream reference that encodes laboratory protocols as\nprograms with biology-native types, staged validation, and deterministic\ncompilation; this exemplar generalizes BPL's intent vocabulary and pipeline\nshape from wet-lab protocols to any controlled procedure.\n\nA Method is a name, a set of typed parameters and resources, and an\nordered, dependent set of steps — constructed directly as frozen Python\ndataclasses (src/template_methods_paper/methods_dsl/model.py) rather than parsed from new text\nsyntax. Every Quantity carries a unit that resolves to one of\n18 controlled units across eight dimensions, and every step\nnames one of 9 controlled-vocabulary intents\n(src/template_methods_paper/methods_dsl/vocabulary.py), executable on one of 3\nbackends. 4 staged gates — structural, semantic, plan, and\ntarget — validate a method before compile_method\n(src/template_methods_paper/methods_dsl/compiler.py) deterministically schedules it with Kahn's\nalgorithm  and hashes the canonical plan with SHA-256.\n\nWe demonstrate the language on 2 worked example\nmethods spanning both domains BPL's design targets and the domains it\ngeneralizes to: a manual wet-lab preparation\n(PBSPreparation, 5 steps, target human,\nplan hash 313b9b17de98) and an automated instrument-calibration\nprocedure (SensorCalibrationSweep, 4 steps,\ntarget automated, plan hash d89cced19be6).\nLive re-compilation determinism check: Yes. Across both\nmethods, 8 of 8 staged-gate\nevaluations pass. A demonstration provenance hash-chain\n(src/template_methods_paper/methods_dsl/trust.py) of length 3 verifies as\nYes.\n\nContributions are methodological and architectural. On the methods\nside, we show that a controlled vocabulary expressed as typed dataclasses —\nnot a parsed grammar — is sufficient to reproduce BPL's core safety\nproperties (dimensional safety, staged validation, deterministic\ncompilation) at a scope appropriate for a template exemplar. On the\narchitecture side, the DSL is exercised by a zero-mock test suite under the\nrepository's configured project coverage gate, generates 18 artifacts\n(1 figures, 7 data files,\n10 reports) per pipeline run, and injects reproducibility\nmetadata (configuration hash 80531a993e16723d, build timestamp\n2026-12-08T20:41:10Z) into .\n\nKeywords: methods paper, domain-specific language, controlled methods, deterministic compilation, staged validation, dimensional analysis\n\n---\nAssociated artifacts\nGitHub release: v2.0.0 (https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0)\nDOI: https://doi.org/10.5281/zenodo.21086548\nZenodo: https://zenodo.org/records/21086548\nPDF SHA-256: 692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667",
   "keywords": [
     "methods paper",
     "domain-specific language",
@@ -29,10 +29,10 @@
   ],
   "files": [
     {
-      "name": "Friedman_2026_Domain_ecd8519f.pdf",
-      "size_bytes": 144305,
-      "checksum": "md5:54813a4dddcf9a3d09a6987a827fc3b3",
-      "download_url": "https://zenodo.org/api/records/21086549/files/Friedman_2026_Domain_ecd8519f.pdf/content"
+      "name": "Friedman_2026_Domain_692cfd4a.pdf",
+      "size_bytes": 143286,
+      "checksum": "md5:f20d74b6d63ea5b7df3e8fca6d9df360",
+      "download_url": "https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content"
     }
   ],
   "related_resources": [
@@ -42,17 +42,17 @@
     }
   ],
   "github_repo": "docxology/template_methods_paper",
-  "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v1.0.0",
-  "release_tag": "v1.0.0",
-  "release_name": "A Domain Language for Specifying Controlled Methods (v1.0.0)",
-  "pdf_sha256": "ecd8519fc2a9a674bd8a4cf89f96122af76529c913e32bf880a7c842da08771a",
+  "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
+  "release_tag": "v2.0.0",
+  "release_name": "A Domain Language for Specifying Controlled Methods (v2.0.0)",
+  "pdf_sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked",
     "title_overlap"
   ],
-  "checked_at": "2026-09-24T18:29:57Z",
+  "checked_at": "2026-12-09T21:37:11Z",
   "domain": "Computational",
   "type": "Paper",
   "methods": [
@@ -111,5 +111,13 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Methods-paper template exemplar; only two worked examples (not a corpus). The abstract says units span six dimensions while the methodology and setup tables list seven.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
+  },
+  "remote_primary_pdf": {
+    "name": "Friedman_2026_Domain_692cfd4a.pdf",
+    "url": "https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content",
+    "version": "2.0.0",
+    "record_id": "24987655",
+    "bytes": 143286,
+    "sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667"
   }
 }

@@ -11,12 +11,12 @@ Audited works: 249. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | Local blocker | Works |
 | --- | ---: |
 | citation_source_evidence_unverified | 3 |
-| missing_citation_author | 11 |
+| missing_citation_author | 10 |
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 57 |
-| pdf_directory_differs_from_abstract | 187 |
+| no_selected_local_pdf | 60 |
+| pdf_directory_differs_from_abstract | 184 |
 | pdf_exceeds_byte_limit | 41 |
 
 ## Work-level findings
@@ -30,7 +30,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology](../works/Friedman2026BeforePragmatismHadName003.html) | individual work | 1653944 | pdf_directory_differs_from_abstract |
 | [The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value](../works/Friedman2026GoldenCompassLunarFlux004.html) | individual work | 708881 | pdf_directory_differs_from_abstract |
 | [Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)](../works/Friedman2026CognitiveIntegrityFrameworkFormal005.html) | individual work | — | no_selected_local_pdf |
-| [Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions](../works/Friedman2026PersonalYouTube200Livestreams006.html) | series | — | missing_citation_author, no_selected_local_pdf |
+| [Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions](../works/Friedman2026PersonalYouTube200Livestreams006.html) | series | — | no_selected_local_pdf |
 | [The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing](../works/Friedman2026DoorsPerceptionAreThreshold007.html) | individual work | 4259955 | pdf_directory_differs_from_abstract |
 | [Abstract book for: 5th Applied Active Inference Symposium](../works/Friedman20255thAppliedActiveInference008.html) | individual work | 414282 | pdf_directory_differs_from_abstract |
 | [Adaptive Basic Income (AuBI): Integrating AI, Decentralized Infrastructure, and Active Inference for Next-Generation Economic Systems](../works/Friedman2025AdaptiveBasicIncomeAuBI009.html) | individual work | 34435370 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
@@ -142,9 +142,9 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Introduction to Biology: A Generative Approach](../works/Friedman2026IntroductionBiologyGenerativeApproach117.html) | individual work | 11476276 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary](../works/Friedman2026PolicyEntanglementActiveInference119.html) | individual work | 14419275 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task](../works/Friedman2026BoundedAutoResearchTinyReproducible120.html) | individual work | 1344238 | pdf_directory_differs_from_abstract |
-| [Convergence Analysis of Gradient Descent Optimization](../works/Friedman2026ConvergenceAnalysisGradientDescent121.html) | individual work | 1731747 | pdf_directory_differs_from_abstract |
+| [Convergence Analysis of Gradient Descent Optimization](../works/Friedman2026ConvergenceAnalysisGradientDescent121.html) | individual work | — | no_selected_local_pdf |
 | [Editorial Quality at Scale: A Reproducible Prose-Review Pipeline](../works/Friedman2026EditorialQualityAtScale122.html) | individual work | 270739 | pdf_directory_differs_from_abstract |
-| [A template/ approach to Reproducible Generative Research](../works/Friedman2026TemplateApproachReproducibleGenerative123.html) | individual work | 1391795 | pdf_directory_differs_from_abstract |
+| [A template/ approach to Reproducible Generative Research](../works/Friedman2026TemplateApproachReproducibleGenerative123.html) | individual work | — | no_selected_local_pdf |
 | [Active Inference Multi-Track Exemplar](../works/Friedman2026ActiveInferenceMultiTrack124.html) | individual work | 4101185 | pdf_directory_differs_from_abstract |
 | [BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation](../works/Friedman2026BeeStackEvidenceTypedScaffold125.html) | individual work | 8059701 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [When do bugs see (infra)red?](../works/Friedman2026WhenDoBugsSee126.html) | individual work | 13895561 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
@@ -203,7 +203,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls](../works/Friedman2026MappingWilliamBlakeS179.html) | individual work | — | no_selected_local_pdf |
 | [Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation](../works/Friedman2026SortitionUpstreamNTQR180.html) | individual work | 4380836 | pdf_directory_differs_from_abstract |
 | [Exploratory Data Analysis: A Reproducible Notebook Template](../works/Friedman2026ExploratoryDataAnalysisReproducible181.html) | individual work | 158570 | pdf_directory_differs_from_abstract |
-| [A Domain Language for Specifying Controlled Methods](../works/Friedman2026DomainLanguageSpecifyingControlled182.html) | individual work | 144305 | pdf_directory_differs_from_abstract |
+| [A Domain Language for Specifying Controlled Methods](../works/Friedman2026DomainLanguageSpecifyingControlled182.html) | individual work | — | no_selected_local_pdf |
 | [Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon](../works/Friedman2026EntomologicalLawFieldMap183.html) | individual work | 1440326 | pdf_directory_differs_from_abstract |
 | [The Shape Between: A Full-Page Illustrated Storybook Template](../works/Friedman2026ShapeBetweenFullPage184.html) | individual work | 1492876 | pdf_directory_differs_from_abstract |
 | [Autopoietic Project Generation](../works/Friedman2026AutopoieticProjectGeneration185.html) | individual work | 497314 | pdf_directory_differs_from_abstract |

@@ -1,0 +1,19 @@
+{
+  "Friedman2026PersonalYouTube200Livestreams006": {
+    "num": 6,
+    "title": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
+    "source_url": "https://www.youtube.com/@danielarifriedman/playlists",
+    "final_url": "https://www.youtube.com/@danielarifriedman/playlists",
+    "observed_at": "2026-12-09T21:35:03Z",
+    "evidence": [
+      "Daniel Ari Friedman"
+    ],
+    "authors": [
+      {
+        "family": "Friedman",
+        "given": "Daniel Ari"
+      }
+    ],
+    "observation_method": "Direct HTTP 200 read of the official YouTube channel playlist page; channel title and og:title both read \"Daniel Ari Friedman\"; profile description reads \"I'm Daniel Ari Friedman — PhD ecologist, AI researcher, and co-founder of the Active Inference Instit..\""
+  }
+}
