@@ -26,6 +26,7 @@ from docxology_tools.work_visuals import (  # noqa: E402
     COVER_WIDTH,
     _looks_like_qr_or_badge,
     _split_sentences,
+    _trim_figure_margin,
     natural_image_sort_key,
     render_graphical_abstract_svg,
     render_work_cover_webp,
@@ -146,11 +147,10 @@ def test_cover_webp_and_graphical_abstract_are_deterministic_and_accessible(tmp_
     b2, meta2 = render_work_cover_webp(work, enrichment, tmp_path, resources=res)
     assert b1 == b2
     assert meta1 == meta2
-    assert meta1["width"] == COVER_WIDTH == 320
-    assert meta1["height"] == COVER_HEIGHT == 168
+    assert meta1["width"] == COVER_WIDTH == 384
+    assert meta1["height"] == COVER_HEIGHT == 202
     with Image.open(io.BytesIO(b1)) as rendered:
-        assert rendered.size == (320, 168)
-
+        assert rendered.size == (384, 202)
     svg, summary = render_graphical_abstract_svg(work, enrichment, resources=res)
     assert '<svg class="graphical-abstract-svg ga-dom-com"' in svg
     assert 'role="img"' in svg
@@ -159,8 +159,8 @@ def test_cover_webp_and_graphical_abstract_are_deterministic_and_accessible(tmp_
     assert "<script" not in svg.lower()
     assert "style=" not in svg.lower()
     assert "10.5281/zenodo.24352379" in svg
-    assert "Finite-difference fixed divisor" in svg
-    assert ">audit</text>" in svg
+    assert "Finite-difference fixed divisor audit" in svg
+    assert "RELATED (1)</text>" in svg
     assert "Visual summary" in summary
 
 
@@ -203,7 +203,7 @@ def test_repo_work_covers_manifest_and_pages_are_complete_and_clean():
         data = path.read_bytes()
         assert len(data) == entry["bytes"]
         assert hashlib.sha256(data).hexdigest() == entry["sha256"]
-        assert entry["width"] == 320 and entry["height"] == 168
+        assert entry["width"] == 384 and entry["height"] == 202
 
     sample_page = (REPO_ROOT / "works" / "Friedman2026PyCIProExactGeometry240.html").read_text("utf-8")
     assert 'class="work-cover-figure"' in sample_page
@@ -211,3 +211,12 @@ def test_repo_work_covers_manifest_and_pages_are_complete_and_clean():
     assert "assets/work-covers/Friedman2026PyCIProExactGeometry240.webp" in sample_page
     assert "assets/software-projects/py-cipro-graphical-abstract.webp" in sample_page
 
+
+def test_trim_figure_margin_crops_uniform_whitespace():
+    padded = Image.new("RGB", (400, 300), (255, 255, 255))
+    for y in range(70, 230):
+        for x in range(80, 320):
+            padded.putpixel((x, y), (30, 90, 160))
+    trimmed = _trim_figure_margin(padded)
+    assert trimmed.width < padded.width and trimmed.height < padded.height
+    assert trimmed.width >= 240 and trimmed.height >= 160

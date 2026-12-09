@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (`2026.12.09.1`) — HiDPI work covers, scientific figure extraction, software media, and visual QA polish
+
+- Upgrade per-work WebP cover cards (`code/src/work_visuals.py`, `code/orchestrators/build_work_covers.py`) from `320x168` to `384x202` (`quality=40`, `1.24 MiB` across `248` covers: `137` paper figures, `33` document plates, `30` manuscript figures, `25` structural summaries, `23` software figures), adding nearest-neighbor binary QR/seal/dark-plaque filtering, whitespace margin trimming (`_trim_figure_margin`), vector-diagram scoring/clustering (`_pdf_vector_diagram_score`, `_crop_pdf_vector_cluster`), and yearly episode bar charts for video `Series` works.
+- Extract open-licensed paper figures into `papers/*/images/` for 7 major works (`2021_KnowledgeManagementArchipelago`, `2023_TranscriptPhysicsInformationProcessing`, `2026_CrossTalk_on_the_Page`, `2026_EvolutionaryEcology`, `2026_PersistenceLinkageModel`, `2026_Rikishi`, `2026_StepByStepActiveInference`) with duplicate-watermark skipping in `code/src/paper_gallery.py`, add verified open-licensed figures and license copies (`assets/software-projects/`) for `markdown_decision_process`, `template-pitch-deck`, and `template_redacted_report`, and extend `build_work_pages.py` DOI-to-software linking.
+- Improve graphical abstract SVG typography, responsive light-mode contrast, `.meta-pills` layout, domain recent-work cover thumbnails, and Synergetics cover thumbnails (`build_domain_pages.py`, `sync_publications_html.py`, `style.css`), while centralizing `compact_html_whitespace` in `code/src/site_nav.py` across work, software project, and artwork pages to hold the bounded Pages artifact below the `930 MiB` budget (`928.16 MiB` growth manifest / `929.3 MiB` assembled projection).
+- Refresh `reports/external_links_2026-12-09.json` and `reports/external_links_triage_2026-12-09.*` (`999/1194 ok`, zero 404s) and bump release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.09.1` / `0.5.1`.
+
 ## 2026-12-09 (`2026.12.09`) — Per-work visual covers, graphical abstracts, and figure galleries
 
 - Add `code/src/work_visuals.py` and `code/orchestrators/build_work_covers.py` to generate deterministic 320x168 WebP cover thumbnails (`assets/work-covers/*.webp`, `data/work-covers-manifest.json`, 248 covers / 0.95 MiB across 133 paper figures, 45 document plates, 35 structural summaries, 25 manuscript figures, and 10 software figures) with QR/icon-badge filtering, domain typography, and metadata/anchor chips.

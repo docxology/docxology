@@ -16,7 +16,6 @@ Outputs (all renderer-owned, marked with ``ARTWORK_PAGE_MARKER``):
   ``pages/ART_COLLECTIONS.md`` (CollectionPage + ItemList JSON-LD).
 - ``data/artwork-pages-manifest.json`` — stable ownership manifest used for
   orphan detection (pruning stays a manual ``--prune-owned`` action).
-
 This mirrors ``build_video_pages.py``/``build_work_pages.py`` conventions:
 shared nav/breadcrumb/social rendering from ``docxology_tools.site_nav``, the
 interactive-layer script tags, and a byte-stable ``--check`` mode. Page CSS
@@ -83,6 +82,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     INTERACTIVE_SCRIPTS,
     MENU_ESC_SCRIPT,
     clip_description,
+    compact_html_whitespace,
     render_breadcrumb,
     render_nav,
     social_meta_tags,
@@ -537,7 +537,8 @@ def render_collection_page(
 def _page_shell(*, head: str, body: str, breadcrumb_html: str = "") -> str:
     """Shared DOCTYPE/nav/footer wrapper. Page CSS lives in style.css once —
     944 per-artwork pages must not duplicate it inline (artifact budget)."""
-    return f"""<!DOCTYPE html>
+    return compact_html_whitespace(
+        f"""<!DOCTYPE html>
 {ARTWORK_PAGE_MARKER}
 <html lang="en">
 {head}
@@ -551,6 +552,7 @@ def _page_shell(*, head: str, body: str, breadcrumb_html: str = "") -> str:
 </body>
 </html>
 """
+    )
 
 
 def render_manifest(paths: set[str]) -> str:

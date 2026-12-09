@@ -37,11 +37,11 @@ from docxology_tools.site_nav import (  # noqa: E402
     breadcrumb_jsonld_script,
     canonical_work_key,
     clip_description,
+    compact_html_whitespace as _compact_html_whitespace,
     domain_page_href,
     render_breadcrumb,
     render_nav,
 )
-
 from docxology_tools.report_paths import generated_timestamp  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_html  # noqa: E402
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
@@ -60,7 +60,7 @@ from docxology_tools.work_visuals import (  # noqa: E402
     software_media_for_work,
 )
 from docxology_tools.software_project_pages import software_project_path_from_fragment  # noqa: E402
-from docxology_tools.software_table import iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
+from docxology_tools.software_table import MARKDOWN_LINK_RE, iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
 from docxology_tools.citation_metadata import (  # noqa: E402
     citation_evidence_gap,
     journal_fields,
@@ -110,8 +110,8 @@ def _cover_image_meta(work: dict) -> tuple[str, int, int]:
     if cover and cover.get("path"):
         return (
             f"https://danielarifriedman.com/{cover['path']}",
-            int(cover.get("width") or 360),
-            int(cover.get("height") or 189),
+            int(cover.get("width") or 384),
+            int(cover.get("height") or 202),
         )
     return "https://danielarifriedman.com/og-publications.jpg", 1200, 630
 
@@ -1507,7 +1507,7 @@ def render_work_page(work: dict) -> str:
         cover_figure = (
             f'<figure class="work-cover-figure">'
             f'<img src="../{h(cover["path"])}" alt="Visual cover card for {h(work["title"])}" '
-            f'width="{int(cover.get("width") or 320)}" height="{int(cover.get("height") or 168)}" decoding="async">'
+            f'width="{int(cover.get("width") or 384)}" height="{int(cover.get("height") or 202)}" decoding="async">'
             f"<figcaption>{h(cap_text)}</figcaption></figure>"
         )
     hero_inner = f"""        <div class="work-hero-copy">
@@ -1691,6 +1691,7 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
     visible = source_paths(REPO_ROOT)
     citations = load_bibtex_entries()
     software_by_paper: dict[str, list[tuple[str, str]]] = {}
+    software_by_doi: dict[str, list[tuple[str, str]]] = {}
     software_by_repo: dict[str, tuple[str, str]] = {}
     software_rows_by_fragment: dict[str, Any] = {}
     for row in iter_software_rows():
@@ -1702,19 +1703,29 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
             software_by_repo[row.url.rstrip("/").casefold()] = project
             if path:
                 software_by_paper.setdefault(path, []).append(project)
-    works = [
-        {
-            **work,
-            "_resources": PaperResources.load(
-                REPO_ROOT, work.get("docs_path", ""), visible
-            ),
-            "_bibtex": citations.get(work["citation_key"], ""),
-            "_catalog_software": software_by_paper.get(
-                work.get("docs_path", "").rstrip("/") + "/", ()
-            ),
-        }
-        for work in load_works()
-    ]
+            for _lbl, link_url in MARKDOWN_LINK_RE.findall(row.description_raw):
+                doi_match = re.fullmatch(r"https://doi\.org/(10\.\d{4,9}/[^\s]+)", link_url, re.I)
+                if doi_match:
+                    software_by_doi.setdefault(doi_match[1].casefold(), []).append(project)
+    works = []
+    for work in load_works():
+        linked: list[tuple[str, str]] = list(
+            software_by_paper.get(work.get("docs_path", "").rstrip("/") + "/", ())
+        )
+        if doi := work.get("doi"):
+            for project in software_by_doi.get(str(doi).casefold(), ()):
+                if project not in linked:
+                    linked.append(project)
+        works.append(
+            {
+                **work,
+                "_resources": PaperResources.load(
+                    REPO_ROOT, work.get("docs_path", ""), visible
+                ),
+                "_bibtex": citations.get(work["citation_key"], ""),
+                "_catalog_software": tuple(linked),
+            }
+        )
     enrichments = enrichment_map(works, visible_paths=visible)
     works = [
         {**work, "enrichment": enrichments.get(work["citation_key"], {})}
@@ -1758,34 +1769,6 @@ def _enrichment_payload(
         "works": enrichments,
     }
 
-
-def _compact_html_whitespace(text: str) -> str:
-    """Trim template indentation on HTML lines while keeping CSS/JS/breadcrumb verbatim."""
-    out: list[str] = []
-    raw_close = ""
-    for line in text.splitlines():
-        stripped = line.lstrip(" ")
-        if raw_close:
-            out.append(line)
-            if raw_close in stripped:
-                raw_close = ""
-            continue
-        if "<style" in stripped and "</style>" not in stripped:
-            raw_close = "</style>"
-            out.append(line)
-        elif "<script" in stripped and "</script>" not in stripped:
-            raw_close = "</script>"
-            out.append(line)
-        elif 'class="breadcrumb"' in stripped and "</nav>" not in stripped:
-            raw_close = "</nav>"
-            out.append(line)
-        elif not stripped:
-            continue
-        elif stripped.startswith("<"):
-            out.append(stripped)
-        else:
-            out.append(line)
-    return "\n".join(out) + ("\n" if text.endswith("\n") else "")
 
 def _render_from_context(
     works: list[dict], enrichments: dict[str, dict], generated_at: str | None = None
