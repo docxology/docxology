@@ -1566,25 +1566,20 @@ section h2:hover .anchor-link,
     .section-header h2 { color: var(--text-primary); }
     .section-header p, .page-hero .sub, .domain-hero p { color: var(--text-secondary); }
     /* .section-alt keeps its hardcoded #090909 dark band in light mode, so
-       its headers keep light ink (inverse of the plain-section rule above). */
+       its headers and plain links inside keep high-contrast light ink. */
     .section-alt .section-header h2 { color: #f4f1ea; }
-    .section-alt .section-header p { color: #cfc9bd; }
-    /* The art feature box and art cards keep their hardcoded #0a0a0a/#0b0b0b
-       press plates by design; keep light ink on them (same treatment as the
-       art-page nav strip above). */
-    .art-card .card-title, .art-card .card-num { color: #f4f1ea; }
-    .art-card .card-detail { color: #cfc9bd; }
-    .art-highlight .hl-label { color: #f4f1ea; }
-    .art-highlight .hl-sub { color: #cfc9bd; }
+    .section-alt .section-header p, .section-alt > p { color: #cfc9bd; }
 
     /* Hidden-by-default overlays must not expose focusable content (axe aria-hidden-focus). */
     .tts-panel, .shortcuts-overlay { visibility: hidden; transition: visibility 0s .25s, transform .25s ease, opacity .25s ease; }
     .tts-panel.tts-open, .shortcuts-overlay.shortcuts-open { visibility: visible; transition: transform .25s ease, opacity .25s ease; }
+    .ga-dom-fep { --ga-accent: #b32419; --ga-accent2: #7a5c10; }
     .ga-dom-ent { --ga-accent: #7a5c10; --ga-accent2: #664900; }
     .ga-dom-com { --ga-accent: #1d5789; --ga-accent2: #7a5c10; }
     .ga-dom-art { --ga-accent: #222226; --ga-accent2: #b32419; }
     .ga-dom-bio { --ga-accent: #17663e; --ga-accent2: #7a5c10; }
     .ga-dom-med { --ga-accent: #7a5c10; --ga-accent2: #1d5789; }
+    .ga-dom-aii { --ga-accent: #b32419; --ga-accent2: #1d5789; }
     .ga-dom-sec { --ga-accent: #b32419; --ga-accent2: #4c4a46; }
     .ga-dom-oth { --ga-accent: #4c4a46; --ga-accent2: #b32419; }
     .ga-panel, .gpn { fill: #f4f1ea; }
@@ -1938,4 +1933,45 @@ section h2:hover .anchor-link,
 @media (max-width: 600px) {
     .work-year-list li:has(.work-year-thumb) { grid-template-columns: 1fr; }
     .work-year-thumb { grid-row: auto; max-width: 320px; }
+}
+
+/* ── Hero meta-pills layout & decorative plate polish (all schemes) ── */
+.meta-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .5rem;
+    margin-top: 1.15rem;
+}
+.meta-pills .pill {
+    display: inline-flex;
+    align-items: center;
+    padding: .35rem .72rem;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    font-size: .74rem;
+    line-height: 1.3;
+    text-decoration: none;
+}
+.meta-pills .pill.gold {
+    border-color: var(--gold-40);
+    color: var(--gold);
+}
+.meta-pills a.pill:hover {
+    border-color: var(--border-hover);
+    color: var(--text-primary);
+}
+.publications-page .page-hero::after { display: none; }
+.mini-card ul .synergetics-work-item {
+    display: grid;
+    grid-template-columns: 128px minmax(0, 1fr);
+    gap: .75rem;
+    align-items: center;
+    list-style: none;
+    padding: .35rem 0;
+}
+.mini-card ul .synergetics-work-item .work-row-thumb { width: 128px; }
+@media (max-width: 520px) {
+    .mini-card ul .synergetics-work-item { grid-template-columns: 1fr; }
 }

@@ -486,3 +486,32 @@ def render_nav_domain(*, active: str = "domains", depth: int = 0) -> str:
 def render_nav_compact(*, depth: int = 1) -> str:
     """Compact nav for work detail pages — same manifest shell, no default active."""
     return _render_nav_shell(active="", depth=depth)
+
+
+def compact_html_whitespace(text: str) -> str:
+    """Trim template indentation on HTML tag lines while keeping CSS, JS, and breadcrumbs verbatim."""
+    out: list[str] = []
+    raw_close = ""
+    for line in text.splitlines():
+        stripped = line.lstrip(" ")
+        if raw_close:
+            out.append(line)
+            if raw_close in stripped:
+                raw_close = ""
+            continue
+        if "<style" in stripped and "</style>" not in stripped:
+            raw_close = "</style>"
+            out.append(line)
+        elif "<script" in stripped and "</script>" not in stripped:
+            raw_close = "</script>"
+            out.append(line)
+        elif 'class="breadcrumb"' in stripped and "</nav>" not in stripped:
+            raw_close = "</nav>"
+            out.append(line)
+        elif not stripped:
+            continue
+        elif stripped.startswith("<"):
+            out.append(stripped)
+        else:
+            out.append(line)
+    return "\n".join(out) + ("\n" if text.endswith("\n") else "")

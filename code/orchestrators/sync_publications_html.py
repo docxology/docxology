@@ -449,7 +449,7 @@ def replace_recent_works(html_content: str, works: dict[int, dict]) -> str:
         cover = covers.get(key)
         img_html = (
             f'<img src="{html.escape(cover["path"], quote=True)}" alt="Cover" aria-hidden="true" '
-            f'width="{int(cover.get("width") or 320)}" height="{int(cover.get("height") or 168)}" '
+            f'width="{int(cover.get("width") or 384)}" height="{int(cover.get("height") or 202)}" '
             f'loading="lazy" decoding="async">'
             if cover and cover.get("path")
             else ""
