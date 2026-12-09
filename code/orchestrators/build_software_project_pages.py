@@ -34,6 +34,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     breadcrumb_list_jsonld,
     canonical_work_key,
     clip_description,
+    compact_html_whitespace,
     render_breadcrumb,
     render_nav,
     social_meta_tags,
@@ -392,8 +393,9 @@ def render_page(
         "INTERACTIVE_SCRIPTS": INTERACTIVE_SCRIPTS,
         "MENU_ESC_SCRIPT": MENU_ESC_SCRIPT,
     }
-    return re.sub(r"\{\{([A-Z_]+)\}\}", lambda match: fields[match[1]], template)
-
+    return compact_html_whitespace(
+        re.sub(r"\{\{([A-Z_]+)\}\}", lambda match: fields[match[1]], template)
+    )
 
 def render_outputs(root: Path = REPO_ROOT) -> dict[Path, str]:
     template = (root / TEMPLATE_PATH).read_text(encoding="utf-8")

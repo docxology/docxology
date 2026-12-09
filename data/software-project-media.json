@@ -30,9 +30,9 @@
         "license_source": "https://github.com/docxology/Cascadian_Synergetics/blob/6e45e00aa744ce2a95f56e363c36ded32aaad5e1/LICENSE",
         "license_path": "assets/software-projects/licenses/cascadian-synergetics.txt",
         "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
-        "width": 1440,
-        "height": 900,
-        "sha256": "791dfa54fe65a891d6ec0710e2c00dda187a6e9ce9181e500cf8d61cc8c8b024",
+        "width": 1080,
+        "height": 675,
+        "sha256": "c98c3e8a5630dfeeebe9185bd9cc46a656d9d79dd4ee5f2aa04d3433d5e94f60",
         "source_sha256": "6778d3b995406b13ddc1df4e173dd22674e4aabcf58bd21fd6c9dff054757950"
       },
       {
@@ -50,9 +50,9 @@
         "license_source": "https://github.com/docxology/h3-dymaxion/blob/90cf4cebbde493521f62861540dcb40287d786cf/LICENSE",
         "license_path": "assets/software-projects/licenses/h3-dymaxion.txt",
         "attribution": "Copyright (c) 2024 H3-Dymaxion Contributors",
-        "width": 1440,
-        "height": 552,
-        "sha256": "18a24cddd3bd36f34018f2b662469430561cac0ef6a92103de453aeef8f1feb3",
+        "width": 1080,
+        "height": 414,
+        "sha256": "ba18c48876c94cb79db9c340ec3a1172db2b461ae0ba7f48dc00f00a657f3e18",
         "source_sha256": "fbe49072112fec408b9e84f850adb835826e21c5a715026cbe7594e7261230e8"
       }
     ],
@@ -66,9 +66,9 @@
         "license_source": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/blob/574a43ed25670d52e1e6c0a8418ab25cb2f47041/LICENSES/CC-BY-4.0.txt",
         "license_path": "assets/software-projects/licenses/gnn.txt",
         "attribution": "Copyright 2023–2026 Daniel Ari Friedman",
-        "width": 1440,
-        "height": 625,
-        "sha256": "4d70404b9ece9166345b1bc9a195ae6253aa0e56aa9ee8b76a498f57a5b912a0",
+        "width": 1080,
+        "height": 469,
+        "sha256": "35ebbd4b280ae6cd77ff83f84f3e016193913fa16bfd75962837e3273fd1fb4f",
         "source_sha256": "5061f8713737f4efc76299f1808deb544b0b73b92b1e2138a4f04ea8ae71c189"
       }
     ],
@@ -82,9 +82,9 @@
         "license_source": "https://github.com/docxology/py-CIPro/blob/2d1dc2eef1a2ba9777b488a0c8617ec1a19e271c/LICENSE",
         "license_path": "assets/software-projects/licenses/py-cipro.txt",
         "attribution": "Daniel Ari Friedman, py-CIPro v0.9.3",
-        "width": 1440,
-        "height": 967,
-        "sha256": "ca53cc006bc5c2fd5be6f926ed51fee4ac7b103940f72ae2664146930677ff92",
+        "width": 1080,
+        "height": 725,
+        "sha256": "2b3e4213483df17c99d2cdcd318191a64276220c47dd2ef40bc82dd031393c63",
         "source_sha256": "05e13e6812be405b9a69ee221e2e5c3f91148c9d69791dcef6edf5038fa2e8fe"
       }
     ],
@@ -123,9 +123,9 @@
         "license_source": "https://github.com/docxology/SEMWEFT/blob/be53f7810d591aa10cc7dc74ebd43ac75e33dc79/LICENSE",
         "license_path": "assets/software-projects/licenses/semweft.txt",
         "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
-        "width": 1280,
-        "height": 1441,
-        "sha256": "3c158e209ff7010f0dbbf9529af0a46f28385557a11b1e6651128a106dd2e95b",
+        "width": 1080,
+        "height": 1216,
+        "sha256": "a5af90c9f7b78c59f358cfe891cfe22aeea68f67449bd20bce97d36373c7c665",
         "source_sha256": "b0aadd3748cf09085ca71e653f864aea1f6ebd83100191e8632318fe2c7afa50"
       }
     ],
@@ -139,9 +139,9 @@
         "license_source": "https://github.com/ActiveInferenceInstitute/Active_Chessference/blob/942aa1cc44fd61e5d3fdaf49eb3f7f5bc7ac96f8/LICENSE",
         "license_path": "assets/software-projects/licenses/active-chessference.txt",
         "attribution": "Copyright (c) 2026 Active Inference Institute",
-        "width": 1200,
-        "height": 926,
-        "sha256": "7929bc87ac6eca3eab046b90bade7777348a2b3f99f9570daeccb79458d5ed95",
+        "width": 1080,
+        "height": 833,
+        "sha256": "216bb8489f4c29a071255e7b859834834d06544ea6a5607bad6a84c22d4a61b7",
         "source_sha256": "1e642f94f37036ab36f867b136bdd7c12088fac79d3268071f5501bb5f403ef3"
       }
     ],
@@ -155,16 +155,26 @@
         "license_source": "https://github.com/ActiveInferenceInstitute/Active_Cardference/blob/aa783d8f8cf1ec6d39bdfe10759f4b7cc1d0f1dc/LICENSE",
         "license_path": "assets/software-projects/licenses/active-cardference.txt",
         "attribution": "Copyright (c) 2026 Active Inference Institute and Active_Cardference contributors",
-        "width": 1150,
-        "height": 1304,
-        "sha256": "fa8e7fef988db98fb930beaced755274a90939c3f7cd3e782fec18837f967a41",
+        "width": 1080,
+        "height": 1225,
+        "sha256": "62d9004fc3d51f56be2ebab486835d960c1fb48d4c449894c14b2ef8faccb92d",
         "source_sha256": "7244e35c34cd9879fff8139e4337e2ebb3986402ce133daa2a214471ae5b7824"
       }
     ],
     "docxology/CallSigner": [
       {
-        "source": "https://github.com/docxology/CallSigner/blob/ffc76a4b4955363c9ab169dfdfa6fc74f87d928d/docs/figures/graphical-abstract.svg",
-        "caption": "CallSigner graphical abstract tracing scoped UUIDv7 code derivation, checksum decoding, and pinned offline registry resolution."
+        "path": "assets/software-projects/callsigner-graphical-abstract.webp",
+        "source": "https://github.com/docxology/CallSigner/blob/15e04eb41e4d0f865de57a129d1f1e2e58f5dc2e/docs/figures/graphical-abstract.svg",
+        "alt": "CallSigner graphical abstract showing UUIDv7 bit layout, checksum decode stages, and verified offline resolution.",
+        "caption": "Graphical abstract tracing CallSigner scoped UUIDv7 code derivation, checksum decoding, and pinned offline registry resolution.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/CallSigner/blob/15e04eb41e4d0f865de57a129d1f1e2e58f5dc2e/LICENSE",
+        "license_path": "assets/software-projects/licenses/callsigner.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 1080,
+        "height": 998,
+        "sha256": "8bd234ad04039e40caf66ba4a022f7392e407cccebf8a1abfd805541c401b0cf",
+        "source_sha256": "72736804db51749c6b05a7b55b52c3d79b1d39b0246a3f1f2ca0aad88e2d8508"
       },
       {
         "source": "https://github.com/docxology/CallSigner/blob/ffc76a4b4955363c9ab169dfdfa6fc74f87d928d/docs/figures/lookup-tradeoff.svg",
@@ -173,8 +183,194 @@
     ],
     "docxology/OPH-FEP-Synergetics": [
       {
-        "source": "https://github.com/docxology/OPH-FEP-Synergetics/blob/052f7eaf28b29ea8fba62cf908988bb26fff8bea/docs/overview.svg",
-        "caption": "Overview diagram of executable correspondences across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics."
+        "path": "assets/software-projects/oph-fep-overview.webp",
+        "source": "https://github.com/docxology/OPH-FEP-Synergetics/blob/6e65c4fb3b68c99eef21b255165786026086fd9d/docs/overview.svg",
+        "alt": "Three-column correspondence overview across Observer Patch Holography, the Free Energy Principle, and Synergetics.",
+        "caption": "Overview schematic mapping executable correspondences across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/OPH-FEP-Synergetics/blob/6e65c4fb3b68c99eef21b255165786026086fd9d/LICENSE",
+        "license_path": "assets/software-projects/licenses/oph-fep-synergetics.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 1080,
+        "height": 529,
+        "sha256": "48a3c4c935f86633e0eec79b14de68cb5d2e4be64a143d6432860597fab17893",
+        "source_sha256": "8216e2b3d692aeb82834ba1f9c541395112344deafb00058f6c19a6e6be5aae5"
+      }
+    ],
+    "ActiveInferenceInstitute/FEP_Evolution": [
+      {
+        "path": "assets/software-projects/fep-evolution-hopf.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/FEP_Evolution/blob/04bca8ad038aeb2157ec8107b158418af954102c/actinf_varsynth/python_bindings/hopf_bifurcation_limit_cycle.png",
+        "alt": "Hopf bifurcation limit-cycle phase portrait and time-series diagnostics from FEP_Evolution.",
+        "caption": "Hopf bifurcation and limit-cycle trajectory diagnostics from the FEP_Evolution dynamical simulation suite.",
+        "license": "Apache-2.0",
+        "license_source": "https://github.com/ActiveInferenceInstitute/FEP_Evolution/blob/04bca8ad038aeb2157ec8107b158418af954102c/LICENSE",
+        "license_path": "assets/software-projects/licenses/fep-evolution.txt",
+        "attribution": "Copyright (c) 2026 Active Inference Institute",
+        "width": 1080,
+        "height": 454,
+        "sha256": "fc699a9f8dc3f2f5b16abb8ee655c4f0436226e43cf2b1a58ff25d4f1f2bf048",
+        "source_sha256": "df5bd93b209878e7f1588467f63f7670ce1c439a09c735f046c1f5286845fbe4"
+      }
+    ],
+    "ActiveInferenceInstitute/ActiveBlockference": [
+      {
+        "path": "assets/software-projects/activeblockference-loop.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/ActiveBlockference/blob/8bdac0318dbef9ebde3a70c436c036cd23076042/docs/manuscript/figures/fig1_active_inference_loop.png",
+        "alt": "Block diagram of the ActiveBlockference perception-action simulation loop in cadCAD.",
+        "caption": "ActiveBlockference cadCAD perception-action simulation loop linking external states, observation maps, and belief updates.",
+        "license": "MIT",
+        "license_source": "https://github.com/ActiveInferenceInstitute/ActiveBlockference/blob/8bdac0318dbef9ebde3a70c436c036cd23076042/LICENSE",
+        "license_path": "assets/software-projects/licenses/activeblockference.txt",
+        "attribution": "Copyright (c) 2022–2026 Active Inference Institute",
+        "width": 1080,
+        "height": 362,
+        "sha256": "9d72ffeff09e395b97d5b57aecde2ad05a24c326f2e1d4900b94a843002a8e63",
+        "source_sha256": "d3959821d500afb071a5ff38234e8652fc30a52eadb2afa07649f09ebaf6898a"
+      }
+    ],
+    "ActiveInferenceInstitute/active_inference_battleship": [
+      {
+        "path": "assets/software-projects/battleship-graphical-abstract.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/blob/fcf020497407df0c33ad72ed8e2882065fc4ec42/docs/manuscript/figures/graphical-abstract.png",
+        "alt": "Graphical abstract comparing observation models, belief grids, and expected free energy policy selection for Battleship.",
+        "caption": "Graphical abstract for GNN-based Active Inference in Battleship across Bayesian belief updates and expected free energy scoring.",
+        "license": "CC-BY-4.0",
+        "license_source": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/blob/fcf020497407df0c33ad72ed8e2882065fc4ec42/LICENSE-CONTENT.md",
+        "license_path": "assets/software-projects/licenses/active-inference-battleship.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman and Active Inference Institute",
+        "width": 1080,
+        "height": 759,
+        "sha256": "bc264d0d95a884d255294e17d077d57330083aa1c81801a958638a0402a18d04",
+        "source_sha256": "3aaf8c5ce976183ede34ca4a7108fe8fb26685450417a27aa4007994252e9ec8"
+      }
+    ],
+    "ActiveInferenceInstitute/Symposium": [
+      {
+        "path": "assets/software-projects/symposium-catechism-network.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/Symposium/blob/fed947059b807a11e273d84ba184cf8ed462e199/archive/ism_stream/ISM_Stream/Visualizations/catechism_proposals/catechism_proposals_term_network.png",
+        "alt": "Force-directed network graph clustering Active Inference Symposium proposal terms.",
+        "caption": "Topic and term co-occurrence network visualization from the Applied Active Inference Symposium archive.",
+        "license": "MIT",
+        "license_source": "https://github.com/ActiveInferenceInstitute/Symposium/blob/fed947059b807a11e273d84ba184cf8ed462e199/LICENSE",
+        "license_path": "assets/software-projects/licenses/symposium.txt",
+        "attribution": "Copyright (c) 2022–2026 Active Inference Institute",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "725e3998c8b1aa3768cbdfb5b4b807d72d0b373aae43f38dd605f302f00726bb",
+        "source_sha256": "7a7a3c53967fd5574e02d3b5cd51f507f54194d541c23c46e6a555774e5b976c"
+      }
+    ],
+    "docxology/mdkv": [
+      {
+        "path": "assets/software-projects/mdkv-graphical-abstract.webp",
+        "source": "https://github.com/docxology/mdkv/blob/b077eaedf4848225dbddeb142db1078cd6450304/docs/manuscript/figures/mdkv-graphical-abstract.svg",
+        "alt": "MDKV three-stage container workflow diagram: author once, package verifiable tracks, compose audience views.",
+        "caption": "MDKV architecture comparing canonical markdown narrative, packaged ZIP tracks, and audience-scoped views.",
+        "license": "Apache-2.0",
+        "license_source": "https://github.com/docxology/mdkv/blob/b077eaedf4848225dbddeb142db1078cd6450304/LICENSE",
+        "license_path": "assets/software-projects/licenses/mdkv.txt",
+        "attribution": "Copyright (c) 2025–2026 Daniel Ari Friedman",
+        "width": 1080,
+        "height": 465,
+        "sha256": "0d749784b51627633e74b5abc8ef0a99841913eae272a16eafa74434fa9da2fb",
+        "source_sha256": "5a3cca05cef35da1b0c370451186a6167575137181736f0b8f592d9c9a767787"
+      }
+    ],
+    "docxology/p3if": [
+      {
+        "path": "assets/software-projects/p3if-domain-network.webp",
+        "source": "https://github.com/docxology/p3if/blob/e05efa385893e0a6c4d0b54a9893c126024a61ca/tests/visualization/test_output/test_comparison_dashboard/domain_network.png",
+        "alt": "P3IF domain interaction network visualization connecting weighted nodes across domains.",
+        "caption": "Domain interaction network generated by P3IF linking Properties, Processes, and Perspectives across structured frameworks.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/p3if/blob/e05efa385893e0a6c4d0b54a9893c126024a61ca/LICENSE",
+        "license_path": "assets/software-projects/licenses/p3if.txt",
+        "attribution": "Copyright (c) 2023–2026 P3IF Contributors",
+        "width": 1080,
+        "height": 715,
+        "sha256": "e0a0d97c126d27b97b3b26c5e3fd93be0618875ef61aa15628545b8559d19a8a",
+        "source_sha256": "39dd2a4c8024b2cd1c2075bacb676002d3d12e26f4a333b1d2c9a1e6f67dc3ce"
+      }
+    ],
+    "docxology/ActiveInferenceSynthetic": [
+      {
+        "path": "assets/software-projects/active-inference-synthetic-abstract.webp",
+        "source": "https://github.com/docxology/ActiveInferenceSynthetic/blob/c3d1ff32900fb7729c3d826074482eff045a0882/docs/graphical_abstract.png",
+        "alt": "Graphical abstract contrasting equilibrium and non-equilibrium steady states across GNN, synthetic, and formalization layers.",
+        "caption": "Graphical abstract contrasting equilibrium detailed balance against non-equilibrium steady-state circulation under Active Inference.",
+        "license": "CC-BY-4.0",
+        "license_source": "https://github.com/docxology/ActiveInferenceSynthetic/blob/c3d1ff32900fb7729c3d826074482eff045a0882/LICENSE",
+        "license_path": "assets/software-projects/licenses/active-inference-synthetic.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 1080,
+        "height": 982,
+        "sha256": "aa5a58654780d2997f05d07b132f3267d0974e1dd54ef0bc468dfed7575df3e7",
+        "source_sha256": "61141905b0eea85d415bc44f97690637b8f2e0b1a5e010fa5c861f79c5b8aa6e"
+      }
+    ],
+    "ActiveInferenceInstitute/fep_formal": [
+      {
+        "path": "assets/software-projects/fep-formal-graphical-abstract.webp",
+        "source": "https://github.com/ActiveInferenceInstitute/fep_formal/blob/d30d0f46c080133283eaafd06f518a26845c7a70/docs/manuscript/assets/graphical-abstract.png",
+        "alt": "Architecture diagram from GNN authoring inputs through generated catalog and Lean 4/Mathlib verification to fail-closed receipts.",
+        "caption": "Workflow architecture connecting GNN-typed authoring inputs to Lean 4 and Mathlib theorem verification.",
+        "license": "CC-BY-4.0",
+        "license_source": "https://github.com/ActiveInferenceInstitute/fep_formal/blob/d30d0f46c080133283eaafd06f518a26845c7a70/LICENSE",
+        "license_path": "assets/software-projects/licenses/fep-formal.txt",
+        "attribution": "Copyright (c) 2026 Active Inference Institute",
+        "width": 1080,
+        "height": 720,
+        "sha256": "02a2706ccb3dfb622b75811bf679f8b3bb76c95d7dae23c9dcaaa2883701ce0a",
+        "source_sha256": "30bd427f4de44042d237ad802518ef34d87741656727481bd6365dfab2871c16"
+      }
+    ],
+    "docxology/markdown_decision_process": [
+      {
+        "path": "assets/software-projects/markdown-decision-process-metrics.webp",
+        "source": "https://github.com/docxology/markdown_decision_process/blob/1011bf9ee9e80d35827faccaa13209c8c127ecf6/examples/visualization_output/document_metrics_comparison.png",
+        "alt": "Comparative bar chart of readability, information density, and structural balance across document types.",
+        "caption": "Document metrics comparison from the Markdown Decision Process visualization suite (technical doc, blog post, research paper).",
+        "license": "CC-BY-NC-SA-4.0",
+        "license_source": "https://github.com/docxology/markdown_decision_process/blob/1011bf9ee9e80d35827faccaa13209c8c127ecf6/LICENSE",
+        "license_path": "assets/software-projects/licenses/markdown-decision-process.txt",
+        "attribution": "Copyright (c) 2025 Daniel Ari Friedman",
+        "width": 1080,
+        "height": 720,
+        "sha256": "2f606c6489687a8dc63c5e34e374a74be1413fd0b3eac5f02aef0bd0e372afde",
+        "source_sha256": "6e3ba281a58425fa897003ea4beccc6f06bbbe78c36438654cb9f371de3d7b22"
+      }
+    ],
+    "docxology/template-pitch-deck": [
+      {
+        "path": "assets/software-projects/template-pitch-deck-architecture.webp",
+        "source": "https://github.com/docxology/template-pitch-deck/blob/c609ebb03258e03b1be403bc2b57bd99c6b84f96/output/figures/two_layer_architecture.png",
+        "alt": "Two-layer architecture diagram linking reusable infrastructure modules and project-specific exemplar pitch decks.",
+        "caption": "Two-layer architecture diagram separating reusable rendering/validation/provenance modules from project pitch-deck layers.",
+        "license": "MIT",
+        "license_source": "https://github.com/docxology/template-pitch-deck/blob/c609ebb03258e03b1be403bc2b57bd99c6b84f96/LICENSE",
+        "license_path": "assets/software-projects/licenses/template-pitch-deck.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 703,
+        "height": 804,
+        "sha256": "cd993ff6bbd774def4f513600f3189d6a28e096da10874f6521a62b73ed77bc0",
+        "source_sha256": "b95a5bd417d23336bad54853c187ee5ff58af7177594cec33abefd8e31df5d8b"
+      }
+    ],
+    "docxology/template_redacted_report": [
+      {
+        "path": "assets/software-projects/template-redacted-report-flow.webp",
+        "source": "https://github.com/docxology/template_redacted_report/blob/8aef779febf07d648f0c8fc755dc88a2aa578eef/output/figures/redaction_flow.png",
+        "alt": "Two-layer disclosure control and visual proof pipeline spanning classification ceiling checks, TPM sealing, and four redaction styles.",
+        "caption": "Disclosure control and visual proof pipeline from source-protection validation through sanitized release audit.",
+        "license": "CC-BY-4.0",
+        "license_source": "https://github.com/docxology/template_redacted_report/blob/8aef779febf07d648f0c8fc755dc88a2aa578eef/LICENSE",
+        "license_path": "assets/software-projects/licenses/template-redacted-report.txt",
+        "attribution": "Copyright (c) 2026 Daniel Ari Friedman",
+        "width": 1080,
+        "height": 583,
+        "sha256": "677154054bc81803004ab91f1a31675f6266ba6656b835478e6c455d8117ba02",
+        "source_sha256": "e603e2898eb04719ccef9077c2bc988dcd04d838c9182f76f4adf988c73adeca"
       }
     ]
   }

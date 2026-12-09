@@ -88,6 +88,12 @@ def series_hub_summary(repo_root: Path, citation_key: str, *, limit: int = 8) ->
     if not valid:
         return None
     dates = sorted(d for v in valid if (d := _iso_day(str(v.get("upload_date", "")))))
+    yearly_counts: dict[str, int] = {}
+    for v in valid:
+        day = _iso_day(str(v.get("upload_date", "")))
+        if day:
+            yr = day[:4]
+            yearly_counts[yr] = yearly_counts.get(yr, 0) + 1
     ordered = sorted(
         valid,
         key=lambda v: (str(v.get("upload_date", "")), str(v.get("id", ""))),
@@ -112,6 +118,7 @@ def series_hub_summary(repo_root: Path, citation_key: str, *, limit: int = 8) ->
         "span_start": dates[0] if dates else "",
         "span_end": dates[-1] if dates else "",
         "transcript_count": transcript_count,
+        "yearly_counts": dict(sorted(yearly_counts.items())),
         "recent": recent,
         "payload_rel": spec.payload_rel,
     }

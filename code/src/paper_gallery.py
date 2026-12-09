@@ -40,8 +40,19 @@ def figure_gallery_html(
     ordered = sorted(images, key=natural_image_sort_key)
     if work_page:
         under_cap = [img for img in ordered if img.stat().st_size <= WORK_PREVIEW_MAX_BYTES]
-        substantial = [img for img in under_cap if not _is_tiny_or_strip_image(img)]
-        decorative = [img for img in under_cap if _is_tiny_or_strip_image(img)]
+        # Skip duplicate watermarks/logos when a paper extracts dozens of slides
+        seen_digests: set[str] = set()
+        unique: list[Path] = []
+        for img in under_cap:
+            if len(under_cap) >= 10:
+                import hashlib
+                hv = hashlib.sha256(img.read_bytes()).hexdigest()
+                if hv in seen_digests:
+                    continue
+                seen_digests.add(hv)
+            unique.append(img)
+        substantial = [img for img in unique if not _is_tiny_or_strip_image(img)]
+        decorative = [img for img in unique if _is_tiny_or_strip_image(img)]
         thumbs = tuple(islice([*substantial, *decorative], WORK_PREVIEW_LIMIT))
     else:
         thumbs = tuple(ordered[:6])
