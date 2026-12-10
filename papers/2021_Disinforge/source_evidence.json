@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "containing_work": {
+    "doi": "10.1126/science.abg0904",
+    "title": "Defining events: 2020 in hindsight",
+    "publication_date": "2021-01-01",
+    "venue": "Science",
+    "volume": "371",
+    "issue": "6524",
+    "pages": "22-24",
+    "authors_include": "Daniel Ari Friedman",
+    "observed": "2026-12-10",
+    "sources": [
+      "https://api.crossref.org/works/10.1126/science.abg0904",
+      "https://www.science.org/doi/10.1126/science.abg0904"
+    ]
+  },
+  "standalone_record_observation": {
+    "title": "Disinforge",
+    "crossref_title_search": "No matching Crossref work was returned for the standalone title.",
+    "linked_doi_resolution": "The catalogued Science link resolves to 'Defining events: 2020 in hindsight'.",
+    "standalone_byline": "Not exposed",
+    "standalone_abstract": "Not exposed",
+    "standalone_full_text": "Not exposed",
+    "conclusion": "No standalone article record was located; the link is retained as the containing feature.",
+    "observed": "2026-12-10"
+  },
+  "catalog_relationship": {
+    "catalog_row": 157,
+    "catalog_title": "Disinforge",
+    "containing_work": "Defining events: 2020 in hindsight (#158)",
+    "claim": "The row preserves a contribution title linked to the containing feature; it does not claim a separate DOI, byline, abstract, or article text.",
+    "reviewed_at": "2026-12-10T09:00:00Z"
+  },
+  "rights_observation": {
+    "status": "publisher_copyright",
+    "decision": "Link only; do not commit a local PDF, page image, or extracted text.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog note limited to the containing feature's publisher and Crossref metadata; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T09:00:00Z"
+  }
+}

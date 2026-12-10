@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (244)
+## Papers (246)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -259,6 +259,8 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 242 | [2020_KeybaseRemoteTeams](2020_KeybaseRemoteTeams/) | - | 2020 | How to use Keybase for remote teams (archived Udemy course) |
 | 243 | [2017_OsteopathyVariableVariability](2017_OsteopathyVariableVariability/) | - | 2017 | Osteopathy and the Variable Variability of Health (museum issue record) |
 | 244 | [2016_CellsMechanobiologyOsteopathy](2016_CellsMechanobiologyOsteopathy/) | - | 2016 | Cells, Mechanobiology, and Osteopathy (museum issue record) |
+| 245 | [2016_FullSpeedAheadCity](2016_FullSpeedAheadCity/) | - | 2016 | Full speed ahead to the City on the Hill (Science Letter collection) |
+| 246 | [2021_Disinforge](2021_Disinforge/) | - | 2021 | Disinforge (contribution boundary within the containing Science feature) |
 
 ## Scripts
 

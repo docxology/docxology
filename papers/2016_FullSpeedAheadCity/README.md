@@ -1,0 +1,41 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 🌍 Full speed ahead to the City on the Hill
+
+**No individual byline** (2016) · *Science*
+
+[![DOI](https://img.shields.io/badge/DOI-10.1126%2Fscience.aag1520-blue)](https://doi.org/10.1126/science.aag1520)
+
+---
+
+## Abstract
+
+> Science published this item as a Letter in its Ingenuity: NextGen's Vision collection on 20 May 2016. The publisher page and Crossref record identify the title, date, volume 352, issue 6288, and pages 886-889, but expose no author list or abstract; the full text is access-controlled. The public first page shows responses grouped under pollution and waste management and other challenges, without a single-work byline. The catalog records the DOI and publisher source, does not attribute individual responses, and does not redistribute the article.
+
+## Keywords
+
+`urban futures` · `NextGen Voices` · `science policy` · `sustainability` · `science education`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+- The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.
+- Crossref records Science volume 352, issue 6288, pages 886-889, dated 20 May 2016.
+- No author list or abstract is exposed, and the publisher full text is access-controlled; the catalog does not attribute individual responses.
+
+## Artifacts
+
+- DOI: [10.1126/science.aag1520](https://doi.org/10.1126/science.aag1520)
+- PDF SHA-256: Not recorded
+
+## Citation
+
+> No individual byline (2016). *Full speed ahead to the City on the Hill*. Science. DOI: 10.1126/science.aag1520. URL: https://doi.org/10.1126/science.aag1520.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
