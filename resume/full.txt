@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: full
-Generated: 2026-12-10T17:05:20Z
+Generated: 2026-12-10T22:59:56Z
 
 Current public metrics: 249 curated works; 228 catalogued software repositories (180 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 190 docxology + 52 AII public repositories (234 primary, 8 forks).
 
@@ -399,7 +399,7 @@ WORKS AND PUBLICATIONS (249)
 [235] 2026 | Paper | Observers are all you need | Zenodo (preprint) | 10.5281/zenodo.18288113
 [236] 2026 | Paper | Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology | Zenodo (preprint) | 10.5281/zenodo.23987670
 [237] 2026 | Book | 2026 Active Inference Symposium — Presenter Program | Zenodo (presenter program) | 10.5281/zenodo.23986504
-[238] 2026 | Paper | Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics | GitHub release v0.1.0 | https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0
+[238] 2026 | Paper | Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics | Zenodo | 10.5281/zenodo.25072948
 [239] 2026 | Paper | CrossTalk on the Page | Zenodo | 10.5281/zenodo.24297223
 [240] 2026 | Paper | py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds | Zenodo | 10.5281/zenodo.24352379
 [241] 2026 | Paper | Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games | Zenodo | 10.5281/zenodo.24508082
@@ -427,7 +427,7 @@ docxology/csa-site | HTML | https://github.com/docxology/csa-site | Cognitive Se
 docxology/mhh | Python | https://github.com/docxology/mhh | Reproducible build for Synthesis of Agent and Niche, pairing ten William Blake passages with ten contemporary commentaries on agency and embodiment · Citation DOI · Manuscript artifact v2 | paper: papers/2025_AgentAndNiche/ | zenodo: https://doi.org/10.5281/zenodo.17235137
 docxology/ntqr_llm_personas | Python | https://github.com/docxology/ntqr_llm_personas | Earlier research implementation for recovering LLM-persona accuracies from unlabeled votes, with recorded evaluation and figures using NTQR 0.8 · Current study repository · Citation DOI | paper: papers/2026_RecoveringLLMPersona/ | zenodo: https://doi.org/10.5281/zenodo.20498699
 docxology/CRAM | unspecified | https://github.com/docxology/CRAM | Compact Reasoning Associative Memory: Classical Energies Learn to Reason 1,000× Faster than Looped Models
-docxology/OPH-FEP-Synergetics | Python | https://github.com/docxology/OPH-FEP-Synergetics | Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics. · Manuscript release v0.1.0 · Manuscript PDF
+docxology/OPH-FEP-Synergetics | Python | https://github.com/docxology/OPH-FEP-Synergetics | Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.2.0 · Canonical paper citation DOI | paper: papers/2026_OPHFEP_Synergetics/ | zenodo: https://doi.org/10.5281/zenodo.25072948
 docxology/CrossTalk-study | Python | https://github.com/docxology/CrossTalk-study | CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 · Citation DOI | paper: papers/2026_CrossTalk_on_the_Page/ | zenodo: https://doi.org/10.5281/zenodo.24297223
 docxology/Cascadian_Synergetics | HTML | https://github.com/docxology/Cascadian_Synergetics | Two browser games and a manuscript on synergetic geometry · Release v0.5.1 · Citation DOI · Software artifact v0.5.1 | paper: papers/2026_CascadianSynergetics/ | zenodo: https://doi.org/10.5281/zenodo.24508082
 docxology/py-CIPro | Python | https://github.com/docxology/py-CIPro | Python interface to the CIPro Wolfram Language package for exact complete-intersection Calabi–Yau calculations · Release v0.9.3 · Citation DOI · Software artifact v0.9.3 | paper: papers/2026_PyCIPro/ | zenodo: https://doi.org/10.5281/zenodo.24352379

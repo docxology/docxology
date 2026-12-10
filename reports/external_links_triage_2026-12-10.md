@@ -4,104 +4,104 @@ Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-10.json`
 - Checked URLs: 1204
-- OK: 867
-- Warnings: 337
+- OK: 403
+- Warnings: 801
 
 ## Categories
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 176 | Likely blocks automated checks; verify manually before replacing. |
+| `bot-protected-or-rate-limited` | 634 | Likely blocks automated checks; verify manually before replacing. |
 | `connection-failure` | 2 | Could not connect during this run. |
-| `ok` | 867 | Returned a 2xx/3xx response. |
-| `timeout` | 11 | Timed out under the bounded checker timeout. |
-| `upstream-transient` | 2 | Server-side outage or temporary upstream failure. |
-| `verified-via-doi-registry` | 146 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
+| `ok` | 403 | Returned a 2xx/3xx response. |
+| `timeout` | 4 | Timed out under the bounded checker timeout. |
+| `upstream-transient` | 1 | Server-side outage or temporary upstream failure. |
+| `verified-via-doi-registry` | 160 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 
 ## bot-protected-or-rate-limited
 
 | Status | URL | Sources |
 | ---: | --- | --- |
 | 403 | <https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind> | README.md, index.html, pages/PROFILE.md |
+| 429 | <https://doi.org/10.5281/zenodo.4383229> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.5750934> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
 | 403 | <https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22> | discovery.html, domain-biomedicine.html, pages/DISCOVERY.md |
-| 429 | <https://github.com/docxology/mhh#software> | software.html |
-| 429 | <https://github.com/docxology/millennium_audit> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/millennium_audit#software> | software.html |
-| 429 | <https://github.com/docxology/multi-time> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/multi-time#software> | software.html |
-| 429 | <https://github.com/docxology/nockchain-migration> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/nockchain-migration#software> | software.html |
-| 429 | <https://github.com/docxology/ntqr_allotment> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/ntqr_allotment#software> | software.html |
-| 429 | <https://github.com/docxology/ntqr_allotment/releases/tag/v0.1.0> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/ntqr_llm> | pages/SOFTWARE.md, pages/SOFTWARE.md, repositories.html |
-| 429 | <https://github.com/docxology/ntqr_llm#software> | software.html |
-| 429 | <https://github.com/docxology/ntqr_llm/releases/tag/v1.0.0> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/ntqr_llm_personas> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/ntqr_llm_personas#software> | software.html |
-| 429 | <https://github.com/docxology/obsidian-construction-from-text> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/obsidian-construction-from-text#software> | software.html |
-| 429 | <https://github.com/docxology/opentir> | domain-cognitive-security.html, domain-cognitive-security.html, pages/DOMAINS.md |
-| 429 | <https://github.com/docxology/opentir#software> | software.html |
-| 429 | <https://github.com/docxology/opentir/releases/tag/v1.1.0> | domain-cognitive-security.html, pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/p3if> | domain-cognitive-security.html, domain-cognitive-security.html, pages/DOMAINS.md |
-| 429 | <https://github.com/docxology/p3if#software> | software.html |
-| 429 | <https://github.com/docxology/p3if/releases/tag/v2.5.0> | domain-cognitive-security.html, pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/pragmatism_blake> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/pragmatism_blake#software> | software.html |
-| 429 | <https://github.com/docxology/prior_cognitive_art> | repositories.html |
-| 429 | <https://github.com/docxology/py-CIPro> | README.md, domain-computational.html, pages/SOFTWARE.md |
-| 429 | <https://github.com/docxology/py-CIPro#software> | software.html |
-| 429 | <https://github.com/docxology/py-CIPro/releases/tag/v0.9.3> | domain-computational.html, pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/qr_live_protocol> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/qr_live_protocol#software> | software.html |
-| 429 | <https://github.com/docxology/qr_live_protocol/releases/tag/v1.5.0> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/realizing_emptiness> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/realizing_emptiness#software> | software.html |
-| 429 | <https://github.com/docxology/realizing_emptiness/releases/tag/v3.0.1> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/reason> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/reason#software> | software.html |
-| 429 | <https://github.com/docxology/red_line> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/red_line#software> | software.html |
-| 429 | <https://github.com/docxology/red_line/releases/tag/v0.5.2> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/region-intel> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/region-intel#software> | software.html |
-| 429 | <https://github.com/docxology/reno-nv-intel> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/reno-nv-intel#software> | software.html |
-| 429 | <https://github.com/docxology/rikishi> | README.md, pages/SOFTWARE.md, repositories.html |
-| 429 | <https://github.com/docxology/rikishi#software> | software.html |
-| 429 | <https://github.com/docxology/rikishi/releases/tag/v1.1.0> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/rsv-forecast-hub> | repositories-forks.html |
-| 429 | <https://github.com/docxology/service> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/service#software> | software.html |
-| 429 | <https://github.com/docxology/silver_line> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/silver_line#software> | software.html |
-| 429 | <https://github.com/docxology/silver_line/releases/tag/v0.5.0> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/snake> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/snake#software> | software.html |
-| 429 | <https://github.com/docxology/steganographer> | domain-computational.html, pages/DOMAINS.md, pages/SOFTWARE.md |
-| 429 | <https://github.com/docxology/steganographer#software> | software.html |
-| 429 | <https://github.com/docxology/steganographer/releases/tag/v0.9.1> | domain-computational.html, pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/sunspot> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/sunspot#software> | software.html |
-| 429 | <https://github.com/docxology/symergetics> | domain-art-synergetics.html, pages/DOMAINS.md, pages/SOFTWARE.md |
-| 429 | <https://github.com/docxology/symergetics#software> | software.html |
-| 429 | <https://github.com/docxology/symergetics/releases/tag/1.4.0> | domain-art-synergetics.html, pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/template> | domain-computational.html, domain-computational.html, pages/DOMAINS.md |
-| 429 | <https://github.com/docxology/template#software> | software.html |
-| 429 | <https://github.com/docxology/template-pitch-deck> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/template-pitch-deck#software> | software.html |
-| 429 | <https://github.com/docxology/template-pitch-deck/releases/tag/v1.0.2> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/template-release-smoke> | repositories.html |
-| 429 | <https://github.com/docxology/template/releases/tag/v5.0.0> | domain-computational.html, pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/template_active_inference> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/template_active_inference#software> | software.html |
-| 429 | <https://github.com/docxology/template_active_inference/releases/tag/v0.3.2> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/template_advanced_literature_review> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/template_advanced_literature_review#software> | software.html |
-| 429 | <https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0> | pages/SOFTWARE.md, software.html |
-| 429 | <https://github.com/docxology/template_autopoiesis> | pages/SOFTWARE.md, repositories.html, software.html |
-| 429 | <https://github.com/docxology/template_autopoiesis#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute> | index.html, pages/DISCOVERY.md, pages/LINKS.md |
+| 429 | <https://github.com/ActiveInferenceInstitute/.github> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/.github#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/AEOS> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/AEOS#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ATLAS> | domain-cognitive-security.html, domain-cognitive-security.html, pages/DOMAINS.md |
+| 429 | <https://github.com/ActiveInferenceInstitute/ATLAS#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActInf_RxInfer> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActInf_RxInfer#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveBlockference#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveBlockference/tree/v0.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferAnts> | domain-entomology.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceCategoryTheory> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceCategoryTheory#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceImplementations> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceImplementations#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal/releases/tag/v2.0.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Cardference> | domain-active-inference.html, pages/SOFTWARE.md, repositories.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Cardference#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Chessference> | domain-active-inference.html, pages/SOFTWARE.md, repositories.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Chessference#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Fedference> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Fedference#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/v1.1.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_InferAnts> | computational-entomology.html, domain-active-inference.html, domain-entomology.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_InferAnts#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_InferAnts/releases/tag/1.2> | domain-active-inference.html, domain-entomology.html, pages/SOFTWARE.md |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Inference_Ontology> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Inference_Ontology#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Inference_Ontology/releases/tag/2026.12.03> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Inference_Un0> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Inference_Un0#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Skillference> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Skillference#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Active_Skillference/releases/tag/v1.0.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Biofirm#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Bots> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Bots#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/CEREBRUM> | domain-active-inference.html, domain-active-inference.html, pages/SOFTWARE.md |
+| 429 | <https://github.com/ActiveInferenceInstitute/CEREBRUM#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/CEREBRUM/releases/tag/1.4> | domain-active-inference.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/COGANT> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/COGANT#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/FEP_Evolution> | domain-active-inference.html, pages/SOFTWARE.md, repositories.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/FEP_Evolution#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/FEP_Evolution/releases/tag/v0.1.0> | domain-active-inference.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/FieldShifter> | domain-computational.html, pages/SOFTWARE.md, repositories.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/FieldShifter#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/FieldShifter/releases/tag/v0.3.0> | domain-computational.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/GEN24> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/GEN24#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/GEO_INFER> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.5.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Garden-of-Iris> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation> | active-inference.html, domain-active-inference.html, pages/DOMAINS.md |
+| 429 | <https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v6.0.0> | domain-active-inference.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ISSS> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/ISSS#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Journal_Utilities> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Journal_Utilities#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/v1.1.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Knowledge-Engineering> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Knowledge-Engineering#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Knowledge-Engineering/releases/tag/2022.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/NoOrg> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/NoOrg#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Parr_et_al_2022_ActInf_Textbook> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Parr_et_al_2022_ActInf_Textbook#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Research-Discovery-Engine> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Research-Discovery-Engine#software> | software.html |
+| 429 | <https://github.com/ActiveInferenceInstitute/Research-Discovery-Engine/releases/tag/0.01> | pages/SOFTWARE.md, software.html |
 
 ## connection-failure
 
@@ -114,24 +114,16 @@ Scoped network-link triage for public-facing repository hubs.
 
 | Status | URL | Sources |
 | ---: | --- | --- |
+| 0 | <https://doi.org/10.5281/zenodo.24910333> | domain-computational.html, domain-computational.html, domain-computational.html |
 | 0 | <https://grantome.com/grant/NSF/DBI-2010290> | pages/EVIDENCE.md, pages/EVIDENCE.md |
 | 0 | <https://www.christies.com/en/lot/lot-6337619> | art.html, media.html, pages/EVIDENCE.md |
 | 0 | <https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd> | pages/EVIDENCE.md, pages/EVIDENCE.md |
-| 0 | <https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22> | discovery.html, domain-active-inference.html, domain-aii-ecosystem.html |
-| 0 | <https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22> | domain-active-inference.html, domain-aii-ecosystem.html, domain-art-synergetics.html |
-| 0 | <https://zenodo.org/records/21388457> | blake-pathway.html |
-| 0 | <https://zenodo.org/records/23607007> | pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/23902909> | pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/23955189> | pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/23987623> | pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/24094527> | pages/SOFTWARE.md, software.html |
 
 ## upstream-transient
 
 | Status | URL | Sources |
 | ---: | --- | --- |
 | 503 | <https://dfri.people.stanford.edu/> | pages/LINKS.md |
-| 500 | <https://zenodo.org/records/24987646> | pages/SOFTWARE.md, software.html |
 
 ## verified-via-doi-registry
 
@@ -146,11 +138,6 @@ Scoped network-link triage for public-facing repository hubs.
 | 403 | <https://doi.org/10.1126/science.abg0904> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
 | 403 | <https://doi.org/10.1146/annurev-neuro-070815-013927> | domain-entomology.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://doi.org/10.3109/09553002.2016.1144941> | domain-biomedicine.html, domain-biomedicine.html, pages/BIBLIOGRAPHY.md |
-| 429 | <https://doi.org/10.5281/zenodo.20417104> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 429 | <https://doi.org/10.5281/zenodo.20418904> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 429 | <https://doi.org/10.5281/zenodo.20419007> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 429 | <https://doi.org/10.5281/zenodo.20420556> | computational-entomology.html, computational-entomology.html, pages/BIBLIOGRAPHY.md |
-| 429 | <https://doi.org/10.5281/zenodo.20450880> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.20450970> | pages/SOFTWARE.md, software.html, software.html |
 | 429 | <https://doi.org/10.5281/zenodo.20453879> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.20469500> | discovery.html, updates.html |
@@ -217,3 +204,8 @@ Scoped network-link triage for public-facing repository hubs.
 | 429 | <https://doi.org/10.5281/zenodo.21865643> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.21983948> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.22134545> | domain-cognitive-security.html, domain-cognitive-security.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.22134547> | domain-cognitive-security.html, domain-cognitive-security.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.22243472> | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.22409418> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22663906> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22663907> | pages/SOFTWARE.md, software.html |

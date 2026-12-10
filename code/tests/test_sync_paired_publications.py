@@ -760,7 +760,7 @@ def test_refresh_bibliography_counts_keeps_series_unpluralized():
 
 
 def test_refresh_bibliography_counts_updates_indexed_paper_folders():
-    # Two rows have ../papers/ folder links, one (a Series) does not.
+    # Two publication rows share a folder, and a Series has no folder.
     text = "\n".join(
         [
             "**1 works** spanning papers",
@@ -772,13 +772,14 @@ def test_refresh_bibliography_counts_updates_indexed_paper_folders():
             "| 1 | 2026 | 💻 | Paper | One | *Zenodo* | [10.1/x](https://doi.org/10.1/x) | [📁](../papers/2026_One/) |",
             "| 2 | 2026 | 🧠 | Paper | Two | *Zenodo* | [10.1/y](https://doi.org/10.1/y) | [📁](../papers/2026_Two/) |",
             "| 3 | 2026 | 🎥 | Series | Three | *YouTube* | [link](https://example.com) | — |",
+            "| 4 | 2026 | 🧠 | Paper | Four | *Zenodo* | — | [Source](../papers/2026_One/) |",
         ]
     )
 
     refreshed = refresh_bibliography_counts(text)
 
-    # 3 works total, but only 2 carry per-paper folders.
-    assert "**3 works**" in refreshed
+    # Four works link to two distinct folders.
+    assert "**4 works**" in refreshed
     assert "**2** indexed paper folders" in refreshed
     assert "**1** indexed paper folders" not in refreshed
 

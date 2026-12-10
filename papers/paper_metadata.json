@@ -4543,22 +4543,27 @@
   "2026_OPHFEP_Synergetics": {
     "year": "2026",
     "topic": "OPHFEP_Synergetics",
-    "name": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics",
-    "description": "An executable correspondence battery across Observer Patch Holography, the Free Energy Principle and Fuller’s Synergetics. Repository-declared scope; this catalog does not independently verify its scientific claims.",
-    "abstract": "An executable correspondence battery across Observer Patch Holography, the Free Energy Principle and Fuller’s Synergetics. Repository-declared scope; this catalog does not independently verify its scientific claims.",
+    "name": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+    "description": "An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.",
+    "abstract": "An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.",
     "tags": [
       "active inference",
       "synergetics",
       "observer patch holography"
     ],
     "domain": "Active Inference",
-    "authors": "Daniel Ari Friedman",
-    "doi": "",
+    "authors": "Daniel Ari Friedman and Bernhard Mueller",
+    "doi": "10.5281/zenodo.25072948",
     "keywords": [
+      "free energy principle",
       "active inference",
-      "synergetics",
-      "observer patch holography"
-    ]
+      "cellular sheaves",
+      "Synergetics",
+      "quadray coordinates",
+      "icosahedral geometry",
+      "executable research"
+    ],
+    "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0"
   },
   "2026_CrossTalk_on_the_Page": {
     "year": "2026",

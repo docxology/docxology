@@ -15,8 +15,8 @@ Audited works: 249. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 59 |
-| pdf_directory_differs_from_abstract | 185 |
+| no_selected_local_pdf | 60 |
+| pdf_directory_differs_from_abstract | 184 |
 | pdf_exceeds_byte_limit | 41 |
 
 ## Work-level findings
@@ -258,7 +258,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Observers are all you need](../works/Friedman2026ObserversAreAllYou235.html) | individual work | — | no_selected_local_pdf |
 | [Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology](../works/Friedman2026RikishiReproducibleOperationAnalysis236.html) | individual work | — | no_selected_local_pdf |
 | [2026 Active Inference Symposium — Presenter Program](../works/Friedman20262026ActiveInferenceSymposium237.html) | individual work | — | no_selected_local_pdf |
-| [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics](../works/Friedman2026OPHFEPSynergeticsExecutable238.html) | individual work | 4407619 | pdf_directory_differs_from_abstract |
+| [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics](../works/Friedman2026OPHFEPSynergeticsExecutable238.html) | individual work | — | no_selected_local_pdf |
 | [CrossTalk on the Page](../works/Friedman2026CrossTalkPage239.html) | individual work | — | no_selected_local_pdf |
 | [py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds](../works/Friedman2026PyCIProExactGeometry240.html) | individual work | — | no_selected_local_pdf |
 | [Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games](../works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html) | individual work | — | no_selected_local_pdf |

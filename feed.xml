@@ -6,7 +6,14 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:00:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:04:55 +0000</lastBuildDate>
+    <item>
+      <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller&#x27;s Synergetics</title>
+      <link>https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html</link>
+      <guid isPermaLink="false">work-Friedman2026OPHFEPSynergeticsExecutable238</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Active Inference · 2026</description>
+    </item>
     <item>
       <title>Portable Record References with CallSigner</title>
       <link>https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html</link>
@@ -111,13 +118,6 @@
       <guid isPermaLink="false">work-Friedman2026CrossTalkPage239</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics</title>
-      <link>https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html</link>
-      <guid isPermaLink="false">work-Friedman2026OPHFEPSynergeticsExecutable238</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · GitHub release v0.1.0 · Active Inference · 2026</description>
     </item>
     <item>
       <title>Observers are all you need</title>

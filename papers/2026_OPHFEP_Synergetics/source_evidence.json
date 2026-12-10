@@ -2,33 +2,74 @@
   "schema_version": "1.0",
   "source_pdf": {
     "name": "OPH-FEP-Synergetics_combined.pdf",
-    "url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/download/v0.1.0/OPH-FEP-Synergetics_combined.pdf",
-    "bytes": 4407619,
-    "sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3",
-    "storage": "retained local original"
+    "url": "https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content",
+    "record_id": "25072949",
+    "bytes": 9430508,
+    "sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a",
+    "storage": "versioned remote primary"
   },
   "registry_observation": {
-    "source": "GitHub Releases API",
-    "repository": "https://github.com/docxology/OPH-FEP-Synergetics",
-    "release": "v0.1.0",
-    "published_at": "2026-11-15T21:42:58Z",
-    "asset_id": "752443692",
-    "asset_sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3"
+    "source": "Zenodo Records API and GitHub Releases API",
+    "record_id": "25072949",
+    "doi": "10.5281/zenodo.25072949",
+    "concept_doi": "10.5281/zenodo.25072948",
+    "registry_url": "https://zenodo.org/records/25072949",
+    "version": "0.2.0",
+    "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      },
+      {
+        "name": "Mueller, Bernhard",
+        "affiliation": "Pragma Research and Active Inference Institute",
+        "orcid": "0009-0002-5638-6240"
+      }
+    ],
+    "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
+    "github_release_asset_id": "862702271",
+    "github_asset_sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a"
   },
   "document_observation": {
-    "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics",
+    "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
     "byline": [
-      "Friedman, Daniel Ari"
+      "Friedman, Daniel Ari",
+      "Mueller, Bernhard"
     ],
-    "publication_date": "2026-11-15",
-    "pages": 50,
-    "scope": "Title-page byline/date and full-document text privacy screening; no independent scientific replication."
+    "pages": 103,
+    "scope": "Title-page identity and byte-level edition verification."
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "5462c889bd2f0b696b9d6ef35197c2773ebbfa86c3e9dbbee1a1e9277f61cb2a",
-    "source_pdf_sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3",
+    "sha256": "3b8ea51de8bf5aab4bc2352181944503f36bae86bea9c1e0defaf17d050c2b85",
+    "source_pdf_sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a",
+    "record_id": "25072949",
     "tool": "PyMuPDF 1.28.2",
-    "method": "All pages in document order with page markers; no OCR or image extraction."
-  }
+    "method": "All page text in document order. No OCR."
+  },
+  "historical_sources": [
+    {
+      "edition": "GitHub release v0.1.0",
+      "file": "full_text_before_2026-12-10.md",
+      "sha256": "5462c889bd2f0b696b9d6ef35197c2773ebbfa86c3e9dbbee1a1e9277f61cb2a",
+      "source_pdf": "OPH-FEP-Synergetics_combined.pdf",
+      "source_pdf_sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3",
+      "source_pdf_bytes": 4407619,
+      "byline": [
+        "Friedman, Daniel Ari"
+      ],
+      "publication_date": "2026-11-15",
+      "registry_observation": {
+        "source": "GitHub Releases API",
+        "repository": "https://github.com/docxology/OPH-FEP-Synergetics",
+        "release": "v0.1.0",
+        "published_at": "2026-11-15T21:42:58Z",
+        "asset_id": "752443692",
+        "asset_sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3"
+      },
+      "curated_metadata": "https://github.com/docxology/docxology/blob/bdf3af4d2a4b8a16eb8d88e593cbd042a84dd71c/papers/2026_OPHFEP_Synergetics/metadata.json"
+    }
+  ]
 }

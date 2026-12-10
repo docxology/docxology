@@ -143,6 +143,19 @@
         "date": "2026-12-06",
         "source_url": "https://github.com/ActiveInferenceInstitute/FieldShifter/releases/tag/v0.3.0"
       }
+    },
+    "Friedman2026OPHFEPSynergeticsExecutable238": {
+      "identity": "10.5281/zenodo.25072948",
+      "initial": {
+        "date": "2026-11-15",
+        "source_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0"
+      },
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "source_url": "https://zenodo.org/records/25072949"
+        }
+      ]
     }
   }
 }
