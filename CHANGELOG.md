@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-10 (`2026.12.09.5`) — Release metadata and changelog completion
+
+- Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`.
+- No work-page, bibliography, or source-record content changes.
+
+## 2026-12-10 (`2026.12.09.4`) — Archived course sources and Cranial Letter records
+
+- Add metadata-only folders for #83 *Communication for Remote Teams* and #87 *How to use Keybase for remote teams*, using HTTPS Internet Archive snapshots of the public Udemy pages and recording Remotor Consulting as creator with Daniel A. Friedman as primary lecturer.
+- Add issue-level metadata-only folders for #163 *Osteopathy and the Variable Variability of Health* and #164 *Cells, Mechanobiology, and Osteopathy*, using Museum of Osteopathic Medicine records; article-level bylines, page ranges, and text remain unavailable and are not claimed.
+- Extend #63 *To comment or not to comment* with Crossref volume/pages and PubMed commentary evidence; no abstract is exposed and the commentary's argument is not paraphrased.
+- Refresh work covers, paper pages, bibliography exports, discovery/catalog surfaces, Scholar readiness, feeds, search indexes, and Pages controls. No article text, course media, or new PDFs are redistributed.
+
 ## 2026-12-10 (`2026.12.09.3`) — Thin-work source enrichment and shared version-record sources
 
 - Add reviewed paper folders for five works that previously had only a bibliography row: #78 *Innovator's Digital Playbook*, #81 *The Facilitator's Catechism Playbook*, #155 *Lessons from the colony*, #158 *Defining events: 2020 in hindsight*, and #159 *Active Blockference*. Each page now has an original catalog summary, citation metadata, and a visible link to its public source.
