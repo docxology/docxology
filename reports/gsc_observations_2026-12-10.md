@@ -2,6 +2,7 @@
 
 Property: `https://danielarifriedman.com/` (URL-prefix). Account: `danielarifriedman@gmail.com` (property owner).
 Release context: `v2026.12.09.6` / `476663aa84f4decb0bc5ed47fa6f931f53fc6f75`. Tracking: Issue #89.
+Issue #89 was closed on 2026-12-10 after this pass. Future recurring checks should use a new tracking issue.
 Collected in the signed-in Safari session. No CAPTCHA or quota challenge was hit.
 
 ## 1. Sitemaps
