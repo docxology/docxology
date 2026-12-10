@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "web_source": {
+    "url": "https://www.innovatorsdigitalplaybook.com/",
+    "observed": "2026-12-10",
+    "http_status": 200,
+    "observed_title": "Innovator’s Digital Playbook",
+    "observed_description": "Have you ever been on an online team that got lost, distracted, or otherwise failed to succeed? What you were missing may have been a playbook for these situations. The Innovator’s Digital Playbook is meant to be read, discussed, and used by modern teams. It provides a sequence of ideas and questions designed to walk through some of the most critical concepts involved in online work—building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.",
+    "observed_related_page": "https://blog.innovatorsbox.com/helloidp/",
+    "review_scope": "Read the public landing page and its linked development-notes page. Recorded the title, description, scope, and the Innovator's Catechism; no page text or media is committed.",
+    "storage": "remote web pages only"
+  },
+  "registry_observation": {
+    "doi": null,
+    "title": "Innovator's Digital Playbook",
+    "publication_date": "2021",
+    "venue": "Web",
+    "authors": [
+      "Monica H. Kang",
+      "RJ Cordes",
+      "Daniel Ari Friedman"
+    ],
+    "observed": "2026-12-10"
+  },
+  "rights_observation": {
+    "status": "public_web_resource",
+    "decision": "Link the public web resource; do not copy page text or media.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of the public landing page; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T00:55:00Z"
+  }
+}

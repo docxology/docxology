@@ -1,0 +1,43 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 🎥 The Facilitator's Catechism Playbook
+
+**Daniel Ari Friedman, Richard J. Cordes** (2021) · *Zenodo*
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.4579413-blue)](https://doi.org/10.5281/zenodo.4579413)
+
+---
+
+## Abstract
+
+> The Facilitator's Catechism (FC) is a compact operations-order format for remote and emergent teams. It translates the structure of military five-paragraph orders and DARPA's Heilmeier Catechism into a question-and-answer project brief covering situation, mission, approaches, milestones, implications, and administration, logistics, and communications. The playbook explains why teams need a shared, renderable single source of truth, then walks through preparing an FC, customizing its rendering, and iterating as a project changes. It is designed to be lightweight enough to complete in minutes and to sit alongside, rather than replace, fuller project documentation. Examples, templates, and supplemental resources support first-time adoption. The catalog links the unmodified Zenodo PDF and records that the document itself states CC BY-NC-ND 4.0 even though the Zenodo record metadata declares CC BY 4.0; no local PDF or extracted text is redistributed.
+
+## Keywords
+
+`operations orders` · `remote teams` · `project management` · `catechism` · `organizational alignment` · `single source of truth` · `facilitation`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+- The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism.
+- It is designed to be completed quickly and to accompany, not replace, fuller project documentation.
+- The document states CC BY-NC-ND 4.0 while the Zenodo record declares CC BY 4.0; the catalog links rather than redistributes it.
+
+## Artifacts
+
+- DOI: [10.5281/zenodo.4579413](https://doi.org/10.5281/zenodo.4579413)
+- Zenodo record: [https://zenodo.org/records/4579414](https://zenodo.org/records/4579414)
+- Current PDF (Zenodo, version 1.0): [FaciliatorsCatechismPlaybook.pdf](https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content)
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4579414)
+
+## Citation
+
+> Daniel Ari Friedman, Richard J. Cordes (2021). *The Facilitator's Catechism Playbook*. Zenodo. DOI: 10.5281/zenodo.4579413. URL: https://doi.org/10.5281/zenodo.4579413.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)

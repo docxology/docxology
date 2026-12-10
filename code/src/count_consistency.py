@@ -240,7 +240,12 @@ def _github_inventory_counts(
 
 
 def _current_counts_report(
-    errors: list[str], works: int, folders: int, software_docx: int, software_aii: int
+    errors: list[str],
+    works: int,
+    paper_folders: int,
+    docs_links: int,
+    software_docx: int,
+    software_aii: int,
 ) -> None:
     json_path = REPO_ROOT / "data" / "current-counts.json"
     report_path = REPO_ROOT / "reports" / "current_counts.md"
@@ -269,13 +274,13 @@ def _current_counts_report(
         errors,
         "data/current-counts.json paper-folder docs",
         counts.get("paper_folder_docs"),
-        folders,
+        paper_folders,
     )
     _append_if_mismatch(
         errors,
         "data/current-counts.json bibliography docs links",
         counts.get("bibliography_docs_links"),
-        folders,
+        docs_links,
     )
     _append_if_mismatch(
         errors,
@@ -417,7 +422,8 @@ def collect_count_drift() -> list[str]:
     software_docx, software_aii = parse_software_catalog_counts()
     software_total = software_docx + software_aii
     works = len(rows)
-    folders = _folder_links_in_bibliography(rows)
+    docs_links = _folder_links_in_bibliography(rows)
+    paper_folders = parse_paper_folder_count()
     errors: list[str] = []
 
     payload = _load_current_counts_payload()
@@ -441,13 +447,13 @@ def collect_count_drift() -> list[str]:
         errors,
         "data/current-counts.json paper-folder docs",
         counts.get("paper_folder_docs"),
-        folders,
+        paper_folders,
     )
     _append_if_mismatch(
         errors,
         "data/current-counts.json bibliography docs links",
         counts.get("bibliography_docs_links"),
-        folders,
+        docs_links,
     )
     _append_if_mismatch(
         errors,
@@ -510,8 +516,10 @@ def collect_count_drift() -> list[str]:
             expected,
         )
 
-    _current_counts_report(errors, works, folders, software_docx, software_aii)
-    _bibliography_prose_counts(errors, works, folders)
+    _current_counts_report(
+        errors, works, paper_folders, docs_links, software_docx, software_aii
+    )
+    _bibliography_prose_counts(errors, works, paper_folders)
     _software_prose_counts(errors, software_docx, software_aii)
     _software_json_counts(errors, software_docx, software_aii)
     _github_inventory_counts(errors)
@@ -520,9 +528,9 @@ def collect_count_drift() -> list[str]:
         errors.append(
             f"Bibliography header count does not match parsed rows: {parse_bibliography_work_count()} != {works}"
         )
-    if parse_paper_folder_count() != folders:
+    if parse_paper_folder_count() != paper_folders:
         errors.append(
-            f"Paper-folder count does not match parsed docs links: {parse_paper_folder_count()} != {folders}"
+            f"Paper-folder count does not match unique paper folders: {parse_paper_folder_count()} != {paper_folders}"
         )
 
     works_json = REPO_ROOT / "data" / "works.json"

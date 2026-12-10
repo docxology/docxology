@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10 (`2026.12.09.3`) — Thin-work source enrichment and shared version-record sources
+
+- Add reviewed paper folders for five works that previously had only a bibliography row: #78 *Innovator's Digital Playbook*, #81 *The Facilitator's Catechism Playbook*, #155 *Lessons from the colony*, #158 *Defining events: 2020 in hindsight*, and #159 *Active Blockference*. Each page now has an original catalog summary, citation metadata, and a visible link to its public source.
+- Keep source custody explicit: #81 links the unmodified Zenodo PDF and records its CC BY-NC-ND 4.0 document statement against the record's CC BY 4.0 metadata; #158 links the UNSW green open-access accepted manuscript, which is a two-page partial contribution rather than the complete Science feature; #155 links the Science digital-issue page; #159 links the closed-access publisher chapter; #78 links the public web playbook. No new PDFs or extracted text are redistributed.
+- Link the #162 Digital Twins version record to the existing `papers/2024_DigitalTwins/` source used by concept record #33. Both bibliography rows remain intentionally catalogued; #162's work URL continues to canonicalize to #33, and the paper-document parser now treats the first row as the shared folder's authority.
+- Render curated `related_resources` links on work pages and in generated paper documentation, with HTTPS/credential filtering and no duplication of repository links.
+- Refresh coverage notes, work-page/site data, sitemap, cover cards, and release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.09.3` / `0.5.3`.
+
 ## 2026-12-09 (`2026.12.09.2`) — New paper editions, software archive links, and reviewed source coverage
 
 - Intake three new paper editions from live GitHub/Zenodo pairing: `2026_ConvergenceAnalysisGradient` v3.0.0 (Zenodo record `24987624`, PDF SHA-256 `fe79c270…`), `2026_TemplateApproachReproducible` v2.0.0 (record `24987671`, PDF SHA-256 `ca30ec30…`), and `2026_DomainLanguageSpecifying` v2.0.0 (record `24987655`, PDF SHA-256 `692cfd4a…`), replacing each paper folder's primary PDF and updating `metadata.json`, `README.md`, and `CITATION.cff` through the canonical paired-publication apply path.

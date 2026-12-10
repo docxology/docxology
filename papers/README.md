@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (235)
+## Papers (240)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -250,6 +250,11 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 233 | [2026_FieldShifter](2026_FieldShifter/) | [Zenodo PDF](https://zenodo.org/api/records/24878255/files/FieldShifter.pdf/content) | 2026 | FieldShifter: Directed research transfer across 31 fields |
 | 234 | [2024_NeuronalPacketsThoughtseeds](2024_NeuronalPacketsThoughtseeds/) | — | 2024 | From Neuronal Packets to Thoughtseeds (link-only arXiv record) |
 | 235 | [2026_PersistenceLinkageModel](2026_PersistenceLinkageModel/) | — | 2026 | Persistence-linkage model: code and results (CC-BY-4.0 code archive) |
+| 236 | [2021_InnovatorsDigitalPlaybook](2021_InnovatorsDigitalPlaybook/) | — | 2021 | Innovator's Digital Playbook (public web) |
+| 237 | [2021_FacilitatorsCatechismPlaybook](2021_FacilitatorsCatechismPlaybook/) | [Zenodo PDF](https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content) | 2021 | The Facilitator's Catechism Playbook |
+| 238 | [2016_LessonsFromColony](2016_LessonsFromColony/) | — | 2016 | Lessons from the colony (public web) |
+| 239 | [2021_DefiningEvents](2021_DefiningEvents/) | — | 2021 | Defining events: 2020 in hindsight (UNSW accepted manuscript) |
+| 240 | [2023_ActiveBlockference](2023_ActiveBlockference/) | — | 2023 | Active Blockference (publisher chapter) |
 
 ## Scripts
 

@@ -899,11 +899,19 @@ def related_works_html(work: dict) -> str:
     related = work.get("related", [])
     if not related:
         return ""
-    items = "".join(
-        f'<li><a href="{h(r["citation_key"])}.html">{h(r["title"])}</a>'
-        f'<span class="muted"> · {h(r["year"])}</span><p>{h(" · ".join(r.get("reasons", ["Same catalog domain"])))}</p></li>'
-        for r in related
-    )
+    seen = {canonical_work_key(work["citation_key"])}
+    rows = []
+    for item in related:
+        key = canonical_work_key(item["citation_key"])
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append(
+            f'<li><a href="{h(key)}.html">{h(item["title"])}</a>'
+            f'<span class="muted"> · {h(item["year"])}</span>'
+            f'<p>{h(" · ".join(item.get("reasons", ["Same catalog domain"])))}</p></li>'
+        )
+    items = "".join(rows)
     domain_href = domain_page_href(work.get("domain", ""), depth=1)
     domain_name = h(work["domain_name"])
     hub_link = (
@@ -1295,6 +1303,47 @@ def pdf_downloads_html(resources: PaperResources) -> str:
         </section>"""
 
 
+def related_resources_html(resources: PaperResources) -> str:
+    """Render curated public source links that are not PDF downloads.
+
+    Only absolute HTTPS URLs without credentials are exposed. Repository links
+    retain their dedicated card and are skipped here to avoid duplication.
+    """
+    from urllib.parse import urlsplit
+
+    meta = resources.metadata or {}
+    rows = []
+    seen: set[str] = set()
+    for item in meta.get("related_resources", []):
+        if not isinstance(item, dict) or item.get("type") == "repository":
+            continue
+        label = str(item.get("label") or item.get("type") or "Related resource").strip()
+        url = str(item.get("url") or "").strip()
+        if not label or url in seen:
+            continue
+        parsed = urlsplit(url)
+        if (
+            parsed.scheme != "https"
+            or not parsed.hostname
+            or parsed.username
+            or parsed.password
+        ):
+            continue
+        seen.add(url)
+        kind = str(item.get("type") or "").replace("_", " ").title()
+        rows.append(
+            f'<li><a href="{h(url)}">{h(label)}</a>'
+            + (f'<span class="muted"> {h(kind)}</span>' if kind else "")
+            + "</li>"
+        )
+    if not rows:
+        return ""
+    return f"""<section class="section" id="related-resources" aria-labelledby="related-resources-title">
+            <div class="section-header"><h2 id="related-resources-title">Related resources</h2><p>Curated public source links; each destination retains its own rights.</p><div class="section-divider"></div></div>
+            <div class="work-detail"><ul class="download-list">{"".join(rows)}</ul></div>
+        </section>"""
+
+
 def render_work_page(work: dict) -> str:
     resources = resources_for(work)
     work = {**work, "_resources": resources}
@@ -1532,6 +1581,7 @@ def render_work_page(work: dict) -> str:
     <main id="main" class="main">
 {detail_sections}
 {pdf_downloads_html(resources)}
+{related_resources_html(resources)}
 {figures_html}
         <section class="section section-alt">
             <div class="section-header"><h2>Citation</h2><p>Citation metadata follows the unified bibliography.</p><div class="section-divider"></div></div>

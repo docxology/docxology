@@ -1,0 +1,41 @@
+<!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
+
+# AGENTS.md — Innovator's Digital Playbook
+
+**Paper**: Innovator's Digital Playbook (2021)
+**Domain**: Presentations & Media
+**Authors**: Monica H. Kang, RJ Cordes, Daniel Friedman
+
+---
+
+## Agent Roles
+
+### 📖 ARCHIVIST
+- Maintains bibliographic metadata and cross-references
+- Tracks citation links and DOI consistency for InnovatorsDigitalPlaybook
+- Updates related_papers links when new connections are identified
+
+### 🔬 RESEARCHER
+- Extracts methods: See paper
+- Identifies findings: The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration., It introduces the Innovator's Catechism as a customizable interactive project document., The resource is web-native; the catalog links it rather than copying its text or media.
+- Maps contributions to Presentations & Media literature
+
+### 🎓 EDUCATOR
+- Creates learning pathways for Presentations & Media concepts
+- Develops SKILL.md with executable instructions
+- Maintains prerequisite knowledge mapping
+
+### 🔗 INTEGRATOR
+- Connects Innovator's Digital Playbook to related works in the bibliography
+- Maps paper-to-software relationships
+- Updates cross-domain connections
+
+---
+
+## Extraction Log
+
+| Source | Agent | Action | Status |
+|--------|-------|--------|--------|
+| Metadata | ARCHIVIST | Cataloged metadata | ✅ |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
+| Metadata | EDUCATOR | Generated documentation | ✅ |

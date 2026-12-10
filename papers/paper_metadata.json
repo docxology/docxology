@@ -4966,5 +4966,225 @@
       "date": "2026-12-08",
       "kind": "deposited_abstract"
     }
+  },
+  "2021_FacilitatorsCatechismPlaybook": {
+    "year": "2021",
+    "topic": "FacilitatorsCatechismPlaybook",
+    "name": "The Facilitator's Catechism Playbook",
+    "description": "A 35-page playbook that adapts the five-paragraph operations order and DARPA's Heilmeier Catechism into a reusable, question-and-answer project brief for remote and emergent teams.",
+    "authors": "Daniel Ari Friedman; Richard J. Cordes",
+    "abstract": "The Facilitator's Catechism (FC) is a compact operations-order format for remote and emergent teams. It translates the structure of military five-paragraph orders and DARPA's Heilmeier Catechism into a question-and-answer project brief covering situation, mission, approaches, milestones, implications, and administration, logistics, and communications. The playbook explains why teams need a shared, renderable single source of truth, then walks through preparing an FC, customizing its rendering, and iterating as a project changes. It is designed to be lightweight enough to complete in minutes and to sit alongside, rather than replace, fuller project documentation. Examples, templates, and supplemental resources support first-time adoption. The catalog links the unmodified Zenodo PDF and records that the document itself states CC BY-NC-ND 4.0 even though the Zenodo record metadata declares CC BY 4.0; no local PDF or extracted text is redistributed.",
+    "keywords": [
+      "operations orders",
+      "remote teams",
+      "project management",
+      "catechism",
+      "organizational alignment",
+      "single source of truth",
+      "facilitation"
+    ],
+    "tags": [
+      "operations-orders",
+      "remote-teams",
+      "project-management",
+      "catechism",
+      "organizational-alignment",
+      "facilitation"
+    ],
+    "key_findings": [
+      "The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism.",
+      "It is designed to be completed quickly and to accompany, not replace, fuller project documentation.",
+      "The document states CC BY-NC-ND 4.0 while the Zenodo record declares CC BY 4.0; the catalog links rather than redistributes it."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the selected 35-page PDF and its page-2 license statement; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the selected PDF, not verbatim source text."
+    }
+  },
+  "2021_DefiningEvents": {
+    "year": "2021",
+    "topic": "DefiningEvents",
+    "name": "Defining events: 2020 in hindsight",
+    "description": "A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.",
+    "authors": "John Protzko; Isaac Z. Tanner; Morgan Daly Dedyo; JiaJia Fu; Bhavya Perma; Daniel Ari Friedman; Ada Gabriela Blidner; Juliet Tegan Johnston; Anant Kumar Srivastava; Roland Ruscher; Andreas Kupz; Michael A. Tarselli; Felicia Beardsley; Mark Martin Jensen; Nikos Konstantinides; Divyansh Agarwal; Julia Yuen; Suchitra D. Gopinath; Michael Tran Duong; Michael Strong; Matúš Soták; Katie Burnette; Samuel Nathan Kirshner; Athanasia Nikolaou; Basant A. Ali; Benedito Alves de Oliveira; Elvira Sojli",
+    "abstract": "'Defining events: 2020 in hindsight' is a multi-author Science feature that collects short, newly coined terms for experiences that became distinctive during the first year of the COVID-19 pandemic. The UNSW accepted manuscript preserves one contribution: Samuel Nathan Kirshner's 'tourbivalence,' defined as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by debates in Venice between residents earning reduced wages and those enjoying quieter streets. The catalog records the publisher DOI and the green open-access accepted version, which is a partial contribution rather than the complete article, and does not redistribute the PDF locally.",
+    "keywords": [
+      "COVID-19",
+      "2020",
+      "neologisms",
+      "tourism",
+      "pandemic",
+      "collective memory",
+      "science communication"
+    ],
+    "tags": [
+      "covid-19",
+      "neologisms",
+      "tourism",
+      "pandemic",
+      "collective-memory",
+      "science-communication"
+    ],
+    "key_findings": [
+      "The article collects contributor-defined terms for shared experiences of 2020.",
+      "The linked UNSW accepted version is a two-page partial contribution, not the complete Science feature.",
+      "The accepted version is CC BY-NC-ND 4.0 and remains remote-only; no local copy is committed."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the publisher citation and the two-page UNSW accepted contribution; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the title, citation metadata, and accepted contribution."
+    }
+  },
+  "2016_LessonsFromColony": {
+    "year": "2016",
+    "topic": "LessonsFromColony",
+    "name": "Lessons from the colony",
+    "description": "A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.",
+    "authors": "Daniel Ari Friedman",
+    "abstract": "'Lessons from the colony' is a short Science essay arguing that ant colonies offer practical design lessons for human cities. It points to passive thermal gradients that circulate air without powered HVAC, group escape from high-density spaces through a liquid-to-glass transition rather than jamming, hygiene practices that limit disease spread, and communal brood care as a model for shared rearing. The catalog links the May 20, 2016 Science digital issue page and records the article text observed there; no local PDF is redistributed.",
+    "keywords": [
+      "ants",
+      "urban ecology",
+      "biomimicry",
+      "collective behavior",
+      "thermal regulation",
+      "public health",
+      "brood care"
+    ],
+    "tags": [
+      "ants",
+      "urban-ecology",
+      "biomimicry",
+      "collective-behavior",
+      "thermal-regulation",
+      "public-health",
+      "brood-care"
+    ],
+    "key_findings": [
+      "Ant nests use passive thermal gradients rather than powered air handling.",
+      "High-density ant groups escape through a liquid-to-glass transition, unlike human crowds that jam.",
+      "Communal brood care is presented as a model for shared rearing."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the article text observed on the public Science digital-issue page; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the observed essay."
+    }
+  },
+  "2023_ActiveBlockference": {
+    "year": "2023",
+    "topic": "ActiveBlockference",
+    "name": "Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling",
+    "description": "A conference chapter introducing Active Blockference, a cadCAD-based approach to multiagent Active Inference simulations for complex cyber-physical systems.",
+    "authors": "Jakub Smékal; Arhan Choudhury; Amit Kumar Singh; Shady El Damaty; Daniel Ari Friedman",
+    "abstract": "Active Blockference applies cadCAD to multiagent Active Inference simulations for complex cyber-physical systems. The chapter reviews Active Inference in cognitive modeling, including the Active Entity Ontology for Science (AEOS) for decentralized science communities, then introduces Active Blockference and initial simulations of agents in grid environments (Active Gridference). It closes with preferences and expectations for composable, tractable cognitive modeling frameworks. The catalog links the publisher DOI and records the closed-access status; no PDF or full text is redistributed.",
+    "keywords": [
+      "Active Inference",
+      "cadCAD",
+      "cognitive modeling",
+      "cyber-physical systems",
+      "multiagent simulation",
+      "AEOS",
+      "Active Gridference"
+    ],
+    "tags": [
+      "active-inference",
+      "cadcad",
+      "cognitive-modeling",
+      "cyber-physical-systems",
+      "multiagent-simulation"
+    ],
+    "key_findings": [
+      "The chapter frames cadCAD as a composable substrate for multiagent Active Inference simulations.",
+      "AEOS is presented as an example of Active Inference applied to decentralized science communities.",
+      "Initial grid-environment simulations are reported under the name Active Gridference."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the publisher abstract and citation metadata; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the publisher abstract."
+    }
+  },
+  "2021_InnovatorsDigitalPlaybook": {
+    "year": "2021",
+    "topic": "InnovatorsDigitalPlaybook",
+    "name": "Innovator's Digital Playbook",
+    "description": "A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.",
+    "authors": "Monica H. Kang; RJ Cordes; Daniel Ari Friedman",
+    "abstract": "The Innovator's Digital Playbook is a web-based team playbook for online collaboration. It walks through concepts and questions for building trust, assigning roles, and combining synchronous meetings with asynchronous workflows, and introduces the Innovator's Catechism, a customizable interactive project document. The catalog links the public site and records no local copy or abstract beyond this description.",
+    "keywords": [
+      "remote teams",
+      "online collaboration",
+      "trust",
+      "roles",
+      "asynchronous work",
+      "Innovator's Catechism",
+      "playbook"
+    ],
+    "tags": [
+      "remote-teams",
+      "online-collaboration",
+      "trust",
+      "roles",
+      "asynchronous-work",
+      "playbook"
+    ],
+    "key_findings": [
+      "The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.",
+      "It introduces the Innovator's Catechism as a customizable interactive project document.",
+      "The resource is web-native; the catalog links it rather than copying its text or media."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the public landing page; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the public landing page."
+    }
   }
 }
