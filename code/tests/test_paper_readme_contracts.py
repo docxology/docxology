@@ -30,7 +30,9 @@ def bibliography_dois() -> dict[str, str]:
         if not row.folder:
             continue
         match = DOI_RE.search(row.link_cell)
-        if match:
+        if match and row.folder not in result:
+            # A concept/version pair may share one folder; the first row owns
+            # the folder's citation DOI.
             result[row.folder] = match.group(0).rstrip(".,;:)]}`'\"")
     return result
 

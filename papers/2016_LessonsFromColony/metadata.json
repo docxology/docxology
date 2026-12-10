@@ -1,0 +1,48 @@
+{
+  "title": "Lessons from the colony",
+  "version": null,
+  "doi": "",
+  "doi_url": null,
+  "record_id": null,
+  "publication_date": "2016-05-20",
+  "resource_type": {
+    "title": "Journal Article",
+    "type": "publication",
+    "subtype": "article"
+  },
+  "domain": "🐜",
+  "type": "Paper",
+  "venue": "Science",
+  "creators": [
+    {
+      "name": "Daniel Ari Friedman",
+      "affiliation": "Department of Biology, Stanford University"
+    }
+  ],
+  "description": "A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.",
+  "abstract": "'Lessons from the colony' is a short Science essay arguing that ant colonies offer practical design lessons for human cities. It points to passive thermal gradients that circulate air without powered HVAC, group escape from high-density spaces through a liquid-to-glass transition rather than jamming, hygiene practices that limit disease spread, and communal brood care as a model for shared rearing. The catalog links the May 20, 2016 Science digital issue page and records the article text observed there; no local PDF is redistributed.",
+  "keywords": [
+    "ants",
+    "urban ecology",
+    "biomimicry",
+    "collective behavior",
+    "thermal regulation",
+    "public health",
+    "brood care"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "web",
+      "label": "Science digital issue, 20 May 2016",
+      "url": "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24"
+    }
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "status": "publisher_copyright",
+    "decision": "Link the public digital-issue page; do not commit a PDF or extracted text."
+  },
+  "source": "Science digital issue page; web source only, no local PDF",
+  "checked_at": "2026-12-10"
+}

@@ -98,3 +98,30 @@ def test_publication_skill_audit_checks_only_explicit_citation_dois(tmp_path):
         f"{folder}/SKILL.md: citation DOI {artifact!r} differs from data/works.json "
         f"({canonical})"
     ]
+
+
+def test_shared_folder_uses_first_catalog_row_as_doi_authority(tmp_path):
+    folder = "papers/2026_Shared"
+    concept = "10.5281/zenodo.5678"
+    version = "10.5281/zenodo.1234"
+    (tmp_path / "data").mkdir()
+    (tmp_path / folder).mkdir(parents=True)
+    (tmp_path / "data/works.json").write_text(
+        json.dumps(
+            {
+                "works": [
+                    {"docs_path": folder + "/", "doi": concept},
+                    {"docs_path": folder + "/", "doi": version},
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+    (tmp_path / folder / "SKILL.md").write_text(
+        f'---\nname: shared\ndescription: Shared folder\ntags: ["shared"]\n'
+        f'doi: "{concept}"\n---\n\n'
+        f"## Instructions\n\n1. Ground citations in DOI `{concept}`.\n",
+        encoding="utf-8",
+    )
+
+    assert collect_skill_errors(tmp_path) == []

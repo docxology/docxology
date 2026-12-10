@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "web_source": {
+    "url": "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24",
+    "observed": "2026-12-10",
+    "http_status": 200,
+    "observed_title": "Lessons from the colony",
+    "observed_byline": "Daniel Ari Friedman, Department of Biology, Stanford University",
+    "observed_container": "Science, 20 May 2016",
+    "review_scope": "Read the article text rendered on the public digital-issue page. Recorded the title, byline, affiliation, and argument; no PDF or extracted text is committed.",
+    "storage": "remote web page only"
+  },
+  "registry_observation": {
+    "doi": null,
+    "title": "Lessons from the colony",
+    "publication_date": "2016-05-20",
+    "venue": "Science",
+    "author": "Daniel Ari Friedman",
+    "observed": "2026-12-10",
+    "note": "No DOI is listed for this short essay in the catalog or on the observed page."
+  },
+  "rights_observation": {
+    "status": "publisher_copyright",
+    "decision": "Link the public digital-issue page only; do not redistribute article text.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of the observed article; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T00:55:00Z"
+  }
+}

@@ -62,6 +62,50 @@ def _write_paper_fixture(
     return papers, folder, rd.DocumentPaths(papers, bibliography_path)
 
 
+def test_parse_bibliography_keeps_first_row_as_shared_folder_authority(tmp_path: Path):
+    """A concept/version pair may share one folder; the concept row owns docs."""
+    _papers, _folder, paths = _write_paper_fixture(tmp_path)
+    version_doi = "10.5281/zenodo.10000002"
+    paths.bibliography_path.write_text(
+        paths.bibliography_path.read_text(encoding="utf-8")
+        + (
+            f"| 2 | 2026 | 💻 | Paper | Example Paper (version) | *Zenodo* | "
+            f"[{version_doi}](https://doi.org/{version_doi}) | "
+            "[📁](../papers/2026_Example/) |\n"
+        ),
+        encoding="utf-8",
+    )
+
+    parsed = rd.parse_bibliography(paths=paths)
+
+    assert list(parsed) == ["2026_Example"]
+    assert parsed["2026_Example"]["num"] == 1
+    assert parsed["2026_Example"]["canonical_doi"] == CANONICAL_DOI
+
+
+def test_generate_readme_renders_only_safe_related_resources(tmp_path: Path):
+    _papers, _folder, paths = _write_paper_fixture(tmp_path)
+    meta = rd.resolved_metadata(
+        "2026_Example", rd.load_metadata(paths=paths), paths=paths
+    )
+    meta["related_resources"] = [
+        {"type": "web", "label": "Public source", "url": "https://example.org/source?q=1"},
+        {"type": "web", "label": "Unsafe", "url": "javascript:alert(1)"},
+        {
+            "type": "web",
+            "label": "Credentials",
+            "url": "https://user:secret@example.org/source",
+        },
+    ]
+
+    readme = rd.generate_readme("2026_Example", meta, None, paths=paths)
+
+    assert "## Related resources" in readme
+    assert "[Public source](https://example.org/source?q=1)" in readme
+    assert "javascript:" not in readme
+    assert "user:secret" not in readme
+
+
 def test_truncate_display_text_avoids_mid_token_urls():
     text = "Intro " + ("word " * 30) + "https://www.youtube.com/watch?v=abcdef"
 

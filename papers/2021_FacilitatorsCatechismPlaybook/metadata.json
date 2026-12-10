@@ -1,0 +1,66 @@
+{
+  "title": "The Facilitator's Catechism Playbook",
+  "version": "1.0",
+  "doi": "10.5281/zenodo.4579413",
+  "doi_url": "https://doi.org/10.5281/zenodo.4579413",
+  "zenodo_record": "https://zenodo.org/records/4579414",
+  "record_id": "4579414",
+  "publication_date": "2021-03-04",
+  "resource_type": {
+    "title": "Book",
+    "type": "publication",
+    "subtype": "book"
+  },
+  "domain": "🎥",
+  "type": "Playbook",
+  "creators": [
+    {
+      "name": "Daniel Ari Friedman",
+      "affiliation": "COGSEC; Remotor Consulting Group; University of California, Davis, Department of Entomology",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Richard J. Cordes",
+      "affiliation": "COGSEC; Remotor Consulting Group; Atlantic Council GeoTech Center",
+      "orcid": "0000-0002-9913-7159"
+    }
+  ],
+  "description": "A 35-page playbook that adapts the five-paragraph operations order and DARPA's Heilmeier Catechism into a reusable, question-and-answer project brief for remote and emergent teams.",
+  "abstract": "The Facilitator's Catechism (FC) is a compact operations-order format for remote and emergent teams. It translates the structure of military five-paragraph orders and DARPA's Heilmeier Catechism into a question-and-answer project brief covering situation, mission, approaches, milestones, implications, and administration, logistics, and communications. The playbook explains why teams need a shared, renderable single source of truth, then walks through preparing an FC, customizing its rendering, and iterating as a project changes. It is designed to be lightweight enough to complete in minutes and to sit alongside, rather than replace, fuller project documentation. Examples, templates, and supplemental resources support first-time adoption. The catalog links the unmodified Zenodo PDF and records that the document itself states CC BY-NC-ND 4.0 even though the Zenodo record metadata declares CC BY 4.0; no local PDF or extracted text is redistributed.",
+  "keywords": [
+    "operations orders",
+    "remote teams",
+    "project management",
+    "catechism",
+    "organizational alignment",
+    "single source of truth",
+    "facilitation"
+  ],
+  "files": [
+    {
+      "name": "FaciliatorsCatechismPlaybook.pdf",
+      "size_bytes": 2670641,
+      "checksum": "md5:deb5b1f5413a27e98d84521b4c53f1af",
+      "download_url": "https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content",
+      "edition_label": "Version 1.0",
+      "edition_doi": "10.5281/zenodo.4579414"
+    }
+  ],
+  "remote_primary_pdf": {
+    "name": "FaciliatorsCatechismPlaybook.pdf",
+    "url": "https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content",
+    "version": "1.0",
+    "record_id": "4579414",
+    "bytes": 2670641,
+    "sha256": "f2b4cb5aae325fb312b2cca9ac63a4a1d274522db54b2ec8651820a1759dee83"
+  },
+  "license_spdx": "CC-BY-NC-ND-4.0",
+  "license_evidence": {
+    "registry_license": "cc-by-4.0",
+    "document_license": "CC BY-NC-ND 4.0",
+    "document_license_location": "PDF page 2",
+    "decision": "Record the conflict and link the unmodified Zenodo PDF only; do not redistribute a local copy or extracted text."
+  },
+  "source": "Zenodo record 4579414; remote link only, no local PDF or extracted text",
+  "checked_at": "2026-12-10"
+}

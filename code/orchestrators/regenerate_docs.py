@@ -606,6 +606,11 @@ def parse_bibliography(
         folder = row.folder
         if not folder:
             continue
+        if folder in bib:
+            # Concept and version records may intentionally share one source
+            # folder. The first catalog row is the folder authority; the later
+            # version row keeps its own work page and bibliography identity.
+            continue
         bib[folder] = {
             "num": row.num,
             "year": row.year,
@@ -1198,9 +1203,32 @@ def generate_readme(
         ):
             lines.append(f"- PDF download: {markdown_link(name, download_url)}")
 
+    lines.append(
+        f"- PDF SHA-256: {meta.get('pdf_sha256') or (markdown_link('See Zenodo record', zenodo_record) if zenodo_record else 'Not recorded')}"
+    )
+    related_resources = []
+    for item in meta.get("related_resources", []):
+        if not isinstance(item, dict):
+            continue
+        label = clean_markdown_text(
+            str(item.get("label") or item.get("type") or "Related resource")
+        ).strip()
+        url = str(item.get("url") or "").strip()
+        parsed = urlsplit(url)
+        if (
+            label
+            and parsed.scheme in {"http", "https"}
+            and parsed.hostname
+            and not parsed.username
+            and not parsed.password
+        ):
+            related_resources.append((label, url))
+    if related_resources:
+        lines.extend(["", "## Related resources", ""])
+        for label, url in related_resources[:8]:
+            lines.append(f"- {markdown_link(label, url)}")
     lines.extend(
         [
-            f"- PDF SHA-256: {meta.get('pdf_sha256') or (markdown_link('See Zenodo record', zenodo_record) if zenodo_record else 'Not recorded')}",
             "",
             "## Citation",
             "",
