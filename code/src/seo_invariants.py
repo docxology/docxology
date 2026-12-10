@@ -123,7 +123,9 @@ def _works_by_docs_path(repo_root: Path) -> dict[str, dict]:
     out: dict[str, dict] = {}
     for work in works:
         path = str(work.get("docs_path") or "").strip().rstrip("/")
-        if path:
+        if path and path not in out:
+            # Shared concept/version folders canonicalize to the first catalog
+            # row, which is the folder's citation authority.
             out[path] = work
     return out
 

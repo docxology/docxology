@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: book
+title: "Innovator's Digital Playbook"
+date-released: 2021
+authors:
+  - family-names: "Kang"
+    given-names: "Monica H."
+  - family-names: "Cordes"
+    given-names: "RJ"
+  - family-names: "Friedman"
+    given-names: "Daniel"
+    orcid: "https://orcid.org/0000-0001-6232-9096"

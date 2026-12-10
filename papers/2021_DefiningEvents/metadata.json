@@ -1,0 +1,77 @@
+{
+  "title": "Defining events: 2020 in hindsight",
+  "version": "accepted manuscript",
+  "doi": "10.1126/science.abg0904",
+  "doi_url": "https://doi.org/10.1126/science.abg0904",
+  "record_id": null,
+  "publication_date": "2021-01-01",
+  "resource_type": {
+    "title": "Journal Article",
+    "type": "publication",
+    "subtype": "article"
+  },
+  "domain": "🛡️",
+  "type": "Paper",
+  "venue": "Science",
+  "creators": [
+    {"name": "John Protzko"},
+    {"name": "Isaac Z. Tanner"},
+    {"name": "Morgan Daly Dedyo"},
+    {"name": "JiaJia Fu"},
+    {"name": "Bhavya Perma"},
+    {"name": "Daniel Ari Friedman"},
+    {"name": "Ada Gabriela Blidner"},
+    {"name": "Juliet Tegan Johnston"},
+    {"name": "Anant Kumar Srivastava"},
+    {"name": "Roland Ruscher"},
+    {"name": "Andreas Kupz"},
+    {"name": "Michael A. Tarselli"},
+    {"name": "Felicia Beardsley"},
+    {"name": "Mark Martin Jensen"},
+    {"name": "Nikos Konstantinides"},
+    {"name": "Divyansh Agarwal"},
+    {"name": "Julia Yuen"},
+    {"name": "Suchitra D. Gopinath"},
+    {"name": "Michael Tran Duong"},
+    {"name": "Michael Strong"},
+    {"name": "Matúš Soták"},
+    {"name": "Katie Burnette"},
+    {"name": "Samuel Nathan Kirshner"},
+    {"name": "Athanasia Nikolaou"},
+    {"name": "Basant A. Ali"},
+    {"name": "Benedito Alves de Oliveira"},
+    {"name": "Elvira Sojli"}
+  ],
+  "description": "A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.",
+  "abstract": "'Defining events: 2020 in hindsight' is a multi-author Science feature that collects short, newly coined terms for experiences that became distinctive during the first year of the COVID-19 pandemic. The UNSW accepted manuscript preserves one contribution: Samuel Nathan Kirshner's 'tourbivalence,' defined as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by debates in Venice between residents earning reduced wages and those enjoying quieter streets. The catalog records the publisher DOI and the green open-access accepted version, which is a partial contribution rather than the complete article, and does not redistribute the PDF locally.",
+  "keywords": [
+    "COVID-19",
+    "2020",
+    "neologisms",
+    "tourism",
+    "pandemic",
+    "collective memory",
+    "science communication"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "accepted_manuscript",
+      "label": "UNSW accepted manuscript (partial contribution)",
+      "url": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/146cee92-e7f6-4112-8994-1efd48a49b94/content"
+    },
+    {
+      "type": "publisher",
+      "label": "Science article",
+      "url": "https://doi.org/10.1126/science.abg0904"
+    }
+  ],
+  "license_spdx": "CC-BY-NC-ND-4.0",
+  "license_evidence": {
+    "accepted_manuscript_license": "CC-BY-NC-ND-4.0",
+    "publisher_article": "Publisher copyright; no redistribution permission inferred.",
+    "decision": "Link the green open-access accepted manuscript; do not commit a local PDF or extracted text."
+  },
+  "source": "Publisher DOI and UNSW green open-access accepted manuscript; remote link only",
+  "checked_at": "2026-12-10"
+}

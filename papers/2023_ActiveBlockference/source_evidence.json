@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "publisher_record": {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-28719-0_10",
+    "observed": "2026-12-10",
+    "http_status": 200,
+    "observed_title": "Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling",
+    "observed_authors": [
+      "Jakub Smékal",
+      "Arhan Choudhury",
+      "Amit Kumar Singh",
+      "Shady El Damaty",
+      "Daniel Ari Friedman"
+    ],
+    "observed_pages": "143-150",
+    "observed_container": "Communications in Computer and Information Science; Active Inference",
+    "abstract_observed": "Cognitive approaches to complex systems modeling are currently limited by the lack of flexible, composable, tractable simulation frameworks. Here, we present Active Blockference, an approach for cognitive modeling in complex cyberphysical systems that uses cadCAD to implement multiagent Active Inference simulations. First, we provide an account of the current state of Active Inference in cognitive modeling, with the Active Entity Ontology for Science (AEOS) as a particular example of Active Inference applied to decentralized science communities. We then give a brief overview of Active Blockference and the initial results of simulations of Active Inference agents in grid environments (Active Gridference). We conclude by sharing some preferences and expectations for composable, tractable cognitive modeling frameworks.",
+    "review_scope": "Read the publisher landing-page abstract and citation metadata through a public reader. The page did not expose a licensed PDF for redistribution.",
+    "storage": "remote publisher record only"
+  },
+  "registry_observation": {
+    "doi": "10.1007/978-3-031-28719-0_10",
+    "title": "Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling",
+    "publication_date": "2023-03-22",
+    "venue": "Communications in Computer and Information Science",
+    "pages": "143-150",
+    "authors": [
+      "Jakub Smékal",
+      "Arhan Choudhury",
+      "Amit Kumar Singh",
+      "Shady El Damaty",
+      "Daniel Ari Friedman"
+    ],
+    "observed": "2026-12-10",
+    "sources": [
+      "https://api.crossref.org/works/10.1007/978-3-031-28719-0_10",
+      "https://link.springer.com/chapter/10.1007/978-3-031-28719-0_10"
+    ]
+  },
+  "rights_observation": {
+    "status": "closed_access",
+    "decision": "Link the publisher DOI; do not redistribute the chapter text.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of the publisher abstract and citation metadata; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T00:55:00Z"
+  }
+}

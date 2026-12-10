@@ -35,11 +35,15 @@ def _load_works(repo_root: Path) -> list[dict[str, Any]]:
 
 
 def _catalog_dois(repo_root: Path) -> dict[str, str]:
-    return {
-        str(work["docs_path"]).rstrip("/"): str(work.get("doi") or "")
-        for work in _load_works(repo_root)
-        if str(work.get("docs_path") or "").strip()
-    }
+    catalog_dois: dict[str, str] = {}
+    for work in _load_works(repo_root):
+        folder = str(work.get("docs_path") or "").strip().rstrip("/")
+        if not folder or folder in catalog_dois:
+            # Concept and version rows may intentionally share one source
+            # folder. The first catalog row is the folder's citation authority.
+            continue
+        catalog_dois[folder] = str(work.get("doi") or "")
+    return catalog_dois
 
 
 def _skill_dirs(repo_root: Path) -> set[str]:
