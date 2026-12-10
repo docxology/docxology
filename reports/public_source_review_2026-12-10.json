@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-10T01:27:40Z",
+      "generated_at": "2026-12-10T01:35:20Z",
       "path": "data/claims.json",
-      "sha256": "22def8af201f8d2a5d2397cb2739e7548914b6c113d3a0d4c3d44bdac488169c",
+      "sha256": "9a7fe62779bb3c5f0a5caccf007cd5b8ed86263314fc39fa58ce62b1e201d6e0",
       "source_commit": null
     },
     "doi_role_review": {
@@ -1844,14 +1844,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "f5ecce89f404480871c516c1c5fee40095162d6e",
-  "source_tree_sha": "90ada0379f724284425af271e0a2668cda9aaaf6",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "data/pages-artifact-manifest.json",
-    "data/release-integrity.json",
-    "reports/pages_artifact_growth_2026-12-10.json"
-  ],
+  "source_commit": "fd3a26a0c5497f521cb57da30c5a6fda5ca10b23",
+  "source_tree_sha": "d949de13de90c1a0af504adea400058493e0e0cf",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 87,
     "categories": {
