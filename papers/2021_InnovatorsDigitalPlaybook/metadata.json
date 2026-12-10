@@ -1,0 +1,52 @@
+{
+  "title": "Innovator's Digital Playbook",
+  "version": null,
+  "doi": "",
+  "doi_url": null,
+  "record_id": null,
+  "publication_date": "2021",
+  "resource_type": {
+    "title": "Web Resource",
+    "type": "publication",
+    "subtype": "other"
+  },
+  "domain": "🎥",
+  "type": "Playbook",
+  "venue": "Web",
+  "creators": [
+    {"name": "Monica H. Kang"},
+    {"name": "RJ Cordes"},
+    {"name": "Daniel Ari Friedman"}
+  ],
+  "description": "A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.",
+  "abstract": "The Innovator's Digital Playbook is a web-based team playbook for online collaboration. It walks through concepts and questions for building trust, assigning roles, and combining synchronous meetings with asynchronous workflows, and introduces the Innovator's Catechism, a customizable interactive project document. The catalog links the public site and records no local copy or abstract beyond this description.",
+  "keywords": [
+    "remote teams",
+    "online collaboration",
+    "trust",
+    "roles",
+    "asynchronous work",
+    "Innovator's Catechism",
+    "playbook"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "web",
+      "label": "Innovator's Digital Playbook",
+      "url": "https://www.innovatorsdigitalplaybook.com/"
+    },
+    {
+      "type": "web",
+      "label": "Playbook development notes",
+      "url": "https://blog.innovatorsbox.com/helloidp/"
+    }
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "status": "public_web_resource",
+    "decision": "Link the public site and development notes; do not copy page text or media."
+  },
+  "source": "Public web playbook; no local copy",
+  "checked_at": "2026-12-10"
+}

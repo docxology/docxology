@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "4579414",
+    "concept_doi": "10.5281/zenodo.4579413",
+    "artifact_doi": "10.5281/zenodo.4579414",
+    "version": "1.0",
+    "url": "https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content",
+    "name": "FaciliatorsCatechismPlaybook.pdf",
+    "bytes": 2670641,
+    "sha256": "f2b4cb5aae325fb312b2cca9ac63a4a1d274522db54b2ec8651820a1759dee83",
+    "md5": "deb5b1f5413a27e98d84521b4c53f1af",
+    "pages": 35,
+    "storage": "remote primary; no local PDF, extraction, or images are committed",
+    "review_scope": "Streamed bytes from the versioned Zenodo API endpoint; verified size and SHA-256, PDF header, page count, and the page-2 license statement. No independent verification of the playbook's claims."
+  },
+  "registry_observation": {
+    "record_id": "4579414",
+    "doi": "10.5281/zenodo.4579414",
+    "conceptdoi": "10.5281/zenodo.4579413",
+    "title": "The Facilitator's Catechism Playbook",
+    "publication_date": "2021-03-04",
+    "version": "1.0",
+    "creators": [
+      {
+        "name": "Daniel Ari Friedman",
+        "affiliation": "COGSEC; Remotor Consulting Group; University of California, Davis, Department of Entomology",
+        "orcid": "0000-0001-6232-9096"
+      },
+      {
+        "name": "Richard J. Cordes",
+        "affiliation": "COGSEC; Remotor Consulting Group; Atlantic Council GeoTech Center",
+        "orcid": "0000-0002-9913-7159"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      {
+        "key": "FaciliatorsCatechismPlaybook.pdf",
+        "size": 2670641,
+        "checksum": "md5:deb5b1f5413a27e98d84521b4c53f1af"
+      }
+    ],
+    "observed": "2026-12-10"
+  },
+  "rights_observation": {
+    "status": "license_conflict_recorded",
+    "registry_license": "cc-by-4.0",
+    "document_license": "CC BY-NC-ND 4.0",
+    "document_evidence": "PDF page 2: \"This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).\"",
+    "decision": "Link only the unmodified Zenodo PDF. Do not commit the PDF or extracted text; the stricter document license governs redistribution.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of the selected 35-page PDF; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T00:55:00Z"
+  }
+}

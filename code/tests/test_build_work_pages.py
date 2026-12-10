@@ -35,6 +35,44 @@ def _work(**overrides: object) -> dict:
     return work
 
 
+def test_related_resources_html_renders_only_safe_public_links():
+    resources = bwp.PaperResources(
+        repo_root=Path.cwd(),
+        metadata={
+            "related_resources": [
+                {
+                    "type": "accepted_manuscript",
+                    "label": "Accepted manuscript",
+                    "url": "https://example.org/manuscript?download=1",
+                },
+                {
+                    "type": "web",
+                    "label": "Unsafe",
+                    "url": "javascript:alert(1)",
+                },
+                {
+                    "type": "web",
+                    "label": "Credentials",
+                    "url": "https://user:secret@example.org/source",
+                },
+                {
+                    "type": "repository",
+                    "label": "Repository",
+                    "url": "https://github.com/example/repo",
+                },
+            ]
+        },
+    )
+
+    html = bwp.related_resources_html(resources)
+
+    assert "Accepted manuscript" in html
+    assert "https://example.org/manuscript?download=1" in html
+    assert "javascript:" not in html
+    assert "user:secret" not in html
+    assert "github.com/example/repo" not in html
+
+
 def test_reviewed_leanpub_listing_adds_a_link_without_changing_citations():
     work = next(
         work for work in bwp.load_works()

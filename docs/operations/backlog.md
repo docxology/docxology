@@ -8,7 +8,7 @@ Each item has a stable ID, priority, owner, trigger, deliverable, acceptance
 criteria, and dependencies. Re-review this file before each public release.
 
 - Status: active backlog
-- Last reviewed: 2026-12-09; only unfinished work and recurring checks remain.
+- Last reviewed: 2026-12-10; only unfinished work and recurring checks remain.
   Completed implementation and source-review history lives in CHANGELOG.md and
   the linked dated reports. Effort estimates below are separate from priority.
 
@@ -149,6 +149,16 @@ Recurring checks below are operating obligations, not unfinished feature work.
   `2026_StepByStepActiveInference`, `2026_CallSigner`, `2026_ActiveChessference`,
   `2026_ActiveCardference`, `2026_SEMWEFT`) carry verified `metadata.json`
   methods, findings, and domain classifications.
+- Resolved source-custody decisions (2026-12-10): **#78**, **#81**, **#155**,
+  **#158**, and **#159** now have reviewed paper folders, original catalog
+  summaries, and public source links without new local PDF redistribution.
+  **#81** records the document's CC BY-NC-ND 4.0 statement against the
+  record's CC BY 4.0 metadata; **#158** links the UNSW green OA accepted
+  manuscript as a partial contribution. **#162** now shares
+  `papers/2024_DigitalTwins/` with concept record **#33** while retaining its
+  canonical override. #43/#63 remain closed-access; #83/#87 have no stable
+  public course description; #157 has no standalone source; #163/#164 remain
+  author-held with no verified public deposit.
   retain Scott Ryan Maybell in the registered SUMO creators and R.J. Cordes
   as Digital Twins first author. The representative list is not inferred to
   be a byline. Current source-backed decisions are recorded in
@@ -226,6 +236,13 @@ Recurring checks below are operating obligations, not unfinished feature work.
   follow-up. Re-measure after future growth; these observations do not establish
   universal scores. Prior fixture/parity repairs remain historical evidence in
   [the performance report](../../reports/lighthouse_gap_2026-10-06.md).
+- Candidate review (2026-12-09): Pages run
+  [48432561594](https://github.com/docxology/docxology/actions/runs/48432561594)
+  measured Lighthouse 13.4.1 on `06bbb0c4` in mobile/simulated mode. Eleven
+  sampled pages report performance 94–100, accessibility 100, and SEO 100;
+  `404.html` reports SEO 66 because the error page deliberately carries its
+  own indexing policy. The exact report is attached to release
+  [v2026.12.09.2](https://github.com/docxology/docxology/releases/download/v2026.12.09.2/lighthouse_review_2026-12-09.json).
 
 ### DOC-010 — Security and SEO follow-up
 

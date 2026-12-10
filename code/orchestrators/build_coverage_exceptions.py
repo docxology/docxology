@@ -43,7 +43,8 @@ REVIEWED_LEGITIMATE_GAPS = {
         "No DOI recorded; PhD dissertation. Citation metadata and source retained."
     ),
     "Friedman2016LessonsFromColony155": (
-        "No DOI recorded; no paper folder. Source acquisition remains deferred."
+        "No DOI recorded; the public Science digital-issue page is linked from the paper folder. "
+        "Publisher copyright prevents local full-text redistribution."
     ),
     "Friedman2016FullSpeedAheadCity156": (
         "Science commentary has no published author byline; DOI retained."
@@ -52,7 +53,15 @@ REVIEWED_LEGITIMATE_GAPS = {
         "No DOI recorded; no paper folder. Source acquisition remains deferred."
     ),
     "Friedman2021DefiningEvents2020Hindsight158": (
-        "No DOI recorded; no paper folder. Source acquisition remains deferred."
+        "Publisher DOI and the UNSW green open-access accepted manuscript are linked from the paper folder. "
+        "The accepted version is a partial CC BY-NC-ND 4.0 contribution; no local copy is redistributed."
+    ),
+    "Friedman2021FacilitatorSCatechismPlaybook081": (
+        "Zenodo record 4579414 is linked as the remote primary PDF. The document states CC BY-NC-ND 4.0 "
+        "while the record metadata declares CC BY 4.0; no local PDF or extracted text is redistributed."
+    ),
+    "Friedman2021InnovatorSDigitalPlaybook078": (
+        "Public web playbook linked from the paper folder; no local copy or redistributable full text."
     ),
     "Friedman2024WhyPaleolithicRockstarsWere043": (
         "Publisher-licensed comment; full text is not redistributable. Citation metadata retained; acquisition remains deferred."
@@ -64,14 +73,15 @@ REVIEWED_LEGITIMATE_GAPS = {
         "Publisher chapter; full-text rights unavailable. Citation metadata retained."
     ),
     "Friedman2022ActiveBlockferenceCadCADActive159": (
-        "Publisher chapter; no local paper folder or redistributable full text. Citation metadata retained."
+        "Publisher chapter; the DOI and publisher landing page are linked from the paper folder. "
+        "No redistributable full text is available."
     ),
     "Friedman2024FromNeuronalPacketsThoughtseeds160": (
         "arXiv preprint retained as link-only per source policy; no redistributable full text."
     ),
     "Friedman2024CommentsSubmittedByBlockScience162": (
-        "Duplicate Zenodo deposit: record 13273682 shares the same PDF bytes as #33's retained file; "
-        "represented by papers/2024_DigitalTwins. No separate folder by design."
+        "Version record 13273682 shares #33's concept DOI, PDF bytes, and papers/2024_DigitalTwins/ source. "
+        "The work URL canonicalizes to row 33; both bibliography rows are retained intentionally."
     ),
     "Friedman2017OsteopathyVariableVariabilityHealth163": (
         "No DOI or public canonical URL recorded; author-held manuscript not deposited. Coverage gap retained."

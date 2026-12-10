@@ -1,0 +1,49 @@
+{
+  "title": "Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling",
+  "version": null,
+  "doi": "10.1007/978-3-031-28719-0_10",
+  "doi_url": "https://doi.org/10.1007/978-3-031-28719-0_10",
+  "record_id": null,
+  "publication_date": "2023-03-22",
+  "resource_type": {
+    "title": "Book Chapter",
+    "type": "publication",
+    "subtype": "book-chapter"
+  },
+  "domain": "🧠",
+  "type": "Paper",
+  "venue": "Communications in Computer and Information Science",
+  "creators": [
+    {"name": "Jakub Smékal"},
+    {"name": "Arhan Choudhury"},
+    {"name": "Amit Kumar Singh"},
+    {"name": "Shady El Damaty"},
+    {"name": "Daniel Ari Friedman"}
+  ],
+  "description": "A conference chapter introducing Active Blockference, a cadCAD-based approach to multiagent Active Inference simulations for complex cyber-physical systems.",
+  "abstract": "Active Blockference applies cadCAD to multiagent Active Inference simulations for complex cyber-physical systems. The chapter reviews Active Inference in cognitive modeling, including the Active Entity Ontology for Science (AEOS) for decentralized science communities, then introduces Active Blockference and initial simulations of agents in grid environments (Active Gridference). It closes with preferences and expectations for composable, tractable cognitive modeling frameworks. The catalog links the publisher DOI and records the closed-access status; no PDF or full text is redistributed.",
+  "keywords": [
+    "Active Inference",
+    "cadCAD",
+    "cognitive modeling",
+    "cyber-physical systems",
+    "multiagent simulation",
+    "AEOS",
+    "Active Gridference"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "publisher",
+      "label": "Springer chapter",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-28719-0_10"
+    }
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "status": "publisher_copyright",
+    "decision": "Link the publisher DOI and record the closed-access status; do not commit a PDF or extracted text."
+  },
+  "source": "Springer publisher record; closed access, no local PDF",
+  "checked_at": "2026-12-10"
+}

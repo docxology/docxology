@@ -1,0 +1,41 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 🧠 Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
+
+**Jakub Smékal, Arhan Choudhury, Amit Kumar Singh, Shady El Damaty, Daniel Ari Friedman** (2023) · *International Workshop on Active Inference*
+
+[![DOI](https://img.shields.io/badge/DOI-10.1007%2F978-3-031-28719-0_10-blue)](https://doi.org/10.1007/978-3-031-28719-0_10)
+
+---
+
+## Abstract
+
+> Active Blockference applies cadCAD to multiagent Active Inference simulations for complex cyber-physical systems. The chapter reviews Active Inference in cognitive modeling, including the Active Entity Ontology for Science (AEOS) for decentralized science communities, then introduces Active Blockference and initial simulations of agents in grid environments (Active Gridference). It closes with preferences and expectations for composable, tractable cognitive modeling frameworks. The catalog links the publisher DOI and records the closed-access status; no PDF or full text is redistributed.
+
+## Keywords
+
+`Active Inference` · `cadCAD` · `cognitive modeling` · `cyber-physical systems` · `multiagent simulation` · `AEOS` · `Active Gridference`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+- The chapter frames cadCAD as a composable substrate for multiagent Active Inference simulations.
+- AEOS is presented as an example of Active Inference applied to decentralized science communities.
+- Initial grid-environment simulations are reported under the name Active Gridference.
+
+## Artifacts
+
+- DOI: [10.1007/978-3-031-28719-0_10](https://doi.org/10.1007/978-3-031-28719-0_10)
+- PDF SHA-256: Not recorded
+
+## Citation
+
+> Jakub Smékal, Arhan Choudhury, Amit Kumar Singh, Shady El Damaty, Daniel Ari Friedman (2023). *Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling*. International Workshop on Active Inference. DOI: 10.1007/978-3-031-28719-0_10. URL: https://doi.org/10.1007/978-3-031-28719-0_10.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
