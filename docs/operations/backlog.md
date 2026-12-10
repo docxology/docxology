@@ -263,8 +263,11 @@ Recurring checks below are operating obligations, not unfinished feature work.
   content/rights evidence from actual deployment and indexing. Verify old/new
   PDF byte identity after deployment, then monitor index inclusion separately;
   see [scholar-inclusion.md](../../docs/seo/scholar-inclusion.md).
-- Latest signed-in Search Console follow-up: 2026-11-19, recorded in
-  [the dated report](../../reports/gsc_observations_2026-11-19.md). Only the successful
+- Latest signed-in Search Console follow-up: 2026-12-10, recorded in
+  [the dated report](../../reports/gsc_observations_2026-12-10.md). `/sitemap.xml`
+  is Success with 2,670 discovered pages; 10/10 daily indexing requests were
+  accepted; Page indexing remains 219 not indexed (~2.43K indexed), and the
+  404 bucket remains Failed with no Validate fix clicked. Only the successful
   current sitemap remains on the apex property; the retired image sitemap was
   removed from the `www` property. Open actions
   ([issue 85](https://github.com/docxology/docxology/issues/85)):
