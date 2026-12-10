@@ -28,21 +28,21 @@ from that computation.
 
 | Signal | Works | Share | What it lets a reader do |
 | --- | --- | --- | --- |
-| Persistent identifier | 232 / 249 | 93% | Resolve a DOI instead of trusting a live URL. |
-| Public archive | 190 / 249 | 76% | Fetch a deposited copy from a third-party archive. |
+| Persistent identifier | 233 / 249 | 94% | Resolve a DOI instead of trusting a live URL. |
+| Public archive | 191 / 249 | 77% | Fetch a deposited copy from a third-party archive. |
 | Open full text | 229 / 249 | 92% | Read the full text without a paywall or request. |
 | Source documents | 247 / 249 | 99% | Inspect the working folder behind the entry. |
-| Executable code | 110 / 249 | 44% | Run the software that produced or accompanies it. |
+| Executable code | 111 / 249 | 45% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 247 / 249 | 99% | Parse structured guidance without scraping prose. |
 
-Mean score 5.04 of 6.
+Mean score 5.052 of 6.
 
 ## Bands
 
 | Band | Works | Share | Meaning |
 | --- | --- | --- | --- |
-| independently reproducible | 190 | 76% | Code, archive, and text are all reachable without contacting the author. |
-| independently checkable | 50 | 20% | Enough is public to confirm the record and read the argument. |
+| independently reproducible | 191 | 77% | Code, archive, and text are all reachable without contacting the author. |
+| independently checkable | 49 | 20% | Enough is public to confirm the record and read the argument. |
 | citable only | 7 | 3% | The record resolves, but little beyond it is machine-checkable. |
 | unverified | 2 | 1% | Nothing here is independently checkable from this site alone. |
 

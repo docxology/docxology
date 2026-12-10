@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: teaching-service
-Generated: 2026-12-10T17:05:20Z
+Generated: 2026-12-10T22:59:56Z
 
 Current public metrics: 249 curated works; 228 catalogued software repositories (180 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 190 docxology + 52 AII public repositories (234 primary, 8 forks).
 
@@ -189,7 +189,7 @@ WORKS AND PUBLICATIONS (93)
 [227] 2026 | Paper | Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision | Zenodo | 10.5281/zenodo.23397452
 [233] 2026 | Paper | Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention | Zenodo | 10.5281/zenodo.23900582
 [237] 2026 | Book | 2026 Active Inference Symposium — Presenter Program | Zenodo (presenter program) | 10.5281/zenodo.23986504
-[238] 2026 | Paper | Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics | GitHub release v0.1.0 | https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0
+[238] 2026 | Paper | Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics | Zenodo | 10.5281/zenodo.25072948
 [242] 2026 | Book | Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference | Zenodo | 10.5281/zenodo.24522521
 [243] 2026 | Course | Step-by-Step Active Inference: A modular course in Generalized Notation Notation | Zenodo | 10.5281/zenodo.24664984
 [249] 2026 | Paper | Chess as Generative Models | Zenodo (preprint) | 10.5281/zenodo.24837995

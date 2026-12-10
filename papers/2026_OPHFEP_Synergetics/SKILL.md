@@ -3,7 +3,7 @@ name: oph-fep-synergetics
 description: Navigate executable correspondences across OPH, FEP and Synergetics.
 tags: ["active-inference", "synergetics"]
 domain: Active Inference
-citation: "Friedman, Daniel Ari (2026). Observers, Blankets, and Screens, v0.1.0."
+citation: "Friedman, Daniel Ari and Mueller, Bernhard (2026). Observers, Blankets, and Screens, v0.2.0."
 ---
 
 # OPH-FEP-Synergetics
@@ -21,7 +21,7 @@ Reported correspondences and obstructions require source review; no independent 
 See the unified bibliography.
 
 ## Validation
-Check release v0.1.0 and source CITATION.cff.
+Verify the edition DOI and compare the source-evidence digest with the release PDF. The retained local PDF and earlier text belong to v0.1.0.
 
 ## Prerequisites
 Familiarity with active inference and Synergetics.

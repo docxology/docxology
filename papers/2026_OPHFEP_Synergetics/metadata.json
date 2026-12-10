@@ -1,66 +1,92 @@
 {
-  "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics",
-  "version": "0.1.0",
-  "publication_date": "2026-11-15",
-  "doi": "",
-  "doi_url": "",
+  "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+  "version": "0.2.0",
+  "publication_date": "2026-12-10",
+  "doi": "10.5281/zenodo.25072948",
+  "doi_url": "https://doi.org/10.5281/zenodo.25072948",
   "github_repo": "docxology/OPH-FEP-Synergetics",
-  "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0",
+  "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
   "domain": "Active Inference",
   "creators": [
     {
-      "name": "Friedman, Daniel Ari"
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Mueller, Bernhard",
+      "affiliation": "Pragma Research and Active Inference Institute",
+      "orcid": "0009-0002-5638-6240"
     }
   ],
-  "description": "An executable correspondence battery across Observer Patch Holography, the Free Energy Principle and Fuller’s Synergetics. Repository-declared scope; this catalog does not independently verify its scientific claims.",
+  "description": "<p>An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.</p>",
   "keywords": [
+    "free energy principle",
     "active inference",
-    "synergetics",
-    "observer patch holography"
+    "cellular sheaves",
+    "Synergetics",
+    "quadray coordinates",
+    "icosahedral geometry",
+    "executable research"
   ],
-  "source": "GitHub release; no archival DOI asserted",
-  "document_title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics",
-  "pdf_sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3",
-  "pages": 50,
+  "source": "Zenodo record and GitHub release with matching PDF bytes.",
+  "document_title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+  "pdf_sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a",
+  "pages": 103,
   "files": [
     {
       "name": "OPH-FEP-Synergetics_combined.pdf",
-      "size_bytes": 4407619,
-      "checksum": "sha256:7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3",
-      "download_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/download/v0.1.0/OPH-FEP-Synergetics_combined.pdf"
+      "size_bytes": 9430508,
+      "checksum": "md5:65d1cb83619ddea4cfbf045a76a61ba3",
+      "download_url": "https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content"
     }
   ],
-  "license": null,
-  "rights_note": "No separate paper license is asserted from the repository MIT declaration.",
+  "license": "mit-license",
+  "rights_note": "License declared by the versioned Zenodo publication record.",
   "type": "Paper",
-  "checked_at": "2026-12-06T00:00:00Z",
-  "methods": [
+  "checked_at": "2026-12-10T22:56:22Z",
+  "venue": "Zenodo preprint",
+  "zenodo_record": "https://zenodo.org/records/25072948",
+  "record_id": "25072949",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "related_resources": [
     {
-      "name": "Executable pairwise correspondence probe battery over shared 12-port carrier",
-      "description": "Evaluates 44 executable correspondence claims (19 identifications, 15 obstructions, 10 complementarities) across Observer Patch Holography, the Free Energy Principle, and Buckminster Fuller's Synergetics on a common 12-port, 30-seam, 20-face icosahedral carrier.",
-      "evidence": "Every claim in this paper is one correspondence: a statement about a single object, put in two or three vocabularies at once, executed by a probe that returns values rather than a verdict. The registry holds 44 such claims: 19 identifications, 15 obstructions and 10 complementarities, scoped to the pairs oph-fep (26), synergetics-oph (14), fep-synergetics (2) and three-way (2)."
-    },
-    {
-      "name": "Graph Laplacian, sheaf cohomology, and IVM shell accounting",
-      "description": "Computes spanning-tree determinants, sheaf cohomology dimensions, automorphism symmetries, native repair transition censuses, and exact algebraic tetravolumes across the carrier and IVM shells.",
-      "evidence": "Every scope is read on the same object, so the paper can compare vocabularies without first having to reconcile subjects: twelve ports, thirty seams, twenty triangular faces, every port of degree 5, spectral gap 2.763932."
+      "type": "repository",
+      "url": "https://github.com/docxology/OPH-FEP-Synergetics"
     }
   ],
-  "key_findings": [
-    "The reduced Laplacian of the 12-port seam graph gives exactly 5,184,000 spanning trees, an automorphism group of order 120, and agreement sheaf cohomology dimensions dim H0=1 and dim H1=19.",
-    "Over 4,680 native repair attempts across the 78-state census, 120 transitions lower load energy, 600 move at constant energy, and 3,960 remain unchanged, while the first five IVM coordination shells share free-energy levels (36, 52) so neither shell index nor Euclidean free energy refines the other.",
-    "Synergetics accounting shows the twelve-around-one Voronoi cell (rhombic dodecahedron) has exact tetravolume 6 with inscribed ball packing density pi/(3*sqrt(2)) (~0.7404805), whereas the carrier's regular icosahedron has algebraic volume 18.5123 tetravolumes."
+  "release_tag": "v0.2.0",
+  "release_name": "Observers, Blankets, and Screens v0.2.0",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
   ],
-  "key_findings_evidence": [
-    "The reduced Laplacian of the seam graph has determinant 5184000, so the carrier has exactly that many spanning trees, and the same number is recovered from the spectrum as a product of eigenvalues.",
-    "Over 4680 attempts, 120 lower the load energy, 600 move with the energy unchanged, and 3960 leave the state unchanged.",
-    "The cell of the twelve neighbours has 14 vertices, 12 faces and 24 edges, tetravolume 6 derived from the halved squared norm at each of its vertices, and an inscribed ball of 4.442883 tetravolumes which fills density 0.7404805"
-  ],
-  "summary_provenance": {
-    "source": "full_text.md",
-    "date": "2026-12-06",
-    "work_kind": "executable correspondence study",
-    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+  "artifact_doi": "10.5281/zenodo.25072949",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25072949",
+  "remote_primary_pdf": {
+    "name": "OPH-FEP-Synergetics_combined.pdf",
+    "url": "https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content",
+    "version": "0.2.0",
+    "record_id": "25072949",
+    "bytes": 9430508,
+    "sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a"
   },
-  "venue": "GitHub release v0.1.0"
+  "historical_edition": {
+    "version": "0.1.0",
+    "publication_date": "2026-11-15",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari"
+      }
+    ],
+    "pdf_sha256": "7409d8d1a9cf3073da0712781cde0e209a139bee5c5dccde85af3795540592a3",
+    "curated_metadata": "https://github.com/docxology/docxology/blob/bdf3af4d2a4b8a16eb8d88e593cbd042a84dd71c/papers/2026_OPHFEP_Synergetics/metadata.json",
+    "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0"
+  }
 }

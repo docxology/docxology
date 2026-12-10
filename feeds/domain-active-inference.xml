@@ -4,9 +4,16 @@
     <title>Active Inference &amp; Free Energy Principle — RSS</title>
     <link>https://danielarifriedman.com/domain-active-inference.html</link>
     <description>Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-active-inference.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller&#x27;s Synergetics</title>
+      <link>https://doi.org/10.5281/zenodo.25072948</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25072948</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari, Mueller, Bernhard</description>
+    </item>
     <item>
       <title>Persistence-linkage model: code and results</title>
       <link>https://doi.org/10.5281/zenodo.24688362</link>
@@ -41,13 +48,6 @@
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24664984</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <description>Course — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller’s Synergetics</title>
-      <link>https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0</link>
-      <guid isPermaLink="true">https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper — GitHub release v0.1.0 — Friedman, Daniel Ari</description>
     </item>
     <item>
       <title>Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</title>
