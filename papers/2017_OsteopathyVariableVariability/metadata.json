@@ -36,5 +36,6 @@
     "decision": "Link the museum catalog record; do not redistribute the journal issue or infer article text from the issue-level description."
   },
   "source": "Museum of Osteopathic Medicine catalog record 2017.73.01; issue-level metadata only",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "authors": "No individual byline"
 }

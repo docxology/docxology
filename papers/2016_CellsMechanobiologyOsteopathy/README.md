@@ -2,7 +2,7 @@
 
 # 🧬 Cells, Mechanobiology, and Osteopathy
 
-**** (2016) · *The Cranial Letter 69(1)*
+**No individual byline** (2016) · *The Cranial Letter 69(1)*
 
 ---
 
@@ -30,7 +30,7 @@ _No paper-specific methods have been summarized yet; see the abstract and the fu
 
 ## Citation
 
->  (2016). *Cells, Mechanobiology, and Osteopathy*. The Cranial Letter 69(1).
+> No individual byline (2016). *Cells, Mechanobiology, and Osteopathy*. The Cranial Letter 69(1).
 
 ## Related
 

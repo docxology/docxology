@@ -50,7 +50,8 @@ REVIEWED_LEGITIMATE_GAPS = {
         "Science commentary has no published author byline; DOI retained."
     ),
     "Friedman2021Disinforge157": (
-        "No DOI recorded; no paper folder. Source acquisition remains deferred."
+        "No standalone DOI recorded; the Science link is the containing feature, also catalogued as #158. "
+        "The folder records the containing-work boundary; the contribution-specific byline remains unverified."
     ),
     "Friedman2021DefiningEvents2020Hindsight158": (
         "Publisher DOI and the UNSW green open-access accepted manuscript are linked from the paper folder. "

@@ -1,0 +1,51 @@
+{
+  "title": "Full speed ahead to the City on the Hill",
+  "doi": "10.1126/science.aag1520",
+  "doi_url": "https://doi.org/10.1126/science.aag1520",
+  "record_id": null,
+  "publication_date": "2016-05-20",
+  "resource_type": {
+    "title": "Journal Letter",
+    "type": "publication",
+    "subtype": "letter"
+  },
+  "domain": "🌍",
+  "type": "Paper",
+  "venue": "Science",
+  "creators": [],
+  "authors": "No individual byline",
+  "description": "A four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.",
+  "abstract": "Science published this item as a Letter in its Ingenuity: NextGen's Vision collection on 20 May 2016. The publisher page and Crossref record identify the title, date, volume 352, issue 6288, and pages 886-889, but expose no author list or abstract; the full text is access-controlled. The public first page shows responses grouped under pollution and waste management and other challenges, without a single-work byline. The catalog records the DOI and publisher source, does not attribute individual responses, and does not redistribute the article.",
+  "keywords": [
+    "urban futures",
+    "NextGen Voices",
+    "science policy",
+    "sustainability",
+    "science education"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "publisher",
+      "label": "Science article",
+      "url": "https://doi.org/10.1126/science.aag1520"
+    },
+    {
+      "type": "registry",
+      "label": "Crossref record",
+      "url": "https://api.crossref.org/works/10.1126/science.aag1520"
+    }
+  ],
+  "key_findings": [
+    "The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.",
+    "Crossref records Science volume 352, issue 6288, pages 886-889, dated 20 May 2016.",
+    "No author list or abstract is exposed, and the publisher full text is access-controlled; the catalog does not attribute individual responses."
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "publisher_article": "Publisher copyright; no redistribution permission inferred.",
+    "decision": "Link the publisher page and registry record only; do not commit a local PDF, page image, or extracted text."
+  },
+  "source": "Publisher page and Crossref registry; remote link only",
+  "checked_at": "2026-12-10"
+}

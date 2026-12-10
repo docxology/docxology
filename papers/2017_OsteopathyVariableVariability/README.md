@@ -2,7 +2,7 @@
 
 # 🧬 Osteopathy and the Variable Variability of Health
 
-**** (2017) · *The Cranial Letter 70(4)*
+**No individual byline** (2017) · *The Cranial Letter 70(4)*
 
 ---
 
@@ -30,7 +30,7 @@ _No paper-specific methods have been summarized yet; see the abstract and the fu
 
 ## Citation
 
->  (2017). *Osteopathy and the Variable Variability of Health*. The Cranial Letter 70(4).
+> No individual byline (2017). *Osteopathy and the Variable Variability of Health*. The Cranial Letter 70(4).
 
 ## Related
 

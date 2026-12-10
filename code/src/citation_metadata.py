@@ -17,7 +17,7 @@ _CITATION_DATES_WITHOUT_PAPER_FOLDER = {
 
 _UNVERIFIED_CITATION_SOURCES = {
     "Friedman2021Disinforge157": (
-        "The linked Science article is the containing feature. The contribution’s byline and date require direct evidence."
+        "The linked Science feature is the containing work (#158); no standalone DOI, byline, or abstract is exposed."
     ),
     "Friedman2017OsteopathyVariableVariabilityHealth163": (
         "The Cranial Letter 70(4) contents or a page scan must establish the printed title, byline, and date."
