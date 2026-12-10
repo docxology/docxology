@@ -41,6 +41,10 @@ def doi_for_readme(
     path: Path, metadata: dict[str, dict], canonical: dict[str, str]
 ) -> str:
     folder = path.parent.name
+    if metadata.get(folder, {}).get("no_standalone_doi"):
+        # A containing-work link is not a citation DOI for this folder. The
+        # generated README intentionally omits a DOI badge and resolver.
+        return ""
     if folder in canonical:
         return canonical[folder]
     doi = str(metadata.get(folder, {}).get("doi") or "")
