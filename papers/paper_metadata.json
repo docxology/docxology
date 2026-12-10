@@ -1042,8 +1042,38 @@
   "2023_ToComment": {
     "year": "2023",
     "topic": "ToComment",
-    "name": "ToComment",
-    "authors": "Dean Tickles, Daniel Friedman"
+    "name": "To comment or not to comment, that is the question!",
+    "description": "A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M. Manrique and Michael J. Walker's article \"To copy or not to copy?...\".",
+    "authors": "Dean Tickles, Daniel Friedman",
+    "abstract": "PubMed and Crossref record this commentary in Physics of Life Reviews, volume 46, pages 85-87 (September 2023), authored by Dean Tickles and Daniel Friedman of the Active Inference Institute and published as a comment on Héctor M. Manrique and Michael J. Walker's article \"To copy or not to copy?...\". PubMed indexes the citation and comment relationship but exposes no abstract, and the publisher full text is closed. The catalog records the bibliographic relationship and links the DOI and PubMed entry without paraphrasing the commentary's argument.",
+    "keywords": [
+      "commentary",
+      "copying",
+      "peer commentary",
+      "Physics of Life Reviews",
+      "bibliographic record"
+    ],
+    "tags": [
+      "commentary",
+      "copying",
+      "peer-commentary",
+      "physics-of-life-reviews"
+    ],
+    "key_findings": [],
+    "abstract_provenance": {
+      "source": "pubmed_and_crossref_metadata",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the PubMed citation and Crossref volume/pages record; no abstract or source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "pubmed_and_crossref_metadata",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "No abstract is exposed; the catalog does not paraphrase the commentary's argument."
+    }
   },
   "2023_VariationalSynthesis": {
     "year": "2023",
@@ -5185,6 +5215,172 @@
       "kind": "curated_summary",
       "reviewed_by": "omp AI-assisted public-source curator",
       "scope": "Findings are original catalog summaries of the public landing page."
+    }
+  },
+  "2020_CommunicationRemoteTeams": {
+    "year": "2020",
+    "topic": "CommunicationRemoteTeams",
+    "name": "Communication for Remote Teams",
+    "description": "A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A. Friedman as primary lecturer.",
+    "authors": "Remotor Consulting",
+    "abstract": "The archived course page describes a 1h55m, eight-lecture program in three sections: a remote-team mindset, principles of communication for distributed teams, and conclusions. It covers inclusive communication, productivity and alignment, and practices for healthy remote teams. The catalog links the archived public course page; the current Udemy page is bot-protected and the lecture videos are not redistributed.",
+    "keywords": [
+      "remote work",
+      "distributed teams",
+      "communication",
+      "team leadership",
+      "online collaboration",
+      "Udemy"
+    ],
+    "tags": [
+      "remote-work",
+      "distributed-teams",
+      "communication",
+      "team-leadership",
+      "online-collaboration"
+    ],
+    "key_findings": [
+      "The archived course describes a three-section, eight-lecture program on remote-team communication.",
+      "It addresses inclusive communication, productivity, alignment, and healthy distributed teams.",
+      "The catalog links the archived public course page; course media is not redistributed."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the archived public course page; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the archived public course page."
+    }
+  },
+  "2020_KeybaseRemoteTeams": {
+    "year": "2020",
+    "topic": "KeybaseRemoteTeams",
+    "name": "How to use Keybase for remote teams",
+    "description": "A 2020 Udemy course created by Remotor Consulting with Daniel A. Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.",
+    "authors": "Remotor Consulting",
+    "abstract": "The archived course page describes a five-lecture introduction to Keybase for remote teams, using simultaneous mobile and desktop video walkthroughs. It covers encrypted chat, file sharing, cryptocurrency transactions, and other platform features, and invites students to submit real-world use cases for future versions. The catalog links the archived public course page; the current Udemy page is bot-protected and the videos are not redistributed.",
+    "keywords": [
+      "Keybase",
+      "remote work",
+      "encrypted chat",
+      "file sharing",
+      "cryptocurrency",
+      "Udemy"
+    ],
+    "tags": [
+      "keybase",
+      "remote-work",
+      "encrypted-chat",
+      "file-sharing",
+      "cryptocurrency"
+    ],
+    "key_findings": [
+      "The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.",
+      "It covers encrypted chat, file sharing, cryptocurrency transactions, and other platform features.",
+      "The catalog links the archived public course page; course media is not redistributed."
+    ],
+    "abstract_provenance": {
+      "source": "curated_summary",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the archived public course page; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "curated_summary",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are original catalog summaries of the archived public course page."
+    }
+  },
+  "2017_OsteopathyVariableVariability": {
+    "year": "2017",
+    "topic": "OsteopathyVariableVariability",
+    "name": "Osteopathy and the Variable Variability of Health",
+    "description": "A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.",
+    "authors": "",
+    "abstract": "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 70, Number 4 (November 2017, 23 pages) and lists Daniel A. Friedman among the issue's people and this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.",
+    "keywords": [
+      "osteopathy",
+      "cranial field",
+      "health variability",
+      "The Cranial Letter",
+      "Osteopathic Cranial Academy"
+    ],
+    "tags": [
+      "osteopathy",
+      "cranial-field",
+      "health-variability",
+      "cranial-letter"
+    ],
+    "key_findings": [
+      "The museum record identifies the containing issue and lists the article title among its search terms.",
+      "Daniel A. Friedman appears in the issue-level people index.",
+      "No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument."
+    ],
+    "abstract_provenance": {
+      "source": "museum_catalog_record",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the issue-level museum record; no article text or source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "museum_catalog_record",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are limited to the issue-level catalog record."
+    }
+  },
+  "2016_CellsMechanobiologyOsteopathy": {
+    "year": "2016",
+    "topic": "CellsMechanobiologyOsteopathy",
+    "name": "Cells, Mechanobiology, and Osteopathy",
+    "description": "A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.",
+    "authors": "",
+    "abstract": "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 69, Number 1 (February 2016, 16 pages), lists Daniel Friedman among the issue's people, and lists this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.",
+    "keywords": [
+      "osteopathy",
+      "mechanobiology",
+      "cells",
+      "cranial field",
+      "The Cranial Letter",
+      "Osteopathic Cranial Academy"
+    ],
+    "tags": [
+      "osteopathy",
+      "mechanobiology",
+      "cells",
+      "cranial-field",
+      "cranial-letter"
+    ],
+    "key_findings": [
+      "The museum record identifies the containing issue, its date, and its extent.",
+      "Daniel Friedman appears in the issue-level people index and the article title appears in the record's search terms.",
+      "No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument."
+    ],
+    "abstract_provenance": {
+      "source": "museum_catalog_record",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the issue-level museum record; no article text or source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "museum_catalog_record",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are limited to the issue-level catalog record."
     }
   }
 }

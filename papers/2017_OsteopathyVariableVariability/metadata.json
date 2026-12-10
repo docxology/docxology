@@ -1,0 +1,40 @@
+{
+  "title": "Osteopathy and the Variable Variability of Health",
+  "version": null,
+  "doi": "",
+  "doi_url": null,
+  "record_id": "2017.73.01",
+  "publication_date": "2017-11",
+  "resource_type": {
+    "title": "Journal Article",
+    "type": "article"
+  },
+  "domain": "🧬",
+  "type": "Paper",
+  "venue": "The Cranial Letter 70(4)",
+  "creators": [],
+  "description": "A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.",
+  "abstract": "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 70, Number 4 (November 2017, 23 pages) and lists Daniel A. Friedman among the issue's people and this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.",
+  "keywords": [
+    "osteopathy",
+    "cranial field",
+    "health variability",
+    "The Cranial Letter",
+    "Osteopathic Cranial Academy"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "museum_catalog",
+      "label": "Museum of Osteopathic Medicine record 2017.73.01",
+      "url": "https://momicoh.pastperfectonline.com/library/109156A6-63A6-4806-A21C-436136549197"
+    }
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "status": "museum_catalog_record_only",
+    "decision": "Link the museum catalog record; do not redistribute the journal issue or infer article text from the issue-level description."
+  },
+  "source": "Museum of Osteopathic Medicine catalog record 2017.73.01; issue-level metadata only",
+  "checked_at": "2026-12-10"
+}

@@ -1,0 +1,38 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 🧬 Cells, Mechanobiology, and Osteopathy
+
+**** (2016) · *The Cranial Letter 69(1)*
+
+---
+
+## Abstract
+
+> The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 69, Number 1 (February 2016, 16 pages), lists Daniel Friedman among the issue's people, and lists this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.
+
+## Keywords
+
+`osteopathy` · `mechanobiology` · `cells` · `cranial field` · `The Cranial Letter` · `Osteopathic Cranial Academy`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+- The museum record identifies the containing issue, its date, and its extent.
+- Daniel Friedman appears in the issue-level people index and the article title appears in the record's search terms.
+- No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
+
+## Artifacts
+
+- PDF SHA-256: Not recorded
+
+## Citation
+
+>  (2016). *Cells, Mechanobiology, and Osteopathy*. The Cranial Letter 69(1).
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)

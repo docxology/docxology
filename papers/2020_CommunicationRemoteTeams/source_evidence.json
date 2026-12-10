@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "archived_public_page": {
+    "url": "http://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/",
+    "snapshot_timestamp": "20211205210906",
+    "observed": "2026-12-10",
+    "observed_title": "Communication for Remote Teams | Udemy",
+    "observed_instructor": "Remotor Consulting",
+    "observed_primary_lecturer": "Daniel A. Friedman",
+    "observed_last_updated": "4/2020",
+    "observed_duration": "3 sections; 8 lectures; 1h 55m total length",
+    "review_scope": "Read the archived public course landing page through the Internet Archive reader. The current Udemy page is bot-protected; no course media, slides, or page text is redistributed.",
+    "storage": "remote archive and current course page only"
+  },
+  "rights_observation": {
+    "status": "third_party_course",
+    "decision": "Link the archived and current public course pages; do not redistribute course media or copied page text.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of the archived public course page; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T02:20:00Z"
+  }
+}
