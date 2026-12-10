@@ -11,7 +11,7 @@ Audited works: 249. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | Local blocker | Works |
 | --- | ---: |
 | citation_source_evidence_unverified | 3 |
-| missing_citation_author | 10 |
+| missing_citation_author | 8 |
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
@@ -105,11 +105,11 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Narrative Information Management](../works/Friedman2021NarrativeInformationManagement080.html) | individual work | 738658 | pdf_directory_differs_from_abstract |
 | [The Facilitator's Catechism Playbook](../works/Friedman2021FacilitatorSCatechismPlaybook081.html) | individual work | — | no_selected_local_pdf |
 | [Active Inference & Behavior Engineering for Teams](../works/Friedman2020ActiveInferenceBehaviorEngineering082.html) | individual work | 3810012 | pdf_directory_differs_from_abstract |
-| [Communication for Remote Teams](../works/Friedman2020CommunicationRemoteTeams083.html) | course | — | missing_citation_author, no_selected_local_pdf |
+| [Communication for Remote Teams](../works/Friedman2020CommunicationRemoteTeams083.html) | course | — | no_selected_local_pdf |
 | [Distributed physiology and the molecular basis of social life in eusocial insects](../works/Friedman2020DistributedPhysiologyMolecularBasis084.html) | individual work | 711416 | pdf_directory_differs_from_abstract |
 | [Emergent Teams for Complex Threats](../works/Friedman2020EmergentTeamsComplexThreats085.html) | individual work | 186028 | pdf_directory_differs_from_abstract |
 | [Gene expression variation in the brains of harvester ant foragers is associated with collective behavior](../works/Friedman2020GeneExpressionVariationBrains086.html) | individual work | 1115979 | Separate content and indexing review required |
-| [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | course | — | missing_citation_author, no_selected_local_pdf |
+| [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | course | — | no_selected_local_pdf |
 | [Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies](../works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html) | individual work | 1521334 | pdf_directory_differs_from_abstract |
 | [The Great Preset: Remote Teams and Operational Art](../works/Friedman2020GreatPresetRemoteTeams089.html) | edited book | 5001516 | missing_citation_author, pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [The Innovator's Catechism](../works/Friedman2020InnovatorSCatechism090.html) | individual work | 2008642 | pdf_directory_differs_from_abstract |
