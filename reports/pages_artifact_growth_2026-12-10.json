@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T03:15:09Z",
-  "source_commit_at_generation": "fd3a26a0c5497f521cb57da30c5a6fda5ca10b23",
-  "artifact_file_count": 7084,
-  "artifact_bytes": 973496157,
+  "generated_at": "2026-12-10T03:17:24Z",
+  "source_commit_at_generation": "e7b1aa385db4ff4996055bec41914e0aef1e296d",
+  "artifact_file_count": 7085,
+  "artifact_bytes": 973497656,
   "artifact_mib": 928.4,
   "warning_bytes": 975175680,
   "safety_ceiling_bytes": 996147200,
