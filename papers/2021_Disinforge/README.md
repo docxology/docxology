@@ -1,0 +1,38 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 🛡️ Disinforge
+
+**No individual byline** (2021) · *Science*
+
+---
+
+## Abstract
+
+> The catalog row 'Disinforge' links to the Science feature 'Defining events: 2020 in hindsight' (DOI 10.1126/science.abg0904). The publisher page and Crossref record identify the containing feature, its authors, and its 1 January 2021 publication date. Neither source exposes a standalone article, separate byline, abstract, or full text for 'Disinforge.' This folder records the containing-work relationship and the citation boundary; it does not claim a separate DOI or paraphrase unavailable text.
+
+## Keywords
+
+`cognitive security` · `neologisms` · `2020` · `NextGen Voices` · `science communication`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+- The catalog title links to a containing Science feature, not to a standalone article DOI.
+- Crossref identifies the linked DOI as 'Defining events: 2020 in hindsight'.
+- No standalone 'Disinforge' byline, abstract, or full text was located; the catalog does not invent them.
+
+## Artifacts
+
+- PDF SHA-256: Not recorded
+
+## Citation
+
+> No individual byline (2021). *Disinforge*. Science.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)

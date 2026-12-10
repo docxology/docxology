@@ -5306,7 +5306,7 @@
     "topic": "OsteopathyVariableVariability",
     "name": "Osteopathy and the Variable Variability of Health",
     "description": "A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.",
-    "authors": "",
+    "authors": "No individual byline",
     "abstract": "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 70, Number 4 (November 2017, 23 pages) and lists Daniel A. Friedman among the issue's people and this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.",
     "keywords": [
       "osteopathy",
@@ -5346,7 +5346,7 @@
     "topic": "CellsMechanobiologyOsteopathy",
     "name": "Cells, Mechanobiology, and Osteopathy",
     "description": "A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.",
-    "authors": "",
+    "authors": "No individual byline",
     "abstract": "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 69, Number 1 (February 2016, 16 pages), lists Daniel Friedman among the issue's people, and lists this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.",
     "keywords": [
       "osteopathy",
@@ -5382,5 +5382,88 @@
       "reviewed_by": "omp AI-assisted public-source curator",
       "scope": "Findings are limited to the issue-level catalog record."
     }
+  },
+  "2016_FullSpeedAheadCity": {
+    "year": "2016",
+    "topic": "FullSpeedAheadCity",
+    "name": "Full speed ahead to the City on the Hill",
+    "description": "A four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.",
+    "authors": "No individual byline",
+    "abstract": "Science published this item as a Letter in its Ingenuity: NextGen's Vision collection on 20 May 2016. The publisher page and Crossref record identify the title, date, volume 352, issue 6288, and pages 886-889, but expose no author list or abstract; the full text is access-controlled. The public first page shows responses grouped under pollution and waste management and other challenges, without a single-work byline. The catalog records the DOI and publisher source, does not attribute individual responses, and does not redistribute the article.",
+    "keywords": [
+      "urban futures",
+      "NextGen Voices",
+      "science policy",
+      "sustainability",
+      "science education"
+    ],
+    "tags": [
+      "urban-futures",
+      "nextgen-voices",
+      "science-policy",
+      "sustainability",
+      "science-education"
+    ],
+    "key_findings": [
+      "The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.",
+      "Crossref records Science volume 352, issue 6288, pages 886-889, dated 20 May 2016.",
+      "No author list or abstract is exposed, and the publisher full text is access-controlled; the catalog does not attribute individual responses."
+    ],
+    "abstract_provenance": {
+      "source": "publisher_and_crossref_metadata",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary of the publisher and Crossref metadata and the public first-page image; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "publisher_and_crossref_metadata",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings are limited to publisher and registry metadata; no individual responses are attributed."
+    }
+  },
+  "2021_Disinforge": {
+    "year": "2021",
+    "topic": "Disinforge",
+    "name": "Disinforge",
+    "description": "A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.",
+    "authors": "No individual byline",
+    "abstract": "The catalog row 'Disinforge' links to the Science feature 'Defining events: 2020 in hindsight' (DOI 10.1126/science.abg0904). The publisher page and Crossref record identify the containing feature, its authors, and its 1 January 2021 publication date. Neither source exposes a standalone article, separate byline, abstract, or full text for 'Disinforge.' This folder records the containing-work relationship and the citation boundary; it does not claim a separate DOI or paraphrase unavailable text.",
+    "keywords": [
+      "cognitive security",
+      "neologisms",
+      "2020",
+      "NextGen Voices",
+      "science communication"
+    ],
+    "tags": [
+      "cognitive-security",
+      "neologisms",
+      "2020",
+      "nextgen-voices",
+      "science-communication"
+    ],
+    "key_findings": [
+      "The catalog title links to a containing Science feature, not to a standalone article DOI.",
+      "Crossref identifies the linked DOI as 'Defining events: 2020 in hindsight'.",
+      "No standalone 'Disinforge' byline, abstract, or full text was located; the catalog does not invent them."
+    ],
+    "abstract_provenance": {
+      "source": "containing_feature_metadata",
+      "kind": "curated_summary",
+      "date": "2026-12-10",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Original summary limited to the containing feature publisher and Crossref metadata; no source sentences copied."
+    },
+    "summary_provenance": {
+      "source": "containing_feature_metadata",
+      "date": "2026-12-10",
+      "kind": "curated_summary",
+      "reviewed_by": "omp AI-assisted public-source curator",
+      "scope": "Findings state the containing-work boundary and non-attribution; no standalone article is claimed."
+    },
+    "no_standalone_doi": true
   }
 }

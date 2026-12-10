@@ -4,7 +4,7 @@
 
 **Paper**: Osteopathy and the Variable Variability of Health (2017)
 **Domain**: Genetics & Biomedical
-**Authors**: 
+**Authors**: No individual byline
 
 ---
 

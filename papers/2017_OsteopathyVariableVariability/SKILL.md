@@ -4,12 +4,12 @@ name: "Osteopathy and the Variable Variability of Health"
 description: "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 70, Number 4 (November 2017, 23 pages) and lists Daniel A. Friedman among the issue's people and this article title among its search terms. The record is issue-level and does not e..."
 tags: ["osteopathy", "cranial-field", "health-variability", "cranial-letter"]
 domain: "Genetics & Biomedical"
-citation: " (2017). *Osteopathy and the Variable Variability of Health*. The Cranial Letter 70(4)."
+citation: "No individual byline (2017). *Osteopathy and the Variable Variability of Health*. The Cranial Letter 70(4)."
 ---
 
 # Osteopathy and the Variable Variability of Health
 
-**** (2017) · Genetics & Biomedical
+**No individual byline** (2017) · Genetics & Biomedical
 
 ## Context
 

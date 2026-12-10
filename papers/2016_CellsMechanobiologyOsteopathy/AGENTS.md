@@ -4,7 +4,7 @@
 
 **Paper**: Cells, Mechanobiology, and Osteopathy (2016)
 **Domain**: Genetics & Biomedical
-**Authors**: 
+**Authors**: No individual byline
 
 ---
 

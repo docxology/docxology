@@ -4,12 +4,12 @@ name: "Cells, Mechanobiology, and Osteopathy"
 description: "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 69, Number 1 (February 2016, 16 pages), lists Daniel Friedman among the issue's people, and lists this article title among its search terms. The record is issue-level and does not ..."
 tags: ["osteopathy", "mechanobiology", "cells", "cranial-field", "cranial-letter"]
 domain: "Genetics & Biomedical"
-citation: " (2016). *Cells, Mechanobiology, and Osteopathy*. The Cranial Letter 69(1)."
+citation: "No individual byline (2016). *Cells, Mechanobiology, and Osteopathy*. The Cranial Letter 69(1)."
 ---
 
 # Cells, Mechanobiology, and Osteopathy
 
-**** (2016) · Genetics & Biomedical
+**No individual byline** (2016) · Genetics & Biomedical
 
 ## Context
 
