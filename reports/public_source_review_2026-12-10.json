@@ -1844,8 +1844,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "d435516db5e3532a6d344ffd7adb123bb8bd2403",
-  "source_tree_sha": "98f7a704d898f8687b7a54c0eb1136ad699d4446",
+  "source_commit": "abdaf2d652660af6f860d981cf9d8b76b571a6fe",
+  "source_tree_sha": "77eb75145045c598926d8658c39b1ad20fac6620",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
