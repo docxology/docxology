@@ -178,7 +178,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [The Template Textbook](../works/Friedman2026TemplateTextbook154.html) | individual work | 1122785 | pdf_directory_differs_from_abstract |
 | [Lessons from the colony](../works/Friedman2016LessonsFromColony155.html) | individual work | — | no_selected_local_pdf |
 | [Full speed ahead to the City on the Hill](../works/Friedman2016FullSpeedAheadCity156.html) | individual work | — | missing_citation_author, missing_citation_doi, no_selected_local_pdf |
-| [Disinforge](../works/Friedman2021Disinforge157.html) | individual work | — | citation_source_evidence_unverified, missing_citation_title, missing_citation_author, missing_citation_publication_date, no_selected_local_pdf. The linked Science article is the containing feature. The contribution’s byline and date require direct evidence. |
+| [Disinforge](../works/Friedman2021Disinforge157.html) | individual work | — | citation_source_evidence_unverified, missing_citation_title, missing_citation_author, missing_citation_publication_date, no_selected_local_pdf. The linked Science feature is the containing work (#158); no standalone DOI, byline, or abstract is exposed. |
 | [Defining events: 2020 in hindsight](../works/Friedman2021DefiningEvents2020Hindsight158.html) | individual work | — | no_selected_local_pdf |
 | [Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling](../works/Friedman2022ActiveBlockferenceCadCADActive159.html) | individual work | — | no_selected_local_pdf |
 | [From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace](../works/Friedman2024FromNeuronalPacketsThoughtseeds160.html) | individual work | — | no_selected_local_pdf |

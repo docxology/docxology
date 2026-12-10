@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "registry_observation": {
+    "doi": "10.1126/science.aag1520",
+    "title": "Full speed ahead to the City on the Hill",
+    "publication_date": "2016-05-20",
+    "venue": "Science",
+    "volume": "352",
+    "issue": "6288",
+    "pages": "886-889",
+    "authors": [],
+    "abstract": null,
+    "observed": "2026-12-10",
+    "sources": [
+      "https://api.crossref.org/works/10.1126/science.aag1520",
+      "https://api.openalex.org/works/https://doi.org/10.1126/science.aag1520"
+    ]
+  },
+  "publisher_page": {
+    "url": "https://www.science.org/doi/10.1126/science.aag1520",
+    "section": "Letter",
+    "collection": "Ingenuity: Nextgen's Vision",
+    "editor": "Jennifer Sills",
+    "title": "Full speed ahead to the City on the Hill",
+    "publication_date": "20 May 2016",
+    "volume": "352",
+    "issue": "6288",
+    "pages": "886-889",
+    "first_page_image": "https://www.science.org/cms/10.1126/science.aag1520/asset/5a502bdf-12f1-4877-9e24-97d8d6123819/assets/science.aag1520.fp.png",
+    "access": "Full text access-controlled; the page exposes bibliographic metadata and a first-page image only.",
+    "observed": "2026-12-10"
+  },
+  "rights_observation": {
+    "status": "publisher_copyright",
+    "decision": "Link only; do not commit a local PDF, page image, or extracted text.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of publisher and Crossref metadata and the public first-page image; no source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T08:55:00Z"
+  }
+}

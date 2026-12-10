@@ -669,6 +669,8 @@ def canonical_doi(meta: dict[str, Any], bib_entry: dict[str, Any] | None = None)
     or downloadable artifact, but must never become the citation DOI merely by
     being present.
     """
+    if meta.get("no_standalone_doi"):
+        return ""
     bibliography_doi = extract_doi(
         (bib_entry or {}).get("canonical_doi") or (bib_entry or {}).get("link")
     )
@@ -860,6 +862,7 @@ FOLDER_METADATA_FIELDS = (
     "doi_url",
     "artifact_doi",
     "artifact_doi_url",
+    "no_standalone_doi",
     "zenodo_record",
     "record_id",
     "github_repo",
