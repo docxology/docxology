@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (240)
+## Papers (244)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -254,7 +254,11 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 237 | [2021_FacilitatorsCatechismPlaybook](2021_FacilitatorsCatechismPlaybook/) | [Zenodo PDF](https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content) | 2021 | The Facilitator's Catechism Playbook |
 | 238 | [2016_LessonsFromColony](2016_LessonsFromColony/) | — | 2016 | Lessons from the colony (public web) |
 | 239 | [2021_DefiningEvents](2021_DefiningEvents/) | — | 2021 | Defining events: 2020 in hindsight (UNSW accepted manuscript) |
-| 240 | [2023_ActiveBlockference](2023_ActiveBlockference/) | — | 2023 | Active Blockference (publisher chapter) |
+| 240 | [2023_ActiveBlockference](2023_ActiveBlockference/) | - | 2023 | Active Blockference (publisher chapter) |
+| 241 | [2020_CommunicationRemoteTeams](2020_CommunicationRemoteTeams/) | - | 2020 | Communication for Remote Teams (archived Udemy course) |
+| 242 | [2020_KeybaseRemoteTeams](2020_KeybaseRemoteTeams/) | - | 2020 | How to use Keybase for remote teams (archived Udemy course) |
+| 243 | [2017_OsteopathyVariableVariability](2017_OsteopathyVariableVariability/) | - | 2017 | Osteopathy and the Variable Variability of Health (museum issue record) |
+| 244 | [2016_CellsMechanobiologyOsteopathy](2016_CellsMechanobiologyOsteopathy/) | - | 2016 | Cells, Mechanobiology, and Osteopathy (museum issue record) |
 
 ## Scripts
 

@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-10T01:35:20Z",
+      "generated_at": "2026-12-10T03:01:32Z",
       "path": "data/claims.json",
-      "sha256": "9a7fe62779bb3c5f0a5caccf007cd5b8ed86263314fc39fa58ce62b1e201d6e0",
+      "sha256": "ccd3f04b56dd0a51c1d2e235de63ef07da82d08dc2a148513adee45a61242039",
       "source_commit": null
     },
     "doi_role_review": {
@@ -1844,10 +1844,12 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "fd3a26a0c5497f521cb57da30c5a6fda5ca10b23",
-  "source_tree_sha": "d949de13de90c1a0af504adea400058493e0e0cf",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_commit": "e7b1aa385db4ff4996055bec41914e0aef1e296d",
+  "source_tree_sha": "1874aad3d0c2fb8a5887d5cd95aaeae30e733cd8",
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "reports/gsc_preflight_2026-12-10.json"
+  ],
   "summary": {
     "applied": 87,
     "categories": {

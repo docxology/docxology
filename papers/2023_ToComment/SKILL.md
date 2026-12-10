@@ -1,8 +1,8 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "To comment or not to comment, that is the question!"
-description: "Use this guide to cite or inspect To comment or not to comment, that is the question!."
-tags: ["tocomment"]
+description: "PubMed and Crossref record this commentary in Physics of Life Reviews, volume 46, pages 85-87 (September 2023), authored by Dean Tickles and Daniel Friedman of the Active Inference Institute and published as a comment on Héctor M. Manrique and Michae..."
+tags: ["commentary", "copying", "peer-commentary", "physics-of-life-reviews"]
 domain: "Genetics & Biomedical"
 citation: "Dean Tickles, Daniel Friedman (2023). *To comment or not to comment, that is the question!*. Physics of Life Reviews."
 doi: "10.1016/j.plrev.2023.06.002"
@@ -14,7 +14,7 @@ doi: "10.1016/j.plrev.2023.06.002"
 
 ## Context
 
-This work addresses topics in **Genetics & Biomedical**: tocomment.
+This work addresses topics in **Genetics & Biomedical**: commentary, copying, peer commentary, Physics of Life Reviews.
 
 ## Methods
 
@@ -41,11 +41,11 @@ Verification points for this work:
 - Canonical DOI: 10.1016/j.plrev.2023.06.002
 - PDF SHA-256: Not recorded
 - Pairing confidence: unknown
-- Last checked: 2026-08-22T20:40:00Z
+- Last checked: 2026-12-10T02:20:00Z
 
 ## Prerequisites
 
-- Familiarity with tocomment
+- Familiarity with commentary, copying, peer commentary
 - Background in Genetics & Biomedical fundamentals
 - Access to source repository: N/A
 

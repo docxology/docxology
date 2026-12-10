@@ -1,0 +1,48 @@
+{
+  "title": "How to use Keybase for remote teams",
+  "version": null,
+  "doi": "",
+  "doi_url": null,
+  "record_id": null,
+  "publication_date": "2020",
+  "resource_type": {
+    "title": "Course",
+    "type": "course"
+  },
+  "domain": "🎥",
+  "type": "Course",
+  "venue": "Udemy",
+  "creators": [
+    {"name": "Remotor Consulting"}
+  ],
+  "description": "A 2020 Udemy course created by Remotor Consulting with Daniel A. Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.",
+  "abstract": "The archived course page describes a five-lecture introduction to Keybase for remote teams, using simultaneous mobile and desktop video walkthroughs. It covers encrypted chat, file sharing, cryptocurrency transactions, and other platform features, and invites students to submit real-world use cases for future versions. The catalog links the archived public course page; the current Udemy page is bot-protected and the videos are not redistributed.",
+  "keywords": [
+    "Keybase",
+    "remote work",
+    "encrypted chat",
+    "file sharing",
+    "cryptocurrency",
+    "Udemy"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "web",
+      "label": "Current Udemy course page",
+      "url": "https://www.udemy.com/course/keybase-for-remote-teams/"
+    },
+    {
+      "type": "web_archive",
+      "label": "Archived Udemy course page (2022-01-25)",
+      "url": "http://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/"
+    }
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "status": "third_party_course",
+    "decision": "Link the current and archived public course pages; do not copy or redistribute course videos, slides, or page text."
+  },
+  "source": "Udemy course page archived 2022-01-25; current page is bot-protected",
+  "checked_at": "2026-12-10"
+}

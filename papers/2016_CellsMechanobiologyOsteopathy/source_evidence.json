@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "museum_record": {
+    "url": "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308",
+    "catalog_number": "2016.10.02",
+    "observed": "2026-12-10",
+    "observed_title": "The Cranial Letter Vol. 69, No. 1",
+    "observed_published_date": "2016 Feb",
+    "observed_pages": "16 pages",
+    "observed_people_contains": "Friedman, Daniel",
+    "observed_search_terms_contains": "Cells Mechanobiology and Osteopathy",
+    "review_scope": "Read the museum catalog record through a public reader. The record describes the issue and indexes names and titles; it does not expose article-level text, a byline order, a page range, or a PDF.",
+    "storage": "remote catalog record only"
+  },
+  "rights_observation": {
+    "status": "museum_catalog_record_only",
+    "decision": "Link the catalog record; do not redistribute the journal issue or claim article content not present in the record.",
+    "observed": "2026-12-10"
+  },
+  "summary_review": {
+    "status": "owner_authorized_curated_summary",
+    "source": "Original catalog summary of the museum issue-level record; no article text or source sentences copied.",
+    "reviewed_by": "omp AI-assisted public-source curator",
+    "reviewed_at": "2026-12-10T02:20:00Z"
+  }
+}
