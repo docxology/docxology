@@ -1844,12 +1844,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "e7b1aa385db4ff4996055bec41914e0aef1e296d",
-  "source_tree_sha": "1874aad3d0c2fb8a5887d5cd95aaeae30e733cd8",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "reports/gsc_preflight_2026-12-10.json"
-  ],
+  "source_commit": "a1b2961287fa56f85da265a61bc5ed1a2c386b80",
+  "source_tree_sha": "52a578ce3adb9b45835f61e933047cc7219ffdcc",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 87,
     "categories": {
