@@ -1,0 +1,41 @@
+{
+  "title": "Cells, Mechanobiology, and Osteopathy",
+  "version": null,
+  "doi": "",
+  "doi_url": null,
+  "record_id": "2016.10.02",
+  "publication_date": "2016-02",
+  "resource_type": {
+    "title": "Journal Article",
+    "type": "article"
+  },
+  "domain": "🧬",
+  "type": "Paper",
+  "venue": "The Cranial Letter 69(1)",
+  "creators": [],
+  "description": "A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.",
+  "abstract": "The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 69, Number 1 (February 2016, 16 pages), lists Daniel Friedman among the issue's people, and lists this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.",
+  "keywords": [
+    "osteopathy",
+    "mechanobiology",
+    "cells",
+    "cranial field",
+    "The Cranial Letter",
+    "Osteopathic Cranial Academy"
+  ],
+  "files": [],
+  "related_resources": [
+    {
+      "type": "museum_catalog",
+      "label": "Museum of Osteopathic Medicine record 2016.10.02",
+      "url": "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308"
+    }
+  ],
+  "license_spdx": null,
+  "license_evidence": {
+    "status": "museum_catalog_record_only",
+    "decision": "Link the museum catalog record; do not redistribute the journal issue or infer article text from the issue-level description."
+  },
+  "source": "Museum of Osteopathic Medicine catalog record 2016.10.02; issue-level metadata only",
+  "checked_at": "2026-12-10"
+}

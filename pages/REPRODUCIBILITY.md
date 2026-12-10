@@ -31,11 +31,11 @@ from that computation.
 | Persistent identifier | 232 / 249 | 93% | Resolve a DOI instead of trusting a live URL. |
 | Public archive | 190 / 249 | 76% | Fetch a deposited copy from a third-party archive. |
 | Open full text | 229 / 249 | 92% | Read the full text without a paywall or request. |
-| Source documents | 241 / 249 | 97% | Inspect the working folder behind the entry. |
+| Source documents | 245 / 249 | 98% | Inspect the working folder behind the entry. |
 | Executable code | 110 / 249 | 44% | Run the software that produced or accompanies it. |
-| Agent-readable guidance | 241 / 249 | 97% | Parse structured guidance without scraping prose. |
+| Agent-readable guidance | 245 / 249 | 98% | Parse structured guidance without scraping prose. |
 
-Mean score 4.992 of 6.
+Mean score 5.024 of 6.
 
 ## Bands
 
@@ -43,8 +43,8 @@ Mean score 4.992 of 6.
 | --- | --- | --- | --- |
 | independently reproducible | 190 | 76% | Code, archive, and text are all reachable without contacting the author. |
 | independently checkable | 49 | 20% | Enough is public to confirm the record and read the argument. |
-| citable only | 3 | 1% | The record resolves, but little beyond it is machine-checkable. |
-| unverified | 7 | 3% | Nothing here is independently checkable from this site alone. |
+| citable only | 7 | 3% | The record resolves, but little beyond it is machine-checkable. |
+| unverified | 3 | 1% | Nothing here is independently checkable from this site alone. |
 
 ## Weakest entries
 
@@ -55,14 +55,14 @@ evidence of anything.
 | --- | --- | --- | --- |
 | [Active Inference Journal — 500+ videos on Active Inference with transcripts](../works/Friedman2026ActiveInferenceJournal500002.html) | 2026 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
 | [Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions](../works/Friedman2026PersonalYouTube200Livestreams006.html) | 2026 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
-| [Communication for Remote Teams](../works/Friedman2020CommunicationRemoteTeams083.html) | 2020 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
-| [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | 2020 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
 | [Disinforge](../works/Friedman2021Disinforge157.html) | 2021 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
-| [Osteopathy and the Variable Variability of Health](../works/Friedman2017OsteopathyVariableVariabilityHealth163.html) | 2017 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
-| [Cells, Mechanobiology, and Osteopathy](../works/Friedman2016CellsMechanobiologyOsteopathy164.html) | 2016 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
 | [Full speed ahead to the City on the Hill](../works/Friedman2016FullSpeedAheadCity156.html) | 2016 | 1 / 6 | Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
 | [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | 2021 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
+| [Communication for Remote Teams](../works/Friedman2020CommunicationRemoteTeams083.html) | 2020 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
+| [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | 2020 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Lessons from the colony](../works/Friedman2016LessonsFromColony155.html) | 2016 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
+| [Osteopathy and the Variable Variability of Health](../works/Friedman2017OsteopathyVariableVariabilityHealth163.html) | 2017 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
+| [Cells, Mechanobiology, and Osteopathy](../works/Friedman2016CellsMechanobiologyOsteopathy164.html) | 2016 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Towards a Science of Consciousness and Social Complexity... For Ants](../works/Friedman2025TowardsScienceConsciousnessSocial028.html) | 2025 | 3 / 6 | Persistent identifier, Public archive, Executable code |
 | [Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago](../works/Friedman2024WhyPaleolithicRockstarsWere043.html) | 2024 | 3 / 6 | Public archive, Open full text, Executable code |
 
