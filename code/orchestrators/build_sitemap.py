@@ -58,7 +58,14 @@ def _batch_latest_map(repo_root: Path) -> dict[str, str]:
     is the same commit ``git log -1 -- <path>`` reports (PERF-001 verified the
     principle; this machine walks the full history in under a second, versus
     ~1,374 per-URL subprocesses). Falls back to per-path probing if the walk
-    fails so the caller keeps its fallback semantics."""
+    fails so the caller keeps its fallback semantics.
+
+    Depth contract: the walk sees only fetched commits. In a shallow checkout
+    it ends at the boundary commit, so paths changed inside the window keep
+    their in-window date and every other path is absent from the map (the
+    caller then uses the global date). ``--check`` blanks ``<lastmod>`` before
+    comparing, so the gate tolerates that; a run that *writes* sitemap.xml must
+    fetch history deep enough to reach each file's last touch."""
     global _BATCH_LATEST
     if _BATCH_LATEST is not None:
         return _BATCH_LATEST
@@ -92,8 +99,9 @@ def git_lastmod(rel: str, repo_root: Path = REPO_ROOT) -> str | None:
 
     Gives each URL an accurate per-page <lastmod> instead of one shared date.
     Uses the batch walk when available (see :func:`_batch_latest_map`); falls
-    back to a per-path probe (and then to None) so shallow checkouts and
-    exported trees keep the global build date behaviour.
+    back to a per-path probe (and then to None). A path beyond a shallow
+    boundary or outside git resolution returns None, so the caller keeps the
+    global build date instead of inventing a per-file date.
     """
     batch = _batch_latest_map(repo_root)
     if batch:

@@ -1,4 +1,4 @@
-"""Source custody and edition selection for public paper downloads."""
+"""Source custody, edition selection, and bounded previews for public papers."""
 
 from __future__ import annotations
 
@@ -10,8 +10,17 @@ from pathlib import Path
 
 import pytest
 
+from PIL import Image
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from docxology_tools.paper_artifacts import PaperResources, source_file  # noqa: E402
+from docxology_tools.paper_gallery import (  # noqa: E402
+    RAW_ARCHIVE,
+    WORK_FIGURE_MAX_BYTES,
+    WORK_FIGURE_MAX_EDGE,
+    select_work_preview_images,
+)
+import build_work_figures as bwf  # noqa: E402
 import build_work_pages as bwp  # noqa: E402
 
 
@@ -88,6 +97,51 @@ def test_media_plane_rewrites_only_paper_pdfs(repo):
         "https://media.example.test/papers/2026_Example/paper.pdf"
     )
     assert resources.absolute_url(pdf) == resources.url(pdf)
+
+
+def test_media_plane_routes_current_full_text_only_when_enabled(repo):
+    root, folder = repo
+    current = folder / "full_text.md"
+    current.write_text("current paper text\n", encoding="utf-8")
+    historical = folder / "full_text_r2052.md"
+    historical.write_text("historical paper text\n", encoding="utf-8")
+    data = root / "data"
+    data.mkdir()
+    (data / "media-plane.json").write_text(
+        json.dumps(
+            {
+                "base_url": "https://media.example.test",
+                "full_text": True,
+            }
+        ),
+        encoding="utf-8",
+    )
+    resources = resolve(repo)
+    media_url = "https://media.example.test/papers/2026_Example/full_text.md"
+    assert resources.url(resources.full_text) == media_url
+    assert resources.absolute_url(resources.full_text) == media_url
+    assert resources.url(historical) == "../papers/2026_Example/full_text_r2052.md"
+
+
+def test_media_plane_leaves_current_full_text_local_when_disabled(repo):
+    root, folder = repo
+    current = folder / "full_text.md"
+    current.write_text("current paper text\n", encoding="utf-8")
+    data = root / "data"
+    data.mkdir()
+    (data / "media-plane.json").write_text(
+        json.dumps(
+            {
+                "base_url": "https://media.example.test",
+                "full_text": False,
+            }
+        ),
+        encoding="utf-8",
+    )
+    resources = resolve(repo)
+    assert resources.url(resources.full_text) == (
+        "../papers/2026_Example/full_text.md"
+    )
 
 
 def test_primary_wins_over_larger_supplement_and_extraction(repo):
@@ -261,7 +315,11 @@ def test_work_page_exposes_pdf_and_folder_and_preserves_text_encoding(
     page = bwp.render_work_page(work)
     assert 'download="paper.pdf"' in page
     assert "Paper folder on GitHub" in page
-    assert "citation_pdf_url" not in page  # Unknown byline: no partial Scholar block.
+    assert (
+        '<meta name="citation_pdf_url" content="https://danielarifriedman.com/papers/2026_Example/paper.pdf">'
+        in page
+    )  # Unknown byline: the selected PDF still gets citation metadata.
+    assert '<meta name="citation_author"' not in page
     graph = json.loads(bwp.json_ld(work))
     assert "author" not in graph
     assert {encoding["encodingFormat"] for encoding in graph["encoding"]} == {
@@ -319,3 +377,106 @@ def test_work_jsonld_normalizes_inert_abstract_without_mutating_source(repo):
     assert graph["name"] == title
     assert graph["abstract"] == "An abstract with < and >"
     assert work["enrichment"]["abstract"] == abstract
+
+
+def _save_png(path: Path, size: tuple[int, int]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    Image.new("RGB", size, (40 + size[0] % 200, 90, 140)).save(path, "PNG")
+
+
+def test_work_figure_previews_are_local_bounded_and_idempotent(repo, monkeypatch):
+    root, folder = repo
+    images = folder / "images"
+    images.mkdir()
+    _save_png(images / "page0_img1.png", (40, 40))
+    for page in (1, 2, 3):
+        _save_png(images / f"page{page}_img1.png", (800, 600))
+    (root / "data").mkdir()
+    (root / "data" / "works.json").write_text(
+        json.dumps(
+            {
+                "works": [
+                    {
+                        "citation_key": "Example001",
+                        "title": "Example",
+                        "docs_path": "papers/2026_Example/",
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    manifest, written = bwf.build_work_figures(root)
+    assert manifest["schema_version"] == "WorkFigures.v1"
+    assert manifest["work_count"] == 1
+    assert manifest["figure_count"] == 3
+    assert written == 4  # three previews plus the manifest
+    entry = manifest["works"]["papers/2026_Example/"]
+    expected_sources = [
+        f"papers/2026_Example/images/page{page}_img1.png" for page in (1, 2, 3)
+    ]
+    assert [thumb["source"] for thumb in entry["thumbs"]] == expected_sources
+    resources = resolve(repo)
+    assert [
+        path.relative_to(root).as_posix()
+        for path in select_work_preview_images(resources)
+    ] == expected_sources
+    for index, thumb in enumerate(entry["thumbs"], start=1):
+        assert thumb["path"] == f"assets/work-figures/Example001-{index}.webp"
+        assert max(thumb["width"], thumb["height"]) <= WORK_FIGURE_MAX_EDGE
+        assert 0 < thumb["bytes"] <= WORK_FIGURE_MAX_BYTES
+        with Image.open(root / thumb["path"]) as image:
+            assert image.format == "WEBP"
+            assert image.size == (thumb["width"], thumb["height"])
+    assert manifest["total_bytes"] == sum(
+        thumb["bytes"] for thumb in entry["thumbs"]
+    )
+    assert bwf.check_work_figures(root) == []
+
+    before = {
+        path.name: path.read_bytes()
+        for path in (root / "assets" / "work-figures").iterdir()
+    }
+    second_manifest, written_again = bwf.build_work_figures(root)
+    assert written_again == 0
+    assert second_manifest == manifest
+    assert {
+        path.name: path.read_bytes()
+        for path in (root / "assets" / "work-figures").iterdir()
+    } == before
+
+    monkeypatch.setattr(bwp, "REPO_ROOT", root)
+    (root / "bibliography.bib").write_text("", encoding="utf-8")
+    page = bwp.render_work_page(
+        {
+            "citation_key": "Example001",
+            "num": 1,
+            "title": "Example",
+            "year": 2026,
+            "type": "Paper",
+            "domain": "🎨",
+            "domain_name": "Art",
+            "authors": [],
+            "doi": "",
+            "url": "",
+            "docs_path": "papers/2026_Example/",
+            "_resources": resources,
+        }
+    )
+    gallery_section = page.split('id="figures"', 1)[1].split("</section>", 1)[0]
+    assert '<img src="https://raw.githubusercontent.com/' not in gallery_section
+    for thumb in entry["thumbs"]:
+        assert f'src="../{thumb["path"]}"' in gallery_section
+        assert f'href="{RAW_ARCHIVE}{thumb["source"]}"' in gallery_section
+    assert (
+        'href="https://github.com/docxology/docxology/tree/main/papers/2026_Example/images"'
+        in gallery_section
+    )
+    assert gallery_section.count('loading="lazy"') == 3
+
+    (root / entry["thumbs"][0]["path"]).write_bytes(b"not a webp")
+    errors = bwf.check_work_figures(root)
+    assert any(
+        "Invalid WebP preview" in error or "SHA-256 drift" in error for error in errors
+    )

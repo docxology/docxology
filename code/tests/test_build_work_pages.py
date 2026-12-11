@@ -188,6 +188,7 @@ def test_citation_does_not_invent_an_author_when_none_are_recorded():
     head = bwp.page_head(work)
     assert '<meta name="citation_title" content="Example Work">' in head
     assert '<meta name="citation_publication_date" content="2026">' in head
+    assert '<meta name="citation_doi" content="10.5281/zenodo.123456">' in head
     assert '<meta name="citation_author"' not in head
 
 
@@ -198,7 +199,46 @@ def test_unsigned_science_item_uses_its_reviewed_issue_date():
         domain_name="Ecology",
     ))
     assert '<meta name="citation_publication_date" content="2016/05/20">' in head
+    assert '<meta name="citation_doi" content="10.1126/science.aag1520">' in head
     assert '<meta name="citation_author"' not in head
+
+
+def test_authorless_work_keeps_its_verified_doi_and_selected_pdf(tmp_path):
+    pdf = tmp_path / "papers/2026_Example/paper.pdf"
+    pdf.parent.mkdir(parents=True)
+    pdf.write_bytes(b"%PDF-1.7")
+    work = _work(
+        type="Paper",
+        domain_name="Ecology",
+        authors=[],
+        _resources=bwp.PaperResources(
+            repo_root=tmp_path, files=(pdf,), primary_pdf=pdf
+        ),
+    )
+    head = bwp.page_head(work)
+    assert '<meta name="citation_doi" content="10.5281/zenodo.123456">' in head
+    assert (
+        '<meta name="citation_pdf_url" content="https://danielarifriedman.com/papers/2026_Example/paper.pdf">'
+        in head
+    )
+    assert '<meta name="citation_author"' not in head
+
+
+def test_unverified_source_suppresses_doi_and_pdf_metadata(tmp_path):
+    pdf = tmp_path / "papers/2026_Example/paper.pdf"
+    pdf.parent.mkdir(parents=True)
+    pdf.write_bytes(b"%PDF-1.7")
+    work = _work(
+        citation_key="Friedman2021Disinforge157",
+        type="Paper",
+        domain_name="Ecology",
+        authors=[],
+        _resources=bwp.PaperResources(
+            repo_root=tmp_path, files=(pdf,), primary_pdf=pdf
+        ),
+    )
+    head = bwp.page_head(work)
+    assert '<meta name="citation_' not in head
 
 
 def test_first_and_latest_dates_preserve_precision_and_the_selected_citation():
@@ -412,3 +452,81 @@ def test_video_series_work_page_includes_payload_overview_and_recent_sessions():
     assert "Cached YouTube channel index" in rendered
     assert "../videos.html" in rendered
     assert "766 archived video records" in rendered
+
+
+def _social_cover() -> dict:
+    return {
+        "path": "assets/work-covers/Friedman2026Example001.webp",
+        "width": 384,
+        "height": 202,
+        "bytes": 1,
+        "sha256": "0" * 64,
+        "og_path": "assets/work-og/Friedman2026Example001.jpg",
+        "og_width": 1200,
+        "og_height": 630,
+        "og_bytes": 2,
+        "og_sha256": "1" * 64,
+        "source_kind": "PAPER FIGURE",
+        "source_ref": "papers/2026_Example/images/page3_img1.png",
+    }
+
+
+def test_work_page_social_metadata_uses_the_1200x630_jpeg(monkeypatch):
+    monkeypatch.setattr(bwp, "_cover_entry_for", lambda work: _social_cover())
+    work = _work(num=1, type="Paper", domain_name="Computational", domain="💻")
+    head = bwp.page_head(work)
+    assert (
+        '<meta property="og:image" content="https://danielarifriedman.com/assets/work-og/Friedman2026Example001.jpg">'
+        in head
+    )
+    assert '<meta property="og:image:width" content="1200">' in head
+    assert '<meta property="og:image:height" content="630">' in head
+    assert (
+        '<meta name="twitter:image" content="https://danielarifriedman.com/assets/work-og/Friedman2026Example001.jpg">'
+        in head
+    )
+    assert "paper figure from the archived paper folder" in head
+    assert "papers/2026_Example/images/page3_img1.png" in head
+    assert "assets/work-covers/Friedman2026Example001.webp" not in head
+
+    page = bwp.render_work_page(work)
+    assert 'src="../assets/work-covers/Friedman2026Example001.webp"' in page
+    assert 'src="../assets/work-og/Friedman2026Example001.jpg"' not in page
+    assert 'alt="Visual cover card for Example Work — paper figure' in page
+    schema = json.loads(bwp.json_ld(work))
+    assert (
+        schema["image"]
+        == "https://danielarifriedman.com/assets/work-og/Friedman2026Example001.jpg"
+    )
+
+
+def test_works_index_thumbnails_use_provenance_alt_text(monkeypatch):
+    monkeypatch.setattr(
+        bwp,
+        "load_work_covers_manifest",
+        lambda root: {"Friedman2026Example001": _social_cover()},
+    )
+    work = _work(num=1, type="Paper", domain_name="Computational", domain="💻")
+    index = bwp.render_index([work])
+    assert (
+        'alt="Visual cover card for Example Work — paper figure from the archived '
+        'paper folder: papers/2026_Example/images/page3_img1.png"'
+        in index
+    )
+    assert 'aria-hidden="true"' not in index
+
+
+def test_legacy_cover_entry_falls_back_to_a_1200x630_jpeg(monkeypatch):
+    legacy = {
+        "path": "assets/work-covers/Friedman2026Example001.webp",
+        "width": 384,
+        "height": 202,
+        "bytes": 1,
+        "sha256": "0" * 64,
+        "source_kind": "PAPER FIGURE",
+        "source_ref": "",
+    }
+    monkeypatch.setattr(bwp, "_cover_entry_for", lambda work: legacy)
+    url, width, height = bwp._cover_image_meta(_work())
+    assert url == "https://danielarifriedman.com/og-publications.jpg"
+    assert (width, height) == (1200, 630)

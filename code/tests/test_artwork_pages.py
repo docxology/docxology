@@ -231,15 +231,19 @@ def test_art_html_tiles_are_links_with_fresh_data() -> None:
     )
     for img in re.findall(r"<img[^>]*art-thumb ssr[^>]*>", html):
         assert "_m.jpg" not in img
+        assert 'src="assets/art-thumbs/' in img or "_z.jpg" in img
         assert "onclick" not in img.lower()
         assert 'alt="' in img
     # The no-JS floor points at the plain-HTML artwork index.
     assert '<a href="artworks/">artwork index</a>' in html
-    # The interactive layer hydrates the same tiles and keeps them links.
+    # The interactive layer hydrates the same tiles and keeps them links,
+    # preferring the same-origin preview with the Flickr thumb as fallback.
     js = (REPO_ROOT / "js" / "art-gallery.js").read_text(encoding="utf-8")
     assert "art-thumb.ssr" in js
     assert "ssrByPage" in js
-    assert 'data-src="${esc(largeThumb(art.thumb))}"' in js
+    assert "const localThumb = (art) => 'assets/art-thumbs/' + art.id + '.jpg'" in js
+    assert 'data-src="${esc(localThumb(art))}"' in js
+    assert 'data-fallback="${esc(art.thumb)}"' in js
     assert "createElement('a')" in js and "card.href = art.page" in js
 
 

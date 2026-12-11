@@ -71,6 +71,7 @@ def _seed_page_inputs(tmp_path, step):
         "code/data/youtube_institute.json",
         "code/data/youtube_personal.json",
         "data/software-project-media.json",
+        "data/work-figures-manifest.json",
         "assets/software-projects/fixture.webp",
         f"code/orchestrators/{step.script}",
     ):

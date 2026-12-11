@@ -79,6 +79,8 @@ ASSET_AUDIT_INPUTS: tuple[str, ...] = (
     "js/publications.js",
     "assets/hero-art/*.webp",
     "assets/work-covers/*.webp",
+    "assets/work-og/*.jpg",
+    "assets/work-figures/*.webp",
 )
 
 # The audit generator itself excludes these post-audit control files from its
@@ -139,6 +141,23 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "assets/software-projects/*",
             "code/src/work_visuals.py",
             "code/orchestrators/build_work_covers.py",
+        ),
+    ),
+    # Bounded local previews of the same three figures each work page selects.
+    # Work pages fall back to the exact GitHub raw URLs when a preview is absent.
+    GenerationStep(
+        "work-figures",
+        "build_work_figures.py",
+        (),
+        ("--check",),
+        "Per-work local figure previews and manifest",
+        (
+            "data/works.json",
+            ".gitignore",
+            "papers/*/metadata.json",
+            "papers/*/images/*",
+            "code/src/paper_gallery.py",
+            "code/src/paper_artifacts.py",
         ),
     ),
     # Full re-render of publications.html + publications-ld.json from the
@@ -462,6 +481,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/paper_gallery.py",
             "code/src/work_visuals.py",
             "data/work-covers-manifest.json",
+            "data/work-figures-manifest.json",
             "data/software-project-media.json",
             "assets/software-projects/*",
             "code/src/publication_revisions.py",
@@ -506,17 +526,24 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/orchestrators/export_bibliography.py",
         ),
     ),
-    # Artwork pages consume the (freshness-updated) Flickr export and the
-    # curated ART_COLLECTIONS.md table; they run before the SEO/security
-    # normalizer and the accessibility/asset audits so the emitted pages are
-    # normalized and audited in the same pass.
+    # Artwork pages consume the (freshness-updated) Flickr export, the
+    # same-origin previews derived from it, and the curated
+    # ART_COLLECTIONS.md table; they run before the SEO/security normalizer
+    # and the accessibility/asset audits so the emitted pages are normalized
+    # and audited in the same pass. Declaring the previews as inputs keeps a
+    # thumb-only refresh (``sync_flickr_artworks.py --local-thumbs``) from
+    # skipping the page rewrite that embeds their paths and OG dimensions.
     GenerationStep(
         "artwork-pages",
         "build_artwork_pages.py",
         (),
         ("--check",),
         "Per-artwork landing pages and curated collections",
-        ("data/artworks.json", "pages/ART_COLLECTIONS.md"),
+        (
+            "data/artworks.json",
+            "pages/ART_COLLECTIONS.md",
+            "assets/art-thumbs/*.jpg",
+        ),
     ),
     # DERIVED (always-run): in-place patcher — rewrites the marker-delimited
     # SSR tile block inside hand-authored art.html (its read scope is the

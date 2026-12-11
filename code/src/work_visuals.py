@@ -1,4 +1,4 @@
-"""Deterministic work cover thumbnails and inline SVG graphical abstracts."""
+"""Deterministic work cover thumbnails, social cards, and inline SVG graphical abstracts."""
 
 from __future__ import annotations
 
@@ -28,6 +28,28 @@ COVER_WEBP_METHOD = 6
 COVERS_DIR = "assets/work-covers"
 COVERS_MANIFEST = "data/work-covers-manifest.json"
 COVERS_MANIFEST_VERSION = "WorkCovers.v1"
+OG_DIR = "assets/work-og"
+OG_WIDTH = 1200
+OG_HEIGHT = 630
+OG_JPEG_QUALITY = 82
+COVER_ALT_MAX_CHARS = 180
+
+# PDF figure scanning starts on the pages that usually carry a plate and only
+# widens to the rest of a long manuscript when the shallow pass is weak.  The
+# byte/side floors stay unchanged so a rights-closed scan cannot invent a
+# figure from a tiny logo, badge, or blank scan.
+PDF_EMBEDDED_SCAN_PAGES = 20
+PDF_EMBEDDED_DEEP_SCAN_PAGES = 64
+PDF_VECTOR_SCAN_PAGES = 36
+PDF_VECTOR_DEEP_SCAN_PAGES = 96
+PDF_FIGURE_MIN_BYTES = 8_500
+PDF_FIGURE_MAX_BYTES = 8_000_000
+PDF_FIGURE_MIN_WIDTH = 260
+PDF_FIGURE_MIN_HEIGHT = 180
+PDF_FIGURE_MAX_ASPECT = 2.85
+PDF_EMBEDDED_STRONG_SCORE = 22.0
+PDF_VECTOR_ACCEPT_SCORE = 60
+PDF_VECTOR_STRONG_SCORE = 80
 
 DOMAIN_STYLE: dict[str, dict[str, Any]] = {
     "Active Inference": {
@@ -121,6 +143,11 @@ def work_cover_rel_path(citation_key: str) -> str:
     return f"{COVERS_DIR}/{canonical_work_key(citation_key)}.webp"
 
 
+def work_og_rel_path(citation_key: str) -> str:
+    """Return canonical site-relative path for one work's 1200x630 social JPEG."""
+    return f"{OG_DIR}/{canonical_work_key(citation_key)}.jpg"
+
+
 def load_software_media(repo_root: Path) -> dict[str, list[dict]]:
     """Load data/software-project-media.json project figure mappings cleanly."""
     path = repo_root / "data" / "software-project-media.json"
@@ -190,7 +217,10 @@ def _load_font(size: int, *, bold: bool = False) -> ImageFont.FreeTypeFont | Ima
                 return ImageFont.truetype(candidate, size=size)
             except OSError:
                 continue
-    return ImageFont.load_default()
+    try:  # Pillow >= 10.1 scales the built-in fallback; older releases ignore size.
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
 
 
 def _is_light_image(image: Image.Image) -> bool:
@@ -348,8 +378,17 @@ def _image_metrics(image: Image.Image) -> dict[str, float]:
     }
 
 
-def _looks_like_qr_or_badge(image: Image.Image, raw_bytes: int | None = None) -> bool:
-    """Detect square QR codes, monochrome seals, UI glyphs, dark plaques, and blank plates."""
+def _looks_like_qr_or_badge(
+    image: Image.Image,
+    raw_bytes: int | None = None,
+    *,
+    allow_blank: bool = False,
+) -> bool:
+    """Detect square QR codes, monochrome seals, UI glyphs, dark plaques, and blank plates.
+
+    ``allow_blank`` keeps light line diagrams eligible for curated software/art
+    figures while still rejecting QR codes, seals, and plaques.
+    """
     w0, h0 = image.size
     ratio = max(w0, h0) / max(1, min(w0, h0))
     st = _image_metrics(image)
@@ -364,12 +403,31 @@ def _looks_like_qr_or_badge(image: Image.Image, raw_bytes: int | None = None) ->
     # Monochrome high-contrast UI icons, round seals (CrossMark/AOE/NSF), or emblem plaques.
     if st["chr"] < 4.5 and st["bins"] <= 16 and st["dark"] >= 0.22 and st["mid"] < 0.45:
         return True
+    # Crisp module grids stay identifiable when stored as a large raster; a
+    # grayscale photograph keeps too many color bins and a line diagram has no
+    # mid-tone mass, so neither is rejected here.
+    if (
+        ratio <= 1.25
+        and st["chr"] < 4.5
+        and st["bins"] <= 8
+        and st["mid"] >= 0.12
+        and 0.55 <= st["top1"] <= 0.88
+        and st["bright"] <= 0.88
+        and st["edge"] >= 20.0
+    ):
+        return True
     if ratio <= 1.35 and st["chr"] < 4.5 and st["bins"] <= 12 and st["dark"] >= 0.14 and st["bright"] >= 0.25 and st["edge"] >= 28.0:
         return True
     # Solid dark plaques or flat single-shape masks with minimal internal detail.
     if st["lum"] < 48.0 and st["chr"] < 4.0 and st["top1"] > 0.72:
         return True
-    if ratio <= 1.15 and st["bins"] <= 8 and st["top1"] >= 0.60 and st["edge"] < 7.0:
+    if (
+        not allow_blank
+        and ratio <= 1.15
+        and st["bins"] <= 8
+        and st["top1"] >= 0.60
+        and st["edge"] < 7.0
+    ):
         return True
     # Near-blank white boxes or sparse grid tables with very low contrast/detail.
     if st["top1"] > 0.985 and st["edge"] < 2.2:
@@ -478,6 +536,111 @@ def _crop_pdf_vector_cluster(page: Any) -> Image.Image | None:
     pix = page.get_pixmap(dpi=130, clip=_pymupdf.Rect(x0, y0, x1, y1), alpha=False)
     return Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
 
+
+def _looks_like_title_page_plate(
+    metrics: dict[str, float], width: int, height: int
+) -> bool:
+    """Detect a mostly white, low-detail page-1 raster that is a title plate."""
+    aspect = max(width, height) / max(1, min(width, height))
+    return (
+        width >= 500
+        and height >= 380
+        and aspect <= 2.0
+        and metrics["bright"] >= 0.62
+        and metrics["chr"] <= 16.0
+        and metrics["edge"] <= 8.0
+    )
+
+
+def _pdf_embedded_score(
+    page_number: int,
+    width: int,
+    height: int,
+    metrics: dict[str, float],
+    *,
+    title_plate: bool = False,
+) -> float:
+    """Rank an embedded PDF raster while keeping title plates behind real figures."""
+    aspect = max(width, height) / max(1, min(width, height))
+    if page_number == 1:
+        large_plate = width >= 600 and aspect < 2.2
+        page_bonus = 0.0 if title_plate else (12.0 if large_plate else 4.0)
+    else:
+        page_bonus = 10.0
+    return (
+        page_bonus
+        + min(width * height, 2_000_000) / 500_000.0
+        + min(metrics["edge"], 24.0) * 0.2
+        + (2.0 if metrics["bins"] >= 8 else 0.0)
+    )
+
+
+def _scan_pdf_embedded_figures(
+    doc: Any,
+    start: int,
+    stop: int,
+    best: tuple[float, int, bytes] | None = None,
+) -> tuple[float, int, bytes] | None:
+    """Scan a page window for the strongest usable embedded figure."""
+    page_count = int(getattr(doc, "page_count", 0) or 0)
+    if page_count:
+        stop = min(stop, page_count)
+    for page_number, page in enumerate(doc[start:stop], start + 1):
+        try:
+            images = page.get_images(full=True)[:6]
+        except Exception:
+            continue
+        for info in images:
+            try:
+                base = doc.extract_image(info[0])
+            except Exception:
+                continue
+            width, height = int(base["width"]), int(base["height"])
+            raw = base["image"]
+            aspect = max(width, height) / max(1, min(width, height))
+            if (
+                width < PDF_FIGURE_MIN_WIDTH
+                or height < PDF_FIGURE_MIN_HEIGHT
+                or len(raw) < PDF_FIGURE_MIN_BYTES
+                or aspect >= PDF_FIGURE_MAX_ASPECT
+            ):
+                continue
+            try:
+                with Image.open(io.BytesIO(raw)) as probe:
+                    if _looks_like_qr_or_badge(probe, len(raw)):
+                        continue
+                    metrics = _image_metrics(probe)
+            except Exception:
+                continue
+            title_plate = page_number == 1 and _looks_like_title_page_plate(
+                metrics, width, height
+            )
+            score = _pdf_embedded_score(
+                page_number, width, height, metrics, title_plate=title_plate
+            )
+            if best is None or score > best[0]:
+                best = (score, page_number, raw)
+    return best
+
+
+def _best_pdf_vector_page(
+    doc: Any, start: int, stop: int
+) -> tuple[int, int] | None:
+    """Return the highest-scoring vector diagram page in a zero-based window."""
+    page_count = int(getattr(doc, "page_count", 0) or 0)
+    if page_count:
+        stop = min(stop, page_count)
+    best: tuple[int, int] | None = None
+    for index in range(max(1, start), stop):
+        try:
+            score = _pdf_vector_diagram_score(doc[index])
+        except Exception:
+            continue
+        if score >= PDF_VECTOR_ACCEPT_SCORE and (best is None or score > best[0]):
+            best = (score, index)
+    return best
+
+
 def select_cover_figure(
     work: dict,
     repo_root: Path,
@@ -489,15 +652,37 @@ def select_cover_figure(
     Image.MAX_IMAGE_PIXELS = max(Image.MAX_IMAGE_PIXELS or 0, 250_000_000)
 
     for figure in software_figures:
-        if path := figure.get("path"):
-            asset = _safe_repo_image(repo_root, path)
-            if asset is not None:
-                with Image.open(asset) as im:
-                    return im.convert("RGBA"), "SOFTWARE FIGURE", path
+        path = figure.get("path")
+        if not path:
+            continue
+        asset = _safe_repo_image(repo_root, path)
+        if asset is None:
+            continue
+        size = asset.stat().st_size
+        if not (PDF_FIGURE_MIN_BYTES <= size <= PDF_FIGURE_MAX_BYTES):
+            continue
+        try:
+            with Image.open(asset) as im:
+                width, height = im.size
+                aspect = max(width, height) / max(1, min(width, height))
+                if (
+                    width < PDF_FIGURE_MIN_WIDTH
+                    or height < PDF_FIGURE_MIN_HEIGHT
+                    or aspect >= 3.15
+                ):
+                    continue
+                metrics = _image_metrics(im)
+                if _looks_like_qr_or_badge(im, size, allow_blank=True):
+                    continue
+                if metrics["top1"] > 0.995 and metrics["edge"] < 1.5:
+                    continue
+                return im.convert("RGBA"), "SOFTWARE FIGURE", path
+        except Exception:
+            continue
 
     ordered = [
         p for p in sorted(resources.images, key=natural_image_sort_key)[:64]
-        if 8_500 <= p.stat().st_size <= 8_000_000
+        if PDF_FIGURE_MIN_BYTES <= p.stat().st_size <= PDF_FIGURE_MAX_BYTES
     ]
     # Reject repeated watermarks/banners/logos appearing 3+ times inside multi-figure decks.
     size_counts: dict[int, int] = {}
@@ -566,11 +751,11 @@ def select_cover_figure(
         candidates.sort(key=lambda pair: -pair[0])
         chosen = candidates[0][1]
         with Image.open(chosen) as im:
-            im.draft("RGB", (600, 600))
+            im.draft("RGB", (1200, 1200))
             return (
                 im.convert("RGBA"),
                 "PAPER FIGURE",
-                chosen.relative_to(repo_root.resolve()).as_posix(),
+                chosen.resolve().relative_to(repo_root.resolve()).as_posix(),
             )
     if resources.pdfs and _pymupdf is not None:
         pdf_path = resources.primary_pdf or resources.pdfs[0]
@@ -580,44 +765,43 @@ def select_cover_figure(
             doc = None
         if doc is not None:
             try:
-                best_emb: tuple[float, int, bytes] | None = None
-                for pno, page in enumerate(doc[:20], 1):
-                    for info in page.get_images(full=True)[:6]:
-                        base = doc.extract_image(info[0])
-                        w0, h0 = int(base["width"]), int(base["height"])
-                        raw = base["image"]
-                        aspect = max(w0, h0) / max(1, min(w0, h0))
-                        if w0 >= 260 and h0 >= 180 and len(raw) >= 8_500 and aspect < 2.85:
-                            with Image.open(io.BytesIO(raw)) as probe:
-                                if _looks_like_qr_or_badge(probe, len(raw)):
-                                    continue
-                                pst = _image_metrics(probe)
-                            score = (
-                                (12.0 if (pno == 1 and w0 >= 600 and aspect < 2.2) else 10.0 if pno > 1 else 4.0)
-                                + min(w0 * h0, 2_000_000) / 500_000.0
-                                + min(pst["edge"], 24.0) * 0.2
-                                + (2.0 if pst["bins"] >= 8 else 0.0)
-                            )
-                            if best_emb is None or score > best_emb[0]:
-                                best_emb = (score, pno, raw)
-                    if best_emb and best_emb[0] >= 22.0 and pno > 1:
-                        break
+                page_count = int(getattr(doc, "page_count", 0) or 0)
+                shallow_stop = min(PDF_EMBEDDED_SCAN_PAGES, page_count)
+                best_emb = _scan_pdf_embedded_figures(doc, 0, shallow_stop)
+                # A title-page plate or a weak shallow raster must not stop the
+                # scan before a real figure later in the manuscript is seen.
+                if (
+                    best_emb is None
+                    or best_emb[1] == 1
+                    or best_emb[0] < PDF_EMBEDDED_STRONG_SCORE
+                ):
+                    best_emb = _scan_pdf_embedded_figures(
+                        doc,
+                        shallow_stop,
+                        min(PDF_EMBEDDED_DEEP_SCAN_PAGES, page_count),
+                        best_emb,
+                    )
+                rel_pdf = pdf_path.resolve().relative_to(repo_root.resolve()).as_posix()
                 if best_emb is not None:
                     with Image.open(io.BytesIO(best_emb[2])) as im:
-                        rel_pdf = pdf_path.relative_to(repo_root.resolve()).as_posix()
                         return (
                             im.convert("RGBA"),
                             "MANUSCRIPT FIGURE",
                             f"{rel_pdf}#page={best_emb[1]}",
                         )
-                rel_pdf = pdf_path.relative_to(repo_root.resolve()).as_posix()
-                best_vec: tuple[int, int] | None = None
-                for idx, page in enumerate(doc[:36]):
-                    if idx == 0:
-                        continue
-                    v_score = _pdf_vector_diagram_score(page)
-                    if v_score >= 60 and (best_vec is None or v_score > best_vec[0]):
-                        best_vec = (v_score, idx)
+                best_vec = _best_pdf_vector_page(
+                    doc, 1, min(PDF_VECTOR_SCAN_PAGES, page_count)
+                )
+                if best_vec is None or best_vec[0] < PDF_VECTOR_STRONG_SCORE:
+                    deep_vec = _best_pdf_vector_page(
+                        doc,
+                        min(PDF_VECTOR_SCAN_PAGES, page_count),
+                        min(PDF_VECTOR_DEEP_SCAN_PAGES, page_count),
+                    )
+                    if deep_vec is not None and (
+                        best_vec is None or deep_vec[0] > best_vec[0]
+                    ):
+                        best_vec = deep_vec
                 if best_vec is not None:
                     cropped = _crop_pdf_vector_cluster(doc[best_vec[1]])
                     if cropped is not None:
@@ -626,13 +810,14 @@ def select_cover_figure(
                             "MANUSCRIPT FIGURE",
                             f"{rel_pdf}#page={best_vec[1] + 1}",
                         )
-                pix = doc[0].get_pixmap(dpi=80, alpha=False)
-                im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-                return (
-                    im.convert("RGBA"),
-                    "DOCUMENT PLATE",
-                    f"{rel_pdf}#page=1",
-                )
+                if page_count > 0:
+                    pix = doc[0].get_pixmap(dpi=80, alpha=False)
+                    im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+                    return (
+                        im.convert("RGBA"),
+                        "DOCUMENT PLATE",
+                        f"{rel_pdf}#page=1",
+                    )
             finally:
                 doc.close()
 
@@ -748,6 +933,7 @@ def render_work_cover_webp(
     software_figures: list[dict] | tuple[dict, ...] = (),
     source_repo_url: str = "",
     series_summary: dict | None = None,
+    figure: tuple[Image.Image | None, str, str] | None = None,
 ) -> tuple[bytes, dict[str, Any]]:
     """Render one deterministic 384x202 WebP cover card (supersampled from 480x252)."""
     W, H = 480, 252
@@ -761,12 +947,15 @@ def render_work_cover_webp(
     draw.line([(12, 13), (W - 12, 13)], fill=(34, 31, 28), width=1)
     draw.line([(12, H - 12), (W - 12, H - 12)], fill=(54, 49, 43), width=1)
 
-    fig_im, source_kind, source_ref = select_cover_figure(
-        work,
-        repo_root,
-        resources=resources,
-        software_figures=software_figures,
-    )
+    if figure is None:
+        fig_im, source_kind, source_ref = select_cover_figure(
+            work,
+            repo_root,
+            resources=resources,
+            software_figures=software_figures,
+        )
+    else:
+        fig_im, source_kind, source_ref = figure
     has_fig = fig_im is not None
 
     f_eyebrow = _load_font(9, bold=True)
@@ -845,7 +1034,11 @@ def render_work_cover_webp(
         zx0, zy0, zx1, zy1 = 264, 18, W - 12, H - 18
         zw, zh = zx1 - zx0, zy1 - zy0
         pad = 3
-        src = fig_im.copy() if source_kind == "DOCUMENT PLATE" else _trim_figure_margin(fig_im)
+        src = (
+            fig_im.copy()
+            if source_kind == "DOCUMENT PLATE"
+            else _trim_figure_margin(fig_im).copy()
+        )
         src.thumbnail((zw - 2 * pad, zh - 20 - 2 * pad), Image.Resampling.LANCZOS)
         mw, mh = src.width + 2 * pad, src.height + 2 * pad
         mx0 = zx0 + (zw - mw) // 2
@@ -963,6 +1156,215 @@ def render_work_cover_webp(
     return payload, meta
 
 
+def render_work_og_jpeg(
+    work: dict,
+    enrichment: dict,
+    repo_root: Path,
+    *,
+    resources: PaperResources,
+    software_figures: list[dict] | tuple[dict, ...] = (),
+    source_repo_url: str = "",
+    series_summary: dict | None = None,
+    figure: tuple[Image.Image | None, str, str] | None = None,
+) -> tuple[bytes, dict[str, Any]]:
+    """Render one deterministic 1200x630 JPEG social card for a canonical work.
+
+    The card reuses the selected cover figure at its native resolution and adds
+    the work's title, domain treatment, and bounded provenance labels.  It never
+    upscales the 384x202 WebP hero cover.
+    """
+    W, H = OG_WIDTH, OG_HEIGHT
+    style = DOMAIN_STYLE.get(work.get("domain_name", ""), DOMAIN_STYLE["Other"])
+    accent1, accent2 = style["rgb1"], style["rgb2"]
+
+    if figure is None:
+        fig_im, source_kind, source_ref = select_cover_figure(
+            work,
+            repo_root,
+            resources=resources,
+            software_figures=software_figures,
+        )
+    else:
+        fig_im, source_kind, source_ref = figure
+    has_fig = fig_im is not None
+
+    img = Image.new("RGB", (W, H), (12, 11, 10))
+    draw = ImageDraw.Draw(img)
+    draw.rectangle((0, 0, 10, H), fill=accent1)
+    draw.line([(28, 24), (W - 28, 24)], fill=(54, 49, 43), width=2)
+    draw.line([(28, H - 24), (W - 28, H - 24)], fill=(54, 49, 43), width=2)
+
+    f_eyebrow = _load_font(20, bold=True)
+    f_title = _load_font(46, bold=True)
+    f_meta = _load_font(22)
+    f_small = _load_font(17)
+    f_label = _load_font(15, bold=True)
+
+    text_x = 40
+    text_w = 620
+    eyebrow = (
+        f"{str(work.get('domain_name') or 'Work').upper()} · "
+        f"{str(work.get('type') or 'Work').upper()} · "
+        f"#{work.get('num', '-')} · {work.get('year', '')}"
+    )
+    draw.text(
+        (text_x, 44),
+        _wrap_pil_lines(draw, eyebrow, f_eyebrow, text_w, 1)[0],
+        font=f_eyebrow,
+        fill=accent1,
+    )
+
+    y = 88
+    for line in _wrap_pil_lines(draw, str(work.get("title") or "Work"), f_title, text_w, 4):
+        draw.text((text_x, y), line, font=f_title, fill=(244, 241, 234))
+        y += 54
+    y = max(y + 16, 330)
+    draw.line([(text_x, y), (text_x + 120, y)], fill=accent1, width=4)
+    y += 24
+
+    authors = work.get("authors") or []
+    if authors:
+        author_text = ", ".join(a.split(",")[0].strip() for a in authors[:4]) + (
+            " et al." if len(authors) > 4 else ""
+        )
+    else:
+        author_text = work.get("venue") or "Unified Bibliography"
+    for line in _wrap_pil_lines(draw, author_text, f_meta, text_w, 2):
+        draw.text((text_x, y), line, font=f_meta, fill=(212, 206, 194))
+        y += 28
+    if work.get("venue") and authors:
+        for line in _wrap_pil_lines(draw, str(work["venue"]), f_small, text_w, 1):
+            draw.text((text_x, y), line, font=f_small, fill=(148, 143, 132))
+            y += 24
+
+    draw.text((text_x, H - 132), "VISUAL SOURCE", font=f_label, fill=(148, 143, 132))
+    source_label = str(source_kind or "STRUCTURAL SUMMARY").replace("_", " ").title()
+    provenance = source_label if not source_ref else f"{source_label} · {source_ref}"
+    provenance = _clip_chars(provenance, 110)
+    py = H - 106
+    for line in _wrap_pil_lines(draw, provenance, f_small, text_w, 2):
+        draw.text((text_x, py), line, font=f_small, fill=(212, 206, 194))
+        py += 24
+    footer = f"danielarifriedman.com · #{work.get('num', '-')} · {work.get('year', '')}"
+    draw.text((text_x, H - 44), _clip_chars(footer, 62), font=f_small, fill=(134, 129, 120))
+
+    panel_x0, panel_y0 = 720, 48
+    panel_x1, panel_y1 = W - 40, H - 48
+    panel_w, panel_h = panel_x1 - panel_x0, panel_y1 - panel_y0
+    draw.rectangle(
+        (panel_x0, panel_y0, panel_x1, panel_y1),
+        fill=(18, 16, 15),
+        outline=(56, 51, 45),
+        width=2,
+    )
+    draw.rectangle((panel_x0, panel_y0, panel_x1, panel_y0 + 5), fill=accent1)
+    if has_fig:
+        pad = 10
+        src = (
+            fig_im.copy()
+            if source_kind == "DOCUMENT PLATE"
+            else _trim_figure_margin(fig_im).copy()
+        )
+        src.thumbnail(
+            (panel_w - 2 * pad - 16, panel_h - 2 * pad - 72),
+            Image.Resampling.LANCZOS,
+        )
+        frame_w, frame_h = src.width + 2 * pad, src.height + 2 * pad
+        fx0 = panel_x0 + (panel_w - frame_w) // 2
+        fy0 = panel_y0 + (panel_h - frame_h) // 2
+        fx1, fy1 = fx0 + frame_w, fy0 + frame_h
+        bg_fill = (246, 244, 238) if _is_light_image(src) else (18, 17, 15)
+        draw.rectangle((fx0, fy0, fx1, fy1), fill=bg_fill, outline=(72, 67, 60), width=2)
+        ox, oy = fx0 + pad, fy0 + pad
+        if src.mode == "RGBA":
+            bg_rgba = Image.new("RGBA", src.size, (*bg_fill, 255))
+            img.paste(Image.alpha_composite(bg_rgba, src).convert("RGB"), (ox, oy))
+        else:
+            img.paste(src.convert("RGB"), (ox, oy))
+        badge = str(source_kind or "FIGURE").replace("_", " ").title()
+        bw = draw.textbbox((0, 0), badge, font=f_label)[2]
+        draw.rectangle(
+            (panel_x0 + 14, panel_y1 - 38, panel_x0 + 24 + bw, panel_y1 - 14),
+            fill=(24, 22, 20),
+            outline=accent1,
+            width=1,
+        )
+        draw.text((panel_x0 + 19, panel_y1 - 34), badge, font=f_label, fill=(244, 241, 234))
+    else:
+        cx = (panel_x0 + panel_x1) // 2
+        if series_summary is not None and series_summary.get("yearly_counts"):
+            ep_count = int(series_summary["count"])
+            header = f"{ep_count} ARCHIVED {'EPISODE' if ep_count == 1 else 'EPISODES'}"
+            hw = draw.textbbox((0, 0), header, font=f_label)[2]
+            draw.text((cx - hw // 2, panel_y0 + 22), header, font=f_label, fill=accent1)
+            items = sorted(series_summary["yearly_counts"].items())[-7:]
+            max_count = max((count for _, count in items), default=1)
+            chart_x0, chart_x1 = panel_x0 + 30, panel_x1 - 30
+            base_y = panel_y1 - 52
+            max_bar_h = 260
+            step = (chart_x1 - chart_x0) / max(1, len(items))
+            bar_w = max(16, int(step * 0.58))
+            draw.line([(chart_x0, base_y), (chart_x1, base_y)], fill=(64, 59, 53), width=2)
+            for index, (year_label, count) in enumerate(items):
+                bx = int(chart_x0 + index * step + (step - bar_w) / 2)
+                bh = max(6, int((count / max_count) * max_bar_h))
+                color = accent1 if index == len(items) - 1 else accent2
+                draw.rectangle((bx, base_y - bh, bx + bar_w, base_y), fill=color)
+                label = str(count)
+                lw = draw.textbbox((0, 0), label, font=f_label)[2]
+                draw.text(
+                    (bx + (bar_w - lw) // 2, base_y - bh - 22),
+                    label,
+                    font=f_label,
+                    fill=(212, 206, 194),
+                )
+                year_text = str(year_label)[-2:]
+                yw = draw.textbbox((0, 0), year_text, font=f_label)[2]
+                draw.text(
+                    (bx + (bar_w - yw) // 2, base_y + 8),
+                    year_text,
+                    font=f_label,
+                    fill=(148, 143, 132),
+                )
+        else:
+            _draw_domain_motif_pil(
+                draw, style["motif"], cx, panel_y0 + 170, accent1, accent2
+            )
+            methods = len(enrichment.get("methods") or [])
+            findings = len(enrichment.get("findings") or [])
+            related = len(work.get("related") or [])
+            anchors = _verified_anchor_count(work, resources, source_repo_url)
+            abstract_words = len(
+                abstract_display_text(enrichment.get("abstract", "")).split()
+            )
+            rows = [
+                f"ABSTRACT {abstract_words} WORDS" if abstract_words else str(
+                    work.get("type") or "WORK"
+                ).upper(),
+                f"METHODS {methods} · FINDINGS {findings}",
+                f"ANCHORS {anchors} · RELATED {related}",
+                "FULL TEXT" if work.get("has_full_text") else "CATALOG ENTRY",
+            ]
+            sy = panel_y0 + 300
+            for row in rows:
+                text = _wrap_pil_lines(draw, str(row)[:44], f_small, panel_w - 40, 1)[0]
+                tw = draw.textbbox((0, 0), text, font=f_small)[2]
+                draw.text((cx - tw // 2, sy), text, font=f_small, fill=(207, 201, 189))
+                sy += 28
+
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=OG_JPEG_QUALITY, optimize=False)
+    payload = buf.getvalue()
+    meta = {
+        "og_path": work_og_rel_path(work["citation_key"]),
+        "og_width": OG_WIDTH,
+        "og_height": OG_HEIGHT,
+        "og_bytes": len(payload),
+        "og_sha256": hashlib.sha256(payload).hexdigest(),
+    }
+    return payload, meta
+
+
 def _clip_chars(text: str, limit: int) -> str:
     clean = " ".join(str(text or "").split()).strip()
     if len(clean) <= limit:
@@ -971,6 +1373,32 @@ def _clip_chars(text: str, limit: int) -> str:
     if not cut:
         cut = clean[: limit - 1]
     return cut + "…"
+
+
+_COVER_SOURCE_LABELS = {
+    "SOFTWARE FIGURE": "software or art project figure",
+    "PAPER FIGURE": "paper figure from the archived paper folder",
+    "MANUSCRIPT FIGURE": "manuscript figure from the archived PDF",
+    "DOCUMENT PLATE": "document plate: first page of the archived PDF",
+}
+
+
+def cover_alt_text(work: dict, cover: dict | None) -> str:
+    """Return bounded, provenance-aware alt text for a work cover or social card."""
+    title = " ".join(str(work.get("title") or "Work").split()).strip() or "Work"
+    kind = str((cover or {}).get("source_kind") or "").strip().upper()
+    ref = " ".join(str((cover or {}).get("source_ref") or "").split()).strip()
+    label = _COVER_SOURCE_LABELS.get(
+        kind,
+        "structural summary of the work's abstract, methods, and provenance",
+    )
+    detail = f"{label}: {_clip_chars(ref, 72)}" if ref else label
+    detail = _clip_chars(detail, 120)
+    prefix = "Visual cover card for "
+    separator = " — "
+    title_budget = COVER_ALT_MAX_CHARS - len(prefix) - len(separator) - len(detail)
+    title = _clip_chars(title, max(24, title_budget))
+    return _clip_chars(f"{prefix}{title}{separator}{detail}", COVER_ALT_MAX_CHARS)
 
 
 def _wrap_svg_lines(text: str, max_chars: int, max_lines: int) -> list[str]:

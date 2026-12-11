@@ -4,7 +4,9 @@ Consumed by ``build_artwork_pages.py`` (writer), ``build_sitemap.py`` (URL set),
 ``build_search_index.py`` (indexable set), and the artwork-page tests. Derived
 artwork URLs are a permanent contract: ``artworks/<id>-<slug>.html`` keys on the
 immutable Flickr photo id, so a re-titled artwork keeps its URL (slug renames
-are not allowed to break links — the id prefix is the identity).
+are not allowed to break links — the id prefix is the identity). Same-origin
+previews live at ``assets/art-thumbs/<id>.jpg``; callers check existence and
+fall back to the Flickr URLs already stored on the record.
 """
 
 from __future__ import annotations
@@ -16,6 +18,14 @@ import unicodedata
 SITE_ORIGIN = "https://danielarifriedman.com/"
 ARTWORKS_DIR = "artworks"
 COLLECTIONS_DIR = "art-collections"
+# Same-origin preview JPEGs derived from the public Flickr size URLs in
+# data/artworks.json (one-time ``sync_flickr_artworks.py --local-thumbs`` pass).
+# Flickr remains the origin for full-resolution viewing and downloads.
+ART_THUMBS_DIR = "assets/art-thumbs"
+ART_THUMB_MAX_EDGE = 480
+ART_THUMB_MAX_BYTES = 30 * 1024
+ART_THUMB_MIN_BYTES = 15 * 1024
+ART_THUMB_MIN_QUALITY = 60
 ARTWORK_PAGE_MARKER = (
     "<!-- docxology:generated-artwork-page; ownership=artwork-pages-manifest -->"
 )
@@ -90,6 +100,16 @@ def og_image_url(record: dict) -> str:
         if sizes.get(label):
             return sizes[label]
     return str(record.get("thumb", ""))
+
+
+def local_thumb_rel_path(record: dict) -> str:
+    """Repository-root-relative path of the same-origin preview thumbnail.
+
+    One file per immutable Flickr photo id, so a re-title/re-description never
+    renames it. Callers must check existence: a missing local file falls back
+    to the Flickr source URLs already in the record.
+    """
+    return f"{ART_THUMBS_DIR}/{record['id']}.jpg"
 
 
 def image_alt_text(record: dict) -> str:
