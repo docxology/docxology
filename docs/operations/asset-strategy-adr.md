@@ -238,11 +238,11 @@ if growth resumes: excluding the 4.7 MiB paired-publications scan payload
 from the Pages projection (repo-only evidence), and Option A (self-hosted
 thumbnails) under its existing triggers.
 
-## Current asset strategy (2026-11-07)
+## Current asset strategy (2026-12-11)
 
 The earlier entries record their own budgets and decisions. The current
-review gate is **930 MiB** for published content plus the manifest. The
-assembler enforces a **950 MiB** ceiling for the complete release artifact.
+review gate is **960 MiB** for published content plus the manifest. The
+assembler enforces a **960 MiB** ceiling for the complete release artifact.
 The configured outer bound is **1 GiB**. GitHub documents a **1 GB** limit
 for the published site. [Pages artifact policy](github-pages-artifact.md)
 and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).

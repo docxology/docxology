@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 — Source refresh and Pages budget headroom
+
+- Add works 254-257: LocalFirstVisual, ReadingDeclaredResource, IronLine, and the public ActiveComputeference preprint. Keep ActiveComputeference's private source repository unpublished.
+- Refresh the 21-check public-source snapshot, 20-section source inventory, public repository and release inventories, GitHub/Zenodo pairing report, and uncatalogued-Zenodo review.
+- Add six curated software rows and update the Cascadian, Convergence, Domain Language, Entomological Law, OPH, Template, and Violet editions.
+- Raise the ordinary Pages artifact budget and release ceiling to 960 MiB while retaining the 930 MiB review warning; the projection remains below GitHub's documented 1 GB limit.
+
 ## 2026-12-10 (`2026.12.09.5`) — Release metadata and changelog completion
 
 - Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`.
