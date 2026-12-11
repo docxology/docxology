@@ -154,11 +154,18 @@ def required_links(folder: Path, resources: PaperResources | None = None) -> str
         ("full_text.md", "Extracted text"),
         ("CITATION.cff", "Citation metadata"),
     ]
-    return "\n".join(
-        f'<a class="btn btn-outline" href="{h(filename)}">{h(label)}</a>'
-        for filename, label in labels
-        if resources.file(filename)
-    )
+    links = []
+    for filename, label in labels:
+        path = resources.file(filename)
+        if path is None:
+            continue
+        href = (
+            resources.url(path, prefix="")
+            if filename == "full_text.md"
+            else filename
+        )
+        links.append(f'<a class="btn btn-outline" href="{h(href)}">{h(label)}</a>')
+    return "\n".join(links)
 
 
 def works_canonical(work: dict) -> str:

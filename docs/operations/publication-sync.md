@@ -268,6 +268,11 @@ Modes: default writes the export; `--dry-run` fetches and prints a summary witho
 `--check-drift` exits nonzero when the checked-in export differs from live (the CI gate);
 `--allow-count-mismatch` accepts a fetch that returned fewer public photos than Flickr's
 public total (see "Tags and scope" below; the default is to refuse it).
+`--local-thumbs` is a separate no-API-key pass that derives the same-origin previews
+(`assets/art-thumbs/<id>.jpg`) from the public Flickr size URLs already in the checked-in
+export and needs neither `FLICKR_API_KEY` nor the API. It never changes
+`data/artworks.json`; Flickr still hosts every full-resolution image, and each artwork page
+keeps its license notice and Flickr backlink.
 The export is deterministic — records sort by upload date descending, and `generated_at` is
 reused when the body is unchanged — so an unchanged photostream produces a no-op rebuild.
 Descriptions are HTML-unescaped exactly once (the pre-sync snapshot carried double-encoded
@@ -294,6 +299,14 @@ Offline and completeness options:
   views-only difference is reported as informational and exits 0, so the weekly
   `freshness.yml` check does not fail on view counts. The write path still stores the current
   views.
+- `--local-thumbs` downloads only the public preview URLs already stored in the export
+  (`Medium 800` > `Large` > `Medium 640` > `Medium` > `thumb`), caps each canvas at 480px on
+  the long edge, preserves aspect ratio, and targets roughly 15-30 KB per file; unusually
+  dense drawings shrink below 480px only as needed to stay inside the byte cap. Run it after
+  a sync that added or changed artworks, or once on a fresh checkout. Missing or failed files
+  are reported and left on the Flickr fallback; the command exits nonzero so a blocked host
+  is visible. Gallery tiles and artwork pages prefer a local file when it exists and use the
+  Flickr URL otherwise.
 
 Tags and scope:
 
@@ -323,15 +336,19 @@ Tags and scope:
   as no previous export (with a warning) by `--dry-run` and the write path, so a resync can
   repair it; `--check-drift` reports it as drift. `--coverage-local` prints only the
   validator's messages (exit 1) for a structurally broken export and no coverage report.
-- `width`/`height` are deliberately not synced; the art grid contract is pinned by
+- `width`/`height` are deliberately not synced into the export; the art grid contract is
+  pinned by
   [`code/tests/test_art_thumb_dimensions.py`](../../code/tests/test_art_thumb_dimensions.py).
+  Artwork-page `og:image:width`/`height` come from the derived local JPEG's actual frame
+  header, not from invented manifest fields.
 
 Post-sync order: after the sync writes `data/artworks.json`, rebuild every dependent with
 `regenerate_all.py`, then review the diff.
 
 ```bash
 uv run python3 code/orchestrators/sync_flickr_artworks.py             # 1. sync
-uv run python3 code/orchestrators/regenerate_all.py --validate        # 2. rebuild + validate
+uv run python3 code/orchestrators/sync_flickr_artworks.py --local-thumbs  # 2. same-origin previews
+uv run python3 code/orchestrators/regenerate_all.py --validate        # 3. rebuild + validate
 ```
 
 Run `uv run python3 code/orchestrators/build_artwork_pages.py --prune-owned` only if photos

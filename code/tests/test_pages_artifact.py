@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import subprocess
 import sys
@@ -571,6 +572,50 @@ def test_paper_pdfs_are_media_plane_only():
     assert bpa.is_published_path(Path("works/hash.pdf"))
     assert not bpa.is_paper_pdf(Path("works/hash.pdf"))
     assert bpa.is_published_path(Path("resume/resume.pdf"))
+
+
+def _media_plane_root(tmp_path: Path, config: dict) -> Path:
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "media-plane.json").write_text(json.dumps(config), encoding="utf-8")
+    return tmp_path
+
+
+def test_current_full_text_is_media_plane_only_when_enabled(tmp_path, monkeypatch):
+    root = _media_plane_root(
+        tmp_path,
+        {"base_url": "https://media.example.test", "full_text": True},
+    )
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    current = Path("papers/2026_Example/full_text.md")
+    historical = Path("papers/2026_Example/full_text_r2052.md")
+    assert bpa.is_current_paper_full_text(current)
+    assert not bpa.is_published_path(current)
+    assert bpa.paper_full_text_media_plane_enabled()
+    assert bpa.superseded_full_text_paths([current, historical]) == {historical}
+
+
+def test_current_full_text_stays_published_when_the_flag_is_disabled(
+    tmp_path, monkeypatch
+):
+    root = _media_plane_root(
+        tmp_path,
+        {"base_url": "https://media.example.test", "full_text": False},
+    )
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    current = Path("papers/2026_Example/full_text.md")
+    assert not bpa.paper_full_text_media_plane_enabled()
+    assert bpa.is_published_path(current)
+
+
+def test_current_full_text_is_never_omitted_without_a_base_url(
+    tmp_path, monkeypatch
+):
+    root = _media_plane_root(tmp_path, {"full_text": True})
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    current = Path("papers/2026_Example/full_text.md")
+    assert not bpa.paper_full_text_media_plane_enabled()
+    assert bpa.is_published_path(current)
 
 
 def test_historical_full_text_variants_are_omitted_only_beside_current_text():
@@ -1356,6 +1401,45 @@ def test_manifest_summarizes_historical_full_text_variants(root_bound_pages):
         "bytes": len("superseded paper text\n"),
         "examples": ["papers/2026_Example/full_text_before_2026-11-06.md"],
     }
+    assert payload["media_plane"]["text_files"] == []
     included = {row["path"] for row in payload["included_files"]}
     assert "papers/2026_Example/full_text.md" in included
     assert "papers/2026_OnlyHistorical/full_text_r2052.md" in included
+
+
+def test_manifest_records_current_full_text_on_the_media_plane(root_bound_pages):
+    module, repo, _ = root_bound_pages
+    data = repo / "data"
+    data.mkdir(exist_ok=True)
+    (data / "media-plane.json").write_text(
+        json.dumps(
+            {
+                "base_url": "https://media.example.test",
+                "full_text": True,
+            }
+        ),
+        encoding="utf-8",
+    )
+    paper = repo / "papers" / "2026_Example"
+    paper.mkdir(parents=True)
+    current = paper / "full_text.md"
+    text = b"current paper text\n"
+    current.write_bytes(text)
+    historical = paper / "full_text_before_2026-11-06.md"
+    historical.write_text("superseded paper text\n")
+    _git(repo, "add", "papers", "data")
+    _git(repo, "commit", "-qm", "text media-plane fixture")
+
+    payload = module._manifest_payload()
+
+    assert payload["media_plane"]["text_files"] == [
+        {
+            "path": "papers/2026_Example/full_text.md",
+            "bytes": len(text),
+            "sha256": hashlib.sha256(text).hexdigest(),
+        }
+    ]
+    included = {row["path"] for row in payload["included_files"]}
+    assert "papers/2026_Example/full_text.md" not in included
+    assert "papers/2026_Example/full_text_before_2026-11-06.md" not in included
+    assert payload["omitted_full_text_variants"]["count"] == 1

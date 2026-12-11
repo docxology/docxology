@@ -394,7 +394,8 @@ def render_static_tbody(works: list[dict]) -> str:
             docs = ""
 
         if docs_path and p.get("has_full_text"):
-            ft = f' <a href="{html.escape(docs_path.rstrip("/"))}/full_text.md" title="Full text extraction">FT</a>'
+            ft_url = p.get("full_text_url") or f"{docs_path.rstrip('/')}/full_text.md"
+            ft = f' <a href="{html.escape(ft_url)}" title="Full text extraction">FT</a>'
         else:
             ft = ""
 

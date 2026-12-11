@@ -241,8 +241,8 @@ thumbnails) under its existing triggers.
 ## Current asset strategy (2026-12-11)
 
 The earlier entries record their own budgets and decisions. The current
-review gate is **960 MiB** for published content plus the manifest. The
-assembler enforces a **960 MiB** ceiling for the complete release artifact.
+review gate is **930 MiB** for published content plus the manifest. The
+assembler enforces a **930 MiB** ceiling for the complete release artifact.
 The configured outer bound is **1 GiB**. GitHub documents a **1 GB** limit
 for the published site. [Pages artifact policy](github-pages-artifact.md)
 and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
@@ -262,10 +262,17 @@ exact archive record IDs, filenames, byte counts, SHA-256 hashes, and
 extraction bindings. A later edition gets its own source evidence.
 [Primary PDF hosting policy](github-pages-artifact.md#primary-pdf-hosting-and-source-custody).
 
-Flickr remains the gallery's image origin. Moving media to another repository
-leaves Pages size unchanged if the assembler still copies the same files.
-Savings require removing those copies from the Pages artifact and serving
-them from a separate media origin. Google permits cross-domain image
+Flickr remains the origin for full-resolution artwork images. Since 2026-12-11
+the gallery's preview surfaces (SSR/hydration tiles and artwork detail pages)
+prefer a derived same-origin JPEG under `assets/art-thumbs/` — roughly 15-30 KB
+per artwork, generated from the public Flickr size URLs already in
+`data/artworks.json` — and fall back to the stored Flickr URL when a local file
+is absent. This removes the all-Flickr runtime dependency for previews without
+rehosting originals; license and attribution stay in the artwork data and on
+every artwork page. Moving full-resolution media to another repository leaves
+Pages size unchanged if the assembler still copies the same files. Savings
+require removing those copies from the Pages artifact and serving them from a
+separate media origin. Google permits cross-domain image
 sitemaps when both domains are verified in Search Console and the images
 are crawlable. [Google image-sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps).
 

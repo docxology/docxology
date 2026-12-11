@@ -57,6 +57,7 @@ OUTPUTS: dict[str, tuple[str, ...]] = {
         "data/works.json",
     ),
     "work-covers": ("assets/work-covers/*.webp", "data/work-covers-manifest.json"),
+    "work-figures": ("assets/work-figures/*.webp", "data/work-figures-manifest.json"),
     "sync-publications": ("publications.html", "data/publications-ld.json"),
     "sync-software": ("software.html", "data/software-ld.json"),
     "github-inventory-pages": ("repositories.html", "repositories-forks.html"),
@@ -247,6 +248,11 @@ def test_folded_in_steps_sit_in_dependency_order() -> None:
     assert POSITIONS["current-counts"] < POSITIONS["sync-publications-final"]
     assert POSITIONS["export-bibliography-final"] < POSITIONS["work-year-pages"] < POSITIONS["sitemap"]
     assert POSITIONS["export-bibliography-final"] < POSITIONS["software-project-pages"] < POSITIONS["sitemap"]
+    assert (
+        POSITIONS["work-covers"]
+        < POSITIONS["work-figures"]
+        < POSITIONS["work-pages"]
+    )
 
 
 def test_integrity_tail_matches_the_documented_order() -> None:
