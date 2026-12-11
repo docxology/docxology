@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1007/s11229-019-02130-y](https://doi.org/10.1007/s11229-019-02130-y)
-- PDF: [2019_AntConsciousness.pdf](2019_AntConsciousness.pdf)
+- PDF: [2019_AntConsciousness.pdf](https://docxology.github.io/media/papers/2019_AntConsciousness/2019_AntConsciousness.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

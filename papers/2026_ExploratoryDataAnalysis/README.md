@@ -65,7 +65,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/docxology/template_eda_notebook/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.21086292](https://doi.org/10.5281/zenodo.21086292)
 - Zenodo record: [https://zenodo.org/records/21086292](https://zenodo.org/records/21086292)
-- PDF: [Friedman_2026_Exploratory_0b10852b.pdf](Friedman_2026_Exploratory_0b10852b.pdf)
+- PDF: [Friedman_2026_Exploratory_0b10852b.pdf](https://docxology.github.io/media/papers/2026_ExploratoryDataAnalysis/Friedman_2026_Exploratory_0b10852b.pdf)
 - PDF SHA-256: 0b10852bda89361cd71063867b55d9aed942881476867813facd549a961b0c1d
 
 ## Citation

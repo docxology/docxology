@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21298883](https://doi.org/10.5281/zenodo.21298883)
 - Zenodo record: [https://zenodo.org/records/21298883](https://zenodo.org/records/21298883)
-- PDF: [Friedman_2026_Data_a542f49d.pdf](Friedman_2026_Data_a542f49d.pdf)
+- PDF: [Friedman_2026_Data_a542f49d.pdf](https://docxology.github.io/media/papers/2026_DataDescriptorTemplate/Friedman_2026_Data_a542f49d.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21298883)
 
 ## Citation

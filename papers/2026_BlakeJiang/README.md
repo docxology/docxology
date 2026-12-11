@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20144983](https://doi.org/10.5281/zenodo.20144983)
 - Artifact DOI: [10.5281/zenodo.20144984](https://doi.org/10.5281/zenodo.20144984)
 - Zenodo record: [https://zenodo.org/records/20144984](https://zenodo.org/records/20144984)
-- PDF: [blake_jiang_DAF_v1_05-12-2026.pdf](blake_jiang_DAF_v1_05-12-2026.pdf)
+- PDF: [blake_jiang_DAF_v1_05-12-2026.pdf](https://docxology.github.io/media/papers/2026_BlakeJiang/blake_jiang_DAF_v1_05-12-2026.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20144984)
 
 ## Citation

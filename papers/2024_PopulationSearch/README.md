@@ -46,7 +46,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.48550/arXiv.2408.09548](https://doi.org/10.48550/arXiv.2408.09548)
-- PDF: [2024_PopulationSearch.pdf](2024_PopulationSearch.pdf)
+- PDF: [2024_PopulationSearch.pdf](https://docxology.github.io/media/papers/2024_PopulationSearch/2024_PopulationSearch.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

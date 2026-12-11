@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.10296601](https://doi.org/10.5281/zenodo.10296601)
 - Artifact DOI: [10.5281/zenodo.10362561](https://doi.org/10.5281/zenodo.10362561)
 - Zenodo record: [https://zenodo.org/records/10362561](https://zenodo.org/records/10362561)
-- PDF: [ATLAS_V-1-2.pdf](ATLAS_V-1-2.pdf)
+- PDF: [ATLAS_V-1-2.pdf](https://docxology.github.io/media/papers/2023_ATLAS2/ATLAS_V-1-2.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/10362561)
 
 ## Citation

@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21418782](https://doi.org/10.5281/zenodo.21418782)
 - Zenodo record: [https://zenodo.org/records/21418782](https://zenodo.org/records/21418782)
-- PDF: [SynthOBS_v1.618.0.pdf](SynthOBS_v1.618.0.pdf)
+- PDF: [SynthOBS_v1.618.0.pdf](https://docxology.github.io/media/papers/2026_SynthOBSFractiSynth/SynthOBS_v1.618.0.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21418782)
 
 ## Citation

@@ -48,9 +48,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v3.0.0](https://github.com/docxology/template_code_project/releases/tag/v3.0.0)
 - DOI: [10.5281/zenodo.20417136](https://doi.org/10.5281/zenodo.20417136)
 - Zenodo record: [https://zenodo.org/records/20417136](https://zenodo.org/records/20417136)
-- Historical local PDF: [Friedman_2026_Convergence_33ceeb67.pdf](Friedman_2026_Convergence_33ceeb67.pdf)
-- Historical local PDF: [Friedman_2026_Convergence_cd54b958.pdf](Friedman_2026_Convergence_cd54b958.pdf)
-- Historical local PDF: [Friedman_2026_Convergence_d63f738b.pdf](Friedman_2026_Convergence_d63f738b.pdf)
+- Historical local PDF: [Friedman_2026_Convergence_33ceeb67.pdf](https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/Friedman_2026_Convergence_33ceeb67.pdf)
+- Historical local PDF: [Friedman_2026_Convergence_cd54b958.pdf](https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/Friedman_2026_Convergence_cd54b958.pdf)
+- Historical local PDF: [Friedman_2026_Convergence_d63f738b.pdf](https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/Friedman_2026_Convergence_d63f738b.pdf)
 - Current PDF (Zenodo, version 3.0.0): [Friedman_2026_Convergence_fe79c270.pdf](https://zenodo.org/api/records/24987624/files/Friedman_2026_Convergence_fe79c270.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

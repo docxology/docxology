@@ -32,7 +32,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- PDF: [2025_ConsciousnessAnts.pdf](2025_ConsciousnessAnts.pdf)
+- PDF: [2025_ConsciousnessAnts.pdf](https://docxology.github.io/media/papers/2025_ConsciousnessAnts/2025_ConsciousnessAnts.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

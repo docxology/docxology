@@ -74,6 +74,22 @@ def test_lone_pdf_and_encoded_url(repo):
     )
 
 
+def test_media_plane_rewrites_only_paper_pdfs(repo):
+    root, folder = repo
+    pdf = folder / "paper.pdf"
+    pdf.write_bytes(b"%PDF-1.7\n")
+    data = root / "data"
+    data.mkdir()
+    (data / "media-plane.json").write_text(
+        json.dumps({"base_url": "https://media.example.test"}), encoding="utf-8"
+    )
+    resources = resolve(repo)
+    assert resources.url(pdf) == (
+        "https://media.example.test/papers/2026_Example/paper.pdf"
+    )
+    assert resources.absolute_url(pdf) == resources.url(pdf)
+
+
 def test_primary_wins_over_larger_supplement_and_extraction(repo):
     _, folder = repo
     paper = folder / "paper.pdf"

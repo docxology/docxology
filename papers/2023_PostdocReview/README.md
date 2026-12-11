@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.8377987](https://doi.org/10.5281/zenodo.8377987)
 - Zenodo record: [https://zenodo.org/records/8377987](https://zenodo.org/records/8377987)
-- PDF: [2023_PostdocReview.pdf](2023_PostdocReview.pdf)
+- PDF: [2023_PostdocReview.pdf](https://docxology.github.io/media/papers/2023_PostdocReview/2023_PostdocReview.pdf)
 - PDF download: [DAF_Postdoc_Summary_9_25_2023.pdf](https://zenodo.org/api/records/8377988/files/DAF_Postdoc_Summary_9_25_2023.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/8377987)
 

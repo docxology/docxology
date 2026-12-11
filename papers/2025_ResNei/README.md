@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.15389682](https://doi.org/10.5281/zenodo.15389682)
 - Zenodo record: [https://zenodo.org/records/15389682](https://zenodo.org/records/15389682)
-- PDF: [2025_ResNei.pdf](2025_ResNei.pdf)
+- PDF: [2025_ResNei.pdf](https://docxology.github.io/media/papers/2025_ResNei/2025_ResNei.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/15389682)
 
 ## Citation

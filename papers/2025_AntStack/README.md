@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.5281/zenodo.16782756](https://doi.org/10.5281/zenodo.16782756)
-- PDF: [2025_AntStack.pdf](2025_AntStack.pdf)
+- PDF: [2025_AntStack.pdf](https://docxology.github.io/media/papers/2025_AntStack/2025_AntStack.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

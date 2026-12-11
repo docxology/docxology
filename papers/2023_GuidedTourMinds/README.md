@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.plrev.2023.11.001](https://doi.org/10.1016/j.plrev.2023.11.001)
-- PDF: [2023_GuidedTourMinds.pdf](2023_GuidedTourMinds.pdf)
+- PDF: [2023_GuidedTourMinds.pdf](https://docxology.github.io/media/papers/2023_GuidedTourMinds/2023_GuidedTourMinds.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

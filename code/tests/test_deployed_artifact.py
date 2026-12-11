@@ -386,6 +386,58 @@ def projected_pdf(deployed):
     return alias
 
 
+def test_media_only_manifest_accepts_scholar_alias_without_paper_pdf(deployed, monkeypatch):
+    root, manifest_path, origin = deployed
+    manifest = json.loads(manifest_path.read_text())
+    source = next(
+        row for row in manifest["included_files"] if row["path"].endswith(".pdf")
+    )
+    alias = f"works/{source['sha256']}.pdf"
+    (root / alias).write_bytes((root / source["path"]).read_bytes())
+    manifest["included_files"] = [
+        row for row in manifest["included_files"] if row["path"] != source["path"]
+    ]
+    manifest["included_files"].append({**source, "path": alias})
+    manifest["projected_scholar_pdfs"] = [
+        {**source, "path": alias, "source_path": source["path"]}
+    ]
+    manifest["media_plane"] = {
+        "base_url": "https://media.example.test",
+        "files": [source],
+    }
+    manifest_path.write_text(json.dumps(manifest))
+    monkeypatch.setattr(verifier, "media_acceptance_plan", lambda _manifest: ("", []))
+    receipt = verifier.check_deployment(
+        manifest_path, commit="b" * 40, attempts=1, origin=origin
+    )
+    assert receipt["overall_ok"]
+    assert receipt["scope"]["paper_pdf_heads"] == 0
+    assert receipt["scope"]["scholar_pdf_hashes"] == 1
+
+
+def test_media_acceptance_plan_samples_manifest_pdfs():
+    manifest = {
+        "media_plane": {
+            "base_url": "https://media.example.test",
+            "files": [
+                {
+                    "path": f"papers/example/{index}.pdf",
+                    "bytes": index + 1,
+                    "sha256": f"{index:064x}",
+                }
+                for index in range(5)
+            ],
+        }
+    }
+    origin, samples = verifier.media_acceptance_plan(manifest)
+    assert origin == "https://media.example.test/"
+    assert [item["path"] for item in samples] == [
+        "papers/example/0.pdf",
+        "papers/example/2.pdf",
+        "papers/example/4.pdf",
+    ]
+
+
 def test_all_scholar_aliases_have_required_live_byte_acceptance(deployed):
     alias = projected_pdf(deployed)
     _, manifest_path, origin = deployed

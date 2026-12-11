@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.isci.2018.09.001](https://doi.org/10.1016/j.isci.2018.09.001)
-- PDF: [2018_DopamineForaging.pdf](2018_DopamineForaging.pdf)
+- PDF: [2018_DopamineForaging.pdf](https://docxology.github.io/media/papers/2018_DopamineForaging/2018_DopamineForaging.pdf)
 - PDF SHA-256: 7325c9a11c8cd665622ec8143afb64b606cd967607e7a7cc8359411fd2e773f8
 
 ## Citation

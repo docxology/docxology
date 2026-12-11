@@ -39,7 +39,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24069423](https://doi.org/10.5281/zenodo.24069423)
 - Artifact DOI: [10.5281/zenodo.22833506](https://doi.org/10.5281/zenodo.22833506)
 - Zenodo record: [https://zenodo.org/records/22833506](https://zenodo.org/records/22833506)
-- Historical local PDF: [golden_line_combined.pdf](golden_line_combined.pdf)
+- Historical local PDF: [golden_line_combined.pdf](https://docxology.github.io/media/papers/2026_GoldenLine/golden_line_combined.pdf)
 - Current PDF (Zenodo, version 0.4.1): [golden_line_combined.pdf](https://zenodo.org/api/records/22833506/files/golden_line_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

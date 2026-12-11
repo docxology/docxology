@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7626768](https://doi.org/10.5281/zenodo.7626768)
 - Zenodo record: [https://zenodo.org/records/7626768](https://zenodo.org/records/7626768)
-- PDF: [2022_HypercertEcosystems.pdf](2022_HypercertEcosystems.pdf)
+- PDF: [2022_HypercertEcosystems.pdf](https://docxology.github.io/media/papers/2022_HypercertEcosystems/2022_HypercertEcosystems.pdf)
 - PDF download: [AII _ Blockference _ Protocol Labs Research RFP.pdf](https://zenodo.org/api/records/7626769/files/AII%20_%20Blockference%20_%20Protocol%20Labs%20Research%20RFP.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7626768)
 

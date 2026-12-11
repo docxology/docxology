@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/docxology/BeeStack/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.20420556](https://doi.org/10.5281/zenodo.20420556)
 - Zenodo record: [https://zenodo.org/records/20420556](https://zenodo.org/records/20420556)
-- PDF: [BeeStack_combined.pdf](BeeStack_combined.pdf)
+- PDF: [BeeStack_combined.pdf](https://docxology.github.io/media/papers/2026_BeeStack/BeeStack_combined.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20420556)
 
 ## Citation

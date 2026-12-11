@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.14737059](https://doi.org/10.5281/zenodo.14737059)
 - Artifact DOI: [10.5281/zenodo.14737060](https://doi.org/10.5281/zenodo.14737060)
 - Zenodo record: [https://zenodo.org/records/14737060](https://zenodo.org/records/14737060)
-- PDF: [beacons.pdf](beacons.pdf)
+- PDF: [beacons.pdf](https://docxology.github.io/media/papers/2025_BeaconsPreEmulation/beacons.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14737060)
 
 ## Citation

@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.16903351](https://doi.org/10.5281/zenodo.16903351)
 - Zenodo record: [https://zenodo.org/records/16903351](https://zenodo.org/records/16903351)
-- PDF: [template_daf_v1_03202026.pdf](template_daf_v1_03202026.pdf)
+- PDF: [template_daf_v1_03202026.pdf](https://docxology.github.io/media/papers/2026_ReproducibleResearch/template_daf_v1_03202026.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/16903351)
 
 ## Citation

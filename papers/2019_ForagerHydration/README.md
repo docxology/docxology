@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1038/s41598-019-41586-3](https://doi.org/10.1038/s41598-019-41586-3)
-- PDF: [2019_ForagerHydration.pdf](2019_ForagerHydration.pdf)
+- PDF: [2019_ForagerHydration.pdf](https://docxology.github.io/media/papers/2019_ForagerHydration/2019_ForagerHydration.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

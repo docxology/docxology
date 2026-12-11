@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.10034511](https://doi.org/10.5281/zenodo.10034511)
 - Zenodo record: [https://zenodo.org/records/10034511](https://zenodo.org/records/10034511)
-- PDF: [2023_P3IF.pdf](2023_P3IF.pdf)
+- PDF: [2023_P3IF.pdf](https://docxology.github.io/media/papers/2023_P3IF/2023_P3IF.pdf)
 - PDF download: [TAAB-P3IF_v1_10.5281_zenodo.10034512.pdf](https://zenodo.org/api/records/10034512/files/TAAB-P3IF_v1_10.5281_zenodo.10034512.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/10034511)
 

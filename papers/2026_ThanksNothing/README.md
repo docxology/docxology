@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.11.0](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0)
 - DOI: [10.5281/zenodo.23402516](https://doi.org/10.5281/zenodo.23402516)
 - Zenodo record: [https://zenodo.org/records/23402516](https://zenodo.org/records/23402516)
-- PDF: [thanks-for-nothing-v0.11.0-manuscript.pdf](thanks-for-nothing-v0.11.0-manuscript.pdf)
+- PDF: [thanks-for-nothing-v0.11.0-manuscript.pdf](https://docxology.github.io/media/papers/2026_ThanksNothing/thanks-for-nothing-v0.11.0-manuscript.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/23402516)
 
 ## Citation

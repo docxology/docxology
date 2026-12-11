@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21298894](https://doi.org/10.5281/zenodo.21298894)
 - Zenodo record: [https://zenodo.org/records/21298894](https://zenodo.org/records/21298894)
-- PDF: [Friedman_2026_Reproducible_003aed0d.pdf](Friedman_2026_Reproducible_003aed0d.pdf)
+- PDF: [Friedman_2026_Reproducible_003aed0d.pdf](https://docxology.github.io/media/papers/2026_ReproducibleLiteratureSynthesis/Friedman_2026_Reproducible_003aed0d.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21298894)
 
 ## Citation

@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21865643](https://doi.org/10.5281/zenodo.21865643)
 - Zenodo record: [https://zenodo.org/records/21865643](https://zenodo.org/records/21865643)
-- PDF: [Active_Skillference_v1.0.0_DOI-10.5281-zenodo.21865644.pdf](Active_Skillference_v1.0.0_DOI-10.5281-zenodo.21865644.pdf)
+- PDF: [Active_Skillference_v1.0.0_DOI-10.5281-zenodo.21865644.pdf](https://docxology.github.io/media/papers/2026_ActiveSkillference/Active_Skillference_v1.0.0_DOI-10.5281-zenodo.21865644.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21865643)
 
 ## Citation

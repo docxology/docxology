@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1093/molbev/msu292](https://doi.org/10.1093/molbev/msu292)
-- PDF: [2015_HoneyBeeEvolution.pdf](2015_HoneyBeeEvolution.pdf)
+- PDF: [2015_HoneyBeeEvolution.pdf](https://docxology.github.io/media/papers/2015_HoneyBeeEvolution/2015_HoneyBeeEvolution.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

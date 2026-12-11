@@ -54,7 +54,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/ActiveInferenceInstitute/active_inference_power/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.21695160](https://doi.org/10.5281/zenodo.21695160)
 - Zenodo record: [https://zenodo.org/records/21695160](https://zenodo.org/records/21695160)
-- PDF: [active_inference_power_v1.0.0.pdf](active_inference_power_v1.0.0.pdf)
+- PDF: [active_inference_power_v1.0.0.pdf](https://docxology.github.io/media/papers/2026_ActiveInferencePower/active_inference_power_v1.0.0.pdf)
 - PDF SHA-256: 24fa25a4f29affcfd92c8c001ff6487a0c36960c6b4f38ed4419984fc8743cbf
 
 ## Citation

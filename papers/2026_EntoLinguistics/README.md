@@ -39,8 +39,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.3.1](https://github.com/docxology/ento_linguistics/releases/tag/v1.3.1)
 - DOI: [10.5281/zenodo.19574117](https://doi.org/10.5281/zenodo.19574117)
 - Zenodo record: [https://zenodo.org/records/19574117](https://zenodo.org/records/19574117)
-- PDF: [Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf](Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf)
-- PDF: [Ento_Linguistics_manuscript.pdf](Ento_Linguistics_manuscript.pdf)
+- PDF: [Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf](https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf)
+- PDF: [Ento_Linguistics_manuscript.pdf](https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_manuscript.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/19574117)
 
 ## Citation

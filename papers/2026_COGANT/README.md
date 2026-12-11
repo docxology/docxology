@@ -41,7 +41,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20705350](https://doi.org/10.5281/zenodo.20705350)
 - Artifact DOI: [10.5281/zenodo.20705351](https://doi.org/10.5281/zenodo.20705351)
 - Zenodo record: [https://zenodo.org/records/20705350](https://zenodo.org/records/20705350)
-- PDF: [COGANT-0.6.0.pdf](COGANT-0.6.0.pdf)
+- PDF: [COGANT-0.6.0.pdf](https://docxology.github.io/media/papers/2026_COGANT/COGANT-0.6.0.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20705350)
 
 ## Citation

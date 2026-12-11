@@ -49,7 +49,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3390/e25070964](https://doi.org/10.3390/e25070964)
-- PDF: [2023_VariationalSynthesis.pdf](2023_VariationalSynthesis.pdf)
+- PDF: [2023_VariationalSynthesis.pdf](https://docxology.github.io/media/papers/2023_VariationalSynthesis/2023_VariationalSynthesis.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

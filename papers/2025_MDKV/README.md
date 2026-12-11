@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.16790554](https://doi.org/10.5281/zenodo.16790554)
 - Zenodo record: [https://zenodo.org/records/16790554](https://zenodo.org/records/16790554)
-- PDF: [2025_MDKV.pdf](2025_MDKV.pdf)
+- PDF: [2025_MDKV.pdf](https://docxology.github.io/media/papers/2025_MDKV/2025_MDKV.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/16790554)
 
 ## Citation

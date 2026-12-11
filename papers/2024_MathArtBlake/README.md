@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.13711301](https://doi.org/10.5281/zenodo.13711301)
 - Zenodo record: [https://zenodo.org/records/13711301](https://zenodo.org/records/13711301)
-- PDF: [WilliamBlake_MathArt-Stream_DAF_9_6_2024.pdf](WilliamBlake_MathArt-Stream_DAF_9_6_2024.pdf)
+- PDF: [WilliamBlake_MathArt-Stream_DAF_9_6_2024.pdf](https://docxology.github.io/media/papers/2024_MathArtBlake/WilliamBlake_MathArt-Stream_DAF_9_6_2024.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/13711301)
 
 ## Citation

@@ -32,7 +32,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.cell.2017.07.046](https://doi.org/10.1016/j.cell.2017.07.046)
-- PDF: [2017_MutAnts.pdf](2017_MutAnts.pdf)
+- PDF: [2017_MutAnts.pdf](https://docxology.github.io/media/papers/2017_MutAnts/2017_MutAnts.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

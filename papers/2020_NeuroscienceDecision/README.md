@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.34700/8pg4-0h12](https://doi.org/10.34700/8pg4-0h12)
-- PDF: [2020_NeuroscienceDecision.pdf](2020_NeuroscienceDecision.pdf)
+- PDF: [2020_NeuroscienceDecision.pdf](https://docxology.github.io/media/papers/2020_NeuroscienceDecision/2020_NeuroscienceDecision.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

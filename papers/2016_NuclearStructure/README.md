@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3109/09553002.2016.1144941](https://doi.org/10.3109/09553002.2016.1144941)
-- PDF: [2016_NuclearStructure.pdf](2016_NuclearStructure.pdf)
+- PDF: [2016_NuclearStructure.pdf](https://docxology.github.io/media/papers/2016_NuclearStructure/2016_NuclearStructure.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

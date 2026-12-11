@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.16740438](https://doi.org/10.5281/zenodo.16740438)
 - Zenodo record: [https://zenodo.org/records/16740438](https://zenodo.org/records/16740438)
-- PDF: [2025_CognitiveArtScience.pdf](2025_CognitiveArtScience.pdf)
+- PDF: [2025_CognitiveArtScience.pdf](https://docxology.github.io/media/papers/2025_CognitiveArtScience/2025_CognitiveArtScience.pdf)
 - PDF download: [On_Cognitive_Art_DAF_v1_8-4-2025.pdf](https://zenodo.org/api/records/16740439/files/On_Cognitive_Art_DAF_v1_8-4-2025.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/16740438)
 

@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7394900](https://doi.org/10.5281/zenodo.7394900)
 - Zenodo record: [https://zenodo.org/records/7394900](https://zenodo.org/records/7394900)
-- PDF: [2022_FreeWillSapolsky.pdf](2022_FreeWillSapolsky.pdf)
+- PDF: [2022_FreeWillSapolsky.pdf](https://docxology.github.io/media/papers/2022_FreeWillSapolsky/2022_FreeWillSapolsky.pdf)
 - PDF download: [ALIUS Interview-Robert Sapolsky (2022).pdf](https://zenodo.org/api/records/7394901/files/ALIUS%20Interview-Robert%20Sapolsky%20%282022%29.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7394900)
 

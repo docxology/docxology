@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.cogsys.2023.02.005](https://doi.org/10.1016/j.cogsys.2023.02.005)
-- PDF: [2023_SinglePheromone.pdf](2023_SinglePheromone.pdf)
+- PDF: [2023_SinglePheromone.pdf](https://docxology.github.io/media/papers/2023_SinglePheromone/2023_SinglePheromone.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

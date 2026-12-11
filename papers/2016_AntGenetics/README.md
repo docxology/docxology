@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1146/annurev-neuro-070815-013927](https://doi.org/10.1146/annurev-neuro-070815-013927)
-- PDF: [2016_AntGenetics.pdf](2016_AntGenetics.pdf)
+- PDF: [2016_AntGenetics.pdf](https://docxology.github.io/media/papers/2016_AntGenetics/2016_AntGenetics.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

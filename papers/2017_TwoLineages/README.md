@@ -32,7 +32,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1111/mec.13964](https://doi.org/10.1111/mec.13964)
-- PDF: [2017_TwoLineages.pdf](2017_TwoLineages.pdf)
+- PDF: [2017_TwoLineages.pdf](https://docxology.github.io/media/papers/2017_TwoLineages/2017_TwoLineages.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation
