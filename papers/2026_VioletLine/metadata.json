@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage. Permission remains a decision for the affected parties and governing process. This edition updates the earlier working paper (DOI 10.5281/zenodo.22833488). The manuscript and original prose are licensed CC BY 4.0. Software in the tagged source carries Apache-2.0, with the separate MIT notice retained for the vendored Witness test fixture.",
+  "description": "<p>Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage. Permission remains a decision for the affected parties and governing process.</p><p>This edition updates the earlier working paper (DOI 10.5281/zenodo.22833488). The manuscript and original prose are licensed CC BY 4.0. Software in the tagged source carries Apache-2.0, with the separate MIT notice retained for the vendored Witness test fixture.</p>",
   "keywords": [
     "consent",
     "affected parties",
@@ -95,7 +95,7 @@
   ],
   "github_repo": "docxology/violet_line_public",
   "source": "zenodo-only",
-  "checked_at": "2026-12-11T03:10:52Z",
+  "checked_at": "2026-12-11T21:11:00Z",
   "methods": [
     {
       "name": "Per-project consent ledger with four recorded states",
@@ -148,7 +148,7 @@
   "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
   "release_tag": "v0.5.0",
   "release_name": "Violet Line 0.5.0",
-  "pdf_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+  "pdf_sha256": "",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
