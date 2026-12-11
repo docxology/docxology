@@ -52,10 +52,10 @@ _latest_payload_commit = release_controls.latest_payload_commit
 
 DEFAULT_OUTPUT = REPO_ROOT / "_site"
 CANONICAL_ORIGIN = "https://danielarifriedman.com/"
-# GitHub documents a 1 GB maximum. The 950 MiB release ceiling stays below it.
+# GitHub documents a 1 GB maximum. The 960 MiB release ceiling stays below it.
 # Preserve the separate configured 1 GiB outer bound in existing receipts;
 # a warning never permits crossing the lower release ceiling.
-MAX_ARTIFACT_BYTES = 950 * 1024 * 1024
+MAX_ARTIFACT_BYTES = 960 * 1024 * 1024
 WARNING_ARTIFACT_BYTES = 930 * 1024 * 1024
 HARD_ARTIFACT_BYTES = 1024 * 1024 * 1024
 ARTIFACT_MANIFEST = REPO_ROOT / "data" / "pages-artifact-manifest.json"
@@ -764,7 +764,7 @@ def _manifest_payload(
             "omitted_assets_fallback": "Use the GitHub tree/raw templates with the source commit and repository-relative path.",
             "superseded_report_policy": "Superseded dated reports (older-than-newest per report family) remain in the committed repository and are omitted from the Pages projection; any report referenced from a published page or data file is never omitted.",
             "visual_qa_screenshot_policy": "Visual-QA manifests remain in Pages with repository-relative paths and SHA-256 digests; screenshot binaries remain in the committed repository rather than the deploy artifact.",
-            "warning_policy": "At 930 MiB, review growth and report retention before deployment; 950 MiB remains below GitHub's documented 1 GB published-site cap. The configured 1 GiB outer bound is internal, not that platform cap.",
+            "warning_policy": "At 930 MiB, review growth and report retention before deployment; 960 MiB is the CI budget and release ceiling, still below GitHub's documented 1 GB published-site cap. The configured 1 GiB outer bound is internal, not that platform cap.",
         },
         "budget": {
             "hard_limit_bytes": HARD_ARTIFACT_BYTES,

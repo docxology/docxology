@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *180 owned repositories · 48 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *186 owned repositories · 48 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -227,6 +227,12 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | [bond-tomorrow_never_dies](https://github.com/docxology/bond-tomorrow_never_dies) | CARVER — synthetic opinion-dynamics, radar, navigation-error and integrity-monitoring models. | Python | 2 | 2026-11 |
 | [bond-utilities](https://github.com/docxology/bond-utilities) | Shared deterministic codenames, classical-cipher, scheduling, seeded-randomness and provenance primitives. | Python | 1 | 2026-11 |
 | [bond-you_only_live_twice](https://github.com/docxology/bond-you_only_live_twice) | VOLCANO — orbital geometry, synthetic scene analysis, localization and route-planning demonstrations. | Python | 1 | 2026-11 |
+| [docxology](https://github.com/docxology/docxology) | Public research, software, citation, evidence, and profile index; bounded static Pages projection with source-bound generation and verification controls · [Citation DOI](https://doi.org/10.5281/zenodo.24948910) · [GitHub release v2026.12.09.6](https://github.com/docxology/docxology/releases/tag/v2026.12.09.6) | HTML | 0 | 2026-12 |
+| [agentic-energy-ledger](https://github.com/docxology/agentic-energy-ledger) | Per-step token, model, energy, time, and uncertainty-reduction ledger for agentic research projects · [Software DOI](https://doi.org/10.5281/zenodo.25024886) · [Release v0.1.0](https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0) | Python | 0 | 2026-12 |
+| [docxology-art](https://github.com/docxology/docxology-art) | Local-first public archive of 943 pen-and-ink artworks with metadata, high-resolution renditions, and on-device embedding analysis · [Citation DOI](https://doi.org/10.5281/zenodo.25024929) · [Version DOI](https://doi.org/10.5281/zenodo.25024930) · [Site](https://docxology.github.io/docxology-art/) · [📄](../papers/2026_LocalFirstVisual/) | JavaScript | 0 | 2026-12 |
+| [copper_line](https://github.com/docxology/copper_line) | Declared resource-use intervals, remaining commitments, and bearer attribution without fairness or permission verdicts · [Citation DOI](https://doi.org/10.5281/zenodo.25069690) · [Release v0.3.0](https://github.com/docxology/copper_line/releases/tag/v0.3.0) · [📄](../papers/2026_ReadingDeclaredResource/) | Python | 0 | 2026-12 |
+| [iron_line](https://github.com/docxology/iron_line) | Scenario-bound comparison of recorded recovery exercises with declared targets, retaining contrary and incomplete records · [Citation DOI](https://doi.org/10.5281/zenodo.25069692) · [Release v0.2.1](https://github.com/docxology/iron_line/releases/tag/v0.2.1) · [📄](../papers/2026_IronLine/) | Python | 0 | 2026-12 |
+| [violet_line_public](https://github.com/docxology/violet_line_public) | Reviewer for dated affected-party consent dossiers, retaining statements, refusals, and withdrawals as evidence · [Citation DOI](https://doi.org/10.5281/zenodo.22833487) · [Release v0.5.0](https://github.com/docxology/violet_line_public/releases/tag/v0.5.0) · [📄](../papers/2026_VioletLine/) | Python | 0 | 2026-12 |
 
 ---
 
@@ -304,8 +310,8 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | Research Practice | 9 | `line_set`, `black_line`, `white_line`, `golden_line`, `red_line`, `witness_register`, `blue_line`, `green_line`, `silver_line` |
 | Computational Research | 10 | `thanks_for_nothing`, `active_assembly_theory_and_practice`, `Blakean_Entomology`, `Blakean_Federalism`, `blake_bimetalism`, `blake_fourfold_synergetics`, `pragmatism_blake`, `mhh`, `SEMWEFT`, `AI-ConductorBlindSpot` |
 | PROJECT BOND packages | 33 | [Infrastructure and film-analysis catalog](#project-bond-software-family) |
-| **docxology subtotal** | **180** | |
-| **Grand Total** | **228** | |
+| **docxology subtotal** | **186** | |
+| **Grand Total** | **234** | |
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 
 ### Historical repository references

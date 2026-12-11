@@ -1,0 +1,125 @@
+{
+  "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+  "version": "0.2.1",
+  "doi": "10.5281/zenodo.25069692",
+  "doi_url": "https://doi.org/10.5281/zenodo.25069692",
+  "zenodo_record": "https://zenodo.org/records/25069692",
+  "record_id": "25069693",
+  "publication_date": "2026-12-10",
+  "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environment, measured restoration time, recovery-point gap and required outcomes for each episode. It produces a JSON report that preserves every episode and the reasons for findings, including misses, incomplete material, and expired or mismatched records. The same comparison supplies a replayable archive and an envelope for downstream review. The synthetic teaching declaration retains a restoration miss alongside a later within-target episode and shows how incomplete records stay separate. These cases establish the calculation on the supplied inputs. Questions about actual recovery, operating performance and the usefulness of separate packaging require independent evidence. This working paper and its original illustrations use CC BY 4.0. The separately licensed software uses Apache-2.0. See the tagged source for the exact license files and notices.",
+  "keywords": [
+    "documented recovery",
+    "scenario-bound exercises",
+    "recorded target comparisons"
+  ],
+  "files": [
+    {
+      "name": "iron-line-0.2.1.epub",
+      "size_bytes": 332928,
+      "checksum": "md5:d6f96f89a155a623d72b743456837423",
+      "download_url": "https://zenodo.org/api/records/25069693/files/iron-line-0.2.1.epub/content"
+    },
+    {
+      "name": "replayed-report.json",
+      "size_bytes": 5482,
+      "checksum": "md5:cfb45b00acd17d3c41935784afbe27e5",
+      "download_url": "https://zenodo.org/api/records/25069693/files/replayed-report.json/content"
+    },
+    {
+      "name": "iron_line-0.2.1-source.tar.gz",
+      "size_bytes": 119156,
+      "checksum": "md5:2638f82321b9fd7c9f96906a4a3321df",
+      "download_url": "https://zenodo.org/api/records/25069693/files/iron_line-0.2.1-source.tar.gz/content"
+    },
+    {
+      "name": "recovery.json",
+      "size_bytes": 2746,
+      "checksum": "md5:50e8ee078a4d748d39e817fd803a2608",
+      "download_url": "https://zenodo.org/api/records/25069693/files/recovery.json/content"
+    },
+    {
+      "name": "archive.json",
+      "size_bytes": 12558,
+      "checksum": "md5:62c497c33bee6f9a31bd9739f1118049",
+      "download_url": "https://zenodo.org/api/records/25069693/files/archive.json/content"
+    },
+    {
+      "name": "envelope.json",
+      "size_bytes": 5438,
+      "checksum": "md5:8ffb7c7e59f7575f02732295563d11fd",
+      "download_url": "https://zenodo.org/api/records/25069693/files/envelope.json/content"
+    },
+    {
+      "name": "iron_line-0.2.1.tar.gz",
+      "size_bytes": 122064,
+      "checksum": "md5:c7b0dd08c9e48ed31dfcbb7d71220f8c",
+      "download_url": "https://zenodo.org/api/records/25069693/files/iron_line-0.2.1.tar.gz/content"
+    },
+    {
+      "name": "iron_line-0.2.1-py3-none-any.whl",
+      "size_bytes": 24974,
+      "checksum": "md5:afef73da1bfdcc14015dc3dff623afc7",
+      "download_url": "https://zenodo.org/api/records/25069693/files/iron_line-0.2.1-py3-none-any.whl/content"
+    },
+    {
+      "name": "IRON-0.2.1-EVIDENCE.md",
+      "size_bytes": 3814,
+      "checksum": "md5:81db4af80fe46aa008cd6e3b753a4a7e",
+      "download_url": "https://zenodo.org/api/records/25069693/files/IRON-0.2.1-EVIDENCE.md/content"
+    },
+    {
+      "name": "report.json",
+      "size_bytes": 5482,
+      "checksum": "md5:cfb45b00acd17d3c41935784afbe27e5",
+      "download_url": "https://zenodo.org/api/records/25069693/files/report.json/content"
+    },
+    {
+      "name": "iron-line-0.2.1-html.zip",
+      "size_bytes": 1884033,
+      "checksum": "md5:53688cbc1e29242dacb7733726eb8096",
+      "download_url": "https://zenodo.org/api/records/25069693/files/iron-line-0.2.1-html.zip/content"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size_bytes": 1041,
+      "checksum": "md5:82eb3099e3d65193e5e013b9d2862253",
+      "download_url": "https://zenodo.org/api/records/25069693/files/SHA256SUMS/content"
+    },
+    {
+      "name": "iron-line-0.2.1.pdf",
+      "size_bytes": 398602,
+      "checksum": "md5:229962536ac2474ae63809c92157a7ab",
+      "download_url": "https://zenodo.org/api/records/25069693/files/iron-line-0.2.1.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/iron_line"
+    }
+  ],
+  "github_repo": "docxology/iron_line",
+  "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
+  "release_tag": "v0.2.1",
+  "release_name": "Iron Line 0.2.1",
+  "pdf_sha256": "4f2620bd80c3b00b9a8e430c1ab271e0645212ab870a1df01ad89dde858f3955",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-11T03:10:58Z"
+}

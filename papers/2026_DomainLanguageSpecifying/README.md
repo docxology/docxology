@@ -91,6 +91,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v2.0.0](https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0)
 - DOI: [10.5281/zenodo.21086548](https://doi.org/10.5281/zenodo.21086548)
 - Zenodo record: [https://zenodo.org/records/21086548](https://zenodo.org/records/21086548)
+- Historical local PDF: [Friedman_2026_Domain_692cfd4a.pdf](Friedman_2026_Domain_692cfd4a.pdf)
 - Historical local PDF: [Friedman_2026_Domain_ecd8519f.pdf](Friedman_2026_Domain_ecd8519f.pdf)
 - Current PDF (Zenodo, version 2.0.0): [Friedman_2026_Domain_692cfd4a.pdf](https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content)
 - Local PDFs remain preserved historical archives.

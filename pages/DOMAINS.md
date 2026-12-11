@@ -207,7 +207,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 81
+- Works: 85
 - Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
@@ -231,11 +231,11 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 
 **Recent bibliography additions**
 
+- 2026 — [Active Computeference: Bayesian Generative Models of the Computer Stack](https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html)
+- 2026 — [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html)
+- 2026 — [Reading Declared Resource Use and Commitments with Copper Line](https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html)
+- 2026 — [A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis](https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html)
 - 2026 — [Rendering H3 Cells on Mercator and Dymaxion Maps](https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html)
-- 2026 — [The Frontier Handbook](https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html)
-- 2026 — [Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games](https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html)
-- 2026 — [Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology](https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html)
-- 2026 — [Observers are all you need](https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html)
 
 **Selected repositories**
 

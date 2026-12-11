@@ -8,7 +8,7 @@ Explore the [Art gallery](https://danielarifriedman.com/art.html) and the [Syner
 
 This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.
 
-The current scan covers **249 catalog works** and **228 local full texts**: **8 Blake-titled works**, **16 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
+The current scan covers **253 catalog works** and **229 local full texts**: **8 Blake-titled works**, **16 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
 
 ## Core treatments
 
