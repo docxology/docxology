@@ -1012,6 +1012,22 @@ def build_sync_actions(
                 folder=folder,
             )
         )
+        if action_type == "update_existing":
+            try:
+                _paper_metadata_index_payload(pair, folder, repo_root)
+            except (OSError, TypeError, ValueError) as exc:
+                actions[-1] = SyncAction(
+                    action_type="needs_review",
+                    doi=pair.doi,
+                    title=pair.record.title,
+                    confidence=pair.confidence,
+                    reason=f"pre-apply provenance validation requires review: {exc}",
+                    github_repo=pair.github_repo,
+                    github_release_url=pair.github_release_url,
+                    zenodo_record_url=pair.zenodo_record_url,
+                    release_tag=pair.release.tag,
+                    folder=folder,
+                )
     return actions
 
 

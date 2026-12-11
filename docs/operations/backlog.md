@@ -67,18 +67,14 @@ Recurring checks below are operating obligations, not unfinished feature work.
   primary-repository promotion requires an individual source-backed decision.
   Review the current classification queue rather than relying on historical
   queue counts.
-- Open work: none from the complete November 6 inventory: repository IDs and
-  membership are unchanged from the previously reviewed inventory. Two primary
-  repositories added afterward remain deferred in
-  `data/repository-classification.json` (`primary_requires_review: 2`) because
-  neither has an individual principal decision: `docxology/.github` (default
-  community health files; its repository evidence fits the existing
-  `profile_infrastructure` category) and `docxology/template_experiment_tree`
-  (described as an Experiment Tree exemplar mirror from `docxology/template`;
-  its evidence suggests a mirror-or-rename exclusion). Standing policy may not
-  retire a primary repository, and an owner-authorized curation label is not a
-  principal decision; both stay reviewable pending principal review. The
-  [current refresh](../../reports/publication_software_refresh_2026-11-06.md) records
+- Open work: none. The two primary repositories that remained deferred after
+  the November 6 inventory now carry individual principal-reviewed exclusions
+  in `data/repository-exclusions.json` dated 2026-12-11:
+  `docxology/.github` as `profile_infrastructure` and
+  `docxology/template_experiment_tree` as a `rename_duplicate` exemplar mirror
+  of the curated `docxology/template` project. `data/repository-classification.json`
+  now reports `primary_requires_review: 0` and eight acknowledged exclusions.
+  The [current refresh](../../reports/publication_software_refresh_2026-11-06.md) records
   discovery; [the prior identity/classification review](../../reports/public_projection_github_inventory_review_2026-11-05.json)
   retains the fork-policy and individually approved organization-infrastructure
   decisions. Repeat when the inventory changes.
@@ -116,6 +112,9 @@ Recurring checks below are operating obligations, not unfinished feature work.
   existing paper/software rows pending an edition review), and Agentic Energy
   (software row already exists). The uncatalogued-Zenodo count is now zero; the
   exact review is encoded in `code/orchestrators/check_zenodo_uncatalogued.py`.
+  The 2026-12-11 strong-pairing apply recorded 13 provenance-safe updates with
+  exact receipts and converted nine provenance-bound abstract changes to
+  `needs_review`; no partial or unreceipted metadata update was committed.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
   20-section source inventory, public repository/release inventories and
   exact-edition decisions are recorded in the

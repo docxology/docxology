@@ -51,7 +51,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.21086548
 - PDF SHA-256: 692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667
 - Pairing confidence: strong
-- Last checked: 2026-12-11T03:09:25Z
+- Last checked: 2026-12-11T21:11:00Z
 
 ## Prerequisites
 

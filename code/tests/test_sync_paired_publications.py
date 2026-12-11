@@ -2086,6 +2086,26 @@ def test_publication_index_preserves_independently_curated_extensions(tmp_path):
     assert actual["name"] == revised.record.title and actual["doi"] == pair.doi
 
 
+def test_build_sync_actions_routes_provenance_bound_updates_to_review(tmp_path):
+    pair, folder, index, _ = _metadata_extension_fixture(tmp_path)
+    data = json.loads(index.read_text())
+    data[folder]["abstract_provenance"] = {
+        "source": "full_text.md",
+        "sha256": "a" * 64,
+    }
+    index.write_text(json.dumps(data) + "\n")
+    revised = replace(
+        pair,
+        record=replace(
+            pair.record,
+            description="A different abstract from the paired record.",
+        ),
+    )
+    action = build_sync_actions([revised], repo_root=tmp_path)[0]
+    assert action.action_type == "needs_review"
+    assert "provenance validation requires review" in action.reason
+
+
 @pytest.mark.parametrize(
     "field,provenance",
     [("description", "abstract_provenance"), ("keywords", "keywords_provenance")],
