@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T01:33:43.116305+00:00",
-  "snapshot": "reports/public_source_snapshot_2026-12-10.json",
+  "generated_at": "2026-12-11T02:57:11.982844+00:00",
+  "snapshot": "reports/public_source_snapshot_2026-12-11.json",
   "claims_count": 15,
   "comparisons": [
     {
@@ -27,14 +27,14 @@
     {
       "name": "Curated bibliography vs Zenodo ORCID-linked records",
       "local_value": 253,
-      "public_value": 225,
+      "public_value": 230,
       "relationship": "overlapping sets",
       "interpretation": "Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table."
     },
     {
       "name": "Catalogued docxology software vs GitHub public repository count",
       "local_value": 186,
-      "public_value": 193,
+      "public_value": 196,
       "relationship": "curated subset",
       "interpretation": "SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncatalogued experiments."
     },

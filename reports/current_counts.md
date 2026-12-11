@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-11T03:22:32+00:00`
+Generated: `2026-12-11T03:47:54+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -24,8 +24,8 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - works_export: `data/works.json`
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
-- public_source_snapshot: `reports/public_source_snapshot_2026-12-10.json`
-- paired_publications: `reports/paired_publications_2026-12-09.json`
+- public_source_snapshot: `reports/public_source_snapshot_2026-12-11.json`
+- paired_publications: `reports/paired_publications_2026-12-11.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
@@ -91,26 +91,26 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Public Source Snapshot
 
-- GitHub user docxology: `193`
+- GitHub user docxology: `196`
 - GitHub user ActiveInferenceInstitute: `52`
 - ORCID work groups: `20`
 - PubMed exact author records: `8`
 - Europe PMC exact author records: `10`
 - Crossref ORCID DOI records: `15`
-- Zenodo exact-name creator records: `135`
-- Zenodo ORCID-linked records: `225`
+- Zenodo exact-name creator records: `140`
+- Zenodo ORCID-linked records: `230`
 
 ### Paired Publications
 
-- github_releases: `7`
-- zenodo_records: `227`
-- pairs: `13`
-- strong_pairs: `5`
-- software_catalogued: `0`
-- already_reviewed: `0`
-- needs_review: `8`
+- github_releases: `491`
+- zenodo_records: `235`
+- pairs: `1109`
+- strong_pairs: `98`
+- software_catalogued: `2`
+- already_reviewed: `516`
+- needs_review: `567`
 - create_new: `1`
-- update_existing: `4`
+- update_existing: `23`
 
 ### Paired Publication Decisions
 
