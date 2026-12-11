@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import shutil
 import sys
 
@@ -16,6 +17,13 @@ pytestmark = pytest.mark.browser
 WORK_PAGE = "works/Friedman2026FourfoldVisionWilliamBlake196.html"
 PAPER_PAGE = "papers/2026_FourfoldVision/index.html"
 PDF = "papers/2026_FourfoldVision/blake_fourfold_synergetics_combined.pdf"
+MEDIA_BASE = (
+    json.loads((REPO_ROOT / "data/media-plane.json").read_text(encoding="utf-8")).get(
+        "base_url", ""
+    )
+    if (REPO_ROOT / "data/media-plane.json").is_file()
+    else ""
+)
 
 
 def test_rendered_work_download_copy_and_accessible_mobile_layout(tmp_path):
@@ -38,14 +46,21 @@ def test_rendered_work_download_copy_and_accessible_mobile_layout(tmp_path):
                 viewport={"width": 1280, "height": 900},
             )
             # Keep browser acceptance independent of CDN fonts and GitHub images.
-            context.route(
-                "**/*",
-                lambda route: (
+            # Fulfill the media-plane PDF from the reviewed local source bytes.
+            def route_request(route):
+                url = route.request.url
+                if url.startswith(base_url):
                     route.continue_()
-                    if route.request.url.startswith(base_url)
-                    else route.abort()
-                ),
-            )
+                elif MEDIA_BASE and url.startswith(MEDIA_BASE + "/"):
+                    route.fulfill(
+                        status=200,
+                        content_type="application/pdf",
+                        body=(REPO_ROOT / PDF).read_bytes(),
+                    )
+                else:
+                    route.abort()
+
+            context.route("**/*", route_request)
             page = context.new_page()
             page.goto(base_url + "/" + WORK_PAGE, wait_until="load")
             assert "an atlas can preserve all 4" in page.locator("main").inner_text()
