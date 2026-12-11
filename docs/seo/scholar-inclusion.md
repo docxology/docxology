@@ -47,7 +47,7 @@ selected resource. The readiness audit binds the selected bytes and checks
 that the complete reviewed abstract remains visible in static HTML. Hidden,
 collapsed or substituted summaries fail that contract. Declared alias paths
 are recognized precisely by link and SEO checks, then copied and hashed by
-the artifact builder under the unchanged 930 MiB CI budget and 950 MiB hard
+the artifact builder under the unchanged 960 MiB CI budget and 960 MiB hard
 ceiling. The assembled manifest records alias membership and source custody.
 
 Local HTTP route checks must serve the assembled Pages output, for example

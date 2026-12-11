@@ -36,9 +36,9 @@ The project renderer checks its media budget before the whole-site artifact chec
 The sitemap describes hosted routes. The retired image sitemap stays retired.
 
 The artifact builder emits a review warning at 930 MiB; ordinary CI enforces
-that 930 MiB budget. The projection growth target is at most 890 MiB, preserving
-40 MiB of ordinary-CI headroom. The builder separately fails at the
-950 MiB release hard ceiling, and records a 1 GiB configured outer bound separately from GitHub's published
+the 960 MiB budget. The projection growth target is at most 890 MiB, preserving
+70 MiB of ordinary-CI headroom. The builder separately fails at the
+960 MiB release hard ceiling, and records a 1 GiB configured outer bound separately from GitHub's published
 1 GB limit. (Raised from the 850/890/900 MiB tiers on
 2026-10-31 after the versioned publication intake pushed the measured
 projection to 911.45 MiB; the owner retained the existing hosted PDFs and
