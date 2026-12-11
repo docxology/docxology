@@ -19,3 +19,7 @@ The [GitHub release v0.1.0](https://github.com/docxology/OPH-FEP-Synergetics/rel
 ## Citation
 
 Friedman, Daniel Ari, and Bernhard Mueller. 2026. *Observers, Blankets, and Screens*. Zenodo, v0.2.0. DOI: 10.5281/zenodo.25072948. URL: https://doi.org/10.5281/zenodo.25072948.
+
+## Related
+
+- Zenodo record: https://zenodo.org/records/25072948

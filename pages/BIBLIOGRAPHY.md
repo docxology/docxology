@@ -293,6 +293,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 251 | 2026 | 💻 | Paper | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms | *Zenodo (preprint)* | [10.5281/zenodo.24910333](https://doi.org/10.5281/zenodo.24910333) | [📁](../papers/2026_SEMWEFT/) | Friedman, Daniel Ari |
 | 252 | 2026 | 💻 | Paper | FieldShifter: Directed research transfer across 31 fields | *Zenodo (preprint)* | [10.5281/zenodo.24878254](https://doi.org/10.5281/zenodo.24878254) | [📁](../papers/2026_FieldShifter/) | Friedman, Daniel Ari |
 | 253 | 2026 | 🧠 | Paper | Persistence-linkage model: code and results | *Zenodo* | [10.5281/zenodo.24688362](https://doi.org/10.5281/zenodo.24688362) | [📁](../papers/2026_PersistenceLinkageModel/) | Macrine, Sheila L.; Friedman, Daniel A. |
+| 257 | 2026 | 💻 | Paper | Active Computeference: Bayesian Generative Models of the Computer Stack | *Zenodo (preprint)* | [10.5281/zenodo.25071358](https://doi.org/10.5281/zenodo.25071358) | [📁](../papers/2026_ActiveComputeference/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index

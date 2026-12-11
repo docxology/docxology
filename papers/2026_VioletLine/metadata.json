@@ -1,11 +1,11 @@
 {
-  "title": "The Violet Line: A Consent Ledger of Affected Parties",
-  "version": "0.1.0",
+  "title": "Violet Line: Reviewing Records of Affected-Party Consent",
+  "version": "0.5.0",
   "doi": "10.5281/zenodo.22833487",
   "doi_url": "https://doi.org/10.5281/zenodo.22833487",
   "zenodo_record": "https://zenodo.org/records/22833487",
-  "record_id": "22833488",
-  "publication_date": "2026-09-18",
+  "record_id": "25069476",
+  "publication_date": "2026-12-10",
   "resource_type": {
     "title": "Working paper",
     "type": "publication",
@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "A consent-ledger instrument for projects. It maintains a ledger of the parties a project affects and what they actually recorded at a review date; absence of consent is recorded — the UNRECORDED state — never inferred from silence, absence, or convenience. An executable review returns one of three verdicts (ACCOUNTED, UNACCOUNTED, OUT_OF_SCOPE); an ACCOUNTED reading never authorizes an action, a release, or a use outside the scope a party named. Subtitle: Absence of consent recorded, never inferred Apache-2.0 licensed; see LICENSE in the repository.",
+  "description": "Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage. Permission remains a decision for the affected parties and governing process. This edition updates the earlier working paper (DOI 10.5281/zenodo.22833488). The manuscript and original prose are licensed CC BY 4.0. Software in the tagged source carries Apache-2.0, with the separate MIT notice retained for the vendored Witness test fixture.",
   "keywords": [
     "consent",
     "affected parties",
@@ -28,15 +28,74 @@
   "files": [
     {
       "name": "violet_line_combined.pdf",
-      "size_bytes": 93857,
-      "checksum": "md5:b78893b70a077a8c045f2842b291b4ca",
-      "download_url": "https://zenodo.org/api/records/22833488/files/violet_line_combined.pdf/content"
+      "size_bytes": 405688,
+      "checksum": "md5:e2419b7bad78c66f74219c210a8739f1",
+      "download_url": "https://zenodo.org/api/records/25069476/files/violet_line_combined.pdf/content"
+    },
+    {
+      "name": "report.json",
+      "size_bytes": 2926,
+      "checksum": "md5:ca9590393a0adecd6684254de74c5797",
+      "download_url": "https://zenodo.org/api/records/25069476/files/report.json/content"
+    },
+    {
+      "name": "violet-line-0.5.0-source.tar.gz",
+      "size_bytes": 112532,
+      "checksum": "md5:8ef4ffdc531031cb52d25d694ec28397",
+      "download_url": "https://zenodo.org/api/records/25069476/files/violet-line-0.5.0-source.tar.gz/content"
+    },
+    {
+      "name": "violet_line-0.5.0.tar.gz",
+      "size_bytes": 55323,
+      "checksum": "md5:6015ec8d5084508b4c759a80bac16b85",
+      "download_url": "https://zenodo.org/api/records/25069476/files/violet_line-0.5.0.tar.gz/content"
+    },
+    {
+      "name": "envelope.json",
+      "size_bytes": 888,
+      "checksum": "md5:c68e339c63a6db63099cffd016a74a8a",
+      "download_url": "https://zenodo.org/api/records/25069476/files/envelope.json/content"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size_bytes": 816,
+      "checksum": "md5:5e18a4bf2b97d2b65ccf4e299335c321",
+      "download_url": "https://zenodo.org/api/records/25069476/files/SHA256SUMS/content"
+    },
+    {
+      "name": "violet_line-0.5.0-py3-none-any.whl",
+      "size_bytes": 43077,
+      "checksum": "md5:48a139eca432a3e53a1f100cb11a2468",
+      "download_url": "https://zenodo.org/api/records/25069476/files/violet_line-0.5.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "VIOLET-0.5.0-EVIDENCE.md",
+      "size_bytes": 3678,
+      "checksum": "md5:0e2b351a1e4ae24060c3779f32eff1ca",
+      "download_url": "https://zenodo.org/api/records/25069476/files/VIOLET-0.5.0-EVIDENCE.md/content"
+    },
+    {
+      "name": "affected-parties.json",
+      "size_bytes": 1248,
+      "checksum": "md5:76c5ead261b690b5d3cd1b4032b68400",
+      "download_url": "https://zenodo.org/api/records/25069476/files/affected-parties.json/content"
+    },
+    {
+      "name": "violet-line-web-and-figures.zip",
+      "size_bytes": 2218628,
+      "checksum": "md5:46415825bbab95103e2a18daf2a65559",
+      "download_url": "https://zenodo.org/api/records/25069476/files/violet-line-web-and-figures.zip/content"
     }
   ],
-  "related_resources": [],
-  "github_repo": "",
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/violet_line_public"
+    }
+  ],
+  "github_repo": "docxology/violet_line_public",
   "source": "zenodo-only",
-  "checked_at": "2026-09-24T19:35:41Z",
+  "checked_at": "2026-12-11T03:10:52Z",
   "methods": [
     {
       "name": "Per-project consent ledger with four recorded states",
@@ -85,5 +144,15 @@
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
   "domain": "Active Inference",
-  "type": "Paper"
+  "type": "Paper",
+  "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
+  "release_tag": "v0.5.0",
+  "release_name": "Violet Line 0.5.0",
+  "pdf_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

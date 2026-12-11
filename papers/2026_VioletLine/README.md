@@ -33,5 +33,7 @@ consent · affected parties · research ethics · governance
 
 ## Related
 
+- GitHub release: https://github.com/docxology/violet_line_public/releases/tag/v0.5.0
+
 - Zenodo record: https://zenodo.org/records/22833487
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md) · [All Papers](../README.md)

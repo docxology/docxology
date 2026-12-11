@@ -1,0 +1,114 @@
+{
+  "title": "Reading Declared Resource Use and Commitments with Copper Line",
+  "version": "0.3.0",
+  "doi": "10.5281/zenodo.25069690",
+  "doi_url": "https://doi.org/10.5281/zenodo.25069690",
+  "zenodo_record": "https://zenodo.org/records/25069690",
+  "record_id": "25069691",
+  "publication_date": "2026-12-10",
+  "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation. The CLI also writes replayable archives and the common Line envelope. In the synthetic finite-time fixture, two person-hours used and five remaining produce exposure [7, 7] and headroom [1, 1] against eight person-hours. Executable variations test the capacity boundary, unroutable rows, and unknown proposals and commitments. The arithmetic applies to declared values. Fairness, consent, authority, liability, permission, the truth of the inputs and the usefulness of the tool in practice remain outside its evidence. This working paper and its original illustrations use CC BY 4.0. The separately licensed software uses Apache-2.0. See the tagged source for the exact license files and notices.",
+  "keywords": [
+    "finite resources",
+    "interval arithmetic",
+    "burden attribution",
+    "line set"
+  ],
+  "files": [
+    {
+      "name": "report.json",
+      "size_bytes": 3615,
+      "checksum": "md5:d1f5d35b917ad6bba1b86ea1687041eb",
+      "download_url": "https://zenodo.org/api/records/25069691/files/report.json/content"
+    },
+    {
+      "name": "copper-line-0.3.0-source.tar.gz",
+      "size_bytes": 118937,
+      "checksum": "md5:e9037b026047a3dcf773d09e04ce0316",
+      "download_url": "https://zenodo.org/api/records/25069691/files/copper-line-0.3.0-source.tar.gz/content"
+    },
+    {
+      "name": "copper_line-0.3.0.tar.gz",
+      "size_bytes": 123079,
+      "checksum": "md5:352b06a7c4a09d7e919bd55a61f5979f",
+      "download_url": "https://zenodo.org/api/records/25069691/files/copper_line-0.3.0.tar.gz/content"
+    },
+    {
+      "name": "copper-line-web-and-figures.zip",
+      "size_bytes": 1755543,
+      "checksum": "md5:f2247145f9ac874015c0e542f87745e7",
+      "download_url": "https://zenodo.org/api/records/25069691/files/copper-line-web-and-figures.zip/content"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size_bytes": 903,
+      "checksum": "md5:1781815a37eaec86145e41f289cc7c1c",
+      "download_url": "https://zenodo.org/api/records/25069691/files/SHA256SUMS/content"
+    },
+    {
+      "name": "COPPER-0.3.0-EVIDENCE.md",
+      "size_bytes": 4143,
+      "checksum": "md5:654c7d4ca9490cf3e772d53abb4b8a17",
+      "download_url": "https://zenodo.org/api/records/25069691/files/COPPER-0.3.0-EVIDENCE.md/content"
+    },
+    {
+      "name": "envelope.json",
+      "size_bytes": 2534,
+      "checksum": "md5:fa43a29f2254dfac9da596a698ebb449",
+      "download_url": "https://zenodo.org/api/records/25069691/files/envelope.json/content"
+    },
+    {
+      "name": "copper_line_combined.epub",
+      "size_bytes": 187440,
+      "checksum": "md5:d7b09faaaad0e27420d4af3bf121b396",
+      "download_url": "https://zenodo.org/api/records/25069691/files/copper_line_combined.epub/content"
+    },
+    {
+      "name": "finite-time.json",
+      "size_bytes": 1452,
+      "checksum": "md5:78f3dc943ac630e54f586856b3b57c63",
+      "download_url": "https://zenodo.org/api/records/25069691/files/finite-time.json/content"
+    },
+    {
+      "name": "copper_line-0.3.0-py3-none-any.whl",
+      "size_bytes": 29131,
+      "checksum": "md5:b12c1a9ef177177de581b669d4a7f60f",
+      "download_url": "https://zenodo.org/api/records/25069691/files/copper_line-0.3.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "copper_line_combined.pdf",
+      "size_bytes": 274736,
+      "checksum": "md5:6de5caa98f467645748fb9039b7a2ade",
+      "download_url": "https://zenodo.org/api/records/25069691/files/copper_line_combined.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/copper_line"
+    }
+  ],
+  "github_repo": "docxology/copper_line",
+  "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
+  "release_tag": "v0.3.0",
+  "release_name": "Copper Line 0.3.0",
+  "pdf_sha256": "d0b8c553acc748b55bcecbcb99c9a9b19d9a1c2f0c0d4da4671abc2395068ecc",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-11T03:10:56Z"
+}
