@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.6904426](https://doi.org/10.5281/zenodo.6904426)
 - Artifact DOI: [10.5281/zenodo.6904427](https://doi.org/10.5281/zenodo.6904427)
 - Zenodo record: [https://zenodo.org/records/6904427](https://zenodo.org/records/6904427)
-- PDF: [ECOMEME2-v1.0.pdf](ECOMEME2-v1.0.pdf)
+- PDF: [ECOMEME2-v1.0.pdf](https://docxology.github.io/media/papers/2022_TrackingPublicSensemaking/ECOMEME2-v1.0.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/6904427)
 
 ## Citation

@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.14108992](https://doi.org/10.5281/zenodo.14108992)
 - Zenodo record: [https://zenodo.org/records/14108992](https://zenodo.org/records/14108992)
-- PDF: [Active_Inference_Institute-Ecosystem_11-12-2024_v2.pdf](Active_Inference_Institute-Ecosystem_11-12-2024_v2.pdf)
+- PDF: [Active_Inference_Institute-Ecosystem_11-12-2024_v2.pdf](https://docxology.github.io/media/papers/2024_AII_v2/Active_Inference_Institute-Ecosystem_11-12-2024_v2.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14108992)
 
 ## Citation

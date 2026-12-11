@@ -50,8 +50,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.1.0](https://github.com/docxology/template_storybook/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.21176000](https://doi.org/10.5281/zenodo.21176000)
 - Zenodo record: [https://zenodo.org/records/21176000](https://zenodo.org/records/21176000)
-- PDF: [Friedman_2026_Shape_7fb0ed77.pdf](Friedman_2026_Shape_7fb0ed77.pdf)
-- PDF: [the-shape-between.pdf](the-shape-between.pdf)
+- PDF: [Friedman_2026_Shape_7fb0ed77.pdf](https://docxology.github.io/media/papers/2026_ShapeBetween/Friedman_2026_Shape_7fb0ed77.pdf)
+- PDF: [the-shape-between.pdf](https://docxology.github.io/media/papers/2026_ShapeBetween/the-shape-between.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21176000)
 
 ## Citation

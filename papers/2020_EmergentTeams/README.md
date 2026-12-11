@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.3986084](https://doi.org/10.5281/zenodo.3986084)
 - Zenodo record: [https://zenodo.org/records/3986084](https://zenodo.org/records/3986084)
-- PDF: [2020_EmergentTeams.pdf](2020_EmergentTeams.pdf)
+- PDF: [2020_EmergentTeams.pdf](https://docxology.github.io/media/papers/2020_EmergentTeams/2020_EmergentTeams.pdf)
 - PDF download: [CordesFriedman2020.pdf](https://zenodo.org/api/records/3986085/files/CordesFriedman2020.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/3986084)
 

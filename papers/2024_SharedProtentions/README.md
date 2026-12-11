@@ -53,7 +53,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3390/e26040303](https://doi.org/10.3390/e26040303)
-- PDF: [2024_SharedProtentions.pdf](2024_SharedProtentions.pdf)
+- PDF: [2024_SharedProtentions.pdf](https://docxology.github.io/media/papers/2024_SharedProtentions/2024_SharedProtentions.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.8415312](https://doi.org/10.5281/zenodo.8415312)
 - Zenodo record: [https://zenodo.org/records/8415312](https://zenodo.org/records/8415312)
-- PDF: [2023_AccountActiveInference.pdf](2023_AccountActiveInference.pdf)
+- PDF: [2023_AccountActiveInference.pdf](https://docxology.github.io/media/papers/2023_AccountActiveInference/2023_AccountActiveInference.pdf)
 - PDF download: [An Account of Active Inference Modeling v1.pdf](https://zenodo.org/api/records/8415313/files/An%20Account%20of%20Active%20Inference%20Modeling%20v1.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/8415312)
 

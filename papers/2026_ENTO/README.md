@@ -42,7 +42,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.4](https://github.com/docxology/entofile/releases/tag/v0.4)
 - DOI: [10.5281/zenodo.20396328](https://doi.org/10.5281/zenodo.20396328)
 - Zenodo record: [https://zenodo.org/records/20396328](https://zenodo.org/records/20396328)
-- PDF: [entofile-0.4.pdf](entofile-0.4.pdf)
+- PDF: [entofile-0.4.pdf](https://docxology.github.io/media/papers/2026_ENTO/entofile-0.4.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20396328)
 
 ## Citation

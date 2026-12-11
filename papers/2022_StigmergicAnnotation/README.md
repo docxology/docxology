@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.48550/arXiv.2205.06345](https://doi.org/10.48550/arXiv.2205.06345)
-- PDF: [2022_StigmergicAnnotation.pdf](2022_StigmergicAnnotation.pdf)
+- PDF: [2022_StigmergicAnnotation.pdf](https://docxology.github.io/media/papers/2022_StigmergicAnnotation/2022_StigmergicAnnotation.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

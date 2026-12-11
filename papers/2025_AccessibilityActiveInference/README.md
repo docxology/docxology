@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.15061666](https://doi.org/10.5281/zenodo.15061666)
 - Zenodo record: [https://zenodo.org/records/15061666](https://zenodo.org/records/15061666)
-- PDF: [2025_AccessibilityActiveInference.pdf](2025_AccessibilityActiveInference.pdf)
+- PDF: [2025_AccessibilityActiveInference.pdf](https://docxology.github.io/media/papers/2025_AccessibilityActiveInference/2025_AccessibilityActiveInference.pdf)
 - PDF download: [ActiveInferenceInstitute_PlaybooksAndSummerSchool_Mikhailova-Friedman.pdf](https://zenodo.org/api/records/15061667/files/ActiveInferenceInstitute_PlaybooksAndSummerSchool_Mikhailova-Friedman.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/15061666)
 

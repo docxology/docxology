@@ -31,8 +31,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.19695259](https://doi.org/10.5281/zenodo.19695259)
 - Artifact DOI: [10.5281/zenodo.22774403](https://doi.org/10.5281/zenodo.22774403)
 - Zenodo record: [https://zenodo.org/records/22774403](https://zenodo.org/records/22774403)
-- Historical local PDF: [cognitive_case_diagrams-2.6.0.pdf](cognitive_case_diagrams-2.6.0.pdf)
-- Historical local PDF: [cognitive_case_diagrams_v1_DAF_04-23-2026.pdf](cognitive_case_diagrams_v1_DAF_04-23-2026.pdf)
+- Historical local PDF: [cognitive_case_diagrams-2.6.0.pdf](https://docxology.github.io/media/papers/2026_CognitiveCaseDiagrams/cognitive_case_diagrams-2.6.0.pdf)
+- Historical local PDF: [cognitive_case_diagrams_v1_DAF_04-23-2026.pdf](https://docxology.github.io/media/papers/2026_CognitiveCaseDiagrams/cognitive_case_diagrams_v1_DAF_04-23-2026.pdf)
 - Current PDF (Zenodo, version 2.7.0): [cognitive_case_diagrams-2.7.0.pdf](https://zenodo.org/api/records/22774403/files/cognitive_case_diagrams-2.7.0.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

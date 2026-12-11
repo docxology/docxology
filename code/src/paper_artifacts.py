@@ -6,6 +6,7 @@ still commits those files before assembling the tracked-only Pages projection.
 
 from __future__ import annotations
 
+import functools
 import hashlib
 import json
 import re
@@ -63,6 +64,58 @@ def source_paths(repo_root: Path) -> SourcePaths:
 
 def encoded_path(path: str) -> str:
     return "/".join(quote(part, safe="") for part in PurePosixPath(path).parts)
+
+
+@functools.lru_cache(maxsize=64)
+def _media_plane_base_for_file(path: Path, modified_ns: int) -> str:
+    del modified_ns  # cache key only; the file content is the authoritative value
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    base = payload.get("base_url") if isinstance(payload, dict) else None
+    if (
+        not isinstance(base, str)
+        or not re.fullmatch(r"https://[A-Za-z0-9.-]+(?:/[A-Za-z0-9._~/-]*)?", base)
+        or base.endswith("/")
+    ):
+        return ""
+    return base
+
+
+def media_plane_base(repo_root: Path) -> str:
+    """Return a reviewed HTTPS media-plane base URL, or an empty string.
+
+    The config is optional so isolated test repositories and historical
+    checkouts continue to resolve local PDFs. Production enables the split by
+    committing ``data/media-plane.json``. Parsing is cached by file mtime so a
+    single SEO pass does not decode the config once per page.
+    """
+    path = repo_root / "data" / "media-plane.json"
+    try:
+        modified_ns = path.stat().st_mtime_ns
+    except OSError:
+        return ""
+    return _media_plane_base_for_file(path, modified_ns)
+
+
+def paper_media_url(repo_root: Path, path: Path) -> str:
+    """Return the media-plane URL for a paper PDF, or an empty string.
+
+    Only ``papers/*.pdf`` files participate. Scholar alias PDFs under
+    ``works/`` remain local because their exact route is part of the Scholar
+    projection contract.
+    """
+    if path.suffix.lower() != ".pdf":
+        return ""
+    try:
+        relative = path.resolve().relative_to(repo_root.resolve())
+    except (OSError, ValueError):
+        return ""
+    if not relative.as_posix().startswith("papers/"):
+        return ""
+    base = media_plane_base(repo_root)
+    return f"{base}/{encoded_path(relative.as_posix())}" if base else ""
 
 
 def source_file(
@@ -462,6 +515,8 @@ class PaperResources:
     def url(self, path: Path, prefix: str = "../") -> str:
         if path not in self.files:
             raise ValueError("Only eligible paper files can be linked")
+        if media_url := paper_media_url(self.repo_root, path):
+            return media_url
         return prefix + encoded_path(path.relative_to(self.repo_root).as_posix())
 
     def absolute_url(self, path: Path) -> str:

@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.8025956](https://doi.org/10.5281/zenodo.8025956)
 - Zenodo record: [https://zenodo.org/records/8025956](https://zenodo.org/records/8025956)
-- PDF: [2023_AIAccountability.pdf](2023_AIAccountability.pdf)
+- PDF: [2023_AIAccountability.pdf](https://docxology.github.io/media/papers/2023_AIAccountability/2023_AIAccountability.pdf)
 - PDF download: [NTIA_6-11-23_IRSIRI-AII-PIVOT-COGSEC.pdf](https://zenodo.org/api/records/8025957/files/NTIA_6-11-23_IRSIRI-AII-PIVOT-COGSEC.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/8025956)
 

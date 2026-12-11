@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1002/asi.24900](https://doi.org/10.1002/asi.24900)
-- PDF: [2024_ImageMemeResearch.pdf](2024_ImageMemeResearch.pdf)
+- PDF: [2024_ImageMemeResearch.pdf](https://docxology.github.io/media/papers/2024_ImageMemeResearch/2024_ImageMemeResearch.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

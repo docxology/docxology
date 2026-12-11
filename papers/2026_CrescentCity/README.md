@@ -45,7 +45,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20286170](https://doi.org/10.5281/zenodo.20286170)
 - Artifact DOI: [10.5281/zenodo.20286171](https://doi.org/10.5281/zenodo.20286171)
 - Zenodo record: [https://zenodo.org/records/20286171](https://zenodo.org/records/20286171)
-- PDF: [crescent_city_v1_DAF_05_19_2026.pdf](crescent_city_v1_DAF_05_19_2026.pdf)
+- PDF: [crescent_city_v1_DAF_05_19_2026.pdf](https://docxology.github.io/media/papers/2026_CrescentCity/crescent_city_v1_DAF_05_19_2026.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20286171)
 
 ## Citation

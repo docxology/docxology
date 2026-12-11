@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7449367](https://doi.org/10.5281/zenodo.7449367)
 - Zenodo record: [https://zenodo.org/records/7449367](https://zenodo.org/records/7449367)
-- PDF: [2022_SystematicLiteratureAnalysis.pdf](2022_SystematicLiteratureAnalysis.pdf)
+- PDF: [2022_SystematicLiteratureAnalysis.pdf](https://docxology.github.io/media/papers/2022_SystematicLiteratureAnalysis/2022_SystematicLiteratureAnalysis.pdf)
 - PDF download: [KnightCordesFriedman_2022_ActInf_FEP_Literature_v1.pdf](https://zenodo.org/api/records/7449368/files/KnightCordesFriedman_2022_ActInf_FEP_Literature_v1.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7449367)
 

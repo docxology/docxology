@@ -82,7 +82,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.1](https://github.com/docxology/template_autopoiesis/releases/tag/v1.0.1)
 - DOI: [10.5281/zenodo.21227869](https://doi.org/10.5281/zenodo.21227869)
 - Zenodo record: [https://zenodo.org/records/21227869](https://zenodo.org/records/21227869)
-- PDF: [Friedman_2026_Autopoietic_84145371.pdf](Friedman_2026_Autopoietic_84145371.pdf)
+- PDF: [Friedman_2026_Autopoietic_84145371.pdf](https://docxology.github.io/media/papers/2026_AutopoieticProjectGeneration/Friedman_2026_Autopoietic_84145371.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21227869)
 
 ## Citation

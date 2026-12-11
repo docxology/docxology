@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.34700/h460-nz89](https://doi.org/10.34700/h460-nz89)
-- PDF: [2018_WoodliceAndMen.pdf](2018_WoodliceAndMen.pdf)
+- PDF: [2018_WoodliceAndMen.pdf](https://docxology.github.io/media/papers/2018_WoodliceAndMen/2018_WoodliceAndMen.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

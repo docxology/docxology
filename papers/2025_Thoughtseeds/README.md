@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3390/e27050459](https://doi.org/10.3390/e27050459)
-- PDF: [2025_Thoughtseeds.pdf](2025_Thoughtseeds.pdf)
+- PDF: [2025_Thoughtseeds.pdf](https://docxology.github.io/media/papers/2025_Thoughtseeds/2025_Thoughtseeds.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

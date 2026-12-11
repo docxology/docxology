@@ -38,8 +38,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [1.4](https://github.com/ActiveInferenceInstitute/CEREBRUM/releases/tag/1.4)
 - DOI: [10.5281/zenodo.15170907](https://doi.org/10.5281/zenodo.15170907)
 - Zenodo record: [https://zenodo.org/records/15170907](https://zenodo.org/records/15170907)
-- PDF: [2025_CEREBRUM.pdf](2025_CEREBRUM.pdf)
-- PDF: [CEREBRUM_1-4_April-16-2025.pdf](CEREBRUM_1-4_April-16-2025.pdf)
+- PDF: [2025_CEREBRUM.pdf](https://docxology.github.io/media/papers/2025_CEREBRUM/2025_CEREBRUM.pdf)
+- PDF: [CEREBRUM_1-4_April-16-2025.pdf](https://docxology.github.io/media/papers/2025_CEREBRUM/CEREBRUM_1-4_April-16-2025.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/15170907)
 
 ## Citation

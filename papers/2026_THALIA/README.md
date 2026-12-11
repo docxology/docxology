@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21763244](https://doi.org/10.5281/zenodo.21763244)
 - Zenodo record: [https://zenodo.org/records/21763244](https://zenodo.org/records/21763244)
-- PDF: [thalia-0.1.0.pdf](thalia-0.1.0.pdf)
+- PDF: [thalia-0.1.0.pdf](https://docxology.github.io/media/papers/2026_THALIA/thalia-0.1.0.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21763244)
 
 ## Citation

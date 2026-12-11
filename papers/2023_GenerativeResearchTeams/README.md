@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.8164666](https://doi.org/10.5281/zenodo.8164666)
 - Zenodo record: [https://zenodo.org/records/8164666](https://zenodo.org/records/8164666)
-- PDF: [2023_GenerativeResearchTeams.pdf](2023_GenerativeResearchTeams.pdf)
+- PDF: [2023_GenerativeResearchTeams.pdf](https://docxology.github.io/media/papers/2023_GenerativeResearchTeams/2023_GenerativeResearchTeams.pdf)
 - PDF download: [GenerativeResearchTeams_7_19_2023.pdf](https://zenodo.org/api/records/8164667/files/GenerativeResearchTeams_7_19_2023.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/8164666)
 

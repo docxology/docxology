@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.17235137](https://doi.org/10.5281/zenodo.17235137)
 - Zenodo record: [https://zenodo.org/records/17235137](https://zenodo.org/records/17235137)
-- PDF: [2025_AgentAndNiche.pdf](2025_AgentAndNiche.pdf)
+- PDF: [2025_AgentAndNiche.pdf](https://docxology.github.io/media/papers/2025_AgentAndNiche/2025_AgentAndNiche.pdf)
 - PDF download: [SAN_DAF_10-01-2025.pdf](https://zenodo.org/api/records/17243488/files/SAN_DAF_10-01-2025.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/17235137)
 

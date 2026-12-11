@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.neubiorev.2023.105500](https://doi.org/10.1016/j.neubiorev.2023.105500)
-- PDF: [2024_FederatedInference.pdf](2024_FederatedInference.pdf)
+- PDF: [2024_FederatedInference.pdf](https://docxology.github.io/media/papers/2024_FederatedInference/2024_FederatedInference.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

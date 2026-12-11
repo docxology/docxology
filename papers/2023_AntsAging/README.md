@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7855581](https://doi.org/10.5281/zenodo.7855581)
 - Zenodo record: [https://zenodo.org/records/7855581](https://zenodo.org/records/7855581)
-- PDF: [2023_AntsAging.pdf](2023_AntsAging.pdf)
+- PDF: [2023_AntsAging.pdf](https://docxology.github.io/media/papers/2023_AntsAging/2023_AntsAging.pdf)
 - PDF download: [DAF_Ants_Aging_4_22_2023.pdf](https://zenodo.org/api/records/7855582/files/DAF_Ants_Aging_4_22_2023.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7855581)
 

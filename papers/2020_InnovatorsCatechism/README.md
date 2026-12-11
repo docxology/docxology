@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.4383229](https://doi.org/10.5281/zenodo.4383229)
 - Zenodo record: [https://zenodo.org/records/4383229](https://zenodo.org/records/4383229)
-- PDF: [2020_InnovatorsCatechism.pdf](2020_InnovatorsCatechism.pdf)
+- PDF: [2020_InnovatorsCatechism.pdf](https://docxology.github.io/media/papers/2020_InnovatorsCatechism/2020_InnovatorsCatechism.pdf)
 - PDF download: [The Innovators Catechism.pdf](https://zenodo.org/api/records/4383230/files/The%20Innovators%20Catechism.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4383229)
 

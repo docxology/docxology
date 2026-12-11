@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7514367](https://doi.org/10.5281/zenodo.7514367)
 - Zenodo record: [https://zenodo.org/records/7514367](https://zenodo.org/records/7514367)
-- PDF: [2023_BlakeFuller.pdf](2023_BlakeFuller.pdf)
+- PDF: [2023_BlakeFuller.pdf](https://docxology.github.io/media/papers/2023_BlakeFuller/2023_BlakeFuller.pdf)
 - PDF download: [Blake-Fuller_Lives_in_Juxtaposition-DAF-2023.pdf](https://zenodo.org/api/records/7519132/files/Blake-Fuller_Lives_in_Juxtaposition-DAF-2023.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7514367)
 

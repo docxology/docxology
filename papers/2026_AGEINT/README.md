@@ -41,7 +41,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20732274](https://doi.org/10.5281/zenodo.20732274)
 - Artifact DOI: [10.5281/zenodo.20732275](https://doi.org/10.5281/zenodo.20732275)
 - Zenodo record: [https://zenodo.org/records/20732274](https://zenodo.org/records/20732274)
-- PDF: [AGEINT-Agentic-Intelligence-Edition-0.1.pdf](AGEINT-Agentic-Intelligence-Edition-0.1.pdf)
+- PDF: [AGEINT-Agentic-Intelligence-Edition-0.1.pdf](https://docxology.github.io/media/papers/2026_AGEINT/AGEINT-Agentic-Intelligence-Edition-0.1.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20732274)
 
 ## Citation

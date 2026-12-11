@@ -39,7 +39,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.7803313](https://doi.org/10.5281/zenodo.7803313)
 - Artifact DOI: [10.5281/zenodo.22985529](https://doi.org/10.5281/zenodo.22985529)
 - Zenodo record: [https://zenodo.org/records/22985529](https://zenodo.org/records/22985529)
-- PDF: [GeneralizedNotationNotation_v3.6.0.pdf](GeneralizedNotationNotation_v3.6.0.pdf)
+- PDF: [GeneralizedNotationNotation_v3.6.0.pdf](https://docxology.github.io/media/papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v3.6.0.pdf)
 - PDF SHA-256: acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784
 
 ## Citation

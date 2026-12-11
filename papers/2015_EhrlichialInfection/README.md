@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.mehy.2015.09.015](https://doi.org/10.1016/j.mehy.2015.09.015)
-- PDF: [2015_EhrlichialInfection.pdf](2015_EhrlichialInfection.pdf)
+- PDF: [2015_EhrlichialInfection.pdf](https://docxology.github.io/media/papers/2015_EhrlichialInfection/2015_EhrlichialInfection.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

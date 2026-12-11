@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.14737075](https://doi.org/10.5281/zenodo.14737075)
 - Artifact DOI: [10.5281/zenodo.14737076](https://doi.org/10.5281/zenodo.14737076)
 - Zenodo record: [https://zenodo.org/records/14737076](https://zenodo.org/records/14737076)
-- PDF: [bevcyc.pdf](bevcyc.pdf)
+- PDF: [bevcyc.pdf](https://docxology.github.io/media/papers/2025_BevCycPositPrimitive/bevcyc.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14737076)
 
 ## Citation

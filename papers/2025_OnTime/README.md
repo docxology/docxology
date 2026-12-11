@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.15168382](https://doi.org/10.5281/zenodo.15168382)
 - Zenodo record: [https://zenodo.org/records/15168382](https://zenodo.org/records/15168382)
-- PDF: [2025_OnTime.pdf](2025_OnTime.pdf)
+- PDF: [2025_OnTime.pdf](https://docxology.github.io/media/papers/2025_OnTime/2025_OnTime.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/15168382)
 
 ## Citation

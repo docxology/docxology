@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.4021162](https://doi.org/10.5281/zenodo.4021162)
 - Zenodo record: [https://zenodo.org/records/4021162](https://zenodo.org/records/4021162)
-- PDF: [2020_BehaviorEngineering.pdf](2020_BehaviorEngineering.pdf)
+- PDF: [2020_BehaviorEngineering.pdf](https://docxology.github.io/media/papers/2020_BehaviorEngineering/2020_BehaviorEngineering.pdf)
 - PDF download: [AIN1_Act_Inf_Narratives_v1.pdf](https://zenodo.org/api/records/4021163/files/AIN1_Act_Inf_Narratives_v1.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4021162)
 

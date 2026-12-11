@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.2.0](https://github.com/ActiveInferenceInstitute/active_fractal_rabbit/releases/tag/v0.2.0)
 - DOI: [10.5281/zenodo.21330636](https://doi.org/10.5281/zenodo.21330636)
 - Zenodo record: [https://zenodo.org/records/21330636](https://zenodo.org/records/21330636)
-- PDF: [Friedman_2026_Active_d676159d.pdf](Friedman_2026_Active_d676159d.pdf)
+- PDF: [Friedman_2026_Active_d676159d.pdf](https://docxology.github.io/media/papers/2026_ActiveFractalRabbit/Friedman_2026_Active_d676159d.pdf)
 - PDF SHA-256: d676159d149a12a1e990457329ad4cf52d2d8ab4ffcf09f55b42bad8e0c3c052
 
 ## Citation

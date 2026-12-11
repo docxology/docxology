@@ -30,7 +30,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.10659374](https://doi.org/10.5281/zenodo.10659374)
 - Artifact DOI: [10.5281/zenodo.10659375](https://doi.org/10.5281/zenodo.10659375)
 - Zenodo record: [https://zenodo.org/records/10659375](https://zenodo.org/records/10659375)
-- PDF: [PushPull_v1_DAF_2-14-2024.pdf](PushPull_v1_DAF_2-14-2024.pdf)
+- PDF: [PushPull_v1_DAF_2-14-2024.pdf](https://docxology.github.io/media/papers/2024_PushPull/PushPull_v1_DAF_2-14-2024.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/10659375)
 
 ## Citation

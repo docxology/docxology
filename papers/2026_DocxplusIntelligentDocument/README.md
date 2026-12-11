@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.1](https://github.com/docxology/docxplus/releases/tag/v1.0.1)
 - DOI: [10.5281/zenodo.21983948](https://doi.org/10.5281/zenodo.21983948)
 - Zenodo record: [https://zenodo.org/records/21983948](https://zenodo.org/records/21983948)
-- PDF: [manuscript.pdf](manuscript.pdf)
+- PDF: [manuscript.pdf](https://docxology.github.io/media/papers/2026_DocxplusIntelligentDocument/manuscript.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21983948)
 
 ## Citation

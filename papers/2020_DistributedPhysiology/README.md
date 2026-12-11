@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1016/j.yhbeh.2020.104757](https://doi.org/10.1016/j.yhbeh.2020.104757)
-- PDF: [2020_DistributedPhysiology.pdf](2020_DistributedPhysiology.pdf)
+- PDF: [2020_DistributedPhysiology.pdf](https://docxology.github.io/media/papers/2020_DistributedPhysiology/2020_DistributedPhysiology.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

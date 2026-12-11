@@ -45,8 +45,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20786638](https://doi.org/10.5281/zenodo.20786638)
 - Artifact DOI: [10.5281/zenodo.20932025](https://doi.org/10.5281/zenodo.20932025)
 - Zenodo record: [https://zenodo.org/records/20786638](https://zenodo.org/records/20786638)
-- PDF: [Friedman_2026_Template_a593c1fe.pdf](Friedman_2026_Template_a593c1fe.pdf)
-- PDF: [Friedman_2026_Template_d9248f4f.pdf](Friedman_2026_Template_d9248f4f.pdf)
+- PDF: [Friedman_2026_Template_a593c1fe.pdf](https://docxology.github.io/media/papers/2026_TemplateMadlib/Friedman_2026_Template_a593c1fe.pdf)
+- PDF: [Friedman_2026_Template_d9248f4f.pdf](https://docxology.github.io/media/papers/2026_TemplateMadlib/Friedman_2026_Template_d9248f4f.pdf)
 - PDF SHA-256: d9248f4f372fc3baf21cbf5cc5cdb7daffe0e22e62ac6fa2e3a697a26f3308b6
 
 ## Citation
