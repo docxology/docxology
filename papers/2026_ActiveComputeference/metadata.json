@@ -1,0 +1,66 @@
+{
+  "title": "Active Computeference: Bayesian Generative Models of the Computer Stack",
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25071358",
+  "doi_url": "https://doi.org/10.5281/zenodo.25071358",
+  "zenodo_record": "https://zenodo.org/records/25071359",
+  "record_id": "25071359",
+  "publication_date": "2026-12-10",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.",
+  "abstract": "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation (GNN) models across 30 bundles spanning hardware, operating systems, runtimes, and services. Exact entry rules expose large operators, while the matrix register keeps stored values by model. Two joint specifications encode distinct dependence structures; the selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots, and integrating out each shared rate yields a dependent observation pair. An independent witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and in the dedicated-VM assessment 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria. The numerical comparisons assess implemented probability laws; operational qualification applies only to admitted virtual and emulated targets, workloads, and observation rules.",
+  "keywords": [
+    "active inference",
+    "Generalized Notation Notation",
+    "computer systems",
+    "Bayesian modeling",
+    "reproducibility"
+  ],
+  "files": [
+    {
+      "name": "main.pdf",
+      "size_bytes": 875768,
+      "checksum": "md5:ffb844d0bff029120b0bdd8928763de9",
+      "download_url": "https://zenodo.org/api/records/25071359/files/main.pdf/content"
+    },
+    {
+      "name": "companion.pdf",
+      "size_bytes": 556745,
+      "checksum": "md5:63b8bb006311d621a35b01f2ac204999",
+      "download_url": "https://zenodo.org/api/records/25071359/files/companion.pdf/content"
+    },
+    {
+      "name": "active-computeference-1.0.0-manuscript-source.tar.gz",
+      "size_bytes": 996470,
+      "checksum": "md5:93e68191f010abfa0290901eaab1343c",
+      "download_url": "https://zenodo.org/api/records/25071359/files/active-computeference-1.0.0-manuscript-source.tar.gz/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "software",
+      "url": "https://doi.org/10.5281/zenodo.25071354"
+    },
+    {
+      "type": "software-record",
+      "url": "https://zenodo.org/records/25071355"
+    }
+  ],
+  "artifact_doi": "10.5281/zenodo.25071354",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25071354",
+  "source": "Public Zenodo preprint and software records. The source repository is private and is not published as a public link.",
+  "license": "CC BY 4.0 for the author's original manuscript and figures; per-file notices apply.",
+  "pdf_sha256": "08b569b65d7711a9066d8d68167cf6d1d3dadb903283878e3d7251723b3f4a05",
+  "checked_at": "2026-12-11T03:30:00Z"
+}
