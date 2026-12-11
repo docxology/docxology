@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:30:20Z",
+  "generated_at": "2026-12-11T04:07:40Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -860,7 +860,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-10.json"
+        "reports/external_links_2026-12-11.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -890,8 +890,8 @@
     {
       "name": "Public-source review record",
       "outputs": [
-        "reports/public_source_review_2026-12-10.json",
-        "reports/public_source_review_2026-12-10.md"
+        "reports/public_source_review_2026-12-11.json",
+        "reports/public_source_review_2026-12-11.md"
       ],
       "sources": [
         "reports/public_source_snapshot_*.json",
@@ -910,11 +910,11 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-10.json",
-        "reports/external_links_triage_2026-12-10.md"
+        "reports/external_links_triage_2026-12-11.json",
+        "reports/external_links_triage_2026-12-11.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-10.json"
+        "reports/external_links_2026-12-11.json"
       ],
       "command": "python3 code/orchestrators/build_external_link_triage.py"
     },
