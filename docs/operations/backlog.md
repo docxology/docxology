@@ -287,20 +287,18 @@ Recurring checks below are operating obligations, not unfinished feature work.
   content/rights evidence from actual deployment and indexing. Verify old/new
   PDF byte identity after deployment, then monitor index inclusion separately;
   see [scholar-inclusion.md](../../docs/seo/scholar-inclusion.md).
-- Latest signed-in Search Console follow-up: 2026-12-10, recorded in
-  [the dated report](../../reports/gsc_observations_2026-12-10.md). `/sitemap.xml`
-  is Success with 2,670 discovered pages; 10/10 daily indexing requests were
-  accepted; Page indexing remains 219 not indexed (~2.43K indexed), and the
-  404 bucket remains Failed with no Validate fix clicked. Only the successful
-  current sitemap remains on the apex property; the retired image sitemap was
-  removed from the `www` property. A 2026-12-11 attempt to repeat the
-  authenticated observation could not reach Search Console: the omp Chrome
-  relay did not register after install, sync, and restart. The public
-  `sitemap.xml` is live (HTTP 200, 2,680 `<loc>` entries), but no Validate fix
-  or Request indexing action was taken. Open actions
-  ([issue 85](https://github.com/docxology/docxology/issues/85)):
-  - Submit **Validate fix** for the 404 bucket once the retired-key work stubs
-    (049, 193) are confirmed live. The three pruned QA manifests are accepted
+- Latest signed-in Search Console follow-up: 2026-12-11, recorded in
+  [the dated report](../../reports/gsc_observations_2026-12-11.md). `/sitemap.xml`
+  was re-submitted and is Success with **2,680** discovered pages (up from
+  2,670); Page indexing remains **219 not indexed / 2,428 indexed**. The 404
+  bucket has 12 affected pages: the previous validation failed, and a new
+  validation was started on 12/11/26 with **12 pending / 0 failed**. Only the
+  successful current sitemap remains on the apex property; the retired image
+  sitemap was removed from the `www` property. No Request indexing actions were
+  taken this pass. Open actions
+  ([issue 142](https://github.com/docxology/docxology/issues/142)):
+  - Monitor the new 404 validation result and recheck Page indexing on the
+    weekly due date (2026-12-17). The three pruned QA manifests are accepted
     permanent 404s.
   - Editorial: work pages without in-repository full text (tracked in
     `reports/source_coverage_*.md`) remain thin when only bibliography metadata is
