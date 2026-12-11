@@ -149,13 +149,66 @@ a toolchain update is a miss rather than a stale environment.
 `live-verify.yml` installs no dependencies — it runs the checked-in verification
 code on the runner's standard-library Python — so it has no cache to restore.
 
-The checkout keeps `fetch-depth: 0` in `validate.yml`, `pages.yml`, and
-`live-verify.yml`. That width is a deliberate exception to fetching only what a
-build reads: `build_sitemap.py` derives each `<lastmod>` from Git commit dates,
-and the Pages artifact/manifest checks bind a payload commit that may precede
-control-only commits in first-parent history. A shallow or single-commit
-checkout would silently change generated dates and manifest bindings instead of
-failing loudly, so history width is not a cache candidate.
+Checkout width is not a cache input: `live-verify.yml` fetches one commit and
+the site jobs keep full history, each for the measured reason below.
+
+### Checkout depth
+
+| Workflow | `fetch-depth` | Git reads the job performs |
+| --- | --- | --- |
+| [`live-verify.yml`](../../.github/workflows/live-verify.yml) | `1` | `rev-parse HEAD`, `rev-parse --verify <sha>^{tree}`, `status --porcelain=v1 -z`; nothing walks history |
+| [`validate.yml`](../../.github/workflows/validate.yml), [`pages.yml`](../../.github/workflows/pages.yml) | `0` | The same reads plus the first-parent payload walk that binds `source_commit_at_generation` |
+
+The live job never walks history. Its expected commit is
+`workflow_run.head_sha` (or `github.sha`), which a single-commit checkout of
+`ref` still resolves exactly, and the freshness step compares the live build
+stamp with the stamp embedded in the checked-out `index.html` rather than with
+a commit date. One commit is therefore complete input, not a truncation.
+
+The two site jobs need the commit graph. The Pages manifest binds
+`source_commit_at_generation` to `release_controls.source_payload_commit`,
+which walks first-parent history past control-only commits and steps through
+merge parents. Measured on this repository:
+
+```bash
+git rev-list --count main                  # 1652 commits, 782 first-parent
+T=$(mktemp -d) && git -C "$T" init -q
+git -C "$T" fetch --depth 1 file://<repo> efe8c906d9384979d30962c5baf5c333ab042964
+git -C "$T" rev-list --count FETCH_HEAD    # 1
+git -C "$T" show -s --format=%P FETCH_HEAD # empty: the boundary has no parents
+```
+
+That single-commit fetch resolves the payload commit to `efe8c906d`, while the
+committed `data/pages-artifact-manifest.json` at the same commit records
+`862a8bec8`; 74 of the last 120 first-parent commits of `main` have a payload
+commit one to three hops behind `HEAD`. Any fixed depth is a guess that a
+longer control tail or one more merge would invalidate — and `pages.yml` would
+invalidate it silently, because the builder stamps the short-history revision
+and `verify_deployed_artifact.py` resolves that same short history and agrees.
+Until a committed deterministic payload source exists, both jobs keep
+`fetch-depth: 0`; validation then fails closed on a manifest mismatch instead
+of accepting a binding derived from a cut graph.
+
+`build_sitemap.py` does not justify full history in either job. It dates each
+URL from the commit that last touched the file, but `--check` blanks every
+`<lastmod>` before comparing, so the pinned URL set validates from any depth.
+A run that writes `sitemap.xml` (local regeneration, `settle.py`) must work on
+a checkout deep enough to reach each file's last touch: below that, the walk
+stops at the boundary commit and the remaining pages fall back to the on-disk
+maximum date.
+
+Cost of the difference, measured with
+`git clone --no-local --single-branch --branch main file://<repo>` against
+this repository: depth 1 gave a 1.2 GiB `.git` in 28.8 s, full history gave
+2.8 GiB in 41.1 s (11,058 objects / 1,753 MiB in main's tip tree versus
+127,030 objects / 7,501 MiB reachable in this checkout). Hosted fetches
+compress on the wire, so the sizes show the shape of the difference rather
+than a transfer figure.
+
+Fallback: restore `fetch-depth: 0` (or fetch `--unshallow --no-tags`) in
+`live-verify.yml` before adding any step that walks history. At a shallow
+boundary the parent list is empty, so such a walk would resolve to the boundary
+commit instead of failing loudly.
 
 ### Verification sequence
 

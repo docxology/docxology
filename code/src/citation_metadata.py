@@ -33,6 +33,19 @@ def citation_evidence_gap(work: dict) -> str | None:
     return _UNVERIFIED_CITATION_SOURCES.get(work.get("citation_key"))
 
 
+def citation_role(work: dict) -> str:
+    """Return the responsible citation credit role for a work.
+
+    The catalog marks document-verified edited books with
+    ``contributor_role == "editor"``; only those use editors as the responsible
+    citation credit. Every other work requires an author, so an editor tag
+    cannot stand in for a missing author there.
+    """
+    if work.get("type") == "Book" and work.get("contributor_role") == "editor":
+        return "editor"
+    return "author"
+
+
 def _doi(record: dict) -> str:
     value = record.get("doi", "")
     if not isinstance(value, str):

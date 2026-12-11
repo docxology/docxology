@@ -35,15 +35,15 @@ with pinned upstream sources, license records, preview hashes, and dimensions.
 The project renderer checks its media budget before the whole-site artifact check.
 The sitemap describes hosted routes. The retired image sitemap stays retired.
 
-The artifact builder emits a review warning at 930 MiB; ordinary CI enforces
-the 960 MiB budget. The projection growth target is at most 890 MiB, preserving
-70 MiB of ordinary-CI headroom. The builder separately fails at the
-960 MiB release hard ceiling, and records a 1 GiB configured outer bound separately from GitHub's published
-1 GB limit. (Raised from the 850/890/900 MiB tiers on
-2026-10-31 after the versioned publication intake pushed the measured
-projection to 911.45 MiB; the owner retained the existing hosted PDFs and
-widened the tiers. New intake follows the PDF hosting policy below. The measured
-artifact must still stay below the ceiling before every deploy.) The current full server-rendered
+The artifact builder emits a review warning at 890 MiB; ordinary CI enforces
+the 930 MiB budget. The projection growth target is at most 890 MiB, preserving
+40 MiB of ordinary-CI headroom. The builder separately fails at the
+930 MiB release hard ceiling, and records a 1 GiB configured outer bound separately from GitHub's published
+1 GB limit. (Restored from the temporary 960 MiB ceiling after the PDF media
+split removed the paper-PDF family from the projection. The earlier
+850/890/900 MiB tiers remain historical policy; new intake follows the PDF
+hosting policy below. The measured artifact must still stay below the ceiling
+before every deploy.) The current full server-rendered
 `publications.html` is allowed a 600 KB page-budget exception because it
 retains crawlable bibliography rows and inline collection JSON-LD; the asset
 audit records the exception and its reason. Run the artifact check locally with:

@@ -185,6 +185,7 @@ def check_work_citations(repo_root: Path) -> list[str]:
     from docxology_tools.citation_metadata import (
         CitationHead,
         citation_evidence_gap,
+        citation_role,
         journal_fields,
         publication_date,
     )
@@ -213,7 +214,7 @@ def check_work_citations(repo_root: Path) -> list[str]:
         author_types = verified_author_types(work, author_records)
         expected = {
             "citation_title": [work["title"]],
-            f"citation_{work.get('contributor_role', 'author')}": [
+            f"citation_{citation_role(work)}": [
                 display_name(name, author_types.get(name))
                 for name in work.get("authors") or []
             ],
@@ -221,11 +222,11 @@ def check_work_citations(repo_root: Path) -> list[str]:
                 publication_date(work, resources.metadata or {}).replace("-", "/")
             ],
         }
+        if work.get("doi"):
+            expected["citation_doi"] = [work["doi"]]
+        if resources.primary_pdf_url:
+            expected["citation_pdf_url"] = [resources.primary_pdf_url]
         if work.get("authors"):
-            if work.get("doi"):
-                expected["citation_doi"] = [work["doi"]]
-            if resources.primary_pdf_url:
-                expected["citation_pdf_url"] = [resources.primary_pdf_url]
             expected.update(
                 {
                     f"citation_{name}": [value]
