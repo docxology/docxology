@@ -76,8 +76,8 @@ Recurring checks below are operating obligations, not unfinished feature work.
   `profile_infrastructure` category) and `docxology/template_experiment_tree`
   (described as an Experiment Tree exemplar mirror from `docxology/template`;
   its evidence suggests a mirror-or-rename exclusion). Standing policy may not
-  retire a primary repository, so both stay reviewable pending principal
-  review. The
+  retire a primary repository, and an owner-authorized curation label is not a
+  principal decision; both stay reviewable pending principal review. The
   [current refresh](../../reports/publication_software_refresh_2026-11-06.md) records
   discovery; [the prior identity/classification review](../../reports/public_projection_github_inventory_review_2026-11-05.json)
   retains the fork-policy and individually approved organization-infrastructure
@@ -107,11 +107,15 @@ Recurring checks below are operating obligations, not unfinished feature work.
   Applied three new works (#254 LocalFirstVisual, #255 ReadingDeclaredResource,
   #256 IronLine) plus the independently curated #257 ActiveComputeference.
   Added six curated software rows, including docxology-art, copper_line,
-  iron_line, violet_line_public, docxology, and agentic-energy-ledger. Four
-  software/supplemental records remain advisory: Active Computeference software,
-  Journal_Utilities, GNN-based Battleship, and Agentic Energy. The latter two are
-  intentionally not promoted to bibliography or software-catalog rows without
-  an explicit review decision.
+  iron_line, violet_line_public, docxology, and agentic-energy-ledger. The four
+  remaining software/supplemental records were reviewed on 2026-12-11 and are
+  retained as known non-actionable archives rather than duplicated rows: Active
+  Computeference software (paper #257 is canonical; no public code repository),
+  Journal_Utilities (software row and concept DOI already exist),
+  GNN-based Battleship (a version archive with a file-set mismatch; retain the
+  existing paper/software rows pending an edition review), and Agentic Energy
+  (software row already exists). The uncatalogued-Zenodo count is now zero; the
+  exact review is encoded in `code/orchestrators/check_zenodo_uncatalogued.py`.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
   20-section source inventory, public repository/release inventories and
   exact-edition decisions are recorded in the
@@ -257,6 +261,13 @@ Recurring checks below are operating obligations, not unfinished feature work.
   `404.html` reports SEO 66 because the error page deliberately carries its
   own indexing policy. The exact report is attached to release
   [v2026.12.09.2](https://github.com/docxology/docxology/releases/download/v2026.12.09.2/lighthouse_review_2026-12-09.json).
+- Final candidate review (2026-12-11): Pages run
+  [48866836764](https://github.com/docxology/docxology/actions/runs/48866836764)
+  measured Lighthouse 13.4.1 on `606088ad` after the media split. All twelve
+  sampled pages report performance 99–100 and accessibility 100; all report SEO
+  100 except the deliberate `404.html` exception at 66. Maximum total blocking
+  time is 85 ms. The exact report and artifact hashes are in
+  [lighthouse_review_2026-12-11.json](../../reports/lighthouse_review_2026-12-11.json).
 
 ### DOC-010 — Security and SEO follow-up
 
@@ -283,7 +294,11 @@ Recurring checks below are operating obligations, not unfinished feature work.
   accepted; Page indexing remains 219 not indexed (~2.43K indexed), and the
   404 bucket remains Failed with no Validate fix clicked. Only the successful
   current sitemap remains on the apex property; the retired image sitemap was
-  removed from the `www` property. Open actions
+  removed from the `www` property. A 2026-12-11 attempt to repeat the
+  authenticated observation could not reach Search Console: the omp Chrome
+  relay did not register after install, sync, and restart. The public
+  `sitemap.xml` is live (HTTP 200, 2,680 `<loc>` entries), but no Validate fix
+  or Request indexing action was taken. Open actions
   ([issue 85](https://github.com/docxology/docxology/issues/85)):
   - Submit **Validate fix** for the 404 bucket once the retired-key work stubs
     (049, 193) are confirmed live. The three pruned QA manifests are accepted
