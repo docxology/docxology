@@ -109,7 +109,7 @@ Founded in 2018 in response to Rand Waltzman's 2017 Senate Armed Services Commit
 ### Complexity Weekend / Complexity Adventures
 
 **Role**: Co-founder and Co-organizer (since 2019)
-**Website**: [complexityadventures.com](https://www.complexityadventures.com/)
+**Website**: [complexityadventures.com (Internet Archive, 2024-02-21)](https://web.archive.org/web/20240221203449/https://www.complexityadventures.com/) — live domain no longer resolves (checked 2026-12-11); the snapshot preserves the co-founder and organizer listings.
 
 Weekend-long hackathons addressing pressing problems using complexity science, forming diverse global teams for complex-systems problem-solving.
 

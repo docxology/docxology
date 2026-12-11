@@ -88,6 +88,8 @@ def test_actual_deployment_hashes_and_pdf_head_pass(deployed):
     assert receipt["source_commit"] == "b" * 40
     assert receipt["source_payload_commit"] == "a" * 40
     assert receipt["scope"]["paper_pdf_heads"] == 1
+    assert receipt["scope"]["media_pdf_heads"] == 0
+    assert receipt["scope"]["media_pdf_hashes"] == 0
     assert receipt["scope"]["full_release_attestation"] is False
     assert receipt["passing"] == receipt["checked"]
 
@@ -406,16 +408,20 @@ def test_media_only_manifest_accepts_scholar_alias_without_paper_pdf(deployed, m
         "files": [source],
     }
     manifest_path.write_text(json.dumps(manifest))
-    monkeypatch.setattr(verifier, "media_acceptance_plan", lambda _manifest: ("", []))
+    monkeypatch.setattr(
+        verifier, "media_acceptance_plan", lambda _manifest: ("", [], [])
+    )
     receipt = verifier.check_deployment(
         manifest_path, commit="b" * 40, attempts=1, origin=origin
     )
     assert receipt["overall_ok"]
     assert receipt["scope"]["paper_pdf_heads"] == 0
+    assert receipt["scope"]["media_pdf_heads"] == 0
+    assert receipt["scope"]["media_pdf_hashes"] == 0
     assert receipt["scope"]["scholar_pdf_hashes"] == 1
 
 
-def test_media_acceptance_plan_samples_manifest_pdfs():
+def test_media_acceptance_plan_heads_every_pdf_and_samples_three():
     manifest = {
         "media_plane": {
             "base_url": "https://media.example.test",
@@ -429,13 +435,174 @@ def test_media_acceptance_plan_samples_manifest_pdfs():
             ],
         }
     }
-    origin, samples = verifier.media_acceptance_plan(manifest)
+    origin, heads, samples = verifier.media_acceptance_plan(manifest)
     assert origin == "https://media.example.test/"
+    assert [item["path"] for item in heads] == [
+        "papers/example/0.pdf",
+        "papers/example/1.pdf",
+        "papers/example/2.pdf",
+        "papers/example/3.pdf",
+        "papers/example/4.pdf",
+    ]
     assert [item["path"] for item in samples] == [
         "papers/example/0.pdf",
         "papers/example/2.pdf",
         "papers/example/4.pdf",
     ]
+
+
+@pytest.mark.parametrize(
+    "manifest",
+    [{}, {"media_plane": None}, {"media_plane": {"files": []}}],
+)
+def test_empty_media_plane_has_no_head_plan(manifest):
+    assert verifier.media_acceptance_plan(manifest) == ("", [], [])
+
+
+def test_check_deployment_requests_every_media_head_and_three_hashes(
+    deployed, monkeypatch
+):
+    _, manifest_path, _ = deployed
+    manifest = json.loads(manifest_path.read_text())
+    media_files = [
+        {
+            "path": f"papers/media/{index}.pdf",
+            "bytes": index + 1,
+            "sha256": f"{index:064x}",
+        }
+        for index in range(7)
+    ]
+    manifest["media_plane"] = {
+        "base_url": "https://media.example.test",
+        "files": media_files,
+    }
+    manifest_path.write_text(json.dumps(manifest))
+    calls = []
+
+    def scripted(item, *, head=False, origin, timeout):
+        calls.append(
+            {
+                "path": item["path"],
+                "method": "HEAD" if head else "GET",
+                "origin": origin,
+                "bytes": item.get("bytes"),
+            }
+        )
+        return {
+            "path": item["path"],
+            "method": "HEAD" if head else "GET",
+            "ok": True,
+            "attempted": True,
+        }
+
+    monkeypatch.setattr(verifier, "verify_file", scripted)
+    receipt = verifier.check_deployment(
+        manifest_path,
+        commit="b" * 40,
+        attempts=1,
+        origin="http://origin.example.test/",
+    )
+
+    media_calls = [
+        call
+        for call in calls
+        if call["origin"] == "https://media.example.test/"
+    ]
+    heads = [call for call in media_calls if call["method"] == "HEAD"]
+    gets = [call for call in media_calls if call["method"] == "GET"]
+    assert sorted(call["path"] for call in heads) == sorted(
+        item["path"] for item in media_files
+    )
+    assert sorted(call["path"] for call in gets) == [
+        "papers/media/0.pdf",
+        "papers/media/3.pdf",
+        "papers/media/6.pdf",
+    ]
+    assert sorted((call["path"], call["bytes"]) for call in heads) == sorted(
+        (item["path"], item["bytes"]) for item in media_files
+    )
+    assert receipt["scope"]["media_pdf_heads"] == 7
+    assert receipt["scope"]["media_pdf_hashes"] == 3
+    assert receipt["overall_ok"]
+
+
+def test_media_only_manifest_checks_media_heads_without_local_pdfs(
+    deployed, monkeypatch
+):
+    _, manifest_path, _ = deployed
+    manifest = json.loads(manifest_path.read_text())
+    manifest["included_files"] = [
+        row
+        for row in manifest["included_files"]
+        if not row["path"].startswith("papers/")
+    ]
+    manifest["projected_scholar_pdfs"] = []
+    manifest["media_plane"] = {
+        "base_url": "https://media.example.test",
+        "files": [
+            {
+                "path": f"papers/media/{index}.pdf",
+                "bytes": index + 1,
+                "sha256": f"{index:064x}",
+            }
+            for index in range(4)
+        ],
+    }
+    manifest_path.write_text(json.dumps(manifest))
+
+    def scripted(item, *, head=False, origin, timeout):
+        return {
+            "path": item["path"],
+            "method": "HEAD" if head else "GET",
+            "ok": True,
+            "attempted": True,
+        }
+
+    monkeypatch.setattr(verifier, "verify_file", scripted)
+    receipt = verifier.check_deployment(
+        manifest_path,
+        commit="b" * 40,
+        attempts=1,
+        origin="http://origin.example.test/",
+    )
+    assert receipt["overall_ok"]
+    assert receipt["scope"]["paper_pdf_heads"] == 0
+    assert receipt["scope"]["media_pdf_heads"] == 4
+    assert receipt["scope"]["media_pdf_hashes"] == 3
+
+
+def test_media_pdf_head_requires_status_pdf_type_and_exact_length(
+    deployed, monkeypatch
+):
+    root, manifest_path, origin = deployed
+    item = next(
+        row
+        for row in json.loads(manifest_path.read_text())["included_files"]
+        if row["path"].endswith(".pdf")
+    )
+    passing = verifier.verify_file(item, head=True, origin=origin)
+    assert passing["ok"] and passing["status"] == 200
+    assert passing["length_matches"] and passing["type_matches"]
+
+    wrong_length = verifier.verify_file(
+        {**item, "bytes": item["bytes"] + 1}, head=True, origin=origin
+    )
+    assert wrong_length["ok"] is False
+    assert wrong_length["length_matches"] is False
+
+    monkeypatch.setattr(
+        SimpleHTTPRequestHandler,
+        "extensions_map",
+        {**SimpleHTTPRequestHandler.extensions_map, ".pdf": "text/plain"},
+    )
+    wrong_type = verifier.verify_file(item, head=True, origin=origin)
+    assert wrong_type["ok"] is False
+    assert wrong_type["type_matches"] is False
+
+    (root / item["path"]).unlink()
+    missing = verifier.verify_file(item, head=True, origin=origin)
+    assert missing["status"] == 404
+    assert missing["ok"] is False
 
 
 def test_all_scholar_aliases_have_required_live_byte_acceptance(deployed):

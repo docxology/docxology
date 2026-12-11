@@ -8,7 +8,7 @@ Each item has a stable ID, priority, owner, trigger, deliverable, acceptance
 criteria, and dependencies. Re-review this file before each public release.
 
 - Status: active backlog
-- Last reviewed: 2026-12-10; only unfinished work and recurring checks remain.
+- Last reviewed: 2026-12-11; only unfinished work and recurring checks remain.
   Completed implementation and source-review history lives in CHANGELOG.md and
   the linked dated reports. Effort estimates below are separate from priority.
 
@@ -68,7 +68,16 @@ Recurring checks below are operating obligations, not unfinished feature work.
   Review the current classification queue rather than relying on historical
   queue counts.
 - Open work: none from the complete November 6 inventory: repository IDs and
-  membership are unchanged from the previously reviewed inventory. The
+  membership are unchanged from the previously reviewed inventory. Two primary
+  repositories added afterward remain deferred in
+  `data/repository-classification.json` (`primary_requires_review: 2`) because
+  neither has an individual principal decision: `docxology/.github` (default
+  community health files; its repository evidence fits the existing
+  `profile_infrastructure` category) and `docxology/template_experiment_tree`
+  (described as an Experiment Tree exemplar mirror from `docxology/template`;
+  its evidence suggests a mirror-or-rename exclusion). Standing policy may not
+  retire a primary repository, so both stay reviewable pending principal
+  review. The
   [current refresh](../../reports/publication_software_refresh_2026-11-06.md) records
   discovery; [the prior identity/classification review](../../reports/public_projection_github_inventory_review_2026-11-05.json)
   retains the fork-policy and individually approved organization-infrastructure

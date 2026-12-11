@@ -210,6 +210,26 @@
 
         <section class="section">
             <div class="section-header">
+                <h2>Paper PDF Media Plane</h2>
+                <p>Canonical paper PDFs are split to a separate deployment; the main artifact carries the catalog, HTML, and Scholar aliases.</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="discovery-table-wrap">
+                <table>
+                    <thead><tr><th>Surface</th><th>Link</th><th>Use</th></tr></thead>
+                    <tbody>
+                        <tr><td>Media plane</td><td><a href="https://docxology.github.io/media/">docxology.github.io/media</a></td><td>Base URL for canonical paper PDFs; mirrors the <code>papers/</code> path layout. Current set: 250 PDFs.</td></tr>
+                        <tr><td>Media plane config</td><td><a href="data/media-plane.json">data/media-plane.json</a></td><td>Declares the base URL, paper prefix, and split policy; generated PDF links resolve through this file.</td></tr>
+                        <tr><td>Media plane manifest</td><td><a href="data/pages-artifact-manifest.json">data/pages-artifact-manifest.json</a></td><td>Per-file path, byte count, and SHA-256 under <code>media_plane</code>; authoritative current count.</td></tr>
+                        <tr><td>Media plane runbook</td><td><a href="docs/operations/pdf-media-plane.md">docs/operations/pdf-media-plane.md</a></td><td>Deployment boundary, verification, and deferred improvements.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><strong>Resolution order:</strong> start from the work page <code>works/{citation_key}.html</code> (or the work record in <a href="data/agent-index.json">data/agent-index.json</a> → <code>datasets.works</code> / <a href="data/works.json">data/works.json</a>), then follow the work's <code>citation_pdf_url</code> or download link to the media path mirroring the work PDF (<code>https://docxology.github.io/media/</code> plus the paper-relative path). Scholar alias PDFs under <code>works/</code> remain on the main site.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
                 <h2>Research Indexes</h2>
                 <p>Public snapshots from source indexes, checked on 2026-12-11.</p>
                 <div class="section-divider"></div>
