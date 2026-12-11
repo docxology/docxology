@@ -22,9 +22,19 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout@v7.0.1
         with:
-          # Full history so build_sitemap.py can derive per-URL <lastmod> from
-          # git commit dates reproducibly (shallow checkout yields the single
-          # fetched commit's date for every file → "Stale generated sitemap.xml").
+          # Full history is the measured requirement of the payload binding,
+          # not of the sitemap gate. The Pages artifact manifest's
+          # `source_commit_at_generation` is the first-parent payload commit:
+          # it can trail HEAD by control-only commits and it steps through
+          # merge parents, so it needs the commit graph. Measured on this
+          # repository, 74 of the last 120 first-parent commits of main have a
+          # payload commit 1-3 hops behind, and a depth-1 fetch of efe8c906d
+          # leaves `git show -s --format=%P HEAD` empty so the walk stops at
+          # that boundary and reports efe8c906d instead of 862a8bec8 — the
+          # "stale Pages artifact manifest (source_commit_at_generation)"
+          # failure. `build_sitemap.py --check` normalizes <lastmod> before
+          # comparing, so its URL set is depth-insensitive; only writers of
+          # sitemap.xml need history reaching each file's last touch.
           fetch-depth: 0
           # Commit-bound provenance manifests record the branch tip's payload
           # commit. The pull_request merge ref's first parent is the base

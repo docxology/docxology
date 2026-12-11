@@ -26,8 +26,14 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout@v7.0.1
         with:
-          # The validator derives sitemap dates from Git history and the
-          # artifact manifest may need to walk past a control-only commit.
+          # Full history for the payload binding, not for sitemap dates: the
+          # manifest's `source_commit_at_generation` is the first-parent
+          # payload commit, which can trail HEAD by control-only commits and
+          # which steps through merge parents (measured: 74 of the last 120
+          # first-parent commits on main, 1-3 hops). A shallow boundary hides
+          # parents, so that walk would stop early and report the boundary
+          # revision. `build_sitemap.py --check` normalizes <lastmod>, so the
+          # sitemap gate itself does not need history.
           fetch-depth: 0
           ref: ${{ github.sha }}
 
@@ -95,6 +101,11 @@ jobs:
         with:
           # The artifact manifest binds to the latest payload commit, which
           # may precede a control-only commit in the first-parent history.
+          # This is the job where a short checkout would fail silently:
+          # build_pages_artifact.py would stamp `source_commit_at_generation`
+          # with the shallow boundary revision, and verify_deployed_artifact.py
+          # resolves the same short history, so the wrong binding would agree
+          # with itself instead of failing loudly.
           fetch-depth: 0
           ref: ${{ github.sha }}
 

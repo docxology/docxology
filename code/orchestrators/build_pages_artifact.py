@@ -14,8 +14,11 @@ older than that parent's newest date, stay committed in Git but leave the
 Pages projection; a report cited from a published page or data file is never
 omitted. Historical paper full-text variants (``full_text_before_*``,
 ``full_text_r2052``, ``full_text_r2061``, ``full_text_v0.1``) are omitted only
-where the same paper folder retains ``full_text.md``; the current text stays
-published. Reviewed supporting Office sources also remain in Git and use pinned
+where the same paper folder retains ``full_text.md``. When the media plane
+declares both a base URL and ``full_text: true``, that current
+``papers/<folder>/full_text.md`` is routed to the media plane and recorded in
+``media_plane.text_files``; otherwise it stays in the Pages projection. Reviewed
+supporting Office sources also remain in Git and use pinned
 archive links after exact byte and local-reference checks. Assembly and size
 projection use the same selected paths. This keeps the site below GitHub's documented 1 GB published-site cap
 without removing source data from the repository.
@@ -43,7 +46,11 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools import release_controls  # noqa: E402
 from docxology_tools.release_evidence import is_ephemeral_release_evidence_path  # noqa: E402
 from docxology_tools import report_references  # noqa: E402
-from docxology_tools.paper_artifacts import media_plane_base  # noqa: E402
+from docxology_tools.paper_artifacts import (  # noqa: E402
+    is_current_paper_full_text,
+    media_plane_base,
+    media_plane_full_text_enabled,
+)
 from docxology_tools.public_repository_links import evidence_entries, projected_report  # noqa: E402
 from docxology_tools.archive_projection import declared_archives, verified_archives  # noqa: E402
 from docxology_tools.scholar_pdf_projection import resolve_alias, verified_projections  # noqa: E402
@@ -358,6 +365,11 @@ def paper_pdf_media_plane_enabled() -> bool:
     return bool(media_plane_base(REPO_ROOT))
 
 
+def paper_full_text_media_plane_enabled() -> bool:
+    """Return whether this checkout routes current paper text to the media plane."""
+    return media_plane_full_text_enabled(REPO_ROOT)
+
+
 def is_visual_qa_screenshot(path: Path) -> bool:
     """Return whether *path* is a dated visual-QA screenshot binary.
 
@@ -394,6 +406,10 @@ def is_published_path(path: Path) -> bool:
         not is_paper_extracted_image(path)
         and not is_visual_qa_screenshot(path)
         and not (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
+        and not (
+            is_current_paper_full_text(path)
+            and paper_full_text_media_plane_enabled()
+        )
     )
 
 
@@ -508,13 +524,10 @@ def superseded_full_text_paths(paths: Iterable[Path]) -> set[Path]:
     published; the current ``full_text.md`` is never returned.
     """
     paths = tuple(paths)
+    # The current text may itself be routed to the media plane; its presence
+    # still supersedes historical variants in the same folder.
     current_papers = {
-        path.parent
-        for path in paths
-        if len(path.parts) == 3
-        and path.parts[0] == "papers"
-        and path.name == "full_text.md"
-        and is_published_path(path)
+        path.parent for path in paths if is_current_paper_full_text(path)
     }
     return {
         path
@@ -618,6 +631,10 @@ def _omitted_paths(*, archive_paths: set[Path] | None = None) -> list[Path]:
             or path in historical_full_text
             or path in office
             or (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
+            or (
+                is_current_paper_full_text(path)
+                and paper_full_text_media_plane_enabled()
+            )
             or (
                 not is_published_path(path)
                 and (is_paper_extracted_image(path) or is_visual_qa_screenshot(path))
@@ -800,9 +817,12 @@ def _manifest_payload(
         path for path in omitted if is_historical_full_text_variant(path)
     ]
     paper_pdfs = [path for path in omitted if is_paper_pdf(path)]
+    full_text_files = [
+        path for path in omitted if is_current_paper_full_text(path)
+    ]
     media_plane = {
         "base_url": media_plane_base(REPO_ROOT),
-        "policy": "Canonical paper PDFs are served by the separate media deployment; the source repository retains their bytes and SHA-256 provenance.",
+        "policy": "Canonical paper PDFs and, when data/media-plane.json declares a valid base_url and full_text: true, current papers/<folder>/full_text.md files are served by the separate media deployment; the source repository retains their bytes and SHA-256 provenance.",
         "files": [
             {
                 "path": path.as_posix(),
@@ -810,6 +830,14 @@ def _manifest_payload(
                 "sha256": _sha256(omitted_sources[path]),
             }
             for path in paper_pdfs
+        ],
+        "text_files": [
+            {
+                "path": path.as_posix(),
+                "bytes": omitted_sources[path].stat().st_size,
+                "sha256": _sha256(omitted_sources[path]),
+            }
+            for path in full_text_files
         ],
     }
     visual_qa_screenshots = [path for path in omitted if is_visual_qa_screenshot(path)]
@@ -849,7 +877,7 @@ def _manifest_payload(
             "repository_role": "curated catalog, retained local archives, and version-bound external artifact references",
             "pages_role": "bounded navigable web projection",
             "supporting_document_policy": "Only reviewed Office source documents with exact committed byte proofs and no current local references use pinned GitHub archives. Existing hosted PDFs and work URLs remain hosted; explicitly selected PDF editions may link directly to reviewed Zenodo records.",
-            "omitted_assets": "reviewed supporting Office source documents, duplicated extracted paper-image binaries, dated visual-QA screenshot binaries, superseded dated reports (same-family files strictly older than the newest, except reports cited by published surfaces), and historical paper full-text variants superseded by a retained full_text.md",
+            "omitted_assets": "reviewed supporting Office source documents, duplicated extracted paper-image binaries, dated visual-QA screenshot binaries, superseded dated reports (same-family files strictly older than the newest, except reports cited by published surfaces), historical paper full-text variants superseded by a retained full_text.md, and current papers/<folder>/full_text.md files when the media plane enables full-text routing",
             "omitted_assets_fallback": "Use the GitHub tree/raw templates with the source commit and repository-relative path.",
             "paper_pdf_policy": "Canonical papers/*.pdf files remain committed with SHA-256 provenance but are served by the separate media Pages deployment declared in data/media-plane.json; generated pages use those media URLs. Scholar alias PDFs under works/ remain local.",
             "superseded_report_policy": "Superseded dated reports (older-than-newest per report family) remain in the committed repository and are omitted from the Pages projection; any report referenced from a published page or data file is never omitted.",

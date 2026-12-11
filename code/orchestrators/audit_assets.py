@@ -38,6 +38,8 @@ PATTERNS = [
     ("research-runtime", "js/publications.js", 50_000),
     ("hero-art", "assets/hero-art/*.webp", 320_000),
     ("work-covers", "assets/work-covers/*.webp", 45_000),
+    ("work-og", "assets/work-og/*.jpg", 180_000),
+    ("work-figures", "assets/work-figures/*.webp", 65_536),
 ]
 
 # `publications.html` intentionally ships a complete server-rendered table and

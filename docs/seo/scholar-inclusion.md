@@ -36,9 +36,10 @@ The shared [projection resolver](../../code/src/scholar_pdf_projection.py)
 validates exact work identity, source bytes, review bindings and immutable
 destination reservations. The Pages assembler creates aliases only in its
 output; no duplicate PDFs are added to the repository. Each file must be at
-most 5,000,000 bytes, and all reserved aliases together must stay within a
-5 MiB aggregate allowance. Retired reservations remain hosted and budgeted.
-Changing a selected edition never reassigns an existing alias to new bytes.
+most 5,000,000 bytes, and all reservations together must stay within the
+5,242,880-byte (5 MiB) aggregate allowance. Retired reservations remain hosted
+and budgeted. Changing a selected edition never reassigns an existing alias to
+new bytes.
 Reviewed remote primaries retain priority over aliases; original `papers/`
 PDFs and their public URLs remain available.
 
@@ -47,8 +48,11 @@ selected resource. The readiness audit binds the selected bytes and checks
 that the complete reviewed abstract remains visible in static HTML. Hidden,
 collapsed or substituted summaries fail that contract. Declared alias paths
 are recognized precisely by link and SEO checks, then copied and hashed by
-the artifact builder under the unchanged 960 MiB CI budget and 960 MiB hard
-ceiling. The assembled manifest records alias membership and source custody.
+the artifact builder under the current 890 MiB review warning and 930 MiB CI
+budget/release ceiling, below the separate configured 1 GiB outer bound. Alias
+bytes count toward that whole-site budget; the 5 MiB reservation allowance is
+an independent cap. The assembled manifest records alias membership and source
+custody.
 
 Local HTTP route checks must serve the assembled Pages output, for example
 after `uv run python3 code/orchestrators/build_pages_artifact.py --output <fresh-output> --check-size`.
@@ -70,6 +74,57 @@ HTTP 429. A subsequent bounded sequential pass recovered and DOI/title-matched
 all ten records, completing enrichment of the 32 Crossref-backed paper folders
 (including 29 journal articles). These counts describe the dated source passes,
 not a permanent catalog total.
+
+## Post-media-split placement boundary (2026-12-11)
+
+The media split changed where canonical `papers/**/*.pdf` bytes are served, not
+their bytes or repository custody. Those PDFs are now served by
+`docxology/media` at a different origin and directory from
+`works/<citation_key>.html`, so a media URL cannot satisfy Google's
+same-directory rule for an abstract page. The five reserved
+`works/<sha256>.pdf` aliases therefore stay in the main Pages artifact beside
+their abstract pages, while every non-pilot local paper PDF resolves through
+`data/media-plane.json`; a reviewed remote primary still takes precedence. The
+split adds no alias or PDF and establishes no new eligibility: only the five
+reviewed reservations participate in the pilot. Deployment and storage are
+owned by the [PDF media plane runbook](../operations/pdf-media-plane.md); this
+section owns the placement budget that runbook links back to. The five
+reservations are works 40, 48, 75, 86 and 104, with the DOIs, bytes and hashes
+bound by the dated review's tables.
+
+Exact consumption, computed from the unchanged
+[registry](../../data/scholar-pdf-projections.json) (SHA-256
+`21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567`) and the
+resolver's current policy:
+
+| Boundary | Limit (bytes) | Reserved (bytes) | Headroom (bytes) |
+| --- | ---: | ---: | ---: |
+| Largest single document | 5,000,000 | 1,488,327 | 3,511,673 |
+| All reservations, active and retired | 5,242,880 | 4,471,163 | 771,717 |
+
+The five documents total 4,471,163 bytes (4.264 MiB), 85.2807% of the
+5,242,880-byte (5 MiB) allowance, leaving 771,717 bytes (0.736 MiB, 14.7193%).
+All five reservations are current selections; none is retired yet, and the
+aggregate will still count a reservation after its association retires. The
+aggregate binds before the per-document limit: at this boundary a sixth document
+could consume at most 771,717 bytes, so no full-size 5 MB addition fits without
+changing policy.
+
+Expansion is an owner decision, not a documentation follow-up. A sixth alias, a
+higher aggregate cap, or reassignment of retired bytes requires a new dated
+source review, a new immutable reservation, and explicit owner approval of any
+cap change. Source PDFs are never rewritten, compressed, or duplicated to fit;
+each alias copies reviewed bytes verbatim. The registry stays unchanged here
+because its validator fixes the top-level schema keys and downstream artifacts
+bind its SHA-256, so a free-form budget note would not be schema-safe.
+
+Deployment byte identity is a separate, narrower claim. The deployment verifier
+can fetch each `works/<sha256>.pdf` route and match its size and SHA-256 to the
+manifest record and the reviewed source, and the source must agree with its
+recorded media-plane or retained copy. That shows identical served bytes; it
+does not show that Google fetched the page, accepted the PDF as a version, or
+indexed a work. No authenticated Search Console or Scholar observation is
+claimed here, and `network_checked`/`indexing_verified` remain false.
 
 ## Repeatable review and local audit
 
