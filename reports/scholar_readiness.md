@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 249. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 253. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -15,8 +15,8 @@ Audited works: 249. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 60 |
-| pdf_directory_differs_from_abstract | 184 |
+| no_selected_local_pdf | 61 |
+| pdf_directory_differs_from_abstract | 187 |
 | pdf_exceeds_byte_limit | 41 |
 
 ## Work-level findings
@@ -242,7 +242,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation](../works/Friedman2026JevPracticeComposablePython219.html) | individual work | 742862 | pdf_directory_differs_from_abstract |
 | [Green Line: a capacity-under-development instrument](../works/Friedman2026GreenLineCapacityUnder220.html) | individual work | 102039 | pdf_directory_differs_from_abstract |
 | [The Blue Line: A Stewardship Instrument for Maintained Commitments](../works/Friedman2026BlueLineStewardshipInstrument221.html) | individual work | 82677 | pdf_directory_differs_from_abstract |
-| [The Violet Line: A Consent Ledger of Affected Parties](../works/Friedman2026VioletLineConsentLedger222.html) | individual work | 93857 | pdf_directory_differs_from_abstract |
+| [The Violet Line: A Consent Ledger of Affected Parties](../works/Friedman2026VioletLineConsentLedger222.html) | individual work | 405688 | pdf_directory_differs_from_abstract |
 | [The Silver Line: A Memory-and-Succession Instrument](../works/Friedman2026SilverLineMemorySuccession223.html) | individual work | 83420 | pdf_directory_differs_from_abstract |
 | [Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference](../works/Friedman2026CoordinatingFieldCaseEcosystem224.html) | individual work | 1071578 | pdf_directory_differs_from_abstract |
 | [Active Inference -- A Synthetic Overview](../works/Friedman2026ActiveInferenceSyntheticOverview225.html) | individual work | 3776345 | pdf_directory_differs_from_abstract |
@@ -274,3 +274,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms](../works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html) | individual work | — | no_selected_local_pdf |
 | [FieldShifter: Directed research transfer across 31 fields](../works/Friedman2026FieldShifterDirectedResearchTransfer252.html) | individual work | — | no_selected_local_pdf |
 | [Persistence-linkage model: code and results](../works/Friedman2026PersistenceLinkageModel253.html) | individual work | — | no_selected_local_pdf |
+| [A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis](../works/Friedman2026LocalFirstVisualArchive254.html) | individual work | 672203 | pdf_directory_differs_from_abstract |
+| [Reading Declared Resource Use and Commitments with Copper Line](../works/Friedman2026ReadingDeclaredResourceUse255.html) | individual work | 274736 | pdf_directory_differs_from_abstract |
+| [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](../works/Friedman2026IronLineComparingRecorded256.html) | individual work | 398602 | pdf_directory_differs_from_abstract |
+| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | — | no_selected_local_pdf |

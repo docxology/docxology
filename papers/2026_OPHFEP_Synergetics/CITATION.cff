@@ -33,3 +33,6 @@ identifiers:
   - type: url
     value: "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0"
     description: "GitHub release"
+  - type: url
+    value: "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0"
+    description: "GitHub release"

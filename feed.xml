@@ -6,13 +6,41 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:04:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:21:47 +0000</lastBuildDate>
+    <item>
+      <title>Reading Declared Resource Use and Commitments with Copper Line</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html</link>
+      <guid isPermaLink="false">work-Friedman2026ReadingDeclaredResourceUse255</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
     <item>
       <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller&#x27;s Synergetics</title>
       <link>https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html</link>
       <guid isPermaLink="false">work-Friedman2026OPHFEPSynergeticsExecutable238</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Active Inference · 2026</description>
+    </item>
+    <item>
+      <title>The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets</title>
+      <link>https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html</link>
+      <guid isPermaLink="false">work-Friedman2026IronLineComparingRecorded256</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Active Computeference: Bayesian Generative Models of the Computer Stack</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html</link>
+      <guid isPermaLink="false">work-Friedman2026ActiveComputeference257</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
+    </item>
+    <item>
+      <title>A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis</title>
+      <link>https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html</link>
+      <guid isPermaLink="false">work-Friedman2026LocalFirstVisualArchive254</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
       <title>Portable Record References with CallSigner</title>
@@ -155,27 +183,6 @@
       <description>Paper · Zenodo · Entomology · 2026</description>
     </item>
     <item>
-      <title>Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html</link>
-      <guid isPermaLink="false">work-Friedman2026ActiveInferenceLanguageModel231</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>GNN-based active inference for Battleship</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNBasedActiveInference232</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html</link>
-      <guid isPermaLink="false">work-Friedman2026ThanksNothingGratitudeModel229</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Repository inventory and evidence layer refreshed</title>
       <link>https://danielarifriedman.com/repositories.html</link>
       <guid isPermaLink="false">site-update-2026-05-15-repositories</guid>
@@ -195,13 +202,6 @@
       <guid isPermaLink="false">site-update-2026-05-13-discovery</guid>
       <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
       <description>New machine-readable exports, evidence ledger, domain pages, and agentic discovery metadata.</description>
-    </item>
-    <item>
-      <title>Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html</link>
-      <guid isPermaLink="false">work-Friedman2026ObserversWhoReadTheir230</guid>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <description>Paper · PhilPapers (preprint) · Computational · 2026</description>
     </item>
   </channel>
 </rss>

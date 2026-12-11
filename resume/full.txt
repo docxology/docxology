@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: full
-Generated: 2026-12-10T22:59:56Z
+Generated: 2026-12-11T03:22:33Z
 
-Current public metrics: 249 curated works; 228 catalogued software repositories (180 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 190 docxology + 52 AII public repositories (234 primary, 8 forks).
+Current public metrics: 253 curated works; 234 catalogued software repositories (186 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 196 docxology + 52 AII public repositories (240 primary, 8 forks).
 
 SUMMARY
 -------
@@ -164,7 +164,7 @@ AWARDS AND FELLOWSHIPS
   - Drosophila research, $2,500.
   - Sources: UC Davis Undergraduate Research Center: https://urc.ucdavis.edu/puf
 
-WORKS AND PUBLICATIONS (249)
+WORKS AND PUBLICATIONS (253)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
@@ -415,8 +415,12 @@ WORKS AND PUBLICATIONS (249)
 [251] 2026 | Paper | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms | Zenodo (preprint) | 10.5281/zenodo.24910333
 [252] 2026 | Paper | FieldShifter: Directed research transfer across 31 fields | Zenodo (preprint) | 10.5281/zenodo.24878254
 [253] 2026 | Paper | Persistence-linkage model: code and results | Zenodo | 10.5281/zenodo.24688362
+[254] 2026 | Paper | A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis | Zenodo | 10.5281/zenodo.25024929
+[255] 2026 | Paper | Reading Declared Resource Use and Commitments with Copper Line | Zenodo | 10.5281/zenodo.25069690
+[256] 2026 | Paper | The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets | Zenodo | 10.5281/zenodo.25069692
+[257] 2026 | Paper | Active Computeference: Bayesian Generative Models of the Computer Stack | Zenodo (preprint) | 10.5281/zenodo.25071358
 
-SOFTWARE (228)
+SOFTWARE (234)
 --------------
 docxology/SEMWEFT | HTML | https://github.com/docxology/SEMWEFT | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · Citation DOI · Software artifact v0.20.0 · Release v0.20.0 | paper: papers/2026_SEMWEFT/ | zenodo: https://doi.org/10.5281/zenodo.24910333
 docxology/CallSigner | Python | https://github.com/docxology/CallSigner | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · Citation DOI · Software artifact v1.0.1 · Release v1.0.1 | paper: papers/2026_CallSigner/ | zenodo: https://doi.org/10.5281/zenodo.24908939
@@ -598,6 +602,12 @@ docxology/bond-thunderball | Python | https://github.com/docxology/bond-thunderb
 docxology/bond-tomorrow_never_dies | Python | https://github.com/docxology/bond-tomorrow_never_dies | CARVER — synthetic opinion-dynamics, radar, navigation-error and integrity-monitoring models.
 docxology/bond-utilities | Python | https://github.com/docxology/bond-utilities | Shared deterministic codenames, classical-cipher, scheduling, seeded-randomness and provenance primitives.
 docxology/bond-you_only_live_twice | Python | https://github.com/docxology/bond-you_only_live_twice | VOLCANO — orbital geometry, synthetic scene analysis, localization and route-planning demonstrations.
+docxology/docxology | HTML | https://github.com/docxology/docxology | Public research, software, citation, evidence, and profile index; bounded static Pages projection with source-bound generation and verification controls · Citation DOI · GitHub release v2026.12.09.6 | zenodo: https://doi.org/10.5281/zenodo.24948910
+docxology/agentic-energy-ledger | Python | https://github.com/docxology/agentic-energy-ledger | Per-step token, model, energy, time, and uncertainty-reduction ledger for agentic research projects · Software DOI · Release v0.1.0 | zenodo: https://doi.org/10.5281/zenodo.25024886
+docxology/docxology-art | JavaScript | https://github.com/docxology/docxology-art | Local-first public archive of 943 pen-and-ink artworks with metadata, high-resolution renditions, and on-device embedding analysis · Citation DOI · Version DOI · Site | paper: papers/2026_LocalFirstVisual/ | zenodo: https://doi.org/10.5281/zenodo.25024929
+docxology/copper_line | Python | https://github.com/docxology/copper_line | Declared resource-use intervals, remaining commitments, and bearer attribution without fairness or permission verdicts · Citation DOI · Release v0.3.0 | paper: papers/2026_ReadingDeclaredResource/ | zenodo: https://doi.org/10.5281/zenodo.25069690
+docxology/iron_line | Python | https://github.com/docxology/iron_line | Scenario-bound comparison of recorded recovery exercises with declared targets, retaining contrary and incomplete records · Citation DOI · Release v0.2.1 | paper: papers/2026_IronLine/ | zenodo: https://doi.org/10.5281/zenodo.25069692
+docxology/violet_line_public | Python | https://github.com/docxology/violet_line_public | Reviewer for dated affected-party consent dossiers, retaining statements, refusals, and withdrawals as evidence · Citation DOI · Release v0.5.0 | paper: papers/2026_VioletLine/ | zenodo: https://doi.org/10.5281/zenodo.22833487
 ActiveInferenceInstitute/ActiveInferenceJournal | HTML | https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal | Content hub for the Active Inference Journal — 500+ video transcripts, stream archives, and multimedia publishing infrastructure for the Institute's primary educational output · Software DOI · Site · Software DOI · GitHub release v2.0.0 | zenodo: https://doi.org/10.5281/zenodo.21074926
 ActiveInferenceInstitute/fundamentals | Python | https://github.com/ActiveInferenceInstitute/fundamentals | Unofficial repo for materials and code related to "Fundamentals of Active Inference" (Namjoshi 2026). · GitHub release v0.1.0
 ActiveInferenceInstitute/Generalized_Notation_Notation | Python | https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation | GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive | paper: papers/2026_GeneralizedNotationNotationGNN/ | zenodo: https://doi.org/10.5281/zenodo.7803313
