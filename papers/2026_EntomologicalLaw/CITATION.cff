@@ -24,6 +24,3 @@ identifiers:
   - type: url
     value: "https://github.com/docxology/EntoLaw/releases/tag/v1.1.0"
     description: "GitHub release"
-  - type: url
-    value: "https://github.com/docxology/EntoLaw/releases/tag/v1.1.0"
-    description: "GitHub release"
