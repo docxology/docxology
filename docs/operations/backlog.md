@@ -85,19 +85,24 @@ Recurring checks below are operating obligations, not unfinished feature work.
   when their unavailable or incomplete responses permit; repeat source refreshes on their declared triggers.
   Refresh Scholar only after a direct authenticated observation. A live Flickr
   refresh needs its approved API-key workflow.
-- Latest dated evidence (2026-12-08): the
-  [public-source snapshot](../../reports/public_source_snapshot_2026-12-08.json),
-  [source inventory](../../reports/public_source_inventory_2026-12-08.json),
-  [reconciliation report](../../reports/reconciliation_2026-12-08.md), and
-  [public-source review](../../reports/public_source_review_2026-12-08.md) are
-  recorded. The review's disposition table supplies the current decisions and
-  counts, including public-source observations awaiting complete responses.
-- Latest intake (2026-12-09): live GitHub/Zenodo scans are recorded in the
-  [paired-publication report](../../reports/paired_publications_2026-12-09.json)
-  and [uncatalogued-Zenodo report](../../reports/zenodo_uncatalogued_2026-12-09.json)
-  (zero uncatalogued records). Three new paper editions were applied for works
-  #121, #123, and #182, and five new software-archive versions were linked from
-  the curated software rows.
+- Latest dated evidence (2026-12-11): the
+  [public-source snapshot](../../reports/public_source_snapshot_2026-12-11.json),
+  [source inventory](../../reports/public_source_inventory_2026-12-11.json),
+  and [public-source review](../../reports/public_source_review_2026-12-11.md)
+  are recorded. All 21 snapshot checks ran; 17 passed and four remain advisory
+  because DBLP, ResearchGate, PhilPeople, and Semantic Scholar public responses
+  are incomplete or bot-protected.
+- Latest intake (2026-12-11): live GitHub/Zenodo scans are recorded in the
+  [paired-publication report](../../reports/paired_publications_2026-12-11.json)
+  and [uncatalogued-Zenodo report](../../reports/zenodo_uncatalogued_2026-12-11.json).
+  Applied three new works (#254 LocalFirstVisual, #255 ReadingDeclaredResource,
+  #256 IronLine) plus the independently curated #257 ActiveComputeference.
+  Added six curated software rows, including docxology-art, copper_line,
+  iron_line, violet_line_public, docxology, and agentic-energy-ledger. Four
+  software/supplemental records remain advisory: Active Computeference software,
+  Journal_Utilities, GNN-based Battleship, and Agentic Energy. The latter two are
+  intentionally not promoted to bibliography or software-catalog rows without
+  an explicit review decision.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
   20-section source inventory, public repository/release inventories and
   exact-edition decisions are recorded in the

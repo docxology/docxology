@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (246)
+## Papers (250)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -261,6 +261,10 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 244 | [2016_CellsMechanobiologyOsteopathy](2016_CellsMechanobiologyOsteopathy/) | - | 2016 | Cells, Mechanobiology, and Osteopathy (museum issue record) |
 | 245 | [2016_FullSpeedAheadCity](2016_FullSpeedAheadCity/) | - | 2016 | Full speed ahead to the City on the Hill (Science Letter collection) |
 | 246 | [2021_Disinforge](2021_Disinforge/) | - | 2021 | Disinforge (contribution boundary within the containing Science feature) |
+| 247 | [2026_LocalFirstVisual](2026_LocalFirstVisual/) | ✅ | 2026 | LocalFirstVisual |
+| 248 | [2026_ReadingDeclaredResource](2026_ReadingDeclaredResource/) | ✅ | 2026 | ReadingDeclaredResource |
+| 249 | [2026_IronLine](2026_IronLine/) | ✅ | 2026 | IronLine |
+| 250 | [2026_ActiveComputeference](2026_ActiveComputeference/) | ✅ | 2026 | ActiveComputeference |
 
 ## Scripts
 

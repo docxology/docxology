@@ -30,3 +30,9 @@ identifiers:
   - type: url
     value: "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1"
     description: "GitHub release"
+  - type: url
+    value: "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0"
+    description: "GitHub release"
+  - type: url
+    value: "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0"
+    description: "GitHub release"

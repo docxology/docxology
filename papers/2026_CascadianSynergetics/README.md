@@ -35,6 +35,10 @@ synergetics · Buckminster Fuller · quadray coordinates · isotropic vector mat
 
 ## Related
 
+- GitHub release: https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0
+
+- GitHub release: https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0
+
 - Zenodo record: https://zenodo.org/records/24508082
 - GitHub release: https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1
 - Source repository: https://github.com/docxology/Cascadian_Synergetics
