@@ -211,8 +211,8 @@
       "description": "Organized activities and community around learning and applying complexity science.",
       "links": [
         {
-          "label": "Complexity Adventures profile",
-          "url": "https://www.complexityadventures.com/organizers/2"
+          "label": "Complexity Adventures profile (Internet Archive)",
+          "url": "https://web.archive.org/web/20240221221106/https://www.complexityadventures.com/organizers/2"
         }
       ],
       "variants": [
@@ -1624,8 +1624,8 @@
       "type": "Community",
       "links": [
         {
-          "label": "Complexity Adventures",
-          "url": "https://www.complexityadventures.com/"
+          "label": "Complexity Adventures (Internet Archive)",
+          "url": "https://web.archive.org/web/20240221203449/https://www.complexityadventures.com/"
         }
       ],
       "variants": [

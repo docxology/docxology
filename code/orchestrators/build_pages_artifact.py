@@ -12,7 +12,10 @@ receipt of its family, and whole dated screenshot sets under
 ``reports/visual-qa/``, ``reports/browser-smoke/``, and ``reports/browser-qa/``
 older than that parent's newest date, stay committed in Git but leave the
 Pages projection; a report cited from a published page or data file is never
-omitted. Reviewed supporting Office sources also remain in Git and use pinned
+omitted. Historical paper full-text variants (``full_text_before_*``,
+``full_text_r2052``, ``full_text_r2061``, ``full_text_v0.1``) are omitted only
+where the same paper folder retains ``full_text.md``; the current text stays
+published. Reviewed supporting Office sources also remain in Git and use pinned
 archive links after exact byte and local-reference checks. Assembly and size
 projection use the same selected paths. This keeps the site below GitHub's documented 1 GB published-site cap
 without removing source data from the repository.
@@ -53,11 +56,11 @@ _latest_payload_commit = release_controls.latest_payload_commit
 
 DEFAULT_OUTPUT = REPO_ROOT / "_site"
 CANONICAL_ORIGIN = "https://danielarifriedman.com/"
-# GitHub documents a 1 GB maximum. The 960 MiB release ceiling stays below it.
+# GitHub documents a 1 GB maximum. The 930 MiB release ceiling stays below it.
 # Preserve the separate configured 1 GiB outer bound in existing receipts;
 # a warning never permits crossing the lower release ceiling.
-MAX_ARTIFACT_BYTES = 960 * 1024 * 1024
-WARNING_ARTIFACT_BYTES = 930 * 1024 * 1024
+MAX_ARTIFACT_BYTES = 930 * 1024 * 1024
+WARNING_ARTIFACT_BYTES = 890 * 1024 * 1024
 HARD_ARTIFACT_BYTES = 1024 * 1024 * 1024
 ARTIFACT_MANIFEST = REPO_ROOT / "data" / "pages-artifact-manifest.json"
 GROWTH_REPORT = (
@@ -481,6 +484,45 @@ def superseded_dated_report_paths(
     return superseded
 
 
+FULL_TEXT_VARIANT_MARKERS = ("_before_", "_r2052", "_r2061", "_v0.1")
+
+
+def is_historical_full_text_variant(path: Path) -> bool:
+    """Return whether *path* is a historical paper full-text variant."""
+    return (
+        len(path.parts) == 3
+        and path.parts[0] == "papers"
+        and path.suffix.lower() == ".md"
+        and path.name.startswith("full_text_")
+        and any(marker in path.name for marker in FULL_TEXT_VARIANT_MARKERS)
+    )
+
+
+def superseded_full_text_paths(paths: Iterable[Path]) -> set[Path]:
+    """Return historical full-text variants superseded by a retained current text.
+
+    A variant such as ``full_text_before_<date>.md``, ``full_text_r2052.md``,
+    ``full_text_r2061.md``, or ``full_text_v0.1.md`` is omitted only when the
+    same ``papers/<paper>/`` folder keeps a ``full_text.md``. Without that
+    current file the variant remains the folder's only full text and is
+    published; the current ``full_text.md`` is never returned.
+    """
+    paths = tuple(paths)
+    current_papers = {
+        path.parent
+        for path in paths
+        if len(path.parts) == 3
+        and path.parts[0] == "papers"
+        and path.name == "full_text.md"
+        and is_published_path(path)
+    }
+    return {
+        path
+        for path in paths
+        if path.parent in current_papers and is_historical_full_text_variant(path)
+    }
+
+
 @functools.lru_cache(maxsize=1)
 def _referenced_report_paths() -> frozenset[str]:
     """Return the shared citation scan for this checkout (deterministic per run)."""
@@ -506,15 +548,20 @@ def _superseded_report_paths() -> set[Path]:
 
 
 def _relative_paths(*, archive_paths: set[Path] | None = None) -> list[Path]:
+    tracked = tracked_paths()
     superseded = _superseded_report_paths()
+    historical_full_text = superseded_full_text_paths(tracked)
     office = (
         {Path(name) for name in verified_archives(REPO_ROOT)}
         if archive_paths is None
         else archive_paths
     )
     physical = {
-        path for path in tracked_paths()
-        if is_published_path(path) and path not in superseded and path not in office
+        path for path in tracked
+        if is_published_path(path)
+        and path not in superseded
+        and path not in historical_full_text
+        and path not in office
     }
     aliases = {Path(name) for name in verified_projections(REPO_ROOT)}
     return sorted(physical | aliases, key=lambda path: path.as_posix())
@@ -555,7 +602,9 @@ def source_path(relative: Path, *, repo_root: Path = REPO_ROOT) -> Path:
 
 def _omitted_paths(*, archive_paths: set[Path] | None = None) -> list[Path]:
     """Return every tracked path omitted from the projection, all classes."""
+    tracked = tracked_paths()
     superseded = _superseded_report_paths()
+    historical_full_text = superseded_full_text_paths(tracked)
     office = (
         {Path(name) for name in verified_archives(REPO_ROOT)}
         if archive_paths is None
@@ -564,8 +613,9 @@ def _omitted_paths(*, archive_paths: set[Path] | None = None) -> list[Path]:
     return sorted(
         (
             path
-            for path in tracked_paths()
+            for path in tracked
             if path in superseded
+            or path in historical_full_text
             or path in office
             or (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
             or (
@@ -645,6 +695,7 @@ MANIFEST_COMPARISON_FIELDS = (
     "projected_scholar_pdfs",
     "control_files",
     "omitted_paper_images",
+    "omitted_full_text_variants",
     "omitted_paper_pdfs",
     "media_plane",
     "omitted_visual_qa_screenshots",
@@ -745,6 +796,9 @@ def _manifest_payload(
     source_bytes = sum(sources[path].stat().st_size for path in included)
     omitted_sources = {path: source_path(path) for path in omitted}
     paper_images = [path for path in omitted if is_paper_extracted_image(path)]
+    full_text_variants = [
+        path for path in omitted if is_historical_full_text_variant(path)
+    ]
     paper_pdfs = [path for path in omitted if is_paper_pdf(path)]
     media_plane = {
         "base_url": media_plane_base(REPO_ROOT),
@@ -795,12 +849,12 @@ def _manifest_payload(
             "repository_role": "curated catalog, retained local archives, and version-bound external artifact references",
             "pages_role": "bounded navigable web projection",
             "supporting_document_policy": "Only reviewed Office source documents with exact committed byte proofs and no current local references use pinned GitHub archives. Existing hosted PDFs and work URLs remain hosted; explicitly selected PDF editions may link directly to reviewed Zenodo records.",
-            "omitted_assets": "reviewed supporting Office source documents, duplicated extracted paper-image binaries, dated visual-QA screenshot binaries, and superseded dated reports (same-family files strictly older than the newest, except reports cited by published surfaces)",
+            "omitted_assets": "reviewed supporting Office source documents, duplicated extracted paper-image binaries, dated visual-QA screenshot binaries, superseded dated reports (same-family files strictly older than the newest, except reports cited by published surfaces), and historical paper full-text variants superseded by a retained full_text.md",
             "omitted_assets_fallback": "Use the GitHub tree/raw templates with the source commit and repository-relative path.",
             "paper_pdf_policy": "Canonical papers/*.pdf files remain committed with SHA-256 provenance but are served by the separate media Pages deployment declared in data/media-plane.json; generated pages use those media URLs. Scholar alias PDFs under works/ remain local.",
             "superseded_report_policy": "Superseded dated reports (older-than-newest per report family) remain in the committed repository and are omitted from the Pages projection; any report referenced from a published page or data file is never omitted.",
             "visual_qa_screenshot_policy": "Visual-QA manifests remain in Pages with repository-relative paths and SHA-256 digests; screenshot binaries remain in the committed repository rather than the deploy artifact.",
-            "warning_policy": "At 930 MiB, review growth and report retention before deployment; 960 MiB is the CI budget and release ceiling, still below GitHub's documented 1 GB published-site cap. The configured 1 GiB outer bound is internal, not that platform cap.",
+            "warning_policy": "At 890 MiB, review growth and report retention before deployment; 930 MiB is the CI budget and release ceiling, still below GitHub's documented 1 GB published-site cap. The configured 1 GiB outer bound is internal, not that platform cap.",
         },
         "budget": {
             "hard_limit_bytes": HARD_ARTIFACT_BYTES,
@@ -830,6 +884,9 @@ def _manifest_payload(
             "archives": list(archives.values()),
         },
         "omitted_paper_images": _omitted_summary(paper_images, omitted_sources),
+        "omitted_full_text_variants": _omitted_summary(
+            full_text_variants, omitted_sources
+        ),
         "omitted_paper_pdfs": _omitted_summary(paper_pdfs, omitted_sources),
         "media_plane": media_plane,
         "omitted_visual_qa_screenshots": _omitted_summary(
@@ -1221,6 +1278,9 @@ def main() -> None:
         f"assembled {copied} tracked files ({size / 1024 / 1024:.1f} MiB) at {output}"
     )
     paper_images = sum(1 for path in omitted if is_paper_extracted_image(Path(path)))
+    full_text_variants = sum(
+        1 for path in omitted if is_historical_full_text_variant(Path(path))
+    )
     paper_pdfs = sum(1 for path in omitted if is_paper_pdf(Path(path)))
     visual_qa_screenshots = sum(
         1 for path in omitted if is_visual_qa_screenshot(Path(path))
@@ -1230,13 +1290,15 @@ def main() -> None:
     superseded_reports = (
         len(omitted)
         - paper_images
+        - full_text_variants
         - paper_pdfs
         - visual_qa_screenshots
         - source_documents
     )
     print(
         f"omitted {len(omitted)} source-only assets "
-        f"({paper_images} paper images, {paper_pdfs} media PDFs, "
+        f"({paper_images} paper images, {full_text_variants} historical full-text variants, "
+        f"{paper_pdfs} media PDFs, "
         f"{visual_qa_screenshots} visual-QA screenshots, "
         f"{source_documents} supporting Office sources, {superseded_reports} superseded dated reports); "
         "source copies remain in GitHub"
