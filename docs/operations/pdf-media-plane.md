@@ -6,30 +6,34 @@ The main `docxology/docxology` Pages artifact carries the catalog, HTML, metadat
 covers, search, reports, and Scholar alias PDFs. Canonical paper PDFs under
 `papers/**/*.pdf` are served by the separate
 [`docxology/media`](https://github.com/docxology/media) Pages site at
-`https://docxology.github.io/media/`. That media plane also carries every
-current `papers/<folder>/full_text.md` once `data/media-plane.json` enables
-full-text routing.
+`https://docxology.github.io/media/`. Full-text media routing is implemented
+behind `data/media-plane.json` but is disabled for this release: the
+full-text-augmented media artifact reached 828 MiB and exceeded GitHub Pages'
+deploy timeout, so current `papers/<folder>/full_text.md` files remain in the
+main Pages artifact. The media workflow retains text support for a later
+object-storage or split deployment.
 
 The canonical PDF and current full-text bytes remain in the source repository
 for provenance and offline validation. The source manifest records every moved
-PDF and current text path, byte count, and SHA-256 in
-`data/pages-artifact-manifest.json` under `media_plane.files` and
-`media_plane.text_files`. Generated work, paper, citation, and README links
-resolve through `data/media-plane.json`. Scholar alias PDFs under `works/`
-remain local because their exact route is part of the Scholar projection
-contract.
+PDF and, when full-text routing is enabled, every current text path, byte
+count, and SHA-256 in `data/pages-artifact-manifest.json` under
+`media_plane.files` and `media_plane.text_files`. Generated work, paper,
+citation, and README links resolve through `data/media-plane.json`. Scholar
+alias PDFs under `works/` remain local because their exact route is part of the
+Scholar projection contract.
 
 ## Current boundary
 
-- Main artifact: catalog and HTML, no `papers/**/*.pdf`, and no current
-  `papers/<folder>/full_text.md` while `full_text` routing is enabled.
-- Media artifact: 250 paper PDFs (about 781 MiB) plus every tracked current
-  `papers/<folder>/full_text.md`.
+- Main artifact: catalog and HTML, no `papers/**/*.pdf`, and current
+  `papers/<folder>/full_text.md` files retained because full-text routing is
+  disabled for this release.
+- Media artifact: 250 paper PDFs (about 781 MiB); no current text files are
+  deployed while `full_text` is false.
 - Media deployment source: sparse checkout of `docxology/docxology`, so the
   media repository does not duplicate PDF or current text bytes in Git.
-- Main page policy: `build_pages_artifact.py` records the omitted PDFs and
-  current text and emits both media manifests; deleted/local files are not
-  silently redirected.
+- Main page policy: `build_pages_artifact.py` records the omitted PDFs and,
+  when enabled, current text and emits both media manifests; deleted/local files
+  are not silently redirected.
 - Full-text boundary: `data/media-plane.json` must declare both a valid
   `base_url` and `"full_text": true` before a current `full_text.md` leaves the
   main artifact. Without that working URL it stays in the Pages projection.
@@ -67,11 +71,16 @@ contract.
    and deploys the current manifest. The main repository has no immediate
    cross-repository sender yet; the daily schedule bounds propagation delay
    when an owner does not dispatch the event directly.
-5. **Source-storage reduction.** If repository clone size becomes the priority,
+5. **Full-text media plane.** The 232-file, 828 MiB media artifact exceeded
+   GitHub Pages' deploy timeout on 2026-12-11. Retry only after moving text to
+   object storage or a separate bounded plane, or with a platform deployment
+   path that completes within the Pages timeout. Keep `"full_text": false`
+   until that deployment and all-text verification pass.
+6. **Source-storage reduction.** If repository clone size becomes the priority,
    move canonical PDF blobs to the durable media archive while retaining hashes,
    provenance, and a checked media manifest. Do not use Git LFS as a substitute
    for the Pages deployment boundary.
-6. **Scholar placement review.** The split does not move the pilot boundary:
+7. **Scholar placement review.** The split does not move the pilot boundary:
    the five reviewed aliases stay local and budgeted, and any expansion needs
    an owner decision and a new dated review. After deployment, verify selected
    `citation_pdf_url` routes and deployed alias bytes; actual indexing remains

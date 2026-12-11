@@ -2,6 +2,6 @@
   "schema_version": "1.0",
   "base_url": "https://docxology.github.io/media",
   "paper_prefix": "papers/",
-  "full_text": true,
-  "policy": "Paper PDFs and current papers/<folder>/full_text.md files are deployed from the docxology/media Pages plane. Historical full_text_* variants remain omitted beside their current text and use the GitHub raw fallback; Scholar aliases under works/ stay on the main site. The canonical repository retains the source bytes and provenance."
+  "full_text": false,
+  "policy": "Paper PDFs are deployed from the docxology/media Pages plane. Current papers/<folder>/full_text.md files remain in the main Pages artifact in this release because the 828 MiB media deployment exceeded GitHub Pages' deploy timeout; the media workflow retains full-text support for a later object-storage or split deployment. Historical full_text_* variants remain omitted beside their current text and use the GitHub raw fallback; Scholar aliases under works/ stay on the main site. The canonical repository retains the source bytes and provenance."
 }
