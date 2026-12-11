@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:33:58Z",
+  "generated_at": "2026-12-11T00:19:01Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -344,7 +344,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-10.json"
+        "reports/pages_artifact_growth_2026-12-11.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
