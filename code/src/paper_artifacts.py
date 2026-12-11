@@ -141,6 +141,8 @@ def paper_media_url(repo_root: Path, path: Path) -> str:
         suffix == ".md" and path.name != "full_text.md"
     ):
         return ""
+    if not path.is_file():
+        return ""
     try:
         relative = path.resolve().relative_to(repo_root.resolve())
     except (OSError, ValueError):
