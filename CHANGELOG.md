@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-11 — Software release links
+
+- Advance three curated software rows to their observed GitHub releases in
+  `pages/SOFTWARE.md` and `data/software.json`: `line_set` v0.8.0 → v0.9.1,
+  `witness_register` v0.5.0 → v0.6.1, and `active_inference_battleship`
+  v0.5.0 → v0.5.1. Update the two line-instrument catalog months to 2026-12.
+- Keep the Battleship manuscript Version DOI at v0.5.0: the v0.5.1 software
+  release creates no new manuscript edition or Zenodo archive, and the v0.5.0
+  DOI remains the citable edition.
+
 ## 2026-12-11 — PDF media plane split
 
 - Move 250 canonical paper PDFs (780.9 MiB) out of the main Pages artifact while retaining their bytes, SHA-256 provenance, and media manifest in the source repository.

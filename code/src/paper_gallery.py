@@ -89,15 +89,21 @@ def figure_gallery_html(
     if historical:
         label = f"Historical figures (edition {historical['edition']})"
         extraction = resources.file(historical["file"])
+        extraction_url = (
+            RAW_ARCHIVE
+            + encoded_path(extraction.relative_to(resources.repo_root).as_posix())
+            if extraction
+            else ""
+        )
         if work_page:
             source_note = (
                 f'<span class="muted"> Source PDF {html.escape(historical["source_pdf"])} · '
-                f'<a href="{html.escape(resources.url(extraction))}">Extracted text</a>.</span>'
+                f'<a href="{html.escape(extraction_url)}">Extracted text</a>.</span>'
             )
         else:
             source_note = (
                 f'<span class="muted"> Source PDF: {html.escape(historical["source_pdf"])}; '
-                f'extraction: <a href="{html.escape(resources.url(extraction, prefix="../../"))}">'
+                f'extraction: <a href="{html.escape(extraction_url)}">'
                 f'{html.escape(historical["file"])}</a>.</span>'
             )
     if work_page:

@@ -29,6 +29,19 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 | GitHub | [@docxology](https://github.com/docxology) | Primary software profile; latest generated API snapshot and public repo count are recorded in [`../reports/current_counts.md`](../reports/current_counts.md) and [`../data/github-repositories.json`](../data/github-repositories.json) |
 | Main Site | [danielarifriedman.com](https://danielarifriedman.com/) | Canonical public homepage and SEO target |
 
+## Paper PDF Media Plane
+
+Canonical paper PDFs are served by a separate deployment, not the main Pages artifact. The main artifact keeps the catalog, HTML, metadata, covers, search, and Scholar alias PDFs; `papers/**/*.pdf` resolve to the media plane declared in [`data/media-plane.json`](../data/media-plane.json).
+
+| Surface | Link | Use |
+|---------|------|-----|
+| Media plane | [docxology.github.io/media](https://docxology.github.io/media/) | Base URL for canonical paper PDFs; mirrors the `papers/` path layout. Current set: 250 PDFs |
+| Media plane config | [`data/media-plane.json`](../data/media-plane.json) | Declares `base_url`, `paper_prefix`, and the split policy; generated PDF links resolve through this file |
+| Media plane manifest | [`data/pages-artifact-manifest.json`](../data/pages-artifact-manifest.json) → `media_plane` | Per-file path, byte count, and SHA-256 for every moved PDF; authoritative current count |
+| Media plane runbook | [`docs/operations/pdf-media-plane.md`](../docs/operations/pdf-media-plane.md) | Deployment boundary, verification, and deferred improvements |
+
+**Resolution order:** start from the work page `works/{citation_key}.html` (or the work record in [`data/agent-index.json`](../data/agent-index.json) → `datasets.works` / [`data/works.json`](../data/works.json)), then follow the work's `citation_pdf_url` or download link to the media path mirroring the work PDF (`https://docxology.github.io/media/` plus the paper-relative path). Scholar alias PDFs under `works/` remain on the main site. Do not infer paper PDF locations from the main artifact.
+
 ## Research Indexes
 
 | Index | Link | Notes |

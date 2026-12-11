@@ -15,8 +15,8 @@ Audited works: 253. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_doi | 1 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 61 |
-| pdf_directory_differs_from_abstract | 187 |
+| no_selected_local_pdf | 60 |
+| pdf_directory_differs_from_abstract | 188 |
 | pdf_exceeds_byte_limit | 41 |
 
 ## Work-level findings
@@ -277,4 +277,4 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis](../works/Friedman2026LocalFirstVisualArchive254.html) | individual work | 672203 | pdf_directory_differs_from_abstract |
 | [Reading Declared Resource Use and Commitments with Copper Line](../works/Friedman2026ReadingDeclaredResourceUse255.html) | individual work | 274736 | pdf_directory_differs_from_abstract |
 | [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](../works/Friedman2026IronLineComparingRecorded256.html) | individual work | 398602 | pdf_directory_differs_from_abstract |
-| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | — | no_selected_local_pdf |
+| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | 875768 | pdf_directory_differs_from_abstract |

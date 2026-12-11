@@ -7,7 +7,9 @@
 > Wikidata: https://www.wikidata.org/wiki/Q138781444
 > This repository is the public research and software index for Daniel Ari Friedman. It collects a curated bibliography, paper folders with README/AGENTS/SKILL documentation, software catalogs, collaborator maps, media references, public identifiers, and website metadata.
 
-Each paper folder under `papers/` may contain `full_text.md` (full page-level text extraction from the PDF or ODT/DOCX/PPTX source) and an `images/` subdirectory (extracted figures and images). Current totals are generated in `data/current-counts.json`; the latest snapshot records 250 paper folders, 229 full-text extractions, 153 image galleries, and 9,023 extracted images. Use `full_text.md` for full-text search, reading, and citation within agent workflows.
+Each paper folder under `papers/` may contain `full_text.md` (full page-level text extraction from the PDF or ODT/DOCX/PPTX source) and an `images/` subdirectory (extracted figures and images). Current totals are generated in `data/current-counts.json`; the latest snapshot records 250 paper folders, 232 full-text extractions, 156 image galleries, and 9,030 extracted images. Use `full_text.md` for full-text search, reading, and citation within agent workflows.
+
+Paper PDFs are split to a separate media plane: the main Pages artifact omits `papers/**/*.pdf`, and canonical PDFs resolve from `https://docxology.github.io/media/` as declared in `data/media-plane.json`. The current media set is 250 PDFs; `data/pages-artifact-manifest.json` → `media_plane` records each path, byte count, and SHA-256. Resolution order: find the work page at `https://danielarifriedman.com/works/{citation_key}.html` (or the work record via `data/agent-index.json` → `datasets.works`), then follow its `citation_pdf_url` or download link to the media path mirroring the work PDF (`https://docxology.github.io/media/` + `papers/<folder>/<pdf>`). Scholar alias PDFs under `works/` remain on the main site.
 
 ## Use These Pages First
 
@@ -66,6 +68,8 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Projections: https://danielarifriedman.com/projections.html — "One surface, many projections" — the longitudinal-record statement page.
 - Links: https://github.com/docxology/docxology/blob/main/pages/LINKS.md
 - Papers directory: https://github.com/docxology/docxology/tree/main/papers
+- Paper PDF media plane: https://docxology.github.io/media/ — 250 canonical paper PDFs; base URL and policy in https://danielarifriedman.com/data/media-plane.json; per-file paths, bytes, and SHA-256 in https://danielarifriedman.com/data/pages-artifact-manifest.json (`media_plane`)
+- Paper PDF media plane runbook: https://github.com/docxology/docxology/blob/main/docs/operations/pdf-media-plane.md
 - Full-text extraction pipeline: https://github.com/docxology/docxology/blob/main/code/orchestrators/extract_paper_texts.py
 - Citation metadata: https://github.com/docxology/docxology/blob/main/CITATION.cff
 - CodeMeta metadata: https://danielarifriedman.com/codemeta.json
@@ -124,6 +128,7 @@ Each paper folder under `papers/` may contain `full_text.md` (full page-level te
 - Use docs/operations/publication-sync.md for GitHub + Zenodo publication intake, Zenodo-only backfill, GitHub-only software triage, DOI version refreshes, dry-run review, and apply/validation commands.
 - Treat publications.html as the canonical HTML rendering of that bibliography.
 - Treat pages/SOFTWARE.md as the curated software source of truth.
+- Treat data/media-plane.json as the source of truth for paper PDF base URLs and the split policy; data/pages-artifact-manifest.json → media_plane is the per-file path, byte, and SHA-256 manifest.
 - Treat discovery.html and pages/DISCOVERY.md as the place for API endpoints, source queries, and caveats about public index count mismatches.
 - Treat pages/EVIDENCE.md and data/claims.json as the claim-level source ledger.
 - Treat resume/source.json as the curated source for resume-specific records; bibliography and software content in data/resume.json is merged from data/works.json and data/software.json.

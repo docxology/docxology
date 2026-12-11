@@ -5,8 +5,9 @@ This is technical deployment evidence, not the human-reviewed release
 attestation. It checks the exact hosted manifest, every work page, critical
 shared assets, every archived paper PDF's HEAD contract when present, three
 archive PDF hashes, every reserved Scholar PDF alias's exact bytes and media
-type, and a bounded sample of paper PDFs on the declared media plane. The
-receipt is intended for an Actions artifact, never a source-tree rewrite.
+type, HEAD contracts for every PDF on the declared media plane, and three
+hashed media-plane samples. The receipt is intended for an Actions artifact,
+never a source-tree rewrite.
 """
 
 from __future__ import annotations
@@ -280,22 +281,24 @@ def scholar_pdf_contracts(manifest: dict, by_path: dict) -> list[dict]:
     return [copies[path] for path in sorted(copies)]
 
 
-def media_acceptance_plan(manifest: dict) -> tuple[str, list[dict]]:
-    """Return the media origin and a deterministic sample of omitted paper PDFs."""
+def media_acceptance_plan(manifest: dict) -> tuple[str, list[dict], list[dict]]:
+    """Return the media origin, every PDF HEAD contract, and three GET samples."""
     plane = manifest.get("media_plane")
     if plane is None:
-        return "", []
+        return "", [], []
     if not isinstance(plane, dict):
         raise ValueError("invalid media_plane manifest record")
+    files = plane.get("files")
+    if files is None or files == []:
+        return "", [], []
+    if not isinstance(files, list):
+        raise ValueError("media_plane.files must be a list")
     base = plane.get("base_url")
     if not isinstance(base, str) or not base.startswith("https://"):
         raise ValueError("media_plane.base_url must be an HTTPS URL")
     parsed = urlsplit(base)
     if parsed.username or parsed.password or parsed.query or parsed.fragment:
         raise ValueError("media_plane.base_url contains unsafe URL components")
-    files = plane.get("files")
-    if not isinstance(files, list) or not files:
-        raise ValueError("media_plane.files must be a non-empty list")
     records = []
     for item in files:
         if not isinstance(item, dict):
@@ -318,10 +321,18 @@ def media_acceptance_plan(manifest: dict) -> tuple[str, list[dict]]:
         )
     ordered = sorted(records, key=lambda item: item["path"])
     indices = sorted({0, len(ordered) // 2, len(ordered) - 1})
-    return base.rstrip("/") + "/", [ordered[index] for index in indices]
+    samples = [ordered[index] for index in indices]
+    return base.rstrip("/") + "/", ordered, samples
 
 
-def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]:
+def _media_pdf_scope_present(manifest: dict) -> bool:
+    """Return whether the declared media plane supplies the paper-PDF family."""
+    return bool(media_acceptance_plan(manifest)[1])
+
+
+def acceptance_plan(
+    manifest: dict, media_pdf_family: bool | None = None
+) -> tuple[list[dict], list[dict], list[dict]]:
     """Build explicit scopes and fail if a required family disappears."""
     files = manifest["included_files"]
     paths = [safe_path(item["path"]) for item in files]
@@ -344,8 +355,10 @@ def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]
         for item in files
         if item["path"].startswith("papers/") and item["path"].lower().endswith(".pdf")
     ]
+    if media_pdf_family is None:
+        media_pdf_family = _media_pdf_scope_present(manifest)
     if not any(item["path"].startswith("works/") for item in detail_pages) or not (
-        pdfs or scholar
+        pdfs or scholar or media_pdf_family
     ):
         raise ValueError("empty work-page or paper-PDF acceptance scope")
     html = sorted(
@@ -398,8 +411,10 @@ def check_deployment(
         "bytes": len(raw),
         "sha256": hashlib.sha256(raw).hexdigest(),
     }
-    html, pdfs, samples = acceptance_plan(manifest)
-    media_origin, media_pdfs = media_acceptance_plan(manifest)
+    media_origin, media_heads, media_samples = media_acceptance_plan(manifest)
+    html, pdfs, samples = acceptance_plan(
+        manifest, media_pdf_family=bool(media_heads)
+    )
     if max_duration <= 0:
         raise ValueError("total deployment deadline must be positive")
     started = time.monotonic()
@@ -435,24 +450,27 @@ def check_deployment(
                     pool.map(lambda item: bounded_check(item, head=True), pdfs)
                 )
                 sample_results = list(pool.map(bounded_check, samples))
-                media_results = (
-                    list(
-                        pool.map(
-                            lambda item: bounded_check(
-                                item, check_origin=media_origin
-                            ),
-                            media_pdfs,
-                        )
+                media_head_results = list(
+                    pool.map(
+                        lambda item: bounded_check(
+                            item, head=True, check_origin=media_origin
+                        ),
+                        media_heads,
                     )
-                    if media_pdfs
-                    else []
+                )
+                media_sample_results = list(
+                    pool.map(
+                        lambda item: bounded_check(item, check_origin=media_origin),
+                        media_samples,
+                    )
                 )
             results = [
                 hosted,
                 *html_results,
                 *pdf_results,
                 *sample_results,
-                *media_results,
+                *media_head_results,
+                *media_sample_results,
             ]
         else:
             results = [hosted]
@@ -483,7 +501,8 @@ def check_deployment(
             "sample_pdf_hashes": len(samples)
             - len(manifest.get("projected_scholar_pdfs", [])),
             "scholar_pdf_hashes": len(manifest.get("projected_scholar_pdfs", [])),
-            "media_pdf_hashes": len(media_pdfs),
+            "media_pdf_heads": len(media_heads),
+            "media_pdf_hashes": len(media_samples),
             "all_artifact_files": False,
             "human_visual_review": False,
             "full_release_attestation": False,
