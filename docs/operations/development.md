@@ -82,6 +82,7 @@ changing behavior; a CLI override does not justify relaxing a repository gate.
 | Concern | Authority | How to change or inspect it |
 | --- | --- | --- |
 | Python/dependency/lint runtime | [`.python-version`](../../.python-version), [`pyproject.toml`](../../pyproject.toml), [`uv.lock`](../../uv.lock) | `uv >= 0.13.5`, `uv sync --locked --python 3.15`; Pillow 13 wheels; optional `browser-qa` and `pdf-extraction` extras; lint group for Ruff |
+| Hosted CI dependency caches | [`validate.yml`](../../.github/workflows/validate.yml), [`pages.yml`](../../.github/workflows/pages.yml), [`browser-qa.yml`](../../.github/workflows/browser-qa.yml) | Keys bind to `uv.lock`, the pinned uv 0.13.5, the lock-resolved Playwright, and Lighthouse 13.4.1; a missing cache restores nothing. See [hosted CI dependency caches](#hosted-ci-dependency-caches) |
 | Ordered local generation and checks | [`generation_plan.py`](../../code/src/generation_plan.py) | `uv run python3 code/orchestrators/regenerate_all.py --list`; inspect its `--help` for diagnostic passes and cache controls |
 | Sitemap promotion and canonical routes | [`sitemap_policy.py`](../../code/src/sitemap_policy.py), [`CNAME`](../../CNAME) | Edit policy/source, regenerate, and run SEO invariants; retain apex and permanent work URLs |
 | Shared navigation, head assets, and cache tags | [`site_nav.py`](../../code/src/site_nav.py), [`code/templates/`](../../code/templates/) | Change source tags and hand-authored consumers together, then rebuild and check rendered pages |
@@ -118,6 +119,43 @@ work; both must resolve on GitVault in a managed GitVault workspace. Keep its
 cache and temporary-directory bindings external. A wrapper's manager
 environment is not evidence that this project's browser or rendering extras
 are installed.
+
+### Hosted CI dependency caches
+
+The hosted workflows cache downloaded build inputs and the resolved project
+virtualenv only; they never choose which tool or dependency version runs.
+Every cache step uses `actions/cache` with `fail-on-cache-miss: false`, so a
+cold cache, an evicted entry, or a cache-service outage restores nothing and
+the job continues; saving is best-effort and a save that cannot complete is
+reported as a warning. Keys are deterministic — no branch name, run id, or
+timestamp — and cache entries are immutable, so a second job saving the same
+key leaves the first copy intact.
+
+| Cached input | Path | Key | Invalidated by |
+| --- | --- | --- | --- |
+| uv downloads and resolution | `~/.cache/uv` | `uv-cache-<os>-0.13.5-<sha256(uv.lock)>` | `uv.lock` change; `restore-keys` may reuse another lock's downloads for the same uv version, which uv still hash-verifies |
+| Resolved virtualenv | `.venv` | `uv-venv-<os>-py<python patch>-uv0.13.5-<sha256(uv.lock)>` (browser QA inserts a `browser-qa` scope) | lock, selected interpreter patch, or uv version change; no prefix fallback |
+| Playwright browsers | `~/.cache/ms-playwright` | `playwright-<os>-<Playwright version resolved by uv.lock>` | a Playwright release change in the lock |
+| Lighthouse/npm packages | `~/.npm` | `npm-<os>-lighthouse-13.4.1` | the Lighthouse pin in the install command |
+
+`uv 0.13.5` and `lighthouse 13.4.1` stay the exact pins the workflows install
+directly; the Playwright cache key is read back from the environment
+`uv sync` just resolved, so it cannot drift from `uv.lock`. A hit never upgrades
+anything: the install commands still run, npm verifies cached tarballs, and uv
+re-syncs a restored virtualenv that disagrees with the lock. Because the
+virtualenv key includes the interpreter patch chosen by `actions/setup-python`,
+a toolchain update is a miss rather than a stale environment.
+
+`live-verify.yml` installs no dependencies — it runs the checked-in verification
+code on the runner's standard-library Python — so it has no cache to restore.
+
+The checkout keeps `fetch-depth: 0` in `validate.yml`, `pages.yml`, and
+`live-verify.yml`. That width is a deliberate exception to fetching only what a
+build reads: `build_sitemap.py` derives each `<lastmod>` from Git commit dates,
+and the Pages artifact/manifest checks bind a payload commit that may precede
+control-only commits in first-parent history. A shallow or single-commit
+checkout would silently change generated dates and manifest bindings instead of
+failing loudly, so history width is not a cache candidate.
 
 ### Verification sequence
 
