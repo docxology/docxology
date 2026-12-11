@@ -37,6 +37,8 @@ The source repository is private; only the public Zenodo records and files are l
 
 ## Citation
 
+Friedman, Daniel Ari (2026). *Active Computeference: Bayesian Generative Models of the Computer Stack*. Zenodo. DOI: [10.5281/zenodo.25071358](https://doi.org/10.5281/zenodo.25071358). URL: https://doi.org/10.5281/zenodo.25071358.
+
 ```bibtex
 @article{Friedman2026ActiveComputeference257,
   title = {Active Computeference: Bayesian Generative Models of the Computer Stack},
