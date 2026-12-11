@@ -23,7 +23,3 @@ Friedman, Daniel Ari, and Bernhard Mueller. 2026. *Observers, Blankets, and Scre
 ## Related
 
 - Zenodo record: https://zenodo.org/records/25072948
-
-## Related
-
-- Zenodo record: https://zenodo.org/records/25072948
