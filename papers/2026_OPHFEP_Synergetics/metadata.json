@@ -19,7 +19,7 @@
       "orcid": "0009-0002-5638-6240"
     }
   ],
-  "description": "An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.",
+  "description": "<p>An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.</p>",
   "keywords": [
     "free energy principle",
     "active inference",
@@ -31,7 +31,7 @@
   ],
   "source": "Zenodo record and GitHub release with matching PDF bytes.",
   "document_title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-  "pdf_sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a",
+  "pdf_sha256": "",
   "pages": 103,
   "files": [
     {
@@ -44,7 +44,7 @@
   "license": "mit-license",
   "rights_note": "License declared by the versioned Zenodo publication record.",
   "type": "Paper",
-  "checked_at": "2026-12-11T03:10:58Z",
+  "checked_at": "2026-12-11T21:11:00Z",
   "venue": "Zenodo preprint",
   "zenodo_record": "https://zenodo.org/records/25072948",
   "record_id": "25072949",

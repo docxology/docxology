@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation. The CLI also writes replayable archives and the common Line envelope. In the synthetic finite-time fixture, two person-hours used and five remaining produce exposure [7, 7] and headroom [1, 1] against eight person-hours. Executable variations test the capacity boundary, unroutable rows, and unknown proposals and commitments. The arithmetic applies to declared values. Fairness, consent, authority, liability, permission, the truth of the inputs and the usefulness of the tool in practice remain outside its evidence. This working paper and its original illustrations use CC BY 4.0. The separately licensed software uses Apache-2.0. See the tagged source for the exact license files and notices.",
+  "description": "<p>Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool&#x27;s capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation. The CLI also writes replayable archives and the common Line envelope. In the synthetic finite-time fixture, two person-hours used and five remaining produce exposure [7, 7] and headroom [1, 1] against eight person-hours. Executable variations test the capacity boundary, unroutable rows, and unknown proposals and commitments. The arithmetic applies to declared values. Fairness, consent, authority, liability, permission, the truth of the inputs and the usefulness of the tool in practice remain outside its evidence.</p><p>This working paper and its original illustrations use CC BY 4.0. The separately licensed software uses Apache-2.0. See the tagged source for the exact license files and notices.</p>",
   "keywords": [
     "finite resources",
     "interval arithmetic",
@@ -103,12 +103,12 @@
   "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
   "release_tag": "v0.3.0",
   "release_name": "Copper Line 0.3.0",
-  "pdf_sha256": "d0b8c553acc748b55bcecbcb99c9a9b19d9a1c2f0c0d4da4671abc2395068ecc",
+  "pdf_sha256": "",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-11T03:10:56Z"
+  "checked_at": "2026-12-11T21:11:00Z"
 }

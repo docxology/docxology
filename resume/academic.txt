@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-11T20:00:30Z
+Generated: 2026-12-11T21:12:35Z
 
 Current public metrics: 253 curated works; 234 catalogued software repositories (186 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 196 docxology + 52 AII public repositories (240 primary, 8 forks).
 
@@ -363,7 +363,7 @@ WORKS AND PUBLICATIONS (253)
 [226] 2026 | Paper | antropy: native multidimensional entropy and configurable complexity analysis | Zenodo | 10.5281/zenodo.23306200
 [227] 2026 | Paper | Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision | Zenodo | 10.5281/zenodo.23397452
 [228] 2026 | Paper | Active Assembly Theory and Practice | Zenodo | 10.5281/zenodo.23484107
-[229] 2026 | Paper | Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness | Zenodo | 10.5281/zenodo.23402516
+[229] 2026 | Paper | Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness | Zenodo | 10.5281/zenodo.24638641
 [230] 2026 | Paper | Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics | PhilPapers (preprint) | https://philpapers.org/rec/MUEFOC
 [231] 2026 | Paper | Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method | Zenodo | 10.5281/zenodo.22409418
 [232] 2026 | Paper | GNN-based active inference for Battleship | Zenodo | 10.5281/zenodo.23670187
@@ -494,7 +494,7 @@ docxology/antropy | Python | https://github.com/docxology/antropy | Configurable
 docxology/active_inference_meta_pragmatic | HTML | https://github.com/docxology/active_inference_meta_pragmatic | Meta-pragmatic active inference with executable GNN models, exact categorical inference and bounded synthetic sensor/action studies · Citation DOI · Release v1.0.1 | paper: papers/2026_ActiveInferenceAs/ | zenodo: https://doi.org/10.5281/zenodo.23397452
 docxology/ActiveInferenceSynthetic | Python | https://github.com/docxology/ActiveInferenceSynthetic | Executable teaching paper with numerical demonstrations, selected Lean proofs and a twenty-minute lecture; public distribution 0.6.1 retains scientific package 0.5.0 · Citation DOI | paper: papers/2026_ActiveInferenceSynthetic/ | zenodo: https://doi.org/10.5281/zenodo.23321280
 docxology/active_assembly_theory_and_practice | Python | https://github.com/docxology/active_assembly_theory_and_practice | Assembly-to-inference research with authored fixtures, executable generative models, and bounded source-contract validation · Citation DOI · GitHub release v0.1.0 | paper: papers/2026_ActiveAssemblyTheory/ | zenodo: https://doi.org/10.5281/zenodo.23484107
-docxology/thanks_for_nothing | HTML | https://github.com/docxology/thanks_for_nothing | Finite-model research on gratitude, absence and model revisability; synthetic results retain explicit human and clinical validation limits · Citation DOI · GitHub release v0.11.1 | paper: papers/2026_ThanksNothing/ | zenodo: https://doi.org/10.5281/zenodo.23402516
+docxology/thanks_for_nothing | HTML | https://github.com/docxology/thanks_for_nothing | Finite-model research on gratitude, absence and model revisability; synthetic results retain explicit human and clinical validation limits · Citation DOI · GitHub release v0.11.1 · Zenodo | paper: papers/2026_ThanksNothing/ | zenodo: https://doi.org/10.5281/zenodo.23402516
 docxology/Blakean_Entomology | Python | https://github.com/docxology/Blakean_Entomology | Blakean literary ecology — copy-specific readings and a bounded, source-role-aware concordance; retrieval candidates remain distinct from contextual judgments · Citation DOI · Manuscript release v1.0.0 | paper: papers/2026_BlakeanEntomology/ | zenodo: https://doi.org/10.5281/zenodo.23900582
 docxology/Blakean_Federalism | Python | https://github.com/docxology/Blakean_Federalism | Composition without capture — Blake close reading and constructed institutional/timing cases with explicit empirical limits · Citation DOI · Manuscript release v1.0.0 | paper: papers/2026_StatesChange/ | zenodo: https://doi.org/10.5281/zenodo.23900616
 docxology/blake_bimetalism | TeX | https://github.com/docxology/blake_bimetalism | William Blake, Bimetallic Meta-stability, and the Architecture of Value — manuscript source · Citation DOI | paper: papers/2026_Bimetalism/ | zenodo: https://doi.org/10.5281/zenodo.19335195

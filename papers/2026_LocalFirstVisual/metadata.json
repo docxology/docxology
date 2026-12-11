@@ -69,11 +69,11 @@
   "github_release_url": "https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
   "release_tag": "v1.0.0",
   "release_name": "docxology-art v1.0.0",
-  "pdf_sha256": "b774b69fdc3097f568ace3d48a9599b9738579498b736f95531657371bdbe339",
+  "pdf_sha256": "",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-11T03:10:54Z"
+  "checked_at": "2026-12-11T21:11:00Z"
 }
