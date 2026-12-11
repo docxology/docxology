@@ -24,6 +24,11 @@ The safest default is: **scan live sources, inspect the report, apply only stron
 - [`code/orchestrators/check_zenodo_uncatalogued.py`](../../code/orchestrators/check_zenodo_uncatalogued.py) reports Zenodo records for [reviewed intake](#zenodo-only-publications) even when no release pairing exists.
 - GitHub releases provide source-repository and release context. Zenodo records provide DOI, archival metadata, record URLs, and downloadable PDFs.
 - Strong `create_new` and `update_existing` actions may be applied automatically with `--apply`.
+- A strong pair whose GitHub repository is listed in
+  [`data/repository-exclusions.json`](../../data/repository-exclusions.json) is
+  classified as `needs_review`, never auto-created or auto-updated. The
+  recorded profile/website/test/mirror/fork decision controls what happens next;
+  it is not permission to add a new bibliography row.
 - `needs_review` actions are review-only. Do not auto-apply them without manual curation.
 - Same-title / same-GitHub-release Zenodo versions update the existing row instead of creating duplicate bibliography entries.
 - **Canonical citation DOI = the DOI in `pages/BIBLIOGRAPHY.md`.** This is normally Zenodo's *concept* DOI (which resolves to the latest version), but a deliberately distinct work may use a version DOI to remain unique. Mirror that selected citation DOI in `metadata.json` as `doi`; retain a version/download record separately as optional `artifact_doi` and `artifact_doi_url`. Never replace the bibliography citation DOI merely because an artifact record has a different DOI.

@@ -105,6 +105,10 @@ KNOWN_STALE_RECORD_IDS = {
     "24625811",  # template_bioinformatics_project v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
     "24638642",  # thanks_for_nothing v0.11.1 GitHub-Zenodo automated integration archive duplicating kept paper row #229 (concept 10.5281/zenodo.23402516).
     "25024480",  # Journal_Utilities "export-plaintext" software archive; SOFTWARE.md cites concept 10.5281/zenodo.7752714; standalone software with no bibliography paper row.
+    "25071355",  # Active Computeference 1.0.0 software archive for paper #257; the source repository is private, so the public paper row remains canonical and no software-catalog row is inferred.
+    "25025891",  # Journal_Utilities corpus-full-json software release under concept 10.5281/zenodo.7752714; the existing software row is canonical and no bibliography row is created.
+    "25025726",  # GNN Battleship v0.5.0 version archive whose file set differs from the retained 0.5.0 paper deposit; keep the existing paper/software rows and review any replacement edition before changing metadata.
+    "25024886",  # Agentic Energy 0.1.0 software release under concept 10.5281/zenodo.25024885; the software row is canonical and no bibliography row is created.
 }
 
 # Software-typed self-archives of excluded infrastructure repositories (such as

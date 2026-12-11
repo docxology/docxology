@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "evidence_kind": "Review of retained exact-candidate hosted Lighthouse diagnostics",
+  "candidate_commit": "606088ad7508d2a7c0cf6273045ddc83bffa92fd",
+  "workflow_run": "https://github.com/docxology/docxology/actions/runs/48866836764",
+  "artifact_name": "lighthouse-606088ad7508d2a7c0cf6273045ddc83bffa92fd",
+  "tool_version": "13.4.1",
+  "scope": "Twelve configured lane pages; one observed run per page on a shared GitHub-hosted runner. The Pages workflow checked fixture compression parity before these measurements.",
+  "pages": [
+    {
+      "page": "404.html",
+      "artifact_path": "404.html/run-01.json",
+      "sha256": "745bccf2fc409d04607a0ac8a225e8175fcd1a22b73cd86e66205e7ce522c771",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 66
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "art.html",
+      "artifact_path": "art.html/run-01.json",
+      "sha256": "0cfd8a781c98a15f1398ffbdb15073d8ea935a7ce2c2819544a488ea941a3f64",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "collections.html",
+      "artifact_path": "collections.html/run-01.json",
+      "sha256": "dd8c2d2aa67143463279d5af44c380c140a1ee7b266ac34c431e1ea31d375be2",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "index.html",
+      "artifact_path": "index.html/run-01.json",
+      "sha256": "da113daf66be5ed5c11cec8b025842ef327330f3f27ab02354a7bd826635bef3",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 39
+    },
+    {
+      "page": "lab.html",
+      "artifact_path": "lab.html/run-01.json",
+      "sha256": "56876c92df1e5606b531ae24450329644b4edbfc35f9be2895515c2cde006879",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "publications.html",
+      "artifact_path": "publications.html/run-01.json",
+      "sha256": "f0f7dd540591391410aa5f0b8743e766a0074324fb2230f32cdd3c027df0bf89",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 9
+    },
+    {
+      "page": "research-map.html",
+      "artifact_path": "research-map.html/run-01.json",
+      "sha256": "dd17c82ac868a511a13402a8bdf520abd72f9f92fcd50517865f037decaed4a5",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "search.html",
+      "artifact_path": "search.html/run-01.json",
+      "sha256": "fd9b4a576ce264ab4761e584363af341e31b01543dab48e3a95316eebae8b523",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "trails.html",
+      "artifact_path": "trails.html/run-01.json",
+      "sha256": "eef722405fa04a2b2739f255e4dbb57cd23967b4fa5b3586d3d6f45346f4bd3a",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "videos/institute--39CESDAfLM.html",
+      "artifact_path": "videos--institute--39CESDAfLM.html/run-01.json",
+      "sha256": "4723a5a19df5b67967752863c948b37598124dd93bb0f088c9ebd925efaf8fa3",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    },
+    {
+      "page": "videos.html",
+      "artifact_path": "videos.html/run-01.json",
+      "sha256": "0fd3acacbce838d708bf4b13e875c590bf66e7a7eccb8d6c85375ca152926bb3",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 85
+    },
+    {
+      "page": "works/Friedman2015CommentaryPortugueseCryptoJews106.html",
+      "artifact_path": "works--Friedman2015CommentaryPortugueseCryptoJews106.html/run-01.json",
+      "sha256": "947ca5223abda09844dbebcb7dc002314eba67e34e811f5a23dcafbe6c70c502",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "total_blocking_time_ms": 0
+    }
+  ],
+  "summary": {
+    "pages": 12,
+    "performance_min": 99,
+    "performance_max": 100,
+    "accessibility_min": 100,
+    "seo_min_excluding_404": 100,
+    "total_blocking_time_max_ms": 85
+  },
+  "decisions": [
+    {
+      "subject": "404 SEO exception",
+      "decision": "retain",
+      "reason": "404.html deliberately carries its own no-index/error-page policy; its SEO 66 is an intentional exception, not a degraded indexable page."
+    },
+    {
+      "subject": "art and video startup",
+      "decision": "retain current implementation",
+      "reason": "The exact candidate remains at performance 100 for art and 99 for both video pages, with total blocking time no higher than 85 ms."
+    }
+  ],
+  "limits": [
+    "Scores are observations for this candidate, artifact, and shared runner; they are not universal guarantees.",
+    "The report does not replace the separate exact-SHA live-site verification, browser interaction evidence, human visual review, or full release attestation.",
+    "No performance or accessibility floor was weakened."
+  ]
+}
