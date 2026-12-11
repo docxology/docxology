@@ -64,9 +64,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.2](https://github.com/docxology/template-pitch-deck/releases/tag/v1.0.2)
 - DOI: [10.5281/zenodo.21281509](https://doi.org/10.5281/zenodo.21281509)
 - Zenodo record: [https://zenodo.org/records/21281509](https://zenodo.org/records/21281509)
-- PDF: [Friedman_2026_Templatepitchdeck_66941950.pdf](Friedman_2026_Templatepitchdeck_66941950.pdf)
-- PDF: [template_template_pitch_long.pdf](template_template_pitch_long.pdf)
-- PDF: [template_template_pitch_medium.pdf](template_template_pitch_medium.pdf)
+- PDF: [Friedman_2026_Templatepitchdeck_66941950.pdf](https://docxology.github.io/media/papers/2026_TemplatePitchDeck/Friedman_2026_Templatepitchdeck_66941950.pdf)
+- PDF: [template_template_pitch_long.pdf](https://docxology.github.io/media/papers/2026_TemplatePitchDeck/template_template_pitch_long.pdf)
+- PDF: [template_template_pitch_medium.pdf](https://docxology.github.io/media/papers/2026_TemplatePitchDeck/template_template_pitch_medium.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21281509)
 
 ## Citation

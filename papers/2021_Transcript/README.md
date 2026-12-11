@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.5797040](https://doi.org/10.5281/zenodo.5797040)
 - Artifact DOI: [10.5281/zenodo.5797072](https://doi.org/10.5281/zenodo.5797072)
 - Zenodo record: [https://zenodo.org/records/5797072](https://zenodo.org/records/5797072)
-- PDF: [v2 - Karl Friston, Applied Active Inference Symposium, ActInfLab, June 21, 2021.pdf](v2%20-%20Karl%20Friston%2C%20Applied%20Active%20Inference%20Symposium%2C%20ActInfLab%2C%20June%2021%2C%202021.pdf)
+- PDF: [v2 - Karl Friston, Applied Active Inference Symposium, ActInfLab, June 21, 2021.pdf](https://docxology.github.io/media/papers/2021_Transcript/v2%20-%20Karl%20Friston%2C%20Applied%20Active%20Inference%20Symposium%2C%20ActInfLab%2C%20June%2021%2C%202021.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/5797072)
 
 ## Citation

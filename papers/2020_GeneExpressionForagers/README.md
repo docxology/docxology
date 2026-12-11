@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1038/s42003-020-0813-8](https://doi.org/10.1038/s42003-020-0813-8)
-- PDF: [2020_GeneExpressionForagers.pdf](2020_GeneExpressionForagers.pdf)
+- PDF: [2020_GeneExpressionForagers.pdf](https://docxology.github.io/media/papers/2020_GeneExpressionForagers/2020_GeneExpressionForagers.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

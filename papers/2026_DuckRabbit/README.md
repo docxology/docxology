@@ -81,7 +81,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.5.0](https://github.com/docxology/DuckRabbit/releases/tag/v0.5.0)
 - DOI: [10.5281/zenodo.21419693](https://doi.org/10.5281/zenodo.21419693)
 - Zenodo record: [https://zenodo.org/records/21419693](https://zenodo.org/records/21419693)
-- PDF: [Friedman_2026_Duckrabbit_3afefaee.pdf](Friedman_2026_Duckrabbit_3afefaee.pdf)
+- PDF: [Friedman_2026_Duckrabbit_3afefaee.pdf](https://docxology.github.io/media/papers/2026_DuckRabbit/Friedman_2026_Duckrabbit_3afefaee.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21419693)
 
 ## Citation

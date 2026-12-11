@@ -29,7 +29,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- PDF: [2024_CurioCards.pdf](2024_CurioCards.pdf)
+- PDF: [2024_CurioCards.pdf](https://docxology.github.io/media/papers/2024_CurioCards/2024_CurioCards.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

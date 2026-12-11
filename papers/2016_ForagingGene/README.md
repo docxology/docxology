@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1098/rspb.2016.0841](https://doi.org/10.1098/rspb.2016.0841)
-- PDF: [2016_ForagingGene.pdf](2016_ForagingGene.pdf)
+- PDF: [2016_ForagingGene.pdf](https://docxology.github.io/media/papers/2016_ForagingGene/2016_ForagingGene.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

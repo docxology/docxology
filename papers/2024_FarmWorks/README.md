@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.13754585](https://doi.org/10.5281/zenodo.13754585)
 - Zenodo record: [https://zenodo.org/records/13754585](https://zenodo.org/records/13754585)
-- PDF: [2024_FarmWorks.pdf](2024_FarmWorks.pdf)
+- PDF: [2024_FarmWorks.pdf](https://docxology.github.io/media/papers/2024_FarmWorks/2024_FarmWorks.pdf)
 - PDF download: [FarmWorks_v1_9-12-2024.pdf](https://zenodo.org/api/records/13754586/files/FarmWorks_v1_9-12-2024.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/13754585)
 

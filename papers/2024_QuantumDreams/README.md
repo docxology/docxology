@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.10798144](https://doi.org/10.5281/zenodo.10798144)
 - Zenodo record: [https://zenodo.org/records/10798144](https://zenodo.org/records/10798144)
-- PDF: [2024_QuantumDreams.pdf](2024_QuantumDreams.pdf)
+- PDF: [2024_QuantumDreams.pdf](https://docxology.github.io/media/papers/2024_QuantumDreams/2024_QuantumDreams.pdf)
 - PDF download: [FourFoldFields _Friedman_Tickles_v1_3-8-2024.pdf](https://zenodo.org/api/records/10798145/files/FourFoldFields%20_Friedman_Tickles_v1_3-8-2024.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/10798144)
 

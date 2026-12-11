@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3389/fgene.2015.00261](https://doi.org/10.3389/fgene.2015.00261)
-- PDF: [2015_CryptoJews.pdf](2015_CryptoJews.pdf)
+- PDF: [2015_CryptoJews.pdf](https://docxology.github.io/media/papers/2015_CryptoJews/2015_CryptoJews.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

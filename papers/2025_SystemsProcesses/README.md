@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.17138223](https://doi.org/10.5281/zenodo.17138223)
 - Zenodo record: [https://zenodo.org/records/17138223](https://zenodo.org/records/17138223)
-- PDF: [2025_SystemsProcesses.pdf](2025_SystemsProcesses.pdf)
+- PDF: [2025_SystemsProcesses.pdf](https://docxology.github.io/media/papers/2025_SystemsProcesses/2025_SystemsProcesses.pdf)
 - PDF download: [Len-Troncale_DAF_9-17-2025.pdf](https://zenodo.org/api/records/17138224/files/Len-Troncale_DAF_9-17-2025.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/17138223)
 

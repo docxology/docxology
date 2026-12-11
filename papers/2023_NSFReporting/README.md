@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.10160656](https://doi.org/10.5281/zenodo.10160656)
 - Zenodo record: [https://zenodo.org/records/10160656](https://zenodo.org/records/10160656)
-- PDF: [2023_NSFReporting.pdf](2023_NSFReporting.pdf)
+- PDF: [2023_NSFReporting.pdf](https://docxology.github.io/media/papers/2023_NSFReporting/2023_NSFReporting.pdf)
 - PDF download: [Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing (1).pdf](https://zenodo.org/api/records/10160657/files/Enhanced%20NSF%20Postdoctoral%20Reporting%20via%20Synthetic%20Intelligence%20Language%20Processing%20%281%29.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/10160656)
 

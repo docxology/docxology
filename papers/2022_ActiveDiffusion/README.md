@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7443847](https://doi.org/10.5281/zenodo.7443847)
 - Zenodo record: [https://zenodo.org/records/7443847](https://zenodo.org/records/7443847)
-- PDF: [2022_ActiveDiffusion.pdf](2022_ActiveDiffusion.pdf)
+- PDF: [2022_ActiveDiffusion.pdf](https://docxology.github.io/media/papers/2022_ActiveDiffusion/2022_ActiveDiffusion.pdf)
 - PDF download: [Active Diffusion Catechism.pdf](https://zenodo.org/api/records/7443848/files/Active%20Diffusion%20Catechism.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7443847)
 

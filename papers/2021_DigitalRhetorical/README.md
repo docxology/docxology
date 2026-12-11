@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.5573946](https://doi.org/10.5281/zenodo.5573946)
 - Zenodo record: [https://zenodo.org/records/5573946](https://zenodo.org/records/5573946)
-- PDF: [2021_DigitalRhetorical.pdf](2021_DigitalRhetorical.pdf)
+- PDF: [2021_DigitalRhetorical.pdf](https://docxology.github.io/media/papers/2021_DigitalRhetorical/2021_DigitalRhetorical.pdf)
 - PDF download: [ECOMEME v1.1.pdf](https://zenodo.org/api/records/5573947/files/ECOMEME%20v1.1.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/5573946)
 

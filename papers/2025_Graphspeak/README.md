@@ -32,7 +32,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.14737156](https://doi.org/10.5281/zenodo.14737156)
 - Artifact DOI: [10.5281/zenodo.14737157](https://doi.org/10.5281/zenodo.14737157)
 - Zenodo record: [https://zenodo.org/records/14737157](https://zenodo.org/records/14737157)
-- PDF: [graph.pdf](graph.pdf)
+- PDF: [graph.pdf](https://docxology.github.io/media/papers/2025_Graphspeak/graph.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14737157)
 
 ## Citation

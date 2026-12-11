@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.13999298](https://doi.org/10.5281/zenodo.13999298)
 - Zenodo record: [https://zenodo.org/records/13999298](https://zenodo.org/records/13999298)
-- PDF: [2018_MVEE.pdf](2018_MVEE.pdf)
+- PDF: [2018_MVEE.pdf](https://docxology.github.io/media/papers/2018_MVEE/2018_MVEE.pdf)
 - PDF download: [MVEE_2018.pdf](https://zenodo.org/api/records/13999299/files/MVEE_2018.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/13999298)
 

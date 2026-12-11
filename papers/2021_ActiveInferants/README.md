@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3389/fnbeh.2021.647732](https://doi.org/10.3389/fnbeh.2021.647732)
-- PDF: [2021_ActiveInferants.pdf](2021_ActiveInferants.pdf)
+- PDF: [2021_ActiveInferants.pdf](https://docxology.github.io/media/papers/2021_ActiveInferants/2021_ActiveInferants.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

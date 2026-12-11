@@ -3,9 +3,10 @@
 
 This is technical deployment evidence, not the human-reviewed release
 attestation. It checks the exact hosted manifest, every work page, critical
-shared assets, every archived paper PDF's HEAD contract, three archive PDF
-hashes, and every reserved Scholar PDF alias's exact bytes and media type.
-The receipt is intended for an Actions artifact, never a source-tree rewrite.
+shared assets, every archived paper PDF's HEAD contract when present, three
+archive PDF hashes, every reserved Scholar PDF alias's exact bytes and media
+type, and a bounded sample of paper PDFs on the declared media plane. The
+receipt is intended for an Actions artifact, never a source-tree rewrite.
 """
 
 from __future__ import annotations
@@ -214,10 +215,15 @@ def verify_file(
 
 
 def scholar_pdf_contracts(manifest: dict, by_path: dict) -> list[dict]:
-    """Bind every reserved web copy to its included original and required GET."""
+    """Bind every reserved web copy to its source record and required GET."""
     declared = manifest.get("projected_scholar_pdfs", [])
     if not isinstance(declared, list):
         raise ValueError("invalid Scholar PDF manifest records")
+    media_records = {
+        item.get("path"): item
+        for item in (manifest.get("media_plane") or {}).get("files", [])
+        if isinstance(item, dict)
+    }
     copies = {}
     total = 0
     for record in declared:
@@ -245,6 +251,17 @@ def scholar_pdf_contracts(manifest: dict, by_path: dict) -> list[dict]:
             raise ValueError("invalid Scholar PDF source path") from exc
         for required in (path, source_path):
             item = by_path.get(required)
+            if item is None and required == source_path:
+                media_item = media_records.get(required)
+                if (
+                    media_item is None
+                    or type(media_item.get("bytes")) is not int
+                    or any(media_item.get(key) != record[key] for key in ("bytes", "sha256"))
+                ):
+                    raise ValueError(
+                        "Scholar PDF alias source must be included or recorded in media_plane"
+                    )
+                continue
             if (
                 item is None
                 or type(item.get("bytes")) is not int
@@ -261,6 +278,47 @@ def scholar_pdf_contracts(manifest: dict, by_path: dict) -> list[dict]:
     if hosted != copies.keys() or total > PILOT_BYTE_LIMIT:
         raise ValueError("Scholar PDF membership or reservation budget mismatch")
     return [copies[path] for path in sorted(copies)]
+
+
+def media_acceptance_plan(manifest: dict) -> tuple[str, list[dict]]:
+    """Return the media origin and a deterministic sample of omitted paper PDFs."""
+    plane = manifest.get("media_plane")
+    if plane is None:
+        return "", []
+    if not isinstance(plane, dict):
+        raise ValueError("invalid media_plane manifest record")
+    base = plane.get("base_url")
+    if not isinstance(base, str) or not base.startswith("https://"):
+        raise ValueError("media_plane.base_url must be an HTTPS URL")
+    parsed = urlsplit(base)
+    if parsed.username or parsed.password or parsed.query or parsed.fragment:
+        raise ValueError("media_plane.base_url contains unsafe URL components")
+    files = plane.get("files")
+    if not isinstance(files, list) or not files:
+        raise ValueError("media_plane.files must be a non-empty list")
+    records = []
+    for item in files:
+        if not isinstance(item, dict):
+            raise ValueError("invalid media_plane file record")
+        path = safe_path(item.get("path", ""))
+        if not path.startswith("papers/") or not path.lower().endswith(".pdf"):
+            raise ValueError("media_plane file must be a paper PDF")
+        if type(item.get("bytes")) is not int or item["bytes"] <= 0:
+            raise ValueError("media_plane file bytes must be positive")
+        if not isinstance(item.get("sha256"), str) or not re.fullmatch(
+            r"[0-9a-f]{64}", item["sha256"]
+        ):
+            raise ValueError("media_plane file requires a SHA-256")
+        records.append(
+            {
+                "path": path,
+                "bytes": item["bytes"],
+                "sha256": item["sha256"],
+            }
+        )
+    ordered = sorted(records, key=lambda item: item["path"])
+    indices = sorted({0, len(ordered) // 2, len(ordered) - 1})
+    return base.rstrip("/") + "/", [ordered[index] for index in indices]
 
 
 def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]:
@@ -286,7 +344,9 @@ def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]
         for item in files
         if item["path"].startswith("papers/") and item["path"].lower().endswith(".pdf")
     ]
-    if not any(item["path"].startswith("works/") for item in detail_pages) or not pdfs:
+    if not any(item["path"].startswith("works/") for item in detail_pages) or not (
+        pdfs or scholar
+    ):
         raise ValueError("empty work-page or paper-PDF acceptance scope")
     html = sorted(
         detail_pages + [by_path[path] for path in sorted(CRITICAL_PATHS)],
@@ -294,9 +354,14 @@ def acceptance_plan(manifest: dict) -> tuple[list[dict], list[dict], list[dict]]
     )
     # Deterministic samples spread across the archive, independent of filenames.
     ordered_pdfs = sorted(pdfs, key=lambda item: item["path"])
-    samples = [
-        ordered_pdfs[index] for index in sorted({0, len(pdfs) // 2, len(pdfs) - 1})
-    ]
+    samples = (
+        [
+            ordered_pdfs[index]
+            for index in sorted({0, len(ordered_pdfs) // 2, len(ordered_pdfs) - 1})
+        ]
+        if ordered_pdfs
+        else []
+    )
     return html, ordered_pdfs, [*samples, *scholar]
 
 
@@ -334,12 +399,15 @@ def check_deployment(
         "sha256": hashlib.sha256(raw).hexdigest(),
     }
     html, pdfs, samples = acceptance_plan(manifest)
+    media_origin, media_pdfs = media_acceptance_plan(manifest)
     if max_duration <= 0:
         raise ValueError("total deployment deadline must be positive")
     started = time.monotonic()
     deadline = started + max_duration
 
-    def bounded_check(item: dict, *, head: bool = False) -> dict:
+    def bounded_check(
+        item: dict, *, head: bool = False, check_origin: str = origin
+    ) -> dict:
         remaining = deadline - time.monotonic()
         if remaining <= 0:
             return {
@@ -350,7 +418,10 @@ def check_deployment(
                 "error": "Total deployment acceptance deadline exhausted",
             }
         return verify_file(
-            item, head=head, origin=origin, timeout=min(timeout, remaining)
+            item,
+            head=head,
+            origin=check_origin,
+            timeout=min(timeout, remaining),
         )
 
     results = []
@@ -364,7 +435,25 @@ def check_deployment(
                     pool.map(lambda item: bounded_check(item, head=True), pdfs)
                 )
                 sample_results = list(pool.map(bounded_check, samples))
-            results = [hosted, *html_results, *pdf_results, *sample_results]
+                media_results = (
+                    list(
+                        pool.map(
+                            lambda item: bounded_check(
+                                item, check_origin=media_origin
+                            ),
+                            media_pdfs,
+                        )
+                    )
+                    if media_pdfs
+                    else []
+                )
+            results = [
+                hosted,
+                *html_results,
+                *pdf_results,
+                *sample_results,
+                *media_results,
+            ]
         else:
             results = [hosted]
         requests_attempted += sum(result.get("attempted", False) for result in results)
@@ -394,6 +483,7 @@ def check_deployment(
             "sample_pdf_hashes": len(samples)
             - len(manifest.get("projected_scholar_pdfs", [])),
             "scholar_pdf_hashes": len(manifest.get("projected_scholar_pdfs", [])),
+            "media_pdf_hashes": len(media_pdfs),
             "all_artifact_files": False,
             "human_visual_review": False,
             "full_release_attestation": False,

@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.8228934](https://doi.org/10.5281/zenodo.8228934)
 - Artifact DOI: [10.5281/zenodo.8229512](https://doi.org/10.5281/zenodo.8229512)
 - Zenodo record: [https://zenodo.org/records/8229512](https://zenodo.org/records/8229512)
-- PDF: [GuestStream_049-1_transcript.pdf](GuestStream_049-1_transcript.pdf)
+- PDF: [GuestStream_049-1_transcript.pdf](https://docxology.github.io/media/papers/2023_TranscriptActiveInference/GuestStream_049-1_transcript.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/8229512)
 
 ## Citation

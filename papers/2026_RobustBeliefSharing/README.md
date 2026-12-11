@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.21864003](https://doi.org/10.5281/zenodo.21864003)
 - Artifact DOI: [10.5281/zenodo.22149133](https://doi.org/10.5281/zenodo.22149133)
 - Zenodo record: [https://zenodo.org/records/22149133](https://zenodo.org/records/22149133)
-- Historical local PDF: [active_fedference_combined.pdf](active_fedference_combined.pdf)
+- Historical local PDF: [active_fedference_combined.pdf](https://docxology.github.io/media/papers/2026_RobustBeliefSharing/active_fedference_combined.pdf)
 - Current PDF (Zenodo, version 1.1.0): [active_fedference_combined.pdf](https://zenodo.org/api/records/22149133/files/active_fedference_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

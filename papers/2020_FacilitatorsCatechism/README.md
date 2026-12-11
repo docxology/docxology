@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.4062540](https://doi.org/10.5281/zenodo.4062540)
 - Zenodo record: [https://zenodo.org/records/4062540](https://zenodo.org/records/4062540)
-- PDF: [2020_FacilitatorsCatechism.pdf](2020_FacilitatorsCatechism.pdf)
+- PDF: [2020_FacilitatorsCatechism.pdf](https://docxology.github.io/media/papers/2020_FacilitatorsCatechism/2020_FacilitatorsCatechism.pdf)
 - PDF download: [The Facilitators Catechismv2.pdf](https://zenodo.org/api/records/4203765/files/The%20Facilitators%20Catechismv2.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4062540)
 

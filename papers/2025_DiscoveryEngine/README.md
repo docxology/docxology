@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.48550/arXiv.2505.17500](https://doi.org/10.48550/arXiv.2505.17500)
-- PDF: [2025_DiscoveryEngine.pdf](2025_DiscoveryEngine.pdf)
+- PDF: [2025_DiscoveryEngine.pdf](https://docxology.github.io/media/papers/2025_DiscoveryEngine/2025_DiscoveryEngine.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

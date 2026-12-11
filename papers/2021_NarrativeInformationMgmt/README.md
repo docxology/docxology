@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.5565577](https://doi.org/10.5281/zenodo.5565577)
 - Zenodo record: [https://zenodo.org/records/5565577](https://zenodo.org/records/5565577)
-- PDF: [2021_NarrativeInformationMgmt.pdf](2021_NarrativeInformationMgmt.pdf)
+- PDF: [2021_NarrativeInformationMgmt.pdf](https://docxology.github.io/media/papers/2021_NarrativeInformationMgmt/2021_NarrativeInformationMgmt.pdf)
 - PDF download: [NIM21 v1.1.pdf](https://zenodo.org/api/records/5573287/files/NIM21%20v1.1.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/5565577)
 

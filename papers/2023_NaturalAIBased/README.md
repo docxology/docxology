@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.10360056](https://doi.org/10.5281/zenodo.10360056)
 - Artifact DOI: [10.5281/zenodo.10360148](https://doi.org/10.5281/zenodo.10360148)
 - Zenodo record: [https://zenodo.org/records/10360148](https://zenodo.org/records/10360148)
-- PDF: [12-11-2023_Natural_AI_Letter_v1.1.pdf](12-11-2023_Natural_AI_Letter_v1.1.pdf)
+- PDF: [12-11-2023_Natural_AI_Letter_v1.1.pdf](https://docxology.github.io/media/papers/2023_NaturalAIBased/12-11-2023_Natural_AI_Letter_v1.1.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/10360148)
 
 ## Citation

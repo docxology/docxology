@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.31222/osf.io/9nb3u](https://doi.org/10.31222/osf.io/9nb3u)
-- PDF: [2023_OpenScienceSensemaking.pdf](2023_OpenScienceSensemaking.pdf)
+- PDF: [2023_OpenScienceSensemaking.pdf](https://docxology.github.io/media/papers/2023_OpenScienceSensemaking/2023_OpenScienceSensemaking.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

@@ -73,7 +73,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.1](https://github.com/docxology/alphacogant/releases/tag/v1.0.1)
 - DOI: [10.5281/zenodo.20976824](https://doi.org/10.5281/zenodo.20976824)
 - Zenodo record: [https://zenodo.org/records/20976824](https://zenodo.org/records/20976824)
-- PDF: [Friedman_2026_Alphacogant_41efa7a8.pdf](Friedman_2026_Alphacogant_41efa7a8.pdf)
+- PDF: [Friedman_2026_Alphacogant_41efa7a8.pdf](https://docxology.github.io/media/papers/2026_AlphaCOGANT/Friedman_2026_Alphacogant_41efa7a8.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20976824)
 
 ## Citation

@@ -41,8 +41,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20614908](https://doi.org/10.5281/zenodo.20614908)
 - Artifact DOI: [10.5281/zenodo.23419306](https://doi.org/10.5281/zenodo.23419306)
 - Zenodo record: [https://zenodo.org/records/20614908](https://zenodo.org/records/20614908)
-- PDF: [itrace-0.4.1-manuscript.pdf](itrace-0.4.1-manuscript.pdf)
-- PDF: [itrace-manuscript-2026-10-16.pdf](itrace-manuscript-2026-10-16.pdf)
+- PDF: [itrace-0.4.1-manuscript.pdf](https://docxology.github.io/media/papers/2026_ITrace/itrace-0.4.1-manuscript.pdf)
+- PDF: [itrace-manuscript-2026-10-16.pdf](https://docxology.github.io/media/papers/2026_ITrace/itrace-manuscript-2026-10-16.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20614908)
 
 ## Citation

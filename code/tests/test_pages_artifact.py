@@ -549,16 +549,27 @@ def test_manifest_comparison_fields_cover_the_superseded_class():
     assert bpa.manifest_drift_fields(stale, expected) == ["omitted_superseded_reports"]
 
 
+def test_paper_pdfs_are_media_plane_only():
+    assert not bpa.is_published_path(Path("papers/2026_Example/paper.pdf"))
+    assert bpa.is_paper_pdf(Path("papers/2026_Example/paper.pdf"))
+    assert bpa.is_published_path(Path("works/hash.pdf"))
+    assert not bpa.is_paper_pdf(Path("works/hash.pdf"))
+    assert bpa.is_published_path(Path("resume/resume.pdf"))
+
+
 def test_growth_receipt_counts_the_superseded_class():
     payload = {
         "generated_at": "2026-09-11T00:00:00Z",
         "source_commit_at_generation": "source-commit",
         "budget": {"artifact_file_count": 10, "artifact_bytes": 2048},
         "omitted_paper_images": {"count": 2},
+        "omitted_paper_pdfs": {"count": 4, "bytes": 40},
         "omitted_visual_qa_screenshots": {"count": 3, "bytes": 30},
         "omitted_superseded_reports": {"count": 7, "bytes": 70},
     }
     growth = bpa._growth_report_payload(payload)
+    assert growth["omitted_paper_pdf_count"] == 4
+    assert growth["omitted_paper_pdf_bytes"] == 40
     assert growth["omitted_superseded_report_count"] == 7
     assert growth["omitted_superseded_report_bytes"] == 70
 

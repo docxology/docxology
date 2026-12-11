@@ -41,8 +41,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.21750800](https://doi.org/10.5281/zenodo.21750800)
 - Artifact DOI: [10.5281/zenodo.21750801](https://doi.org/10.5281/zenodo.21750801)
 - Zenodo record: [https://zenodo.org/records/21750800](https://zenodo.org/records/21750800)
-- PDF: [codomyrmex-1.3.0-content.pdf](codomyrmex-1.3.0-content.pdf)
-- PDF: [codomyrmex-1.3.0.pdf](codomyrmex-1.3.0.pdf)
+- PDF: [codomyrmex-1.3.0-content.pdf](https://docxology.github.io/media/papers/2026_Codomyrmex/codomyrmex-1.3.0-content.pdf)
+- PDF: [codomyrmex-1.3.0.pdf](https://docxology.github.io/media/papers/2026_Codomyrmex/codomyrmex-1.3.0.pdf)
 - PDF SHA-256: eda76ad12a50bce01b113894c785e0915b6ba367f5bf67d17c8f586416102b93
 
 ## Citation

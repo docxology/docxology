@@ -251,8 +251,10 @@ class ProjectedPDF:
 
     @property
     def source_url(self):
-        from docxology_tools.paper_artifacts import encoded_path
+        from docxology_tools.paper_artifacts import encoded_path, paper_media_url
 
+        if media_url := paper_media_url(self.repo_root, self.source):
+            return media_url
         return SITE_URL + encoded_path(self.source_pdf)
 
     @property

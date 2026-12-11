@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.5750934](https://doi.org/10.5281/zenodo.5750934)
 - Zenodo record: [https://zenodo.org/records/5750934](https://zenodo.org/records/5750934)
-- PDF: [2021_ModelingConflict.pdf](2021_ModelingConflict.pdf)
+- PDF: [2021_ModelingConflict.pdf](https://docxology.github.io/media/papers/2021_ModelingConflict/2021_ModelingConflict.pdf)
 - PDF download: [AIC v1_2.pdf](https://zenodo.org/api/records/5759807/files/AIC%20v1_2.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/5750934)
 

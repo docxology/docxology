@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.18600040](https://doi.org/10.5281/zenodo.18600040)
 - Zenodo record: [https://zenodo.org/records/18600040](https://zenodo.org/records/18600040)
-- PDF: [2026_DoorsOfPerception.pdf](2026_DoorsOfPerception.pdf)
+- PDF: [2026_DoorsOfPerception.pdf](https://docxology.github.io/media/papers/2026_DoorsOfPerception/2026_DoorsOfPerception.pdf)
 - PDF download: [blake_active_inference_DAF_v1_2-12-2026.pdf](https://zenodo.org/api/records/18600041/files/blake_active_inference_DAF_v1_2-12-2026.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/18600040)
 

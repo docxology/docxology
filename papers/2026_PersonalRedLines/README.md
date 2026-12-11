@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.24069255](https://doi.org/10.5281/zenodo.24069255)
 - Zenodo record: [https://zenodo.org/records/21754239](https://zenodo.org/records/21754239)
-- PDF: [red_line_combined.pdf](red_line_combined.pdf)
+- PDF: [red_line_combined.pdf](https://docxology.github.io/media/papers/2026_PersonalRedLines/red_line_combined.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21754239)
 
 ## Citation

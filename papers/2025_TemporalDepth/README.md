@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3389/fpsyg.2025.1585315](https://doi.org/10.3389/fpsyg.2025.1585315)
-- PDF: [2025_TemporalDepth.pdf](2025_TemporalDepth.pdf)
+- PDF: [2025_TemporalDepth.pdf](https://docxology.github.io/media/papers/2025_TemporalDepth/2025_TemporalDepth.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

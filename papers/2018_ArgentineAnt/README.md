@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1371/journal.pone.0202117](https://doi.org/10.1371/journal.pone.0202117)
-- PDF: [2018_ArgentineAnt.pdf](2018_ArgentineAnt.pdf)
+- PDF: [2018_ArgentineAnt.pdf](https://docxology.github.io/media/papers/2018_ArgentineAnt/2018_ArgentineAnt.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

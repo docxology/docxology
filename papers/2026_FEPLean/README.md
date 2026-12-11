@@ -35,9 +35,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.19699233](https://doi.org/10.5281/zenodo.19699233)
 - Artifact DOI: [10.5281/zenodo.23607007](https://doi.org/10.5281/zenodo.23607007)
 - Zenodo record: [https://zenodo.org/records/23607007](https://zenodo.org/records/23607007)
-- PDF: [FEP_Formal-2.1.0.pdf](FEP_Formal-2.1.0.pdf)
-- PDF: [fep-lean-manuscript-1.1.0.pdf](fep-lean-manuscript-1.1.0.pdf)
-- PDF: [fep_lean-v1.6.0.pdf](fep_lean-v1.6.0.pdf)
+- PDF: [FEP_Formal-2.1.0.pdf](https://docxology.github.io/media/papers/2026_FEPLean/FEP_Formal-2.1.0.pdf)
+- PDF: [fep-lean-manuscript-1.1.0.pdf](https://docxology.github.io/media/papers/2026_FEPLean/fep-lean-manuscript-1.1.0.pdf)
+- PDF: [fep_lean-v1.6.0.pdf](https://docxology.github.io/media/papers/2026_FEPLean/fep_lean-v1.6.0.pdf)
 - PDF SHA-256: ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953
 
 ## Citation

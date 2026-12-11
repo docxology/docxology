@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.7377255](https://doi.org/10.5281/zenodo.7377255)
 - Zenodo record: [https://zenodo.org/records/7377255](https://zenodo.org/records/7377255)
-- PDF: [2022_MirrorTest.pdf](2022_MirrorTest.pdf)
+- PDF: [2022_MirrorTest.pdf](https://docxology.github.io/media/papers/2022_MirrorTest/2022_MirrorTest.pdf)
 - PDF download: [Predictive Processing Interpretation of the Mirror Test.pdf](https://zenodo.org/api/records/7377256/files/Predictive%20Processing%20Interpretation%20of%20the%20Mirror%20Test.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7377255)
 

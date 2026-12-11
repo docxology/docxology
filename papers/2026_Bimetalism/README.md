@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.19335195](https://doi.org/10.5281/zenodo.19335195)
 - Zenodo record: [https://zenodo.org/records/19335195](https://zenodo.org/records/19335195)
-- PDF: [Blake_Bimetalism_DAF_v1_04032026.pdf](Blake_Bimetalism_DAF_v1_04032026.pdf)
+- PDF: [Blake_Bimetalism_DAF_v1_04032026.pdf](https://docxology.github.io/media/papers/2026_Bimetalism/Blake_Bimetalism_DAF_v1_04032026.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/19335195)
 
 ## Citation
