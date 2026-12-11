@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-11T16:44:41Z",
+      "generated_at": "2026-12-11T21:12:35Z",
       "path": "data/claims.json",
-      "sha256": "c222dc5e75b9b8256ab69498625206b2c0fe7cf09e3826fc3018744aade883af",
+      "sha256": "763d759f3b35f943ee4f50f11a0be5e55181653db26d4dc8df89d1622a82c5c7",
       "source_commit": null
     },
     "doi_role_review": {
@@ -27,9 +27,9 @@
       "source_commit": null
     },
     "paired_publications": {
-      "generated_at": "2026-12-11T03:28:30Z",
+      "generated_at": "2026-12-11T21:11:01Z",
       "path": "reports/paired_publications_2026-12-11.json",
-      "sha256": "339104e97db4636c5d7a9ca78d855c6f163fd15e5f15450784a681b59c5e33dd",
+      "sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
       "source_commit": null
     },
     "previous_public_source_snapshot": {
@@ -57,9 +57,9 @@
       "source_commit": "3f79ac8e76d57f50045594279a9e747e75b36f21"
     },
     "repository_classification": {
-      "generated_at": "2026-12-11T03:19:46Z",
+      "generated_at": "2026-12-11T21:16:36Z",
       "path": "data/repository-classification.json",
-      "sha256": "202063e951e20c8004947173c325bfb6e0f6c02b3287e90f9641dc0f0910e7e9",
+      "sha256": "4938723c0731f89d1a24052cd404cd1ce16bba7732552f2bc3d9b8468551a1a0",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -4877,7 +4877,7 @@
         "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.23380253",
-        "folder": "2026_RealizingEmptiness2",
+        "folder": "2026_RealizingEmptiness",
         "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.0.0",
         "github_repo": "docxology/realizing_emptiness",
         "historical_supersession": {},
@@ -4903,7 +4903,7 @@
         "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.23380253",
-        "folder": "2026_RealizingEmptiness2",
+        "folder": "2026_RealizingEmptiness",
         "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.1.0",
         "github_repo": "docxology/realizing_emptiness",
         "historical_supersession": {},
@@ -4929,7 +4929,7 @@
         "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.23380253",
-        "folder": "2026_RealizingEmptiness2",
+        "folder": "2026_RealizingEmptiness",
         "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.2.0",
         "github_repo": "docxology/realizing_emptiness",
         "historical_supersession": {},
@@ -4955,7 +4955,7 @@
         "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.23380253",
-        "folder": "2026_RealizingEmptiness2",
+        "folder": "2026_RealizingEmptiness",
         "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v2.0.0",
         "github_repo": "docxology/realizing_emptiness",
         "historical_supersession": {},
@@ -4981,7 +4981,7 @@
         "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.23380253",
-        "folder": "2026_RealizingEmptiness2",
+        "folder": "2026_RealizingEmptiness",
         "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v3.0.0",
         "github_repo": "docxology/realizing_emptiness",
         "historical_supersession": {},
@@ -11583,6 +11583,32 @@
         "action_type": "needs_review",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24352379",
+        "folder": "2026_PyCIPro",
+        "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
+        "github_repo": "docxology/py-CIPro",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_PyCIPro: changing abstract requires explicit provenance review",
+        "release_tag": "v0.9.3",
+        "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
+        "zenodo_record_url": "https://zenodo.org/records/24352379"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24352379:https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.24508082",
         "folder": "2026_CascadianSynergetics",
@@ -12753,6 +12779,136 @@
         "action_type": "needs_review",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24688362",
+        "folder": "2026_PersistenceLinkageModel",
+        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
+        "github_repo": "docxology/docxology",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+        "release_tag": "v2026.12.08",
+        "title": "Persistence-linkage model: code and results",
+        "zenodo_record_url": "https://zenodo.org/records/24688362"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24688362:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24690125",
+        "folder": "2026_FrontierStudio",
+        "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+        "github_repo": "docxology/Frontier_Studio",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_FrontierStudio: changing abstract requires explicit provenance review",
+        "release_tag": "v0.1.0",
+        "title": "Frontier Studio: One Simulation, Three Views, and a Reveal That Rewards Exploration",
+        "zenodo_record_url": "https://zenodo.org/records/24690125"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24690125:https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24690127",
+        "folder": "2026_FrontierHandbook",
+        "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+        "github_repo": "docxology/Frontier_Studio",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_FrontierHandbook: changing abstract requires explicit provenance review",
+        "release_tag": "v0.1.0",
+        "title": "The Frontier Handbook: A Storybook for Playing the Reveal",
+        "zenodo_record_url": "https://zenodo.org/records/24690127"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24690127:https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24796566",
+        "folder": "2026_H3Dymaxion",
+        "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
+        "github_repo": "docxology/h3-dymaxion",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_H3Dymaxion: changing abstract requires explicit provenance review",
+        "release_tag": "manuscript-v1",
+        "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+        "zenodo_record_url": "https://zenodo.org/records/24796566"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24796566:https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24803914",
+        "folder": "2026_FOLIO",
+        "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
+        "github_repo": "docxology/FOLIO",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_FOLIO: changing abstract requires explicit provenance review",
+        "release_tag": "manuscript-v1",
+        "title": "FOLIO for Exact Citation and Traceable Review",
+        "zenodo_record_url": "https://zenodo.org/records/24803914"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24803914:https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.24803914",
         "folder": "2026_FOLIO",
@@ -12909,6 +13065,32 @@
         "action_type": "needs_review",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24837981",
+        "folder": "2026_ActiveCardference",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
+        "github_repo": "ActiveInferenceInstitute/Active_Cardference",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_ActiveCardference: changing abstract requires explicit provenance review",
+        "release_tag": "paper-v1",
+        "title": "Active Inference at the Card Table",
+        "zenodo_record_url": "https://zenodo.org/records/24837981"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24837981:https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.24837995",
         "folder": "2026_ActiveChessference",
@@ -12949,6 +13131,32 @@
       },
       "category": "ambiguous_doi_change",
       "id": "paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v2",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24837995",
+        "folder": "2026_ActiveChessference",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
+        "github_repo": "ActiveInferenceInstitute/Active_Chessference",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_ActiveChessference: changing abstract requires explicit provenance review",
+        "release_tag": "paper-v1",
+        "title": "Chess as Generative Models",
+        "zenodo_record_url": "https://zenodo.org/records/24837995"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
       "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
       "sources": [
         "data/paired-publication-decisions.json",
@@ -13039,6 +13247,32 @@
         "action_type": "needs_review",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24910333",
+        "folder": "2026_SEMWEFT",
+        "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
+        "github_repo": "docxology/SEMWEFT",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_SEMWEFT: changing abstract requires explicit provenance review",
+        "release_tag": "v0.20.0",
+        "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+        "zenodo_record_url": "https://zenodo.org/records/24910333"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24910333:https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
         "confidence": "needs_review",
         "doi": "10.5281/zenodo.24948910",
         "folder": "2026_Docxology",
@@ -13046,7 +13280,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.07",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13072,13 +13306,39 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.07.1",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
       },
       "category": "ambiguous_doi_change",
       "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24948910",
+        "folder": "2026_Docxology",
+        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
+        "github_repo": "docxology/docxology",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+        "release_tag": "v2026.12.08",
+        "title": "docxology: Daniel Ari Friedman public research and software index",
+        "zenodo_record_url": "https://zenodo.org/records/24948910"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
       "sources": [
         "data/paired-publication-decisions.json",
@@ -13098,7 +13358,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13124,7 +13384,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.1",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13150,7 +13410,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.2",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13176,7 +13436,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.3",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13202,7 +13462,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.4",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13228,7 +13488,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.5",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -13254,7 +13514,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.6",
         "title": "docxology: Daniel Ari Friedman public research and software index",
         "zenodo_record_url": "https://zenodo.org/records/24948910"
@@ -14034,7 +14294,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.07",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14060,7 +14320,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.07.1",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14086,7 +14346,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.08",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14112,7 +14372,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14138,7 +14398,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.1",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14164,7 +14424,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.2",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14190,7 +14450,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.3",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14216,7 +14476,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.4",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14242,7 +14502,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.5",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14268,7 +14528,7 @@
         "github_repo": "docxology/docxology",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
         "release_tag": "v2026.12.09.6",
         "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
         "zenodo_record_url": "https://zenodo.org/records/25024929"
@@ -14301,6 +14561,32 @@
       },
       "category": "ambiguous_doi_change",
       "id": "paired-publication:10.5281/zenodo.25025725:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.4.0",
+      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "action_type": "needs_review",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.25025725",
+        "folder": "2026_GNNBasedActive",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
+        "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "pre-apply provenance validation requires review: 2026_GNNBasedActive: changing abstract requires explicit provenance review",
+        "release_tag": "v0.5.0",
+        "title": "GNN-based active inference for Battleship",
+        "zenodo_record_url": "https://zenodo.org/records/25025725"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "paired-publication:10.5281/zenodo.25025725:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
       "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
       "sources": [
         "data/paired-publication-decisions.json",
@@ -16316,6 +16602,25 @@
     },
     {
       "candidate": {
+        "acknowledged_reason": "profile_infrastructure",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/.github",
+        "html_url": "https://github.com/docxology/.github",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/.github",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "acknowledged_reason": "fork_not_curated",
         "archived": false,
         "catalog_role": "acknowledged_not_curated",
@@ -16468,41 +16773,22 @@
     },
     {
       "candidate": {
-        "acknowledged_reason": "",
+        "acknowledged_reason": "rename_duplicate",
         "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/.github",
-        "html_url": "https://github.com/docxology/.github",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/.github",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
         "fork": false,
         "full_name": "docxology/template_experiment_tree",
         "html_url": "https://github.com/docxology/template_experiment_tree",
-        "review_status": "defer"
+        "review_status": "acknowledged"
       },
       "category": "repository_classification",
       "id": "repository:docxology/template_experiment_tree",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
       "sources": [
         "data/repository-classification.json"
       ],
-      "status": "deferred"
+      "status": "applied"
     },
     {
       "candidate": {
@@ -17909,6 +18195,32 @@
     },
     {
       "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.20417136",
+        "folder": "2026_ConvergenceAnalysisGradient",
+        "github_release_url": "https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
+        "github_repo": "docxology/template_code_project",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v3.0.0",
+        "title": "Convergence Analysis of Gradient Descent Optimization",
+        "zenodo_record_url": "https://zenodo.org/records/20417136"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.20417136:https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "action_type": "already_reviewed",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
@@ -17927,6 +18239,32 @@
       "category": "zenodo_candidate",
       "id": "paired-publication:10.5281/zenodo.20418904:https://github.com/ActiveInferenceInstitute/policy_entanglement/releases/tag/v1.0.0",
       "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.20419007",
+        "folder": "2026_TemplateApproachReproducible",
+        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
+        "github_repo": "docxology/template_template",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v2.0.0",
+        "title": "A template/ approach to Reproducible Generative Research",
+        "zenodo_record_url": "https://zenodo.org/records/20419007"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.20419007:https://github.com/docxology/template_template/releases/tag/v2.0.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
       "sources": [
         "data/paired-publication-decisions.json",
         "reports/paired_publications_2026-12-11.json"
@@ -19599,6 +19937,32 @@
     },
     {
       "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.21086548",
+        "folder": "2026_DomainLanguageSpecifying",
+        "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
+        "github_repo": "docxology/template_methods_paper",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v2.0.0",
+        "title": "A Domain Language for Specifying Controlled Methods",
+        "zenodo_record_url": "https://zenodo.org/records/21086548"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.21086548:https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "action_type": "already_reviewed",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
@@ -19617,6 +19981,32 @@
       "category": "zenodo_candidate",
       "id": "paired-publication:10.5281/zenodo.21137276:https://github.com/docxology/EntoLaw/releases/tag/v1.0.0",
       "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.21137276",
+        "folder": "2026_EntomologicalLaw",
+        "github_release_url": "https://github.com/docxology/EntoLaw/releases/tag/v1.1.0",
+        "github_repo": "docxology/EntoLaw",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v1.1.0",
+        "title": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon",
+        "zenodo_record_url": "https://zenodo.org/records/21137276"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.21137276:https://github.com/docxology/EntoLaw/releases/tag/v1.1.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
       "sources": [
         "data/paired-publication-decisions.json",
         "reports/paired_publications_2026-12-11.json"
@@ -21731,6 +22121,32 @@
     },
     {
       "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.22833487",
+        "folder": "2026_VioletLine",
+        "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
+        "github_repo": "docxology/violet_line_public",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.5.0",
+        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
+        "zenodo_record_url": "https://zenodo.org/records/22833487"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "action_type": "already_reviewed",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
@@ -22797,6 +23213,242 @@
     },
     {
       "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "The applied-action receipt metadata hash no longer matches the on-disk target.",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24508082",
+        "folder": "2026_CascadianSynergetics",
+        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0",
+        "github_repo": "docxology/Cascadian_Synergetics",
+        "historical_supersession": {
+          "original_action_sha256": "a3734d34cdc03c937f9bf2634b2d9220f4a2df7910530c0585e69ed79944ae9f",
+          "original_metadata_sha256": "89f700a198a6ef9bfe822027aa65e1133143363e289f6d7d64b0636efc6c470d",
+          "state": "historical-superseded",
+          "superseded_by": {
+            "action_sha256": "275a70186a7b2200a34cf88ec60cd7a41a25770a57e37c8e00fd771002cb5422",
+            "doi": "10.5281/zenodo.24508082",
+            "folder": "2026_CascadianSynergetics",
+            "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
+            "github_repo": "docxology/Cascadian_Synergetics",
+            "metadata_sha256": "bf43f257fca16851a82315d1f33995882da5cf5276b4dab1bab3ffb5d7a1d532",
+            "release_tag": "v0.5.1",
+            "zenodo_record_url": "https://zenodo.org/records/24508082"
+          }
+        },
+        "historical_supersession_valid": true,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.4.0",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "zenodo_record_url": "https://zenodo.org/records/24508082"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.24508082:https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0",
+      "reason": "The strong existing-work pairing update has an exact approved historical receipt and was superseded by the current verified release https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1; no further review is required.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "The applied-action receipt metadata hash no longer matches the on-disk target.",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24508082",
+        "folder": "2026_CascadianSynergetics",
+        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0",
+        "github_repo": "docxology/Cascadian_Synergetics",
+        "historical_supersession": {
+          "original_action_sha256": "3f7d8a69891502f1661164a89346aeda056f3d5c141edfbfc954a36c6f3965d5",
+          "original_metadata_sha256": "56cdf753f754855d4f91d63a8e815f87b1b0ae0579ece587c85653749357fa44",
+          "state": "historical-superseded",
+          "superseded_by": {
+            "action_sha256": "275a70186a7b2200a34cf88ec60cd7a41a25770a57e37c8e00fd771002cb5422",
+            "doi": "10.5281/zenodo.24508082",
+            "folder": "2026_CascadianSynergetics",
+            "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
+            "github_repo": "docxology/Cascadian_Synergetics",
+            "metadata_sha256": "bf43f257fca16851a82315d1f33995882da5cf5276b4dab1bab3ffb5d7a1d532",
+            "release_tag": "v0.5.1",
+            "zenodo_record_url": "https://zenodo.org/records/24508082"
+          }
+        },
+        "historical_supersession_valid": true,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.5.0",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "zenodo_record_url": "https://zenodo.org/records/24508082"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.24508082:https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0",
+      "reason": "The strong existing-work pairing update has an exact approved historical receipt and was superseded by the current verified release https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1; no further review is required.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24508082",
+        "folder": "2026_CascadianSynergetics",
+        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
+        "github_repo": "docxology/Cascadian_Synergetics",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.5.1",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "zenodo_record_url": "https://zenodo.org/records/24508082"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.24508082:https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.24638641",
+        "folder": "2026_ThanksNothing",
+        "github_release_url": "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
+        "github_repo": "docxology/thanks_for_nothing",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "same title and GitHub release already exist; update Zenodo version metadata",
+        "release_tag": "v0.11.0",
+        "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+        "zenodo_record_url": "https://zenodo.org/records/24638641"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.24638641:https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.25024929",
+        "folder": "2026_LocalFirstVisual",
+        "github_release_url": "https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
+        "github_repo": "docxology/docxology-art",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v1.0.0",
+        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
+        "zenodo_record_url": "https://zenodo.org/records/25024929"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.25069690",
+        "folder": "2026_ReadingDeclaredResource",
+        "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
+        "github_repo": "docxology/copper_line",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.3.0",
+        "title": "Reading Declared Resource Use and Commitments with Copper Line",
+        "zenodo_record_url": "https://zenodo.org/records/25069690"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/copper_line/releases/tag/v0.3.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.25069692",
+        "folder": "2026_IronLine",
+        "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
+        "github_repo": "docxology/iron_line",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.2.1",
+        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+        "zenodo_record_url": "https://zenodo.org/records/25069692"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/iron_line/releases/tag/v0.2.1",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.25072948",
+        "folder": "2026_OPHFEP_Synergetics",
+        "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
+        "github_repo": "docxology/OPH-FEP-Synergetics",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v0.2.0",
+        "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+        "zenodo_record_url": "https://zenodo.org/records/25072948"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-11.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "action_type": "already_reviewed",
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
@@ -22820,630 +23472,6 @@
         "reports/paired_publications_2026-12-11.json"
       ],
       "status": "applied"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.20417136",
-        "folder": "2026_ConvergenceAnalysisGradient",
-        "github_release_url": "https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
-        "github_repo": "docxology/template_code_project",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v3.0.0",
-        "title": "Convergence Analysis of Gradient Descent Optimization",
-        "zenodo_record_url": "https://zenodo.org/records/20417136"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.20417136:https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.20419007",
-        "folder": "2026_TemplateApproachReproducible",
-        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_template",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v2.0.0",
-        "title": "A template/ approach to Reproducible Generative Research",
-        "zenodo_record_url": "https://zenodo.org/records/20419007"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.20419007:https://github.com/docxology/template_template/releases/tag/v2.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.21086548",
-        "folder": "2026_DomainLanguageSpecifying",
-        "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_methods_paper",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v2.0.0",
-        "title": "A Domain Language for Specifying Controlled Methods",
-        "zenodo_record_url": "https://zenodo.org/records/21086548"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.21086548:https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.21137276",
-        "folder": "2026_EntomologicalLaw",
-        "github_release_url": "https://github.com/docxology/EntoLaw/releases/tag/v1.1.0",
-        "github_repo": "docxology/EntoLaw",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v1.1.0",
-        "title": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon",
-        "zenodo_record_url": "https://zenodo.org/records/21137276"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.21137276:https://github.com/docxology/EntoLaw/releases/tag/v1.1.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "The applied-action receipt metadata hash no longer matches the on-disk target.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.22833487",
-        "folder": "2026_VioletLine",
-        "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-        "github_repo": "docxology/violet_line_public",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.5.0",
-        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
-        "zenodo_record_url": "https://zenodo.org/records/22833487"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: The applied-action receipt metadata hash no longer matches the on-disk target.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24352379",
-        "folder": "2026_PyCIPro",
-        "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
-        "github_repo": "docxology/py-CIPro",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.9.3",
-        "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
-        "zenodo_record_url": "https://zenodo.org/records/24352379"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24352379:https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24508082",
-        "folder": "2026_CascadianSynergetics",
-        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0",
-        "github_repo": "docxology/Cascadian_Synergetics",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.4.0",
-        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
-        "zenodo_record_url": "https://zenodo.org/records/24508082"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24508082:https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24508082",
-        "folder": "2026_CascadianSynergetics",
-        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0",
-        "github_repo": "docxology/Cascadian_Synergetics",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.5.0",
-        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
-        "zenodo_record_url": "https://zenodo.org/records/24508082"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24508082:https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24508082",
-        "folder": "2026_CascadianSynergetics",
-        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
-        "github_repo": "docxology/Cascadian_Synergetics",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.5.1",
-        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
-        "zenodo_record_url": "https://zenodo.org/records/24508082"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24508082:https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24638641",
-        "folder": "2026_ThanksNothing",
-        "github_release_url": "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
-        "github_repo": "docxology/thanks_for_nothing",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "same title and GitHub release already exist; update Zenodo version metadata",
-        "release_tag": "v0.11.0",
-        "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
-        "zenodo_record_url": "https://zenodo.org/records/24638641"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24638641:https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24688362",
-        "folder": "2026_PersistenceLinkageModel",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v2026.12.08",
-        "title": "Persistence-linkage model: code and results",
-        "zenodo_record_url": "https://zenodo.org/records/24688362"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24688362:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24690125",
-        "folder": "2026_FrontierStudio",
-        "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
-        "github_repo": "docxology/Frontier_Studio",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.1.0",
-        "title": "Frontier Studio: One Simulation, Three Views, and a Reveal That Rewards Exploration",
-        "zenodo_record_url": "https://zenodo.org/records/24690125"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24690125:https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24690127",
-        "folder": "2026_FrontierHandbook",
-        "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
-        "github_repo": "docxology/Frontier_Studio",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.1.0",
-        "title": "The Frontier Handbook: A Storybook for Playing the Reveal",
-        "zenodo_record_url": "https://zenodo.org/records/24690127"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24690127:https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24796566",
-        "folder": "2026_H3Dymaxion",
-        "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
-        "github_repo": "docxology/h3-dymaxion",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "manuscript-v1",
-        "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
-        "zenodo_record_url": "https://zenodo.org/records/24796566"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24796566:https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24803914",
-        "folder": "2026_FOLIO",
-        "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
-        "github_repo": "docxology/FOLIO",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "manuscript-v1",
-        "title": "FOLIO for Exact Citation and Traceable Review",
-        "zenodo_record_url": "https://zenodo.org/records/24803914"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24803914:https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24837981",
-        "folder": "2026_ActiveCardference",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
-        "github_repo": "ActiveInferenceInstitute/Active_Cardference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "paper-v1",
-        "title": "Active Inference at the Card Table",
-        "zenodo_record_url": "https://zenodo.org/records/24837981"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24837981:https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24837995",
-        "folder": "2026_ActiveChessference",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
-        "github_repo": "ActiveInferenceInstitute/Active_Chessference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "paper-v1",
-        "title": "Chess as Generative Models",
-        "zenodo_record_url": "https://zenodo.org/records/24837995"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24910333",
-        "folder": "2026_SEMWEFT",
-        "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
-        "github_repo": "docxology/SEMWEFT",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.20.0",
-        "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
-        "zenodo_record_url": "https://zenodo.org/records/24910333"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24910333:https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "create_new",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "strong new DOI/release pair",
-        "release_tag": "v2026.12.08",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-      "reason": "Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
-        "github_repo": "docxology/docxology-art",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v1.0.0",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25025725",
-        "folder": "2026_GNNBasedActive",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
-        "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "same title and GitHub release already exist; update Zenodo version metadata",
-        "release_tag": "v0.5.0",
-        "title": "GNN-based active inference for Battleship",
-        "zenodo_record_url": "https://zenodo.org/records/25025725"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25025725:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25069690",
-        "folder": "2026_ReadingDeclaredResource",
-        "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-        "github_repo": "docxology/copper_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.3.0",
-        "title": "Reading Declared Resource Use and Commitments with Copper Line",
-        "zenodo_record_url": "https://zenodo.org/records/25069690"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25069692",
-        "folder": "2026_IronLine",
-        "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-        "github_repo": "docxology/iron_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.2.1",
-        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-        "zenodo_record_url": "https://zenodo.org/records/25069692"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "The applied-action receipt metadata hash no longer matches the on-disk target.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25072948",
-        "folder": "2026_OPHFEP_Synergetics",
-        "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
-        "github_repo": "docxology/OPH-FEP-Synergetics",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.2.0",
-        "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "zenodo_record_url": "https://zenodo.org/records/25072948"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: The applied-action receipt metadata hash no longer matches the on-disk target.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-11.json"
-      ],
-      "status": "deferred"
     },
     {
       "candidate": {
@@ -30628,16 +30656,16 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "d9bf96a796165873d2479f398c4bb07cf954ff1d",
-  "source_tree_sha": "36bd1c1d2eca631a9a39cd538b039274f067b272",
+  "source_commit": "3a654f2fd06a3e6a9e9b851573a8b38e11e436e1",
+  "source_tree_sha": "775f3a8c4faeae0e2b95ebff2a2a599541a5fb42",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 328,
+    "applied": 343,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
-        "deferred": 567,
+        "deferred": 578,
         "rejected": 0
       },
       "biographical_claim_change": {
@@ -30651,8 +30679,8 @@
         "rejected": 0
       },
       "repository_classification": {
-        "applied": 12,
-        "deferred": 2,
+        "applied": 14,
+        "deferred": 0,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -30661,12 +30689,12 @@
         "rejected": 0
       },
       "zenodo_candidate": {
-        "applied": 242,
-        "deferred": 24,
+        "applied": 255,
+        "deferred": 0,
         "rejected": 276
       }
     },
-    "deferred": 597,
+    "deferred": 582,
     "items": 1201,
     "rejected": 276,
     "review_required": true
