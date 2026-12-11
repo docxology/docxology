@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.19461933](https://doi.org/10.5281/zenodo.19461933)
 - Zenodo record: [https://zenodo.org/records/19461933](https://zenodo.org/records/19461933)
-- PDF: [act_inf_metaanalysis_v2_04-30-2026.pdf](act_inf_metaanalysis_v2_04-30-2026.pdf)
+- PDF: [act_inf_metaanalysis_v2_04-30-2026.pdf](https://docxology.github.io/media/papers/2026_ActInfMetaAnalysis/act_inf_metaanalysis_v2_04-30-2026.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/19461933)
 
 ## Citation

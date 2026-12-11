@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- PDF: [2020_GreatPreset.pdf](2020_GreatPreset.pdf)
+- PDF: [2020_GreatPreset.pdf](https://docxology.github.io/media/papers/2020_GreatPreset/2020_GreatPreset.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

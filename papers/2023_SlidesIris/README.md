@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.7838652](https://doi.org/10.5281/zenodo.7838652)
 - Artifact DOI: [10.5281/zenodo.7838653](https://doi.org/10.5281/zenodo.7838653)
 - Zenodo record: [https://zenodo.org/records/7838653](https://zenodo.org/records/7838653)
-- PDF: [Slides for Iris April 17 2023.pdf](Slides%20for%20Iris%20April%2017%202023.pdf)
+- PDF: [Slides for Iris April 17 2023.pdf](https://docxology.github.io/media/papers/2023_SlidesIris/Slides%20for%20Iris%20April%2017%202023.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7838653)
 
 ## Citation

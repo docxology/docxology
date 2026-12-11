@@ -39,7 +39,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/docxology/active_inference_meta_pragmatic/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.23397452](https://doi.org/10.5281/zenodo.23397452)
 - Zenodo record: [https://zenodo.org/records/23397452](https://zenodo.org/records/23397452)
-- PDF: [active_inference_meta_pragmatic-1.0.0.pdf](active_inference_meta_pragmatic-1.0.0.pdf)
+- PDF: [active_inference_meta_pragmatic-1.0.0.pdf](https://docxology.github.io/media/papers/2026_ActiveInferenceAs/active_inference_meta_pragmatic-1.0.0.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/23397452)
 
 ## Citation

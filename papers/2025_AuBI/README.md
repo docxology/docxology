@@ -37,7 +37,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.17228945](https://doi.org/10.5281/zenodo.17228945)
 - Zenodo record: [https://zenodo.org/records/17228945](https://zenodo.org/records/17228945)
-- PDF: [2025_AuBI.pdf](2025_AuBI.pdf)
+- PDF: [2025_AuBI.pdf](https://docxology.github.io/media/papers/2025_AuBI/2025_AuBI.pdf)
 - PDF download: [AuBI_9-29-2025.pdf](https://zenodo.org/api/records/17228946/files/AuBI_9-29-2025.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/17228945)
 

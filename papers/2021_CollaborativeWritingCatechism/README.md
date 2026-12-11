@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.4624298](https://doi.org/10.5281/zenodo.4624298)
 - Artifact DOI: [10.5281/zenodo.4633921](https://doi.org/10.5281/zenodo.4633921)
 - Zenodo record: [https://zenodo.org/records/4633921](https://zenodo.org/records/4633921)
-- PDF: [C3PO.pdf](C3PO.pdf)
+- PDF: [C3PO.pdf](https://docxology.github.io/media/papers/2021_CollaborativeWritingCatechism/C3PO.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4633921)
 
 ## Citation

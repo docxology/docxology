@@ -77,7 +77,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.1.0](https://github.com/docxology/ntqr_allotment/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.21083779](https://doi.org/10.5281/zenodo.21083779)
 - Zenodo record: [https://zenodo.org/records/21083779](https://zenodo.org/records/21083779)
-- PDF: [Friedman_2026_Sortition_73289489.pdf](Friedman_2026_Sortition_73289489.pdf)
+- PDF: [Friedman_2026_Sortition_73289489.pdf](https://docxology.github.io/media/papers/2026_SortitionUpstreamNTQR/Friedman_2026_Sortition_73289489.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21083779)
 
 ## Citation

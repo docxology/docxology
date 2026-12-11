@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.14574046](https://doi.org/10.5281/zenodo.14574046)
 - Zenodo record: [https://zenodo.org/records/14574046](https://zenodo.org/records/14574046)
-- PDF: [2024_SensemakingFederation.pdf](2024_SensemakingFederation.pdf)
+- PDF: [2024_SensemakingFederation.pdf](https://docxology.github.io/media/papers/2024_SensemakingFederation/2024_SensemakingFederation.pdf)
 - PDF download: [Sensemaking-Federation_Scenius_Transcript_12-5-2024_v1 .pdf](https://zenodo.org/api/records/14574047/files/Sensemaking-Federation_Scenius_Transcript_12-5-2024_v1%20.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14574046)
 

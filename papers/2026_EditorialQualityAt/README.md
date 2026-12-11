@@ -47,9 +47,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.4.2](https://github.com/docxology/template_prose_project/releases/tag/v0.4.2)
 - DOI: [10.5281/zenodo.20417104](https://doi.org/10.5281/zenodo.20417104)
 - Zenodo record: [https://zenodo.org/records/20417104](https://zenodo.org/records/20417104)
-- PDF: [Friedman_2026_Editorial_290d21b1.pdf](Friedman_2026_Editorial_290d21b1.pdf)
-- PDF: [Friedman_2026_Editorial_b59313ea.pdf](Friedman_2026_Editorial_b59313ea.pdf)
-- PDF: [Friedman_2026_Editorial_cbe5adae.pdf](Friedman_2026_Editorial_cbe5adae.pdf)
+- PDF: [Friedman_2026_Editorial_290d21b1.pdf](https://docxology.github.io/media/papers/2026_EditorialQualityAt/Friedman_2026_Editorial_290d21b1.pdf)
+- PDF: [Friedman_2026_Editorial_b59313ea.pdf](https://docxology.github.io/media/papers/2026_EditorialQualityAt/Friedman_2026_Editorial_b59313ea.pdf)
+- PDF: [Friedman_2026_Editorial_cbe5adae.pdf](https://docxology.github.io/media/papers/2026_EditorialQualityAt/Friedman_2026_Editorial_cbe5adae.pdf)
 - PDF SHA-256: 290d21b10bd588b978d6a3200cdf0e3c2441ca86fcdc777ab41975fa910a260e
 
 ## Citation

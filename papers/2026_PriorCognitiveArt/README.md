@@ -67,7 +67,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.1.0](https://github.com/docxology/prior_cognitive_art/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.21316510](https://doi.org/10.5281/zenodo.21316510)
 - Zenodo record: [https://zenodo.org/records/21316510](https://zenodo.org/records/21316510)
-- PDF: [Friedman_2026_Prior_62aa1d8d.pdf](Friedman_2026_Prior_62aa1d8d.pdf)
+- PDF: [Friedman_2026_Prior_62aa1d8d.pdf](https://docxology.github.io/media/papers/2026_PriorCognitiveArt/Friedman_2026_Prior_62aa1d8d.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21316510)
 
 ## Citation

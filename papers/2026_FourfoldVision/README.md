@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21388456](https://doi.org/10.5281/zenodo.21388456)
 - Zenodo record: [https://zenodo.org/records/21388456](https://zenodo.org/records/21388456)
-- PDF: [blake_fourfold_synergetics_combined.pdf](blake_fourfold_synergetics_combined.pdf)
+- PDF: [blake_fourfold_synergetics_combined.pdf](https://docxology.github.io/media/papers/2026_FourfoldVision/blake_fourfold_synergetics_combined.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21388456)
 
 ## Citation

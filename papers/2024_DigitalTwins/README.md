@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.13273681](https://doi.org/10.5281/zenodo.13273681)
 - Zenodo record: [https://zenodo.org/records/13273681](https://zenodo.org/records/13273681)
-- PDF: [2024_DigitalTwins.pdf](2024_DigitalTwins.pdf)
+- PDF: [2024_DigitalTwins.pdf](https://docxology.github.io/media/papers/2024_DigitalTwins/2024_DigitalTwins.pdf)
 - PDF download: [BLOCKSCIENCE-UWAPL-COGSEC-AII_NITRD-2024-1337.pdf](https://zenodo.org/api/records/13273682/files/BLOCKSCIENCE-UWAPL-COGSEC-AII_NITRD-2024-1337.pdf/content)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/13273681)
 

@@ -36,7 +36,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 PAPERS_DIR = REPO_ROOT / "papers"
 
 from docxology_tools.biblio_table import iter_bibliography_rows  # noqa: E402
-from docxology_tools.paper_artifacts import RemotePrimaryPDF  # noqa: E402
+from docxology_tools.paper_artifacts import RemotePrimaryPDF, paper_media_url  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_markdown  # noqa: E402
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
 from docxology_tools.domain_inference import DOMAIN_TO_EMOJI, infer_domain_name  # noqa: E402
@@ -1179,7 +1179,10 @@ def generate_readme(
     )
     for pdf in local_pdfs[:3]:
         label = "Historical local PDF" if remote else "PDF"
-        lines.append(f"- {label}: {markdown_link(pdf.name, pdf.name)}")
+        lines.append(
+            f"- {label}: "
+            f"{markdown_link(pdf.name, paper_media_url(paths.papers_dir.parent, pdf) or pdf.name)}"
+        )
 
     if remote:
         lines.append(

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-11 — PDF media plane split
+
+- Move 250 canonical paper PDFs (780.9 MiB) out of the main Pages artifact while retaining their bytes, SHA-256 provenance, and media manifest in the source repository.
+- Serve those PDFs from the separate `docxology/media` Pages site; route generated work, paper, citation, and README links through `data/media-plane.json`.
+- Add manifest-bound media sampling and media-only Scholar acceptance to deployment verification.
+- Reduce the main projection from 953.1 MiB to 174.7 MiB and remove 72 exact duplicate art-metadata files.
+- Keep Scholar alias PDFs under `works/` local and document the deferred custom-domain, object-storage, full-text, verification, and budget-restoration work in `docs/operations/pdf-media-plane.md`.
+
 ## 2026-12-11 — Source refresh and Pages budget headroom
 
 - Add works 254-257: LocalFirstVisual, ReadingDeclaredResource, IronLine, and the public ActiveComputeference preprint. Keep ActiveComputeference's private source repository unpublished.

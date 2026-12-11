@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- PDF: [2022_InformationCommons.pdf](2022_InformationCommons.pdf)
+- PDF: [2022_InformationCommons.pdf](https://docxology.github.io/media/papers/2022_InformationCommons/2022_InformationCommons.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

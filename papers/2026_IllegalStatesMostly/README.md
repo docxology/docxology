@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21298885](https://doi.org/10.5281/zenodo.21298885)
 - Zenodo record: [https://zenodo.org/records/21298885](https://zenodo.org/records/21298885)
-- PDF: [Friedman_2026_Illegal_5bda439c.pdf](Friedman_2026_Illegal_5bda439c.pdf)
+- PDF: [Friedman_2026_Illegal_5bda439c.pdf](https://docxology.github.io/media/papers/2026_IllegalStatesMostly/Friedman_2026_Illegal_5bda439c.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21298885)
 
 ## Citation

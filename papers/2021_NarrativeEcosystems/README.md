@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- PDF: [2021_NarrativeEcosystems.pdf](2021_NarrativeEcosystems.pdf)
+- PDF: [2021_NarrativeEcosystems.pdf](https://docxology.github.io/media/papers/2021_NarrativeEcosystems/2021_NarrativeEcosystems.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

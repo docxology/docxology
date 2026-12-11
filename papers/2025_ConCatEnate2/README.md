@@ -32,7 +32,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.14737042](https://doi.org/10.5281/zenodo.14737042)
 - Artifact DOI: [10.5281/zenodo.14737043](https://doi.org/10.5281/zenodo.14737043)
 - Zenodo record: [https://zenodo.org/records/14737043](https://zenodo.org/records/14737043)
-- PDF: [catpilot.pdf](catpilot.pdf)
+- PDF: [catpilot.pdf](https://docxology.github.io/media/papers/2025_ConCatEnate2/catpilot.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14737043)
 
 ## Citation

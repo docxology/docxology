@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.3390/arts7030039](https://doi.org/10.3390/arts7030039)
-- PDF: [2018_PPPiP.pdf](2018_PPPiP.pdf)
+- PDF: [2018_PPPiP.pdf](https://docxology.github.io/media/papers/2018_PPPiP/2018_PPPiP.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

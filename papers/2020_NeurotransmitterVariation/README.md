@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.1007/s00216-019-02355-3](https://doi.org/10.1007/s00216-019-02355-3)
-- PDF: [2020_NeurotransmitterVariation.pdf](2020_NeurotransmitterVariation.pdf)
+- PDF: [2020_NeurotransmitterVariation.pdf](https://docxology.github.io/media/papers/2020_NeurotransmitterVariation/2020_NeurotransmitterVariation.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

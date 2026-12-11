@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24069474](https://doi.org/10.5281/zenodo.24069474)
 - Artifact DOI: [10.5281/zenodo.22833507](https://doi.org/10.5281/zenodo.22833507)
 - Zenodo record: [https://zenodo.org/records/22833507](https://zenodo.org/records/22833507)
-- Historical local PDF: [line_set_combined.pdf](line_set_combined.pdf)
+- Historical local PDF: [line_set_combined.pdf](https://docxology.github.io/media/papers/2026_LineSet/line_set_combined.pdf)
 - Current PDF (Zenodo, version 0.2.0): [line_set_combined.pdf](https://zenodo.org/api/records/22833507/files/line_set_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

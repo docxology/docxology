@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.4170025](https://doi.org/10.5281/zenodo.4170025)
 - Artifact DOI: [10.5281/zenodo.4170026](https://doi.org/10.5281/zenodo.4170026)
 - Zenodo record: [https://zenodo.org/records/4170026](https://zenodo.org/records/4170026)
-- PDF: [Reimagining Maps.pdf](Reimagining%20Maps.pdf)
+- PDF: [Reimagining Maps.pdf](https://docxology.github.io/media/papers/2020_ReimaginingMaps/Reimagining%20Maps.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4170026)
 
 ## Citation

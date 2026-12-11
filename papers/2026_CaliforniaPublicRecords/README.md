@@ -39,7 +39,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20789899](https://doi.org/10.5281/zenodo.20789899)
 - Artifact DOI: [10.5281/zenodo.20789916](https://doi.org/10.5281/zenodo.20789916)
 - Zenodo record: [https://zenodo.org/records/20789916](https://zenodo.org/records/20789916)
-- PDF: [Friedman_2026_California_8f09eac2.pdf](Friedman_2026_California_8f09eac2.pdf)
+- PDF: [Friedman_2026_California_8f09eac2.pdf](https://docxology.github.io/media/papers/2026_CaliforniaPublicRecords/Friedman_2026_California_8f09eac2.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20789916)
 
 ## Citation

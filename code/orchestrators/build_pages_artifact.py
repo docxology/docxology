@@ -40,6 +40,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools import release_controls  # noqa: E402
 from docxology_tools.release_evidence import is_ephemeral_release_evidence_path  # noqa: E402
 from docxology_tools import report_references  # noqa: E402
+from docxology_tools.paper_artifacts import media_plane_base  # noqa: E402
 from docxology_tools.public_repository_links import evidence_entries, projected_report  # noqa: E402
 from docxology_tools.archive_projection import declared_archives, verified_archives  # noqa: E402
 from docxology_tools.scholar_pdf_projection import resolve_alias, verified_projections  # noqa: E402
@@ -340,6 +341,20 @@ def is_paper_extracted_image(path: Path) -> bool:
     )
 
 
+def is_paper_pdf(path: Path) -> bool:
+    """Return whether *path* is a canonical paper PDF eligible for the media plane."""
+    return (
+        len(path.parts) >= 3
+        and path.parts[0] == "papers"
+        and path.suffix.lower() == ".pdf"
+    )
+
+
+def paper_pdf_media_plane_enabled() -> bool:
+    """Return whether this checkout declares a media plane for paper PDFs."""
+    return bool(media_plane_base(REPO_ROOT))
+
+
 def is_visual_qa_screenshot(path: Path) -> bool:
     """Return whether *path* is a dated visual-QA screenshot binary.
 
@@ -372,7 +387,11 @@ def is_published_path(path: Path) -> bool:
     """Return whether a tracked path belongs in the public web projection."""
     if path.parts and path.parts[0] in EXCLUDED_ROOTS:
         return False
-    return not is_paper_extracted_image(path) and not is_visual_qa_screenshot(path)
+    return (
+        not is_paper_extracted_image(path)
+        and not is_visual_qa_screenshot(path)
+        and not (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
+    )
 
 
 # Dated screenshot parents whose dated subdirectories are superseded snapshots
@@ -548,6 +567,7 @@ def _omitted_paths(*, archive_paths: set[Path] | None = None) -> list[Path]:
             for path in tracked_paths()
             if path in superseded
             or path in office
+            or (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
             or (
                 not is_published_path(path)
                 and (is_paper_extracted_image(path) or is_visual_qa_screenshot(path))
@@ -625,6 +645,8 @@ MANIFEST_COMPARISON_FIELDS = (
     "projected_scholar_pdfs",
     "control_files",
     "omitted_paper_images",
+    "omitted_paper_pdfs",
+    "media_plane",
     "omitted_visual_qa_screenshots",
     "omitted_superseded_reports",
     "omitted_source_documents",
@@ -723,6 +745,19 @@ def _manifest_payload(
     source_bytes = sum(sources[path].stat().st_size for path in included)
     omitted_sources = {path: source_path(path) for path in omitted}
     paper_images = [path for path in omitted if is_paper_extracted_image(path)]
+    paper_pdfs = [path for path in omitted if is_paper_pdf(path)]
+    media_plane = {
+        "base_url": media_plane_base(REPO_ROOT),
+        "policy": "Canonical paper PDFs are served by the separate media deployment; the source repository retains their bytes and SHA-256 provenance.",
+        "files": [
+            {
+                "path": path.as_posix(),
+                "bytes": omitted_sources[path].stat().st_size,
+                "sha256": _sha256(omitted_sources[path]),
+            }
+            for path in paper_pdfs
+        ],
+    }
     visual_qa_screenshots = [path for path in omitted if is_visual_qa_screenshot(path)]
     superseded_set = _superseded_report_paths()
     superseded_reports = [
@@ -762,6 +797,7 @@ def _manifest_payload(
             "supporting_document_policy": "Only reviewed Office source documents with exact committed byte proofs and no current local references use pinned GitHub archives. Existing hosted PDFs and work URLs remain hosted; explicitly selected PDF editions may link directly to reviewed Zenodo records.",
             "omitted_assets": "reviewed supporting Office source documents, duplicated extracted paper-image binaries, dated visual-QA screenshot binaries, and superseded dated reports (same-family files strictly older than the newest, except reports cited by published surfaces)",
             "omitted_assets_fallback": "Use the GitHub tree/raw templates with the source commit and repository-relative path.",
+            "paper_pdf_policy": "Canonical papers/*.pdf files remain committed with SHA-256 provenance but are served by the separate media Pages deployment declared in data/media-plane.json; generated pages use those media URLs. Scholar alias PDFs under works/ remain local.",
             "superseded_report_policy": "Superseded dated reports (older-than-newest per report family) remain in the committed repository and are omitted from the Pages projection; any report referenced from a published page or data file is never omitted.",
             "visual_qa_screenshot_policy": "Visual-QA manifests remain in Pages with repository-relative paths and SHA-256 digests; screenshot binaries remain in the committed repository rather than the deploy artifact.",
             "warning_policy": "At 930 MiB, review growth and report retention before deployment; 960 MiB is the CI budget and release ceiling, still below GitHub's documented 1 GB published-site cap. The configured 1 GiB outer bound is internal, not that platform cap.",
@@ -794,6 +830,8 @@ def _manifest_payload(
             "archives": list(archives.values()),
         },
         "omitted_paper_images": _omitted_summary(paper_images, omitted_sources),
+        "omitted_paper_pdfs": _omitted_summary(paper_pdfs, omitted_sources),
+        "media_plane": media_plane,
         "omitted_visual_qa_screenshots": _omitted_summary(
             visual_qa_screenshots, omitted_sources
         ),
@@ -835,6 +873,8 @@ def _growth_report_payload(payload: dict) -> dict:
         "safety_ceiling_bytes": MAX_ARTIFACT_BYTES,
         "hard_limit_bytes": HARD_ARTIFACT_BYTES,
         "omitted_paper_image_count": payload["omitted_paper_images"]["count"],
+        "omitted_paper_pdf_count": payload["omitted_paper_pdfs"]["count"],
+        "omitted_paper_pdf_bytes": payload["omitted_paper_pdfs"]["bytes"],
         "omitted_visual_qa_screenshot_count": payload["omitted_visual_qa_screenshots"][
             "count"
         ],
@@ -1181,17 +1221,23 @@ def main() -> None:
         f"assembled {copied} tracked files ({size / 1024 / 1024:.1f} MiB) at {output}"
     )
     paper_images = sum(1 for path in omitted if is_paper_extracted_image(Path(path)))
+    paper_pdfs = sum(1 for path in omitted if is_paper_pdf(Path(path)))
     visual_qa_screenshots = sum(
         1 for path in omitted if is_visual_qa_screenshot(Path(path))
     )
     office_paths = declared_archives(REPO_ROOT)
     source_documents = sum(path in office_paths for path in omitted)
     superseded_reports = (
-        len(omitted) - paper_images - visual_qa_screenshots - source_documents
+        len(omitted)
+        - paper_images
+        - paper_pdfs
+        - visual_qa_screenshots
+        - source_documents
     )
     print(
         f"omitted {len(omitted)} source-only assets "
-        f"({paper_images} paper images, {visual_qa_screenshots} visual-QA screenshots, "
+        f"({paper_images} paper images, {paper_pdfs} media PDFs, "
+        f"{visual_qa_screenshots} visual-QA screenshots, "
         f"{source_documents} supporting Office sources, {superseded_reports} superseded dated reports); "
         "source copies remain in GitHub"
     )

@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/docxology/cohereants/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.20450880](https://doi.org/10.5281/zenodo.20450880)
 - Zenodo record: [https://zenodo.org/records/20450880](https://zenodo.org/records/20450880)
-- PDF: [cohereants_combined.pdf](cohereants_combined.pdf)
+- PDF: [cohereants_combined.pdf](https://docxology.github.io/media/papers/2026_WhenDoBugs/cohereants_combined.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20450880)
 
 ## Citation

@@ -53,9 +53,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.2](https://github.com/docxology/template_newspaper/releases/tag/v1.0.2)
 - DOI: [10.5281/zenodo.20533675](https://doi.org/10.5281/zenodo.20533675)
 - Zenodo record: [https://zenodo.org/records/20533675](https://zenodo.org/records/20533675)
-- PDF: [Friedman_2026_Triplicate_5c991b5c.pdf](Friedman_2026_Triplicate_5c991b5c.pdf)
-- PDF: [Friedman_2026_Triplicate_6c693dbd.pdf](Friedman_2026_Triplicate_6c693dbd.pdf)
-- PDF: [Friedman_2026_Triplicate_851f9973.pdf](Friedman_2026_Triplicate_851f9973.pdf)
+- PDF: [Friedman_2026_Triplicate_5c991b5c.pdf](https://docxology.github.io/media/papers/2026_Triplicate/Friedman_2026_Triplicate_5c991b5c.pdf)
+- PDF: [Friedman_2026_Triplicate_6c693dbd.pdf](https://docxology.github.io/media/papers/2026_Triplicate/Friedman_2026_Triplicate_6c693dbd.pdf)
+- PDF: [Friedman_2026_Triplicate_851f9973.pdf](https://docxology.github.io/media/papers/2026_Triplicate/Friedman_2026_Triplicate_851f9973.pdf)
 - PDF SHA-256: 6c693dbd80a4234d30d99f6a890191ff47faf197a0636753fa9785588c550a77
 
 ## Citation

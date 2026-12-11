@@ -43,7 +43,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/docxology/Digi-PPPiP/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.21815704](https://doi.org/10.5281/zenodo.21815704)
 - Zenodo record: [https://zenodo.org/records/21815704](https://zenodo.org/records/21815704)
-- PDF: [Shrivastava_2026_Digipppip_f5ca95ce.pdf](Shrivastava_2026_Digipppip_f5ca95ce.pdf)
+- PDF: [Shrivastava_2026_Digipppip_f5ca95ce.pdf](https://docxology.github.io/media/papers/2026_DigiPPPiP/Shrivastava_2026_Digipppip_f5ca95ce.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21815704)
 
 ## Citation

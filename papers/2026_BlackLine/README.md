@@ -39,7 +39,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24069414](https://doi.org/10.5281/zenodo.24069414)
 - Artifact DOI: [10.5281/zenodo.22833503](https://doi.org/10.5281/zenodo.22833503)
 - Zenodo record: [https://zenodo.org/records/22833503](https://zenodo.org/records/22833503)
-- Historical local PDF: [black_line_combined.pdf](black_line_combined.pdf)
+- Historical local PDF: [black_line_combined.pdf](https://docxology.github.io/media/papers/2026_BlackLine/black_line_combined.pdf)
 - Current PDF (Zenodo, version 0.4.1): [black_line_combined.pdf](https://zenodo.org/api/records/22833503/files/black_line_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

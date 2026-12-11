@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.13626536](https://doi.org/10.5281/zenodo.13626536)
 - Artifact DOI: [10.5281/zenodo.14738798](https://doi.org/10.5281/zenodo.14738798)
 - Zenodo record: [https://zenodo.org/records/14738798](https://zenodo.org/records/14738798)
-- PDF: [0125cat.pdf](0125cat.pdf)
+- PDF: [0125cat.pdf](https://docxology.github.io/media/papers/2025_ConCatEnate/0125cat.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/14738798)
 
 ## Citation

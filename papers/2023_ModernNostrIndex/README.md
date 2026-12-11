@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.8118155](https://doi.org/10.5281/zenodo.8118155)
 - Artifact DOI: [10.5281/zenodo.8118156](https://doi.org/10.5281/zenodo.8118156)
 - Zenodo record: [https://zenodo.org/records/8118156](https://zenodo.org/records/8118156)
-- PDF: [Index_Card_7_5_2023.pdf](Index_Card_7_5_2023.pdf)
+- PDF: [Index_Card_7_5_2023.pdf](https://docxology.github.io/media/papers/2023_ModernNostrIndex/Index_Card_7_5_2023.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/8118156)
 
 ## Citation

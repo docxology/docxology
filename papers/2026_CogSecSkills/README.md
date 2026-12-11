@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.8.0](https://github.com/docxology/CogSecSkills/releases/tag/v1.8.0)
 - DOI: [10.5281/zenodo.21513316](https://doi.org/10.5281/zenodo.21513316)
 - Zenodo record: [https://zenodo.org/records/21513316](https://zenodo.org/records/21513316)
-- PDF: [Friedman_2026_Cogsecskills_1a99a2e4.pdf](Friedman_2026_Cogsecskills_1a99a2e4.pdf)
+- PDF: [Friedman_2026_Cogsecskills_1a99a2e4.pdf](https://docxology.github.io/media/papers/2026_CogSecSkills/Friedman_2026_Cogsecskills_1a99a2e4.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21513316)
 
 ## Citation

@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "base_url": "https://docxology.github.io/media",
+  "paper_prefix": "papers/",
+  "policy": "Paper PDFs are deployed from the docxology/media Pages plane. The canonical repository retains the PDF bytes and provenance; Scholar aliases under works/ stay on the main site."
+}

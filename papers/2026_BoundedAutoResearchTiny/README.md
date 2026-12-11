@@ -64,9 +64,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.3.2](https://github.com/docxology/template_autoresearch_project/releases/tag/v0.3.2)
 - DOI: [10.5281/zenodo.20417016](https://doi.org/10.5281/zenodo.20417016)
 - Zenodo record: [https://zenodo.org/records/20417016](https://zenodo.org/records/20417016)
-- PDF: [Friedman_2026_Bounded_537dd8a6.pdf](Friedman_2026_Bounded_537dd8a6.pdf)
-- PDF: [Friedman_2026_Bounded_e07b6285.pdf](Friedman_2026_Bounded_e07b6285.pdf)
-- PDF: [Friedman_2026_Bounded_f02abeea.pdf](Friedman_2026_Bounded_f02abeea.pdf)
+- PDF: [Friedman_2026_Bounded_537dd8a6.pdf](https://docxology.github.io/media/papers/2026_BoundedAutoResearchTiny/Friedman_2026_Bounded_537dd8a6.pdf)
+- PDF: [Friedman_2026_Bounded_e07b6285.pdf](https://docxology.github.io/media/papers/2026_BoundedAutoResearchTiny/Friedman_2026_Bounded_e07b6285.pdf)
+- PDF: [Friedman_2026_Bounded_f02abeea.pdf](https://docxology.github.io/media/papers/2026_BoundedAutoResearchTiny/Friedman_2026_Bounded_f02abeea.pdf)
 - PDF SHA-256: e07b62850a1995935283d37a45c21d71fa7c4e69cdcc451c5a1ea8aee6d0c94a
 
 ## Citation

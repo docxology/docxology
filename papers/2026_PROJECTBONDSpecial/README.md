@@ -49,7 +49,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v1.0.0](https://github.com/docxology/bond/releases/tag/v1.0.0)
 - DOI: [10.5281/zenodo.21843592](https://doi.org/10.5281/zenodo.21843592)
 - Zenodo record: [https://zenodo.org/records/21843592](https://zenodo.org/records/21843592)
-- PDF: [bond-manuscript_combined.pdf](bond-manuscript_combined.pdf)
+- PDF: [bond-manuscript_combined.pdf](https://docxology.github.io/media/papers/2026_PROJECTBONDSpecial/bond-manuscript_combined.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21843592)
 
 ## Citation

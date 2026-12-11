@@ -38,7 +38,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - DOI: [10.5281/zenodo.21298890](https://doi.org/10.5281/zenodo.21298890)
 - Zenodo record: [https://zenodo.org/records/21298890](https://zenodo.org/records/21298890)
-- PDF: [Friedman_2026_Redacted_103642b6.pdf](Friedman_2026_Redacted_103642b6.pdf)
+- PDF: [Friedman_2026_Redacted_103642b6.pdf](https://docxology.github.io/media/papers/2026_RedactedReportTemplate/Friedman_2026_Redacted_103642b6.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21298890)
 
 ## Citation

@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.6.2](https://github.com/docxology/democreate/releases/tag/v0.6.2)
 - DOI: [10.5281/zenodo.20693216](https://doi.org/10.5281/zenodo.20693216)
 - Zenodo record: [https://zenodo.org/records/20693216](https://zenodo.org/records/20693216)
-- PDF: [democreate-0.6.2-manuscript.pdf](democreate-0.6.2-manuscript.pdf)
+- PDF: [democreate-0.6.2-manuscript.pdf](https://docxology.github.io/media/papers/2026_DemoCreate/democreate-0.6.2-manuscript.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/20693216)
 
 ## Citation

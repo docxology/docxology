@@ -56,7 +56,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.21047573](https://doi.org/10.5281/zenodo.21047573)
 - Artifact DOI: [10.5281/zenodo.23921364](https://doi.org/10.5281/zenodo.23921364)
 - Zenodo record: [https://zenodo.org/records/21047573](https://zenodo.org/records/21047573)
-- Historical local PDF: [blake_working_paper.pdf](blake_working_paper.pdf)
+- Historical local PDF: [blake_working_paper.pdf](https://docxology.github.io/media/papers/2026_MappingWilliamBlake/blake_working_paper.pdf)
 - Current PDF (Zenodo, version 0.5.0): [Blake.pdf](https://zenodo.org/api/records/23921364/files/Blake.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

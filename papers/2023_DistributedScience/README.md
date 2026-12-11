@@ -36,7 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.31219/osf.io/dnw5k](https://doi.org/10.31219/osf.io/dnw5k)
-- PDF: [2023_DistributedScience.pdf](2023_DistributedScience.pdf)
+- PDF: [2023_DistributedScience.pdf](https://docxology.github.io/media/papers/2023_DistributedScience/2023_DistributedScience.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

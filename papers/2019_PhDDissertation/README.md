@@ -34,7 +34,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- PDF: [2019_PhDDissertation.pdf](2019_PhDDissertation.pdf)
+- PDF: [2019_PhDDissertation.pdf](https://docxology.github.io/media/papers/2019_PhDDissertation/2019_PhDDissertation.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

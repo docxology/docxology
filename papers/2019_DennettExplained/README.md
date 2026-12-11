@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - DOI: [10.34700/7gkw-zh08](https://doi.org/10.34700/7gkw-zh08)
-- PDF: [2019_DennettExplained.pdf](2019_DennettExplained.pdf)
+- PDF: [2019_DennettExplained.pdf](https://docxology.github.io/media/papers/2019_DennettExplained/2019_DennettExplained.pdf)
 - PDF SHA-256: Not recorded
 
 ## Citation

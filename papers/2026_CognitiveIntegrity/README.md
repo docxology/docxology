@@ -33,7 +33,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.18364118](https://doi.org/10.5281/zenodo.18364118)
 - Artifact DOI: [10.5281/zenodo.22134544](https://doi.org/10.5281/zenodo.22134544)
 - Zenodo record: [https://zenodo.org/records/22134544](https://zenodo.org/records/22134544)
-- Historical local PDF: [2026_CognitiveIntegrity.pdf](2026_CognitiveIntegrity.pdf)
+- Historical local PDF: [2026_CognitiveIntegrity.pdf](https://docxology.github.io/media/papers/2026_CognitiveIntegrity/2026_CognitiveIntegrity.pdf)
 - Current PDF (Zenodo, version 2.0): [cogsec_multiagent_1_theory_combined.pdf](https://zenodo.org/api/records/22134544/files/cogsec_multiagent_1_theory_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
