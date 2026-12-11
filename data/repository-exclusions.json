@@ -1168,6 +1168,24 @@
       "note": "Principal approved keeping this public fork out of the curated software catalog.",
       "github_id": 1025749336,
       "github_node_id": "R_kgDOPSOxWA"
+    },
+    {
+      "full_name": "docxology/.github",
+      "reason": "profile_infrastructure",
+      "reviewed_by": "principal",
+      "reviewed_at": "2026-12-11",
+      "note": "Default community health files and issue/pull-request templates; profile infrastructure, not a software project.",
+      "github_id": 1451779125,
+      "github_node_id": "R_kgDOVohkNQ"
+    },
+    {
+      "full_name": "docxology/template_experiment_tree",
+      "reason": "rename_duplicate",
+      "reviewed_by": "principal",
+      "reviewed_at": "2026-12-11",
+      "note": "Experiment Tree exemplar mirror from the curated docxology/template project; not a separate software project.",
+      "github_id": 1487705798,
+      "github_node_id": "R_kgDOWKyWxg"
     }
   ]
 }
