@@ -28,7 +28,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools.biblio_table import BiblioRow, iter_bibliography_rows  # noqa: E402
 from docxology_tools.bibliography_links import canonical_link_url  # noqa: E402
 from docxology_tools.citation_metadata import publication_chronology  # noqa: E402
-from docxology_tools.paper_artifacts import (
+from docxology_tools.paper_artifacts import (  # noqa: E402
     media_plane_full_text_enabled,
     paper_media_url,
     read_source_text,
