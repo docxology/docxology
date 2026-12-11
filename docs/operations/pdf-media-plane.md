@@ -62,18 +62,16 @@ contract.
 3. **Canonical deposit pass.** Prefer Zenodo/Internet Archive URLs for PDFs with
    DOI-bearing records; use the media plane for the remainder. This improves
    preservation and citation behavior but requires per-work rights review.
-4. **Deployment coupling.** Dispatch or schedule the media deployment whenever
-   the main PDF or current full-text set changes. Today the media workflow is
-   manually dispatched and supports a `papers-updated` repository-dispatch
-   event.
-5. **Media verification.** Expand the media workflow from one sample route to a
-   manifest-bound verification of all 250 PDFs and media-routed current texts,
-   with bounded concurrency and explicit failure receipts.
-6. **Source-storage reduction.** If repository clone size becomes the priority,
+4. **Deployment coupling.** The media workflow now runs daily at 05:17 UTC,
+   supports manual dispatch and a `papers-updated` repository-dispatch event,
+   and deploys the current manifest. The main repository has no immediate
+   cross-repository sender yet; the daily schedule bounds propagation delay
+   when an owner does not dispatch the event directly.
+5. **Source-storage reduction.** If repository clone size becomes the priority,
    move canonical PDF blobs to the durable media archive while retaining hashes,
    provenance, and a checked media manifest. Do not use Git LFS as a substitute
    for the Pages deployment boundary.
-7. **Scholar placement review.** The split does not move the pilot boundary:
+6. **Scholar placement review.** The split does not move the pilot boundary:
    the five reviewed aliases stay local and budgeted, and any expansion needs
    an owner decision and a new dated review. After deployment, verify selected
    `citation_pdf_url` routes and deployed alias bytes; actual indexing remains
