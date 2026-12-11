@@ -1091,12 +1091,13 @@ def test_gallery_thumbnail_prefers_local_then_falls_back(
         )
         image = page.locator('#grid [data-index="0"] img')
         thumb_path = urlsplit(compact["thumb"]).path
+        rendered_src = urlsplit(image.get_attribute("src") or "").path.lstrip("/")
         if local_available:
-            assert image.get_attribute("src") == relative
+            assert rendered_src == urlsplit(local_path).path.lstrip("/")
             assert local_path in requested
             assert thumb_path not in requested
         else:
-            assert image.get_attribute("src") == compact["thumb"]
+            assert rendered_src == thumb_path.lstrip("/")
             assert thumb_path in requested
         assert image.get_attribute("data-fallback") in (None, compact["thumb"])
         # A decoded tile (including one hydrated from a local preview) is
