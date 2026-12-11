@@ -159,9 +159,10 @@ def required_links(folder: Path, resources: PaperResources | None = None) -> str
         path = resources.file(filename)
         if path is None:
             continue
+        resolved = resources.url(path, prefix="")
         href = (
-            resources.url(path, prefix="")
-            if filename == "full_text.md"
+            resolved
+            if resolved.startswith(("https://", "http://"))
             else filename
         )
         links.append(f'<a class="btn btn-outline" href="{h(href)}">{h(label)}</a>')
