@@ -46,9 +46,9 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.21137276
-- PDF SHA-256: Not recorded
+- PDF SHA-256: 5a1891704c285491c97297dea66e9a4ea019b2dabddcc28cb5aeb18d6a335225
 - Pairing confidence: strong
-- Last checked: 2026-09-24T18:29:57Z
+- Last checked: 2026-12-11T03:09:25Z
 
 ## Prerequisites
 

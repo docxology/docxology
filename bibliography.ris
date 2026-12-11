@@ -3495,3 +3495,51 @@ KW  - Active Inference
 KW  - Paper
 N1  - Catalog row 253; docs: papers/2026_PersistenceLinkageModel/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
+T2  - Zenodo
+DO  - 10.5281/zenodo.25024929
+UR  - https://doi.org/10.5281/zenodo.25024929
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 254; docs: papers/2026_LocalFirstVisual/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Reading Declared Resource Use and Commitments with Copper Line
+T2  - Zenodo
+DO  - 10.5281/zenodo.25069690
+UR  - https://doi.org/10.5281/zenodo.25069690
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 255; docs: papers/2026_ReadingDeclaredResource/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
+T2  - Zenodo
+DO  - 10.5281/zenodo.25069692
+UR  - https://doi.org/10.5281/zenodo.25069692
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 256; docs: papers/2026_IronLine/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Active Computeference: Bayesian Generative Models of the Computer Stack
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25071358
+UR  - https://doi.org/10.5281/zenodo.25071358
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 257; docs: papers/2026_ActiveComputeference/
+ER  -

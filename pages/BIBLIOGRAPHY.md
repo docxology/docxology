@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**249 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**253 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**224** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
+**228** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
 
-> **249** works in the table below **·** **246** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
+> **253** works in the table below **·** **250** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
 
 ---
 
@@ -293,6 +293,9 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 251 | 2026 | 💻 | Paper | SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms | *Zenodo (preprint)* | [10.5281/zenodo.24910333](https://doi.org/10.5281/zenodo.24910333) | [📁](../papers/2026_SEMWEFT/) | Friedman, Daniel Ari |
 | 252 | 2026 | 💻 | Paper | FieldShifter: Directed research transfer across 31 fields | *Zenodo (preprint)* | [10.5281/zenodo.24878254](https://doi.org/10.5281/zenodo.24878254) | [📁](../papers/2026_FieldShifter/) | Friedman, Daniel Ari |
 | 253 | 2026 | 🧠 | Paper | Persistence-linkage model: code and results | *Zenodo* | [10.5281/zenodo.24688362](https://doi.org/10.5281/zenodo.24688362) | [📁](../papers/2026_PersistenceLinkageModel/) | Macrine, Sheila L.; Friedman, Daniel A. |
+| 254 | 2026 | 💻 | Paper | A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis | *Zenodo* | [10.5281/zenodo.25024929](https://doi.org/10.5281/zenodo.25024929) | [📁](../papers/2026_LocalFirstVisual/) | Friedman, Daniel Ari |
+| 255 | 2026 | 💻 | Paper | Reading Declared Resource Use and Commitments with Copper Line | *Zenodo* | [10.5281/zenodo.25069690](https://doi.org/10.5281/zenodo.25069690) | [📁](../papers/2026_ReadingDeclaredResource/) | Friedman, Daniel Ari |
+| 256 | 2026 | 💻 | Paper | The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets | *Zenodo* | [10.5281/zenodo.25069692](https://doi.org/10.5281/zenodo.25069692) | [📁](../papers/2026_IronLine/) | Friedman, Daniel Ari |
 | 257 | 2026 | 💻 | Paper | Active Computeference: Bayesian Generative Models of the Computer Stack | *Zenodo (preprint)* | [10.5281/zenodo.25071358](https://doi.org/10.5281/zenodo.25071358) | [📁](../papers/2026_ActiveComputeference/) | Friedman, Daniel Ari |
 ---
 
