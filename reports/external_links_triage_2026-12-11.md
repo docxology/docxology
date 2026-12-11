@@ -3,19 +3,20 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-11.json`
-- Checked URLs: 1200
-- OK: 1004
-- Warnings: 196
+- Checked URLs: 1247
+- OK: 951
+- Warnings: 296
 
 ## Categories
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 14 | Likely blocks automated checks; verify manually before replacing. |
-| `ok` | 1004 | Returned a 2xx/3xx response. |
+| `bot-protected-or-rate-limited` | 73 | Likely blocks automated checks; verify manually before replacing. |
+| `needs-replacement` | 47 | Returned 404 (or the DOI handle registry reports the DOI as not found) and should be replaced or removed if no longer valid. |
+| `ok` | 951 | Returned a 2xx/3xx response. |
 | `timeout` | 3 | Timed out under the bounded checker timeout. |
 | `upstream-transient` | 1 | Server-side outage or temporary upstream failure. |
-| `verified-via-doi-registry` | 178 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
+| `verified-via-doi-registry` | 172 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 
 ## bot-protected-or-rate-limited
 
@@ -23,6 +24,65 @@ Scoped network-link triage for public-facing repository hubs.
 | ---: | --- | --- |
 | 403 | <https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind> | README.md, index.html, pages/PROFILE.md |
 | 403 | <https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22> | discovery.html, domain-biomedicine.html, pages/DISCOVERY.md |
+| 429 | <https://github.com/docxology/template_madlib> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_madlib/releases/tag/v0.1.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_methods_paper> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_methods_paper#software> | software.html |
+| 429 | <https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_newspaper> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_newspaper#software> | software.html |
+| 429 | <https://github.com/docxology/template_newspaper/releases/tag/v1.0.3> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_pools_rules_tools> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_pools_rules_tools#software> | software.html |
+| 429 | <https://github.com/docxology/template_pools_rules_tools/releases/tag/v1.0.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_prose_project> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_prose_project#software> | software.html |
+| 429 | <https://github.com/docxology/template_prose_project/releases/tag/v0.4.2> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_redacted_report> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_redacted_report#software> | software.html |
+| 429 | <https://github.com/docxology/template_redacted_report/releases/tag/v0.1.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_registered_report> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_registered_report#software> | software.html |
+| 429 | <https://github.com/docxology/template_registered_report/releases/tag/v0.1.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_search_project> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_search_project#software> | software.html |
+| 429 | <https://github.com/docxology/template_search_project/releases/tag/v0.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_sia> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_sia#software> | software.html |
+| 429 | <https://github.com/docxology/template_sia/releases/tag/v0.1.2> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_storybook> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_storybook#software> | software.html |
+| 429 | <https://github.com/docxology/template_storybook/releases/tag/v0.1.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_template> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_template#software> | software.html |
+| 429 | <https://github.com/docxology/template_template/releases/tag/v2.0.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/template_textbook> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/template_textbook#software> | software.html |
+| 429 | <https://github.com/docxology/template_textbook/releases/tag/v0.1.2> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/thalia> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/thalia#software> | software.html |
+| 429 | <https://github.com/docxology/thalia/releases/tag/v0.4.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/thanks_for_nothing> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/thanks_for_nothing#software> | software.html |
+| 429 | <https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/timeline_generator> | domain-computational.html, pages/DOMAINS.md, pages/SOFTWARE.md |
+| 429 | <https://github.com/docxology/timeline_generator#software> | software.html |
+| 429 | <https://github.com/docxology/timeline_generator/releases/tag/v0.1.0> | domain-computational.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/transformer> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/transformer#software> | software.html |
+| 429 | <https://github.com/docxology/ultralink-docx> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/ultralink-docx#software> | software.html |
+| 429 | <https://github.com/docxology/violet_line_public> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/violet_line_public#software> | software.html |
+| 429 | <https://github.com/docxology/violet_line_public/releases/tag/v0.5.0> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/white_line> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/white_line#software> | software.html |
+| 429 | <https://github.com/docxology/white_line/releases/tag/v0.9.2> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/witness_register> | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/witness_register#software> | software.html |
+| 429 | <https://github.com/docxology/witness_register/releases/tag/v0.6.1> | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology?tab=repositories> | pages/DISCOVERY.md |
+| 429 | <https://github.com/infer-actively/pymdp> | active-inference.html |
 | 403 | <https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534> | index.html, media.html, pages/LINKS.md |
 | 403 | <https://mitpress.mit.edu/9780262045353/active-inference/> | active-inference.html, active-inference.html, active-inference.html |
 | 403 | <https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/> | README.md, active-inference.html, active-inference.html |
@@ -35,6 +95,58 @@ Scoped network-link triage for public-facing repository hubs.
 | 403 | <https://www.science.org/doi/10.1126/science.abg0904> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
 | 403 | <https://www.udemy.com/course/communication-for-remote-teams/> | domain-presentations-media.html, index.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://www.udemy.com/course/keybase-for-remote-teams/> | domain-presentations-media.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
+
+## needs-replacement
+
+| Status | URL | Sources |
+| ---: | --- | --- |
+| 404 | <https://docxology.github.io/media/papers/2023_AIAccountability/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2023_AccountActiveInference/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2023_CognitiveSovereignty/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2023_GuidedTourMinds/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2023_HoneyBeeGeneExpression/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2023_SinglePheromone/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2023_VariationalSynthesis/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_AII_v2/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_BlattodeaDiversity/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_CurioCards/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_DigitalTwins/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_FarmWorks/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_FederatedInference/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_ImageMemeResearch/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_InfiniteImaginarium/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_MathArtBlake/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_OntologySUMO/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_PopulationSearch/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_QuantumDreams/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_SensemakingFederation/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2024_SharedProtentions/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_5thSymposium/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_AII_v3/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_AccessibilityActiveInference/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_AgentAndNiche/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_AntStack/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_AntStackComplexity/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_AuBI/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_CEREBRUM/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_CognitiveArtScience/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_ConsciousnessAnts/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_DiscoveryEngine/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_EvoJump/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_MDKV/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_MarkdownDecisionProcess/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_OnTime/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_QuadMath/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_ResNei/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_Symergetics/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_SystemsProcesses/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_TemporalDepth/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2025_Thoughtseeds/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2026_BeforePragmatism/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2026_Bimetalism/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2026_CognitiveIntegrity/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2026_DoorsOfPerception/full_text.md> | publications.html |
+| 404 | <https://docxology.github.io/media/papers/2026_ReproducibleResearch/full_text.md> | publications.html |
 
 ## timeout
 
@@ -63,6 +175,7 @@ Scoped network-link triage for public-facing repository hubs.
 | 403 | <https://doi.org/10.1126/science.abg0904> | pages/BIBLIOGRAPHY.md, publications.html, publications.html |
 | 403 | <https://doi.org/10.1146/annurev-neuro-070815-013927> | domain-entomology.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://doi.org/10.3109/09553002.2016.1144941> | domain-biomedicine.html, domain-biomedicine.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.20420556> | computational-entomology.html, computational-entomology.html, pages/BIBLIOGRAPHY.md |
 | 429 | <https://doi.org/10.5281/zenodo.20450880> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.20450970> | pages/SOFTWARE.md, software.html, software.html |
 | 429 | <https://doi.org/10.5281/zenodo.20453879> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
@@ -91,7 +204,6 @@ Scoped network-link triage for public-facing repository hubs.
 | 429 | <https://doi.org/10.5281/zenodo.21047573> | blake-pathway.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
 | 429 | <https://doi.org/10.5281/zenodo.21074926> | pages/SOFTWARE.md, software.html, software.html |
 | 429 | <https://doi.org/10.5281/zenodo.21083779> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 429 | <https://doi.org/10.5281/zenodo.21086292> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.21086548> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.21137276> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
 | 429 | <https://doi.org/10.5281/zenodo.21176000> | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
