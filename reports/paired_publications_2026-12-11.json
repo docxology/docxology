@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:11:01Z",
+  "generated_at": "2026-12-12T16:32:31Z",
   "source": "GitHub Releases API + Zenodo Records API",
   "owners": [
     "docxology"
@@ -10,8 +10,8 @@
     "pairs": 1109,
     "strong_pairs": 98,
     "software_catalogued": 2,
-    "already_reviewed": 516,
-    "needs_review": 578,
+    "already_reviewed": 525,
+    "needs_review": 569,
     "create_new": 0,
     "update_existing": 13
   },
@@ -826,7 +826,7 @@
       "doi": "10.5281/zenodo.24638641",
       "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
       "confidence": "strong",
-      "reason": "same title and GitHub release already exist; update Zenodo version metadata",
+      "reason": "DOI already exists in bibliography; update folder metadata and software links",
       "github_repo": "docxology/thanks_for_nothing",
       "github_release_url": "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
       "zenodo_record_url": "https://zenodo.org/records/24638641",
@@ -954,11 +954,11 @@
       "folder": "2026_THALIA"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24352379",
       "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_PyCIPro: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "docxology/py-CIPro",
       "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
       "zenodo_record_url": "https://zenodo.org/records/24352379",
@@ -1002,11 +1002,11 @@
       "folder": "2026_CascadianSynergetics"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24690125",
       "title": "Frontier Studio: One Simulation, Three Views, and a Reveal That Rewards Exploration",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_FrontierStudio: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "docxology/Frontier_Studio",
       "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
       "zenodo_record_url": "https://zenodo.org/records/24690125",
@@ -1014,11 +1014,11 @@
       "folder": "2026_FrontierStudio"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24690127",
       "title": "The Frontier Handbook: A Storybook for Playing the Reveal",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_FrontierHandbook: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "docxology/Frontier_Studio",
       "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
       "zenodo_record_url": "https://zenodo.org/records/24690127",
@@ -1026,11 +1026,11 @@
       "folder": "2026_FrontierHandbook"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24837981",
       "title": "Active Inference at the Card Table",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_ActiveCardference: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Active_Cardference",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
       "zenodo_record_url": "https://zenodo.org/records/24837981",
@@ -1038,11 +1038,11 @@
       "folder": "2026_ActiveCardference"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24837995",
       "title": "Chess as Generative Models",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_ActiveChessference: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Active_Chessference",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
       "zenodo_record_url": "https://zenodo.org/records/24837995",
@@ -1050,11 +1050,11 @@
       "folder": "2026_ActiveChessference"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24803914",
       "title": "FOLIO for Exact Citation and Traceable Review",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_FOLIO: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "docxology/FOLIO",
       "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
       "zenodo_record_url": "https://zenodo.org/records/24803914",
@@ -1062,11 +1062,11 @@
       "folder": "2026_FOLIO"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24796566",
       "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_H3Dymaxion: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "docxology/h3-dymaxion",
       "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
       "zenodo_record_url": "https://zenodo.org/records/24796566",
@@ -1086,11 +1086,11 @@
       "folder": "2026_PersistenceLinkageModel"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24910333",
       "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_SEMWEFT: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "docxology/SEMWEFT",
       "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
       "zenodo_record_url": "https://zenodo.org/records/24910333",
@@ -1110,11 +1110,11 @@
       "folder": "2026_DomainLanguageSpecifying"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25025725",
       "title": "GNN-based active inference for Battleship",
       "confidence": "strong",
-      "reason": "pre-apply provenance validation requires review: 2026_GNNBasedActive: changing abstract requires explicit provenance review",
+      "reason": "R89 records this pair as manual provenance-preservation decision; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/25025725",
@@ -10275,7 +10275,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v3.0.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v3.0.0",
-      "folder": "2026_RealizingEmptiness"
+      "folder": "2026_RealizingEmptiness2"
     },
     {
       "action_type": "needs_review",
@@ -10287,7 +10287,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v2.0.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v2.0.0",
-      "folder": "2026_RealizingEmptiness"
+      "folder": "2026_RealizingEmptiness2"
     },
     {
       "action_type": "needs_review",
@@ -10299,7 +10299,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.2.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v1.2.0",
-      "folder": "2026_RealizingEmptiness"
+      "folder": "2026_RealizingEmptiness2"
     },
     {
       "action_type": "needs_review",
@@ -10311,7 +10311,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.1.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v1.1.0",
-      "folder": "2026_RealizingEmptiness"
+      "folder": "2026_RealizingEmptiness2"
     },
     {
       "action_type": "needs_review",
@@ -10323,7 +10323,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.0.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v1.0.0",
-      "folder": "2026_RealizingEmptiness"
+      "folder": "2026_RealizingEmptiness2"
     },
     {
       "action_type": "needs_review",
@@ -214133,45 +214133,6 @@
       }
     },
     {
-      "doi": "10.5281/zenodo.24638641",
-      "folder": "2026_ThanksNothing",
-      "created": false,
-      "updated_files": [
-        "papers/2026_ThanksNothing/README.md",
-        "papers/2026_ThanksNothing/AGENTS.md",
-        "papers/2026_ThanksNothing/SKILL.md",
-        "papers/2026_ThanksNothing/CITATION.cff",
-        "papers/2026_ThanksNothing/metadata.json",
-        "pages/BIBLIOGRAPHY.md",
-        "papers/paper_metadata.json",
-        "pages/SOFTWARE.md"
-      ],
-      "action": {
-        "action_type": "update_existing",
-        "doi": "10.5281/zenodo.24638641",
-        "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
-        "confidence": "strong",
-        "reason": "same title and GitHub release already exist; update Zenodo version metadata",
-        "github_repo": "docxology/thanks_for_nothing",
-        "github_release_url": "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
-        "zenodo_record_url": "https://zenodo.org/records/24638641",
-        "release_tag": "v0.11.0",
-        "folder": "2026_ThanksNothing"
-      },
-      "provenance": {
-        "action_sha256": "1c79f598771617588ab9ff82800d12181649183d557c0fb24a5de06244251538",
-        "metadata_path": "papers/2026_ThanksNothing/metadata.json",
-        "metadata_sha256": "db22b3060bd3470e80a48d80b7e5f30e75851e62d0a316c5b8b4f56fcaacb43f",
-        "applied_at": "2026-12-11T21:11:01Z",
-        "approval": {
-          "decision": "approved",
-          "approved_by": "sync_paired_publications --apply",
-          "approved_at": "2026-12-11T21:11:01Z",
-          "action_sha256": "1c79f598771617588ab9ff82800d12181649183d557c0fb24a5de06244251538"
-        }
-      }
-    },
-    {
       "doi": "10.5281/zenodo.25024929",
       "folder": "2026_LocalFirstVisual",
       "created": false,
@@ -214306,7 +214267,8 @@
   "classification_cache": {
     "inputs": {
       "bibliography_sha256": "39b6a3a79347251ff6c9f519fb877644d803e8a13d137c992a412bae197d44d1",
-      "decisions_sha256": "5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea"
+      "decisions_sha256": "172900fc203086e1f91869e4d410871e25bbf3224494acabd0b5c7438105ea17",
+      "edition_source:reports/paired_publications_2026-12-11.json": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1"
     },
     "already_reviewed": [
       [
@@ -215584,6 +215546,168 @@
           "folder": "2026_Rikishi",
           "edition_record_id": "23987671",
           "edition_record_sha256": "afaacb237796cd5826f6db9a707372d186e13937c9acb4398970d81a97397596",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24352379",
+          "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
+          "https://zenodo.org/records/24352379",
+          "docxology/py-cipro",
+          "py-cipro: exact geometry of complete-intersection calabi–yau threefolds",
+          "v0.9.3"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_PyCIPro",
+          "edition_record_id": "24352380",
+          "edition_record_sha256": "1ae7ee8fa7435ca21a4b26fc7c5f42799cb4cf7e2f15de793d5e92c19e2974d6",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24690125",
+          "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+          "https://zenodo.org/records/24690125",
+          "docxology/frontier_studio",
+          "frontier studio: one simulation, three views, and a reveal that rewards exploration",
+          "v0.1.0"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_FrontierStudio",
+          "edition_record_id": "24690126",
+          "edition_record_sha256": "1dfa94a9b09297ba536faf7489912af029eea5a2374af1069e6ea64eaffb94b7",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24690127",
+          "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+          "https://zenodo.org/records/24690127",
+          "docxology/frontier_studio",
+          "the frontier handbook: a storybook for playing the reveal",
+          "v0.1.0"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_FrontierHandbook",
+          "edition_record_id": "24690128",
+          "edition_record_sha256": "0e38281d6a74f6b77f71f518b10c566b2158a953b09e29a4ca4b4934882cd615",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24837981",
+          "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
+          "https://zenodo.org/records/24837981",
+          "activeinferenceinstitute/active_cardference",
+          "active inference at the card table",
+          "paper-v1"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_ActiveCardference",
+          "edition_record_id": "24837982",
+          "edition_record_sha256": "1f52d7caf869ba5c57469786f03e755c0f7eb0a9b1ffd7d630c07b3c4fc5d3a2",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24837995",
+          "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
+          "https://zenodo.org/records/24837995",
+          "activeinferenceinstitute/active_chessference",
+          "chess as generative models",
+          "paper-v1"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_ActiveChessference",
+          "edition_record_id": "24837996",
+          "edition_record_sha256": "979ddeda8aad93c7d019e65208a2a3606598a55967ff96437943f6a1d7697918",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24803914",
+          "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
+          "https://zenodo.org/records/24803914",
+          "docxology/folio",
+          "folio for exact citation and traceable review",
+          "manuscript-v1"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_FOLIO",
+          "edition_record_id": "24803915",
+          "edition_record_sha256": "3862576db89cf882e9dd431f703344cbf353f06cfb0874ebff51c75dc7956bf5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24796566",
+          "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
+          "https://zenodo.org/records/24796566",
+          "docxology/h3-dymaxion",
+          "rendering h3 cells on mercator and dymaxion maps",
+          "manuscript-v1"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_H3Dymaxion",
+          "edition_record_id": "24796567",
+          "edition_record_sha256": "6f4254bea9d99eb624d184d0daaf60318bd47998ecc728c07f7a0007dfc14631",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24910333",
+          "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
+          "https://zenodo.org/records/24910333",
+          "docxology/semweft",
+          "semweft: semantic embedding maps with explicit fiber terms",
+          "v0.20.0"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_SEMWEFT",
+          "edition_record_id": "24910334",
+          "edition_record_sha256": "f78cc0d2f9ecbbc27e12e1f9bae825a928c1e9918825867b98c4861a6019224e",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25025725",
+          "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
+          "https://zenodo.org/records/25025725",
+          "activeinferenceinstitute/active_inference_battleship",
+          "gnn-based active inference for battleship",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "R89",
+          "representation": "manual provenance-preservation decision",
+          "folder": "2026_GNNBasedActive",
+          "edition_record_id": "25025726",
+          "edition_record_sha256": "f207fb9eeb55dacab50558f1c3ff389a98ef49fc223bd81e930d67f9c20b3960",
           "edition_binding_state": "bound"
         }
       ],
