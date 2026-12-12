@@ -30656,12 +30656,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "45241af57c28b5a929d733fbbd835ce33898f170",
-  "source_tree_sha": "f227bc0badfbcf0a0d1a742eb4e25124db00729c",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "code/tests/test_agent_index.py"
-  ],
+  "source_commit": "3bb6676708c4bf16c4cd54984e452d468635ce9d",
+  "source_tree_sha": "a38beaf7b4c5b6d54473da262f76f70605477f1d",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 343,
     "categories": {
