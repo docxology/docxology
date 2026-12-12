@@ -30658,8 +30658,10 @@
   "schema_version": "1.0",
   "source_commit": "45241af57c28b5a929d733fbbd835ce33898f170",
   "source_tree_sha": "f227bc0badfbcf0a0d1a742eb4e25124db00729c",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "code/tests/test_agent_index.py"
+  ],
   "summary": {
     "applied": 343,
     "categories": {
