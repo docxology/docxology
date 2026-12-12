@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:07:40Z",
+  "generated_at": "2026-12-12T02:39:57Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -344,7 +344,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-11.json"
+        "reports/pages_artifact_growth_2026-12-12.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -600,6 +600,7 @@
         "code/src/paper_gallery.py",
         "code/src/work_visuals.py",
         "data/work-covers-manifest.json",
+        "data/work-figures-manifest.json",
         "data/software-project-media.json",
         "assets/software-projects/*",
         "code/src/publication_revisions.py",
@@ -634,6 +635,7 @@
       "name": "Work cover thumbnails",
       "outputs": [
         "assets/work-covers/*.webp",
+        "assets/work-og/*.jpg",
         "data/work-covers-manifest.json"
       ],
       "sources": [
@@ -648,6 +650,22 @@
         "code/orchestrators/build_work_covers.py"
       ],
       "command": "python3 code/orchestrators/build_work_covers.py"
+    },
+    {
+      "name": "Work figure previews",
+      "outputs": [
+        "assets/work-figures/*.webp",
+        "data/work-figures-manifest.json"
+      ],
+      "sources": [
+        "data/works.json",
+        "papers/*/metadata.json",
+        "papers/*/images/*",
+        "code/src/paper_gallery.py",
+        "code/src/paper_artifacts.py",
+        "code/orchestrators/build_work_figures.py"
+      ],
+      "command": "python3 code/orchestrators/build_work_figures.py"
     },
     {
       "name": "Scholar prerequisite audit",
@@ -927,6 +945,7 @@
         "root HTML pages",
         "og-*.jpg",
         "assets/work-covers/*.webp",
+        "assets/work-figures/*.webp",
         "data/*.json",
         "style.css",
         "sw.js"
@@ -1043,6 +1062,7 @@
       "sources": [
         "data/artworks.json",
         "pages/ART_COLLECTIONS.md",
+        "assets/art-thumbs/*.jpg",
         "code/src/artwork_pages.py",
         "code/src/art_collections.py",
         "code/src/site_nav.py",

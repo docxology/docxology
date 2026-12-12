@@ -28,7 +28,12 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools.biblio_table import BiblioRow, iter_bibliography_rows  # noqa: E402
 from docxology_tools.bibliography_links import canonical_link_url  # noqa: E402
 from docxology_tools.citation_metadata import publication_chronology  # noqa: E402
-from docxology_tools.paper_artifacts import read_source_text, source_file  # noqa: E402
+from docxology_tools.paper_artifacts import (  # noqa: E402
+    media_plane_full_text_enabled,
+    paper_media_url,
+    read_source_text,
+    source_file,
+)
 
 from docxology_tools.report_paths import generated_timestamp, stable_generated_at  # noqa: E402
 from docxology_tools.work_identifiers import (  # noqa: E402
@@ -159,6 +164,7 @@ def row_to_work(
     row: BiblioRow,
     *,
     visible_source_paths: frozenset[str],
+    repo_root: Path = REPO_ROOT,
     registry: dict | None = None,
     metadata: dict | None = None,
     publication_history: dict | None = None,
@@ -189,6 +195,12 @@ def row_to_work(
         if f"{paper_root}/full_text.md" in visible_source_paths:
             has_ft = True
             full_text_url = f"/{docs.rstrip('/')}/full_text.md"
+            if media_plane_full_text_enabled(repo_root):
+                media_url = paper_media_url(
+                    repo_root, repo_root / paper_root / "full_text.md"
+                )
+                if media_url:
+                    full_text_url = media_url
         has_img = any(
             path.startswith(f"{paper_root}/images/") for path in visible_source_paths
         )
@@ -250,6 +262,7 @@ def project_works(
         row_to_work(
             row,
             visible_source_paths=visible,
+            repo_root=repo_root,
             registry=registry,
             metadata=source_object(f"{docs_path(row)}metadata.json") if row.folder else None,
             publication_history=publication_history,

@@ -16,6 +16,7 @@ import pytest
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
+import docxology_tools  # noqa: E402,F401  (canonical code/src + orchestrators bootstrap)
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from rendered_site_fixture import REPO_ROOT, serve_copy, stop_server  # noqa: E402
@@ -1029,12 +1030,29 @@ def test_lightbox_media_failure_uses_distinct_retained_previews_and_native_links
         browser.close()
 
 
-def test_ssr_thumbnail_fallback_preserves_decoded_tile_across_sorting(gallery_server):
+@pytest.mark.parametrize(
+    "record_index", [0, 40], ids=["ssr-tile", "hydrated-tile"]
+)
+@pytest.mark.parametrize(
+    "local_available", [True, False], ids=["local-thumb", "flickr-fallback"]
+)
+def test_gallery_thumbnail_prefers_local_then_falls_back(
+    gallery_server, record_index, local_available
+):
+    """SSR and lazily injected tiles share the same local-first contract."""
     from playwright.sync_api import sync_playwright
+    from docxology_tools.artwork_pages import local_thumb_rel_path
 
-    compact = json.loads((REPO_ROOT / "data/artworks-index.json").read_text())[
+    records = json.loads((REPO_ROOT / "data/artworks-index.json").read_text())[
         "artworks"
-    ][0]
+    ]
+    compact = records[record_index]
+    relative = local_thumb_rel_path(compact)
+    local_path = "/" + relative
+    assert (REPO_ROOT / relative).is_file(), (
+        "run sync_flickr_artworks.py --local-thumbs to derive previews"
+    )
+    expected = local_path if local_available else compact["thumb"]
     pixel = base64.b64decode(
         "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII="
     )
@@ -1045,22 +1063,45 @@ def test_ssr_thumbnail_fallback_preserves_decoded_tile_across_sorting(gallery_se
             "https://**/*", lambda route: route.fulfill(status=429, body="rate limited")
         )
         page = context.new_page()
-        requests = []
+        requested = []
+        page.on(
+            "request", lambda request: requested.append(urlsplit(request.url).path)
+        )
 
         def preview(route):
-            requests.append(route.request.url)
             route.fulfill(status=200, content_type="image/png", body=pixel)
 
         page.route(compact["thumb"], preview)
+        if not local_available:
+            page.route(
+                "**" + local_path,
+                lambda route: route.fulfill(status=404, body="missing preview"),
+            )
         page.route(
             "**/data/artworks-index.json",
             lambda route: route.fulfill(json={"artworks": [compact]}),
         )
         page.goto(gallery_server + "/art.html")
         page.wait_for_function(
-            '() => (document.querySelector("#grid [data-index] img")?.naturalWidth ?? 0) > 0'
+            """(expected) => {
+                const img = document.querySelector('#grid [data-index="0"] img');
+                return Boolean(img) && img.naturalWidth > 0 && img.src.endsWith(expected);
+            }""",
+            arg=expected,
         )
-        assert page.locator("#grid img").get_attribute("src") == compact["thumb"]
+        image = page.locator('#grid [data-index="0"] img')
+        thumb_path = urlsplit(compact["thumb"]).path
+        rendered_src = urlsplit(image.get_attribute("src") or "").path.lstrip("/")
+        if local_available:
+            assert rendered_src == urlsplit(local_path).path.lstrip("/")
+            assert local_path in requested
+            assert thumb_path not in requested
+        else:
+            assert rendered_src == thumb_path.lstrip("/")
+            assert thumb_path in requested
+        assert image.get_attribute("data-fallback") in (None, compact["thumb"])
+        # A decoded tile (including one hydrated from a local preview) is
+        # retained across sorting rather than rebuilt.
         page.evaluate(
             '() => { window.decodedTile = document.querySelector("#grid .art-card"); }'
         )
@@ -1068,9 +1109,130 @@ def test_ssr_thumbnail_fallback_preserves_decoded_tile_across_sorting(gallery_se
         assert page.evaluate(
             '() => document.querySelector("#grid .art-card") === window.decodedTile'
         )
-        assert requests == [compact["thumb"]]
         context.close()
         browser.close()
+
+
+def test_artwork_page_prefers_local_preview_and_emits_real_og_dimensions():
+    import build_artwork_pages
+    import sync_art_gallery
+    from docxology_tools.art_collections import load_collections
+    from docxology_tools.artwork_pages import local_thumb_rel_path
+
+    payload = json.loads((REPO_ROOT / "data/artworks.json").read_text())
+    record = payload["artworks"][0]
+    relative = local_thumb_rel_path(record)
+    local_file = REPO_ROOT / relative
+    assert local_file.is_file(), (
+        "run sync_flickr_artworks.py --local-thumbs to derive previews"
+    )
+    dimensions = build_artwork_pages.jpeg_dimensions(local_file)
+    assert dimensions is not None
+    width, height = dimensions
+    assert 0 < width <= 480 and 0 < height <= 480
+    assert 15 * 1024 <= local_file.stat().st_size <= 30 * 1024
+
+    tile = sync_art_gallery.tile_html(record)
+    assert f'src="{relative}"' in tile
+    assert record["thumb"].replace("_m.jpg", "_z.jpg") not in tile
+
+    page = build_artwork_pages.render_artwork_page(
+        record, [record], 0, load_collections()
+    )
+    assert f'src="../{relative}"' in page
+    assert f'width="{width}" height="{height}"' in page
+    assert (
+        f'<meta property="og:image" content="https://danielarifriedman.com/{relative}">'
+        in page
+    )
+    assert f'<meta property="og:image:width" content="{width}">' in page
+    assert f'<meta property="og:image:height" content="{height}">' in page
+    assert (
+        f'"image":"https://danielarifriedman.com/{relative}"' in page
+    )
+    # The local preview never replaces license/attribution or the Flickr original.
+    assert 'rel="license" href="https://creativecommons.org/' in page
+    assert f'"sameAs":["{record["flickr_url"]}"]' in page
+    assert "View on Flickr" in page
+
+
+def test_every_artwork_has_a_readable_local_preview_in_the_target_band():
+    import build_artwork_pages
+    from docxology_tools.artwork_pages import local_thumb_rel_path
+
+    payload = json.loads((REPO_ROOT / "data" / "artworks.json").read_text())
+    missing = []
+    out_of_band = []
+    unreadable = []
+    for record in payload["artworks"]:
+        path = REPO_ROOT / local_thumb_rel_path(record)
+        if not path.is_file():
+            missing.append(record["id"])
+            continue
+        size = path.stat().st_size
+        if not 15 * 1024 <= size <= 30 * 1024:
+            out_of_band.append((record["id"], size))
+        dimensions = build_artwork_pages.jpeg_dimensions(path)
+        if dimensions is None or max(dimensions) > 480:
+            unreadable.append((record["id"], dimensions))
+    assert not missing, f"missing local previews: {missing[:5]}"
+    assert not out_of_band, f"previews outside 15-30 KB: {out_of_band[:5]}"
+    assert not unreadable, f"unreadable/oversized previews: {unreadable[:5]}"
+
+
+def test_missing_local_preview_falls_back_to_flickr_without_fake_dimensions():
+    import build_artwork_pages
+    import sync_art_gallery
+    from docxology_tools.art_collections import load_collections
+    from docxology_tools.artwork_pages import local_thumb_rel_path
+
+    payload = json.loads((REPO_ROOT / "data/artworks.json").read_text())
+    record = copy.deepcopy(payload["artworks"][0])
+    record["id"] = "99999999999"
+    record["flickr_url"] = (
+        "https://www.flickr.com/photos/43693624@N07/99999999999"
+    )
+    assert not (REPO_ROOT / local_thumb_rel_path(record)).exists()
+
+    tile = sync_art_gallery.tile_html(record)
+    assert f'src="{record["sizes"]["Medium 640"]}"' in tile
+
+    page = build_artwork_pages.render_artwork_page(
+        record, [record], 0, load_collections()
+    )
+    assert f'src="{record["sizes"]["Medium 800"]}"' in page
+    assert f'<meta property="og:image" content="{record["sizes"]["Large"]}">' in page
+    assert f'"image":"{record["sizes"]["Large"]}"' in page
+    assert 'property="og:image:width"' not in page
+    assert 'property="og:image:height"' not in page
+    assert 'rel="license" href="https://creativecommons.org/' in page
+    assert f'"sameAs":["{record["flickr_url"]}"]' in page
+
+
+def test_collection_page_uses_a_per_collection_og_image_and_dimensions():
+    import build_artwork_pages
+    from docxology_tools.art_collections import load_collections, members_for
+    from docxology_tools.artwork_pages import local_thumb_rel_path
+
+    payload = json.loads((REPO_ROOT / "data/artworks.json").read_text())
+    collections = load_collections()
+    collection = collections[0]
+    member = next(
+        member
+        for member in members_for(collection, payload["artworks"])
+        if (REPO_ROOT / local_thumb_rel_path(member)).is_file()
+    )
+    relative = local_thumb_rel_path(member)
+    width, height = build_artwork_pages.jpeg_dimensions(REPO_ROOT / relative)
+    page = build_artwork_pages.render_collection_page(
+        collection, payload["artworks"], collections
+    )
+    assert (
+        f'<meta property="og:image" content="https://danielarifriedman.com/{relative}">'
+        in page
+    )
+    assert f'<meta property="og:image:width" content="{width}">' in page
+    assert f'<meta property="og:image:height" content="{height}">' in page
 
 
 def test_gallery_does_not_request_unrelated_decorative_media(gallery_server):

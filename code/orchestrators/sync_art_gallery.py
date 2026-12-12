@@ -13,8 +13,11 @@ tile now links its ``artworks/<id>-<slug>.html`` page).
 - Tiles render as ``<a class="art-card" href="artworks/...">`` so every grid
   entry is a real link; the lightbox stays progressive enhancement
   (``js/art-gallery.js`` preventDefaults the click).
-- Thumbnails keep the ``_z`` size and the ``art-thumb ssr`` classes the
-  hydration tests pin; no width/height attributes (NEW-1 contract).
+- Thumbnails prefer the same-origin preview at ``assets/art-thumbs/<id>.jpg``
+  (derived once from the public Flickr metadata by
+  ``sync_flickr_artworks.py --local-thumbs``); a record without a local file
+  keeps the Flickr ``_z`` size. Tiles keep the ``art-thumb ssr`` classes the
+  hydration tests pin and no width/height attributes (NEW-1 contract).
 - ``--check`` verifies the rendered block matches disk without writing.
 
 The count heading, JSON-LD ``numberOfItems``, and og:description counts in
@@ -44,7 +47,12 @@ BLOCK_START = re.compile(r"<!-- docxology:ssr-gallery-cards[^>]*-->")
 # would splice mid-tile — the exact bug that duplicated the block once.
 GRID_CLOSE = re.compile(r"\n    </div>")
 
-from docxology_tools.artwork_pages import image_alt_text, page_rel_path, plain_text  # noqa: E402
+from docxology_tools.artwork_pages import (  # noqa: E402
+    image_alt_text,
+    local_thumb_rel_path,
+    page_rel_path,
+    plain_text,
+)
 
 
 def h(value: object) -> str:
@@ -56,13 +64,21 @@ def load_records() -> list[dict]:
     return payload.get("artworks", [])
 
 
+def thumb_src(record: dict) -> str:
+    """Same-origin preview when present; otherwise the Flickr ``_z`` URL."""
+    local = local_thumb_rel_path(record)
+    if (REPO_ROOT / local).is_file():
+        return local
+    return record.get("sizes", {}).get("Medium 640") or str(
+        record.get("thumb", "")
+    ).replace("_m.jpg", "_z.jpg")
+
+
 def tile_html(record: dict) -> str:
     """One SSR tile exactly as the hydration layer expects to reuse it."""
     title = plain_text(record.get("title", "")) or "Untitled artwork"
     date = str(record.get("date", ""))[:10]
-    thumb = record.get("sizes", {}).get("Medium 640") or str(
-        record.get("thumb", "")
-    ).replace("_m.jpg", "_z.jpg")
+    thumb = thumb_src(record)
     try:
         views = f"{int(str(record.get('views', '0'))):,} views"
     except ValueError:

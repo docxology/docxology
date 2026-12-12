@@ -224,6 +224,27 @@ def test_build_sync_actions_marks_new_and_existing_pairs(tmp_path: Path):
     assert actions[0].action_type == "update_existing"
 
 
+def test_build_sync_actions_requires_review_for_excluded_repository(tmp_path: Path):
+    _write_minimal_repo(tmp_path)
+    (tmp_path / "data" / "repository-exclusions.json").write_text(
+        json.dumps(
+            {
+                "exclusions": [
+                    {
+                        "full_name": "docxology/new_repo",
+                        "reason": "profile_repo",
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+    action = build_sync_actions([_pair()], repo_root=tmp_path)[0]
+    assert action.action_type == "needs_review"
+    assert "repository exclusion policy" in action.reason
+    assert "docxology/new_repo" in action.reason
+
+
 def test_applied_strong_update_report_binds_exact_action_and_metadata(tmp_path: Path):
     _write_minimal_repo(tmp_path)
     pair = _pair()
@@ -2063,6 +2084,26 @@ def test_publication_index_preserves_independently_curated_extensions(tmp_path):
     actual = json.loads(index.read_text())[folder]
     assert {key: actual[key] for key in extras} == extras
     assert actual["name"] == revised.record.title and actual["doi"] == pair.doi
+
+
+def test_build_sync_actions_routes_provenance_bound_updates_to_review(tmp_path):
+    pair, folder, index, _ = _metadata_extension_fixture(tmp_path)
+    data = json.loads(index.read_text())
+    data[folder]["abstract_provenance"] = {
+        "source": "full_text.md",
+        "sha256": "a" * 64,
+    }
+    index.write_text(json.dumps(data) + "\n")
+    revised = replace(
+        pair,
+        record=replace(
+            pair.record,
+            description="A different abstract from the paired record.",
+        ),
+    )
+    action = build_sync_actions([revised], repo_root=tmp_path)[0]
+    assert action.action_type == "needs_review"
+    assert "provenance validation requires review" in action.reason
 
 
 @pytest.mark.parametrize(

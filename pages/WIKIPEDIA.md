@@ -84,7 +84,7 @@ A full set of 30 Curio Cards plus the rare "17b" misprint was auctioned at [[Chr
 
 === Complexity Weekend ===
 
-Since 2019, Friedman has been co-founder and co-organizer of Complexity Weekend (also known as Complexity Adventures), a series of weekend-long hackathons that form diverse global teams to address problems using [[complexity science]].<ref name="complexity-adventures">{{cite web |url=https://www.complexityadventures.com/organizers/2 |title=Daniel Ari Friedman – Organizer |website=Complexity Adventures |access-date=2026-03-24}}</ref>
+Since 2019, Friedman has been co-founder and co-organizer of Complexity Weekend (also known as Complexity Adventures), a series of weekend-long hackathons that form diverse global teams to address problems using [[complexity science]].<ref name="complexity-adventures">{{cite web |url=https://web.archive.org/web/20240221203449/https://www.complexityadventures.com/ |title=Complexity Adventures — Daniel Ari Friedman, Co-Founder |website=Complexity Adventures (Internet Archive) |access-date=2026-12-11 |archive-date=2024-02-21}}</ref>
 
 === COGSEC.org ===
 

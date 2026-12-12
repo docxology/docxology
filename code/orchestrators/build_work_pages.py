@@ -54,6 +54,10 @@ from docxology_tools.paper_artifacts import (  # noqa: E402
 )
 from docxology_tools.paper_gallery import figure_gallery_html, software_gallery_html  # noqa: E402
 from docxology_tools.work_visuals import (  # noqa: E402
+    OG_HEIGHT,
+    OG_WIDTH,
+    cover_alt_text,
+    domain_og_fallback,
     load_software_media,
     load_work_covers_manifest,
     render_graphical_abstract_svg,
@@ -63,6 +67,7 @@ from docxology_tools.software_project_pages import software_project_path_from_fr
 from docxology_tools.software_table import MARKDOWN_LINK_RE, iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
 from docxology_tools.citation_metadata import (  # noqa: E402
     citation_evidence_gap,
+    citation_role,
     journal_fields,
     publication_date,
 )
@@ -104,16 +109,28 @@ def _cover_entry_for(work: dict) -> dict | None:
     return load_work_covers_manifest(REPO_ROOT).get(key)
 
 
-def _cover_image_meta(work: dict) -> tuple[str, int, int]:
-    """Return absolute social preview URL and dimensions for a work page."""
-    cover = _cover_entry_for(work)
-    if cover and cover.get("path"):
+def _cover_image_meta(
+    work: dict, cover: dict | None = None
+) -> tuple[str, int, int]:
+    """Return absolute 1200x630 social preview URL and dimensions for a work page."""
+    if cover is None:
+        cover = _cover_entry_for(work)
+    if cover:
+        og_path = str(cover.get("og_path") or "").strip()
+        if og_path:
+            return (
+                f"https://danielarifriedman.com/{og_path.lstrip('/')}",
+                int(cover.get("og_width") or OG_WIDTH),
+                int(cover.get("og_height") or OG_HEIGHT),
+            )
+        # Legacy manifests only carry the 384x202 hero WebP.  Social tags stay
+        # on a 1200x630 JPEG until the manifest is regenerated with OG cards.
         return (
-            f"https://danielarifriedman.com/{cover['path']}",
-            int(cover.get("width") or 384),
-            int(cover.get("height") or 202),
+            f"https://danielarifriedman.com/{domain_og_fallback(str(work.get('domain') or ''))}",
+            OG_WIDTH,
+            OG_HEIGHT,
         )
-    return "https://danielarifriedman.com/og-publications.jpg", 1200, 630
+    return "https://danielarifriedman.com/og-publications.jpg", OG_WIDTH, OG_HEIGHT
 
 
 def _software_figures_for(work: dict, resources: PaperResources, source_repo: str) -> list[dict]:
@@ -1165,14 +1182,16 @@ def page_head(work: dict) -> str:
     canon_url = f"https://danielarifriedman.com/works/{canonical_work_key(work['citation_key'])}.html"
     page_title = work_page_title(work)
     resources = resources_for(work)
-    og_image_url, og_width, og_height = _cover_image_meta(work)
+    cover = _cover_entry_for(work)
+    og_image_url, og_width, og_height = _cover_image_meta(work, cover)
+    og_alt = cover_alt_text(work, cover)
     citation_meta = []
     if not citation_evidence_gap(work):
         citation_meta = [
             f'<meta name="citation_title" content="{h(work["title"])}">',
             f'<meta name="citation_publication_date" content="{h(publication_date(work, resources.metadata or {}).replace("-", "/"))}">',
         ]
-        role = work.get("contributor_role", "author")
+        role = citation_role(work)
         citation_meta.extend(
             f'<meta name="citation_{role}" content="{h(display_name(name, work.get("_author_types", {}).get(name)))}">'
             for name in work.get("authors") or []
@@ -1182,12 +1201,14 @@ def page_head(work: dict) -> str:
                 f'<meta name="citation_{name}" content="{h(value)}">'
                 for name, value in journal_fields(work, resources.metadata or {}).items()
             )
-            if work.get("doi"):
-                citation_meta.append(f'<meta name="citation_doi" content="{h(work["doi"])}">')
-            if resources.primary_pdf_url:
-                citation_meta.append(
-                    f'<meta name="citation_pdf_url" content="{h(resources.primary_pdf_url)}">'
-                )
+        # DOI and PDF identify the work even when the source publishes no
+        # byline, so they stay outside the author gate.
+        if work.get("doi"):
+            citation_meta.append(f'<meta name="citation_doi" content="{h(work["doi"])}">')
+        if resources.primary_pdf_url:
+            citation_meta.append(
+                f'<meta name="citation_pdf_url" content="{h(resources.primary_pdf_url)}">'
+            )
     citation_meta_html = "\n    ".join(citation_meta) if citation_meta else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -1214,12 +1235,12 @@ def page_head(work: dict) -> str:
     <meta property="og:image" content="{h(og_image_url)}">
     <meta property="og:image:width" content="{og_width}">
     <meta property="og:image:height" content="{og_height}">
-    <meta property="og:image:alt" content="{h(work["title"])} — Daniel Ari Friedman">
+    <meta property="og:image:alt" content="{h(og_alt)}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{h(work["title"])}">
     <meta name="twitter:description" content="{h(description)}">
     <meta name="twitter:image" content="{h(og_image_url)}">
-    <meta name="twitter:image:alt" content="{h(work["title"])} — Daniel Ari Friedman">
+    <meta name="twitter:image:alt" content="{h(og_alt)}">
     <link rel="stylesheet" href="../style.css?v=site-20261103a">
     <meta name="theme-color" content="#0c0c0e">
     <style>
@@ -1555,7 +1576,7 @@ def render_work_page(work: dict) -> str:
         )
         cover_figure = (
             f'<figure class="work-cover-figure">'
-            f'<img src="../{h(cover["path"])}" alt="Visual cover card for {h(work["title"])}" '
+            f'<img src="../{h(cover["path"])}" alt="{h(cover_alt_text(work, cover))}" '
             f'width="{int(cover.get("width") or 384)}" height="{int(cover.get("height") or 202)}" decoding="async">'
             f"<figcaption>{h(cap_text)}</figcaption></figure>"
         )
@@ -1629,8 +1650,9 @@ def render_index(works: list[dict]) -> str:
         ckey = canonical_work_key(w["citation_key"])
         cover = covers.get(ckey)
         thumb_html = (
-            f'<a class="work-row-thumb" href="{h(ckey)}.html" tabindex="-1" aria-hidden="true">'
-            f'<img src="../{h(cover["path"])}" alt="Cover" width="160" height="84" loading="lazy" decoding="async"></a>'
+            f'<a class="work-row-thumb" href="{h(ckey)}.html" tabindex="-1">'
+            f'<img src="../{h(cover["path"])}" alt="{h(cover_alt_text(w, cover))}" '
+            f'width="160" height="84" loading="lazy" decoding="async"></a>'
             if cover and cover.get("path")
             else ""
         )

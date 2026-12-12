@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: teaching-service
-Generated: 2026-12-11T03:47:56Z
+Generated: 2026-12-11T21:12:35Z
 
 Current public metrics: 253 curated works; 234 catalogued software repositories (186 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 196 docxology + 52 AII public repositories (240 primary, 8 forks).
 
@@ -71,7 +71,8 @@ EXPERIENCE
   https://activeinference.org/
 2019-2024 | Community Organization | Complexity Adventures | Co-founder, Facilitator, Participant, Organizer
   - Organized activities and community around learning and applying complexity science.
-  - Sources: Complexity Adventures profile: https://www.complexityadventures.com/organizers/2
+  - Sources: Complexity Adventures profile (Internet Archive):
+  https://web.archive.org/web/20240221221106/https://www.complexityadventures.com/organizers/2
 2014-2019 | Community Organization | Stanford Complexity Group | Organizer, Participant
   - Organized the Stanford Complexity Group while it was active.
   - Sources: Stanford: https://www.stanford.edu/; verification:
@@ -240,7 +241,7 @@ PROFESSIONAL PARTICIPATION, ENGAGEMENT, AND SERVICE
 2022-2024 | ISSS | Board of Directors | Vice-President for Communication and Systems Education on the International Society for the Systems Sciences Board. | Sources: ISSS: https://www.isss.org/home/
 2020-ongoing | Active Inference Institute | Community | Active Inference Institute co-founder. | Sources: Active Inference Institute: https://www.activeinference.institute/
 2020-2023 | Davis Complexity Group | Community | Davis Complexity Group. | Sources: verification: https://danielarifriedman.com/resume/verify.html
-2019-2024 | Complexity Adventures | Community | Complexity Adventures co-founder. | Sources: Complexity Adventures: https://www.complexityadventures.com/
+2019-2024 | Complexity Adventures | Community | Complexity Adventures co-founder. | Sources: Complexity Adventures (Internet Archive): https://web.archive.org/web/20240221203449/https://www.complexityadventures.com/
 2018-2019 | Wonderfest | Community | Wonderfest Science Envoy; science outreach and community training. | Sources: Wonderfest: https://wonderfest.org/
 2016-2019 | Stanford Complexity Group | Community | Stanford Complexity Group. | Sources: Stanford: https://www.stanford.edu/; verification: https://danielarifriedman.com/resume/verify.html
 2016 | Stanford | Community | Science Teaching Through Art (STAR) outreach program; poster presentations and conversations about ants at local middle and high schools. | Sources: Stanford: https://www.stanford.edu/

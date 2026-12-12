@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environment, measured restoration time, recovery-point gap and required outcomes for each episode. It produces a JSON report that preserves every episode and the reasons for findings, including misses, incomplete material, and expired or mismatched records. The same comparison supplies a replayable archive and an envelope for downstream review. The synthetic teaching declaration retains a restoration miss alongside a later within-target episode and shows how incomplete records stay separate. These cases establish the calculation on the supplied inputs. Questions about actual recovery, operating performance and the usefulness of separate packaging require independent evidence. This working paper and its original illustrations use CC BY 4.0. The separately licensed software uses Apache-2.0. See the tagged source for the exact license files and notices.",
+  "description": "<p>A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environment, measured restoration time, recovery-point gap and required outcomes for each episode. It produces a JSON report that preserves every episode and the reasons for findings, including misses, incomplete material, and expired or mismatched records. The same comparison supplies a replayable archive and an envelope for downstream review. The synthetic teaching declaration retains a restoration miss alongside a later within-target episode and shows how incomplete records stay separate. These cases establish the calculation on the supplied inputs. Questions about actual recovery, operating performance and the usefulness of separate packaging require independent evidence.</p><p>This working paper and its original illustrations use CC BY 4.0. The separately licensed software uses Apache-2.0. See the tagged source for the exact license files and notices.</p>",
   "keywords": [
     "documented recovery",
     "scenario-bound exercises",
@@ -114,12 +114,12 @@
   "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
   "release_tag": "v0.2.1",
   "release_name": "Iron Line 0.2.1",
-  "pdf_sha256": "4f2620bd80c3b00b9a8e430c1ab271e0645212ab870a1df01ad89dde858f3955",
+  "pdf_sha256": "",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-11T03:10:58Z"
+  "checked_at": "2026-12-11T21:11:00Z"
 }

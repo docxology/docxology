@@ -27,8 +27,22 @@ jobs:
           # A workflow_run can queue after main advances. Verify the candidate
           # that actually triggered this job, rather than floating main HEAD.
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
-          fetch-depth: 0
+          # One commit is all this job reads. Freshness and verification use
+          # `git rev-parse HEAD`, `git rev-parse --verify <sha>^{tree}`, and
+          # `git status`, and --expected-commit is compared against the full
+          # SHA that a single-commit checkout of `ref` still resolves exactly.
+          # Nothing here walks history or binds a payload commit, so full
+          # history would only add unreachable objects (measured on this
+          # repository: depth 1 = 1.2 GiB .git and 28.8 s, full = 2.8 GiB and
+          # 41.1 s; 11,058 objects at main's tip versus 127,030 reachable).
+          # Fallback: restore `fetch-depth: 0` before adding any step that
+          # walks history — at a shallow boundary the parents are absent
+          # (`git show -s --format=%P` prints nothing), so such a walk resolves
+          # wrong instead of failing loudly.
+          fetch-depth: 1
 
+      # The checked-in verification code is standard-library only, so this
+      # workflow installs no dependencies and restores no dependency cache.
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # actions/setup-python@v7.1.0
         with:
