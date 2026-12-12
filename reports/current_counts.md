@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-11T21:12:34+00:00`
+Generated: `2026-12-12T16:42:10+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -107,8 +107,8 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - pairs: `1109`
 - strong_pairs: `98`
 - software_catalogued: `2`
-- already_reviewed: `516`
-- needs_review: `578`
+- already_reviewed: `525`
+- needs_review: `569`
 - create_new: `0`
 - update_existing: `13`
 
