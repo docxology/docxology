@@ -796,6 +796,43 @@ def classification_cache_payload(
     }
 
 
+def acknowledged_repository_exclusions(
+    repo_root: Path = REPO_ROOT,
+) -> dict[str, str]:
+    """Map reviewed excluded full names to their recorded reasons.
+
+    A profile, website, test, mirror, or fork exclusion is a catalog decision,
+    not permission for a later strong auto-pairing to create a bibliography
+    row. Missing registry is an empty policy for minimal test roots; malformed
+    registry data fails closed.
+    """
+    path = repo_root / "data" / "repository-exclusions.json"
+    if not path.is_file():
+        return {}
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError, TypeError) as exc:
+        raise ValueError(f"could not read repository exclusions: {exc}") from exc
+    exclusions = payload.get("exclusions") if isinstance(payload, dict) else None
+    if not isinstance(exclusions, list):
+        raise ValueError("repository exclusions must contain an exclusions list")
+    result: dict[str, str] = {}
+    for entry in exclusions:
+        if not isinstance(entry, dict):
+            raise ValueError("repository exclusion entry must be an object")
+        full_name = entry.get("full_name")
+        reason = entry.get("reason")
+        if (
+            not isinstance(full_name, str)
+            or "/" not in full_name
+            or not isinstance(reason, str)
+            or not reason
+        ):
+            raise ValueError("repository exclusion has invalid full_name or reason")
+        result[full_name.casefold()] = reason
+    return result
+
+
 def build_sync_actions(
     pairs: list[PublicationPair],
     *,
@@ -814,6 +851,7 @@ def build_sync_actions(
     """
     doi_to_folder = existing_doi_map(repo_root)
     software_dois = software_catalog_dois(repo_root)
+    excluded_repositories = acknowledged_repository_exclusions(repo_root)
     release_title_to_folder: dict[tuple[str, str], str] = {}
     repo_title_to_folder: dict[tuple[str, str], str] = {}
     title_maps_loaded = False
@@ -927,6 +965,13 @@ def build_sync_actions(
         elif edition_drift:
             action_type = "needs_review"
             reason = "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence"
+        elif pair.github_repo.casefold() in excluded_repositories:
+            action_type = "needs_review"
+            reason = (
+                "repository exclusion policy marks "
+                f"{pair.github_repo} as {excluded_repositories[pair.github_repo.casefold()]}; "
+                "review any new publication evidence before cataloguing"
+            )
         elif pair.confidence != "strong":
             action_type = "needs_review"
             reason = "pair lacks DOI/release cross-link evidence required for automatic apply"
@@ -967,6 +1012,22 @@ def build_sync_actions(
                 folder=folder,
             )
         )
+        if action_type == "update_existing":
+            try:
+                _paper_metadata_index_payload(pair, folder, repo_root)
+            except (OSError, TypeError, ValueError) as exc:
+                actions[-1] = SyncAction(
+                    action_type="needs_review",
+                    doi=pair.doi,
+                    title=pair.record.title,
+                    confidence=pair.confidence,
+                    reason=f"pre-apply provenance validation requires review: {exc}",
+                    github_repo=pair.github_repo,
+                    github_release_url=pair.github_release_url,
+                    zenodo_record_url=pair.zenodo_record_url,
+                    release_tag=pair.release.tag,
+                    folder=folder,
+                )
     return actions
 
 

@@ -1,13 +1,13 @@
 # Current Source Coverage
 
-Generated: `2026-12-11T03:19:46Z`
+Generated: `2026-12-11T16:33:25Z`
 
 This report records legitimate bibliography coverage gaps explicitly. A gap is not evidence that a work is invalid; it identifies what is or is not available in the repository projection.
 
 ## Summary
 
 - no_paper_folder: `2`
-- no_full_text: `23`
+- no_full_text: `20`
 - no_doi: `16`
 - no_canonical_url: `2`
 - non_paper_record: `25`
@@ -59,6 +59,3 @@ This report records legitimate bibliography coverage gaps explicitly. A gap is n
 | Friedman2026FOLIOExactCitationTraceable247 | Paper | no_full_text | legitimate_gap |
 | Friedman2026FieldShifterDirectedResearchTransfer252 | Paper | no_full_text | legitimate_gap |
 | Friedman2026PersistenceLinkageModel253 | Paper | no_full_text | legitimate_gap |
-| Friedman2026LocalFirstVisualArchive254 | Paper | no_full_text | needs_review |
-| Friedman2026ReadingDeclaredResourceUse255 | Paper | no_full_text | needs_review |
-| Friedman2026IronLineComparingRecorded256 | Paper | no_full_text | needs_review |

@@ -198,11 +198,12 @@
   }
 
   // Lazy-load observer
-  // Grid thumbnails: request the 640px Flickr _z size (NEW-5). SSR tiles keep
-  // their server-rendered _z src; injected tiles promote data-src _m -> _z.
-  // Flickr only serves _z when the original is large enough, so fall back to
-  // the stored URL on error (loadImage's onerror path).
-  const largeThumb = (url) => (url || '').replace(/_m\.jpg(\?.*)?$/, '_z.jpg$1');
+  // Grid thumbnails prefer the same-origin 480px preview derived from the
+  // Flickr metadata (assets/art-thumbs/<id>.jpg). SSR tiles keep that local
+  // src; injected tiles use data-src local -> data-fallback Flickr. A missing
+  // local file falls back to the stored Flickr thumbnail on error, so Flickr
+  // remains the origin only for full-resolution viewing/downloads.
+  const localThumb = (art) => 'assets/art-thumbs/' + art.id + '.jpg';
 
   // Use only retained source records, once each, and retire previous callbacks
   // whenever the lightbox selection changes.
@@ -309,7 +310,7 @@
       card.dataset.index = String(i);
       card.dataset.artworkId = String(art.id);
       card.innerHTML =
-        `<img data-src="${esc(largeThumb(art.thumb))}" data-fallback="${esc(art.thumb)}" alt="${esc(artAlt(art))}" class="art-thumb" loading="lazy" decoding="async">` +
+        `<img data-src="${esc(localThumb(art))}" data-fallback="${esc(art.thumb)}" alt="${esc(artAlt(art))}" class="art-thumb" loading="lazy" decoding="async">` +
         `<div class="art-info">` +
         `<div class="art-title" title="${esc(art.title)}">${esc(art.title)}</div>` +
         `<div class="art-meta">${art.date ? art.date.slice(0, 10) : ''}</div>` +

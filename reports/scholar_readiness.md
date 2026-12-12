@@ -11,17 +11,16 @@ Audited works: 253. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | Local blocker | Works |
 | --- | ---: |
 | citation_source_evidence_unverified | 3 |
-| missing_citation_author | 8 |
-| missing_citation_doi | 1 |
+| missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 61 |
-| pdf_directory_differs_from_abstract | 187 |
+| no_selected_local_pdf | 60 |
+| pdf_directory_differs_from_abstract | 188 |
 | pdf_exceeds_byte_limit | 41 |
 
 ## Work-level findings
 
-The citation scope identifies courses, series and edited books. Missing-tag counts above measure literal metadata, including for these entries.
+The citation scope identifies courses, series and edited books. Missing-tag counts measure the responsible citation role: authors for individual works, courses and series, and editors for edited books.
 
 | Work | Citation scope | PDF bytes | Local blockers |
 | --- | --- | ---: | --- |
@@ -93,7 +92,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking](../works/Friedman2022FromUsersSenseMakers068.html) | individual work | 502155 | pdf_directory_differs_from_abstract |
 | [On free will or the lack thereof](../works/Friedman2022FreeWillOrLack069.html) | individual work | 296824 | pdf_directory_differs_from_abstract |
 | [Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition](../works/Friedman2022PredictiveProcessingInterpretationMirror070.html) | individual work | 206849 | pdf_directory_differs_from_abstract |
-| [Structuring the Information Commons: Open Standards and Cognitive Security](../works/Friedman2022StructuringInformationCommonsOpen071.html) | edited book | 6925285 | missing_citation_author, pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
+| [Structuring the Information Commons: Open Standards and Cognitive Security](../works/Friedman2022StructuringInformationCommonsOpen071.html) | edited book | 6925285 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Systems Modeling and Cognitive Audits for Hypercert Ecosystems](../works/Friedman2022SystemsModelingCognitiveAudits072.html) | individual work | 76972 | pdf_directory_differs_from_abstract |
 | [The Free Energy Principle & Active Inference: a Systematic Literature Analysis](../works/Friedman2022FreeEnergyPrincipleActive073.html) | individual work | 3254903 | pdf_directory_differs_from_abstract |
 | [TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims](../works/Friedman2022TrustFinderRecommendationsCommunityBased074.html) | individual work | 1666008 | pdf_directory_differs_from_abstract |
@@ -101,7 +100,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Active Inference in Modeling Conflict](../works/Friedman2021ActiveInferenceModelingConflict076.html) | individual work | 1025494 | pdf_directory_differs_from_abstract |
 | [Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse](../works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html) | individual work | 2259667 | pdf_directory_differs_from_abstract |
 | [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | individual work | — | no_selected_local_pdf |
-| [Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier](../works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | edited book | 3554577 | missing_citation_author, pdf_directory_differs_from_abstract |
+| [Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier](../works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | edited book | 3554577 | pdf_directory_differs_from_abstract |
 | [Narrative Information Management](../works/Friedman2021NarrativeInformationManagement080.html) | individual work | 738658 | pdf_directory_differs_from_abstract |
 | [The Facilitator's Catechism Playbook](../works/Friedman2021FacilitatorSCatechismPlaybook081.html) | individual work | — | no_selected_local_pdf |
 | [Active Inference & Behavior Engineering for Teams](../works/Friedman2020ActiveInferenceBehaviorEngineering082.html) | individual work | 3810012 | pdf_directory_differs_from_abstract |
@@ -111,7 +110,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Gene expression variation in the brains of harvester ant foragers is associated with collective behavior](../works/Friedman2020GeneExpressionVariationBrains086.html) | individual work | 1115979 | Separate content and indexing review required |
 | [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | course | — | no_selected_local_pdf |
 | [Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies](../works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html) | individual work | 1521334 | pdf_directory_differs_from_abstract |
-| [The Great Preset: Remote Teams and Operational Art](../works/Friedman2020GreatPresetRemoteTeams089.html) | edited book | 5001516 | missing_citation_author, pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
+| [The Great Preset: Remote Teams and Operational Art](../works/Friedman2020GreatPresetRemoteTeams089.html) | edited book | 5001516 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [The Innovator's Catechism](../works/Friedman2020InnovatorSCatechism090.html) | individual work | 2008642 | pdf_directory_differs_from_abstract |
 | [The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.](../works/Friedman2020NeuroscienceDecisionMakingInterview091.html) | individual work | 327343 | pdf_directory_differs_from_abstract |
 | [Dennett Explained. An interview with Daniel Dennett.](../works/Friedman2019DennettExplainedInterviewDaniel092.html) | individual work | 167225 | pdf_directory_differs_from_abstract |
@@ -177,7 +176,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine](../works/Friedman2026TriplicateDataDrivenLarge153.html) | individual work | 58491 | pdf_directory_differs_from_abstract |
 | [The Template Textbook](../works/Friedman2026TemplateTextbook154.html) | individual work | 1122785 | pdf_directory_differs_from_abstract |
 | [Lessons from the colony](../works/Friedman2016LessonsFromColony155.html) | individual work | — | no_selected_local_pdf |
-| [Full speed ahead to the City on the Hill](../works/Friedman2016FullSpeedAheadCity156.html) | individual work | — | missing_citation_author, missing_citation_doi, no_selected_local_pdf |
+| [Full speed ahead to the City on the Hill](../works/Friedman2016FullSpeedAheadCity156.html) | individual work | — | missing_citation_author, no_selected_local_pdf |
 | [Disinforge](../works/Friedman2021Disinforge157.html) | individual work | — | citation_source_evidence_unverified, missing_citation_title, missing_citation_author, missing_citation_publication_date, no_selected_local_pdf. The linked Science feature is the containing work (#158); no standalone DOI, byline, or abstract is exposed. |
 | [Defining events: 2020 in hindsight](../works/Friedman2021DefiningEvents2020Hindsight158.html) | individual work | — | no_selected_local_pdf |
 | [Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling](../works/Friedman2022ActiveBlockferenceCadCADActive159.html) | individual work | — | no_selected_local_pdf |
@@ -277,4 +276,4 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis](../works/Friedman2026LocalFirstVisualArchive254.html) | individual work | 672203 | pdf_directory_differs_from_abstract |
 | [Reading Declared Resource Use and Commitments with Copper Line](../works/Friedman2026ReadingDeclaredResourceUse255.html) | individual work | 274736 | pdf_directory_differs_from_abstract |
 | [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](../works/Friedman2026IronLineComparingRecorded256.html) | individual work | 398602 | pdf_directory_differs_from_abstract |
-| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | — | no_selected_local_pdf |
+| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | 875768 | pdf_directory_differs_from_abstract |

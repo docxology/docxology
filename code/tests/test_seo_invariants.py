@@ -405,6 +405,42 @@ def test_work_citation_identity_rejects_collapsed_doi_missing_author_and_wrong_p
         check_work_citations(tmp_path)
 
 
+def test_work_citation_identity_accepts_authorless_verified_doi_and_pdf(tmp_path):
+    from docxology_tools.seo_invariants import check_work_citations
+
+    subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
+    (tmp_path / "data").mkdir()
+    (tmp_path / "works").mkdir()
+    folder = tmp_path / "papers/2026_Example"
+    folder.mkdir(parents=True)
+    (folder / "primary.pdf").write_bytes(b"%PDF-primary")
+    (folder / "metadata.json").write_text(json.dumps({"primary_pdf": "primary.pdf"}))
+    work = {
+        "citation_key": "Example",
+        "title": "Methods & Evidence",
+        "type": "Paper",
+        "year": 2026,
+        "doi": "10.5281/zenodo.12345",
+        "authors": [],
+        "docs_path": "papers/2026_Example/",
+    }
+    (tmp_path / "data/works.json").write_text(json.dumps({"works": [work]}))
+    page = tmp_path / "works/Example.html"
+    page.write_text(
+        """<html><head><meta name="citation_title" content="Methods &amp; Evidence">
+    <meta name="citation_publication_date" content="2026">
+    <meta name="citation_doi" content="10.5281/zenodo.12345">
+    <meta name="citation_pdf_url" content="https://danielarifriedman.com/papers/2026_Example/primary.pdf"></head><body></body></html>"""
+    )
+    assert check_work_citations(tmp_path) == []
+    page.write_text(
+        page.read_text().replace(
+            '<meta name="citation_doi" content="10.5281/zenodo.12345">', ""
+        )
+    )
+    assert any("citation_doi" in error for error in check_work_citations(tmp_path))
+
+
 def _crawl_site(tmp_path, pages: dict[str, str]):
     for rel, body in pages.items():
         path = tmp_path / rel

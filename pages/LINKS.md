@@ -73,11 +73,13 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Active Inference Research | Research overview | [activeinference.institute/reinference](https://activeinference.institute/reinference/) |
 | COGSEC.org | Honorary Co-founder (with RJ Cordes, 2018) | [cogsec.org](https://cogsec.org) |
 | COGSEC About | Origin, mission, publications | [cogsec.org/about](https://www.cogsec.org/about-2) |
-| Complexity Weekend | Co-founder & Co-organizer | [complexityadventures.com](https://www.complexityadventures.com/) |
-| Complexity Adventures (organizer profile) | Organizer | [complexityadventures.com/organizers/2](https://www.complexityadventures.com/organizers/2) |
+| Complexity Weekend | Co-founder & Co-organizer | [Internet Archive: complexityadventures.com](https://web.archive.org/web/20240221203449/https://www.complexityadventures.com/) |
+| Complexity Adventures (organizer profile) | Organizer | [Internet Archive: organizers/2](https://web.archive.org/web/20240221221106/https://www.complexityadventures.com/organizers/2) |
 | College of the Redwoods | Associate Faculty, Biology (2025–present) | [redwoods.edu](https://www.redwoods.edu/) |
 | Jasper Ridge Biological Preserve | Stanford field site context | [jrbp.stanford.edu](https://jrbp.stanford.edu/) |
 | Stanford Complexity Group | Co-organizer (during graduate studies) | — |
+
+*`complexityadventures.com` no longer resolves via DNS (checked 2026-12-11); the Internet Archive snapshots above preserve the organizer and co-founder listings.*
 
 ---
 

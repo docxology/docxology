@@ -7,13 +7,17 @@ Outputs (all renderer-owned, marked with ``ARTWORK_PAGE_MARKER``):
   with meta description, canonical + social tags, compact JSON-LD
   ``VisualArtwork`` and ``BreadcrumbList``, visible image/description/tags/
   license, prev/next and tag-overlap related links, and a Flickr backlink.
-  Records with no tags and a very short description are still generated but
-  marked ``noindex, follow``.
+  The figure and social card prefer the same-origin preview at
+  ``assets/art-thumbs/<id>.jpg`` and fall back to the Flickr size URLs when it
+  is missing; ``og:image:width``/``height`` are read from the real JPEG frame
+  header. Records with no tags and a very short description are still
+  generated but marked ``noindex, follow``.
 - ``artworks/index.html`` — the no-JS crawlable hub listing every artwork page
   (and the curated collections), so ``art.html``'s JS-rendered grid can defer
   its full link floor to a plain-HTML surface.
 - ``art-collections/<slug>.html`` — curated themed hubs parsed from
-  ``pages/ART_COLLECTIONS.md`` (CollectionPage + ItemList JSON-LD).
+  ``pages/ART_COLLECTIONS.md`` (CollectionPage + ItemList JSON-LD), each using
+  its first locally derived member preview as the per-collection OG image.
 - ``data/artwork-pages-manifest.json`` — stable ownership manifest used for
   orphan detection (pruning stays a manual ``--prune-owned`` action).
 This mirrors ``build_video_pages.py``/``build_work_pages.py`` conventions:
@@ -43,6 +47,8 @@ COLLECTIONS_DIR = REPO_ROOT / "art-collections"
 MANIFEST_OUT = REPO_ROOT / "data" / "artwork-pages-manifest.json"
 STYLE_VERSION = "site-20261103a"
 OG_ART_IMAGE = "https://danielarifriedman.com/og-art.jpg"
+OG_ART_WIDTH = 1200
+OG_ART_HEIGHT = 630
 PERSON_ID = "https://danielarifriedman.com/#person"
 FLICKR_PROFILE_URL = "https://www.flickr.com/photos/43693624@N07/"
 TAG_LINK_CAP = 8
@@ -64,6 +70,7 @@ from docxology_tools.artwork_pages import (  # noqa: E402
     created_date,
     image_alt_text,
     is_thin,
+    local_thumb_rel_path,
     meta_description,
     og_image_url,
     page_filename,
@@ -100,6 +107,71 @@ def compact_json_ld(payload: dict) -> str:
 
 def load_payload() -> dict:
     return json.loads(SOURCE.read_text(encoding="utf-8"))
+
+
+# Start-of-frame markers carrying the JPEG dimensions; the arithmetic-coded
+# and hierarchical variants are included so any valid JPEG thumbnail parses.
+_JPEG_SOF_MARKERS = frozenset(
+    {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}
+)
+
+
+def jpeg_dimensions(path: Path) -> tuple[int, int] | None:
+    """Read a baseline/progressive JPEG's intrinsic size from its frame header.
+
+    The derived thumbnails are committed JPEGs, so the page renderer can state
+    real ``og:image:width``/``height`` values without adding dimension fields
+    to the Flickr export (and without a Pillow dependency at render time).
+    """
+    try:
+        with path.open("rb") as handle:
+            if handle.read(2) != b"\xff\xd8":
+                return None
+            while True:
+                if handle.read(1) != b"\xff":
+                    continue
+                marker = handle.read(1)
+                while marker == b"\xff":
+                    marker = handle.read(1)
+                if not marker:
+                    return None
+                code = marker[0]
+                if code in (0xD8, 0xD9):
+                    continue
+                if code == 0xDA:  # start of scan before any frame header
+                    return None
+                length_bytes = handle.read(2)
+                if len(length_bytes) != 2:
+                    return None
+                length = int.from_bytes(length_bytes, "big")
+                if length < 2:
+                    return None
+                if code in _JPEG_SOF_MARKERS:
+                    frame = handle.read(5)
+                    if len(frame) != 5:
+                        return None
+                    height = int.from_bytes(frame[1:3], "big")
+                    width = int.from_bytes(frame[3:5], "big")
+                    return (width, height) if width and height else None
+                handle.seek(length - 2, 1)
+    except OSError:
+        return None
+
+
+def local_art_thumb(record: dict) -> tuple[str, int, int] | None:
+    """``(rel_path, width, height)`` for a readable same-origin preview, else ``None``.
+
+    Existence is the fallback switch: a missing (or unreadable) local file
+    leaves the record on its Flickr source URLs.
+    """
+    relative = local_thumb_rel_path(record)
+    path = REPO_ROOT / relative
+    if not path.is_file():
+        return None
+    dimensions = jpeg_dimensions(path)
+    if dimensions is None:
+        return None
+    return relative, dimensions[0], dimensions[1]
 
 
 def view_text(record: dict) -> str:
@@ -194,14 +266,14 @@ def breadcrumb_trail(record: dict) -> list[tuple[str, str]]:
     ]
 
 
-def artwork_json_ld(record: dict) -> str:
+def artwork_json_ld(record: dict, *, image_url: str | None = None) -> str:
     payload = {
         "@context": "https://schema.org",
         "@type": "VisualArtwork",
         "@id": page_url(record) + "#artwork",
         "name": plain_text(record.get("title", "")) or "Untitled artwork",
         "url": page_url(record),
-        "image": og_image_url(record),
+        "image": image_url or og_image_url(record),
         "dateCreated": created_date(record),
         "artform": "Drawing",
         "artMedium": "Ink on paper",
@@ -238,6 +310,8 @@ def head_block(
     canonical: str,
     og_image: str,
     image_alt: str,
+    og_image_width: int | None = None,
+    og_image_height: int | None = None,
     robots: str = "index, follow",
     jsonld: str = "",
     breadcrumb_trail: list[tuple[str, str]] | None = None,
@@ -246,6 +320,12 @@ def head_block(
     breadcrumb_script = (
         compact_breadcrumb_script(breadcrumb_trail) if breadcrumb_trail else ""
     )
+    dimensions = ""
+    if og_image_width and og_image_height:
+        dimensions = (
+            f'    <meta property="og:image:width" content="{int(og_image_width)}">\n'
+            f'    <meta property="og:image:height" content="{int(og_image_height)}">'
+        )
     return f"""<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -262,6 +342,7 @@ def head_block(
     <meta property="og:description" content="{h(description)}">
     <meta property="og:url" content="{h(canonical)}">
     <meta property="og:image" content="{h(og_image)}">
+{dimensions}
 {social}
     <link rel="stylesheet" href="../style.css?v={STYLE_VERSION}">
     <script type="application/ld+json">
@@ -278,6 +359,13 @@ def render_artwork_page(
     description = meta_description(record)
     canonical = page_url(record)
     image = og_image_url(record) or OG_ART_IMAGE
+    image_width: int | None = (
+        OG_ART_WIDTH if image == OG_ART_IMAGE else None
+    )
+    image_height: int | None = (
+        OG_ART_HEIGHT if image == OG_ART_IMAGE else None
+    )
+    thumb = local_art_thumb(record)
     alt = image_alt_text(record)
     thin = is_thin(record)
     robots = "noindex, follow" if thin else "index, follow"
@@ -313,7 +401,14 @@ def render_artwork_page(
     )
     views = view_text(record)
     sizes = record.get("sizes", {})
-    display_src = sizes.get("Medium 800") or sizes.get("Large") or image
+    if thumb:
+        thumb_rel, image_width, image_height = thumb
+        display_src = f"../{thumb_rel}"
+        image = SITE_ORIGIN + thumb_rel
+        size_attrs = f' width="{image_width}" height="{image_height}"'
+    else:
+        display_src = sizes.get("Medium 800") or sizes.get("Large") or image
+        size_attrs = ""
     artwork_title = h(plain_text(record.get("title", "")) or "Untitled artwork")
 
     body = f"""    <header class="page-hero">
@@ -325,7 +420,7 @@ def render_artwork_page(
         <section class="section artwork-layout">
             <div>
                 <figure class="artwork-figure">
-                    <img src="{h(display_src)}" alt="{h(alt)}" loading="eager" decoding="async">
+                    <img src="{h(display_src)}"{size_attrs} alt="{h(alt)}" loading="eager" decoding="async">
                     <figcaption>{artwork_title} — pen and ink drawing</figcaption>
                 </figure>
                 <div class="tag-row">{tag_links}</div>
@@ -359,8 +454,10 @@ def render_artwork_page(
             canonical=canonical,
             og_image=image,
             image_alt=alt,
+            og_image_width=image_width,
+            og_image_height=image_height,
             robots=robots,
-            jsonld=artwork_json_ld(record),
+            jsonld=artwork_json_ld(record, image_url=image),
             breadcrumb_trail=trail,
         ),
         body=body,
@@ -443,6 +540,8 @@ def render_artworks_index(payload: dict, collections: list[ArtCollection]) -> st
             canonical=canonical,
             og_image=OG_ART_IMAGE,
             image_alt=title,
+            og_image_width=OG_ART_WIDTH,
+            og_image_height=OG_ART_HEIGHT,
             jsonld=jsonld,
             breadcrumb_trail=trail,
         ),
@@ -451,11 +550,27 @@ def render_artworks_index(payload: dict, collections: list[ArtCollection]) -> st
     )
 
 
+def collection_og_image(members: list[dict]) -> tuple[str, int, int]:
+    """Per-collection social card: the first member with a local preview.
+
+    Using a real member thumbnail keeps each collection's OG image distinct and
+    same-origin without generating another image family; collections whose
+    thumbnails are not derived yet keep the shared site card.
+    """
+    for member in members:
+        thumb = local_art_thumb(member)
+        if thumb:
+            relative, width, height = thumb
+            return SITE_ORIGIN + relative, width, height
+    return OG_ART_IMAGE, OG_ART_WIDTH, OG_ART_HEIGHT
+
+
 def render_collection_page(
     collection: ArtCollection, records: list[dict], collections: list[ArtCollection]
 ) -> str:
     members = members_for(collection, records)
     count = len(members)
+    og_image, og_width, og_height = collection_og_image(members)
     title = clip_title(f"{collection.title} — Art by Daniel Ari Friedman")
     description = clip_description(f"{collection.title} — {collection.intro}")
     rel_path = f"{COLLECTIONS_DIR_NAME}/{collection.slug}.html"
@@ -524,8 +639,10 @@ def render_collection_page(
             title=title,
             description=description,
             canonical=canonical,
-            og_image=OG_ART_IMAGE,
+            og_image=og_image,
             image_alt=title,
+            og_image_width=og_width,
+            og_image_height=og_height,
             jsonld=jsonld,
             breadcrumb_trail=trail,
         ),

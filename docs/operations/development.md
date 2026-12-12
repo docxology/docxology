@@ -82,6 +82,7 @@ changing behavior; a CLI override does not justify relaxing a repository gate.
 | Concern | Authority | How to change or inspect it |
 | --- | --- | --- |
 | Python/dependency/lint runtime | [`.python-version`](../../.python-version), [`pyproject.toml`](../../pyproject.toml), [`uv.lock`](../../uv.lock) | `uv >= 0.13.5`, `uv sync --locked --python 3.15`; Pillow 13 wheels; optional `browser-qa` and `pdf-extraction` extras; lint group for Ruff |
+| Hosted CI dependency caches | [`validate.yml`](../../.github/workflows/validate.yml), [`pages.yml`](../../.github/workflows/pages.yml), [`browser-qa.yml`](../../.github/workflows/browser-qa.yml) | Keys bind to `uv.lock`, the pinned uv 0.13.5, the lock-resolved Playwright, and Lighthouse 13.4.1; a missing cache restores nothing. See [hosted CI dependency caches](#hosted-ci-dependency-caches) |
 | Ordered local generation and checks | [`generation_plan.py`](../../code/src/generation_plan.py) | `uv run python3 code/orchestrators/regenerate_all.py --list`; inspect its `--help` for diagnostic passes and cache controls |
 | Sitemap promotion and canonical routes | [`sitemap_policy.py`](../../code/src/sitemap_policy.py), [`CNAME`](../../CNAME) | Edit policy/source, regenerate, and run SEO invariants; retain apex and permanent work URLs |
 | Shared navigation, head assets, and cache tags | [`site_nav.py`](../../code/src/site_nav.py), [`code/templates/`](../../code/templates/) | Change source tags and hand-authored consumers together, then rebuild and check rendered pages |
@@ -118,6 +119,96 @@ work; both must resolve on GitVault in a managed GitVault workspace. Keep its
 cache and temporary-directory bindings external. A wrapper's manager
 environment is not evidence that this project's browser or rendering extras
 are installed.
+
+### Hosted CI dependency caches
+
+The hosted workflows cache downloaded build inputs and the resolved project
+virtualenv only; they never choose which tool or dependency version runs.
+Every cache step uses `actions/cache` with `fail-on-cache-miss: false`, so a
+cold cache, an evicted entry, or a cache-service outage restores nothing and
+the job continues; saving is best-effort and a save that cannot complete is
+reported as a warning. Keys are deterministic — no branch name, run id, or
+timestamp — and cache entries are immutable, so a second job saving the same
+key leaves the first copy intact.
+
+| Cached input | Path | Key | Invalidated by |
+| --- | --- | --- | --- |
+| uv downloads and resolution | `~/.cache/uv` | `uv-cache-<os>-0.13.5-<sha256(uv.lock)>` | `uv.lock` change; `restore-keys` may reuse another lock's downloads for the same uv version, which uv still hash-verifies |
+| Resolved virtualenv | `.venv` | `uv-venv-<os>-py<python patch>-uv0.13.5-<sha256(uv.lock)>` (browser QA inserts a `browser-qa` scope) | lock, selected interpreter patch, or uv version change; no prefix fallback |
+| Playwright browsers | `~/.cache/ms-playwright` | `playwright-<os>-<Playwright version resolved by uv.lock>` | a Playwright release change in the lock |
+| Lighthouse/npm packages | `~/.npm` | `npm-<os>-lighthouse-13.4.1` | the Lighthouse pin in the install command |
+
+`uv 0.13.5` and `lighthouse 13.4.1` stay the exact pins the workflows install
+directly; the Playwright cache key is read back from the environment
+`uv sync` just resolved, so it cannot drift from `uv.lock`. A hit never upgrades
+anything: the install commands still run, npm verifies cached tarballs, and uv
+re-syncs a restored virtualenv that disagrees with the lock. Because the
+virtualenv key includes the interpreter patch chosen by `actions/setup-python`,
+a toolchain update is a miss rather than a stale environment.
+
+`live-verify.yml` installs no dependencies — it runs the checked-in verification
+code on the runner's standard-library Python — so it has no cache to restore.
+
+Checkout width is not a cache input: `live-verify.yml` fetches one commit and
+the site jobs keep full history, each for the measured reason below.
+
+### Checkout depth
+
+| Workflow | `fetch-depth` | Git reads the job performs |
+| --- | --- | --- |
+| [`live-verify.yml`](../../.github/workflows/live-verify.yml) | `1` | `rev-parse HEAD`, `rev-parse --verify <sha>^{tree}`, `status --porcelain=v1 -z`; nothing walks history |
+| [`validate.yml`](../../.github/workflows/validate.yml), [`pages.yml`](../../.github/workflows/pages.yml) | `0` | The same reads plus the first-parent payload walk that binds `source_commit_at_generation` |
+
+The live job never walks history. Its expected commit is
+`workflow_run.head_sha` (or `github.sha`), which a single-commit checkout of
+`ref` still resolves exactly, and the freshness step compares the live build
+stamp with the stamp embedded in the checked-out `index.html` rather than with
+a commit date. One commit is therefore complete input, not a truncation.
+
+The two site jobs need the commit graph. The Pages manifest binds
+`source_commit_at_generation` to `release_controls.source_payload_commit`,
+which walks first-parent history past control-only commits and steps through
+merge parents. Measured on this repository:
+
+```bash
+git rev-list --count main                  # 1652 commits, 782 first-parent
+T=$(mktemp -d) && git -C "$T" init -q
+git -C "$T" fetch --depth 1 file://<repo> efe8c906d9384979d30962c5baf5c333ab042964
+git -C "$T" rev-list --count FETCH_HEAD    # 1
+git -C "$T" show -s --format=%P FETCH_HEAD # empty: the boundary has no parents
+```
+
+That single-commit fetch resolves the payload commit to `efe8c906d`, while the
+committed `data/pages-artifact-manifest.json` at the same commit records
+`862a8bec8`; 74 of the last 120 first-parent commits of `main` have a payload
+commit one to three hops behind `HEAD`. Any fixed depth is a guess that a
+longer control tail or one more merge would invalidate — and `pages.yml` would
+invalidate it silently, because the builder stamps the short-history revision
+and `verify_deployed_artifact.py` resolves that same short history and agrees.
+Until a committed deterministic payload source exists, both jobs keep
+`fetch-depth: 0`; validation then fails closed on a manifest mismatch instead
+of accepting a binding derived from a cut graph.
+
+`build_sitemap.py` does not justify full history in either job. It dates each
+URL from the commit that last touched the file, but `--check` blanks every
+`<lastmod>` before comparing, so the pinned URL set validates from any depth.
+A run that writes `sitemap.xml` (local regeneration, `settle.py`) must work on
+a checkout deep enough to reach each file's last touch: below that, the walk
+stops at the boundary commit and the remaining pages fall back to the on-disk
+maximum date.
+
+Cost of the difference, measured with
+`git clone --no-local --single-branch --branch main file://<repo>` against
+this repository: depth 1 gave a 1.2 GiB `.git` in 28.8 s, full history gave
+2.8 GiB in 41.1 s (11,058 objects / 1,753 MiB in main's tip tree versus
+127,030 objects / 7,501 MiB reachable in this checkout). Hosted fetches
+compress on the wire, so the sizes show the shape of the difference rather
+than a transfer figure.
+
+Fallback: restore `fetch-depth: 0` (or fetch `--unshallow --no-tags`) in
+`live-verify.yml` before adding any step that walks history. At a shallow
+boundary the parent list is empty, so such a walk would resolve to the boundary
+commit instead of failing loudly.
 
 ### Verification sequence
 

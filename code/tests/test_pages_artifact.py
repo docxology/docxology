@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import subprocess
 import sys
@@ -22,7 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 import build_pages_artifact as bpa  # noqa: E402
 
 
-from docxology_tools import report_references  # noqa: E402
+from docxology_tools import artifact_budget, report_references  # noqa: E402
 
 
 def _git(repo: Path, *args: str) -> None:
@@ -76,6 +77,22 @@ def test_control_manifests_have_public_fallback_policy():
     assert Path("GENERATED.md") in bpa.CONTROL_FILES
     assert Path("data/pages-artifact-manifest.json") in bpa.CONTROL_FILES
     assert Path("data/release-integrity.json") in bpa.CONTROL_FILES
+
+
+def test_artifact_budget_tiers_are_930_and_890_mib():
+    assert artifact_budget.BUDGET_MIB == 930.0
+    assert bpa.MAX_ARTIFACT_BYTES == 930 * 1024 * 1024
+    assert bpa.WARNING_ARTIFACT_BYTES == 890 * 1024 * 1024
+
+
+def test_artifact_budget_gate_fails_only_above_930_mib(tmp_path: Path):
+    report = tmp_path / "reports" / "pages_artifact_growth_2026-12-11.json"
+    report.parent.mkdir()
+    report.write_text(json.dumps({"artifact_mib": 930.0}), encoding="utf-8")
+    assert artifact_budget.enforce_budget(tmp_path) == pytest.approx(930.0)
+    report.write_text(json.dumps({"artifact_mib": 930.01}), encoding="utf-8")
+    with pytest.raises(artifact_budget.ArtifactBudgetError, match="BUDGET EXCEEDED"):
+        artifact_budget.enforce_budget(tmp_path)
 
 
 def test_all_dated_artifact_control_reports_are_control_metadata():
@@ -555,6 +572,86 @@ def test_paper_pdfs_are_media_plane_only():
     assert bpa.is_published_path(Path("works/hash.pdf"))
     assert not bpa.is_paper_pdf(Path("works/hash.pdf"))
     assert bpa.is_published_path(Path("resume/resume.pdf"))
+
+
+def _media_plane_root(tmp_path: Path, config: dict) -> Path:
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "media-plane.json").write_text(json.dumps(config), encoding="utf-8")
+    return tmp_path
+
+
+def test_current_full_text_is_media_plane_only_when_enabled(tmp_path, monkeypatch):
+    root = _media_plane_root(
+        tmp_path,
+        {"base_url": "https://media.example.test", "full_text": True},
+    )
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    current = Path("papers/2026_Example/full_text.md")
+    historical = Path("papers/2026_Example/full_text_r2052.md")
+    assert bpa.is_current_paper_full_text(current)
+    assert not bpa.is_published_path(current)
+    assert bpa.paper_full_text_media_plane_enabled()
+    assert bpa.superseded_full_text_paths([current, historical]) == {historical}
+
+
+def test_current_full_text_stays_published_when_the_flag_is_disabled(
+    tmp_path, monkeypatch
+):
+    root = _media_plane_root(
+        tmp_path,
+        {"base_url": "https://media.example.test", "full_text": False},
+    )
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    current = Path("papers/2026_Example/full_text.md")
+    assert not bpa.paper_full_text_media_plane_enabled()
+    assert bpa.is_published_path(current)
+
+
+def test_current_full_text_is_never_omitted_without_a_base_url(
+    tmp_path, monkeypatch
+):
+    root = _media_plane_root(tmp_path, {"full_text": True})
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    current = Path("papers/2026_Example/full_text.md")
+    assert not bpa.paper_full_text_media_plane_enabled()
+    assert bpa.is_published_path(current)
+
+
+def test_historical_full_text_variants_are_omitted_only_beside_current_text():
+    paths = [
+        Path("papers/2026_Current/full_text.md"),
+        Path("papers/2026_Current/full_text_before_2026-11-06.md"),
+        Path("papers/2026_Current/full_text_r2052.md"),
+        Path("papers/2026_Current/full_text_r2061.md"),
+        Path("papers/2026_Current/full_text_v0.1.md"),
+        Path("papers/2026_OnlyHistorical/full_text_before_2026-11-06.md"),
+        Path("papers/2026_Current/full_text_notes.md"),
+        Path("papers/2026_Current/notes.md"),
+        Path("papers/2026_Current/full_text.md.bak"),
+    ]
+
+    assert bpa.superseded_full_text_paths(paths) == {
+        Path("papers/2026_Current/full_text_before_2026-11-06.md"),
+        Path("papers/2026_Current/full_text_r2052.md"),
+        Path("papers/2026_Current/full_text_r2061.md"),
+        Path("papers/2026_Current/full_text_v0.1.md"),
+    }
+    current = Path("papers/2026_Current/full_text.md")
+    assert current not in bpa.superseded_full_text_paths(paths)
+    assert not bpa.is_historical_full_text_variant(current)
+    assert not bpa.is_historical_full_text_variant(
+        Path("papers/2026_Current/full_text.md.bak")
+    )
+
+
+def test_manifest_comparison_fields_cover_historical_full_text():
+    assert "omitted_full_text_variants" in bpa.MANIFEST_COMPARISON_FIELDS
+    expected = {field: {} for field in bpa.MANIFEST_COMPARISON_FIELDS}
+    stale = {**expected, "omitted_full_text_variants": {"count": 0}}
+    assert bpa.manifest_drift_fields(stale, expected) == [
+        "omitted_full_text_variants"
+    ]
 
 
 def test_growth_receipt_counts_the_superseded_class():
@@ -1279,3 +1376,70 @@ def test_pages_current_root_still_blocks_dirty_evidence_before_any_write(
     with pytest.raises(SystemExit, match="reports/external_links_2031-02-04.json"):
         calls[operation]()
     assert {path: path.read_bytes() for path in before} == before
+
+
+def test_manifest_summarizes_historical_full_text_variants(root_bound_pages):
+    module, repo, _ = root_bound_pages
+    paper = repo / "papers" / "2026_Example"
+    paper.mkdir(parents=True)
+    current = paper / "full_text.md"
+    historical = paper / "full_text_before_2026-11-06.md"
+    current.write_text("current paper text\n")
+    historical.write_text("superseded paper text\n")
+    only_historical = (
+        repo / "papers" / "2026_OnlyHistorical" / "full_text_r2052.md"
+    )
+    only_historical.parent.mkdir(parents=True)
+    only_historical.write_text("retained only full text\n")
+    _git(repo, "add", "papers")
+    _git(repo, "commit", "-qm", "paper full-text fixture")
+
+    payload = module._manifest_payload()
+
+    assert payload["omitted_full_text_variants"] == {
+        "count": 1,
+        "bytes": len("superseded paper text\n"),
+        "examples": ["papers/2026_Example/full_text_before_2026-11-06.md"],
+    }
+    assert payload["media_plane"]["text_files"] == []
+    included = {row["path"] for row in payload["included_files"]}
+    assert "papers/2026_Example/full_text.md" in included
+    assert "papers/2026_OnlyHistorical/full_text_r2052.md" in included
+
+
+def test_manifest_records_current_full_text_on_the_media_plane(root_bound_pages):
+    module, repo, _ = root_bound_pages
+    data = repo / "data"
+    data.mkdir(exist_ok=True)
+    (data / "media-plane.json").write_text(
+        json.dumps(
+            {
+                "base_url": "https://media.example.test",
+                "full_text": True,
+            }
+        ),
+        encoding="utf-8",
+    )
+    paper = repo / "papers" / "2026_Example"
+    paper.mkdir(parents=True)
+    current = paper / "full_text.md"
+    text = b"current paper text\n"
+    current.write_bytes(text)
+    historical = paper / "full_text_before_2026-11-06.md"
+    historical.write_text("superseded paper text\n")
+    _git(repo, "add", "papers", "data")
+    _git(repo, "commit", "-qm", "text media-plane fixture")
+
+    payload = module._manifest_payload()
+
+    assert payload["media_plane"]["text_files"] == [
+        {
+            "path": "papers/2026_Example/full_text.md",
+            "bytes": len(text),
+            "sha256": hashlib.sha256(text).hexdigest(),
+        }
+    ]
+    included = {row["path"] for row in payload["included_files"]}
+    assert "papers/2026_Example/full_text.md" not in included
+    assert "papers/2026_Example/full_text_before_2026-11-06.md" not in included
+    assert payload["omitted_full_text_variants"]["count"] == 1

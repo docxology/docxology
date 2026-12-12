@@ -8,7 +8,11 @@ import json
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit
 
-from docxology_tools.citation_metadata import CitationHead, citation_evidence_gap
+from docxology_tools.citation_metadata import (
+    CitationHead,
+    citation_evidence_gap,
+    citation_role,
+)
 from docxology_tools.scholar_pdf_projection import REGISTRY, abstract_visible
 from docxology_tools.paper_artifacts import (
     PaperResources,
@@ -39,7 +43,8 @@ def assess_work(root: Path, work: dict, visible: frozenset[str]) -> dict:
     evidence_gap = citation_evidence_gap(work)
     if evidence_gap:
         blockers.append("citation_source_evidence_unverified")
-    for field in ("citation_title", "citation_author", "citation_publication_date"):
+    role = citation_role(work)
+    for field in ("citation_title", f"citation_{role}", "citation_publication_date"):
         if not tags.get(field) or not all(value.strip() for value in tags[field]):
             blockers.append(f"missing_{field}")
     if work.get("doi") and not all(
@@ -87,9 +92,13 @@ def assess_work(root: Path, work: dict, visible: frozenset[str]) -> dict:
             blockers.append("complete_author_abstract_not_visible")
     if page is None:
         blockers.append("missing_abstract_page")
-    citation_scope = {"Course": "course", "Series": "series"}.get(work["type"], "individual_work")
-    if work["type"] == "Book" and work.get("contributor_role") == "editor":
-        citation_scope = "edited_book"
+    citation_scope = (
+        "edited_book"
+        if role == "editor"
+        else {"Course": "course", "Series": "series"}.get(
+            work["type"], "individual_work"
+        )
+    )
     return {
         "citation_key": key,
         "title": work["title"],
@@ -179,7 +188,7 @@ def render_markdown(report: dict) -> str:
             "",
             "## Work-level findings",
             "",
-            "The citation scope identifies courses, series and edited books. Missing-tag counts above measure literal metadata, including for these entries.",
+            "The citation scope identifies courses, series and edited books. Missing-tag counts measure the responsible citation role: authors for individual works, courses and series, and editors for edited books.",
             "",
             "| Work | Citation scope | PDF bytes | Local blockers |",
             "| --- | --- | ---: | --- |",

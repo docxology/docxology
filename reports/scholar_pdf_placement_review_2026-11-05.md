@@ -14,7 +14,7 @@ The reviewed authority is [data/scholar-pdf-projections.json](../data/scholar-pd
 | [Gene expression variation in the brains of harvester ant foragers is associated with collective behavior](https://danielarifriedman.com/papers/2020_GeneExpressionForagers/2020_GeneExpressionForagers.pdf) | [10.1038/s42003-020-0813-8](https://doi.org/10.1038/s42003-020-0813-8) | 2020-03-05 | 1,115,979 | 9 |
 | [Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task](https://danielarifriedman.com/papers/2016_ForagingGene/2016_ForagingGene.pdf) | [10.1098/rspb.2016.0841](https://doi.org/10.1098/rspb.2016.0841) | 2016-08-31 | 536,684 | 9 |
 
-The five additional projected copies total **4,471,163 bytes (4.264 MiB)**. Each individual PDF is below the conservative 5,000,000-byte limit. The independent reservation budget is 5 MiB across **active and retired** aliases; retirement does not free an alias or its budget. This review does not increase the hosting artifact limits or claim a current artifact headroom value.
+The five additional projected copies total **4,471,163 bytes (4.264 MiB)**. Each individual PDF is below the conservative 5,000,000-byte limit. The independent reservation budget is 5,242,880 bytes (5 MiB) across **active and retired** aliases; retirement does not free an alias or its budget. This review does not increase the hosting artifact limits or claim a current whole-site artifact headroom value; the exact reservation budget is recorded in the 2026-12-11 addendum below.
 
 | Work number | Exact retained PDF SHA-256 | Complete author abstract SHA-256 |
 | --- | --- | --- |
@@ -65,3 +65,55 @@ The focused projection suite passed 35 tests. A broader compatibility run passed
 The deferred checks concern generated SEO output and agent-index consistency. Full canonical generation, real artifact assembly/budget checks and final integrated-source validation belong to the integration pass. They are not inferred from the fixture tests or this source review.
 
 After publication and deployment, verify the five original URLs, five retained aliases, selected citation PDF targets and complete visible abstract pages. Record deployed byte/hash and route evidence against the integrated candidate. Actual Scholar inclusion/profile membership and authenticated metrics require separate direct observation. The readiness flags `network_checked` and `indexing_verified` remain false; no sitemap submission, crawler fetch, indexing result or metrics update is asserted here.
+
+## Post-media-split boundary addendum — 2026-12-11
+
+The media split is active. Canonical `papers/**/*.pdf` files are served by the
+separate `docxology/media` Pages plane at
+<https://docxology.github.io/media/>;
+the five reserved `works/<sha256>.pdf` aliases remain in the main Pages
+artifact beside their `works/<citation_key>.html` pages. The media origin and
+directory differ from the abstract page, so media URLs are not same-directory
+placement evidence for these abstracts. This addendum adds no alias or PDF,
+rewrites no source bytes, and changes no reservation or selected edition.
+
+Recomputed from this registry (SHA-256
+`21ae02d3ab2c8cf5b039722149a57b956adb6968e3b84d287fbc61d15a342567`, unchanged)
+and the current resolver policy:
+
+| Boundary | Limit (bytes) | Reserved (bytes) | Headroom (bytes) |
+| --- | ---: | ---: | ---: |
+| Largest single document | 5,000,000 | 1,488,327 | 3,511,673 |
+| All reservations, active and retired | 5,242,880 | 4,471,163 | 771,717 |
+
+The pilot's five documents total 4,471,163 bytes (4.264 MiB, 85.2807% of the
+5 MiB allowance), leaving 771,717 bytes (0.736 MiB, 14.7193%). All five
+reservations are current selections and none is retired; the aggregate still
+counts a reservation after its association retires. The aggregate binds first:
+a sixth document could be at most 771,717 bytes at this boundary even if it
+cleared the 5,000,000-byte per-document limit. That figure is reservation
+headroom, not whole-site artifact headroom; the 930 MiB artifact ceiling
+remains a separate gate.
+
+The registry is deliberately unchanged. Its validator requires the top-level
+keys to be exactly `schema_version`, `reservations` and `selections`, so
+there is no schema-safe place for a budget note, and editing the file would
+change the SHA-256 bound by `data/scholar-readiness.json` and cited at the top
+of this report. The reviewed boundary is recorded here and in
+[docs/seo/scholar-inclusion.md](../docs/seo/scholar-inclusion.md) instead.
+
+Expansion requires an owner decision. Adding a sixth reservation, raising the
+5 MiB aggregate cap, or reassigning retired bytes is not implied by the media
+split, by local tests, or by this review. The owner must accept a new dated
+source review and the exact bytes it would consume, and the registry then gains
+one immutable reservation; generated readiness and manifest outputs follow from
+their owning workflows. A candidate larger than the remaining 771,717 bytes also
+needs a separate decision to raise the cap, with the code constant and this
+boundary record changed together.
+
+Deployment byte identity does not establish Scholar indexing. The deployment
+verifier can fetch each alias and match its size and SHA-256 to the manifest and
+source, and the media source must agree with its recorded copy; that is evidence
+about served bytes only. Whether Google fetched a page, accepted a PDF as a
+version, or indexed a work still requires separate direct observation, and no
+authenticated Search Console or Scholar result is claimed here.

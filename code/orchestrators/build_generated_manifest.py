@@ -632,6 +632,7 @@ ARTIFACTS = [
             "code/src/paper_gallery.py",
             "code/src/work_visuals.py",
             "data/work-covers-manifest.json",
+            "data/work-figures-manifest.json",
             "data/software-project-media.json",
             "assets/software-projects/*",
             "code/src/publication_revisions.py",
@@ -662,7 +663,7 @@ ARTIFACTS = [
     },
     {
         "name": "Work cover thumbnails",
-        "outputs": ["assets/work-covers/*.webp", "data/work-covers-manifest.json"],
+        "outputs": ["assets/work-covers/*.webp", "assets/work-og/*.jpg", "data/work-covers-manifest.json"],
         "sources": [
             "data/works.json",
             "data/software-project-media.json",
@@ -675,6 +676,19 @@ ARTIFACTS = [
             "code/orchestrators/build_work_covers.py",
         ],
         "command": "python3 code/orchestrators/build_work_covers.py",
+    },
+    {
+        "name": "Work figure previews",
+        "outputs": ["assets/work-figures/*.webp", "data/work-figures-manifest.json"],
+        "sources": [
+            "data/works.json",
+            "papers/*/metadata.json",
+            "papers/*/images/*",
+            "code/src/paper_gallery.py",
+            "code/src/paper_artifacts.py",
+            "code/orchestrators/build_work_figures.py",
+        ],
+        "command": "python3 code/orchestrators/build_work_figures.py",
     },
     {
         "name": "Scholar prerequisite audit",
@@ -947,7 +961,15 @@ ARTIFACTS = [
         "outputs": [
             _latest_report("asset_size_*.json", "reports/asset_size_2026-05-13.json")
         ],
-        "sources": ["root HTML pages", "og-*.jpg", "assets/work-covers/*.webp", "data/*.json", "style.css", "sw.js"],
+        "sources": [
+            "root HTML pages",
+            "og-*.jpg",
+            "assets/work-covers/*.webp",
+            "assets/work-figures/*.webp",
+            "data/*.json",
+            "style.css",
+            "sw.js",
+        ],
         "command": "python3 code/orchestrators/audit_assets.py",
     },
     {
@@ -1048,6 +1070,7 @@ ARTIFACTS = [
         "sources": [
             "data/artworks.json",
             "pages/ART_COLLECTIONS.md",
+            "assets/art-thumbs/*.jpg",
             "code/src/artwork_pages.py",
             "code/src/art_collections.py",
             "code/src/site_nav.py",

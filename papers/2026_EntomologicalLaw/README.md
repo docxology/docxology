@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.21137276](https://doi.org/10.5281/zenodo.21137276)
 - Zenodo record: [https://zenodo.org/records/21137276](https://zenodo.org/records/21137276)
 - PDF: [Friedman_2026_Entomological_5a189170.pdf](https://docxology.github.io/media/papers/2026_EntomologicalLaw/Friedman_2026_Entomological_5a189170.pdf)
-- PDF SHA-256: 5a1891704c285491c97297dea66e9a4ea019b2dabddcc28cb5aeb18d6a335225
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21137276)
 
 ## Citation
 

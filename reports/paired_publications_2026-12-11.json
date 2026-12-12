@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-11T03:28:30Z",
+  "generated_at": "2026-12-11T21:11:01Z",
   "source": "GitHub Releases API + Zenodo Records API",
   "owners": [
-    "docxology",
-    "ActiveInferenceInstitute"
+    "docxology"
   ],
   "counts": {
     "github_releases": 491,
@@ -12,9 +11,9 @@
     "strong_pairs": 98,
     "software_catalogued": 2,
     "already_reviewed": 516,
-    "needs_review": 567,
-    "create_new": 1,
-    "update_existing": 23
+    "needs_review": 578,
+    "create_new": 0,
+    "update_existing": 13
   },
   "warnings": [],
   "actions": [
@@ -955,11 +954,11 @@
       "folder": "2026_THALIA"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24352379",
       "title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_PyCIPro: changing abstract requires explicit provenance review",
       "github_repo": "docxology/py-CIPro",
       "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
       "zenodo_record_url": "https://zenodo.org/records/24352379",
@@ -1003,11 +1002,11 @@
       "folder": "2026_CascadianSynergetics"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24690125",
       "title": "Frontier Studio: One Simulation, Three Views, and a Reveal That Rewards Exploration",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_FrontierStudio: changing abstract requires explicit provenance review",
       "github_repo": "docxology/Frontier_Studio",
       "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
       "zenodo_record_url": "https://zenodo.org/records/24690125",
@@ -1015,11 +1014,11 @@
       "folder": "2026_FrontierStudio"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24690127",
       "title": "The Frontier Handbook: A Storybook for Playing the Reveal",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_FrontierHandbook: changing abstract requires explicit provenance review",
       "github_repo": "docxology/Frontier_Studio",
       "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
       "zenodo_record_url": "https://zenodo.org/records/24690127",
@@ -1027,11 +1026,11 @@
       "folder": "2026_FrontierHandbook"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24837981",
       "title": "Active Inference at the Card Table",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_ActiveCardference: changing abstract requires explicit provenance review",
       "github_repo": "ActiveInferenceInstitute/Active_Cardference",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
       "zenodo_record_url": "https://zenodo.org/records/24837981",
@@ -1039,11 +1038,11 @@
       "folder": "2026_ActiveCardference"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24837995",
       "title": "Chess as Generative Models",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_ActiveChessference: changing abstract requires explicit provenance review",
       "github_repo": "ActiveInferenceInstitute/Active_Chessference",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
       "zenodo_record_url": "https://zenodo.org/records/24837995",
@@ -1051,11 +1050,11 @@
       "folder": "2026_ActiveChessference"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24803914",
       "title": "FOLIO for Exact Citation and Traceable Review",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_FOLIO: changing abstract requires explicit provenance review",
       "github_repo": "docxology/FOLIO",
       "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
       "zenodo_record_url": "https://zenodo.org/records/24803914",
@@ -1063,11 +1062,11 @@
       "folder": "2026_FOLIO"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24796566",
       "title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_H3Dymaxion: changing abstract requires explicit provenance review",
       "github_repo": "docxology/h3-dymaxion",
       "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
       "zenodo_record_url": "https://zenodo.org/records/24796566",
@@ -1075,11 +1074,11 @@
       "folder": "2026_H3Dymaxion"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24688362",
       "title": "Persistence-linkage model: code and results",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "zenodo_record_url": "https://zenodo.org/records/24688362",
@@ -1087,11 +1086,11 @@
       "folder": "2026_PersistenceLinkageModel"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24910333",
       "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
       "confidence": "strong",
-      "reason": "DOI already exists in bibliography; update folder metadata and software links",
+      "reason": "pre-apply provenance validation requires review: 2026_SEMWEFT: changing abstract requires explicit provenance review",
       "github_repo": "docxology/SEMWEFT",
       "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
       "zenodo_record_url": "https://zenodo.org/records/24910333",
@@ -1111,11 +1110,11 @@
       "folder": "2026_DomainLanguageSpecifying"
     },
     {
-      "action_type": "update_existing",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.25025725",
       "title": "GNN-based active inference for Battleship",
       "confidence": "strong",
-      "reason": "same title and GitHub release already exist; update Zenodo version metadata",
+      "reason": "pre-apply provenance validation requires review: 2026_GNNBasedActive: changing abstract requires explicit provenance review",
       "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/25025725",
@@ -1159,11 +1158,11 @@
       "folder": "2026_ReadingDeclaredResource"
     },
     {
-      "action_type": "create_new",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "strong",
-      "reason": "strong new DOI/release pair",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -10276,7 +10275,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v3.0.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v3.0.0",
-      "folder": "2026_RealizingEmptiness2"
+      "folder": "2026_RealizingEmptiness"
     },
     {
       "action_type": "needs_review",
@@ -10288,7 +10287,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v2.0.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v2.0.0",
-      "folder": "2026_RealizingEmptiness2"
+      "folder": "2026_RealizingEmptiness"
     },
     {
       "action_type": "needs_review",
@@ -10300,7 +10299,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.2.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v1.2.0",
-      "folder": "2026_RealizingEmptiness2"
+      "folder": "2026_RealizingEmptiness"
     },
     {
       "action_type": "needs_review",
@@ -10312,7 +10311,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.1.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v1.1.0",
-      "folder": "2026_RealizingEmptiness2"
+      "folder": "2026_RealizingEmptiness"
     },
     {
       "action_type": "needs_review",
@@ -10324,7 +10323,7 @@
       "github_release_url": "https://github.com/docxology/realizing_emptiness/releases/tag/v1.0.0",
       "zenodo_record_url": "https://zenodo.org/records/23380253",
       "release_tag": "v1.0.0",
-      "folder": "2026_RealizingEmptiness2"
+      "folder": "2026_RealizingEmptiness"
     },
     {
       "action_type": "needs_review",
@@ -11855,7 +11854,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11867,7 +11866,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11879,7 +11878,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11891,7 +11890,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11903,7 +11902,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11915,7 +11914,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11927,7 +11926,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11939,7 +11938,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11951,7 +11950,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11963,7 +11962,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -12227,7 +12226,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12239,7 +12238,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12251,7 +12250,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12263,7 +12262,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12275,7 +12274,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12287,7 +12286,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12299,7 +12298,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12311,7 +12310,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12323,7 +12322,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -27213,11 +27212,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931907",
@@ -28442,11 +28441,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932047",
@@ -29654,11 +29653,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932066",
@@ -30869,11 +30868,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932112",
@@ -32091,11 +32090,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932039",
@@ -33453,11 +33452,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931965",
@@ -34783,11 +34782,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21086293",
@@ -36612,11 +36611,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21176001",
@@ -39921,11 +39920,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20938523",
@@ -41284,11 +41283,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931870",
@@ -42586,11 +42585,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24987624",
@@ -43874,11 +43873,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931927",
@@ -45163,11 +45162,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932025",
@@ -47617,11 +47616,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24987671",
@@ -49403,11 +49402,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21229620",
@@ -50932,11 +50931,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21281510",
@@ -52354,11 +52353,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21298884",
@@ -53559,11 +53558,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21298891",
@@ -54764,11 +54763,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21298893",
@@ -56018,11 +56017,11 @@
         "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v1.2.0",
         "published_at": "2026-03-12T23:00:39Z",
         "assets": [],
-        "full_name": "docxology/codomyrmex",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "86da8e36c2830d20a36f5aa5659e382d09e3918b95a15170ebafdaf904322b6d"
-        }
+        },
+        "full_name": "docxology/codomyrmex"
       },
       "record": {
         "record_id": "21750801",
@@ -57853,11 +57852,11 @@
         "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v0.1.6",
         "published_at": "2026-02-17T20:37:24Z",
         "assets": [],
-        "full_name": "docxology/codomyrmex",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "0783016756c3f438ce6bacbd26a17f0ad44750760b6a27bf33aa50fb054f962a"
-        }
+        },
+        "full_name": "docxology/codomyrmex"
       },
       "record": {
         "record_id": "21750801",
@@ -63653,11 +63652,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "21754240",
@@ -64220,11 +64219,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "21754242",
@@ -77287,11 +77286,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "23955189",
@@ -97725,11 +97724,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124420",
@@ -98329,11 +98328,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124416",
@@ -99019,11 +99018,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124417",
@@ -99652,11 +99651,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124429",
@@ -100127,11 +100126,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124425",
@@ -100586,11 +100585,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124418",
@@ -101090,11 +101089,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124419",
@@ -104680,11 +104679,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24625811",
@@ -105894,11 +105893,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24636916",
@@ -111165,11 +111164,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24987655",
@@ -149126,11 +149125,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25069476",
@@ -149877,11 +149876,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25071244",
@@ -150618,11 +150617,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25071351",
@@ -151394,11 +151393,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25069691",
@@ -152233,11 +152232,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25069693",
@@ -153519,11 +153518,11 @@
           "size": 745617
         }
       ],
-      "full_name": "docxology/witness_register",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-      }
+      },
+      "full_name": "docxology/witness_register"
     },
     {
       "owner": "docxology",
@@ -153977,11 +153976,11 @@
       "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
       "published_at": "2026-06-05T00:06:45Z",
       "assets": [],
-      "full_name": "docxology/template",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-      }
+      },
+      "full_name": "docxology/template"
     },
     {
       "owner": "docxology",
@@ -161228,11 +161227,11 @@
       "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v1.2.0",
       "published_at": "2026-03-12T23:00:39Z",
       "assets": [],
-      "full_name": "docxology/codomyrmex",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "86da8e36c2830d20a36f5aa5659e382d09e3918b95a15170ebafdaf904322b6d"
-      }
+      },
+      "full_name": "docxology/codomyrmex"
     },
     {
       "owner": "docxology",
@@ -161424,11 +161423,11 @@
       "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v0.1.6",
       "published_at": "2026-02-17T20:37:24Z",
       "assets": [],
-      "full_name": "docxology/codomyrmex",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "0783016756c3f438ce6bacbd26a17f0ad44750760b6a27bf33aa50fb054f962a"
-      }
+      },
+      "full_name": "docxology/codomyrmex"
     },
     {
       "owner": "docxology",
@@ -213873,11 +213872,141 @@
   ],
   "applied": [
     {
+      "doi": "10.5281/zenodo.20417136",
+      "folder": "2026_ConvergenceAnalysisGradient",
+      "created": false,
+      "updated_files": [
+        "papers/2026_ConvergenceAnalysisGradient/metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.20417136",
+        "title": "Convergence Analysis of Gradient Descent Optimization",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/template_code_project",
+        "github_release_url": "https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
+        "zenodo_record_url": "https://zenodo.org/records/20417136",
+        "release_tag": "v3.0.0",
+        "folder": "2026_ConvergenceAnalysisGradient"
+      },
+      "provenance": {
+        "action_sha256": "a60d614713702ef85e07071d3f22fe0688ec61b86b3c67347b956e746297143a",
+        "metadata_path": "papers/2026_ConvergenceAnalysisGradient/metadata.json",
+        "metadata_sha256": "7995225bec4ca077de1a12568a3d01d176e2775bf5fc9a935a795d78a4ff63b1",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "a60d614713702ef85e07071d3f22fe0688ec61b86b3c67347b956e746297143a"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.20419007",
+      "folder": "2026_TemplateApproachReproducible",
+      "created": false,
+      "updated_files": [
+        "papers/2026_TemplateApproachReproducible/metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.20419007",
+        "title": "A template/ approach to Reproducible Generative Research",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/template_template",
+        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
+        "zenodo_record_url": "https://zenodo.org/records/20419007",
+        "release_tag": "v2.0.0",
+        "folder": "2026_TemplateApproachReproducible"
+      },
+      "provenance": {
+        "action_sha256": "9c9a885073fa29a65fb666d26be7181c5699c1e7692651e5894b9a8b0f1801e0",
+        "metadata_path": "papers/2026_TemplateApproachReproducible/metadata.json",
+        "metadata_sha256": "195c43de9ad2f629f5adb8e0ef7c637ebdff195ac72e8e1bf22d59c755424c12",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "9c9a885073fa29a65fb666d26be7181c5699c1e7692651e5894b9a8b0f1801e0"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.21086548",
+      "folder": "2026_DomainLanguageSpecifying",
+      "created": false,
+      "updated_files": [
+        "papers/2026_DomainLanguageSpecifying/metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.21086548",
+        "title": "A Domain Language for Specifying Controlled Methods",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/template_methods_paper",
+        "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
+        "zenodo_record_url": "https://zenodo.org/records/21086548",
+        "release_tag": "v2.0.0",
+        "folder": "2026_DomainLanguageSpecifying"
+      },
+      "provenance": {
+        "action_sha256": "99516999e6ba13e462200fb456ddf131a8d30be113ea85f0ad8cc83694a338e6",
+        "metadata_path": "papers/2026_DomainLanguageSpecifying/metadata.json",
+        "metadata_sha256": "7cadb69a108a1e09ca97bcc6fe749ed32629ff0d7f6d11baf51444ca76238426",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "99516999e6ba13e462200fb456ddf131a8d30be113ea85f0ad8cc83694a338e6"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.21137276",
+      "folder": "2026_EntomologicalLaw",
+      "created": false,
+      "updated_files": [
+        "papers/2026_EntomologicalLaw/metadata.json",
+        "papers/paper_metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.21137276",
+        "title": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/EntoLaw",
+        "github_release_url": "https://github.com/docxology/EntoLaw/releases/tag/v1.1.0",
+        "zenodo_record_url": "https://zenodo.org/records/21137276",
+        "release_tag": "v1.1.0",
+        "folder": "2026_EntomologicalLaw"
+      },
+      "provenance": {
+        "action_sha256": "ef867c095926d05b3dbec5df49eccb882c45b2417c96ce0a40694377a3d24f8a",
+        "metadata_path": "papers/2026_EntomologicalLaw/metadata.json",
+        "metadata_sha256": "d036cb377486c05fa4126d68381e1da0e3c6e3eef776e8e5d6064b462261af49",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "ef867c095926d05b3dbec5df49eccb882c45b2417c96ce0a40694377a3d24f8a"
+        }
+      }
+    },
+    {
       "doi": "10.5281/zenodo.22833487",
       "folder": "2026_VioletLine",
       "created": false,
       "updated_files": [
-        "papers/2026_VioletLine/metadata.json"
+        "papers/2026_VioletLine/metadata.json",
+        "papers/paper_metadata.json"
       ],
       "action": {
         "action_type": "update_existing",
@@ -213894,13 +214023,249 @@
       "provenance": {
         "action_sha256": "47fac6648de37df912598229e985619a36142837ec51f29d6d330f3f65b9074f",
         "metadata_path": "papers/2026_VioletLine/metadata.json",
-        "metadata_sha256": "76d4c8c03066d0bba13b2c2bcd3b46248fa554aacb162a1a1ade4785f10a8268",
-        "applied_at": "2026-12-11T03:10:58Z",
+        "metadata_sha256": "9ba440b542b78fea162675a07d36767f262d3453f9070a43cb7736cc23dd2dfd",
+        "applied_at": "2026-12-11T21:11:01Z",
         "approval": {
           "decision": "approved",
           "approved_by": "sync_paired_publications --apply",
-          "approved_at": "2026-12-11T03:10:58Z",
+          "approved_at": "2026-12-11T21:11:01Z",
           "action_sha256": "47fac6648de37df912598229e985619a36142837ec51f29d6d330f3f65b9074f"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24508082",
+      "folder": "2026_CascadianSynergetics",
+      "created": false,
+      "updated_files": [
+        "papers/2026_CascadianSynergetics/metadata.json",
+        "papers/paper_metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.24508082",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/Cascadian_Synergetics",
+        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.4.0",
+        "zenodo_record_url": "https://zenodo.org/records/24508082",
+        "release_tag": "v0.4.0",
+        "folder": "2026_CascadianSynergetics"
+      },
+      "provenance": {
+        "action_sha256": "a3734d34cdc03c937f9bf2634b2d9220f4a2df7910530c0585e69ed79944ae9f",
+        "metadata_path": "papers/2026_CascadianSynergetics/metadata.json",
+        "metadata_sha256": "89f700a198a6ef9bfe822027aa65e1133143363e289f6d7d64b0636efc6c470d",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "a3734d34cdc03c937f9bf2634b2d9220f4a2df7910530c0585e69ed79944ae9f"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24508082",
+      "folder": "2026_CascadianSynergetics",
+      "created": false,
+      "updated_files": [
+        "papers/2026_CascadianSynergetics/metadata.json",
+        "papers/paper_metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.24508082",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/Cascadian_Synergetics",
+        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.0",
+        "zenodo_record_url": "https://zenodo.org/records/24508082",
+        "release_tag": "v0.5.0",
+        "folder": "2026_CascadianSynergetics"
+      },
+      "provenance": {
+        "action_sha256": "3f7d8a69891502f1661164a89346aeda056f3d5c141edfbfc954a36c6f3965d5",
+        "metadata_path": "papers/2026_CascadianSynergetics/metadata.json",
+        "metadata_sha256": "56cdf753f754855d4f91d63a8e815f87b1b0ae0579ece587c85653749357fa44",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "3f7d8a69891502f1661164a89346aeda056f3d5c141edfbfc954a36c6f3965d5"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24508082",
+      "folder": "2026_CascadianSynergetics",
+      "created": false,
+      "updated_files": [
+        "papers/2026_CascadianSynergetics/metadata.json",
+        "papers/paper_metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.24508082",
+        "title": "Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/Cascadian_Synergetics",
+        "github_release_url": "https://github.com/docxology/Cascadian_Synergetics/releases/tag/v0.5.1",
+        "zenodo_record_url": "https://zenodo.org/records/24508082",
+        "release_tag": "v0.5.1",
+        "folder": "2026_CascadianSynergetics"
+      },
+      "provenance": {
+        "action_sha256": "275a70186a7b2200a34cf88ec60cd7a41a25770a57e37c8e00fd771002cb5422",
+        "metadata_path": "papers/2026_CascadianSynergetics/metadata.json",
+        "metadata_sha256": "bf43f257fca16851a82315d1f33995882da5cf5276b4dab1bab3ffb5d7a1d532",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "275a70186a7b2200a34cf88ec60cd7a41a25770a57e37c8e00fd771002cb5422"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24638641",
+      "folder": "2026_ThanksNothing",
+      "created": false,
+      "updated_files": [
+        "papers/2026_ThanksNothing/README.md",
+        "papers/2026_ThanksNothing/AGENTS.md",
+        "papers/2026_ThanksNothing/SKILL.md",
+        "papers/2026_ThanksNothing/CITATION.cff",
+        "papers/2026_ThanksNothing/metadata.json",
+        "pages/BIBLIOGRAPHY.md",
+        "papers/paper_metadata.json",
+        "pages/SOFTWARE.md"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.24638641",
+        "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+        "confidence": "strong",
+        "reason": "same title and GitHub release already exist; update Zenodo version metadata",
+        "github_repo": "docxology/thanks_for_nothing",
+        "github_release_url": "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
+        "zenodo_record_url": "https://zenodo.org/records/24638641",
+        "release_tag": "v0.11.0",
+        "folder": "2026_ThanksNothing"
+      },
+      "provenance": {
+        "action_sha256": "1c79f598771617588ab9ff82800d12181649183d557c0fb24a5de06244251538",
+        "metadata_path": "papers/2026_ThanksNothing/metadata.json",
+        "metadata_sha256": "db22b3060bd3470e80a48d80b7e5f30e75851e62d0a316c5b8b4f56fcaacb43f",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "1c79f598771617588ab9ff82800d12181649183d557c0fb24a5de06244251538"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.25024929",
+      "folder": "2026_LocalFirstVisual",
+      "created": false,
+      "updated_files": [
+        "papers/2026_LocalFirstVisual/metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.25024929",
+        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/docxology-art",
+        "github_release_url": "https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
+        "zenodo_record_url": "https://zenodo.org/records/25024929",
+        "release_tag": "v1.0.0",
+        "folder": "2026_LocalFirstVisual"
+      },
+      "provenance": {
+        "action_sha256": "d48ca6f06412a7547acd7a235c64661ca33d0435163c55388866a2b8e6959f73",
+        "metadata_path": "papers/2026_LocalFirstVisual/metadata.json",
+        "metadata_sha256": "7094eaba660118765ebfe0e9853a3f00c0d69d45791808878706b292ddbdb889",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "d48ca6f06412a7547acd7a235c64661ca33d0435163c55388866a2b8e6959f73"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.25069690",
+      "folder": "2026_ReadingDeclaredResource",
+      "created": false,
+      "updated_files": [
+        "papers/2026_ReadingDeclaredResource/metadata.json",
+        "papers/paper_metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.25069690",
+        "title": "Reading Declared Resource Use and Commitments with Copper Line",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/copper_line",
+        "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
+        "zenodo_record_url": "https://zenodo.org/records/25069690",
+        "release_tag": "v0.3.0",
+        "folder": "2026_ReadingDeclaredResource"
+      },
+      "provenance": {
+        "action_sha256": "270335686ee0dba9955b03fb7d10aaadf59c507f9e83e52f64d8f4ae0c9bd21e",
+        "metadata_path": "papers/2026_ReadingDeclaredResource/metadata.json",
+        "metadata_sha256": "21a0666f390aeb7f9ac747af7d523d2e0ecaaa1728eaf80ca9ba1c83d6c0d8a2",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "270335686ee0dba9955b03fb7d10aaadf59c507f9e83e52f64d8f4ae0c9bd21e"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.25069692",
+      "folder": "2026_IronLine",
+      "created": false,
+      "updated_files": [
+        "papers/2026_IronLine/metadata.json",
+        "papers/paper_metadata.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.25069692",
+        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "docxology/iron_line",
+        "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
+        "zenodo_record_url": "https://zenodo.org/records/25069692",
+        "release_tag": "v0.2.1",
+        "folder": "2026_IronLine"
+      },
+      "provenance": {
+        "action_sha256": "207c84ed201bd865a97fffa636c21cc3baa3fdd965287c3b8aeb883ec46fb14c",
+        "metadata_path": "papers/2026_IronLine/metadata.json",
+        "metadata_sha256": "615f61bb506f5023a2408d9e5c7acf25c08a76946fbbf293635359a7ea7b19a8",
+        "applied_at": "2026-12-11T21:11:01Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-11T21:11:01Z",
+          "action_sha256": "207c84ed201bd865a97fffa636c21cc3baa3fdd965287c3b8aeb883ec46fb14c"
         }
       }
     },
@@ -213909,8 +214274,6 @@
       "folder": "2026_OPHFEP_Synergetics",
       "created": false,
       "updated_files": [
-        "papers/2026_OPHFEP_Synergetics/README.md",
-        "papers/2026_OPHFEP_Synergetics/CITATION.cff",
         "papers/2026_OPHFEP_Synergetics/metadata.json",
         "papers/paper_metadata.json"
       ],
@@ -213929,12 +214292,12 @@
       "provenance": {
         "action_sha256": "97aab1d691b8830818b029d0736a1d08ce6301f7c9e7291ea9c97d59ba43d699",
         "metadata_path": "papers/2026_OPHFEP_Synergetics/metadata.json",
-        "metadata_sha256": "804670cdf2518e427c51bf8e11e734ed6fa52b72ae63c80a244ee23f75bac4eb",
-        "applied_at": "2026-12-11T03:10:58Z",
+        "metadata_sha256": "fcd0a0f7ba7a8cbd58092f78677107bb11bd7e28fefe2b06e428a46b64c49523",
+        "applied_at": "2026-12-11T21:11:01Z",
         "approval": {
           "decision": "approved",
           "approved_by": "sync_paired_publications --apply",
-          "approved_at": "2026-12-11T03:10:58Z",
+          "approved_at": "2026-12-11T21:11:01Z",
           "action_sha256": "97aab1d691b8830818b029d0736a1d08ce6301f7c9e7291ea9c97d59ba43d699"
         }
       }
@@ -213942,7 +214305,7 @@
   ],
   "classification_cache": {
     "inputs": {
-      "bibliography_sha256": "fc01f0f03231ed905df91d502d56c751d2551b369b8174549ea9b9f2d333d9b7",
+      "bibliography_sha256": "39b6a3a79347251ff6c9f519fb877644d803e8a13d137c992a412bae197d44d1",
       "decisions_sha256": "5c2e4b9f0f088d69af64781a3ceaca1fa1b65859ad23c9f0e3abb9af66f6c0ea"
     },
     "already_reviewed": [
@@ -223235,10 +223598,5 @@
         }
       ]
     ]
-  },
-  "public_link_projection": {
-    "policy": "public-owned-repositories-v1",
-    "original_observation_sha256": "621ad8bc91efe0073a33eb3e70ea05e5d749546ab3cdc4628222954ef812f05f",
-    "scope": "Public projection only; does not refresh or approve upstream observations."
   }
 }

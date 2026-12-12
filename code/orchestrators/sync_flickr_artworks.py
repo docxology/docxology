@@ -22,6 +22,16 @@ Freshness contract (see ``docs/operations/publication-sync.md``):
 - Offline: ``--coverage-local`` runs ``validate_export`` and ``coverage_summary``
   on the checked-in ``data/artworks.json`` with no network and no
   ``FLICKR_API_KEY``; it exits 1 when the structural validator finds errors.
+- Previews: ``--local-thumbs`` is a separate no-API-key step that downloads the
+  public Flickr size URLs already stored in ``data/artworks.json`` and derives
+  a same-origin preview at ``assets/art-thumbs/<id>.jpg`` for each record
+  (480px long edge, shrinking only when a dense drawing would exceed the
+  byte cap). Previews target roughly 15-30 KB, preserve aspect ratio, and never
+  replace the Flickr links for full resolution, licensing, or attribution.
+  Gallery tiles and artwork pages prefer the local file and fall back to the
+  stored Flickr URL when it is missing. The export itself is not modified and
+  gains no dimension fields: page ``og:image:width``/``height`` values are read
+  from the actual derived JPEG header.
 - Completeness: ``--require-complete`` exits nonzero after a live fetch (or with
   ``--coverage-local``, on the checked-in export) when any record is untagged or
   has an empty description. It is opt-in and may be combined with ``--dry-run``;
@@ -49,9 +59,9 @@ Freshness contract (see ``docs/operations/publication-sync.md``):
 
 Deliberately NOT synced here: ``width``/``height`` original dimensions. The
 NEW-1 contract in ``code/tests/test_art_thumb_dimensions.py`` pins the
-art-grid to CSS-pinned tile shape with no HTML dimension attributes; landing
-the real per-image dims requires a conscious art.html flip, not a silent
-manifest field.
+art-grid to CSS-pinned tile shape with no HTML dimension attributes on the
+gallery tiles; the local-preview pass reads its dimensions from the derived
+files at render time instead of adding manifest fields.
 """
 
 from __future__ import annotations
@@ -59,6 +69,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import html
+import io
 import json
 import os
 import re
@@ -74,8 +85,18 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = REPO_ROOT / "data" / "artworks.json"
+THUMBS_DIR = REPO_ROOT / "assets" / "art-thumbs"
 
-from docxology_tools.artwork_pages import THIN_DESCRIPTION_CHARS, is_thin, plain_text  # noqa: E402
+from docxology_tools.artwork_pages import (  # noqa: E402
+    ART_THUMB_MAX_BYTES,
+    ART_THUMB_MAX_EDGE,
+    ART_THUMB_MIN_BYTES,
+    ART_THUMB_MIN_QUALITY,
+    THIN_DESCRIPTION_CHARS,
+    is_thin,
+    local_thumb_rel_path,
+    plain_text,
+)
 from docxology_tools.report_paths import stable_generated_at  # noqa: E402
 
 FLICKR_NSID = "43693624@N07"
@@ -120,6 +141,21 @@ DATE_UPLOAD_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]
 DRIFT_IGNORED_FIELDS = ("views",)
 # Cap on listed ids/messages in human-readable reports.
 REPORT_LIST_LIMIT = 10
+
+# Public size labels, largest dependable preview first. Every URL candidate is
+# already in the checked-in export; the local pass never invents artwork
+# metadata or asks the API for a new rendition.
+THUMB_SOURCE_LABELS = ("Medium 800", "Large", "Medium 640", "Medium")
+THUMB_START_QUALITY = 82
+THUMB_QUALITY_STEP = 2
+# If a dense preview still exceeds the byte cap at the quality floor, shrink
+# the long edge (never below this) until it fits; the accepted floor keeps a
+# crisp enough gallery/detail preview.
+THUMB_MIN_EDGE = 280
+# A single public JPEG is normally 100-500 KB; refuse an unexpectedly large
+# body instead of holding it all in memory.
+THUMB_DOWNLOAD_LIMIT = 20 * 1024 * 1024
+THUMB_WORKERS = 8
 
 
 class FlickrSyncError(RuntimeError):
@@ -251,6 +287,217 @@ def fetch_size_maps(api_key: str, photo_ids: list[str]) -> dict[str, dict[str, s
         for photo_id, sizes in pool.map(one, photo_ids):
             maps[photo_id] = sizes
     return maps
+
+
+def fetch_bytes(url: str, *, attempts: int = 3, timeout: float = 60.0) -> bytes:
+    """GET one image body with bounded retries and an explicit size ceiling."""
+    last_error: Exception | None = None
+    for attempt in range(attempts):
+        try:
+            request = urllib.request.Request(
+                url, headers={"User-Agent": "docxology-art-thumbs/1.0"}
+            )
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                payload = response.read(THUMB_DOWNLOAD_LIMIT + 1)
+            if len(payload) > THUMB_DOWNLOAD_LIMIT:
+                raise FlickrSyncError(
+                    f"image exceeds the {THUMB_DOWNLOAD_LIMIT // (1024 * 1024)} MiB download limit: {url}"
+                )
+            if not payload:
+                raise FlickrSyncError(f"empty image response: {url}")
+            return payload
+        except FlickrSyncError:
+            raise
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_error = exc
+            time.sleep(1.5 * (attempt + 1))
+    raise FlickrSyncError(f"image fetch failed after {attempts} attempts: {url} ({last_error})")
+
+
+def thumb_source_url(record: dict) -> tuple[str, str]:
+    """Public Flickr size label + URL used to derive one local preview.
+
+    Only URLs already stored in the export are considered. ``thumb`` is the
+    final fallback for the rare record whose size fan-out is empty or partial.
+    """
+    sizes = record.get("sizes")
+    if isinstance(sizes, dict):
+        for label in THUMB_SOURCE_LABELS:
+            url = sizes.get(label)
+            if isinstance(url, str) and url.startswith("https://"):
+                return label, url
+    thumb = record.get("thumb")
+    if isinstance(thumb, str) and thumb.startswith("https://"):
+        return "Thumbnail", thumb
+    raise FlickrSyncError(
+        f"record {record.get('id')!r} has no public preview URL in data/artworks.json"
+    )
+
+
+def _encode_thumb_jpeg(image, quality: int) -> bytes:
+    buffer = io.BytesIO()
+    image.save(
+        buffer, format="JPEG", quality=quality, optimize=True, progressive=True
+    )
+    return buffer.getvalue()
+
+
+def derive_local_thumb(source: bytes) -> tuple[bytes, int, int]:
+    """Decode one public Flickr JPEG and derive a deterministic small preview.
+
+    Aspect ratio is preserved (no crop) and the long edge is capped at
+    ``ART_THUMB_MAX_EDGE``. Quality starts high and steps down until the file
+    fits ``ART_THUMB_MAX_BYTES``; only if even the floor quality overflows does
+    the long edge shrink further. Returns ``(jpeg_bytes, width, height)``.
+    """
+    try:
+        from PIL import Image, ImageOps, UnidentifiedImageError
+    except ImportError as exc:  # pragma: no cover - installed project dependency
+        raise FlickrSyncError(
+            "Pillow is required for --local-thumbs; run through `uv run python3` "
+            "or install the project dependencies"
+        ) from exc
+    try:
+        with Image.open(io.BytesIO(source)) as opened:
+            # Bake source orientation into the preview: the derived JPEG drops
+            # EXIF, so a browser would not rotate it later.
+            image = ImageOps.exif_transpose(opened).convert("RGB")
+            edge = ART_THUMB_MAX_EDGE
+            while True:
+                resized = image.copy()
+                resized.thumbnail((edge, edge), Image.Resampling.LANCZOS)
+                quality = THUMB_START_QUALITY
+                payload = _encode_thumb_jpeg(resized, quality)
+                while (
+                    len(payload) > ART_THUMB_MAX_BYTES
+                    and quality > ART_THUMB_MIN_QUALITY
+                ):
+                    quality = max(
+                        ART_THUMB_MIN_QUALITY, quality - THUMB_QUALITY_STEP
+                    )
+                    payload = _encode_thumb_jpeg(resized, quality)
+                if len(payload) <= ART_THUMB_MAX_BYTES:
+                    # Simple line drawings compress below the 15 KB target at
+                    # the starting quality; spend some of the remaining byte
+                    # budget on a higher quality instead of shipping an
+                    # unnecessarily soft preview.
+                    raise_quality = min(98, quality + 4)
+                    while (
+                        len(payload) < ART_THUMB_MIN_BYTES
+                        and raise_quality <= 98
+                    ):
+                        candidate = _encode_thumb_jpeg(resized, raise_quality)
+                        if len(candidate) > ART_THUMB_MAX_BYTES:
+                            break
+                        payload = candidate
+                        raise_quality += 4
+                    return payload, resized.width, resized.height
+                longest = max(resized.size)
+                if longest <= THUMB_MIN_EDGE:
+                    # A genuinely huge texture at both floors: accept the
+                    # smallest readable encoding rather than failing the pass.
+                    return payload, resized.width, resized.height
+                edge = max(THUMB_MIN_EDGE, int(longest * 0.92))
+    except (UnidentifiedImageError, OSError) as exc:
+        raise FlickrSyncError(f"Flickr image is not a decodable JPEG: {exc}") from exc
+
+
+def _write_thumb(path: Path, payload: bytes) -> bool:
+    """Atomically write one derived JPEG; return whether its bytes changed."""
+    if path.is_file():
+        if path.stat().st_nlink != 1:
+            raise FlickrSyncError(f"refusing to overwrite hardlinked asset: {path}")
+        if path.read_bytes() == payload:
+            return False
+    temporary = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    temporary.write_bytes(payload)
+    os.replace(temporary, path)
+    return True
+
+
+def build_local_thumbs(
+    records: list[dict] | None = None,
+    *,
+    output_dir: Path | None = None,
+    workers: int = THUMB_WORKERS,
+) -> int:
+    """Derive ``assets/art-thumbs/<id>.jpg`` previews from the checked-in export.
+
+    Offline apart from the public Flickr image hosts: no API key and no export
+    mutation. Individual failures are reported and leave the record on its
+    Flickr fallback; the command still exits nonzero so a blocked host is
+    visible rather than silently papered over.
+    """
+    output_dir = THUMBS_DIR if output_dir is None else output_dir
+    if records is None:
+        payload = on_disk_payload()
+        if payload is None:
+            raise FlickrSyncError(f"{OUTPUT.relative_to(REPO_ROOT)} does not exist")
+        errors = validate_export(payload)
+        if errors:
+            raise _validation_failure(errors)
+        source_records = payload.get("artworks", [])
+    else:
+        source_records = list(records)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    failures: list[str] = []
+    total_bytes = 0
+    written = 0
+    unchanged = 0
+
+    def one(record: dict) -> tuple[int, int, int, bool]:
+        _label, source_url = thumb_source_url(record)
+        data, width, height = derive_local_thumb(fetch_bytes(source_url))
+        target = output_dir / Path(local_thumb_rel_path(record)).name
+        changed = _write_thumb(target, data)
+        return len(data), width, height, changed
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {
+            pool.submit(one, record): str(record.get("id", ""))
+            for record in source_records
+        }
+        done = 0
+        for future in concurrent.futures.as_completed(futures):
+            photo_id = futures[future]
+            done += 1
+            try:
+                byte_count, _width, _height, changed = future.result()
+            except (FlickrSyncError, OSError, ValueError) as exc:
+                failures.append(f"{photo_id}: {exc}")
+                continue
+            total_bytes += byte_count
+            if changed:
+                written += 1
+            else:
+                unchanged += 1
+            if done % 100 == 0 or done == len(source_records):
+                print(
+                    f"local thumbs: {done}/{len(source_records)} "
+                    f"({written} written, {len(failures)} failed)",
+                    file=sys.stderr,
+                )
+
+    try:
+        shown_dir = output_dir.relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        shown_dir = output_dir.as_posix()
+    print(
+        f"local thumbs: {len(source_records) - len(failures)} previews in "
+        f"{shown_dir} "
+        f"({total_bytes / (1024 * 1024):.2f} MiB; {written} updated, "
+        f"{unchanged} unchanged)"
+    )
+    if failures:
+        for message in failures[: REPORT_LIST_LIMIT * 2]:
+            print(f"  failed: {message}", file=sys.stderr)
+        if len(failures) > REPORT_LIST_LIMIT * 2:
+            print(
+                f"  ... and {len(failures) - REPORT_LIST_LIMIT * 2} more",
+                file=sys.stderr,
+            )
+        return 1
+    return 0
 
 
 def epoch_to_datetime(epoch: object) -> str:
@@ -952,6 +1199,14 @@ def main() -> None:
         help="Offline: validate and summarize the checked-in data/artworks.json (no API key needed)",
     )
     parser.add_argument(
+        "--local-thumbs",
+        action="store_true",
+        help=(
+            "Derive assets/art-thumbs/<id>.jpg previews from the public Flickr "
+            "size URLs already in data/artworks.json (no API key needed)"
+        ),
+    )
+    parser.add_argument(
         "--require-complete",
         action="store_true",
         help="Exit nonzero (writing nothing) when any record is untagged or has an empty description",
@@ -972,7 +1227,20 @@ def main() -> None:
             "--coverage-local is offline and cannot be combined with --dry-run, --check-drift "
             "or --allow-count-mismatch"
         )
+    if args.local_thumbs and (
+        args.coverage_local
+        or args.dry_run
+        or args.check_drift
+        or args.allow_count_mismatch
+        or args.require_complete
+    ):
+        parser.error(
+            "--local-thumbs is a standalone no-API-key pass and cannot be combined with "
+            "--coverage-local, --dry-run, --check-drift, --allow-count-mismatch or --require-complete"
+        )
     try:
+        if args.local_thumbs:
+            raise SystemExit(build_local_thumbs())
         if args.coverage_local:
             raise SystemExit(coverage_local(require_complete=args.require_complete))
         api_key = os.environ.get("FLICKR_API_KEY", "")

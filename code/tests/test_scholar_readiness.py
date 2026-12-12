@@ -78,35 +78,109 @@ def test_missing_pdf_and_body_or_comment_tags(tmp_path):
 
 
 @pytest.mark.parametrize(
-    "kind,role,scope",
-    [("Paper", "author", "individual_work"), ("Course", "author", "course"),
-     ("Series", "author", "series"), ("Book", "editor", "edited_book")],
+    "kind,scope",
+    [("Paper", "individual_work"), ("Course", "course"), ("Series", "series")],
 )
-def test_missing_author_tag_remains_counted_by_citation_scope(tmp_path, kind, role, scope):
+def test_individual_scopes_require_an_author_even_with_an_editor_tag(
+    tmp_path, kind, scope
+):
     fixture(tmp_path, pdf=False)
     dataset = tmp_path / "data/works.json"
     works = json.loads(dataset.read_text())
-    works["works"][0].update(type=kind, contributor_role=role)
+    works["works"][0].update(type=kind, contributor_role="author")
     dataset.write_text(json.dumps(works))
     page = tmp_path / "works/Example.html"
-    page.write_text(page.read_text().replace('name="citation_author"', 'name="citation_editor"'))
+    page.write_text(
+        page.read_text().replace(
+            'name="citation_author"', 'name="citation_editor"'
+        )
+    )
     report = build_report(tmp_path)
-    assert report["works"][0]["citation_scope"] == scope
+    row = report["works"][0]
+    assert row["citation_scope"] == scope
+    assert "missing_citation_author" in row["blockers"]
+    assert "missing_citation_editor" not in row["blockers"]
     assert report["summary"]["blockers"]["missing_citation_author"] == 1
 
 
-def test_report_explains_missing_primary_citation_evidence(tmp_path):
+def test_non_book_editor_role_never_replaces_an_author(tmp_path):
     fixture(tmp_path, pdf=False)
     dataset = tmp_path / "data/works.json"
     works = json.loads(dataset.read_text())
-    key = "Friedman2017OsteopathyVariableVariabilityHealth163"
+    works["works"][0].update(type="Paper", contributor_role="editor")
+    dataset.write_text(json.dumps(works))
+    page = tmp_path / "works/Example.html"
+    page.write_text(
+        page.read_text().replace(
+            'name="citation_author"', 'name="citation_editor"'
+        )
+    )
+    row = build_report(tmp_path)["works"][0]
+    assert row["citation_scope"] == "individual_work"
+    assert "missing_citation_author" in row["blockers"]
+    assert "missing_citation_editor" not in row["blockers"]
+
+
+def test_edited_book_accepts_its_editor_as_the_responsible_citation_role(tmp_path):
+    fixture(tmp_path, pdf=False)
+    dataset = tmp_path / "data/works.json"
+    works = json.loads(dataset.read_text())
+    works["works"][0].update(type="Book", contributor_role="editor")
+    dataset.write_text(json.dumps(works))
+    page = tmp_path / "works/Example.html"
+    page.write_text(
+        page.read_text().replace(
+            'name="citation_author"', 'name="citation_editor"'
+        )
+    )
+    report = build_report(tmp_path)
+    row = report["works"][0]
+    assert row["citation_scope"] == "edited_book"
+    assert "missing_citation_author" not in row["blockers"]
+    assert "missing_citation_editor" not in row["blockers"]
+    assert "missing_citation_author" not in report["summary"]["blockers"]
+
+
+def test_edited_book_without_editor_tag_blocks_the_responsible_role(tmp_path):
+    fixture(tmp_path, pdf=False)
+    dataset = tmp_path / "data/works.json"
+    works = json.loads(dataset.read_text())
+    works["works"][0].update(type="Book", contributor_role="editor")
+    dataset.write_text(json.dumps(works))
+    row = build_report(tmp_path)["works"][0]
+    assert row["citation_scope"] == "edited_book"
+    assert "missing_citation_editor" in row["blockers"]
+    assert "missing_citation_author" not in row["blockers"]
+
+
+@pytest.mark.parametrize(
+    "key,reason",
+    [
+        (
+            "Friedman2021Disinforge157",
+            "The linked Science feature is the containing work (#158)",
+        ),
+        (
+            "Friedman2017OsteopathyVariableVariabilityHealth163",
+            "The Cranial Letter 70(4)",
+        ),
+        (
+            "Friedman2016CellsMechanobiologyOsteopathy164",
+            "The Cranial Letter 69(1)",
+        ),
+    ],
+)
+def test_report_explains_missing_primary_citation_evidence(tmp_path, key, reason):
+    fixture(tmp_path, pdf=False)
+    dataset = tmp_path / "data/works.json"
+    works = json.loads(dataset.read_text())
     works["works"][0]["citation_key"] = key
     dataset.write_text(json.dumps(works))
     (tmp_path / f"works/{key}.html").write_text("<head><title>Work</title></head>")
     report = build_report(tmp_path)
     assert report["summary"]["blockers"]["missing_citation_title"] == 1
     assert report["summary"]["blockers"]["citation_source_evidence_unverified"] == 1
-    assert "The Cranial Letter 70(4)" in render_markdown(report)
+    assert reason in render_markdown(report)
 
 
 def test_ambiguous_pdf_is_never_guessed(tmp_path):
@@ -152,6 +226,42 @@ def test_catalogued_doi_requires_nonempty_doi_tag(tmp_path):
         )
     )
     assert "missing_citation_doi" not in build_report(tmp_path)["works"][0]["blockers"]
+
+
+def test_authorless_verified_doi_clears_the_doi_blocker_without_inventing_an_author(
+    tmp_path,
+):
+    fixture(tmp_path, pdf=False)
+    dataset = tmp_path / "data/works.json"
+    works = json.loads(dataset.read_text())
+    works["works"][0].update(
+        citation_key="Friedman2016FullSpeedAheadCity156",
+        title="Full speed ahead to the City on the Hill",
+        year=2016,
+        doi="10.1126/science.aag1520",
+        authors=[],
+    )
+    dataset.write_text(json.dumps(works))
+    key = "Friedman2016FullSpeedAheadCity156"
+    page = tmp_path / f"works/{key}.html"
+    page.write_text(
+        '<html><head><meta name="citation_title" content="Full speed ahead to the City on the Hill">'
+        '<meta name="citation_publication_date" content="2016">'
+        "</head><body>Summary</body></html>"
+    )
+    report = build_report(tmp_path)
+    assert "missing_citation_doi" in report["works"][0]["blockers"]
+    assert report["summary"]["blockers"]["missing_citation_doi"] == 1
+    page.write_text(
+        page.read_text().replace(
+            "</head>",
+            '<meta name="citation_doi" content="10.1126/science.aag1520"></head>',
+        )
+    )
+    report = build_report(tmp_path)
+    assert "missing_citation_doi" not in report["works"][0]["blockers"]
+    assert "missing_citation_doi" not in report["summary"]["blockers"]
+    assert "missing_citation_author" in report["works"][0]["blockers"]
 
 
 def test_source_change_changes_evidence(tmp_path):

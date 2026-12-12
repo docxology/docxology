@@ -66,21 +66,44 @@ def encoded_path(path: str) -> str:
     return "/".join(quote(part, safe="") for part in PurePosixPath(path).parts)
 
 
+def is_current_paper_full_text(path: Path) -> bool:
+    """Return whether *path* is a current ``papers/<folder>/full_text.md``."""
+    return (
+        len(path.parts) == 3
+        and path.parts[0] == "papers"
+        and path.name == "full_text.md"
+    )
+
+
 @functools.lru_cache(maxsize=64)
-def _media_plane_base_for_file(path: Path, modified_ns: int) -> str:
+def _media_plane_config_for_file(path: Path, modified_ns: int) -> tuple[str, bool]:
     del modified_ns  # cache key only; the file content is the authoritative value
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return ""
-    base = payload.get("base_url") if isinstance(payload, dict) else None
+        return "", False
+    if not isinstance(payload, dict):
+        return "", False
+    base = payload.get("base_url")
     if (
         not isinstance(base, str)
         or not re.fullmatch(r"https://[A-Za-z0-9.-]+(?:/[A-Za-z0-9._~/-]*)?", base)
         or base.endswith("/")
     ):
-        return ""
-    return base
+        return "", False
+    # The flag is explicit and strict: a malformed or truthy non-boolean value
+    # must not silently move current paper text off the main site.
+    return base, payload.get("full_text") is True
+
+
+def _media_plane_config(repo_root: Path) -> tuple[str, bool]:
+    """Return ``(base_url, current_full_text_enabled)`` for this checkout."""
+    path = repo_root / "data" / "media-plane.json"
+    try:
+        modified_ns = path.stat().st_mtime_ns
+    except OSError:
+        return "", False
+    return _media_plane_config_for_file(path, modified_ns)
 
 
 def media_plane_base(repo_root: Path) -> str:
@@ -91,22 +114,34 @@ def media_plane_base(repo_root: Path) -> str:
     committing ``data/media-plane.json``. Parsing is cached by file mtime so a
     single SEO pass does not decode the config once per page.
     """
-    path = repo_root / "data" / "media-plane.json"
-    try:
-        modified_ns = path.stat().st_mtime_ns
-    except OSError:
-        return ""
-    return _media_plane_base_for_file(path, modified_ns)
+    return _media_plane_config(repo_root)[0]
+
+
+def media_plane_full_text_enabled(repo_root: Path) -> bool:
+    """Return whether current paper full text is routed to the media plane.
+
+    Routing requires both a reviewed base URL and the explicit boolean in
+    ``data/media-plane.json``; without a working URL the current text remains
+    a local Pages file instead of being omitted.
+    """
+    return _media_plane_config(repo_root)[1]
 
 
 def paper_media_url(repo_root: Path, path: Path) -> str:
-    """Return the media-plane URL for a paper PDF, or an empty string.
+    """Return the media-plane URL for a paper PDF or current full text.
 
-    Only ``papers/*.pdf`` files participate. Scholar alias PDFs under
-    ``works/`` remain local because their exact route is part of the Scholar
-    projection contract.
+    Only ``papers/*.pdf`` files and the exact current
+    ``papers/<folder>/full_text.md`` participate, and full text also requires
+    the explicit routing flag. Historical ``full_text_*`` variants are never
+    media-routed, and Scholar alias PDFs under ``works/`` remain local because
+    their exact routes are part of their respective contracts.
     """
-    if path.suffix.lower() != ".pdf":
+    suffix = path.suffix.lower()
+    if suffix not in {".pdf", ".md"} or (
+        suffix == ".md" and path.name != "full_text.md"
+    ):
+        return ""
+    if not path.is_file():
         return ""
     try:
         relative = path.resolve().relative_to(repo_root.resolve())
@@ -114,8 +149,14 @@ def paper_media_url(repo_root: Path, path: Path) -> str:
         return ""
     if not relative.as_posix().startswith("papers/"):
         return ""
-    base = media_plane_base(repo_root)
-    return f"{base}/{encoded_path(relative.as_posix())}" if base else ""
+    base, full_text_enabled = _media_plane_config(repo_root)
+    if not base:
+        return ""
+    if suffix == ".md" and not (
+        full_text_enabled and is_current_paper_full_text(relative)
+    ):
+        return ""
+    return f"{base}/{encoded_path(relative.as_posix())}"
 
 
 def source_file(

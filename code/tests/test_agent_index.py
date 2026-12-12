@@ -127,7 +127,10 @@ def test_public_exports_cover_key_agent_datasets():
     assert expected <= export_paths
 
 
-def test_orchestrator_main_renders_once(monkeypatch):
+_STAMP = "2026-01-01T00:00:00Z"
+
+
+def _single_render_modules():
     _src = REPO_ROOT / "code" / "src"
     if str(_src) not in sys.path:
         sys.path.append(str(_src))
@@ -136,23 +139,54 @@ def test_orchestrator_main_renders_once(monkeypatch):
     import export_agent_data as ead
     import export_bibliography as eb
 
-    bwp_seen: list[int] = []
-    eb_seen: list[int] = []
-    ead_seen: list[int] = []
-    orig_bwp = bwp._render_from_context
-    orig_eb = eb._render_from_roles
-    orig_ead = ead._render_payloads
-    monkeypatch.setattr(bwp, "_render_from_context", lambda *a, **k: (bwp_seen.append(1), orig_bwp(*a, **k))[1])
-    monkeypatch.setattr(eb, "_render_from_roles", lambda *a, **k: (eb_seen.append(1), orig_eb(*a, **k))[1])
-    monkeypatch.setattr(ead, "_render_payloads", lambda *a, **k: (ead_seen.append(1), orig_ead(*a, **k))[1])
-    monkeypatch.setattr(bwp, "write_output_texts", lambda outputs, **kw: None)
-    monkeypatch.setattr(Path, "write_text", lambda self, *a, **k: 0)
-    monkeypatch.setattr(sys, "argv", ["build_work_pages.py"])
-    bwp.main()
-    assert len(bwp_seen) == 1
-    monkeypatch.setattr(sys, "argv", ["export_bibliography.py"])
-    eb.main()
-    assert len(eb_seen) == 1
-    monkeypatch.setattr(sys, "argv", ["export_agent_data.py"])
-    ead.main()
-    assert len(ead_seen) == 1
+    return bwp, eb, ead
+
+
+def _assert_renders_once(monkeypatch, module, renderer_name: str, argv: str) -> None:
+    calls: list[int] = []
+
+    def renderer(*args, **kwargs):
+        calls.append(1)
+        return {}
+
+    monkeypatch.setattr(module, renderer_name, renderer)
+    for extra in ((), ("--check",)):
+        calls.clear()
+        monkeypatch.setattr(sys, "argv", [argv, *extra])
+        module.main()
+        assert calls == [1], f"{argv} {extra} rendered {len(calls)} times"
+
+
+def test_build_work_pages_main_renders_once(monkeypatch):
+    bwp, _, _ = _single_render_modules()
+    monkeypatch.setattr(bwp, "_prepare_work_context", lambda: ([], {}))
+    monkeypatch.setattr(bwp, "existing_generated_at", lambda *args, **kwargs: _STAMP)
+    monkeypatch.setattr(
+        bwp, "stable_generated_output_timestamp", lambda *args, **kwargs: _STAMP
+    )
+    monkeypatch.setattr(bwp, "stale_output_paths", lambda *args, **kwargs: ())
+    monkeypatch.setattr(bwp, "generated_output_files", lambda *args, **kwargs: [])
+    monkeypatch.setattr(bwp, "write_output_texts", lambda *args, **kwargs: None)
+    _assert_renders_once(
+        monkeypatch, bwp, "_render_from_context", "build_work_pages.py"
+    )
+
+
+def test_export_bibliography_main_renders_once(monkeypatch):
+    _, eb, _ = _single_render_modules()
+    monkeypatch.setattr(eb, "iter_bibliography_rows", lambda: [])
+    monkeypatch.setattr(eb, "load_registry", lambda: None)
+    monkeypatch.setattr(eb, "validate_catalog", lambda *args, **kwargs: None)
+    monkeypatch.setattr(eb, "project_works", lambda *args, **kwargs: [])
+    monkeypatch.setattr(eb, "_bibliography_roles", lambda works: ({}, {}))
+    monkeypatch.setattr(eb, "existing_generated_at", lambda *args, **kwargs: _STAMP)
+    monkeypatch.setattr(eb, "stable_generated_at", lambda *args, **kwargs: _STAMP)
+    _assert_renders_once(
+        monkeypatch, eb, "_render_from_roles", "export_bibliography.py"
+    )
+
+
+def test_export_agent_data_main_renders_once(monkeypatch):
+    _, _, ead = _single_render_modules()
+    monkeypatch.setattr(ead, "_existing_generated_at", lambda *args, **kwargs: _STAMP)
+    _assert_renders_once(monkeypatch, ead, "_render_payloads", "export_agent_data.py")

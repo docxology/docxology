@@ -1,10 +1,10 @@
 {
   "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
   "version": "0.11.0",
-  "doi": "10.5281/zenodo.23402516",
-  "doi_url": "https://doi.org/10.5281/zenodo.23402516",
-  "zenodo_record": "https://zenodo.org/records/23402516",
-  "record_id": "23402517",
+  "doi": "10.5281/zenodo.24638641",
+  "doi_url": "https://doi.org/10.5281/zenodo.24638641",
+  "zenodo_record": "https://zenodo.org/records/24638641",
+  "record_id": "24638642",
   "publication_date": "2026-10-22",
   "resource_type": {
     "title": "Preprint",
@@ -29,46 +29,10 @@
   ],
   "files": [
     {
-      "name": "validation.json",
-      "size_bytes": 5936,
-      "checksum": "md5:a297f0fa1db3cc7bcae7ee8bdf17e0e2",
-      "download_url": "https://zenodo.org/api/records/23402517/files/validation.json/content"
-    },
-    {
-      "name": "thanks_for_nothing-0.11.0-py3-none-any.whl",
-      "size_bytes": 14377654,
-      "checksum": "md5:b7c971ae510d5d56d9810048fb763902",
-      "download_url": "https://zenodo.org/api/records/23402517/files/thanks_for_nothing-0.11.0-py3-none-any.whl/content"
-    },
-    {
-      "name": "thanks-for-nothing-v0.11.0-manuscript.pdf",
-      "size_bytes": 19287664,
-      "checksum": "md5:daaa7c39334bee4268efe63837013638",
-      "download_url": "https://zenodo.org/api/records/23402517/files/thanks-for-nothing-v0.11.0-manuscript.pdf/content"
-    },
-    {
-      "name": "thanks-for-nothing-v0.11.0-code.zip",
-      "size_bytes": 153974823,
-      "checksum": "md5:624d8fe4337afe7bf693b7b74fe90b6c",
-      "download_url": "https://zenodo.org/api/records/23402517/files/thanks-for-nothing-v0.11.0-code.zip/content"
-    },
-    {
-      "name": "manifest.json",
-      "size_bytes": 1498,
-      "checksum": "md5:aced2ba12dd5ded2f1586e2c05321fdf",
-      "download_url": "https://zenodo.org/api/records/23402517/files/manifest.json/content"
-    },
-    {
-      "name": "thanks_for_nothing-0.11.0.tar.gz",
-      "size_bytes": 45292885,
-      "checksum": "md5:6158bae5186c8413d43eaf97ea025c51",
-      "download_url": "https://zenodo.org/api/records/23402517/files/thanks_for_nothing-0.11.0.tar.gz/content"
-    },
-    {
-      "name": "zenodo-metadata.json",
-      "size_bytes": 4543,
-      "checksum": "md5:ff518472134dcf0f2d81deb28b7a4ca2",
-      "download_url": "https://zenodo.org/api/records/23402517/files/zenodo-metadata.json/content"
+      "name": "docxology/thanks_for_nothing-v0.11.1.zip",
+      "size_bytes": 157096664,
+      "checksum": "md5:5e8618f0f27c0f008553fce752c1df11",
+      "download_url": "https://zenodo.org/api/records/24638642/files/docxology/thanks_for_nothing-v0.11.1.zip/content"
     }
   ],
   "related_resources": [
@@ -87,7 +51,7 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-10-23T16:49:33Z",
+  "checked_at": "2026-12-11T21:11:00Z",
   "domain": "Computational",
   "type": "Paper",
   "methods": [
