@@ -31811,6 +31811,327 @@
           }
         }
       ]
+    },
+    {
+      "id": "R89",
+      "decision": "reject",
+      "decided_at": "2026-12-12T16:32:16Z",
+      "decided_by": "reviewer: catalog-provenance",
+      "folder": "",
+      "representation": "manual provenance-preservation decision",
+      "raw_candidate_count": 9,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.24352379",
+          "record_title": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds",
+          "zenodo_record_url": "https://zenodo.org/records/24352379",
+          "github_repo": "docxology/py-CIPro",
+          "github_release_url": "https://github.com/docxology/py-CIPro/releases/tag/v0.9.3",
+          "release_tag": "v0.9.3",
+          "resource_type": {
+            "title": "Software",
+            "type": "software"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_PyCIPro",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24352380"
+        },
+        {
+          "doi": "10.5281/zenodo.24690125",
+          "record_title": "Frontier Studio: One Simulation, Three Views, and a Reveal That Rewards Exploration",
+          "zenodo_record_url": "https://zenodo.org/records/24690125",
+          "github_repo": "docxology/Frontier_Studio",
+          "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+          "release_tag": "v0.1.0",
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "github_release_mentions_doi"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_FrontierStudio",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24690126"
+        },
+        {
+          "doi": "10.5281/zenodo.24690127",
+          "record_title": "The Frontier Handbook: A Storybook for Playing the Reveal",
+          "zenodo_record_url": "https://zenodo.org/records/24690127",
+          "github_repo": "docxology/Frontier_Studio",
+          "github_release_url": "https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0",
+          "release_tag": "v0.1.0",
+          "resource_type": {
+            "title": "Book",
+            "type": "publication",
+            "subtype": "book"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "github_release_mentions_doi"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_FrontierHandbook",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24690128"
+        },
+        {
+          "doi": "10.5281/zenodo.24837981",
+          "record_title": "Active Inference at the Card Table",
+          "zenodo_record_url": "https://zenodo.org/records/24837981",
+          "github_repo": "ActiveInferenceInstitute/Active_Cardference",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/paper-v1",
+          "release_tag": "paper-v1",
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked",
+            "title_overlap"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_ActiveCardference",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24837982"
+        },
+        {
+          "doi": "10.5281/zenodo.24837995",
+          "record_title": "Chess as Generative Models",
+          "zenodo_record_url": "https://zenodo.org/records/24837995",
+          "github_repo": "ActiveInferenceInstitute/Active_Chessference",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/paper-v1",
+          "release_tag": "paper-v1",
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked",
+            "title_overlap"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_ActiveChessference",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24837996"
+        },
+        {
+          "doi": "10.5281/zenodo.24803914",
+          "record_title": "FOLIO for Exact Citation and Traceable Review",
+          "zenodo_record_url": "https://zenodo.org/records/24803914",
+          "github_repo": "docxology/FOLIO",
+          "github_release_url": "https://github.com/docxology/FOLIO/releases/tag/manuscript-v1",
+          "release_tag": "manuscript-v1",
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked",
+            "title_overlap"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_FOLIO",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24803915"
+        },
+        {
+          "doi": "10.5281/zenodo.24796566",
+          "record_title": "Rendering H3 Cells on Mercator and Dymaxion Maps",
+          "zenodo_record_url": "https://zenodo.org/records/24796566",
+          "github_repo": "docxology/h3-dymaxion",
+          "github_release_url": "https://github.com/docxology/h3-dymaxion/releases/tag/manuscript-v1",
+          "release_tag": "manuscript-v1",
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked",
+            "title_overlap"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_H3Dymaxion",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24796567"
+        },
+        {
+          "doi": "10.5281/zenodo.24910333",
+          "record_title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+          "zenodo_record_url": "https://zenodo.org/records/24910333",
+          "github_repo": "docxology/SEMWEFT",
+          "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0",
+          "release_tag": "v0.20.0",
+          "resource_type": {
+            "title": "Software",
+            "type": "software"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "github_release_mentions_doi",
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_SEMWEFT",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "24910334"
+        },
+        {
+          "doi": "10.5281/zenodo.25025725",
+          "record_title": "GNN-based active inference for Battleship",
+          "zenodo_record_url": "https://zenodo.org/records/25025725",
+          "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0",
+          "release_tag": "v0.5.0",
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "raw_confidence": "strong",
+          "evidence": [
+            "zenodo_related_identifier_mentions_release",
+            "github_repo_self_linked"
+          ],
+          "review_decision": "reject",
+          "reviewed_at": "2026-12-12T16:32:16Z",
+          "review_source": "reviewer: preserve provenance-bound abstract; reject registry-description replacement",
+          "folder": "2026_GNNBasedActive",
+          "source_report": "reports/paired_publications_2026-12-11.json",
+          "source_report_sha256": "8ef2417d484c64050b46f67c476e19b2b66e3628e9d03cbd2a6f9f9c55372ff1",
+          "zenodo_version_record_id": "25025726"
+        }
+      ],
+      "rationale": "Provenance-preserving review on 2026-12-12. Each proposed update would replace an abstract already bound to deposited/full-text provenance with a registry description. Preserve the existing abstracts, reject the metadata replacements, and add no bibliography rows.",
+      "abstract_review": [
+        {
+          "folder": "2026_PyCIPro",
+          "doi": "10.5281/zenodo.24352379",
+          "release": "v0.9.3",
+          "existing_abstract_sha256": "5c454d4511ac23b53bb8969ab55970e2b12785208eb89279a4689c2c53a562a9",
+          "candidate_abstract_sha256": "3fc3e3e6cc3cb04e719eb7bf32a8fa6d76e9d4637b7dc0cf3687d4ad821fd1a7",
+          "existing_chars": 432,
+          "candidate_chars": 438
+        },
+        {
+          "folder": "2026_FrontierStudio",
+          "doi": "10.5281/zenodo.24690125",
+          "release": "v0.1.0",
+          "existing_abstract_sha256": "555557e2998649f715e9833c05ce678118679332e7aeca80e9d90616e9a1c25a",
+          "candidate_abstract_sha256": "42e7aca641de41af8a88ed5c89b1a2b2e73bc512f63bcfdafa07c9ea6d07df7d",
+          "existing_chars": 254,
+          "candidate_chars": 2844
+        },
+        {
+          "folder": "2026_FrontierHandbook",
+          "doi": "10.5281/zenodo.24690127",
+          "release": "v0.1.0",
+          "existing_abstract_sha256": "0d231884ffd8fd3e61d03f80906a45819d0283735c00374070b3e52491ab4f16",
+          "candidate_abstract_sha256": "1031fb3afba0f0800e2b61ae53c9ac7aac7685f41d31aac9ddfb2f3b87add86f",
+          "existing_chars": 182,
+          "candidate_chars": 1119
+        },
+        {
+          "folder": "2026_ActiveCardference",
+          "doi": "10.5281/zenodo.24837981",
+          "release": "paper-v1",
+          "existing_abstract_sha256": "5801ec1e12c861bceaeb825530df51324a703428652015ab46f79758e1063cd2",
+          "candidate_abstract_sha256": "7939e21956b38fbc529191e697ff31ac1a6dbbe71a00a178e21c31133f6aafef",
+          "existing_chars": 1063,
+          "candidate_chars": 1062
+        },
+        {
+          "folder": "2026_ActiveChessference",
+          "doi": "10.5281/zenodo.24837995",
+          "release": "paper-v1",
+          "existing_abstract_sha256": "e1858d2c144c1acd76e55a47514b7d8da3508659cf4298589f51b4016a1f5037",
+          "candidate_abstract_sha256": "1ee06ff61e7024e5e12e43ce4c9aa76a592b744714a97dd318f7056c69a03e71",
+          "existing_chars": 739,
+          "candidate_chars": 738
+        },
+        {
+          "folder": "2026_FOLIO",
+          "doi": "10.5281/zenodo.24803914",
+          "release": "manuscript-v1",
+          "existing_abstract_sha256": "36d7c49d3d5deb2251c354bb33388cb3b928bbdac3abeba4f86b4c70bb5d7238",
+          "candidate_abstract_sha256": "dde5e28e5f62525b2f8ab4b43b9c9b84ed63bc8b358c7d4b170c63c4d7cd5aa7",
+          "existing_chars": 324,
+          "candidate_chars": 1409
+        },
+        {
+          "folder": "2026_H3Dymaxion",
+          "doi": "10.5281/zenodo.24796566",
+          "release": "manuscript-v1",
+          "existing_abstract_sha256": "43df9dd7c9cdf2f966c9492cd5eca655178235132ef407634bcb27b450ceb586",
+          "candidate_abstract_sha256": "ac38cdb0a243394195c03727d9ccaaafc353ac596f95347a47629a166ec2824f",
+          "existing_chars": 277,
+          "candidate_chars": 420
+        },
+        {
+          "folder": "2026_SEMWEFT",
+          "doi": "10.5281/zenodo.24910333",
+          "release": "v0.20.0",
+          "existing_abstract_sha256": "a091d493ad7be89fd81c2687539449ff8dd10d313a7f969fab45dc7833d17a78",
+          "candidate_abstract_sha256": "9d625136ebb0d9ef6d095a171e169f284ff1ddbc255eab4ff3bf20794d8d537e",
+          "existing_chars": 2827,
+          "candidate_chars": 2832
+        },
+        {
+          "folder": "2026_GNNBasedActive",
+          "doi": "10.5281/zenodo.25025725",
+          "release": "v0.5.0",
+          "existing_abstract_sha256": "de7d75f706db739faffa961216a81d908d067ab3ef8d0b6ab758ef53c649052c",
+          "candidate_abstract_sha256": "2ced90849f808f28322190a831b579bf32770b1251a4544108276b6fdd4a1123",
+          "existing_chars": 595,
+          "candidate_chars": 618
+        }
+      ]
     }
   ],
   "updated_at": "2026-11-05T02:56:36.115807+00:00",
