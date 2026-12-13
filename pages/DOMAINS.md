@@ -27,7 +27,7 @@ keywords: "Daniel Ari Friedman, research domains, Active Inference, entomology, 
 
 Ant colony behavior, physiology, transcriptomics, and computational models of collective cognition.
 
-- Works: 24
+- Works: 25
 - Selected repositories: 6
 - Collaborator context: Deborah Gordon, Karl Friston, Chris Fields
 
@@ -53,11 +53,11 @@ Ant colony behavior, physiology, transcriptomics, and computational models of co
 
 **Recent bibliography additions**
 
+- 2026 — [Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework](https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html)
 - 2026 — [Illegal States, Mostly Unrepresentable](https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html)
 - 2016 — [Lessons from the colony](https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html)
 - 2026 — [Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology](https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html)
 - 2016 — [Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task](https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html)
-- 2017 — [Two lineages that need each other](https://danielarifriedman.com/works/Friedman2017TwoLineagesThatNeed102.html)
 
 **Selected repositories**
 
@@ -72,7 +72,7 @@ Ant colony behavior, physiology, transcriptomics, and computational models of co
 
 Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.
 
-- Works: 54
+- Works: 55
 - Selected repositories: 14
 - Collaborator context: Karl Friston, Thomas Parr, Maxwell J. D. Ramstead, Conor Heins, Tim Verbelen
 
@@ -98,11 +98,11 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 
 **Recent bibliography additions**
 
+- 2026 — [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html)
 - 2026 — [Persistence-linkage model: code and results](https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html)
 - 2026 — [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics](https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html)
 - 2026 — [Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision](https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html)
 - 2026 — [Active Inference -- A Synthetic Overview](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html)
-- 2026 — [The Violet Line: A Consent Ledger of Affected Parties](https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html)
 
 **Selected repositories**
 
@@ -111,7 +111,7 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 - [goference](https://github.com/docxology/goference) — Active Goference — production-ready Go framework for Active Inference autonomous agents; genuine variational inference, free energy minimization, POMDP policy planning via gonum
 - [AgenticMesh](https://github.com/docxology/AgenticMesh) — Active Inference & Agentic Mesh — modular Python infrastructure for building agentic systems using free-energy-minimizing Active Inference principles
 - [Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) — Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2
-- [Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) — GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive
+- [Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) — GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 2026.12.12 · GitHub release v2026.12.12 · Earlier software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive
 - [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.1.0 · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive · Software artifact v2.1.0
 - [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.2.0 · Canonical paper citation DOI
 
@@ -207,7 +207,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 85
+- Works: 87
 - Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
@@ -231,11 +231,11 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 
 **Recent bibliography additions**
 
+- 2026 — [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html)
+- 2026 — [An Agentic Energy and Information Ledger](https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html)
 - 2026 — [Active Computeference: Bayesian Generative Models of the Computer Stack](https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html)
 - 2026 — [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html)
 - 2026 — [Reading Declared Resource Use and Commitments with Copper Line](https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html)
-- 2026 — [A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis](https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html)
-- 2026 — [Rendering H3 Cells on Mercator and Dymaxion Maps](https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html)
 
 **Selected repositories**
 

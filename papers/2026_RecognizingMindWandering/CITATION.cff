@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation"
+version: "arXiv v2"
+date-released: 2026-07-16
+doi: 10.48550/arXiv.2607.14833
+url: "https://doi.org/10.48550/arXiv.2607.14833"
+authors:
+  - family-names: Kavi
+    given-names: Prakash Chandra
+  - family-names: Friedman
+    given-names: Daniel Ari
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+  - family-names: Patow
+    given-names: Gustavo
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2607.14833"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.48550/arXiv.2607.14833"
+    description: "Canonical citation DOI resolver"
+  - type: url
+    value: "https://arxiv.org/abs/2607.14833v2"
+    description: "Version 2 landing page"

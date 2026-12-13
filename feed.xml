@@ -6,7 +6,7 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:21:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:37:35 +0000</lastBuildDate>
     <item>
       <title>Reading Declared Resource Use and Commitments with Copper Line</title>
       <link>https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html</link>
@@ -39,6 +39,20 @@
       <title>A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis</title>
       <link>https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html</link>
       <guid isPermaLink="false">work-Friedman2026LocalFirstVisualArchive254</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework</title>
+      <link>https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html</link>
+      <guid isPermaLink="false">work-Friedman2026EntomologyTechnologyEntoTechQuantitative258</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Report · Zenodo · Entomology · 2026</description>
+    </item>
+    <item>
+      <title>An Agentic Energy and Information Ledger</title>
+      <link>https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html</link>
+      <guid isPermaLink="false">work-Friedman2026AgenticEnergyInformationLedger259</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
@@ -127,6 +141,13 @@
       <description>Book · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
+      <title>A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html</link>
+      <guid isPermaLink="false">work-Friedman2026ReproducibleMultiPhaseLiterature261</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Paper · GitHub Releases · Computational · 2026</description>
+    </item>
+    <item>
       <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
       <link>https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html</link>
       <guid isPermaLink="false">work-Friedman2026CascadianSynergeticsSynergeticGeometry241</guid>
@@ -148,20 +169,6 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Observers are all you need</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html</link>
-      <guid isPermaLink="false">work-Friedman2026ObserversAreAllYou235</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology</title>
-      <link>https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html</link>
-      <guid isPermaLink="false">work-Friedman2026RikishiReproducibleOperationAnalysis236</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
-    </item>
-    <item>
       <title>2026 Active Inference Symposium — Presenter Program</title>
       <link>https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html</link>
       <guid isPermaLink="false">work-Friedman20262026ActiveInferenceSymposium237</guid>
@@ -169,18 +176,11 @@
       <description>Book · Zenodo (presenter program) · Media &amp; Teaching · 2026</description>
     </item>
     <item>
-      <title>States Change: Blakean Federalism and composition without capture</title>
-      <link>https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html</link>
-      <guid isPermaLink="false">work-Friedman2026StatesChangeBlakeanFederalism234</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Art &amp; Synergetics · 2026</description>
-    </item>
-    <item>
-      <title>Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention</title>
-      <link>https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html</link>
-      <guid isPermaLink="false">work-Friedman2026BlakeanEntomologySmallLives233</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Entomology · 2026</description>
+      <title>Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation</title>
+      <link>https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html</link>
+      <guid isPermaLink="false">work-Friedman2026RecognizingMindWanderingComputational260</guid>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
+      <description>Paper · arXiv (preprint) · Active Inference · 2026</description>
     </item>
     <item>
       <title>Repository inventory and evidence layer refreshed</title>

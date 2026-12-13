@@ -156,6 +156,40 @@
           "source_url": "https://zenodo.org/records/25072949"
         }
       ]
+    },
+    "Friedman2026ThanksNothingGratitudeModel229": {
+      "identity": "10.5281/zenodo.23402516",
+      "initial": {
+        "date": "2026-10-22",
+        "source_url": "https://zenodo.org/records/23402517"
+      }
+    },
+    "Friedman2026EntomologyTechnologyEntoTechQuantitative258": {
+      "identity": "10.5281/zenodo.25130682",
+      "initial": {
+        "date": "2026-12-09",
+        "source_url": "https://zenodo.org/records/25130683"
+      }
+    },
+    "Friedman2026AgenticEnergyInformationLedger259": {
+      "identity": "10.5281/zenodo.25024885",
+      "initial": {
+        "date": "2026-12-09",
+        "source_url": "https://zenodo.org/records/25024886"
+      }
+    },
+    "Friedman2026RecognizingMindWanderingComputational260": {
+      "identity": "10.48550/arxiv.2607.14833",
+      "initial": {
+        "date": "2026-07-16",
+        "source_url": "https://arxiv.org/abs/2607.14833v1"
+      },
+      "updates": [
+        {
+          "date": "2026-11-11",
+          "source_url": "https://arxiv.org/abs/2607.14833v2"
+        }
+      ]
     }
   }
 }

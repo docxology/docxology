@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 253. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 257. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -14,7 +14,7 @@ Audited works: 253. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 60 |
+| no_selected_local_pdf | 64 |
 | pdf_directory_differs_from_abstract | 188 |
 | pdf_exceeds_byte_limit | 41 |
 
@@ -277,3 +277,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Reading Declared Resource Use and Commitments with Copper Line](../works/Friedman2026ReadingDeclaredResourceUse255.html) | individual work | 274736 | pdf_directory_differs_from_abstract |
 | [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](../works/Friedman2026IronLineComparingRecorded256.html) | individual work | 398602 | pdf_directory_differs_from_abstract |
 | [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | 875768 | pdf_directory_differs_from_abstract |
+| [Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework](../works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html) | individual work | — | no_selected_local_pdf |
+| [An Agentic Energy and Information Ledger](../works/Friedman2026AgenticEnergyInformationLedger259.html) | individual work | — | no_selected_local_pdf |
+| [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](../works/Friedman2026RecognizingMindWanderingComputational260.html) | individual work | — | no_selected_local_pdf |
+| [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](../works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | individual work | — | no_selected_local_pdf |
