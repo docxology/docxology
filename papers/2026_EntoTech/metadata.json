@@ -1,0 +1,47 @@
+{
+  "title": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+  "domain": "Entomology",
+  "type": "Report",
+  "doi": "10.5281/zenodo.25130682",
+  "doi_url": "https://doi.org/10.5281/zenodo.25130682",
+  "artifact_doi": "10.5281/zenodo.25130683",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25130683",
+  "record_id": "25130683",
+  "zenodo_record": "https://zenodo.org/records/25130683",
+  "publication_date": "2026-12-09",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096",
+      "affiliation": "Active Inference Institute"
+    },
+    {
+      "name": "Chambers, Tucker"
+    },
+    {
+      "name": "Dietz, Joel",
+      "orcid": "0009-0007-4948-9192",
+      "affiliation": "Massachusetts Institute of Technology"
+    }
+  ],
+  "description": "A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.",
+  "abstract": "A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.",
+  "keywords": [
+    "entomology",
+    "technology",
+    "market-scenarios"
+  ],
+  "resource_type": "publication",
+  "pages": 112,
+  "pdf_sha256": "78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586",
+  "remote_primary_pdf": {
+    "name": "EntoTech-manuscript.pdf",
+    "url": "https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content",
+    "version": "0.1.0",
+    "record_id": "25130683",
+    "bytes": 8304242,
+    "sha256": "78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586"
+  },
+  "license": "mit-license"
+}

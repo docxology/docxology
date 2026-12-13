@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (250)
+## Papers (254)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -265,6 +265,10 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 248 | [2026_ReadingDeclaredResource](2026_ReadingDeclaredResource/) | ✅ | 2026 | ReadingDeclaredResource |
 | 249 | [2026_IronLine](2026_IronLine/) | ✅ | 2026 | IronLine |
 | 250 | [2026_ActiveComputeference](2026_ActiveComputeference/) | ✅ | 2026 | ActiveComputeference |
+| 251 | [2026_EntoTech](2026_EntoTech/) | [Zenodo PDF](https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content) | 2026 | EntoTech |
+| 252 | [2026_AgenticEnergyInformation](2026_AgenticEnergyInformation/) | [Zenodo PDF](https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content) | 2026 | AgenticEnergyInformation |
+| 253 | [2026_RecognizingMindWandering](2026_RecognizingMindWandering/) | [arXiv PDF](https://arxiv.org/pdf/2607.14833v2) | 2026 | RecognizingMindWandering |
+| 254 | [2026_ExoplanetReviewPipeline](2026_ExoplanetReviewPipeline/) | [Published reader](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) | 2026 | ExoplanetReviewPipeline |
 
 ## Scripts
 

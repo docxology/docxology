@@ -3127,8 +3127,8 @@ AU  - Friedman, Daniel Ari
 PY  - 2026
 TI  - Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
 T2  - Zenodo
-DO  - 10.5281/zenodo.24638641
-UR  - https://doi.org/10.5281/zenodo.24638641
+DO  - 10.5281/zenodo.23402516
+UR  - https://doi.org/10.5281/zenodo.23402516
 KW  - Computational
 KW  - Paper
 N1  - Catalog row 229; docs: papers/2026_ThanksNothing/
@@ -3542,4 +3542,55 @@ UR  - https://doi.org/10.5281/zenodo.25071358
 KW  - Computational
 KW  - Paper
 N1  - Catalog row 257; docs: papers/2026_ActiveComputeference/
+ER  -
+
+TY  - GEN
+AU  - Friedman, Daniel Ari
+AU  - Chambers, Tucker
+AU  - Dietz, Joel
+PY  - 2026
+TI  - Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+T2  - Zenodo
+DO  - 10.5281/zenodo.25130682
+UR  - https://doi.org/10.5281/zenodo.25130682
+KW  - Entomology
+KW  - Report
+N1  - Catalog row 258; docs: papers/2026_EntoTech/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel
+PY  - 2026
+TI  - An Agentic Energy and Information Ledger
+T2  - Zenodo
+DO  - 10.5281/zenodo.25024885
+UR  - https://doi.org/10.5281/zenodo.25024885
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 259; docs: papers/2026_AgenticEnergyInformation/
+ER  -
+
+TY  - JOUR
+AU  - Kavi, Prakash Chandra
+AU  - Friedman, Daniel Ari
+AU  - Patow, Gustavo
+PY  - 2026
+TI  - Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+T2  - arXiv (preprint)
+DO  - 10.48550/arXiv.2607.14833
+UR  - https://doi.org/10.48550/arXiv.2607.14833
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 260; docs: papers/2026_RecognizingMindWandering/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+T2  - GitHub Releases
+UR  - https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 261; docs: papers/2026_ExoplanetReviewPipeline/
 ER  -

@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: teaching-service
-Generated: 2026-12-12T17:01:34Z
+Generated: 2026-12-13T20:43:24Z
 
-Current public metrics: 253 curated works; 234 catalogued software repositories (186 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 196 docxology + 52 AII public repositories (240 primary, 8 forks).
+Current public metrics: 257 curated works; 234 catalogued software repositories (186 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 196 docxology + 52 AII public repositories (240 primary, 8 forks).
 
 SUMMARY
 -------
@@ -101,7 +101,7 @@ AWARDS AND FELLOWSHIPS
   - Campus Community Service Silver Award and Stanley and Jacqueline Schilling Award for Service.
   - Sources: UC Davis: https://www.ucdavis.edu/
 
-WORKS AND PUBLICATIONS (93)
+WORKS AND PUBLICATIONS (95)
 ---------------------------
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
 [006] 2026 | Series | Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions | YouTube | https://www.youtube.com/@danielarifriedman/playlists
@@ -196,6 +196,8 @@ WORKS AND PUBLICATIONS (93)
 [249] 2026 | Paper | Chess as Generative Models | Zenodo (preprint) | 10.5281/zenodo.24837995
 [250] 2026 | Paper | Active Inference at the Card Table | Zenodo (preprint) | 10.5281/zenodo.24837981
 [253] 2026 | Paper | Persistence-linkage model: code and results | Zenodo | 10.5281/zenodo.24688362
+[258] 2026 | Report | Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework | Zenodo | 10.5281/zenodo.25130682
+[260] 2026 | Paper | Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation | arXiv (preprint) | 10.48550/arXiv.2607.14833
 
 SOFTWARE (17)
 -------------

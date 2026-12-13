@@ -1,0 +1,75 @@
+{
+  "title": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+  "version": "0.1.0",
+  "doi": "",
+  "doi_url": null,
+  "publication_date": "2026-11-28",
+  "venue": "GitHub release",
+  "domain": "Computational",
+  "type": "Paper",
+  "resource_type": {
+    "title": "Methods manuscript",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.",
+  "abstract": "The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.",
+  "abstract_provenance": {
+    "source": "original catalog synopsis of the publicly released reader",
+    "url": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0",
+    "date": "2026-12-12"
+  },
+  "keywords": [
+    "literature review",
+    "evidence provenance",
+    "exoplanet atmospheres",
+    "reproducible research",
+    "synthetic data"
+  ],
+  "methods": [],
+  "key_findings": [],
+  "github_repo": "docxology/template_advanced_literature_review",
+  "github_release_url": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0",
+  "release_tag": "v0.1.0",
+  "release_name": "Template Advanced Literature Review v0.1.0",
+  "related_software": [
+    "template_advanced_literature_review"
+  ],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "Public v0.1.0 release",
+      "url": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+    },
+    {
+      "type": "reader",
+      "label": "Verified PDF and HTML reader archive",
+      "url": "https://raw.githubusercontent.com/docxology/template_advanced_literature_review/e3357b313b13b1a52c7d1b1af04a1d47a58cf513/template_advanced_literature_review-v0.1.0-readers.tar.gz"
+    },
+    {
+      "type": "checksums",
+      "label": "Reader archive SHA-256",
+      "url": "https://raw.githubusercontent.com/docxology/template_advanced_literature_review/e3357b313b13b1a52c7d1b1af04a1d47a58cf513/SHA256SUMS"
+    },
+    {
+      "type": "source",
+      "label": "Source used to build the reader",
+      "url": "https://github.com/docxology/template_advanced_literature_review/tree/9c291fdddd8fef5b01bf624f8fb6774432a14779"
+    }
+  ],
+  "pdf_sha256": "33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f",
+  "license_spdx": "CC-BY-4.0",
+  "summary_provenance": {
+    "source": "public v0.1.0 reader and title page",
+    "date": "2026-12-12",
+    "notes": "The example corpus is synthetic. The evidence note binds the title page to the verified archive and PDF."
+  },
+  "checked_at": "2026-12-12"
+}

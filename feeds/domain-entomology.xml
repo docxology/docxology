@@ -4,9 +4,16 @@
     <title>Entomology &amp; Collective Behavior — RSS</title>
     <link>https://danielarifriedman.com/domain-entomology.html</link>
     <description>Ant colony behavior, physiology, transcriptomics, and computational models of collective cognition.</description>
-    <lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-entomology.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework</title>
+      <link>https://doi.org/10.5281/zenodo.25130682</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25130682</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Report — Zenodo — Friedman, Daniel Ari, Chambers, Tucker, Dietz, Joel</description>
+    </item>
     <item>
       <title>Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention</title>
       <link>https://doi.org/10.5281/zenodo.23900582</link>
@@ -207,13 +214,6 @@
       <title>Active InferAnt Stream 010.2 ~ plain_text too: Learning Paths, Application Guides, and More Things</title>
       <link>https://danielarifriedman.com/videos/institute-Gl7yd2MRjmk.html</link>
       <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-Gl7yd2MRjmk.html</guid>
-      <pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Active InferAnt Stream 011.1 ~ April Agents Bring May Simulations: OpenManus, RxInfer.jl, and ...</title>
-      <link>https://danielarifriedman.com/videos/institute-9LKWp5nydnA.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-9LKWp5nydnA.html</guid>
       <pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate>
       <description>Video — Active Inference Institute</description>
     </item>
