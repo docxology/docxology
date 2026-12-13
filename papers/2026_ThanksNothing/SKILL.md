@@ -5,7 +5,8 @@ description: "Gratitude can concern a benefit received, a harm that did not occu
 tags: ["gratitude", "emptiness", "active-inference", "model-revisability", "generalized-notation-notation", "reproducible-research"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness*. Zenodo."
-doi: "10.5281/zenodo.24638641"
+doi: "10.5281/zenodo.23402516"
+artifact_doi: "10.5281/zenodo.23402517"
 ---
 
 # Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
@@ -41,10 +42,11 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 
 Verification points for this work:
 
-- Canonical DOI: 10.5281/zenodo.24638641
-- PDF SHA-256: Not recorded
+- Canonical DOI: 10.5281/zenodo.23402516
+- PDF SHA-256: f0b749cae68cce7ce0917aca4243097dba81ef6f6972e57140de96b207a075a2
 - Pairing confidence: strong
 - Last checked: 2026-12-11T21:11:00Z
+- Artifact DOI: 10.5281/zenodo.23402517
 
 ## Prerequisites
 
@@ -56,6 +58,6 @@ Verification points for this work:
 
 When working with this paper:
 
-1. Reference the DOI for citation: `10.5281/zenodo.24638641`
+1. Reference the DOI for citation: `10.5281/zenodo.23402516`
 2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-12T16:42:10+00:00`
+Generated: `2026-12-13T20:43:21+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -24,36 +24,36 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - works_export: `data/works.json`
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
-- public_source_snapshot: `reports/public_source_snapshot_2026-12-11.json`
-- paired_publications: `reports/paired_publications_2026-12-11.json`
+- public_source_snapshot: `reports/public_source_snapshot_2026-12-13.json`
+- paired_publications: `reports/paired_publications_2026-12-13.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
 
-- Bibliography works: `253`
-- Paper-folder docs: `250`
+- Bibliography works: `257`
+- Paper-folder docs: `254`
 - Full-text extractions: `232`
 - Papers with image galleries: `156`
 - Total extracted images: `9030`
-- Bibliography docs links: `251`
+- Bibliography docs links: `255`
 
 ### Types
 
 - Books: `8`
 - Courses: `4`
-- Papers: `228`
+- Papers: `231`
 - Playbooks: `2`
 - Presentations: `8`
-- Reports: `1`
+- Reports: `2`
 - Series: `2`
 
 ### Domains
 
-- Entomology: `24`
-- Active Inference: `54`
+- Entomology: `25`
+- Active Inference: `55`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
-- Computational: `85`
+- Computational: `87`
 - AII Ecosystem: `7`
 - Presentations & Media: `15`
 - Genetics & Biomedical: `13`
@@ -66,9 +66,9 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Generated Exports
 
-- data_works_json: `253`
+- data_works_json: `257`
 - data_software_json: `234`
-- data_publications_ld_main_entity: `253`
+- data_publications_ld_main_entity: `257`
 - data_software_ld_main_entity: `234`
 
 ### GitHub Inventory
@@ -91,26 +91,26 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Public Source Snapshot
 
-- GitHub user docxology: `196`
-- GitHub user ActiveInferenceInstitute: `52`
+- GitHub user docxology: `200`
+- GitHub user ActiveInferenceInstitute: `61`
 - ORCID work groups: `20`
 - PubMed exact author records: `8`
 - Europe PMC exact author records: `10`
 - Crossref ORCID DOI records: `15`
-- Zenodo exact-name creator records: `140`
-- Zenodo ORCID-linked records: `230`
+- Zenodo exact-name creator records: `141`
+- Zenodo ORCID-linked records: `231`
 
 ### Paired Publications
 
-- github_releases: `491`
-- zenodo_records: `235`
-- pairs: `1109`
-- strong_pairs: `98`
-- software_catalogued: `2`
-- already_reviewed: `525`
-- needs_review: `569`
+- github_releases: `49`
+- zenodo_records: `236`
+- pairs: `111`
+- strong_pairs: `11`
+- software_catalogued: `0`
+- already_reviewed: `0`
+- needs_review: `102`
 - create_new: `0`
-- update_existing: `13`
+- update_existing: `9`
 
 ### Paired Publication Decisions
 

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
+version: "0.1.0"
+date-released: 2026-11-28
+url: "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+license: CC-BY-4.0
+authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: url
+    value: "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+    description: "Public release of the manuscript reader"

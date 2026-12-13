@@ -1,0 +1,42 @@
+{
+  "title": "An Agentic Energy and Information Ledger",
+  "domain": "Computational",
+  "type": "Paper",
+  "doi": "10.5281/zenodo.25024885",
+  "doi_url": "https://doi.org/10.5281/zenodo.25024885",
+  "artifact_doi": "10.5281/zenodo.25024886",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25024886",
+  "record_id": "25024886",
+  "zenodo_record": "https://zenodo.org/records/25024886",
+  "publication_date": "2026-12-09",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Friedman, Daniel",
+      "orcid": "0000-0001-6232-9096",
+      "affiliation": "Active Inference Institute"
+    }
+  ],
+  "description": "A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.",
+  "abstract": "A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.",
+  "keywords": [
+    "agentic-research",
+    "energy-accounting",
+    "provenance"
+  ],
+  "resource_type": "software",
+  "pages": 17,
+  "pdf_sha256": "e3f11221a3406cd4f389e22a42c3ca80fb74c98dd73e80a362ad0d086c2edcf7",
+  "remote_primary_pdf": {
+    "name": "energy_ledger_combined.pdf",
+    "url": "https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content",
+    "version": "0.1.0",
+    "record_id": "25024886",
+    "bytes": 771792,
+    "sha256": "e3f11221a3406cd4f389e22a42c3ca80fb74c98dd73e80a362ad0d086c2edcf7"
+  },
+  "github_repo": "docxology/agentic-energy-ledger",
+  "github_release_url": "https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0",
+  "release_tag": "v0.1.0",
+  "license": "apache2.0"
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 — Publication archive
+
+- Add EntoTech, An Agentic Energy and Information Ledger, Recognizing Mind Wandering, and the released exoplanet literature-review manuscript.
+- Record first publication dates and link to the selected public editions. Keep the software archives paired with their manuscripts.
+- Restore the original manuscript DOI for *Thanks for Nothing* and keep its later software deposit separately linked. Link the December 12 GNN software release to its existing catalog entry.
+- Refresh the 2026 archive, per-work pages, citation exports, and publication indexes.
+
 ## 2026-12-11 — Software release links
 
 - Advance three curated software rows to their observed GitHub releases in
