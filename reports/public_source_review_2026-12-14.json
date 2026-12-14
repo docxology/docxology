@@ -2211,8 +2211,11 @@
   "schema_version": "1.0",
   "source_commit": "06fc9b8f19ab6ccccad4bebb74d1c226baf9bb9a",
   "source_tree_sha": "7b9fdba7230b96a79f7a3e3540993ddd34f31bdf",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "data/scholar-readiness.json",
+    "reports/scholar_readiness.md"
+  ],
   "summary": {
     "applied": 90,
     "categories": {
