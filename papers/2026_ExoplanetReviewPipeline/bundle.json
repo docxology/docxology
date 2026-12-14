@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:28:48Z",
+  "generated_at": "2026-12-14T03:22:00Z",
   "links": {
     "codebase": "https://github.com/docxology/template_advanced_literature_review",
     "full_text": null,
@@ -11,19 +11,44 @@
   },
   "media": {
     "attachments": [
-      "papers/2026_ExoplanetReviewPipeline/images/cover.webp"
+      "papers/2026_ExoplanetReviewPipeline/images/cover.webp",
+      "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
+      "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
+      "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp"
     ],
     "cover": {
       "alt": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
       "caption": "Cover page",
       "path": "papers/2026_ExoplanetReviewPipeline/images/cover.webp"
     },
-    "highlights": []
+    "highlights": [
+      {
+        "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+        "caption": "Highlight figure",
+        "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+        "caption": "Highlight figure",
+        "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+        "caption": "Highlight figure",
+        "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2026_ExoplanetReviewPipeline/images/cover.webp": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
+      "papers/2026_ExoplanetReviewPipeline/images/cover.webp": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+      "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+      "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+      "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
     },
     "hashtags": [
       "#Computational",

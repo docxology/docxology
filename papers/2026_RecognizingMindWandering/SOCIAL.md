@@ -21,10 +21,16 @@ Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingC
 ## Alt text
 
 - `papers/2026_RecognizingMindWandering/images/cover.webp` — Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+- `papers/2026_RecognizingMindWandering/images/highlight-3.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
 
 ## Images
 
 - `papers/2026_RecognizingMindWandering/images/cover.webp` — Cover page
+- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Highlight figure
+- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Highlight figure
+- `papers/2026_RecognizingMindWandering/images/highlight-3.webp` — Highlight figure
 
 ## Structured
 

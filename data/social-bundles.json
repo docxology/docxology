@@ -7536,7 +7536,7 @@
       }
     },
     "Friedman2023ActiveInferenceInstituteActive061": {
-      "generated_at": "2026-12-14T02:28:48Z",
+      "generated_at": "2026-12-14T02:51:13Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_AII_v1/full_text.md",
@@ -7634,7 +7634,7 @@
           "community building"
         ],
         "methods": [
-          "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's current state and future directions in a document meant to be versioned and updated over time.",
+          "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's state as reported in the 2023 v001.1 document and sets out future directions; the document is designed to be versioned and updated.",
           "PubMed citation-share trend for \"Active Inference\" (2006-July 2023) — Plots the proportion of PubMed citations per 100,000 publications for \"Active Inference\" to illustrate growth of the field.",
           "Keyword scrape of affiliations in the Institute's livestream roster — Scrapes affiliation keywords from people who appeared or were invited on livestreams, acknowledged as a partial sample.",
           "Three-scale evaluation plan: participant, Institute, Ecosystem — Proposes evaluation of quality, performance and growth at three scales, using metrics such as surveys, commits, and course completion."
@@ -17198,7 +17198,7 @@
       }
     },
     "Friedman2026AgenticEnergyInformationLedger259": {
-      "generated_at": "2026-12-14T02:28:48Z",
+      "generated_at": "2026-12-14T03:22:00Z",
       "links": {
         "codebase": "https://github.com/docxology/agentic-energy-ledger",
         "full_text": null,
@@ -17210,19 +17210,44 @@
       },
       "media": {
         "attachments": [
-          "papers/2026_AgenticEnergyInformation/images/cover.webp"
+          "papers/2026_AgenticEnergyInformation/images/cover.webp",
+          "papers/2026_AgenticEnergyInformation/images/highlight-1.webp",
+          "papers/2026_AgenticEnergyInformation/images/highlight-2.webp",
+          "papers/2026_AgenticEnergyInformation/images/highlight-3.webp"
         ],
         "cover": {
           "alt": "Cover page of An Agentic Energy and Information Ledger",
           "caption": "Cover page",
           "path": "papers/2026_AgenticEnergyInformation/images/cover.webp"
         },
-        "highlights": []
+        "highlights": [
+          {
+            "alt": "Figure from An Agentic Energy and Information Ledger",
+            "caption": "Highlight figure",
+            "path": "papers/2026_AgenticEnergyInformation/images/highlight-1.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from An Agentic Energy and Information Ledger",
+            "caption": "Highlight figure",
+            "path": "papers/2026_AgenticEnergyInformation/images/highlight-2.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from An Agentic Energy and Information Ledger",
+            "caption": "Highlight figure",
+            "path": "papers/2026_AgenticEnergyInformation/images/highlight-3.webp",
+            "source_page": null
+          }
+        ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_AgenticEnergyInformation/images/cover.webp": "Cover page of An Agentic Energy and Information Ledger"
+          "papers/2026_AgenticEnergyInformation/images/cover.webp": "Cover page of An Agentic Energy and Information Ledger",
+          "papers/2026_AgenticEnergyInformation/images/highlight-1.webp": "Figure from An Agentic Energy and Information Ledger",
+          "papers/2026_AgenticEnergyInformation/images/highlight-2.webp": "Figure from An Agentic Energy and Information Ledger",
+          "papers/2026_AgenticEnergyInformation/images/highlight-3.webp": "Figure from An Agentic Energy and Information Ledger"
         },
         "hashtags": [
           "#Computational",
@@ -21901,7 +21926,7 @@
       }
     },
     "Friedman2026EntomologyTechnologyEntoTechQuantitative258": {
-      "generated_at": "2026-12-14T02:28:48Z",
+      "generated_at": "2026-12-14T03:22:00Z",
       "links": {
         "codebase": null,
         "full_text": null,
@@ -21913,19 +21938,44 @@
       },
       "media": {
         "attachments": [
-          "papers/2026_EntoTech/images/cover.webp"
+          "papers/2026_EntoTech/images/cover.webp",
+          "papers/2026_EntoTech/images/highlight-1.webp",
+          "papers/2026_EntoTech/images/highlight-2.webp",
+          "papers/2026_EntoTech/images/highlight-3.webp"
         ],
         "cover": {
           "alt": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
           "caption": "Cover page",
           "path": "papers/2026_EntoTech/images/cover.webp"
         },
-        "highlights": []
+        "highlights": [
+          {
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+            "caption": "Highlight figure",
+            "path": "papers/2026_EntoTech/images/highlight-1.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+            "caption": "Highlight figure",
+            "path": "papers/2026_EntoTech/images/highlight-2.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+            "caption": "Highlight figure",
+            "path": "papers/2026_EntoTech/images/highlight-3.webp",
+            "source_page": null
+          }
+        ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_EntoTech/images/cover.webp": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework"
+          "papers/2026_EntoTech/images/cover.webp": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+          "papers/2026_EntoTech/images/highlight-1.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+          "papers/2026_EntoTech/images/highlight-2.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+          "papers/2026_EntoTech/images/highlight-3.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework"
         },
         "hashtags": [
           "#Entomology",
@@ -26554,7 +26604,7 @@
       }
     },
     "Friedman2026RecognizingMindWanderingComputational260": {
-      "generated_at": "2026-12-14T02:28:48Z",
+      "generated_at": "2026-12-14T03:22:00Z",
       "links": {
         "codebase": null,
         "full_text": null,
@@ -26566,19 +26616,44 @@
       },
       "media": {
         "attachments": [
-          "papers/2026_RecognizingMindWandering/images/cover.webp"
+          "papers/2026_RecognizingMindWandering/images/cover.webp",
+          "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
+          "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
+          "papers/2026_RecognizingMindWandering/images/highlight-3.webp"
         ],
         "cover": {
           "alt": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
           "caption": "Cover page",
           "path": "papers/2026_RecognizingMindWandering/images/cover.webp"
         },
-        "highlights": []
+        "highlights": [
+          {
+            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+            "caption": "Highlight figure",
+            "path": "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+            "caption": "Highlight figure",
+            "path": "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+            "caption": "Highlight figure",
+            "path": "papers/2026_RecognizingMindWandering/images/highlight-3.webp",
+            "source_page": null
+          }
+        ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_RecognizingMindWandering/images/cover.webp": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation"
+          "papers/2026_RecognizingMindWandering/images/cover.webp": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+          "papers/2026_RecognizingMindWandering/images/highlight-1.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+          "papers/2026_RecognizingMindWandering/images/highlight-2.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+          "papers/2026_RecognizingMindWandering/images/highlight-3.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation"
         },
         "hashtags": [
           "#ActiveInference",
@@ -27474,7 +27549,7 @@
       }
     },
     "Friedman2026ReproducibleMultiPhaseLiterature261": {
-      "generated_at": "2026-12-14T02:28:48Z",
+      "generated_at": "2026-12-14T03:22:00Z",
       "links": {
         "codebase": "https://github.com/docxology/template_advanced_literature_review",
         "full_text": null,
@@ -27486,19 +27561,44 @@
       },
       "media": {
         "attachments": [
-          "papers/2026_ExoplanetReviewPipeline/images/cover.webp"
+          "papers/2026_ExoplanetReviewPipeline/images/cover.webp",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp"
         ],
         "cover": {
           "alt": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
           "caption": "Cover page",
           "path": "papers/2026_ExoplanetReviewPipeline/images/cover.webp"
         },
-        "highlights": []
+        "highlights": [
+          {
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+            "caption": "Highlight figure",
+            "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+            "caption": "Highlight figure",
+            "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
+            "source_page": null
+          },
+          {
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+            "caption": "Highlight figure",
+            "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp",
+            "source_page": null
+          }
+        ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_ExoplanetReviewPipeline/images/cover.webp": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
+          "papers/2026_ExoplanetReviewPipeline/images/cover.webp": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
         },
         "hashtags": [
           "#Computational",
@@ -30402,6 +30502,6 @@
     }
   },
   "count": 257,
-  "generated_at": "2026-12-14T02:28:48Z",
+  "generated_at": "2026-12-14T03:22:00Z",
   "schema_version": "SocialBundles.v1"
 }

@@ -21,10 +21,16 @@ Paper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoT
 ## Alt text
 
 - `papers/2026_EntoTech/images/cover.webp` — Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+- `papers/2026_EntoTech/images/highlight-1.webp` — Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+- `papers/2026_EntoTech/images/highlight-2.webp` — Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+- `papers/2026_EntoTech/images/highlight-3.webp` — Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
 
 ## Images
 
 - `papers/2026_EntoTech/images/cover.webp` — Cover page
+- `papers/2026_EntoTech/images/highlight-1.webp` — Highlight figure
+- `papers/2026_EntoTech/images/highlight-2.webp` — Highlight figure
+- `papers/2026_EntoTech/images/highlight-3.webp` — Highlight figure
 
 ## Structured
 
