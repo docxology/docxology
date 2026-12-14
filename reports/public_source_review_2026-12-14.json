@@ -2209,12 +2209,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "3f9b849db89a1fe86fc827e0a2009ca23954a008",
-  "source_tree_sha": "51553ec3c444c9ab71c6ba1d123b872e2027841e",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "data/scholar-readiness.json"
-  ],
+  "source_commit": "b9c069df9a347ff744481d19f16a27bc88a08829",
+  "source_tree_sha": "2dcb3cb16d41422054fe1473e4f260618d505e64",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 90,
     "categories": {
