@@ -1,0 +1,7 @@
+The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
+
+The paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.
+
+Implication: Introduces the Discovery Engine as a methodology and conceptual platform for moving from document-centric literature to synthesized, structured knowledge repositories.
+
+Paper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html

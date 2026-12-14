@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_ModernNostrIndex/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_ModernNostrIndex",
+    "pdf": "https://docxology.github.io/media/papers/2023_ModernNostrIndex/Index_Card_7_5_2023.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_ModernNostrIndex/images/cover.webp",
+      "papers/2023_ModernNostrIndex/images/highlight-1.webp",
+      "papers/2023_ModernNostrIndex/images/highlight-2.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Modern Nostr Index Card-based Knowledge Engineering",
+      "caption": "Cover page",
+      "path": "papers/2023_ModernNostrIndex/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Modern Nostr Index Card-based Knowledge Engineering",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2023_ModernNostrIndex/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 3 of Modern Nostr Index Card-based Knowledge Engineering",
+        "caption": "Page screenshot · page 3",
+        "path": "papers/2023_ModernNostrIndex/images/highlight-2.webp",
+        "source_page": 3
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_ModernNostrIndex/images/cover.webp": "Cover page of Modern Nostr Index Card-based Knowledge Engineering",
+      "papers/2023_ModernNostrIndex/images/highlight-1.webp": "Page 2 of Modern Nostr Index Card-based Knowledge Engineering",
+      "papers/2023_ModernNostrIndex/images/highlight-2.webp": "Page 3 of Modern Nostr Index Card-based Knowledge Engineering"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#Nostr",
+      "#Complexity",
+      "#LargeLanguageModel"
+    ],
+    "implications": "Implication: The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Modern%20Nostr%20Index%20Card-based%20Knowledge%20Engineering%0A%0ASome%20concepts%20explored%20related%20to%20Knowledge%20Engineering%2C%20Nostr%2C%20Large%20Language%20Models%2C%20Complexity%2C%20and%20more.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ModernNostrIndexCard138.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ModernNostrIndexCard138.html",
+      "x": "https://twitter.com/intent/tweet?text=Modern%20Nostr%20Index%20Card-based%20Knowledge%20Engineering%0A%0ASome%20concepts%20explored%20related%20to%20Knowledge%20Engineering%2C%20Nostr%2C%20Large%20Language%20Models%2C%20Complexity%2C%20and%20more.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ModernNostrIndexCard138.html"
+    },
+    "platforms": {
+      "bluesky": "Modern Nostr Index Card-based Knowledge Engineering\n\nSome concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.\n\nhttps://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html",
+      "linkedin": "Modern Nostr Index Card-based Knowledge Engineering\n\nSome concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.\n\nImplication: The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).\n\nPaper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html",
+      "mastodon": "Modern Nostr Index Card-based Knowledge Engineering\n\nSome concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html",
+      "x": "Modern Nostr Index Card-based Knowledge Engineering\n\nSome concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.\n\nhttps://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html"
+    },
+    "post": "Modern Nostr Index Card-based Knowledge Engineering\n\nSome concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.\n\nImplication: The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).\n\nPaper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html",
+    "short_post": "Modern Nostr Index Card-based Knowledge Engineering\n\nSome concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.\n\nhttps://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html",
+    "summary": "Some concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).",
+      "The notes argue auto-generated flashcards pose less of an information-overload risk than auto-generated papers, since unused cards are simply ignored and useful ones composed.",
+      "The notes suggest review papers could follow the most popular paths through the card graph and novelty search the least traversed ones."
+    ],
+    "keywords": [
+      "Nostr",
+      "Complexity",
+      "Large Language Model",
+      "Knowledge Engineering"
+    ],
+    "methods": [
+      "Index cards as hashed Nostr notes (JSON to SHA256 ID) — The notes sketch each index card as a JSON object (username, text, etc.) hashed into a 32-byte SHA256 identifier, with edges defined between card IDs.",
+      "LLM semantic embeddings attached to index cards — Proposes using language-model embeddings, translations and summaries so cards act as semantic bridges between texts.",
+      "Path analysis over composed index-card graphs — Proposes analyzing paths through card graphs for trivial features (overall length) and subtler ones (e.g. which proportion of links are novel reports)."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Claros, Andrew",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2023ModernNostrIndexCard138",
+    "doi": "10.5281/zenodo.8118155",
+    "doi_url": "https://doi.org/10.5281/zenodo.8118155",
+    "domain_name": "Active Inference",
+    "num": 138,
+    "title": "Modern Nostr Index Card-based Knowledge Engineering",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2023
+  }
+}

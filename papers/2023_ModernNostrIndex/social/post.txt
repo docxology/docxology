@@ -1,0 +1,7 @@
+Modern Nostr Index Card-based Knowledge Engineering
+
+Some concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.
+
+Implication: The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).
+
+Paper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html

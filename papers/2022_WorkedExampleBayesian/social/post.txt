@@ -1,0 +1,7 @@
+A Worked Example of the Bayesian Mechanics of Classical Objects
+
+A Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
+
+Implication: Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.
+
+Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html

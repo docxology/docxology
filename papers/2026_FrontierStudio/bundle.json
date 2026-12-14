@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/Frontier_Studio",
+    "full_text": "https://docxology.github.io/media/papers/2026_FrontierStudio/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FrontierStudio",
+    "pdf": "https://zenodo.org/api/records/24690126/files/Frontier_Studio_Architecture-0.1.0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--frontier_studio.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_FrontierStudio/images/cover.webp",
+      "papers/2026_FrontierStudio/images/highlight-1.webp",
+      "papers/2026_FrontierStudio/images/highlight-2.webp",
+      "papers/2026_FrontierStudio/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Frontier Studio",
+      "caption": "Cover page",
+      "path": "papers/2026_FrontierStudio/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Frontier Studio",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_FrontierStudio/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 25 of Frontier Studio",
+        "caption": "Page screenshot · page 25",
+        "path": "papers/2026_FrontierStudio/images/highlight-2.webp",
+        "source_page": 25
+      },
+      {
+        "alt": "Page 49 of Frontier Studio",
+        "caption": "Page screenshot · page 49",
+        "path": "papers/2026_FrontierStudio/images/highlight-3.webp",
+        "source_page": 49
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_FrontierStudio/images/cover.webp": "Cover page of Frontier Studio",
+      "papers/2026_FrontierStudio/images/highlight-1.webp": "Page 2 of Frontier Studio",
+      "papers/2026_FrontierStudio/images/highlight-2.webp": "Page 25 of Frontier Studio",
+      "papers/2026_FrontierStudio/images/highlight-3.webp": "Page 49 of Frontier Studio"
+    },
+    "hashtags": [
+      "#Computational",
+      "#BrowserGames",
+      "#SimulationArchitecture",
+      "#InteractiveNarrative"
+    ],
+    "implications": "Implication: Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Frontier%20Studio%0A%0AThe%20architecture%20paper%20describes%20how%20Frontier%20Studio%20uses%20one%20simulation%20to%20support%20three%20views%20and%20a%20reveal%20mechanic.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierStudio244.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierStudio244.html",
+      "x": "https://twitter.com/intent/tweet?text=Frontier%20Studio%0A%0AThe%20architecture%20paper%20describes%20how%20Frontier%20Studio%20uses%20one%20simulation%20to%20support%20three%20views%20and%20a%20reveal%20mechanic.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierStudio244.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio"
+    },
+    "platforms": {
+      "bluesky": "Frontier Studio\n\nThe architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierStudio244.html\n\nhttps://github.com/docxology/Frontier_Studio",
+      "linkedin": "Frontier Studio\n\nThe architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.\n\nImplication: Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html\n\nCode: https://github.com/docxology/Frontier_Studio",
+      "mastodon": "Frontier Studio\n\nThe architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html\n\nCode: https://github.com/docxology/Frontier_Studio",
+      "x": "Frontier Studio\n\nThe architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierStudio244.html\n\nhttps://github.com/docxology/Frontier_Studio"
+    },
+    "post": "Frontier Studio\n\nThe architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.\n\nImplication: Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html\n\nCode: https://github.com/docxology/Frontier_Studio",
+    "short_post": "Frontier Studio\n\nThe architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierStudio244.html\n\nhttps://github.com/docxology/Frontier_Studio",
+    "summary": "The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.",
+      "Stored verification covers deterministic state-digest replays, 60 golden scenes, a >=1,000-state parity test, and byte-exact comparison against a slow reference renderer.",
+      "Frame-budget measurements show all three views meet budget on fully explored scenes while exceeding budget on partly explored scenes."
+    ],
+    "keywords": [
+      "browser games",
+      "simulation architecture",
+      "interactive narrative"
+    ],
+    "methods": [
+      "Single-writer fixed-step simulation across three read-only camera views — Separates all mutable game state into one fixed-step simulation while driving top-down, chase, and first-person views strictly as pure read functions of that state.",
+      "Unified reveal ramp and layer-enforced TypeScript architecture — Maps per-tile exploration through one pure reveal contract into five appearance and sound parameters across 228 TypeScript files in 18 import-checked layers."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Mendez, Pru"
+    ],
+    "citation_key": "Friedman2026FrontierStudio244",
+    "doi": "10.5281/zenodo.24690125",
+    "doi_url": "https://doi.org/10.5281/zenodo.24690125",
+    "domain_name": "Computational",
+    "num": 244,
+    "title": "Frontier Studio",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

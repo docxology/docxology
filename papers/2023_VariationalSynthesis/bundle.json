@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_VariationalSynthesis/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_VariationalSynthesis",
+    "pdf": "https://docxology.github.io/media/papers/2023_VariationalSynthesis/2023_VariationalSynthesis.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_VariationalSynthesis/images/cover.webp",
+      "papers/2023_VariationalSynthesis/images/highlight-1.webp",
+      "papers/2023_VariationalSynthesis/images/highlight-2.webp",
+      "papers/2023_VariationalSynthesis/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A variational synthesis of evolutionary and developmental dynamics",
+      "caption": "Cover page",
+      "path": "papers/2023_VariationalSynthesis/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A variational synthesis of evolutionary and developmental dynamics, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2023_VariationalSynthesis/images/highlight-1.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from A variational synthesis of evolutionary and developmental dynamics, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2023_VariationalSynthesis/images/highlight-2.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Figure from A variational synthesis of evolutionary and developmental dynamics, page 17",
+        "caption": "Highlight figure · page 17",
+        "path": "papers/2023_VariationalSynthesis/images/highlight-3.webp",
+        "source_page": 17
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_VariationalSynthesis/images/cover.webp": "Cover page of A variational synthesis of evolutionary and developmental dynamics",
+      "papers/2023_VariationalSynthesis/images/highlight-1.webp": "Figure from A variational synthesis of evolutionary and developmental dynamics, page 6",
+      "papers/2023_VariationalSynthesis/images/highlight-2.webp": "Figure from A variational synthesis of evolutionary and developmental dynamics, page 9",
+      "papers/2023_VariationalSynthesis/images/highlight-3.webp": "Figure from A variational synthesis of evolutionary and developmental dynamics, page 17"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#VariationalSynthesis",
+      "#NaturalSelection",
+      "#FreeEnergyPrinciple"
+    ],
+    "implications": "Implication: The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20variational%20synthesis%20of%20evolutionary%20and%20developmental%20dynamics%0A%0AThis%20paper%20introduces%20a%20variational%20formulation%20of%20natural%20selection%2C%20paying%20special%20atten%20tion%20to%20the%20nature%20of%20%E2%80%98things%E2%80%99%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20variational%20synthesis%20of%20evolutionary%20and%20developmental%20dynamics%0A%0AThis%20paper%20introduces%20a%20variational%20formulation%20of%20natural%20selection%2C%20paying%20special%20atten%20tion%20to%20the%20nature%20of%20%E2%80%98things%E2%80%99%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023VariationalSynthesisEvolutionaryDevelopmental048.html"
+    },
+    "platforms": {
+      "bluesky": "A variational synthesis of evolutionary and developmental dynamics\n\nThis paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and…\n\nhttps://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+      "linkedin": "A variational synthesis of evolutionary and developmental dynamics\n\nThis paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other. We use the Bayesian mechanics of particular partitions to understand how slow phylogenetic processes constrain —and are constrained by —fast, phenotypic processes. The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness. Paths of least action, at the phenotypic and phylogenetic scales, can then be read as inference and learning processes, respectively.\n\nImplication: The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).\n\nPaper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+      "mastodon": "A variational synthesis of evolutionary and developmental dynamics\n\nThis paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other.\n\nPaper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+      "x": "A variational synthesis of evolutionary and developmental dynamics\n\nThis paper introduces a variational formulation of natural selection, paying special atten tion to the…\n\nhttps://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html"
+    },
+    "post": "A variational synthesis of evolutionary and developmental dynamics\n\nThis paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other. We use the Bayesian mechanics of particular partitions to understand how slow phylogenetic processes constrain —and are constrained by —fast, phenotypic processes. The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness. Paths of least action, at the phenotypic and phylogenetic scales, can then be read as inference and learning processes, respectively.\n\nImplication: The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).\n\nPaper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+    "short_post": "A variational synthesis of evolutionary and developmental dynamics\n\nThis paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and…\n\nhttps://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html",
+    "summary": "This paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other. We use the Bayesian mechanics of particular partitions to understand how slow phylogenetic processes constrain —and are constrained by —fast, phenotypic processes. The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness. Paths of least action, at the phenotypic and phylogenetic scales, can then be read as inference and learning processes, respectively."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).",
+      "The synthesis implies that a population of conspecifics cannot be modelled per se; one must consider populations of distinct natural kinds that influence each other.",
+      "Genotype and phenotype fitness are both selected through minimisation of the same free energy functional (Bayesian model evidence).",
+      "In the synaptic-selection simulation, free energy progressively decreased at the slow timescale as synapses enabling the cell to predict its inputs were selected.",
+      "The authors caution that the account is limited to mathematical apparatus, is not a process theory, and did not examine when the variational fitness lemma holds."
+    ],
+    "keywords": [
+      "variational synthesis",
+      "natural selection",
+      "Free Energy Principle",
+      "Bayesian mechanics",
+      "path integral",
+      "evo-devo",
+      "adaptive fitness",
+      "particular partition"
+    ],
+    "methods": [
+      "Bayesian mechanics of particular partitions (free energy principle) — Particular partitions are used to analyze how slow phylogenetic processes constrain and are constrained by fast phenotypic processes.",
+      "Two coupled random dynamical systems linked by a renormalisation group — Phylogenetic and phenotypic processes are modelled as two random dynamical systems coupled via renormalisation-group reduction and grouping operators.",
+      "Variational recipe: Bayesian filtering plus stochastic gradient descent on action — A four-step protocol samples particles, finds least-action paths by generalised Bayesian filtering, scores the free-energy path integral, and updates parameters.",
+      "Numerical simulation of synaptic selection in a single neuron — A single dendrite with 20 synapses over five segments was simulated over 64 cycles, with synapses eliminated via Bayesian model reduction on synaptic precision."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friston, Karl",
+      "Friedman, Daniel A.",
+      "Constant, Axel",
+      "Knight, V. Bleu",
+      "Fields, Chris",
+      "Parr, Thomas",
+      "Campbell, John O."
+    ],
+    "citation_key": "Friedman2023VariationalSynthesisEvolutionaryDevelopmental048",
+    "doi": "10.3390/e25070964",
+    "doi_url": "https://doi.org/10.3390/e25070964",
+    "domain_name": "Active Inference",
+    "num": 48,
+    "title": "A variational synthesis of evolutionary and developmental dynamics",
+    "type": "Paper",
+    "venue": "Entropy",
+    "year": 2023
+  }
+}

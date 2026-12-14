@@ -30,7 +30,10 @@ _No paper-specific methods have been summarized yet; see the abstract and the fu
 
 - DOI: [10.5281/zenodo.4579413](https://doi.org/10.5281/zenodo.4579413)
 - Zenodo record: [https://zenodo.org/records/4579414](https://zenodo.org/records/4579414)
+- Historical local PDF: [FaciliatorsCatechismPlaybook.pdf](https://docxology.github.io/media/papers/2021_FacilitatorsCatechismPlaybook/FaciliatorsCatechismPlaybook.pdf)
 - Current PDF (Zenodo, version 1.0): [FaciliatorsCatechismPlaybook.pdf](https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/4579414)
 
 ## Citation
@@ -41,3 +44,9 @@ _No paper-specific methods have been summarized yet; see the abstract and the fu
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

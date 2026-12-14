@@ -1,0 +1,7 @@
+An Account of Active Inference Modeling
+
+This report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences. Thank you to the learners, interns, and participants of the Active Inference Institute to whom I've mostly learned from.
+
+Implication: The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.
+
+Paper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html

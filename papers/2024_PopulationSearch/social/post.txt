@@ -1,0 +1,7 @@
+Enhancing Population-based Search with Active Inference
+
+We propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.
+
+Implication: The Active Inference-enhanced ACO gave mean tour-length improvements over basic ACO at every graph size tested, peaking at 8.81% for 100-node graphs.
+
+Paper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html

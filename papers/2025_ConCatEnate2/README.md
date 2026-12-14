@@ -12,6 +12,10 @@
 
 > Short overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan
 
+## Keywords
+
+_No keywords recorded for this work._
+
 ## Methods
 
 - **Proposed decomposable action-sequence cat agent with ROS-style checkpoints** — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.
@@ -43,3 +47,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

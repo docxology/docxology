@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/SEMWEFT",
+    "full_text": "https://docxology.github.io/media/papers/2026_SEMWEFT/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_SEMWEFT",
+    "pdf": "https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--semweft.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_SEMWEFT/images/cover.webp",
+      "papers/2026_SEMWEFT/images/highlight-1.webp",
+      "papers/2026_SEMWEFT/images/highlight-2.webp",
+      "papers/2026_SEMWEFT/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+      "caption": "Cover page",
+      "path": "papers/2026_SEMWEFT/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_SEMWEFT/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 48 of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+        "caption": "Page screenshot · page 48",
+        "path": "papers/2026_SEMWEFT/images/highlight-2.webp",
+        "source_page": 48
+      },
+      {
+        "alt": "Page 95 of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+        "caption": "Page screenshot · page 95",
+        "path": "papers/2026_SEMWEFT/images/highlight-3.webp",
+        "source_page": 95
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_SEMWEFT/images/cover.webp": "Cover page of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+      "papers/2026_SEMWEFT/images/highlight-1.webp": "Page 2 of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+      "papers/2026_SEMWEFT/images/highlight-2.webp": "Page 48 of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+      "papers/2026_SEMWEFT/images/highlight-3.webp": "Page 95 of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Interpretability",
+      "#LanguageModels",
+      "#WordSenses"
+    ],
+    "implications": "Implication: On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=SEMWEFT%3A%20Semantic%20Embedding%20Maps%20With%20Explicit%20Fiber%20Terms%0A%0AFor%20the%20ambiguous%20word%20bank%2C%20a%202-coordinate%20chart%20of%20Qwen3-0.6B%20states%20at%20the%20word%20identified%20the%20authored%20sense%20of%2016%20of%2016%20held-out%20uses%2C%20while%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SEMWEFTSemanticEmbeddingMaps251.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SEMWEFTSemanticEmbeddingMaps251.html",
+      "x": "https://twitter.com/intent/tweet?text=SEMWEFT%3A%20Semantic%20Embedding%20Maps%20With%20Explicit%20Fiber%20Terms%0A%0AFor%20the%20ambiguous%20word%20bank%2C%20a%202-coordinate%20chart%20of%20Qwen3-0.6B%20states%20at%20the%20word%20identified%20the%20authored%20sense%20of%2016%20of%2016%20held-out%20uses%2C%20while%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SEMWEFTSemanticEmbeddingMaps251.html"
+    },
+    "platforms": {
+      "bluesky": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms\n\nFor the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the…\n\nhttps://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html",
+      "linkedin": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms\n\nFor the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber.\n\nImplication: On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html\n\nCode: https://github.com/docxology/SEMWEFT",
+      "mastodon": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms\n\nFor the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html\n\nCode: https://github.com/docxology/SEMWEFT",
+      "x": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms\n\nFor the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16…\n\nhttps://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html"
+    },
+    "post": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms\n\nFor the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber.\n\nImplication: On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html\n\nCode: https://github.com/docxology/SEMWEFT",
+    "short_post": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms\n\nFor the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the…\n\nhttps://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html",
+    "summary": "For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.",
+      "Across 8 nouns, 5 retained sense-matched projected density peaks in both checkpoints under every held-out format and clue omission; the intended token won 1,574 of 2,048 comparisons in Qwen and 1,331 in SmolLM2.",
+      "In decoders trained from 10 fresh seeds at fixed loss weight, field-label training outperformed shuffled labels by +5.50 percentage points (+2.72 to +8.39 exact interval) on new grammar frames."
+    ],
+    "keywords": [
+      "interpretability",
+      "language models",
+      "word senses",
+      "hidden states",
+      "kernel density",
+      "reproducibility",
+      "research software"
+    ],
+    "methods": [
+      "Calibration-fitted coordinate charts with explicit fiber decomposition — Projects contextual LLM hidden states onto 2D calibration charts while isolating the off-chart fiber contribution via exact terminal log-odds decomposition and raw-state donor edits.",
+      "Multi-noun density-peak robustness and crossed answer-vocabulary battery — Evaluates held-out sense peaks and downstream decoder choices across 8,192 prompts per checkpoint (Qwen3-0.6B and SmolLM2-135M), 3,072 donor edits, and 10 matched decoder seeds."
+    ],
+    "related_software": [
+      "docxology/SEMWEFT"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026SEMWEFTSemanticEmbeddingMaps251",
+    "doi": "10.5281/zenodo.24910333",
+    "doi_url": "https://doi.org/10.5281/zenodo.24910333",
+    "domain_name": "Computational",
+    "num": 251,
+    "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

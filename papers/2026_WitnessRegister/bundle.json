@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/witness_register",
+    "full_text": "https://docxology.github.io/media/papers/2026_WitnessRegister/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_WitnessRegister",
+    "pdf": "https://zenodo.org/api/records/22833511/files/witness_register_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--witness_register.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_WitnessRegister/images/cover.webp",
+      "papers/2026_WitnessRegister/images/highlight-1.webp",
+      "papers/2026_WitnessRegister/images/highlight-2.webp",
+      "papers/2026_WitnessRegister/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Witness Register: Co-Registration Without Aggregation",
+      "caption": "Cover page",
+      "path": "papers/2026_WitnessRegister/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of The Witness Register: Co-Registration Without Aggregation",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_WitnessRegister/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 10 of The Witness Register: Co-Registration Without Aggregation",
+        "caption": "Page screenshot · page 10",
+        "path": "papers/2026_WitnessRegister/images/highlight-2.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Page 20 of The Witness Register: Co-Registration Without Aggregation",
+        "caption": "Page screenshot · page 20",
+        "path": "papers/2026_WitnessRegister/images/highlight-3.webp",
+        "source_page": 20
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_WitnessRegister/images/cover.webp": "Cover page of The Witness Register: Co-Registration Without Aggregation",
+      "papers/2026_WitnessRegister/images/highlight-1.webp": "Page 2 of The Witness Register: Co-Registration Without Aggregation",
+      "papers/2026_WitnessRegister/images/highlight-2.webp": "Page 10 of The Witness Register: Co-Registration Without Aggregation",
+      "papers/2026_WitnessRegister/images/highlight-3.webp": "Page 20 of The Witness Register: Co-Registration Without Aggregation"
+    },
+    "hashtags": [
+      "#Computational",
+      "#CoRegistration",
+      "#AppendOnlyLog",
+      "#Provenance"
+    ],
+    "implications": "Implication: The manuscript explicitly distinguishes intake shape validation from a truth check.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Witness%20Register%3A%20Co-Registration%20Without%20Aggregation%0A%0AThe%20selected%20Witness%20Register%20edition%20describes%20a%20co-registration%20layer%20that%20retains%20line-report%20envelopes%20and%20authored%20cross-line%20relations%20without%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026WitnessRegisterCoRegistration200.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026WitnessRegisterCoRegistration200.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Witness%20Register%3A%20Co-Registration%20Without%20Aggregation%0A%0AThe%20selected%20Witness%20Register%20edition%20describes%20a%20co-registration%20layer%20that%20retains%20line-report%20envelopes%20and%20authored%20cross-line%20relations%20without%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026WitnessRegisterCoRegistration200.html"
+    },
+    "platforms": {
+      "bluesky": "The Witness Register: Co-Registration Without Aggregation\n\nThe selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without…\n\nhttps://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html",
+      "linkedin": "The Witness Register: Co-Registration Without Aggregation\n\nThe selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture. The text distinguishes intake shape checks from truth checks, notes that the chain tip needs an external anchor, and denies that its posture supplies a decision or permission. These are manuscript-reported design boundaries, not newly executed software guarantees.\n\nImplication: The manuscript explicitly distinguishes intake shape validation from a truth check.\n\nPaper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html\n\nCode: https://github.com/docxology/witness_register",
+      "mastodon": "The Witness Register: Co-Registration Without Aggregation\n\nThe selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture.\n\nPaper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html\n\nCode: https://github.com/docxology/witness_register",
+      "x": "The Witness Register: Co-Registration Without Aggregation\n\nThe selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line…\n\nhttps://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html"
+    },
+    "post": "The Witness Register: Co-Registration Without Aggregation\n\nThe selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture. The text distinguishes intake shape checks from truth checks, notes that the chain tip needs an external anchor, and denies that its posture supplies a decision or permission. These are manuscript-reported design boundaries, not newly executed software guarantees.\n\nImplication: The manuscript explicitly distinguishes intake shape validation from a truth check.\n\nPaper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html\n\nCode: https://github.com/docxology/witness_register",
+    "short_post": "The Witness Register: Co-Registration Without Aggregation\n\nThe selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without…\n\nhttps://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html",
+    "summary": "The selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture. The text distinguishes intake shape checks from truth checks, notes that the chain tip needs an external anchor, and denies that its posture supplies a decision or permission. These are manuscript-reported design boundaries, not newly executed software guarantees."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The manuscript explicitly distinguishes intake shape validation from a truth check.",
+      "The declared posture is not a decision, utility or boundary-owner permission, and the chain tip remains unbound without an external anchor."
+    ],
+    "keywords": [
+      "co-registration",
+      "append-only log",
+      "provenance",
+      "non-compensatory decision rules",
+      "boundary objects",
+      "research infrastructure",
+      "open science"
+    ],
+    "methods": [
+      "Envelope co-registration with separate authored relations — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "Canonical digest and prior-reference state chain — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026WitnessRegisterCoRegistration200",
+    "doi": "10.5281/zenodo.24069487",
+    "doi_url": "https://doi.org/10.5281/zenodo.24069487",
+    "domain_name": "Computational",
+    "num": 200,
+    "title": "The Witness Register: Co-Registration Without Aggregation",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

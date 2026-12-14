@@ -1,0 +1,9 @@
+Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States
+
+Thoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.
+
+Implication: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html
+
+Code: https://github.com/docxology/enactive_inference_model

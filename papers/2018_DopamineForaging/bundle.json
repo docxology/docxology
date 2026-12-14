@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2018_DopamineForaging/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2018_DopamineForaging",
+    "pdf": "https://docxology.github.io/media/papers/2018_DopamineForaging/2018_DopamineForaging.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2018_DopamineForaging/images/cover.webp",
+      "papers/2018_DopamineForaging/images/highlight-1.webp",
+      "papers/2018_DopamineForaging/images/highlight-2.webp",
+      "papers/2018_DopamineForaging/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+      "caption": "Cover page",
+      "path": "papers/2018_DopamineForaging/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2018_DopamineForaging/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2018_DopamineForaging/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 21 of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+        "caption": "Page screenshot · page 21",
+        "path": "papers/2018_DopamineForaging/images/highlight-3.webp",
+        "source_page": 21
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2018_DopamineForaging/images/cover.webp": "Cover page of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+      "papers/2018_DopamineForaging/images/highlight-1.webp": "Page 2 of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+      "papers/2018_DopamineForaging/images/highlight-2.webp": "Page 11 of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+      "papers/2018_DopamineForaging/images/highlight-3.webp": "Page 21 of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#Dopamine",
+      "#ForagingBehavior",
+      "#PogonomyrmexBarbatus"
+    ],
+    "implications": "Implication: Forager brain transcriptomes differed between colony sets with different foraging responses to dry conditions: 273 of 20,387 reference transcripts were significantly differentially expressed.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Role%20of%20Dopamine%20in%20the%20Collective%20Regulation%20of%20Foraging%20in%20Harvester%20Ants%0A%0ATranscriptomic%2C%20physiological%2C%20and%20field%20pharmacological%20experiments%20link%20variation%20among%20red%20harvester%20ant%20colonies%20in%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2018RoleDopamineCollectiveRegulation100.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2018RoleDopamineCollectiveRegulation100.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Role%20of%20Dopamine%20in%20the%20Collective%20Regulation%20of%20Foraging%20in%20Harvester%20Ants%0A%0ATranscriptomic%2C%20physiological%2C%20and%20field%20pharmacological%20experiments%20link%20variation%20among%20red%20harvester%20ant%20colonies%20in%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2018RoleDopamineCollectiveRegulation100.html"
+    },
+    "platforms": {
+      "bluesky": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants\n\nTranscriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in…\n\nhttps://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html",
+      "linkedin": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants\n\nTranscriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology.\n\nImplication: Forager brain transcriptomes differed between colony sets with different foraging responses to dry conditions: 273 of 20,387 reference transcripts were significantly differentially expressed.\n\nPaper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html",
+      "mastodon": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants\n\nTranscriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology.\n\nPaper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html",
+      "x": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants\n\nTranscriptomic, physiological, and field pharmacological experiments link variation among red harvester…\n\nhttps://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html"
+    },
+    "post": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants\n\nTranscriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology.\n\nImplication: Forager brain transcriptomes differed between colony sets with different foraging responses to dry conditions: 273 of 20,387 reference transcripts were significantly differentially expressed.\n\nPaper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html",
+    "short_post": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants\n\nTranscriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in…\n\nhttps://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html",
+    "summary": "Transcriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "Forager brain transcriptomes differed between colony sets with different foraging responses to dry conditions: 273 of 20,387 reference transcripts were significantly differentially expressed.",
+      "Dopamine-treated foragers made on average 20.5% more foraging trips than control-treated nestmates in the nine-colony 2016 field experiment.",
+      "In 2017, foragers treated with the dopamine synthesis inhibitor 3-iodotyrosine made on average 19.1% fewer foraging trips than control-treated nestmates; the study did not directly quantify the inhibitor-induced brain dopamine change.",
+      "Colonies that reduced foraging more strongly in dry conditions responded more strongly to the stimulatory effect of exogenous dopamine.",
+      "Colonies differed in average forager brain dopamine-to-serotonin ratio; the study did not find a significant relationship between that ratio and humidity-sensitive foraging."
+    ],
+    "keywords": [
+      "dopamine",
+      "foraging behavior",
+      "Pogonomyrmex barbatus",
+      "neuromodulation",
+      "task allocation",
+      "behavioral pharmacology",
+      "biogenic amines",
+      "harvester ants"
+    ],
+    "methods": [
+      "Forager brain RNA sequencing — Compared six colonies differing in sensitivity to dry conditions, using three replicate libraries per colony from three pooled dissected brains and the kallisto/sleuth pipeline.",
+      "Field pharmacological manipulation — Compared foraging activity of dopamine-treated foragers with control-treated nestmates in field experiments over two years.",
+      "Colony humidity sensitivity — Estimated how much each colony reduced its daily number of foraging trips per percent decrease in humidity and compared this with response to drug treatment.",
+      "Brain biogenic amine assays — Quantified dopamine and serotonin in active forager brain tissue from the nine colonies used for field pharmacology."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel A.",
+      "Pilko, Anna",
+      "Skowronska-Krawczyk, Dorota",
+      "Krasinska, Karolina",
+      "Parker, Jacqueline W.",
+      "Hirsh, Jay",
+      "Gordon, Deborah M."
+    ],
+    "citation_key": "Friedman2018RoleDopamineCollectiveRegulation100",
+    "doi": "10.1016/j.isci.2018.09.001",
+    "doi_url": "https://doi.org/10.1016/j.isci.2018.09.001",
+    "domain_name": "Entomology",
+    "num": 100,
+    "title": "The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants",
+    "type": "Paper",
+    "venue": "iScience",
+    "year": 2018
+  }
+}

@@ -1,0 +1,7 @@
+How to use Keybase for remote teams
+
+A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.
+
+Implication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.
+
+Paper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html

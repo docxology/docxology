@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2021_DigitalRhetorical/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_DigitalRhetorical",
+    "pdf": "https://docxology.github.io/media/papers/2021_DigitalRhetorical/2021_DigitalRhetorical.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2021_DigitalRhetorical/images/cover.webp",
+      "papers/2021_DigitalRhetorical/images/highlight-1.webp",
+      "papers/2021_DigitalRhetorical/images/highlight-2.webp",
+      "papers/2021_DigitalRhetorical/images/highlight-3.webp",
+      "papers/2021_DigitalRhetorical/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse",
+      "caption": "Cover page",
+      "path": "papers/2021_DigitalRhetorical/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2021_DigitalRhetorical/images/highlight-1.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2021_DigitalRhetorical/images/highlight-2.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 13",
+        "caption": "Highlight figure · page 13",
+        "path": "papers/2021_DigitalRhetorical/images/highlight-3.webp",
+        "source_page": 13
+      },
+      {
+        "alt": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2021_DigitalRhetorical/images/highlight-4.webp",
+        "source_page": 15
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2021_DigitalRhetorical/images/cover.webp": "Cover page of Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse",
+      "papers/2021_DigitalRhetorical/images/highlight-1.webp": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 8",
+      "papers/2021_DigitalRhetorical/images/highlight-2.webp": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 10",
+      "papers/2021_DigitalRhetorical/images/highlight-3.webp": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 13",
+      "papers/2021_DigitalRhetorical/images/highlight-4.webp": "Figure from Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse, page 15"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#DigitalRhetoric",
+      "#ImageMemes",
+      "#DRE3Model"
+    ],
+    "implications": "Implication: The authors argue that a rhetorical approach, emphasizing message form and audience, can improve large-scale tools for categorizing, indexing, searching, and modeling online discourse.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Digital%20Rhetorical%20Ecosystem%20Analysis%3A%20Sensemaking%20of%20Digital%20Memetic%20Discourse%0A%0AThis%20paper%20makes%20a%20case%20for%20integrating%20frameworks%20from%20two%20different%20knowledge%20domains%2C%20rhetorical%20studies%20and%20ecological%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+      "x": "https://twitter.com/intent/tweet?text=Digital%20Rhetorical%20Ecosystem%20Analysis%3A%20Sensemaking%20of%20Digital%20Memetic%20Discourse%0A%0AThis%20paper%20makes%20a%20case%20for%20integrating%20frameworks%20from%20two%20different%20knowledge%20domains%2C%20rhetorical%20studies%20and%20ecological%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DigitalRhetoricalEcosystemAnalysis077.html"
+    },
+    "platforms": {
+      "bluesky": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse\n\nThis paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological…\n\nhttps://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+      "linkedin": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse\n\nThis paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes produce and disseminate online narratives. In the digital public sphere, the primacy of image-based communication motivates an over-reliance on the image meme for public argumentation. Despite its ubiquity, the image meme format is currently understudied in large scale digital data analyses, relative to text -based formats such as natural language and hashtags. We argue that using a rhetorical approach (which emphasizes message form and audience) in large-scale analyses of multimedia and other digital artifacts can enhance analytic tools for categorizing, indexing, searching, and modeling online discourse.\n\nImplication: The authors argue that a rhetorical approach, emphasizing message form and audience, can improve large-scale tools for categorizing, indexing, searching, and modeling online discourse.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+      "mastodon": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse\n\nThis paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes produce and disseminate online narratives.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+      "x": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse\n\nThis paper makes a case for integrating frameworks from two different knowledge domains, rhetorical…\n\nhttps://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html"
+    },
+    "post": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse\n\nThis paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes produce and disseminate online narratives. In the digital public sphere, the primacy of image-based communication motivates an over-reliance on the image meme for public argumentation. Despite its ubiquity, the image meme format is currently understudied in large scale digital data analyses, relative to text -based formats such as natural language and hashtags.\n\nImplication: The authors argue that a rhetorical approach, emphasizing message form and audience, can improve large-scale tools for categorizing, indexing, searching, and modeling online discourse.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+    "short_post": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse\n\nThis paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological…\n\nhttps://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html",
+    "summary": "This paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes produce and disseminate online narratives. In the digital public sphere, the primacy of image-based communication motivates an over-reliance on the image meme for public argumentation. Despite its ubiquity, the image meme format is currently understudied in large scale digital data analyses, relative to text -based formats such as natural language and hashtags. We argue that using a rhetorical approach (which emphasizes message form and audience) in large-scale analyses of multimedia and other digital artifacts can enhance analytic tools for categorizing, indexing, searching, and modeling online discourse."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The authors argue that a rhetorical approach, emphasizing message form and audience, can improve large-scale tools for categorizing, indexing, searching, and modeling online discourse.",
+      "They introduce the Digital Rhetorical Ecosystem three-tiered model (DRE3) to explain how memes affect public narratives and beliefs.",
+      "They suggest current software can perform many sub-tasks of image-meme rhetorical analysis, with crowd-sourced annotation filling gaps where software is insufficient.",
+      "Despite meme polysemy, the authors hold that it is possible and useful to identify the dominant argument encoded in an image meme.",
+      "The paper closes with recommendations, such as curating patterns in image-meme rhetorical structure and protecting user identity, privacy, and preferences in cataloging schemes."
+    ],
+    "keywords": [
+      "digital rhetoric",
+      "image memes",
+      "DRE3 model",
+      "narrative ecosystems",
+      "rhetorical ecology",
+      "sensemaking",
+      "computational discourse analysis"
+    ],
+    "methods": [
+      "Mapping concepts between rhetorical studies and ecology — The authors extend existing links between rhetoric and ecology, proposing ecological-rhetorical mappings (e.g., predator-prey style relations between communities) for digital discourse.",
+      "Three-phase DRE3 analysis: entity, rhetorical, hidden-state identification — Image memes are analysed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.",
+      "Qualitative 'boutique' case analyses of two image memes — The DRE3 model is applied to one meme without text (Bob Ross / G.W. Bush) and one with text (Bill Murray) to show the three tiers.",
+      "Blueprint of a meme-analysis pipeline styled as a SCADA system — The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analysing, and disseminating image memes at scale."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Mascarenhas, Mridula",
+      "Cordes, Richard J.",
+      "Friedman, Daniel A."
+    ],
+    "citation_key": "Friedman2021DigitalRhetoricalEcosystemAnalysis077",
+    "doi": "10.5281/zenodo.5573946",
+    "doi_url": "https://doi.org/10.5281/zenodo.5573946",
+    "domain_name": "Cognitive Security",
+    "num": 77,
+    "title": "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2021
+  }
+}

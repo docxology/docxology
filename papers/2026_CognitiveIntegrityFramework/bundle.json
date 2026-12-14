@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2026_CognitiveIntegrityFramework/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CognitiveIntegrityFramework",
+    "pdf": "https://docxology.github.io/media/papers/2026_CognitiveIntegrityFramework/cogsec_multiagent_2_computational_combined.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CognitiveIntegrityFramework/images/cover.webp",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-1.webp",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-2.webp",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-3.webp",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+      "caption": "Cover page",
+      "path": "papers/2026_CognitiveIntegrityFramework/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation), page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_CognitiveIntegrityFramework/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Page 2 of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_CognitiveIntegrityFramework/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 70 of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+        "caption": "Page screenshot · page 70",
+        "path": "papers/2026_CognitiveIntegrityFramework/images/highlight-3.webp",
+        "source_page": 70
+      },
+      {
+        "alt": "Page 140 of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+        "caption": "Page screenshot · page 140",
+        "path": "papers/2026_CognitiveIntegrityFramework/images/highlight-4.webp",
+        "source_page": 140
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CognitiveIntegrityFramework/images/cover.webp": "Cover page of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-1.webp": "Figure from Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation), page 1",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-2.webp": "Page 2 of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-3.webp": "Page 70 of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+      "papers/2026_CognitiveIntegrityFramework/images/highlight-4.webp": "Page 140 of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#MultiagentSystems",
+      "#AISafety",
+      "#PromptInjection"
+    ],
+    "implications": "Implication: Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Cognitive%20Integrity%20Framework%3A%20Computational%20Validation%20and%20Empirical%20Analysis%20%28Part%202%20of%203%3A%20Implementation%2C%20Empirical%20Analysis%2C%20and%20Adversarial%20Evaluation%29%0A%0AThis%20paper%20presents%20the%20computational%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveIntegrityFrameworkComputational213.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveIntegrityFrameworkComputational213.html",
+      "x": "https://twitter.com/intent/tweet?text=Cognitive%20Integrity%20Framework%3A%20Computational%20Validation%20and%20Empirical%20Analysis%20%28Part%202%20of%203%3A%20Implementation%2C%20Empirical%20Analysis%2C%20and%20Adversarial%20Evaluation%29%0A%0AThis%20paper%20presents%20the%20computational%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveIntegrityFrameworkComputational213.html"
+    },
+    "platforms": {
+      "bluesky": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)\n\nThis paper presents the computational…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html",
+      "linkedin": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)\n\nThis paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation. Real pipeline evaluation across 30 seeds yields a mean detection rate of 86.3% (95% CI 85.5%-87.1%) at an 18.5% false-positive rate on the Claude Code architecture, measured on an injection-only 100-sample-per-seed arm.\n\nImplication: Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html",
+      "mastodon": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)\n\nThis paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119).\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html",
+      "x": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)\n\nThis paper presents…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html"
+    },
+    "post": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)\n\nThis paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation.\n\nImplication: Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html",
+    "short_post": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)\n\nThis paper presents the computational…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html",
+    "summary": "This paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation. Real pipeline evaluation across 30 seeds yields a mean detection rate of 86.3% (95% CI 85.5%-87.1%) at an 18.5% false-positive rate on the Claude Code architecture, measured on an injection-only 100-sample-per-seed arm."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).",
+      "The author reports a 9.7-11 percentage-point gap between the parametric ceiling (96-100%) and measured pipeline performance (86.3% multi-seed, 89.0% ablation).",
+      "The layered defense architecture is only partly borne out: the strongest pairwise synergies were about +0.050, far below the Invariants module's contribution.",
+      "Trust decay with bounded delegation prevented trust amplification, with 100% sybil detection at 0% FPR in colony-scale simulation.",
+      "Emergent misalignment without explicit adversaries was the hardest colony scenario (74.3% detection, 25.5% FPR)."
+    ],
+    "keywords": [
+      "cognitive security",
+      "multiagent systems",
+      "AI safety",
+      "prompt injection",
+      "trust calculus",
+      "defense in depth"
+    ],
+    "methods": [
+      "Python implementation of the CIF defense suite — Cognitive firewalls, belief sandboxes, trust calculus with bounded delegation, tripwires, behavioral invariants and Byzantine-tolerant consensus were built as tested modules.",
+      "Synthetic template-generated attack corpus (seed 42) — Attacks are generated by deterministic template expansion, not drawn from published benchmarks; the paper describes both a 950-item and a 1,475-item integrated version.",
+      "Multi-seed pipeline evaluation and leave-one-out ablation studies — The real pipeline was run across 30 seeds on an injection-only arm, and ablations on a 100-attack corpus measured each module's marginal contribution.",
+      "LLM-backed multiagent validation with Gemma 3 4B via Ollama (N=10) — A small LLM-backed arm tested Claude Code and CrewAI topologies; the author reports it as preliminary and underpowered.",
+      "Colony benchmarks (20-100 agents) and parametric simulation (N=3,800) — Structured adversarial colony scenarios and a calibrated parametric simulation across four architectures characterize scale behavior and the design-level ceiling."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026CognitiveIntegrityFrameworkComputational213",
+    "doi": "10.5281/zenodo.22134545",
+    "doi_url": "https://doi.org/10.5281/zenodo.22134545",
+    "domain_name": "Cognitive Security",
+    "num": 213,
+    "title": "Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

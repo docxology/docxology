@@ -35,7 +35,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.23900616](https://doi.org/10.5281/zenodo.23900616)
 - Artifact DOI: [10.5281/zenodo.23900617](https://doi.org/10.5281/zenodo.23900617)
 - Zenodo record: [https://zenodo.org/records/23900616](https://zenodo.org/records/23900616)
+- Historical local PDF: [Blakean_Federalism.pdf](https://docxology.github.io/media/papers/2026_StatesChange/Blakean_Federalism.pdf)
 - Current PDF (Zenodo, version 1.0.0): [Blakean_Federalism.pdf](https://zenodo.org/api/records/23900617/files/Blakean_Federalism.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 14be777acc438a12b0b0077fe26aa0d0c57e7d8505274dfa30c3c1f05e809c52
 
@@ -47,3 +49,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

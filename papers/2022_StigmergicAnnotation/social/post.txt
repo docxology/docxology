@@ -1,0 +1,7 @@
+From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking
+
+We argue that centralized platforms are a main source of epistemic pollution online, and propose Open Source Attention—a socio-technical framework for freeing human attention from platform control through a decentralized ecosystem for creating, storing, and querying stigmergic markers: the digital traces of human attention. We frame social annotation as a collective sensemaking tool that can restore epistemic health to online environments.
+
+Implication: The authors argue that centralized platforms are a main source of epistemic pollution and that healthier environments require redesigning how attention is collectively governed.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html

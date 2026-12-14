@@ -1,0 +1,9 @@
+Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference
+
+This paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template. The project demonstrates two configurable, reproducible pipelines sharing the same configuration file and the same infrastructure/search/ + infrastructure/reference/ modules. The standard pipeline (scripts/run_search_pipeline.py) handles a single SearchQuery end-to-end.
+
+Implication: In the reported run, the query "reproducible research optimization" against the local backend returned 6 deduplicated papers (4 with a DOI, 6 with an abstract) and no backend errors.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html
+
+Code: https://github.com/docxology/template_search_project

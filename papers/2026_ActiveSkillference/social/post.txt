@@ -1,0 +1,9 @@
+Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract
+
+Active Inference and the Free Energy Principle (FEP) provide model-based accounts of belief updating, learning, and action under uncertainty. We present Active Skillference, a provenance-bound curriculum-generation and SkillTree-export system for teaching those formal ideas. The paper evaluates structural validity, quantitative provenance, citation-role coverage, and artifact reproducibility; it does not evaluate learner outcomes, establish a new theory of Active Inference, or present an intelligent tutoring system.
+
+Implication: The graph connects 630 skills in 111 subjects by 1199 prerequisite edges with maximum dependency depth 75, of which the substantive concept chain accounts for 33.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidatedPrerequisite211.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Skillference

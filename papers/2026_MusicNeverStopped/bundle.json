@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/grateful_data",
+    "full_text": "https://docxology.github.io/media/papers/2026_MusicNeverStopped/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_MusicNeverStopped",
+    "pdf": "https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_2d42bfd0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--grateful_data.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_MusicNeverStopped/images/cover.webp",
+      "papers/2026_MusicNeverStopped/images/highlight-1.webp",
+      "papers/2026_MusicNeverStopped/images/highlight-2.webp",
+      "papers/2026_MusicNeverStopped/images/highlight-3.webp",
+      "papers/2026_MusicNeverStopped/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation",
+      "caption": "Cover page",
+      "path": "papers/2026_MusicNeverStopped/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2026_MusicNeverStopped/images/highlight-1.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_MusicNeverStopped/images/highlight-2.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_MusicNeverStopped/images/highlight-3.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_MusicNeverStopped/images/highlight-4.webp",
+        "source_page": 16
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_MusicNeverStopped/images/cover.webp": "Cover page of The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation",
+      "papers/2026_MusicNeverStopped/images/highlight-1.webp": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 14",
+      "papers/2026_MusicNeverStopped/images/highlight-2.webp": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15",
+      "papers/2026_MusicNeverStopped/images/highlight-3.webp": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15",
+      "papers/2026_MusicNeverStopped/images/highlight-4.webp": "Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 16"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GratefulDead",
+      "#SetlistData",
+      "#CategoryTheory"
+    ],
+    "implications": "Implication: The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Music%20Never%20Stopped%3A%20A%20Grateful%20Data%20Compendium%20with%20a%20Category-Theoretic%20Interpretation%0A%0AWe%20present%20a%20modular%2C%20citation-bound%20data%20compendium%20for%20the%20Grateful%20Dead%20universe%20%E2%80%94%20shows%2C%20songs%2C%20performances%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026MusicNeverStoppedGrateful150.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026MusicNeverStoppedGrateful150.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Music%20Never%20Stopped%3A%20A%20Grateful%20Data%20Compendium%20with%20a%20Category-Theoretic%20Interpretation%0A%0AWe%20present%20a%20modular%2C%20citation-bound%20data%20compendium%20for%20the%20Grateful%20Dead%20universe%20%E2%80%94%20shows%2C%20songs%2C%20performances%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026MusicNeverStoppedGrateful150.html"
+    },
+    "platforms": {
+      "bluesky": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation\n\nWe present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances,…\n\nhttps://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html",
+      "linkedin": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation\n\nWe present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph. The work is grounded in the archival reality that Grateful Dead history is both institutional and participatory: UCSC's Grateful Dead Archive and the Internet Archive collection preserve formal and community records, while taping and trading scholarship shows why setlists and recording metadata are cultural evidence, not merely fan trivia. The surrounding source dossier also binds the non-quantitative historical frame -- formation and Acid Test context, Wall of Sound engineering, live recording/liveness scholarship, Deadhead sociology, studio-era reception, and public recognition -- to checked sources rather than to folklore alone.\n\nImplication: The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.\n\nPaper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html\n\nCode: https://github.com/docxology/grateful_data",
+      "mastodon": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation\n\nWe present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph.\n\nPaper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html\n\nCode: https://github.com/docxology/grateful_data",
+      "x": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation\n\nWe present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs,…\n\nhttps://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html"
+    },
+    "post": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation\n\nWe present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph. The work is grounded in the archival reality that Grateful Dead history is both institutional and participatory: UCSC's Grateful Dead Archive and the Internet Archive collection preserve formal and community records, while taping and trading scholarship shows why setlists and recording metadata are cultural evidence, not merely fan trivia.\n\nImplication: The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.\n\nPaper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html\n\nCode: https://github.com/docxology/grateful_data",
+    "short_post": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation\n\nWe present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances,…\n\nhttps://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html",
+    "summary": "We present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph. The work is grounded in the archival reality that Grateful Dead history is both institutional and participatory: UCSC's Grateful Dead Archive and the Internet Archive collection preserve formal and community records, while taping and trading scholarship shows why setlists and recording metadata are cultural evidence, not merely fan trivia. The surrounding source dossier also binds the non-quantitative historical frame -- formation and Acid Test context, Wall of Sound engineering, live recording/liveness scholarship, Deadhead sociology, studio-era reception, and public recognition -- to checked sources rather than to folklore alone."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.",
+      "Completeness is referential only: 282 of the 3341 catalogued shows have an empty setlist in gdshowsdb.",
+      "Repertoire is highly skewed: the song-performance Gini coefficient is 0.74 and the top decile of songs accounts for 50.61% of non-segment performances.",
+      "The most frequent explicit segue in the corpus is the structural \"drums\" -> \"space\" passage, with 1197 occurrences.",
+      "Wide pullbacks over a show recover its setlist and over a song recover its performance history, while the active roster is a non-monotone presheaf on the date poset."
+    ],
+    "keywords": [
+      "grateful dead",
+      "setlist data",
+      "category theory",
+      "music information retrieval",
+      "reproducible data compendium"
+    ],
+    "methods": [
+      "Integration of nine primary Grateful Dead data sources into one schema — Setlist.fm, SetList Program, CMU archive, GDsets, gdshowsdb, Internet Archive, whitegum, dead.net and Wikipedia are parsed by testable modules and merged.",
+      "Deterministic canonical-slug merge with frozen-dataclass schema — Entities validate inputs and use canonical-slug primary keys so cross-source joins reduce to dictionary lookups; integration is a sort-keyed merge.",
+      "Completeness audit, figure-validation gate, and first-principles claim ledger — Runtime checks certify referential integrity and non-degenerate figures; a ledger classifies each major result by inputs, assumptions, and limits.",
+      "First-order Markov model of within-show song order with permutation-null FDR screen — Fits song-to-song transition probabilities, audits support thresholds, and screens transitions against a permutation null under FDR control.",
+      "Category-theoretic constructions: date poset, show category, functors, spans — Builds setlist and lineup functors from dates into sets, an active-roster presheaf, and performances as spans between show and song."
+    ],
+    "related_software": [
+      "docxology/grateful_data"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026MusicNeverStoppedGrateful150",
+    "doi": "10.5281/zenodo.20482025",
+    "doi_url": "https://doi.org/10.5281/zenodo.20482025",
+    "domain_name": "Computational",
+    "num": 150,
+    "title": "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

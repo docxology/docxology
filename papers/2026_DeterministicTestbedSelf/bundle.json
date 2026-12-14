@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_autoscientists",
+    "full_text": "https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_DeterministicTestbedSelf",
+    "pdf": "https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_972bc4e0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_autoscientists.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_DeterministicTestbedSelf/images/cover.webp",
+      "papers/2026_DeterministicTestbedSelf/images/highlight-1.webp",
+      "papers/2026_DeterministicTestbedSelf/images/highlight-2.webp",
+      "papers/2026_DeterministicTestbedSelf/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A Deterministic Testbed for Self-Organizing Agent-Team Coordination",
+      "caption": "Cover page",
+      "path": "papers/2026_DeterministicTestbedSelf/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A Deterministic Testbed for Self-Organizing Agent-Team Coordination, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_DeterministicTestbedSelf/images/highlight-1.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from A Deterministic Testbed for Self-Organizing Agent-Team Coordination, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_DeterministicTestbedSelf/images/highlight-2.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from A Deterministic Testbed for Self-Organizing Agent-Team Coordination, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_DeterministicTestbedSelf/images/highlight-3.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_DeterministicTestbedSelf/images/cover.webp": "Cover page of A Deterministic Testbed for Self-Organizing Agent-Team Coordination",
+      "papers/2026_DeterministicTestbedSelf/images/highlight-1.webp": "Figure from A Deterministic Testbed for Self-Organizing Agent-Team Coordination, page 7",
+      "papers/2026_DeterministicTestbedSelf/images/highlight-2.webp": "Figure from A Deterministic Testbed for Self-Organizing Agent-Team Coordination, page 8",
+      "papers/2026_DeterministicTestbedSelf/images/highlight-3.webp": "Figure from A Deterministic Testbed for Self-Organizing Agent-Team Coordination, page 9"
+    },
+    "hashtags": [
+      "#Computational",
+      "#AgentCoordination",
+      "#ScientificDiscovery",
+      "#NoiseBandConfirmation"
+    ],
+    "implications": "Implication: Under the matched budget, coordinated teams and the baseline reach the same clean optimum (advantage 0.0000); coordination was slightly slower to first reach it (16 vs 12 experiments).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20Deterministic%20Testbed%20for%20Self-Organizing%20Agent-Team%20Coordination%0A%0ARecent%20work%20on%20AutoScientists%20coordinates%20self-organizing%20teams%20of%20language-model%20agents%20through%20a%20small%20set%20of%20shared%20mechanisms%3A%20a%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DeterministicTestbedSelfOrganizing151.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DeterministicTestbedSelfOrganizing151.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20Deterministic%20Testbed%20for%20Self-Organizing%20Agent-Team%20Coordination%0A%0ARecent%20work%20on%20AutoScientists%20coordinates%20self-organizing%20teams%20of%20language-model%20agents%20through%20a%20small%20set%20of%20shared%20mechanisms%3A%20a%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DeterministicTestbedSelfOrganizing151.html"
+    },
+    "platforms": {
+      "bluesky": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination\n\nRecent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a…\n\nhttps://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html",
+      "linkedin": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination\n\nRecent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a champion-and-experiment-log shared state, a registry of retired dead-end directions, effect-size ranking of candidate directions, noise-band confirmation of claimed improvements, and stagnation-driven reorganization of teams. This exemplar provides a deterministic, standalone reference implementation of those mechanisms and studies them honestly as a testbed rather than as a performance claim. We make the comparison fair by holding the total number of objective evaluations fixed: coordinated teams partition a single sequential experiment budget rather than adding parallel compute. Under that matched budget, coordination cannot — and in our results does not — beat a single-thread baseline on the final champion metric; we report the actual numbers and claim no speedup.\n\nImplication: Under the matched budget, coordinated teams and the baseline reach the same clean optimum (advantage 0.0000); coordination was slightly slower to first reach it (16 vs 12 experiments).\n\nPaper: https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html\n\nCode: https://github.com/docxology/template_autoscientists",
+      "mastodon": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination\n\nRecent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a champion-and-experiment-log shared state, a registry of retired dead-end directions, effect-size ranking of candidate directions,…\n\nPaper: https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html\n\nCode: https://github.com/docxology/template_autoscientists",
+      "x": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination\n\nRecent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of…\n\nhttps://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html"
+    },
+    "post": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination\n\nRecent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a champion-and-experiment-log shared state, a registry of retired dead-end directions, effect-size ranking of candidate directions, noise-band confirmation of claimed improvements, and stagnation-driven reorganization of teams. This exemplar provides a deterministic, standalone reference implementation of those mechanisms and studies them honestly as a testbed rather than as a performance claim. We make the comparison fair by holding the total number of objective evaluations fixed: coordinated teams partition a single sequential experiment budget rather than adding parallel compute.\n\nImplication: Under the matched budget, coordinated teams and the baseline reach the same clean optimum (advantage 0.0000); coordination was slightly slower to first reach it (16 vs 12 experiments).\n\nPaper: https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html\n\nCode: https://github.com/docxology/template_autoscientists",
+    "short_post": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination\n\nRecent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a…\n\nhttps://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html",
+    "summary": "Recent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a champion-and-experiment-log shared state, a registry of retired dead-end directions, effect-size ranking of candidate directions, noise-band confirmation of claimed improvements, and stagnation-driven reorganization of teams. This exemplar provides a deterministic, standalone reference implementation of those mechanisms and studies them honestly as a testbed rather than as a performance claim. We make the comparison fair by holding the total number of objective evaluations fixed: coordinated teams partition a single sequential experiment budget rather than adding parallel compute. Under that matched budget, coordination cannot — and in our results does not — beat a single-thread baseline on the final champion metric; we report the actual numbers and claim no speedup."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Under the matched budget, coordinated teams and the baseline reach the same clean optimum (advantage 0.0000); coordination was slightly slower to first reach it (16 vs 12 experiments).",
+      "Noise-band confirmation reduced accepted noise roughly 13-fold (reported-vs-clean gap 0.01565 to 0.00121) on this objective.",
+      "The dead-end registry cut redundant re-probes from 36 to 0 and let the search halt at 36 rather than 60 experiments, with the clean answer unchanged.",
+      "Effect-size ranking and reorganization did not change any measured quantity on this objective.",
+      "The author cautions that these magnitudes are properties of this synthetic objective, budget and deterministic proposer, not general constants."
+    ],
+    "keywords": [
+      "agent coordination",
+      "scientific discovery",
+      "noise-band confirmation",
+      "ablation study",
+      "reproducible research",
+      "language-model agents"
+    ],
+    "methods": [
+      "Deterministic re-implementation of AutoScientists coordination mechanisms — Re-implements AutoScientists' mechanisms (confirmation, dead-end registry, effect-size ranking, reorganization, team partitioning) as individually switchable modules.",
+      "Synthetic rippled quadratic objective with seeded noise (d=4) — Optimizes a 4-D objective with a global peak at the origin, cosine ripples and seeded bounded noise, allowing reported vs clean metric comparison.",
+      "Matched 60-experiment sequential budget vs single-thread baseline — Coordinated teams partition the same sequential budget as a single-thread baseline rather than adding parallel compute.",
+      "One-at-a-time per-mechanism ablation via SearchConfig — Starts from the full coordinated configuration and switches off exactly one mechanism per ablation run.",
+      "Pluggable Proposer: deterministic rule-based vs Hermes LLM via Ollama — Figures use a rule-based DeterministicProposer; a HermesProposer served by Ollama can be swapped in and is tested only by an opt-in test."
+    ],
+    "related_software": [
+      "docxology/template_autoscientists"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026DeterministicTestbedSelfOrganizing151",
+    "doi": "10.5281/zenodo.20533669",
+    "doi_url": "https://doi.org/10.5281/zenodo.20533669",
+    "domain_name": "Computational",
+    "num": 151,
+    "title": "A Deterministic Testbed for Self-Organizing Agent-Team Coordination",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

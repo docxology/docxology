@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/crescent_city",
+    "full_text": "https://docxology.github.io/media/papers/2026_CrescentCity/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CrescentCity",
+    "pdf": "https://docxology.github.io/media/papers/2026_CrescentCity/crescent_city_v1_DAF_05_19_2026.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CrescentCity/images/cover.webp",
+      "papers/2026_CrescentCity/images/highlight-1.webp",
+      "papers/2026_CrescentCity/images/highlight-2.webp",
+      "papers/2026_CrescentCity/images/highlight-3.webp",
+      "papers/2026_CrescentCity/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast",
+      "caption": "Cover page",
+      "path": "papers/2026_CrescentCity/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_CrescentCity/images/highlight-1.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 13",
+        "caption": "Highlight figure · page 13",
+        "path": "papers/2026_CrescentCity/images/highlight-2.webp",
+        "source_page": 13
+      },
+      {
+        "alt": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2026_CrescentCity/images/highlight-3.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_CrescentCity/images/highlight-4.webp",
+        "source_page": 16
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CrescentCity/images/cover.webp": "Cover page of Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast",
+      "papers/2026_CrescentCity/images/highlight-1.webp": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 9",
+      "papers/2026_CrescentCity/images/highlight-2.webp": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 13",
+      "papers/2026_CrescentCity/images/highlight-3.webp": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 14",
+      "papers/2026_CrescentCity/images/highlight-4.webp": "Figure from Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast, page 16"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#California",
+      "#Cascadia",
+      "#CrescentCity"
+    ],
+    "implications": "Implication: Argues that Crescent City is an emergent place in which Space, Time, People and Ideas continually alter one another.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Crescent%20City%20in%20Living%20Waves%3A%20Space%2C%20Time%2C%20People%2C%20and%20Minds%20on%20the%20Southern%20Cascadian%20Coast%0A%0AThis%20manuscript%20offers%20a%20synthetic%20scholarly%20history%20of%20Crescent%20City%2C%20California%20%E2%80%94%20seat%20of%20Del%20Norte%20County%20on%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CrescentCityLivingWaves116.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CrescentCityLivingWaves116.html",
+      "x": "https://twitter.com/intent/tweet?text=Crescent%20City%20in%20Living%20Waves%3A%20Space%2C%20Time%2C%20People%2C%20and%20Minds%20on%20the%20Southern%20Cascadian%20Coast%0A%0AThis%20manuscript%20offers%20a%20synthetic%20scholarly%20history%20of%20Crescent%20City%2C%20California%20%E2%80%94%20seat%20of%20Del%20Norte%20County%20on%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CrescentCityLivingWaves116.html"
+    },
+    "platforms": {
+      "bluesky": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast\n\nThis manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the…\n\nhttps://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html",
+      "linkedin": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast\n\nThis manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton, 1979b). The narrative reads the town as an emergent nested system: Tolowa Dee-ni’ villages on the Smith River estuary; European contact and American settlement; genocide and dispossession in the 1850s; industrial tim- ber and commercial fishing; federal termination and 1983 federal recognition restoration under Tillie Hardwick v United States (Madley, 2016; U.S District Court, Northern District of California, 1983); Redwood National and State Parks and conservation governance beside a recovering working waterfront (National Park Service, 2021); and contemporary Indige- nous ocean stewardship including the 2023 Yurok–Tolowa Dee-ni’ Indigenous Marine Stewardship Area (Yurok Tribe and Tolowa Dee-ni’ Nation and Resighini Rancheria and Cher-Ae Heights Indian Community, 2024). Crescent City counted 6,673 residents at the 2020 Census, including Pelican Bay group quarters (U.S Census Bureau, 2026b, 2020).\n\nImplication: Argues that Crescent City is an emergent place in which Space, Time, People and Ideas continually alter one another.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html\n\nCode: https://github.com/docxology/crescent_city",
+      "mastodon": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast\n\nThis manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton,…\n\nPaper: https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html\n\nCode: https://github.com/docxology/crescent_city",
+      "x": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast\n\nThis manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte…\n\nhttps://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html"
+    },
+    "post": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast\n\nThis manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton, 1979b).\n\nImplication: Argues that Crescent City is an emergent place in which Space, Time, People and Ideas continually alter one another.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html\n\nCode: https://github.com/docxology/crescent_city",
+    "short_post": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast\n\nThis manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the…\n\nhttps://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html",
+    "summary": "This manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton, 1979b). The narrative reads the town as an emergent nested system: Tolowa Dee-ni’ villages on the Smith River estuary; European contact and American settlement; genocide and dispossession in the 1850s; industrial tim- ber and commercial fishing; federal termination and 1983 federal recognition restoration under Tillie Hardwick v United States (Madley, 2016; U.S District Court, Northern District of California, 1983); Redwood National and State Parks and conservation governance beside a recovering working waterfront (National Park Service, 2021); and contemporary Indige- nous ocean stewardship including the 2023 Yurok–Tolowa Dee-ni’ Indigenous Marine Stewardship Area (Yurok Tribe and Tolowa Dee-ni’ Nation and Resighini Rancheria and Cher-Ae Heights Indian Community, 2024). Crescent City counted 6,673 residents at the 2020 Census, including Pelican Bay group quarters (U.S Census Bureau, 2026b, 2020)."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "Argues that Crescent City is an emergent place in which Space, Time, People and Ideas continually alter one another.",
+      "Frames the often-cited 37% fifty-year probability of an M>=8.0 southern Cascadia rupture as paleoseismic model output, not a deterministic forecast.",
+      "Synthesizes that the 1964 Alaska tsunami killed eleven people in Crescent City, destroyed twenty-nine downtown blocks, and remains the deadliest on the contiguous U.S. Pacific coast.",
+      "Describes the shift from a timber-and-fishing economy to one anchored by Pelican Bay State Prison, the hospital, schools, the parks and the Dungeness-crab fishery.",
+      "Among four stated policy implications, argues that tribal co-management is an operational framework rather than a courtesy gesture."
+    ],
+    "keywords": [
+      "California",
+      "Cascadia",
+      "Crescent City",
+      "Jefferson",
+      "USA"
+    ],
+    "methods": [
+      "Archival analysis, secondary-source synthesis and quantitative data analysis — Combines historical sources with census, labor, seismological and oceanographic data in one reproducible repository workflow.",
+      "Narrative history from published sources, without original fieldwork or interviews — Relies on published secondary sources, archives, federal datasets and peer-reviewed science; Indigenous material is drawn from public published sources.",
+      "Four-lens nested-systems structure: Space, Time, People, Ideas — Organizes forty-six topical chapters into four parts rather than one strict chronology, drawing on hierarchy, social-ecological and resilience theory.",
+      "Explicit evidence-class labeling in prose and figure captions — Distinguishes counts, measured records, model outputs, post-event reconstructions and dated public-status claims.",
+      "Peng (2011) reproducibility workflow with registry-backed generated figures — Versions analytical choices, twenty-four registry-backed figures, data and plotting scripts alongside the manuscript."
+    ],
+    "related_software": [
+      "docxology/crescent_city"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2026CrescentCityLivingWaves116",
+    "doi": "10.5281/zenodo.20286170",
+    "doi_url": "https://doi.org/10.5281/zenodo.20286170",
+    "domain_name": "Cognitive Security",
+    "num": 116,
+    "title": "Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

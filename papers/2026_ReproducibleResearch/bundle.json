@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template",
+    "full_text": "https://docxology.github.io/media/papers/2026_ReproducibleResearch/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ReproducibleResearch",
+    "pdf": "https://docxology.github.io/media/papers/2026_ReproducibleResearch/template_daf_v1_03202026.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ReproducibleResearch/images/cover.webp",
+      "papers/2026_ReproducibleResearch/images/highlight-1.webp",
+      "papers/2026_ReproducibleResearch/images/highlight-2.webp",
+      "papers/2026_ReproducibleResearch/images/highlight-3.webp",
+      "papers/2026_ReproducibleResearch/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
+      "caption": "Cover page",
+      "path": "papers/2026_ReproducibleResearch/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 21",
+        "caption": "Highlight figure · page 21",
+        "path": "papers/2026_ReproducibleResearch/images/highlight-1.webp",
+        "source_page": 21
+      },
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22",
+        "caption": "Highlight figure · page 22",
+        "path": "papers/2026_ReproducibleResearch/images/highlight-2.webp",
+        "source_page": 22
+      },
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22",
+        "caption": "Highlight figure · page 22",
+        "path": "papers/2026_ReproducibleResearch/images/highlight-3.webp",
+        "source_page": 22
+      },
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 23",
+        "caption": "Highlight figure · page 23",
+        "path": "papers/2026_ReproducibleResearch/images/highlight-4.webp",
+        "source_page": 23
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ReproducibleResearch/images/cover.webp": "Cover page of A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
+      "papers/2026_ReproducibleResearch/images/highlight-1.webp": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 21",
+      "papers/2026_ReproducibleResearch/images/highlight-2.webp": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22",
+      "papers/2026_ReproducibleResearch/images/highlight-3.webp": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22",
+      "papers/2026_ReproducibleResearch/images/highlight-4.webp": "Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 23"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ReproducibleResearch",
+      "#InfrastructureAsCode",
+      "#BuildPipeline"
+    ],
+    "implications": "Implication: All three exemplar projects (39, 505 and 65 tests) completed the pipeline, a reported 100% success rate with zero mock violations.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20template%2F%20approach%20to%20Reproducible%20Generative%20Research%3A%20Architecture%20and%20Ergonomics%20from%20Configuration%20through%20Publication%0A%0AThe%20reproducibility%20crisis%20in%20computational%20research%20is%20fundamentally%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative001.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative001.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20template%2F%20approach%20to%20Reproducible%20Generative%20Research%3A%20Architecture%20and%20Ergonomics%20from%20Configuration%20through%20Publication%0A%0AThe%20reproducibility%20crisis%20in%20computational%20research%20is%20fundamentally%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative001.html"
+    },
+    "platforms": {
+      "bluesky": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication\n\nThe reproducibility crisis in computational research is fundamentally…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html",
+      "linkedin": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication\n\nThe reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools. template/ applies Infrastructure as Code to the research lifecycle, making the manuscript, test suite, and provenance chain version-controlled, deterministically buildable, and independently verifiable.\n\nImplication: All three exemplar projects (39, 505 and 65 tests) completed the pipeline, a reported 100% success rate with zero mock violations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html\n\nCode: https://github.com/docxology/template",
+      "mastodon": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication\n\nThe reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html\n\nCode: https://github.com/docxology/template",
+      "x": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication\n\nThe reproducibility crisis in computational research is…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html"
+    },
+    "post": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication\n\nThe reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools. template/ applies Infrastructure as Code to the research lifecycle, making the manuscript, test suite, and provenance chain version-controlled, deterministically buildable, and independently verifiable.\n\nImplication: All three exemplar projects (39, 505 and 65 tests) completed the pipeline, a reported 100% success rate with zero mock violations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html\n\nCode: https://github.com/docxology/template",
+    "short_post": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication\n\nThe reproducibility crisis in computational research is fundamentally…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html",
+    "summary": "The reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools. template/ applies Infrastructure as Code to the research lifecycle, making the manuscript, test suite, and provenance chain version-controlled, deterministically buildable, and independently verifiable."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "All three exemplar projects (39, 505 and 65 tests) completed the pipeline, a reported 100% success rate with zero mock violations.",
+      "Total pipeline duration across the three projects was ~125s on Apple M-series hardware, ~42s per project on average.",
+      "The infrastructure suite of ~3,083 tests reached 83%+ coverage against a 60% threshold, with zero mock violations.",
+      "The comparative feature analysis is reported to show template/ uniquely combining eleven distinctive capabilities in one enforced pipeline.",
+      "Among stated limitations, the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures."
+    ],
+    "keywords": [
+      "reproducible research",
+      "infrastructure as code",
+      "build pipeline",
+      "open science",
+      "Model Context Protocol"
+    ],
+    "methods": [
+      "Two-Layer Architecture: 12 shared infrastructure subpackages + standalone projects — template/ separates a reusable infrastructure/ layer (~150 Python modules) from self-contained projects/ workspaces that consume it.",
+      "Eight-stage build pipeline from environment setup to LLM review — Stages run sequentially: setup, tests with coverage, analysis scripts, Pandoc/XeLaTeX rendering, hashing/watermarking, PDF validation, LLM review.",
+      "Zero-Mock testing policy with 90%/60% coverage gates — Tests use real filesystem operations and subprocesses instead of mocks, with coverage thresholds of 90% for projects and 60% for infrastructure.",
+      "SHA-256 hashing with steganographic watermarking for provenance — Rendered PDFs carry SHA-256 hashes in metadata plus alpha-channel overlays and QR codes for tamper detection.",
+      "Multi-project evaluation and feature comparison with peer tools — Three exemplar projects were run through the pipeline in a fast configuration that skips infrastructure tests and LLM review; template/ was also compared with peer tools on fourteen dimensions."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026TemplateApproachReproducibleGenerative001",
+    "doi": "10.5281/zenodo.16903351",
+    "doi_url": "https://doi.org/10.5281/zenodo.16903351",
+    "domain_name": "Computational",
+    "num": 1,
+    "title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

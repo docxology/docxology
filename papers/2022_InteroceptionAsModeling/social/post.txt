@@ -1,0 +1,7 @@
+Interoception as modeling, allostasis as control
+
+Transcript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.
+
+Implication: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.
+
+Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html

@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/agentic_os_security",
+    "full_text": "https://docxology.github.io/media/papers/2026_AgenticSecurityOperating/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_AgenticSecurityOperating",
+    "pdf": "https://docxology.github.io/media/papers/2026_AgenticSecurityOperating/agentic_os_security_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--agentic_os_security.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_AgenticSecurityOperating/images/cover.webp",
+      "papers/2026_AgenticSecurityOperating/images/highlight-1.webp",
+      "papers/2026_AgenticSecurityOperating/images/highlight-2.webp",
+      "papers/2026_AgenticSecurityOperating/images/highlight-3.webp",
+      "papers/2026_AgenticSecurityOperating/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security",
+      "caption": "Cover page",
+      "path": "papers/2026_AgenticSecurityOperating/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_AgenticSecurityOperating/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_AgenticSecurityOperating/images/highlight-2.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2026_AgenticSecurityOperating/images/highlight-3.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_AgenticSecurityOperating/images/highlight-4.webp",
+        "source_page": 15
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_AgenticSecurityOperating/images/cover.webp": "Cover page of Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security",
+      "papers/2026_AgenticSecurityOperating/images/highlight-1.webp": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 1",
+      "papers/2026_AgenticSecurityOperating/images/highlight-2.webp": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 10",
+      "papers/2026_AgenticSecurityOperating/images/highlight-3.webp": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 11",
+      "papers/2026_AgenticSecurityOperating/images/highlight-4.webp": "Figure from Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security, page 15"
+    },
+    "hashtags": [
+      "#Computational",
+      "#AgenticSecurity",
+      "#OperatingSystems",
+      "#Compartmentalization"
+    ],
+    "implications": "Implication: The review argues that delegated legitimate authority, not exploit difficulty, should be the primary evaluation axis for agent-bearing systems.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Agentic%20Security%20and%20Operating%20Systems%3A%20A%20Deep%20Review%20and%20Prospectus%20of%20OpSec%2C%20Cognitive%20Security%2C%20and%20Agentic%20Cyber%20Security%0A%0AAI%20agents%20now%20hold%20genuine%20system%20authority%3A%20they%20execute%20code%2C%20touch%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AgenticSecurityOperatingSystems218.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AgenticSecurityOperatingSystems218.html",
+      "x": "https://twitter.com/intent/tweet?text=Agentic%20Security%20and%20Operating%20Systems%3A%20A%20Deep%20Review%20and%20Prospectus%20of%20OpSec%2C%20Cognitive%20Security%2C%20and%20Agentic%20Cyber%20Security%0A%0AAI%20agents%20now%20hold%20genuine%20system%20authority%3A%20they%20execute%20code%2C%20touch%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AgenticSecurityOperatingSystems218.html"
+    },
+    "platforms": {
+      "bluesky": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security\n\nAI agents now hold genuine system authority: they execute code, touch…\n\nhttps://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html",
+      "linkedin": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security\n\nAI agents now hold genuine system authority: they execute code, touch credentials, open network egress, parse hostile documents, and in many deployments initiate or approve changes to the very infrastructure they run on. This review, dated 2026-09-10, examines what that shift does to operating-system security. The primary scenario is a technically capable operator whose workstation faces both **exploitation** — an attacker compromising a browser, parser, dependency, or agent tool and then crossing a boundary — and **authorized misuse** — an attacker persuading an agent to use its existing, legitimate access to exfiltrate secrets or authorize consequential actions. The second path requires no kernel exploit at all, which reframes the evaluation: the axis of analysis is the authority a component already holds, not merely the difficulty of exploiting it.\n\nImplication: The review argues that delegated legitimate authority, not exploit difficulty, should be the primary evaluation axis for agent-bearing systems.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html\n\nCode: https://github.com/docxology/agentic_os_security",
+      "mastodon": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security\n\nAI agents now hold genuine system authority: they execute code, touch credentials, open network egress, parse hostile documents, and in many deployments initiate or approve changes to the very infrastructure they run on.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html\n\nCode: https://github.com/docxology/agentic_os_security",
+      "x": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security\n\nAI agents now hold genuine system authority: they execute…\n\nhttps://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html"
+    },
+    "post": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security\n\nAI agents now hold genuine system authority: they execute code, touch credentials, open network egress, parse hostile documents, and in many deployments initiate or approve changes to the very infrastructure they run on. This review, dated 2026-09-10, examines what that shift does to operating-system security. The primary scenario is a technically capable operator whose workstation faces both **exploitation** — an attacker compromising a browser, parser, dependency, or agent tool and then crossing a boundary — and **authorized misuse** — an attacker persuading an agent to use its existing, legitimate access to exfiltrate secrets or authorize consequential actions.\n\nImplication: The review argues that delegated legitimate authority, not exploit difficulty, should be the primary evaluation axis for agent-bearing systems.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html\n\nCode: https://github.com/docxology/agentic_os_security",
+    "short_post": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security\n\nAI agents now hold genuine system authority: they execute code, touch…\n\nhttps://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html",
+    "summary": "AI agents now hold genuine system authority: they execute code, touch credentials, open network egress, parse hostile documents, and in many deployments initiate or approve changes to the very infrastructure they run on. This review, dated 2026-09-10, examines what that shift does to operating-system security. The primary scenario is a technically capable operator whose workstation faces both **exploitation** — an attacker compromising a browser, parser, dependency, or agent tool and then crossing a boundary — and **authorized misuse** — an attacker persuading an agent to use its existing, legitimate access to exfiltrate secrets or authorize consequential actions. The second path requires no kernel exploit at all, which reframes the evaluation: the axis of analysis is the authority a component already holds, not merely the difficulty of exploiting it."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The review argues that delegated legitimate authority, not exploit difficulty, should be the primary evaluation axis for agent-bearing systems.",
+      "Across the documented agentic incidents reviewed, damage was bounded by a boundary or human gate rather than by model restraint.",
+      "Qubes is judged to supply the strongest deployable compartmentalization, while NixOS supplies reproducible, auditable operations that are not by themselves confinement.",
+      "The author notes that three coding-agent vendors independently converged on OS-primitive sandboxing, proxy-mediated egress, and classifier-gated escalation.",
+      "The prospectus recommends capability mediation layers that make every agent tool call a checked decision made outside the agent."
+    ],
+    "keywords": [
+      "agentic security",
+      "operating systems",
+      "compartmentalization",
+      "capability mediation",
+      "Qubes OS",
+      "NixOS",
+      "cognitive security",
+      "operational security",
+      "agent orchestration",
+      "offensive AI"
+    ],
+    "methods": [
+      "Evaluation of 24 OS candidates against 9 security properties — Qubes, NixOS, hardened desktops, server platforms, privacy systems, non-Linux comparators and offensive distros are each judged on nine properties.",
+      "Document-based analysis with no penetration testing and no numeric scores — Judgments draw on documented designs, advisories, and primary incident reports; the review explicitly avoids testing and composite scores.",
+      "Deterministic candidate-property and defensive-stack matrices from pinned data — A companion codebase encodes the 24x9 stance matrix (strong/partial/weak/n_a) and a 24-candidate x 8-mitigation-class matrix, regenerated reproducibly.",
+      "Two-path threat model: exploitation versus authorized misuse — Frames threats by the authority a component already holds, grounded in a 2024-2026 incident record (NCSC, Anthropic, AISI, OpenAI, DARPA AIxCC).",
+      "Harness-neutral skill library with conformance tests — Review concepts (stance evaluation, authority ladder, delegation bound, invariants, incident taxonomy) ship as SKILL.md files indexed by a registry."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026AgenticSecurityOperatingSystems218",
+    "doi": "10.5281/zenodo.22754351",
+    "doi_url": "https://doi.org/10.5281/zenodo.22754351",
+    "domain_name": "Computational",
+    "num": 218,
+    "title": "Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

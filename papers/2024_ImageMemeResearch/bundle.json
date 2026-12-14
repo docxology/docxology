@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_ImageMemeResearch/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_ImageMemeResearch",
+    "pdf": "https://docxology.github.io/media/papers/2024_ImageMemeResearch/2024_ImageMemeResearch.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2024_ImageMemeResearch/images/cover.webp",
+      "papers/2024_ImageMemeResearch/images/highlight-1.webp",
+      "papers/2024_ImageMemeResearch/images/highlight-2.webp",
+      "papers/2024_ImageMemeResearch/images/highlight-3.webp",
+      "papers/2024_ImageMemeResearch/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm",
+      "caption": "Cover page",
+      "path": "papers/2024_ImageMemeResearch/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2024_ImageMemeResearch/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2024_ImageMemeResearch/images/highlight-2.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2024_ImageMemeResearch/images/highlight-3.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2024_ImageMemeResearch/images/highlight-4.webp",
+        "source_page": 10
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2024_ImageMemeResearch/images/cover.webp": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm",
+      "papers/2024_ImageMemeResearch/images/highlight-1.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2",
+      "papers/2024_ImageMemeResearch/images/highlight-2.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5",
+      "papers/2024_ImageMemeResearch/images/highlight-3.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9",
+      "papers/2024_ImageMemeResearch/images/highlight-4.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#ImageMemes",
+      "#MemeResearch",
+      "#DigitalCommunication"
+    ],
+    "implications": "Implication: The authors argue that image memes function as quasi-arguments whose truncated structure and visual boundary insulate them from counter-arguments.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Bridging%20gaps%20in%20image%20meme%20research%3A%20A%20multidisciplinary%20paradigm%20for%20scaling%20up%20qualitative%20analyses%0A%0AThis%20work%20advances%20the%20systematic%20study%20of%20image%20memes%20as%20communicative%20artifacts%2C%20developing%20research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024BridgingGapsImageMeme031.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024BridgingGapsImageMeme031.html",
+      "x": "https://twitter.com/intent/tweet?text=Bridging%20gaps%20in%20image%20meme%20research%3A%20A%20multidisciplinary%20paradigm%20for%20scaling%20up%20qualitative%20analyses%0A%0AThis%20work%20advances%20the%20systematic%20study%20of%20image%20memes%20as%20communicative%20artifacts%2C%20developing%20research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024BridgingGapsImageMeme031.html"
+    },
+    "platforms": {
+      "bluesky": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses\n\nThis work advances the systematic study of image memes as communicative artifacts, developing research…\n\nhttps://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html",
+      "linkedin": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses\n\nThis work advances the systematic study of image memes as communicative artifacts, developing research methodologies for analyzing their creation, distribution, and impact on public discourse.\n\nImplication: The authors argue that image memes function as quasi-arguments whose truncated structure and visual boundary insulate them from counter-arguments.\n\nPaper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html",
+      "mastodon": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses\n\nThis work advances the systematic study of image memes as communicative artifacts, developing research methodologies for analyzing their creation, distribution, and impact on public discourse.\n\nPaper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html",
+      "x": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses\n\nThis work advances the systematic study of image memes as communicative artifacts, developing…\n\nhttps://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html"
+    },
+    "post": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses\n\nThis work advances the systematic study of image memes as communicative artifacts, developing research methodologies for analyzing their creation, distribution, and impact on public discourse.\n\nImplication: The authors argue that image memes function as quasi-arguments whose truncated structure and visual boundary insulate them from counter-arguments.\n\nPaper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html",
+    "short_post": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses\n\nThis work advances the systematic study of image memes as communicative artifacts, developing research…\n\nhttps://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html",
+    "summary": "This work advances the systematic study of image memes as communicative artifacts, developing research methodologies for analyzing their creation, distribution, and impact on public discourse."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The authors argue that image memes function as quasi-arguments whose truncated structure and visual boundary insulate them from counter-arguments.",
+      "In their Toulmin analysis, the Bush/9/11 template meme claims the Ohio derailment was a government conspiracy, relying on an audience-supplied 9/11 'inside-job' warrant.",
+      "DRE3 is presented as filling a gap by adding an intermediate rhetorical-semantic layer between data collection and inference of hidden public narratives.",
+      "Under the fuzzy-set approach, conflicting classifications become measurements of polarization, volatility, or analyst differences rather than intercoder-reliability problems.",
+      "The authors state that DRE3 elements can be incorporated piecemeal into existing meme knowledge graphs such as IMKG and MemeX."
+    ],
+    "keywords": [
+      "image memes",
+      "meme research",
+      "digital communication",
+      "narrative analysis",
+      "rhetorical analysis",
+      "sensemaking"
+    ],
+    "methods": [
+      "Toulmin claim-evidence-warrant analysis of individual image memes — Applies Toulmin's argument model to illustrative memes about the 2023 East Palestine, Ohio train derailment (e.g., the G.W. Bush/9/11 template and a Bill Murray meme).",
+      "DRE3 three-tier model: Instrumental, Rhetorical, and Hidden layers — Proposes a layered architecture moving from observed meme entities to extracted claims to inferred public narratives.",
+      "Ecological concepts transposed to memetic claims — Uses life history, niche succession, and complex interactions from ecology to frame research questions about how memetic claims emerge, change and interact.",
+      "Fuzzy set formalism for multi-analyst claim annotation — Proposes representing entity and claim annotations as fuzzy membership assertions so that disagreement between analysts becomes data rather than noise."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Mascarenhas, Mridula",
+      "Friedman, Daniel Ari",
+      "Cordes, Richard J"
+    ],
+    "citation_key": "Friedman2024BridgingGapsImageMeme031",
+    "doi": "10.1002/asi.24900",
+    "doi_url": "https://doi.org/10.1002/asi.24900",
+    "domain_name": "Cognitive Security",
+    "num": 31,
+    "title": "Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses",
+    "type": "Paper",
+    "venue": "JASIST",
+    "year": 2024
+  }
+}

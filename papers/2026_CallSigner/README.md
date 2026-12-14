@@ -40,7 +40,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24908939](https://doi.org/10.5281/zenodo.24908939)
 - Artifact DOI: [10.5281/zenodo.24955337](https://doi.org/10.5281/zenodo.24955337)
 - Zenodo record: [https://zenodo.org/records/24955337](https://zenodo.org/records/24955337)
+- Historical local PDF: [CallSigner-1.0.1.pdf](https://docxology.github.io/media/papers/2026_CallSigner/CallSigner-1.0.1.pdf)
 - Current PDF (Zenodo, version 1.0.1): [CallSigner-1.0.1.pdf](https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 5dace149a297399e89e19bd1591746be3bd3db20c7cd757e39c9d2eef5451c6e
 
@@ -52,3 +54,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

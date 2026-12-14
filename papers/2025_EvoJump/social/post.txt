@@ -1,0 +1,9 @@
+EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories
+
+Biological development unfolds as a stochastic process characterized by continuous variation and discrete transitions, yet traditional analytical methods fail to capture this complexity, and we present EvoJump, a unified computational framework that models developmental trajectories as stochastic processes analyzed through cross-sectional laser plane views of phenotypic distributions.
+
+Implication: Validation tests confirmed expected properties, e.g fBM recovered standard Brownian motion at H = 0.5 and distinguished persistence regimes.
+
+Paper: https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModelingEvolutionary012.html
+
+Code: https://github.com/docxology/EvoJump

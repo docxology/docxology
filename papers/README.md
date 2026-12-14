@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (254)
+## Papers (256)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -269,6 +269,8 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 252 | [2026_AgenticEnergyInformation](2026_AgenticEnergyInformation/) | [Zenodo PDF](https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content) | 2026 | AgenticEnergyInformation |
 | 253 | [2026_RecognizingMindWandering](2026_RecognizingMindWandering/) | [arXiv PDF](https://arxiv.org/pdf/2607.14833v2) | 2026 | RecognizingMindWandering |
 | 254 | [2026_ExoplanetReviewPipeline](2026_ExoplanetReviewPipeline/) | [Published reader](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) | 2026 | ExoplanetReviewPipeline |
+| 255 | [2026_ActiveInferenceJournal](2026_ActiveInferenceJournal/) | — | 2026 | ActiveInferenceJournal |
+| 256 | [2026_PersonalYouTube](2026_PersonalYouTube/) | — | 2026 | PersonalYouTube |
 
 ## Scripts
 

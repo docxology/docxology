@@ -31,8 +31,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - DOI: [10.5281/zenodo.24803914](https://doi.org/10.5281/zenodo.24803914)
 - Artifact DOI: [10.5281/zenodo.24803915](https://doi.org/10.5281/zenodo.24803915)
 - Zenodo record: [https://zenodo.org/records/24803915](https://zenodo.org/records/24803915)
+- Historical local PDF: [FOLIO-Manuscript.pdf](https://docxology.github.io/media/papers/2026_FOLIO/FOLIO-Manuscript.pdf)
 - Current PDF (Zenodo, version 1): [FOLIO-Manuscript.pdf](https://zenodo.org/api/records/24803915/files/FOLIO-Manuscript.pdf/content)
-- PDF download: [FOLIO-Manuscript.pdf](https://github.com/docxology/FOLIO/releases/download/manuscript-v1/FOLIO-Manuscript.pdf)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8
 
 ## Citation
@@ -43,3 +45,9 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

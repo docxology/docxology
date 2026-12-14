@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_methods_paper",
+    "full_text": "https://docxology.github.io/media/papers/2026_DomainLanguageSpecifying/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_DomainLanguageSpecifying",
+    "pdf": "https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--template_methods_paper.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_DomainLanguageSpecifying/images/cover.webp",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-1.webp",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-2.webp",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-3.webp",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A Domain Language for Specifying Controlled Methods",
+      "caption": "Cover page",
+      "path": "papers/2026_DomainLanguageSpecifying/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A Domain Language for Specifying Controlled Methods, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_DomainLanguageSpecifying/images/highlight-1.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Page 2 of A Domain Language for Specifying Controlled Methods",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_DomainLanguageSpecifying/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 8 of A Domain Language for Specifying Controlled Methods",
+        "caption": "Page screenshot · page 8",
+        "path": "papers/2026_DomainLanguageSpecifying/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Page 16 of A Domain Language for Specifying Controlled Methods",
+        "caption": "Page screenshot · page 16",
+        "path": "papers/2026_DomainLanguageSpecifying/images/highlight-4.webp",
+        "source_page": 16
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_DomainLanguageSpecifying/images/cover.webp": "Cover page of A Domain Language for Specifying Controlled Methods",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-1.webp": "Figure from A Domain Language for Specifying Controlled Methods, page 7",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-2.webp": "Page 2 of A Domain Language for Specifying Controlled Methods",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-3.webp": "Page 8 of A Domain Language for Specifying Controlled Methods",
+      "papers/2026_DomainLanguageSpecifying/images/highlight-4.webp": "Page 16 of A Domain Language for Specifying Controlled Methods"
+    },
+    "hashtags": [
+      "#Computational",
+      "#MethodsPaper",
+      "#DomainSpecificLanguage",
+      "#ControlledMethods"
+    ],
+    "implications": "Implication: Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20Domain%20Language%20for%20Specifying%20Controlled%20Methods%0A%0AThis%20paper%20describes%20a%20small%2C%20tested%20domain%20language%20for%20specifying%20controlled%20methods%20%E2%80%94%20the%20methods-paper%20exemplar%20of%20the%20Research%20Project%20Template.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DomainLanguageSpecifyingControlled182.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DomainLanguageSpecifyingControlled182.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20Domain%20Language%20for%20Specifying%20Controlled%20Methods%0A%0AThis%20paper%20describes%20a%20small%2C%20tested%20domain%20language%20for%20specifying%20controlled%20methods%20%E2%80%94%20the%20methods-paper%20exemplar%20of%20the%20Research%20Project%20Template.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DomainLanguageSpecifyingControlled182.html"
+    },
+    "platforms": {
+      "bluesky": "A Domain Language for Specifying Controlled Methods\n\nThis paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template.\n\nhttps://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html",
+      "linkedin": "A Domain Language for Specifying Controlled Methods\n\nThis paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template. Unlike a results paper, this manuscript's subject is the methodology itself: a controlled vocabulary, a unit system with dimensional safety, four staged validation gates, and a deterministic compiler, implemented in projects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described section by section in. The domain language's vocabulary is informed by BPL (Biology Programming Language ), an upstream reference that encodes laboratory protocols as programs with biology-native types, staged validation, and deterministic compilation; this exemplar generalizes BPL's intent vocabulary and pipeline shape from wet-lab protocols to any controlled procedure. A Method is a name, a set of typed parameters and resources, and an ordered, dependent set of steps — constructed directly as frozen Python dataclasses (src/template_methods_paper/methods_dsl/model.py) rather than parsed from new text syntax.\n\nImplication: Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).\n\nPaper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html\n\nCode: https://github.com/docxology/template_methods_paper",
+      "mastodon": "A Domain Language for Specifying Controlled Methods\n\nThis paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html\n\nCode: https://github.com/docxology/template_methods_paper",
+      "x": "A Domain Language for Specifying Controlled Methods\n\nThis paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html"
+    },
+    "post": "A Domain Language for Specifying Controlled Methods\n\nThis paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template. Unlike a results paper, this manuscript's subject is the methodology itself: a controlled vocabulary, a unit system with dimensional safety, four staged validation gates, and a deterministic compiler, implemented in projects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described section by section in.\n\nImplication: Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).\n\nPaper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html\n\nCode: https://github.com/docxology/template_methods_paper",
+    "short_post": "A Domain Language for Specifying Controlled Methods\n\nThis paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template.\n\nhttps://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html",
+    "summary": "This paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template. Unlike a results paper, this manuscript's subject is the methodology itself: a controlled vocabulary, a unit system with dimensional safety, four staged validation gates, and a deterministic compiler, implemented in projects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described section by section in. The domain language's vocabulary is informed by BPL (Biology Programming Language ), an upstream reference that encodes laboratory protocols as programs with biology-native types, staged validation, and deterministic compilation; this exemplar generalizes BPL's intent vocabulary and pipeline shape from wet-lab protocols to any controlled procedure. A Method is a name, a set of typed parameters and resources, and an ordered, dependent set of steps — constructed directly as frozen Python dataclasses (src/template_methods_paper/methods_dsl/model.py) rather than parsed from new text syntax."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).",
+      "Live recompilation of each example method produced identical plan hashes, and a 3-record demonstration provenance hash-chain verified.",
+      "The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.",
+      "Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.",
+      "The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain."
+    ],
+    "keywords": [
+      "methods paper",
+      "domain-specific language",
+      "controlled methods",
+      "deterministic compilation",
+      "staged validation",
+      "dimensional analysis"
+    ],
+    "methods": [
+      "Controlled vocabulary of 9 step intents and 3 execution targets — Steps name one of nine intents (TRANSFER, ADD, MIX, etc.) and run on HUMAN, AUTOMATED or SIMULATION targets, generalizing BPL's protocol verbs.",
+      "Dimensional-safety unit system (Quantity/Dimension) — Each quantity resolves to a controlled unit table and combining quantities of different dimensions raises an error at construction rather than at the bench.",
+      "Four staged validation gates with short-circuit — Structural, semantic, plan (acyclicity) and target-compatibility gates run in fixed order, returning early if the first two fail.",
+      "Deterministic compilation via Kahn's algorithm and SHA-256 plan hash — Validated steps are topologically scheduled with an explicit ascending step_id tie-break and the canonical JSON plan is hashed with SHA-256.",
+      "Two worked example methods and zero-mock test suite — Demonstrates the DSL on a wet-lab PBS preparation and an automated sensor-calibration sweep, tested without mocks under a 90% coverage gate."
+    ],
+    "related_software": [
+      "docxology/template_methods_paper"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026DomainLanguageSpecifyingControlled182",
+    "doi": "10.5281/zenodo.21086548",
+    "doi_url": "https://doi.org/10.5281/zenodo.21086548",
+    "domain_name": "Computational",
+    "num": 182,
+    "title": "A Domain Language for Specifying Controlled Methods",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

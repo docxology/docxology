@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/active_inference_meta_pragmatic",
+    "full_text": "https://docxology.github.io/media/papers/2026_ActiveInferenceAs/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceAs",
+    "pdf": "https://docxology.github.io/media/papers/2026_ActiveInferenceAs/active_inference_meta_pragmatic-1.0.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--active_inference_meta_pragmatic.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ActiveInferenceAs/images/cover.webp",
+      "papers/2026_ActiveInferenceAs/images/highlight-1.webp",
+      "papers/2026_ActiveInferenceAs/images/highlight-2.webp",
+      "papers/2026_ActiveInferenceAs/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+      "caption": "Cover page",
+      "path": "papers/2026_ActiveInferenceAs/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_ActiveInferenceAs/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 20 of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+        "caption": "Page screenshot · page 20",
+        "path": "papers/2026_ActiveInferenceAs/images/highlight-2.webp",
+        "source_page": 20
+      },
+      {
+        "alt": "Page 40 of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+        "caption": "Page screenshot · page 40",
+        "path": "papers/2026_ActiveInferenceAs/images/highlight-3.webp",
+        "source_page": 40
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ActiveInferenceAs/images/cover.webp": "Cover page of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+      "papers/2026_ActiveInferenceAs/images/highlight-1.webp": "Page 2 of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+      "papers/2026_ActiveInferenceAs/images/highlight-2.webp": "Page 20 of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+      "papers/2026_ActiveInferenceAs/images/highlight-3.webp": "Page 40 of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#MetaPragmatism",
+      "#AmericanPragmatism",
+      "#GNN"
+    ],
+    "implications": "Implication: Reliable metadata and further sensing improve classification within the specified synthetic sensor task.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20as%20a%20Meta-Pragmatic%20Framework%3A%20Executable%20Models%2C%20Evidence%2C%20and%20the%20Discipline%20of%20Revision%0A%0AActive%20inference%20makes%20beliefs%20and%20policies%20conditional%20on%20a%20generative%20model%2C%20leaving%20open%20how%20its%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceAsMeta227.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceAsMeta227.html",
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20as%20a%20Meta-Pragmatic%20Framework%3A%20Executable%20Models%2C%20Evidence%2C%20and%20the%20Discipline%20of%20Revision%0A%0AActive%20inference%20makes%20beliefs%20and%20policies%20conditional%20on%20a%20generative%20model%2C%20leaving%20open%20how%20its%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceAsMeta227.html"
+    },
+    "platforms": {
+      "bluesky": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision\n\nActive inference makes beliefs and policies conditional on a generative model, leaving open how its…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html",
+      "linkedin": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision\n\nActive inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted. We develop active inference as a meta-pragmatic framework for making these conditions of inquiry themselves available to inquiry. Four overlapping roles organize the proposal: inferring states and evaluating actions, contextualizing evidence, monitoring uncertainty and resources, and evaluating or revising model commitments. These roles distinguish responsibilities within inquiry rather than successive stages or separate cognitive faculties.\n\nImplication: Reliable metadata and further sensing improve classification within the specified synthetic sensor task.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html\n\nCode: https://github.com/docxology/active_inference_meta_pragmatic",
+      "mastodon": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision\n\nActive inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html\n\nCode: https://github.com/docxology/active_inference_meta_pragmatic",
+      "x": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision\n\nActive inference makes beliefs and policies conditional on a generative model, leaving…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html"
+    },
+    "post": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision\n\nActive inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted. We develop active inference as a meta-pragmatic framework for making these conditions of inquiry themselves available to inquiry. Four overlapping roles organize the proposal: inferring states and evaluating actions, contextualizing evidence, monitoring uncertainty and resources, and evaluating or revising model commitments. These roles distinguish responsibilities within inquiry rather than successive stages or separate cognitive faculties.\n\nImplication: Reliable metadata and further sensing improve classification within the specified synthetic sensor task.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html\n\nCode: https://github.com/docxology/active_inference_meta_pragmatic",
+    "short_post": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision\n\nActive inference makes beliefs and policies conditional on a generative model, leaving open how its…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html",
+    "summary": "Active inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted. We develop active inference as a meta-pragmatic framework for making these conditions of inquiry themselves available to inquiry. Four overlapping roles organize the proposal: inferring states and evaluating actions, contextualizing evidence, monitoring uncertainty and resources, and evaluating or revising model commitments. These roles distinguish responsibilities within inquiry rather than successive stages or separate cognitive faculties."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Reliable metadata and further sensing improve classification within the specified synthetic sensor task.",
+      "Misleading metadata and world-model mismatch can leave exact inference confidently mistaken.",
+      "Mathematical coherence and optimization under preferences do not establish representation adequacy or justify those preferences.",
+      "The demonstrations establish conditional computational consequences and do not validate broader biological or social interpretations."
+    ],
+    "keywords": [
+      "active inference",
+      "meta-pragmatism",
+      "American Pragmatism",
+      "GNN",
+      "model criticism",
+      "reproducible research"
+    ],
+    "methods": [
+      "Executable GNN specifications and exact categorical inference — Imported model specifications are evaluated by an exact categorical runtime.",
+      "Separate training and synthetic evaluation — Likelihood fitting uses labeled training data separate from evaluation in the specified sensor task.",
+      "Paired simulation comparisons — Independent simulation replicates retain predictive scores, observation costs and uncertainty."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ActiveInferenceAsMeta227",
+    "doi": "10.5281/zenodo.23397452",
+    "doi_url": "https://doi.org/10.5281/zenodo.23397452",
+    "domain_name": "Active Inference",
+    "num": 227,
+    "title": "Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

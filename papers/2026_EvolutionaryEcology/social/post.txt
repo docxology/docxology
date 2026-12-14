@@ -1,0 +1,9 @@
+Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+
+Organisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet. Active inference describes the first process as inference and action under a generative model. Classical evolutionary theory describes the second with laws for selection, drift, inheritance and growth.
+
+Implication: Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html
+
+Code: https://github.com/ActiveInferenceInstitute/FEP_Evolution

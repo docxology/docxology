@@ -1,0 +1,9 @@
+Black Line: Strong Work in Public
+
+Black Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission. It includes structural checks and adversarial self-declaration examples while explicitly reporting no user-study or outcome comparison. This catalog refresh checks source quotations without rerunning those software experiments.
+
+Implication: An ALIGNED status only means every required label for each applicable practice was declared fresh, never that a source is real or a claim true.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html
+
+Code: https://github.com/docxology/black_line

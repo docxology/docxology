@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_SinglePheromone/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_SinglePheromone",
+    "pdf": "https://docxology.github.io/media/papers/2023_SinglePheromone/2023_SinglePheromone.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_SinglePheromone/images/cover.webp",
+      "papers/2023_SinglePheromone/images/highlight-1.webp",
+      "papers/2023_SinglePheromone/images/highlight-2.webp",
+      "papers/2023_SinglePheromone/images/highlight-3.webp",
+      "papers/2023_SinglePheromone/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging",
+      "caption": "Cover page",
+      "path": "papers/2023_SinglePheromone/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_SinglePheromone/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_SinglePheromone/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2023_SinglePheromone/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2023_SinglePheromone/images/highlight-4.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_SinglePheromone/images/cover.webp": "Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging",
+      "papers/2023_SinglePheromone/images/highlight-1.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
+      "papers/2023_SinglePheromone/images/highlight-2.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
+      "papers/2023_SinglePheromone/images/highlight-3.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 3",
+      "papers/2023_SinglePheromone/images/highlight-4.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 4"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#Pheromone",
+      "#AntForaging",
+      "#ComputationalModel"
+    ],
+    "implications": "Implication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20single-pheromone%20model%20accounts%20for%20empirical%20patterns%20of%20ant%20colony%20foraging%20previously%20modeled%20using%20two%20pheromones%0A%0AWe%20present%20a%20computational%20model%20showing%20that%20a%20single%20pheromone%20accounts%20for%20empirical%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SinglePheromoneModelAccounts046.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SinglePheromoneModelAccounts046.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20single-pheromone%20model%20accounts%20for%20empirical%20patterns%20of%20ant%20colony%20foraging%20previously%20modeled%20using%20two%20pheromones%0A%0AWe%20present%20a%20computational%20model%20showing%20that%20a%20single%20pheromone%20accounts%20for%20empirical%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SinglePheromoneModelAccounts046.html"
+    },
+    "platforms": {
+      "bluesky": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical…\n\nhttps://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+      "linkedin": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nImplication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+      "mastodon": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+      "x": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone…\n\nhttps://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html"
+    },
+    "post": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nImplication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+    "short_post": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical…\n\nhttps://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+    "summary": "We present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "The main reported observations of Dussutour et al. can be explained by a one-pheromone model.",
+      "A one-pheromone model accounts for equal initial E+F preference across conditions followed by divergence after about 15 minutes.",
+      "The one-pheromone model also accounts for preference flipping in the dynamic-environment experiment, and one optimized parameter set fits both figures reasonably.",
+      "The authors conclude that two pheromones are plausible but unnecessary, so the original study is not dispositive evidence for a two-pheromone model.",
+      "The model predicts that with food on both branches traffic equalizes without the oscillation predicted by the two-pheromone model."
+    ],
+    "keywords": [
+      "pheromone",
+      "ant foraging",
+      "computational model",
+      "collective behavior",
+      "stigmergy",
+      "trail formation",
+      "parsimony"
+    ],
+    "methods": [
+      "Reanalysis of Dussutour et al. (2009) Pheidole megacephala Y-maze data — Uses the published Y-maze branch-choice results (Experiments 1, 2 and 4) of Dussutour et al. as the empirical target; no new ant experiments were run.",
+      "One-pheromone model with exponential decay and power-law amplification — Models a single attractant pheromone that decays exponentially and is perceived through a concave power-law sensory amplification minus a noise level.",
+      "Branch preference as a product of two sigmoid functions — Choice probability is modeled as a product of logistic terms for the difference between branches and the overall signal robustness.",
+      "Manual fitting and L-BFGS-B optimization in Python/SciPy — Parameters were set by manual adjustment, then optimized with SciPy's bounded L-BFGS-B minimizing squared error against values read from the original figures.",
+      "Simulation of the dynamic-environment food-switching experiment — Simulated Experiment 4 with differing per-ant deposit rates on food vs no-food branches and total traffic around 50 ants per minute."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Saund, Eric",
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2023SinglePheromoneModelAccounts046",
+    "doi": "10.1016/j.cogsys.2023.02.005",
+    "doi_url": "https://doi.org/10.1016/j.cogsys.2023.02.005",
+    "domain_name": "Entomology",
+    "num": 46,
+    "title": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones",
+    "type": "Paper",
+    "venue": "Cognitive Systems Research",
+    "year": 2023
+  }
+}

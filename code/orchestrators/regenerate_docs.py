@@ -688,9 +688,33 @@ def clean_markdown_text(value: Any) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+_ABSTRACT_ARTIFACT_TAIL_RE = re.compile(
+    r"\n\s*(?:- )?(?:Associated artifacts|GitHub repository|GitHub release|Zenodo record|"
+    r"Source|Repository|Version DOI|Concept DOI|Artifact DOI|DOI|PDF SHA-256)\s*:",
+    re.I,
+)
+_TERMINAL_SENTENCE_RE = re.compile(r"[.!?][\"'”’)\]]*$")
+_SENTENCE_BOUNDARY_RE = re.compile(r"[.!?][\"'”’)\]]*(?=\s)")
+
+
+def _sentence_safe_excerpt(text: str) -> str:
+    """Keep a long extracted abstract from ending mid-word or mid-sentence."""
+    if len(text) < 240 or _TERMINAL_SENTENCE_RE.search(text):
+        return text
+    boundaries = list(_SENTENCE_BOUNDARY_RE.finditer(text))
+    if boundaries and boundaries[-1].end() >= len(text) * 0.25:
+        return text[: boundaries[-1].end()].rstrip() + " …"
+    head = text.rsplit(" ", 1)[0].rstrip(".,;:(")
+    return (head or text) + " …"
+
+
 def clean_abstract_text(value: Any) -> str:
     text = abstract_display_text(value)
-    return re.split(r"\s---\s+Associated artifacts\b", text, maxsplit=1)[0].strip()
+    text = re.split(r"\s---\s+Associated artifacts\b", text, maxsplit=1)[0]
+    tail = _ABSTRACT_ARTIFACT_TAIL_RE.search(text)
+    if tail:
+        text = text[: tail.start()]
+    return _sentence_safe_excerpt(text.strip())
 
 
 def truncate_display_text(text: str, limit: int = 400) -> str:
@@ -833,6 +857,11 @@ NO_METHODS_NOTE = "No paper-specific methods have been summarized yet; see the a
 NO_FINDINGS_NOTE = "No paper-specific findings have been summarized yet; see the abstract and the full text."
 NO_ABSTRACT_NOTE = (
     "No abstract is recorded for this work yet; see the DOI or bibliography link."
+)
+NO_KEYWORDS_NOTE = "_No keywords recorded for this work._"
+GENERATED_SOURCE_NOTE = (
+    "_Generated from `metadata.json`; edit the metadata source, then run "
+    "`regenerate_docs.py --apply`._"
 )
 GROUNDED_NOTE = (
     "Methods and findings are summarized from the full text; each item is backed by a "
@@ -1077,7 +1106,9 @@ def generate_readme(
 
     emoji = DOMAIN_TO_EMOJI.get(domain, "📄")
 
-    kw_str = " · ".join(f"`{k}`" for k in keywords[:12]) if keywords else ""
+    kw_str = (
+        " · ".join(f"`{k}`" for k in keywords[:12]) if keywords else NO_KEYWORDS_NOTE
+    )
 
     lines = [
         f"# {emoji} {title}",
@@ -1108,8 +1139,7 @@ def generate_readme(
             "",
         ]
     )
-    if kw_str:
-        lines.extend(["## Keywords", "", kw_str, ""])
+    lines.extend(["## Keywords", "", kw_str, ""])
     lines.extend(
         [
             "## Methods",
@@ -1245,6 +1275,12 @@ def generate_readme(
             "",
             "- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)",
             "- [All Papers](../README.md)",
+            "- [Generated repository counts](../../reports/current_counts.md)",
+            "- [Machine-readable counts](../../data/current-counts.json)",
+            "- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)",
+            "- [Folder rules](../AGENTS.md)",
+            "",
+            GENERATED_SOURCE_NOTE,
         ]
     )
 
@@ -1303,25 +1339,43 @@ def generate_agents(folder: str, meta: dict, bib_entry: dict | None = None) -> s
         "| Metadata | EDUCATOR | Generated documentation | ✅ |",
     ]
 
-    # Extended metadata
-    if meta.get("related_papers") or meta.get("related_software"):
+    # Cross-references always render, with an explicit empty-state route.
+    lines.extend(["", "## Cross-References", ""])
+    related_papers = meta.get("related_papers")
+    related_software = meta.get("related_software")
+    if related_papers:
+        lines.append("### Related Papers")
+        for rp in related_papers[:8]:
+            lines.append(f"- [{rp}](../{rp}/)")
+        lines.append("")
+    if related_software:
+        lines.append("### Related Software")
+        for rs in related_software[:4]:
+            lines.append(f"- https://github.com/{rs}")
+        lines.append("")
+    if not (related_papers or related_software):
         lines.extend(
             [
-                "",
-                "## Cross-References",
+                "- None recorded; see the [full bibliography](../../pages/BIBLIOGRAPHY.md).",
                 "",
             ]
         )
-        if meta.get("related_papers"):
-            lines.append("### Related Papers")
-            for rp in meta["related_papers"][:8]:
-                lines.append(f"- [{rp}](../{rp}/)")
-            lines.append("")
-        if meta.get("related_software"):
-            lines.append("### Related Software")
-            for rs in meta["related_software"][:4]:
-                lines.append(f"- https://github.com/{rs}")
-            lines.append("")
+    lines.extend(
+        [
+            "## Repository Context",
+            "",
+            (
+                "- Volatile repository totals are generated: "
+                "[reports/current_counts.md](../../reports/current_counts.md) · "
+                "[data/current-counts.json](../../data/current-counts.json)"
+            ),
+            "- Canonical catalog: [pages/BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md)",
+            "- Folder rules: [papers/AGENTS.md](../AGENTS.md)",
+            "- Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)",
+            "",
+            GENERATED_SOURCE_NOTE,
+        ]
+    )
 
     return "\n".join(lines)
 
@@ -1532,7 +1586,11 @@ def render_document(
         raise ValueError(f"unsupported generated document: {filename}")
     root = paths.papers_dir.parent
     if (root / "data/github-repositories.json").is_file():
-        from docxology_tools.public_repository_links import project_public_links, public_repositories
+        from docxology_tools.public_repository_links import (
+            project_public_links,
+            public_repositories,
+        )
+
         content = project_public_links(content, public_repositories(root))
     return wrap_generated_document(filename, content)
 

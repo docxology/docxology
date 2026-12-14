@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/golden_line",
+    "full_text": "https://docxology.github.io/media/papers/2026_GoldenLine/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GoldenLine",
+    "pdf": "https://zenodo.org/api/records/22833506/files/golden_line_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--golden_line.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GoldenLine/images/cover.webp",
+      "papers/2026_GoldenLine/images/highlight-1.webp",
+      "papers/2026_GoldenLine/images/highlight-2.webp",
+      "papers/2026_GoldenLine/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Golden Line: Toward What Matters",
+      "caption": "Cover page",
+      "path": "papers/2026_GoldenLine/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Golden Line: Toward What Matters",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GoldenLine/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 20 of Golden Line: Toward What Matters",
+        "caption": "Page screenshot · page 20",
+        "path": "papers/2026_GoldenLine/images/highlight-2.webp",
+        "source_page": 20
+      },
+      {
+        "alt": "Page 39 of Golden Line: Toward What Matters",
+        "caption": "Page screenshot · page 39",
+        "path": "papers/2026_GoldenLine/images/highlight-3.webp",
+        "source_page": 39
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GoldenLine/images/cover.webp": "Cover page of Golden Line: Toward What Matters",
+      "papers/2026_GoldenLine/images/highlight-1.webp": "Page 2 of Golden Line: Toward What Matters",
+      "papers/2026_GoldenLine/images/highlight-2.webp": "Page 20 of Golden Line: Toward What Matters",
+      "papers/2026_GoldenLine/images/highlight-3.webp": "Page 39 of Golden Line: Toward What Matters"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Aspiration",
+      "#LongHorizonWork",
+      "#DirectionalAssessment"
+    ],
+    "implications": "Implication: Counter-signal precedence: any recorded declared counter-signal yields DRIFTING regardless of how many markers were observed or staleness.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Golden%20Line%3A%20Toward%20What%20Matters%0A%0AGolden%20Line%20describes%20an%20aspirational%20thread%20and%20a%20versioned%20nine-entry%20registry%20evaluated%20against%20recorded%20markers%2C%20counter-signals%20and%20review%20dates.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GoldenLineTowardWhat204.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GoldenLineTowardWhat204.html",
+      "x": "https://twitter.com/intent/tweet?text=Golden%20Line%3A%20Toward%20What%20Matters%0A%0AGolden%20Line%20describes%20an%20aspirational%20thread%20and%20a%20versioned%20nine-entry%20registry%20evaluated%20against%20recorded%20markers%2C%20counter-signals%20and%20review%20dates.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GoldenLineTowardWhat204.html"
+    },
+    "platforms": {
+      "bluesky": "Golden Line: Toward What Matters\n\nGolden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates.\n\nhttps://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html",
+      "linkedin": "Golden Line: Toward What Matters\n\nGolden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete. The retained methods and findings are statements in the selected manuscript and source-bound synthetic examples; this catalog refresh checks their quoted text but does not rerun the evaluator or verify observers' declarations.\n\nImplication: Counter-signal precedence: any recorded declared counter-signal yields DRIFTING regardless of how many markers were observed or staleness.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html\n\nCode: https://github.com/docxology/golden_line",
+      "mastodon": "Golden Line: Toward What Matters\n\nGolden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html\n\nCode: https://github.com/docxology/golden_line",
+      "x": "Golden Line: Toward What Matters\n\nGolden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates.\n\nhttps://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html"
+    },
+    "post": "Golden Line: Toward What Matters\n\nGolden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete. The retained methods and findings are statements in the selected manuscript and source-bound synthetic examples; this catalog refresh checks their quoted text but does not rerun the evaluator or verify observers' declarations.\n\nImplication: Counter-signal precedence: any recorded declared counter-signal yields DRIFTING regardless of how many markers were observed or staleness.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html\n\nCode: https://github.com/docxology/golden_line",
+    "short_post": "Golden Line: Toward What Matters\n\nGolden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates.\n\nhttps://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html",
+    "summary": "Golden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete. The retained methods and findings are statements in the selected manuscript and source-bound synthetic examples; this catalog refresh checks their quoted text but does not rerun the evaluator or verify observers' declarations."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Counter-signal precedence: any recorded declared counter-signal yields DRIFTING regardless of how many markers were observed or staleness.",
+      "TOWARD requires every declared marker and no counter-signal; there is no partial credit, so all-but-one marker reads the same as none.",
+      "Stale or date-unauditable fully-marked observations yield INQUIRY rather than DRIFTING; the currentness sweep shows an exclusive boundary (current at 90, stale at 91 days).",
+      "The shipped registry declares 18 markers and 9 counter-signals, all distinct; the paper stresses this counts vocabulary, not fulfilment.",
+      "The author acknowledges the instrument does not handle the adversarial case: an observer can file the tokens that produce a TOWARD."
+    ],
+    "keywords": [
+      "aspiration",
+      "long-horizon work",
+      "directional assessment",
+      "values in practice",
+      "research ethics",
+      "open science",
+      "non-compensatory reading"
+    ],
+    "methods": [
+      "Python package with a versioned nine-entry aspiration registry — Each aspiration pairs a thread and horizon with lists of Markers (signs of movement toward) and Counter-signals (signs of movement away).",
+      "Staged progress_report evaluator (intake, matching, decision) — Horizon entries are screened and normalized, matched against declared markers/counter-signals, and mapped to TOWARD, INQUIRY, DRIFTING, or NOT_OBSERVED without numeric scores.",
+      "Formal definitions and propositions bound to named tests — The evaluator's decision rule is restated as definitions and propositions matching the code, each tied to a test, plus seven structural invariants with planted-bad detection tests.",
+      "Descriptive analysis helpers and code-derived figures — Pure read-only helpers (signal_inventory, horizon_distribution, temporal_currentness_sweep, report_overview) generate figures, several replaying the evaluator on synthetic entries.",
+      "Scholarship lineage for the founding aspirations — Situates the four founding aspirations in a lineage from practical wisdom and practice-internal goods through capabilities, repair, commons governance, and metric hazards."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GoldenLineTowardWhat204",
+    "doi": "10.5281/zenodo.24069423",
+    "doi_url": "https://doi.org/10.5281/zenodo.24069423",
+    "domain_name": "Computational",
+    "num": 204,
+    "title": "Golden Line: Toward What Matters",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

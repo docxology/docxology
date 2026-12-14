@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_textbook",
+    "full_text": "https://docxology.github.io/media/papers/2026_TemplateTextbook/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_TemplateTextbook",
+    "pdf": "https://docxology.github.io/media/papers/2026_TemplateTextbook/Friedman_2026_Template_c6c97f24.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_textbook.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_TemplateTextbook/images/cover.webp",
+      "papers/2026_TemplateTextbook/images/highlight-1.webp",
+      "papers/2026_TemplateTextbook/images/highlight-2.webp",
+      "papers/2026_TemplateTextbook/images/highlight-3.webp",
+      "papers/2026_TemplateTextbook/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Template Textbook",
+      "caption": "Cover page",
+      "path": "papers/2026_TemplateTextbook/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Template Textbook, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_TemplateTextbook/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from The Template Textbook, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_TemplateTextbook/images/highlight-2.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from The Template Textbook, page 17",
+        "caption": "Highlight figure · page 17",
+        "path": "papers/2026_TemplateTextbook/images/highlight-3.webp",
+        "source_page": 17
+      },
+      {
+        "alt": "Figure from The Template Textbook, page 18",
+        "caption": "Highlight figure · page 18",
+        "path": "papers/2026_TemplateTextbook/images/highlight-4.webp",
+        "source_page": 18
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_TemplateTextbook/images/cover.webp": "Cover page of The Template Textbook",
+      "papers/2026_TemplateTextbook/images/highlight-1.webp": "Figure from The Template Textbook, page 1",
+      "papers/2026_TemplateTextbook/images/highlight-2.webp": "Figure from The Template Textbook, page 15",
+      "papers/2026_TemplateTextbook/images/highlight-3.webp": "Figure from The Template Textbook, page 17",
+      "papers/2026_TemplateTextbook/images/highlight-4.webp": "Figure from The Template Textbook, page 18"
+    },
+    "hashtags": [
+      "#Computational"
+    ],
+    "implications": "Implication: The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Template%20Textbook%0A%0AA%20modular%2C%20fillable%20scaffold%20for%20book-length%20technical%20works%3A%20a%20data-driven%20manuscript%20%28parts%2Fchapters%2Flabs%2Fquestions%29%2C%20a%20tested%20computational%20backbone%2C%20deterministic%20figures%20and%20Mermaid%20diagrams%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateTextbook154.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateTextbook154.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Template%20Textbook%0A%0AA%20modular%2C%20fillable%20scaffold%20for%20book-length%20technical%20works%3A%20a%20data-driven%20manuscript%20%28parts%2Fchapters%2Flabs%2Fquestions%29%2C%20a%20tested%20computational%20backbone%2C%20deterministic%20figures%20and%20Mermaid%20diagrams%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateTextbook154.html"
+    },
+    "platforms": {
+      "bluesky": "The Template Textbook\n\nA modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html",
+      "linkedin": "The Template Textbook\n\nA modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.\n\nImplication: The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html\n\nCode: https://github.com/docxology/template_textbook",
+      "mastodon": "The Template Textbook\n\nA modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html\n\nCode: https://github.com/docxology/template_textbook",
+      "x": "The Template Textbook\n\nA modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html"
+    },
+    "post": "The Template Textbook\n\nA modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.\n\nImplication: The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html\n\nCode: https://github.com/docxology/template_textbook",
+    "short_post": "The Template Textbook\n\nA modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html",
+    "summary": "A modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.",
+      "It provides twelve chapter shells across four parts, each with a matching lab and question bank.",
+      "Claims building the book reproduces byte-identical figures and numbers, since nothing in the prose is computed by hand.",
+      "The worked case study's linear fit gives slope 1.375 and R2 = 0.999, while warning that three averaged points cannot support prediction or extrapolation."
+    ],
+    "keywords": [],
+    "methods": [
+      "Single config.yaml source of truth for book structure — Parts, chapters, front matter, appendices, labs and question banks are declared in config.yaml, from which TOC, numbering and integrity tests read.",
+      "Tested Python backbone (textbook.models) and deterministic figures — Worked equations are implemented as tested Python functions that chapter prose calls, and figures are generated deterministically from code.",
+      "Pandoc + pandoc-crossref rendering pipeline — The manuscript is assembled from Markdown in declared order after analysis scripts produce figures, then rendered to PDF via Pandoc with pandoc-crossref.",
+      "Stub-marker counting audit and manuscript-integrity tests — A quality audit counts STUB/TODO/TKTK markers and pytest checks the per-chapter content contract, unique labels, citations and glossary anchors.",
+      "Two filled worked-reference chapters (logistic growth; dose-response) — First Principles derives the logistic growth law; Case Studies applies a linear dose-response fit to a small dataset of replicate measurements across control, low and high conditions."
+    ],
+    "related_software": [
+      "docxology/template_textbook"
+    ],
+    "type": "Book"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026TemplateTextbook154",
+    "doi": "10.5281/zenodo.20533125",
+    "doi_url": "https://doi.org/10.5281/zenodo.20533125",
+    "domain_name": "Computational",
+    "num": 154,
+    "title": "The Template Textbook",
+    "type": "Book",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

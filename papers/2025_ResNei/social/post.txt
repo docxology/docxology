@@ -1,0 +1,7 @@
+ResNei: Solution Design Document
+
+ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge. This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas, designed to surface signals to support impactful inquiry and collaboration. Our UX design moves away from conventional passive, attention-driven systems toward a dynamic, action-intention model that centres collaboration, responsiveness, and contextual insight.
+
+Implication: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html

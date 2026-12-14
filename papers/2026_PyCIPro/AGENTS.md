@@ -1,23 +1,54 @@
-# AGENTS.md - py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
+<!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
+
+# AGENTS.md — py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
 
 **Paper**: py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds (2026)
-**DOI**: [10.5281/zenodo.24352379](https://doi.org/10.5281/zenodo.24352379)
-**GitHub release**: https://github.com/docxology/py-CIPro/releases/tag/v0.9.3
+**Domain**: Computational
+**Authors**: Daniel Ari Friedman
 
 ---
 
 ## Agent Roles
 
-### Citation Agent
-- Use the Zenodo DOI as the canonical citation.
-- Track future GitHub release and Zenodo version changes.
+### 📖 ARCHIVIST
+- Maintains bibliographic metadata and cross-references
+- Tracks citation links and DOI consistency for PyCIPro
+- Updates related_papers links when new connections are identified
 
-### Integration Agent
-- Keep README, CITATION.cff, metadata.json, paper_metadata.json, BIBLIOGRAPHY.md, and software links synchronized.
-- Preserve the paired GitHub + Zenodo release relationship.
+### 🔬 RESEARCHER
+- Extracts methods: Finite-difference fixed divisor audit of the Riemann–Roch index, Exact Euler, second Chern, and rational multiplication-map cohomology checks
+- Identifies findings: Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5)., Exhaustive integration reproduces the Euler characteristics and 51,606 second Chern pairings across all 7,890 pinned presentations; equal Hodge-pair weighting shifts median Euler characteristic from -40 to -62., Rational multiplication-map ranks on a specified smooth bicubic detect cohomology jumps away from the generic benchmark at 48 of 289 charges despite agreement on the index.
+- Maps contributions to Computational literature
+
+### 🎓 EDUCATOR
+- Creates learning pathways for Computational concepts
+- Develops SKILL.md with executable instructions
+- Maintains prerequisite knowledge mapping
+
+### 🔗 INTEGRATOR
+- Connects py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds to related works in the bibliography
+- Maps paper-to-software relationships
+- Updates cross-domain connections
+
+---
 
 ## Extraction Log
 
-- **Zenodo record**: https://zenodo.org/records/24352379
-- **GitHub release**: https://github.com/docxology/py-CIPro/releases/tag/v0.9.3
-- **Pairing evidence**: zenodo_related_identifier_mentions_release, github_repo_self_linked
+| Source | Agent | Action | Status |
+|--------|-------|--------|--------|
+| Metadata | ARCHIVIST | Cataloged metadata | ✅ |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
+| Metadata | EDUCATOR | Generated documentation | ✅ |
+
+## Cross-References
+
+- None recorded; see the [full bibliography](../../pages/BIBLIOGRAPHY.md).
+
+## Repository Context
+
+- Volatile repository totals are generated: [reports/current_counts.md](../../reports/current_counts.md) · [data/current-counts.json](../../data/current-counts.json)
+- Canonical catalog: [pages/BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md)
+- Folder rules: [papers/AGENTS.md](../AGENTS.md)
+- Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

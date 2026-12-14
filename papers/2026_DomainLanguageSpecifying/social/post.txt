@@ -1,0 +1,9 @@
+A Domain Language for Specifying Controlled Methods
+
+This paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template. Unlike a results paper, this manuscript's subject is the methodology itself: a controlled vocabulary, a unit system with dimensional safety, four staged validation gates, and a deterministic compiler, implemented in projects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described section by section in.
+
+Implication: Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).
+
+Paper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html
+
+Code: https://github.com/docxology/template_methods_paper

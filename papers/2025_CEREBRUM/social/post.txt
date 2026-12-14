@@ -1,0 +1,9 @@
+CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling
+
+This paper introduces Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling (CEREBRUM). CEREBRUM is a synthetic intelligence framework that integrates linguistic case systems with cognitive scientific principles to describe, design, and deploy generative models in an expressive fashion. By treating models as case-bearing entities that can play multiple contextual roles (e.g like declinable nouns), CEREBRUM establishes a formal linguistic-type calculus for cognitive model use, relationships, and transformations. The CEREBRUM framework uses structures from category theory and modeling techniques related to the Free Energy Principle, in describing and utilizing models across contexts.
+
+Implication: Introduces CEREBRUM, which treats models as case-bearing entities, like declinable nouns, to give a formal linguistic-type calculus for model use and transformation.
+
+Paper: https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html
+
+Code: https://github.com/ActiveInferenceInstitute/CEREBRUM

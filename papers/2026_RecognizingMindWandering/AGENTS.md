@@ -1,8 +1,56 @@
-# Maintaining this arXiv preprint record
+<!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
 
-Read the [paper overview](README.md) alongside [arXiv v2](https://arxiv.org/abs/2607.14833v2) and the [DataCite record](https://api.datacite.org/dois/10.48550/arxiv.2607.14833).
+# AGENTS.md — Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
 
-- Use the verified author order Prakash Chandra Kavi, Daniel Ari Friedman, and Gustavo Patow.
-- Keep the first submission date of 2026-07-16 and the v2 submission date of 2026-11-11 distinct.
-- Cite the arXiv DOI and use the versioned landing page when a claim refers specifically to v2.
-- Link to arXiv for the text under its [distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/). Ground methods and results in the published preprint and identify which reported findings are simulation results.
+**Paper**: Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation (2026)
+**Domain**: Active Inference
+**Authors**: Prakash Chandra Kavi, Daniel Ari Friedman, Gustavo Patow
+
+---
+
+## Agent Roles
+
+### 📖 ARCHIVIST
+- Maintains bibliographic metadata and cross-references
+- Tracks citation links and DOI consistency for RecognizingMindWandering
+- Updates related_papers links when new connections are identified
+
+### 🔬 RESEARCHER
+- Extracts methods: See paper
+- Identifies findings: See paper
+- Maps contributions to Active Inference literature
+
+### 🎓 EDUCATOR
+- Creates learning pathways for Active Inference concepts
+- Develops SKILL.md with executable instructions
+- Maintains prerequisite knowledge mapping
+
+### 🔗 INTEGRATOR
+- Connects Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation to related works in the bibliography
+- Maps paper-to-software relationships
+- Updates cross-domain connections
+
+---
+
+## Extraction Log
+
+| Source | Agent | Action | Status |
+|--------|-------|--------|--------|
+| Metadata | ARCHIVIST | Cataloged metadata | ✅ |
+| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | EDUCATOR | Generated documentation | ✅ |
+
+## Cross-References
+
+### Related Papers
+- [2026_FocusedAttentionMeditation](../2026_FocusedAttentionMeditation/)
+- [2025_Thoughtseeds](../2025_Thoughtseeds/)
+
+## Repository Context
+
+- Volatile repository totals are generated: [reports/current_counts.md](../../reports/current_counts.md) · [data/current-counts.json](../../data/current-counts.json)
+- Canonical catalog: [pages/BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md)
+- Folder rules: [papers/AGENTS.md](../AGENTS.md)
+- Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

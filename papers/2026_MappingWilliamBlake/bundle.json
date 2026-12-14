@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/blake",
+    "full_text": "https://docxology.github.io/media/papers/2026_MappingWilliamBlake/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_MappingWilliamBlake",
+    "pdf": "https://zenodo.org/api/records/23921364/files/Blake.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--blake.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_MappingWilliamBlake/images/cover.webp",
+      "papers/2026_MappingWilliamBlake/images/highlight-1.webp",
+      "papers/2026_MappingWilliamBlake/images/highlight-2.webp",
+      "papers/2026_MappingWilliamBlake/images/highlight-3.webp",
+      "papers/2026_MappingWilliamBlake/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls",
+      "caption": "Cover page",
+      "path": "papers/2026_MappingWilliamBlake/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_MappingWilliamBlake/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2026_MappingWilliamBlake/images/highlight-2.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_MappingWilliamBlake/images/highlight-3.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_MappingWilliamBlake/images/highlight-4.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_MappingWilliamBlake/images/cover.webp": "Cover page of Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls",
+      "papers/2026_MappingWilliamBlake/images/highlight-1.webp": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 1",
+      "papers/2026_MappingWilliamBlake/images/highlight-2.webp": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 5",
+      "papers/2026_MappingWilliamBlake/images/highlight-3.webp": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 6",
+      "papers/2026_MappingWilliamBlake/images/highlight-4.webp": "Figure from Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls, page 9"
+    },
+    "hashtags": [
+      "#Computational",
+      "#WilliamBlake",
+      "#DigitalHumanities",
+      "#CorpusAcquisition"
+    ],
+    "implications": "Implication: The saved run contains 727 local source/copy records and represents 69 of 104 work-level targets (66.3%); 45 targets (43.3%) fully meet the declared evidence profile.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Mapping%20William%20Blake%27s%20Works%3A%20Evidence%20ledgers%2C%20source%20provenance%2C%20text-image%20diagnostics%2C%20and%20rights-bounded%20release%20controls%0A%0AWilliam%20Blake%27s%20works%20survive%20across%20editions%2C%20copy%20records%2C%20image%20archives%2C%20museum%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026MappingWilliamBlakeS179.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026MappingWilliamBlakeS179.html",
+      "x": "https://twitter.com/intent/tweet?text=Mapping%20William%20Blake%27s%20Works%3A%20Evidence%20ledgers%2C%20source%20provenance%2C%20text-image%20diagnostics%2C%20and%20rights-bounded%20release%20controls%0A%0AWilliam%20Blake%27s%20works%20survive%20across%20editions%2C%20copy%20records%2C%20image%20archives%2C%20museum%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026MappingWilliamBlakeS179.html"
+    },
+    "platforms": {
+      "bluesky": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls\n\nWilliam Blake's works survive across editions, copy records, image archives, museum…\n\nhttps://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html",
+      "linkedin": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls\n\nWilliam Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries. We present *blake*, a 7-phase pipeline that connects a 104-entry work-level target ledger with retained source records, local analysis, provenance, recoverability checks, and generated publication artifacts. The saved offline run analyzes 727 local source/copy records.\n\nImplication: The saved run contains 727 local source/copy records and represents 69 of 104 work-level targets (66.3%); 45 targets (43.3%) fully meet the declared evidence profile.\n\nPaper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html\n\nCode: https://github.com/docxology/blake",
+      "mastodon": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls\n\nWilliam Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html\n\nCode: https://github.com/docxology/blake",
+      "x": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls\n\nWilliam Blake's works survive across editions, copy records, image…\n\nhttps://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html"
+    },
+    "post": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls\n\nWilliam Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries. We present *blake*, a 7-phase pipeline that connects a 104-entry work-level target ledger with retained source records, local analysis, provenance, recoverability checks, and generated publication artifacts. The saved offline run analyzes 727 local source/copy records.\n\nImplication: The saved run contains 727 local source/copy records and represents 69 of 104 work-level targets (66.3%); 45 targets (43.3%) fully meet the declared evidence profile.\n\nPaper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html\n\nCode: https://github.com/docxology/blake",
+    "short_post": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls\n\nWilliam Blake's works survive across editions, copy records, image archives, museum…\n\nhttps://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html",
+    "summary": "William Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries. We present *blake*, a 7-phase pipeline that connects a 104-entry work-level target ledger with retained source records, local analysis, provenance, recoverability checks, and generated publication artifacts. The saved offline run analyzes 727 local source/copy records."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The saved run contains 727 local source/copy records and represents 69 of 104 work-level targets (66.3%); 45 targets (43.3%) fully meet the declared evidence profile.",
+      "The text subset contains 540 records and 682407 tokenizer-defined words, including retained transcriptions with unverified authorship.",
+      "Recovery preserves 8481 inventoried files and 5975 of 6003 discovered image identifiers, with 28 unresolved.",
+      "The text counts include unverified authorship and do not establish a census of Blake-authored language.",
+      "Image association counts do not establish an independent-image census or museum-wide completeness."
+    ],
+    "keywords": [
+      "William Blake",
+      "digital humanities",
+      "corpus acquisition",
+      "source provenance",
+      "rights-bounded release"
+    ],
+    "methods": [
+      "Target-ledgered provenance pipeline — Connect the 104-entry work-level ledger to source/copy evidence, analysis, recoverability and publication controls through seven phases.",
+      "Separated custody and retrieval policy — Retain source identities and roles while exposing distinct normalized-token, literal-casefold and regex retrieval contracts.",
+      "Inventory-bounded recoverability — Use checksums and a restore drill to assess the captured inventory rather than completeness of the oeuvre."
+    ],
+    "related_software": [
+      "docxology/blake"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026MappingWilliamBlakeS179",
+    "doi": "10.5281/zenodo.21047573",
+    "doi_url": "https://doi.org/10.5281/zenodo.21047573",
+    "domain_name": "Computational",
+    "num": 179,
+    "title": "Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

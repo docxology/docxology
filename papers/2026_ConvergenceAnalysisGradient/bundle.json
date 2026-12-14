@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_code_project",
+    "full_text": "https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ConvergenceAnalysisGradient",
+    "pdf": "https://zenodo.org/api/records/24987624/files/Friedman_2026_Convergence_fe79c270.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--template_code_project.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ConvergenceAnalysisGradient/images/cover.webp",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-3.webp",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Convergence Analysis of Gradient Descent Optimization",
+      "caption": "Cover page",
+      "path": "papers/2026_ConvergenceAnalysisGradient/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Convergence Analysis of Gradient Descent Optimization, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Convergence Analysis of Gradient Descent Optimization, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Convergence Analysis of Gradient Descent Optimization, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_ConvergenceAnalysisGradient/images/highlight-3.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from Convergence Analysis of Gradient Descent Optimization, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2026_ConvergenceAnalysisGradient/images/highlight-4.webp",
+        "source_page": 11
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ConvergenceAnalysisGradient/images/cover.webp": "Cover page of Convergence Analysis of Gradient Descent Optimization",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp": "Figure from Convergence Analysis of Gradient Descent Optimization, page 1",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp": "Figure from Convergence Analysis of Gradient Descent Optimization, page 1",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-3.webp": "Figure from Convergence Analysis of Gradient Descent Optimization, page 10",
+      "papers/2026_ConvergenceAnalysisGradient/images/highlight-4.webp": "Figure from Convergence Analysis of Gradient Descent Optimization, page 11"
+    },
+    "hashtags": [
+      "#Computational",
+      "#OptimizationAlgorithms",
+      "#GradientDescent",
+      "#ConvergenceAnalysis"
+    ],
+    "implications": "Implication: Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Convergence%20Analysis%20of%20Gradient%20Descent%20Optimization%0A%0AThis%20paper%20presents%20a%20convergence%20study%20of%20fixed-step%20gradient%20descent%20on%20a%20convex%20quadratic%2C%20framed%20as%20the%20computational%20exemplar%20of%20the%20Research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ConvergenceAnalysisGradientDescent121.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ConvergenceAnalysisGradientDescent121.html",
+      "x": "https://twitter.com/intent/tweet?text=Convergence%20Analysis%20of%20Gradient%20Descent%20Optimization%0A%0AThis%20paper%20presents%20a%20convergence%20study%20of%20fixed-step%20gradient%20descent%20on%20a%20convex%20quadratic%2C%20framed%20as%20the%20computational%20exemplar%20of%20the%20Research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ConvergenceAnalysisGradientDescent121.html"
+    },
+    "platforms": {
+      "bluesky": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html",
+      "linkedin": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model. The build chain exercises template infrastructure end-to-end: scientific helpers (infrastructure.scientific.stability, infrastructure.scientific.benchmarking), validation, rendering (infrastructure/rendering/pdf_renderer.py), and reporting.\n\nImplication: Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
+      "mastodon": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
+      "x": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar…\n\nhttps://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html"
+    },
+    "post": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model.\n\nImplication: Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
+    "short_post": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html",
+    "summary": "This paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model. The build chain exercises template infrastructure end-to-end: scientific helpers (infrastructure.scientific.stability, infrastructure.scientific.benchmarking), validation, rendering (infrastructure/rendering/pdf_renderer.py), and reporting."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.",
+      "α=1.0 reached the optimum in one iteration for this unit-Hessian problem, the fastest configuration.",
+      "The paper reports a stability boundary at α=2: α<2 converges and α≥2 diverges for the unit-Hessian problem.",
+      "In the dimensional benchmark, iterations to convergence rose only modestly (219 to 238) across two decades of dimension.",
+      "The author states the scientific claims are textbook material and the non-standard contribution is procedural (config-driven figures, CSV and manuscript numbers)."
+    ],
+    "keywords": [
+      "optimization algorithms",
+      "gradient descent",
+      "convergence analysis",
+      "numerical methods",
+      "mathematical programming",
+      "reproducible research",
+      "infrastructure automation"
+    ],
+    "methods": [
+      "Fixed-step gradient descent on a 1-D convex quadratic (A=1, b=1) — Runs fixed-step gradient descent on f(x)=½xᵀAx−bᵀx with A=[1], b=[1], analytic optimum x*=1, f(x*)=−0.5.",
+      "Six-point step-size grid from α=0.01 to α=2.5 — Sweeps six fixed step sizes spanning conservative, near-optimal, aggressive and divergent regimes, with a gradient-norm tolerance and iteration cap.",
+      "Comparison to scalar contraction factor ρ(α)=|1−α| — Relates empirical iteration counts and error decay to the contraction factor of the linear error recurrence for the unit-Hessian case.",
+      "Stability grid (8 starts × 6 step sizes) and dimensional scaling benchmark — Evaluates accuracy over 48 start/step-size combinations and separately times gradient_descent() on identity-Hessian quadratics of increasing dimension.",
+      "Zero-mock test suite with ≥90% coverage gate and variable-injected manuscript — Tests src/ without mocks under a CI coverage gate; results are injected into the manuscript from the analysis CSV via placeholders."
+    ],
+    "related_software": [
+      "docxology/template_code_project"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ConvergenceAnalysisGradientDescent121",
+    "doi": "10.5281/zenodo.20417136",
+    "doi_url": "https://doi.org/10.5281/zenodo.20417136",
+    "domain_name": "Computational",
+    "num": 121,
+    "title": "Convergence Analysis of Gradient Descent Optimization",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

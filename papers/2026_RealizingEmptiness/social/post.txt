@@ -1,0 +1,9 @@
+Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction
+
+This project operationalizes the 2026 preprint "There is no self-evidence: A physics of emptiness realisation" as a source-anchored software artifact. Its central claim is that a finite agent can use a boundary for prediction while never obtaining evidence that the boundary is ontologically real, and the software separates three local artifact roles: formal sanity checks for source equations, positive-control-style finite mechanism checks, and discriminating tests that reject stronger readings when a control is perturbed. The formal layer maps the paper's quantum free-energy principle (qFEP) and quantum reference frame (QRF) equations into finite operational surrogates, bridging each paper equation to a specific software artifact.
+
+Implication: Within the finite ledger, the same bitstream supports different QRF partitions, so the partition organizes the model without being evidence for its ontology.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperationalSurrogates175.html
+
+Code: https://github.com/docxology/realizing_emptiness

@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_TrustFinder/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_TrustFinder",
+    "pdf": "https://docxology.github.io/media/papers/2022_TrustFinder/2022_TrustFinder.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_TrustFinder/images/cover.webp",
+      "papers/2022_TrustFinder/images/highlight-1.webp",
+      "papers/2022_TrustFinder/images/highlight-2.webp",
+      "papers/2022_TrustFinder/images/highlight-3.webp",
+      "papers/2022_TrustFinder/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims",
+      "caption": "Cover page",
+      "path": "papers/2022_TrustFinder/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2022_TrustFinder/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2022_TrustFinder/images/highlight-2.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2022_TrustFinder/images/highlight-3.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2022_TrustFinder/images/highlight-4.webp",
+        "source_page": 11
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_TrustFinder/images/cover.webp": "Cover page of TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims",
+      "papers/2022_TrustFinder/images/highlight-1.webp": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 2",
+      "papers/2022_TrustFinder/images/highlight-2.webp": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 8",
+      "papers/2022_TrustFinder/images/highlight-3.webp": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 9",
+      "papers/2022_TrustFinder/images/highlight-4.webp": "Figure from TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims, page 11"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#TrustFinder",
+      "#TrustSystems",
+      "#InformationEvaluation"
+    ],
+    "implications": "Implication: The report recommends TrustFinder, a sociotechnical system combining annotation, argument representation and crowdsourcing so users can find trusted sources and assess claims.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=TrustFinder%3A%20Recommendations%20for%20a%20Community-Based%20System%20for%20Finding%20Trusted%20Sources%20and%20Evaluating%20Claims%0A%0AThere%20is%20a%20broadly%20recognized%20need%20for%20better%20situational%20awareness%20within%20the%20information%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022TrustFinderRecommendationsCommunityBased074.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022TrustFinderRecommendationsCommunityBased074.html",
+      "x": "https://twitter.com/intent/tweet?text=TrustFinder%3A%20Recommendations%20for%20a%20Community-Based%20System%20for%20Finding%20Trusted%20Sources%20and%20Evaluating%20Claims%0A%0AThere%20is%20a%20broadly%20recognized%20need%20for%20better%20situational%20awareness%20within%20the%20information%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022TrustFinderRecommendationsCommunityBased074.html"
+    },
+    "platforms": {
+      "bluesky": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims\n\nThere is a broadly recognized need for better situational awareness within the information…\n\nhttps://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html",
+      "linkedin": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims\n\nThere is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published. Amidst this flood of information, even those with significant experience and expertise in the knowledge economy are struggling to evaluate and vet claims. This document builds on the feedback of dozens of experts across myriad fields submitted to the University of Washington Applied Physics Lab’s Verified Information Exchange Environments Program, to present recommendations for a sociotechnical system, “TrustFinder”, for collaborative management of the information supply chain.\n\nImplication: The report recommends TrustFinder, a sociotechnical system combining annotation, argument representation and crowdsourcing so users can find trusted sources and assess claims.\n\nPaper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html",
+      "mastodon": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims\n\nThere is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published.\n\nPaper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html",
+      "x": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims\n\nThere is a broadly recognized need for better situational awareness…\n\nhttps://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html"
+    },
+    "post": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims\n\nThere is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published. Amidst this flood of information, even those with significant experience and expertise in the knowledge economy are struggling to evaluate and vet claims. This document builds on the feedback of dozens of experts across myriad fields submitted to the University of Washington Applied Physics Lab’s Verified Information Exchange Environments Program, to present recommendations for a sociotechnical system, “TrustFinder”, for collaborative management of the information supply chain.\n\nImplication: The report recommends TrustFinder, a sociotechnical system combining annotation, argument representation and crowdsourcing so users can find trusted sources and assess claims.\n\nPaper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html",
+    "short_post": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims\n\nThere is a broadly recognized need for better situational awareness within the information…\n\nhttps://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html",
+    "summary": "There is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published. Amidst this flood of information, even those with significant experience and expertise in the knowledge economy are struggling to evaluate and vet claims. This document builds on the feedback of dozens of experts across myriad fields submitted to the University of Washington Applied Physics Lab’s Verified Information Exchange Environments Program, to present recommendations for a sociotechnical system, “TrustFinder”, for collaborative management of the information supply chain."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The report recommends TrustFinder, a sociotechnical system combining annotation, argument representation and crowdsourcing so users can find trusted sources and assess claims.",
+      "It recommends platform-level governance features be added only when requested by affected communities rather than imposed on all users.",
+      "It recommends TrustFinder take a facilitatory rather than authoritative role in how researchers adjust and access trust signals.",
+      "It proposes proximal, actor- and community-centric reputation calculation instead of a universal metric to limit viral spread of context-stripped trust signals."
+    ],
+    "keywords": [
+      "TrustFinder",
+      "trust systems",
+      "information evaluation",
+      "cognitive security",
+      "verified information",
+      "collaborative assessment",
+      "sociotechnical systems"
+    ],
+    "methods": [
+      "Design recommendations built on expert feedback to UW APL VIEE program — The report draws on feedback from dozens of experts submitted to the University of Washington Applied Physics Lab's Verified Information Exchange Environments Program.",
+      "Object model of 10 informational classes (Claims, Claim Combinators, etc.) — Specifies workspace contents such as Content, References, Claims, Questions, Claim/Question Instances, Claim Clusters, Claim Combinators, User Assertions and Stigmergic Tags.",
+      "Set-cardinality reputation metrics with one decay-based score — Defines five reputation types, most via set construction and cardinality, with the Network Impact Score also using a standard decay function.",
+      "Toulmin argument framework and crowdsourcing principles as design basis — The Background section synthesizes frameworks such as Toulmin's six-component argument structure to inform the design."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Cordes, R.J.",
+      "David, Scott",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2022TrustFinderRecommendationsCommunityBased074",
+    "doi": "10.5281/zenodo.7093836",
+    "doi_url": "https://doi.org/10.5281/zenodo.7093836",
+    "domain_name": "Cognitive Security",
+    "num": 74,
+    "title": "TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2022
+  }
+}

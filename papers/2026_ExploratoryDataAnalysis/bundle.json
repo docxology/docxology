@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_eda_notebook",
+    "full_text": "https://docxology.github.io/media/papers/2026_ExploratoryDataAnalysis/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ExploratoryDataAnalysis",
+    "pdf": "https://docxology.github.io/media/papers/2026_ExploratoryDataAnalysis/Friedman_2026_Exploratory_0b10852b.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_eda_notebook.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ExploratoryDataAnalysis/images/cover.webp",
+      "papers/2026_ExploratoryDataAnalysis/images/highlight-1.webp",
+      "papers/2026_ExploratoryDataAnalysis/images/highlight-2.webp",
+      "papers/2026_ExploratoryDataAnalysis/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Exploratory Data Analysis: A Reproducible Notebook Template",
+      "caption": "Cover page",
+      "path": "papers/2026_ExploratoryDataAnalysis/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Exploratory Data Analysis: A Reproducible Notebook Template, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_ExploratoryDataAnalysis/images/highlight-1.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from Exploratory Data Analysis: A Reproducible Notebook Template, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_ExploratoryDataAnalysis/images/highlight-2.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from Exploratory Data Analysis: A Reproducible Notebook Template, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_ExploratoryDataAnalysis/images/highlight-3.webp",
+        "source_page": 8
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ExploratoryDataAnalysis/images/cover.webp": "Cover page of Exploratory Data Analysis: A Reproducible Notebook Template",
+      "papers/2026_ExploratoryDataAnalysis/images/highlight-1.webp": "Figure from Exploratory Data Analysis: A Reproducible Notebook Template, page 6",
+      "papers/2026_ExploratoryDataAnalysis/images/highlight-2.webp": "Figure from Exploratory Data Analysis: A Reproducible Notebook Template, page 7",
+      "papers/2026_ExploratoryDataAnalysis/images/highlight-3.webp": "Figure from Exploratory Data Analysis: A Reproducible Notebook Template, page 8"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ExploratoryDataAnalysis",
+      "#ComputationalNotebook",
+      "#ReproducibleResearch"
+    ],
+    "implications": "Implication: With the shipped data, four rows with missing values are removed, leaving a complete-case dataset.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Exploratory%20Data%20Analysis%3A%20A%20Reproducible%20Notebook%20Template%0A%0AExploratory%20data%20analysis%20%28EDA%29%20is%20the%20most%20common%20entry%20point%20in%20applied%20research%2C%20yet%20it%20is%20also%20where%20reproducibility%20most%20often%20breaks%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ExploratoryDataAnalysisReproducible181.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ExploratoryDataAnalysisReproducible181.html",
+      "x": "https://twitter.com/intent/tweet?text=Exploratory%20Data%20Analysis%3A%20A%20Reproducible%20Notebook%20Template%0A%0AExploratory%20data%20analysis%20%28EDA%29%20is%20the%20most%20common%20entry%20point%20in%20applied%20research%2C%20yet%20it%20is%20also%20where%20reproducibility%20most%20often%20breaks%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ExploratoryDataAnalysisReproducible181.html"
+    },
+    "platforms": {
+      "bluesky": "Exploratory Data Analysis: A Reproducible Notebook Template\n\nExploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks…\n\nhttps://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html",
+      "linkedin": "Exploratory Data Analysis: A Reproducible Notebook Template\n\nExploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them. This paper presents the computational-notebook exemplar of the Research Project Template an interactive walkthrough notebook (projects/templates/template_eda_notebook/notebooks/eda_walkthrough.ipynb) that imports a small, fully-tested EDA library rather than carrying logic in its We ship a deterministic dataset (data/measurements.csv) with a designed correlation structure and a handful of missing values, then load, clean summarize, correlate, and visualize it entirely through tested functions in src/eda/. The library is side-effect-free — no plotting and no file I/O — and standalone (numpy and pandas only), so it is covered above the 90% project gate and reused identically from the notebook, the thin analysis script (scripts/eda_analysis.py), and this manuscript. Contributions are methodological and architectural.\n\nImplication: With the shipped data, four rows with missing values are removed, leaving a complete-case dataset.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html\n\nCode: https://github.com/docxology/template_eda_notebook",
+      "mastodon": "Exploratory Data Analysis: A Reproducible Notebook Template\n\nExploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html\n\nCode: https://github.com/docxology/template_eda_notebook",
+      "x": "Exploratory Data Analysis: A Reproducible Notebook Template\n\nExploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility…\n\nhttps://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html"
+    },
+    "post": "Exploratory Data Analysis: A Reproducible Notebook Template\n\nExploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them. This paper presents the computational-notebook exemplar of the Research Project Template an interactive walkthrough notebook (projects/templates/template_eda_notebook/notebooks/eda_walkthrough.ipynb) that imports a small, fully-tested EDA library rather than carrying logic in its We ship a deterministic dataset (data/measurements.csv) with a designed correlation structure and a handful of missing values, then load, clean summarize, correlate, and visualize it entirely through tested functions in src/eda/.\n\nImplication: With the shipped data, four rows with missing values are removed, leaving a complete-case dataset.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html\n\nCode: https://github.com/docxology/template_eda_notebook",
+    "short_post": "Exploratory Data Analysis: A Reproducible Notebook Template\n\nExploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks…\n\nhttps://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html",
+    "summary": "Exploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them. This paper presents the computational-notebook exemplar of the Research Project Template an interactive walkthrough notebook (projects/templates/template_eda_notebook/notebooks/eda_walkthrough.ipynb) that imports a small, fully-tested EDA library rather than carrying logic in its We ship a deterministic dataset (data/measurements.csv) with a designed correlation structure and a handful of missing values, then load, clean summarize, correlate, and visualize it entirely through tested functions in src/eda/. The library is side-effect-free — no plotting and no file I/O — and standalone (numpy and pandas only), so it is covered above the 90% project gate and reused identically from the notebook, the thin analysis script (scripts/eda_analysis.py), and this manuscript. Contributions are methodological and architectural."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "With the shipped data, four rows with missing values are removed, leaving a complete-case dataset.",
+      "The correlation ranking recovers the designed strong positive height–weight relationship, with resting heart rate only weakly related.",
+      "All tests pass with coverage above the 90% project gate and no mocks.",
+      "The paper states its contribution is procedural: the same tested functions back the notebook, the headless script and the manuscript.",
+      "Stated limitations: a single small synthetic cohort, listwise deletion only, Pearson correlation only, and static outputs only."
+    ],
+    "keywords": [
+      "exploratory data analysis",
+      "computational notebook",
+      "reproducible research",
+      "pandas",
+      "data cleaning",
+      "correlation analysis"
+    ],
+    "methods": [
+      "Synthetic 120-record measurement cohort with a fixed seed — Analyzes a shipped deterministic CSV of height, weight and resting heart rate across three groups, with designed correlations and a few blank cells.",
+      "Listwise deletion with a reported CleaningReport, no imputation — clean_dataset() drops rows missing any numeric feature and records rows in, remaining and dropped, rather than imputing.",
+      "Descriptive statistics, group means and Pearson correlation ranking — Computes per-column summaries and per-group means, then ranks distinct feature pairs by absolute Pearson correlation via strongest_pairs().",
+      "Side-effect-free src/eda library with figure-data preparers — Library functions return plot-ready frozen dataclasses (histogram bins, heatmap grid, category counts); only the thin script and notebook call matplotlib.",
+      "Zero-mock pytest suite, notebook-binding check and >=90% coverage gate — Tests exercise real data with exact expected statistics, parse the .ipynb to check imports and absence of cell-defined logic, and enforce coverage."
+    ],
+    "related_software": [
+      "docxology/template_eda_notebook"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ExploratoryDataAnalysisReproducible181",
+    "doi": "10.5281/zenodo.21086292",
+    "doi_url": "https://doi.org/10.5281/zenodo.21086292",
+    "domain_name": "Computational",
+    "num": 181,
+    "title": "Exploratory Data Analysis: A Reproducible Notebook Template",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

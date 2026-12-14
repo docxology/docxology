@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/on_policy_distillation",
+    "full_text": "https://docxology.github.io/media/papers/2026_PolicyDistillationAs/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_PolicyDistillationAs",
+    "pdf": "https://docxology.github.io/media/papers/2026_PolicyDistillationAs/Friedman_2026_Onpolicy_c6b5ec49.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--on_policy_distillation.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_PolicyDistillationAs/images/cover.webp",
+      "papers/2026_PolicyDistillationAs/images/highlight-1.webp",
+      "papers/2026_PolicyDistillationAs/images/highlight-2.webp",
+      "papers/2026_PolicyDistillationAs/images/highlight-3.webp",
+      "papers/2026_PolicyDistillationAs/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of On-Policy Distillation as Active Inference in Finite Variational Models",
+      "caption": "Cover page",
+      "path": "papers/2026_PolicyDistillationAs/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_PolicyDistillationAs/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_PolicyDistillationAs/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_PolicyDistillationAs/images/highlight-3.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_PolicyDistillationAs/images/highlight-4.webp",
+        "source_page": 6
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_PolicyDistillationAs/images/cover.webp": "Cover page of On-Policy Distillation as Active Inference in Finite Variational Models",
+      "papers/2026_PolicyDistillationAs/images/highlight-1.webp": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1",
+      "papers/2026_PolicyDistillationAs/images/highlight-2.webp": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1",
+      "papers/2026_PolicyDistillationAs/images/highlight-3.webp": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 2",
+      "papers/2026_PolicyDistillationAs/images/highlight-4.webp": "Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 6"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#OnPolicyDistillation",
+      "#SelfDistillation",
+      "#PrivilegedInformation"
+    ],
+    "implications": "Implication: The closed-form and independently recomputed mutual-information sweeps agree to machine precision (RMSE 2.1e-16 nats).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=On-Policy%20Distillation%20as%20Active%20Inference%20in%20Finite%20Variational%20Models%0A%0AThis%20paper%20formulates%20on-policy%20distillation%20as%20active%20inference%20in%20finite%20variational%20models%2C%20with%20exact%20claims%20only%20for%20declared%20objects%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PolicyDistillationAsActive171.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PolicyDistillationAsActive171.html",
+      "x": "https://twitter.com/intent/tweet?text=On-Policy%20Distillation%20as%20Active%20Inference%20in%20Finite%20Variational%20Models%0A%0AThis%20paper%20formulates%20on-policy%20distillation%20as%20active%20inference%20in%20finite%20variational%20models%2C%20with%20exact%20claims%20only%20for%20declared%20objects%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PolicyDistillationAsActive171.html"
+    },
+    "platforms": {
+      "bluesky": "On-Policy Distillation as Active Inference in Finite Variational Models\n\nThis paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects…\n\nhttps://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html",
+      "linkedin": "On-Policy Distillation as Active Inference in Finite Variational Models\n\nThis paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them. In the construction, the intractable teacher policy plays the role of the generative model $p(o,s)$, the tractable student policy is the approximate posterior $q(s)$, and the per-token reverse-KL distillation loss is variational free energy up to the evidence constant, $F = D_{\\mathrm{KL}}(q\\,\\|\\,p(s\\mid o)) - \\log p(o)$, whose KL target is the teacher-induced posterior $p(s\\mid o)\\propto p(o,s)$. The title's \"as\" is therefore a scoped mathematical correspondence rather than the slogan OPD = Active Inference. Variational free energy names the realized-rollout distillation loss; expected free energy remains the planning-side objective by which the pymdp agent selects actions.\n\nImplication: The closed-form and independently recomputed mutual-information sweeps agree to machine precision (RMSE 2.1e-16 nats).\n\nPaper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html\n\nCode: https://github.com/ActiveInferenceInstitute/on_policy_distillation",
+      "mastodon": "On-Policy Distillation as Active Inference in Finite Variational Models\n\nThis paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html\n\nCode: https://github.com/ActiveInferenceInstitute/on_policy_distillation",
+      "x": "On-Policy Distillation as Active Inference in Finite Variational Models\n\nThis paper formulates on-policy distillation as active inference in finite variational models, with exact claims only…\n\nhttps://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html"
+    },
+    "post": "On-Policy Distillation as Active Inference in Finite Variational Models\n\nThis paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them. In the construction, the intractable teacher policy plays the role of the generative model $p(o,s)$, the tractable student policy is the approximate posterior $q(s)$, and the per-token reverse-KL distillation loss is variational free energy up to the evidence constant, $F = D_{\\mathrm{KL}}(q\\,\\|\\,p(s\\mid o)) - \\log p(o)$, whose KL target is the teacher-induced posterior $p(s\\mid o)\\propto p(o,s)$. The title's \"as\" is therefore a scoped mathematical correspondence rather than the slogan OPD = Active Inference.\n\nImplication: The closed-form and independently recomputed mutual-information sweeps agree to machine precision (RMSE 2.1e-16 nats).\n\nPaper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html\n\nCode: https://github.com/ActiveInferenceInstitute/on_policy_distillation",
+    "short_post": "On-Policy Distillation as Active Inference in Finite Variational Models\n\nThis paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects…\n\nhttps://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html",
+    "summary": "This paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them. In the construction, the intractable teacher policy plays the role of the generative model $p(o,s)$, the tractable student policy is the approximate posterior $q(s)$, and the per-token reverse-KL distillation loss is variational free energy up to the evidence constant, $F = D_{\\mathrm{KL}}(q\\,\\|\\,p(s\\mid o)) - \\log p(o)$, whose KL target is the teacher-induced posterior $p(s\\mid o)\\propto p(o,s)$. The title's \"as\" is therefore a scoped mathematical correspondence rather than the slogan OPD = Active Inference. Variational free energy names the realized-rollout distillation loss; expected free energy remains the planning-side objective by which the pymdp agent selects actions."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The closed-form and independently recomputed mutual-information sweeps agree to machine precision (RMSE 2.1e-16 nats).",
+      "In the classroom toy, teacher belief entropy was 0.247 nats versus 0.347 nats for the student, with a mean reverse-KL distillation signal of 6.28 nats.",
+      "In a four-state/two-action witness, teacher-forced train loss (0.333 nats) underestimated student-induced test loss (0.409 nats); on-policy correction reduced it to 0.096 nats.",
+      "All reported numbers are hydrated from generated artifacts, and 16 of 16 invariant checks pass before rendering.",
+      "The author states these are toy, generated findings rather than production-LLM measurements; external OPD results are context, not reproduced."
+    ],
+    "keywords": [
+      "on-policy distillation",
+      "active inference",
+      "self-distillation",
+      "privileged information",
+      "free energy principle",
+      "reverse KL divergence",
+      "pymdp",
+      "sophisticated inference"
+    ],
+    "methods": [
+      "Formal mapping of OPD roles onto active-inference variational objects — Teacher policy is read as the generative model, student policy as the approximate posterior, and per-token reverse-KL loss as variational free energy.",
+      "Bernoulli-Ising oracle with closed-form and recomputed mutual-information sweeps — A binary toy couples a teacher's privileged variable to the answer through a coupling parameter; MI and the free-energy gap are computed analytically.",
+      "pymdp T-maze rollout with sophisticated-inference planning — A pymdp agent samples its own observations under a privileged cue, serving as the on-policy student process witness.",
+      "Two-agent classroom: privileged teacher vs on-policy student — A teacher with cue validity 0.98 and a student with cue validity 0.5 are compared on belief entropy and reverse-KL distillation signal.",
+      "Lean theorem inventory and fail-closed manuscript validation gates — Lean theorem statements are extracted and checked against an inventory, with gates failing on sorry, axiom or native_decide."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/on_policy_distillation"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026PolicyDistillationAsActive171",
+    "doi": "10.5281/zenodo.20747834",
+    "doi_url": "https://doi.org/10.5281/zenodo.20747834",
+    "domain_name": "Active Inference",
+    "num": 171,
+    "title": "On-Policy Distillation as Active Inference in Finite Variational Models",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

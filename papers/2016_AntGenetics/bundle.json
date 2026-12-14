@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2016_AntGenetics/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2016_AntGenetics",
+    "pdf": "https://docxology.github.io/media/papers/2016_AntGenetics/2016_AntGenetics.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2016_AntGenetics/images/cover.webp",
+      "papers/2016_AntGenetics/images/highlight-1.webp",
+      "papers/2016_AntGenetics/images/highlight-2.webp",
+      "papers/2016_AntGenetics/images/highlight-3.webp",
+      "papers/2016_AntGenetics/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+      "caption": "Cover page",
+      "path": "papers/2016_AntGenetics/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2016_AntGenetics/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 2 of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2016_AntGenetics/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 8 of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+        "caption": "Page screenshot · page 8",
+        "path": "papers/2016_AntGenetics/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Page 16 of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+        "caption": "Page screenshot · page 16",
+        "path": "papers/2016_AntGenetics/images/highlight-4.webp",
+        "source_page": 16
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2016_AntGenetics/images/cover.webp": "Cover page of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+      "papers/2016_AntGenetics/images/highlight-1.webp": "Figure from Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior, page 2",
+      "papers/2016_AntGenetics/images/highlight-2.webp": "Page 2 of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+      "papers/2016_AntGenetics/images/highlight-3.webp": "Page 8 of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+      "papers/2016_AntGenetics/images/highlight-4.webp": "Page 16 of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#Ants",
+      "#BehavioralGenetics",
+      "#Genomics"
+    ],
+    "implications": "Implication: The authors conclude that despite many results on reproductive physiology and morphology, few studies have investigated the genetics of ant behavior directly.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Ant%20Genetics%3A%20Reproductive%20Physiology%2C%20Worker%20Morphology%2C%20and%20Behavior%0A%0AThe%20behavioral%20repertoire%20and%20ecology%20of%20ant%20colonies%20emerge%20from%20the%20interactions%20among%20individuals%2C%20each%20with%20distinct%20genetic%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016AntGeneticsReproductivePhysiology103.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016AntGeneticsReproductivePhysiology103.html",
+      "x": "https://twitter.com/intent/tweet?text=Ant%20Genetics%3A%20Reproductive%20Physiology%2C%20Worker%20Morphology%2C%20and%20Behavior%0A%0AThe%20behavioral%20repertoire%20and%20ecology%20of%20ant%20colonies%20emerge%20from%20the%20interactions%20among%20individuals%2C%20each%20with%20distinct%20genetic%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016AntGeneticsReproductivePhysiology103.html"
+    },
+    "platforms": {
+      "bluesky": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior\n\nThe behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic,…\n\nhttps://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html",
+      "linkedin": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior\n\nThe behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic, epigenetic, and physiological states.\n\nImplication: The authors conclude that despite many results on reproductive physiology and morphology, few studies have investigated the genetics of ant behavior directly.\n\nPaper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html",
+      "mastodon": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior\n\nThe behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic, epigenetic, and physiological states.\n\nPaper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html",
+      "x": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior\n\nThe behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with…\n\nhttps://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html"
+    },
+    "post": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior\n\nThe behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic, epigenetic, and physiological states.\n\nImplication: The authors conclude that despite many results on reproductive physiology and morphology, few studies have investigated the genetics of ant behavior directly.\n\nPaper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html",
+    "short_post": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior\n\nThe behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic,…\n\nhttps://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html",
+    "summary": "The behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic, epigenetic, and physiological states."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "The authors conclude that despite many results on reproductive physiology and morphology, few studies have investigated the genetics of ant behavior directly.",
+      "The review reports that eusocial hymenopteran genomes show exceptionally high rates of gene turnover.",
+      "Reviewed quantitative genetic studies show heritable differences in task performance among matrilines/patrilines.",
+      "The authors argue that genetic studies of ant behavior will need to be aware of how variables such as developmental stage, sampled tissue and time of day affect results.",
+      "They identify the feedback between individual physiological changes and socially mediated responses to environment as the next step for ant behavioral genetics."
+    ],
+    "keywords": [
+      "ants",
+      "behavioral genetics",
+      "genomics",
+      "colony organization",
+      "caste determination",
+      "division of labor",
+      "foraging gene",
+      "social insects",
+      "pheromone communication"
+    ],
+    "methods": [
+      "Literature review organized by phenotypic trait — Structures the review of ant genetics by trait: species comparisons, sex, reproductive status, queen number, worker body size, then behavior.",
+      "Coverage of quantitative-genetic, phylogenetic, omic and physiological studies — Within each section, discusses studies using heritability, DNA sequence homology, RNA abundance, chromatin regulation and enzyme-activity approaches.",
+      "Comparative survey of published ant genomes — Draws on the first seven published ant genomes and later public genomes/transcriptomes for cross-species comparisons."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, D.A.",
+      "Gordon, D.M."
+    ],
+    "citation_key": "Friedman2016AntGeneticsReproductivePhysiology103",
+    "doi": "10.1146/annurev-neuro-070815-013927",
+    "doi_url": "https://doi.org/10.1146/annurev-neuro-070815-013927",
+    "domain_name": "Entomology",
+    "num": 103,
+    "title": "Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior",
+    "type": "Paper",
+    "venue": "Annual Review of Neuroscience",
+    "year": 2016
+  }
+}

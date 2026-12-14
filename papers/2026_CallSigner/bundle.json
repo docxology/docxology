@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/CallSigner",
+    "full_text": "https://docxology.github.io/media/papers/2026_CallSigner/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CallSigner",
+    "pdf": "https://zenodo.org/api/records/24955337/files/CallSigner-1.0.1.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--callsigner.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CallSigner/images/cover.webp",
+      "papers/2026_CallSigner/images/highlight-1.webp",
+      "papers/2026_CallSigner/images/highlight-2.webp",
+      "papers/2026_CallSigner/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Portable Record References with CallSigner",
+      "caption": "Cover page",
+      "path": "papers/2026_CallSigner/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Portable Record References with CallSigner",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_CallSigner/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 32 of Portable Record References with CallSigner",
+        "caption": "Page screenshot · page 32",
+        "path": "papers/2026_CallSigner/images/highlight-2.webp",
+        "source_page": 32
+      },
+      {
+        "alt": "Page 64 of Portable Record References with CallSigner",
+        "caption": "Page screenshot · page 64",
+        "path": "papers/2026_CallSigner/images/highlight-3.webp",
+        "source_page": 64
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CallSigner/images/cover.webp": "Cover page of Portable Record References with CallSigner",
+      "papers/2026_CallSigner/images/highlight-1.webp": "Page 2 of Portable Record References with CallSigner",
+      "papers/2026_CallSigner/images/highlight-2.webp": "Page 32 of Portable Record References with CallSigner",
+      "papers/2026_CallSigner/images/highlight-3.webp": "Page 64 of Portable Record References with CallSigner"
+    },
+    "hashtags": [
+      "#Computational",
+      "#IdentityCodes",
+      "#HMAC",
+      "#RegistryIntegrity"
+    ],
+    "implications": "Implication: Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Portable%20Record%20References%20with%20CallSigner%0A%0ACallSigner%20is%20a%20Python%20package%20and%20command-line%20tool%20that%20derives%20scoped%20record%20codes%20from%20UUIDv7%20identities%20and%20resolves%20them%20offline%20against%20pinned%20project%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PortableRecordReferencesCallSigner248.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PortableRecordReferencesCallSigner248.html",
+      "x": "https://twitter.com/intent/tweet?text=Portable%20Record%20References%20with%20CallSigner%0A%0ACallSigner%20is%20a%20Python%20package%20and%20command-line%20tool%20that%20derives%20scoped%20record%20codes%20from%20UUIDv7%20identities%20and%20resolves%20them%20offline%20against%20pinned%20project%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PortableRecordReferencesCallSigner248.html"
+    },
+    "platforms": {
+      "bluesky": "Portable Record References with CallSigner\n\nCallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project…\n\nhttps://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html",
+      "linkedin": "Portable Record References with CallSigner\n\nCallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements.\n\nImplication: Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html\n\nCode: https://github.com/docxology/CallSigner",
+      "mastodon": "Portable Record References with CallSigner\n\nCallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html\n\nCode: https://github.com/docxology/CallSigner",
+      "x": "Portable Record References with CallSigner\n\nCallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline…\n\nhttps://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html"
+    },
+    "post": "Portable Record References with CallSigner\n\nCallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements.\n\nImplication: Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html\n\nCode: https://github.com/docxology/CallSigner",
+    "short_post": "Portable Record References with CallSigner\n\nCallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project…\n\nhttps://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html",
+    "summary": "CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.",
+      "Compiled fast schema admission confirms clearly valid snapshots in 76.3 ms at capacity vs. 1.43 s for the full validator while preserving exact validator rejection behavior.",
+      "Piecewise-linear, recursive, and spline rank models plus Bloom and learned filters failed to beat the exact integer-keyed dictionary across tested registry sizes."
+    ],
+    "keywords": [
+      "identity codes",
+      "HMAC",
+      "registry integrity",
+      "canonical encoding",
+      "reference implementation",
+      "provenance",
+      "reproducibility",
+      "research software"
+    ],
+    "methods": [
+      "HMAC-SHA-256 scoped code derivation and reversible public surfaces — Derives 128-bit scoped values from a 32-byte seed, namespace, epoch, and UUIDv7, encoding them into Proquints, z-base-32, and Emoji16 with transcription checksums.",
+      "SHA-256-pinned offline registry, typed graph lookup, and portfolio comparison — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence."
+    ],
+    "related_software": [
+      "docxology/CallSigner"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026PortableRecordReferencesCallSigner248",
+    "doi": "10.5281/zenodo.24908939",
+    "doi_url": "https://doi.org/10.5281/zenodo.24908939",
+    "domain_name": "Computational",
+    "num": 248,
+    "title": "Portable Record References with CallSigner",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

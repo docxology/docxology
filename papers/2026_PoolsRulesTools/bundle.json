@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_pools_rules_tools",
+    "full_text": "https://docxology.github.io/media/papers/2026_PoolsRulesTools/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_PoolsRulesTools",
+    "pdf": "https://docxology.github.io/media/papers/2026_PoolsRulesTools/Friedman_2026_Pools_6908c1a0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_pools_rules_tools.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_PoolsRulesTools/images/cover.webp",
+      "papers/2026_PoolsRulesTools/images/highlight-1.webp",
+      "papers/2026_PoolsRulesTools/images/highlight-2.webp",
+      "papers/2026_PoolsRulesTools/images/highlight-3.webp",
+      "papers/2026_PoolsRulesTools/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Pools, Rules, and Tools: A Template-Integrated Resource Architecture",
+      "caption": "Cover page",
+      "path": "papers/2026_PoolsRulesTools/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_PoolsRulesTools/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_PoolsRulesTools/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_PoolsRulesTools/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2026_PoolsRulesTools/images/highlight-4.webp",
+        "source_page": 11
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_PoolsRulesTools/images/cover.webp": "Cover page of Pools, Rules, and Tools: A Template-Integrated Resource Architecture",
+      "papers/2026_PoolsRulesTools/images/highlight-1.webp": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 1",
+      "papers/2026_PoolsRulesTools/images/highlight-2.webp": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 6",
+      "papers/2026_PoolsRulesTools/images/highlight-3.webp": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 8",
+      "papers/2026_PoolsRulesTools/images/highlight-4.webp": "Figure from Pools, Rules, and Tools: A Template-Integrated Resource Architecture, page 11"
+    },
+    "hashtags": [
+      "#ActiveInference"
+    ],
+    "implications": "Implication: In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Pools%2C%20Rules%2C%20and%20Tools%3A%20A%20Template-Integrated%20Resource%20Architecture%0A%0AResearch%20software%20repositories%20in%20monorepo%20configurations%20accumulate%20three%20categories%20of%20shared%20resources%20that%20individual%20projects%20must%20consume%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PoolsRulesToolsTemplate190.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PoolsRulesToolsTemplate190.html",
+      "x": "https://twitter.com/intent/tweet?text=Pools%2C%20Rules%2C%20and%20Tools%3A%20A%20Template-Integrated%20Resource%20Architecture%0A%0AResearch%20software%20repositories%20in%20monorepo%20configurations%20accumulate%20three%20categories%20of%20shared%20resources%20that%20individual%20projects%20must%20consume%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PoolsRulesToolsTemplate190.html"
+    },
+    "platforms": {
+      "bluesky": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture\n\nResearch software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume…\n\nhttps://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html",
+      "linkedin": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture\n\nResearch software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume without re-implementing discovery logic: data pools (bibliographies, contacts, datasets), governance rules (style guides, coverage thresholds, citation schemas), and executable tools (code executors, validators, skill invocations). Without a canonical integration pattern, projects either duplicate discovery logic or silently ignore resources that fail to load — both outcomes degrade reproducibility and collaborative cohesion [Wilson et al 2014, Taschuk and Wilson, 2017]. This paper presents template_pools_rules_tools, a meta-project exemplar that demonstrates how a single project can programmatically discover, validate, and exercise all three resource categories with zero tight coupling to any specific resource instance.\n\nImplication: In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html\n\nCode: https://github.com/docxology/template_pools_rules_tools",
+      "mastodon": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture\n\nResearch software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume without re-implementing discovery logic: data pools (bibliographies, contacts, datasets), governance rules (style guides, coverage…\n\nPaper: https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html\n\nCode: https://github.com/docxology/template_pools_rules_tools",
+      "x": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture\n\nResearch software repositories in monorepo configurations accumulate three categories of shared resources that individual…\n\nhttps://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html"
+    },
+    "post": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture\n\nResearch software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume without re-implementing discovery logic: data pools (bibliographies, contacts, datasets), governance rules (style guides, coverage thresholds, citation schemas), and executable tools (code executors, validators, skill invocations). Without a canonical integration pattern, projects either duplicate discovery logic or silently ignore resources that fail to load — both outcomes degrade reproducibility and collaborative cohesion [Wilson et al 2014, Taschuk and Wilson, 2017].\n\nImplication: In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html\n\nCode: https://github.com/docxology/template_pools_rules_tools",
+    "short_post": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture\n\nResearch software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume…\n\nhttps://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html",
+    "summary": "Research software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume without re-implementing discovery logic: data pools (bibliographies, contacts, datasets), governance rules (style guides, coverage thresholds, citation schemas), and executable tools (code executors, validators, skill invocations). Without a canonical integration pattern, projects either duplicate discovery logic or silently ignore resources that fail to load — both outcomes degrade reproducibility and collaborative cohesion [Wilson et al 2014, Taschuk and Wilson, 2017]. This paper presents template_pools_rules_tools, a meta-project exemplar that demonstrates how a single project can programmatically discover, validate, and exercise all three resource categories with zero tight coupling to any specific resource instance."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries.",
+      "The paper claims typed manifests shift failure detection from runtime to pipeline startup, which it frames as an improvement for reproducibility.",
+      "It proposes a three-level resilience design (resource absence, schema malformation, script absence) so the pipeline reports failures informatively instead of crashing.",
+      "The authors argue a manifest-and-reader pattern avoids the packaging overhead of shared libraries, the lost validation of symlinks, and the setup burden of environment variables.",
+      "Stated limitations include structural-only validation by default, no concurrency handling against parallel writers, and a small-scale design assumption."
+    ],
+    "keywords": [],
+    "methods": [
+      "Four-module reader architecture: fonds_reader, rules_applier, tools_invoker, integration — One Python reader module per resource category (data pools, governance rules, executable tools) plus an orchestrator that runs all three.",
+      "Typed YAML manifests (fonds.yaml, rules.yaml, tools.yaml) for discovery — Each shared resource exposes a typed manifest that its reader uses for discovery and validation; consumers never modify resources.",
+      "Repo-root-relative path resolution and graceful-degradation readers — Paths resolve via pathlib parents[N]; readers check existence, catch yaml.YAMLError, log warnings and return empty values rather than raising.",
+      "{{TOKEN}} injection of runtime statistics into the manuscript — A script hydrates manuscript tokens from integration-run JSON just before pandoc renders, so counts in the prose come from the pipeline.",
+      "Real-file tests (no mocks), property-based tests and a negative control — Nine test files exercise the eight src/ modules with real YAML/BibTeX files; one test monkeypatches the source to prove tokens are live-wired."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026PoolsRulesToolsTemplate190",
+    "doi": "10.5281/zenodo.21298888",
+    "doi_url": "https://doi.org/10.5281/zenodo.21298888",
+    "domain_name": "Active Inference",
+    "num": 190,
+    "title": "Pools, Rules, and Tools: A Template-Integrated Resource Architecture",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

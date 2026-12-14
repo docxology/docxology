@@ -36,7 +36,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.23986504](https://doi.org/10.5281/zenodo.23986504)
 - Artifact DOI: [10.5281/zenodo.23986505](https://doi.org/10.5281/zenodo.23986505)
 - Zenodo record: [https://zenodo.org/records/23986505](https://zenodo.org/records/23986505)
+- Historical local PDF: [Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf](https://docxology.github.io/media/papers/2026_SymposiumPresenterProgram/Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf)
 - Current PDF (Zenodo, version 3.2.0): [Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf](https://zenodo.org/api/records/23986505/files/Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF download: [Active-Inference-Symposium-2026-Presenter-Program-v3.4.0.pdf](https://github.com/ActiveInferenceInstitute/Symposium/releases/download/v3.4.0/Active-Inference-Symposium-2026-Presenter-Program-v3.4.0.pdf)
 - PDF SHA-256: cbb841093377dbeacdae95e8ac035c12be81d41bd59c66bdb6edf679febbf4a8
@@ -49,3 +51,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

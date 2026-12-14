@@ -1,0 +1,7 @@
+A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance
+
+Letter on: "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance". v1 released on December 12, 2023.
+
+Implication: The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box.
+
+Paper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html

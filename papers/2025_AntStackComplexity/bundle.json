@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2025_AntStackComplexity/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_AntStackComplexity",
+    "pdf": "https://docxology.github.io/media/papers/2025_AntStackComplexity/2025_AntStackComplexity.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_AntStackComplexity/images/cover.webp",
+      "papers/2025_AntStackComplexity/images/highlight-1.webp",
+      "papers/2025_AntStackComplexity/images/highlight-2.webp",
+      "papers/2025_AntStackComplexity/images/highlight-3.webp",
+      "papers/2025_AntStackComplexity/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Computational Complexity and Energetics of the Ant Stack",
+      "caption": "Cover page",
+      "path": "papers/2025_AntStackComplexity/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Computational Complexity and Energetics of the Ant Stack, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2025_AntStackComplexity/images/highlight-1.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from Computational Complexity and Energetics of the Ant Stack, page 13",
+        "caption": "Highlight figure · page 13",
+        "path": "papers/2025_AntStackComplexity/images/highlight-2.webp",
+        "source_page": 13
+      },
+      {
+        "alt": "Figure from Computational Complexity and Energetics of the Ant Stack, page 25",
+        "caption": "Highlight figure · page 25",
+        "path": "papers/2025_AntStackComplexity/images/highlight-3.webp",
+        "source_page": 25
+      },
+      {
+        "alt": "Figure from Computational Complexity and Energetics of the Ant Stack, page 32",
+        "caption": "Highlight figure · page 32",
+        "path": "papers/2025_AntStackComplexity/images/highlight-4.webp",
+        "source_page": 32
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_AntStackComplexity/images/cover.webp": "Cover page of Computational Complexity and Energetics of the Ant Stack",
+      "papers/2025_AntStackComplexity/images/highlight-1.webp": "Figure from Computational Complexity and Energetics of the Ant Stack, page 7",
+      "papers/2025_AntStackComplexity/images/highlight-2.webp": "Figure from Computational Complexity and Energetics of the Ant Stack, page 13",
+      "papers/2025_AntStackComplexity/images/highlight-3.webp": "Figure from Computational Complexity and Energetics of the Ant Stack, page 25",
+      "papers/2025_AntStackComplexity/images/highlight-4.webp": "Figure from Computational Complexity and Energetics of the Ant Stack, page 32"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#AntStack",
+      "#ComplexityScience",
+      "#InformationTheory"
+    ],
+    "implications": "Implication: In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Computational%20Complexity%20and%20Energetics%20of%20the%20Ant%20Stack%0A%0AWe%20present%20a%20comprehensive%20computational%20complexity%20and%20energy%20analysis%20framework%20for%20the%20Ant%20Stack%2C%20an%20integrated%20biomimetic%20architecture%20for%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ComputationalComplexityEnergeticsAnt011.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ComputationalComplexityEnergeticsAnt011.html",
+      "x": "https://twitter.com/intent/tweet?text=Computational%20Complexity%20and%20Energetics%20of%20the%20Ant%20Stack%0A%0AWe%20present%20a%20comprehensive%20computational%20complexity%20and%20energy%20analysis%20framework%20for%20the%20Ant%20Stack%2C%20an%20integrated%20biomimetic%20architecture%20for%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ComputationalComplexityEnergeticsAnt011.html"
+    },
+    "platforms": {
+      "bluesky": "Computational Complexity and Energetics of the Ant Stack\n\nWe present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for…\n\nhttps://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
+      "linkedin": "Computational Complexity and Energetics of the Ant Stack\n\nWe present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence. Our investigation employs analytical models for contact dynamics physics, sparse spiking neural networks, and active inference to characterize complexity and energy consumption in real-time embodied systems operating at 100 Hz control frequencies. Energy efficiency has emerged as a critical constraint in embodied AI systems, yet traditional complexity analysis fails to capture the nuanced energy-performance trade-offs inherent in real-world implementations. The Ant Stack represents a biologically-inspired approach to embodied intelligence that requires systematic analysis of its computational and energetic characteristics to inform practical design decisions.\n\nImplication: In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
+      "mastodon": "Computational Complexity and Energetics of the Ant Stack\n\nWe present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
+      "x": "Computational Complexity and Energetics of the Ant Stack\n\nWe present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic…\n\nhttps://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html"
+    },
+    "post": "Computational Complexity and Energetics of the Ant Stack\n\nWe present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence. Our investigation employs analytical models for contact dynamics physics, sparse spiking neural networks, and active inference to characterize complexity and energy consumption in real-time embodied systems operating at 100 Hz control frequencies. Energy efficiency has emerged as a critical constraint in embodied AI systems, yet traditional complexity analysis fails to capture the nuanced energy-performance trade-offs inherent in real-world implementations.\n\nImplication: In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
+    "short_post": "Computational Complexity and Energetics of the Ant Stack\n\nWe present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for…\n\nhttps://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html",
+    "summary": "We present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence. Our investigation employs analytical models for contact dynamics physics, sparse spiking neural networks, and active inference to characterize complexity and energy consumption in real-time embodied systems operating at 100 Hz control frequencies. Energy efficiency has emerged as a critical constraint in embodied AI systems, yet traditional complexity analysis fails to capture the nuanced energy-performance trade-offs inherent in real-world implementations. The Ant Stack represents a biologically-inspired approach to embodied intelligence that requires systematic analysis of its computational and energetic characteristics to inform practical design decisions."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.",
+      "In the energy model, biological sparsity allowed 16× sensory scaling (64 to 1024 channels) with constant energy consumption.",
+      "AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15.",
+      "Modelled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity.",
+      "The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
+    ],
+    "keywords": [
+      "AntStack",
+      "complexity science",
+      "information theory",
+      "complex adaptive systems",
+      "ant colonies",
+      "non-equilibrium thermodynamics"
+    ],
+    "methods": [
+      "Closed-form per-module complexity for AntBody, AntBrain, and AntMind loops — Derives time and space complexity for the body (contact dynamics), brain (sparse spiking network), and mind (active inference planning) loops of the Ant Stack.",
+      "Device-coefficient energy model for compute, memory, spikes, and actuation — Converts workload counts to Joules per decision using assumed coefficients such as 1.0 pJ per FLOP, SRAM/DRAM per-byte costs, and 1.0 aJ per spike.",
+      "Manifest-driven experiments with seeding and bootstrap CIs — Runs scaling sweeps from manifests with seed=123, reporting 1000-sample nonparametric bootstrap intervals and log-log regression fits.",
+      "Comparison against Landauer limit and biological cost of transport — Benchmarks module energies against kT ln 2 per bit and compares the hexapod's cost of transport with values for biological ants."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2025ComputationalComplexityEnergeticsAnt011",
+    "doi": "10.5281/zenodo.17238736",
+    "doi_url": "https://doi.org/10.5281/zenodo.17238736",
+    "domain_name": "Entomology",
+    "num": 11,
+    "title": "Computational Complexity and Energetics of the Ant Stack",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2025
+  }
+}

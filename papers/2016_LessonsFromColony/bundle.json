@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-13T23:57:06Z",
+  "links": {
+    "codebase": null,
+    "full_text": null,
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2016_LessonsFromColony",
+    "pdf": null,
+    "pdf_source": null,
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2016_LessonsFromColony/images/cover.webp",
+      "papers/2016_LessonsFromColony/images/highlight-1.webp",
+      "papers/2016_LessonsFromColony/images/highlight-2.webp",
+      "papers/2016_LessonsFromColony/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Lessons from the colony",
+      "caption": "Cover page",
+      "path": "papers/2016_LessonsFromColony/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Lessons from the colony",
+        "caption": "Highlight figure",
+        "path": "papers/2016_LessonsFromColony/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Lessons from the colony",
+        "caption": "Highlight figure",
+        "path": "papers/2016_LessonsFromColony/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Lessons from the colony",
+        "caption": "Highlight figure",
+        "path": "papers/2016_LessonsFromColony/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2016_LessonsFromColony/images/cover.webp": "Cover page of Lessons from the colony",
+      "papers/2016_LessonsFromColony/images/highlight-1.webp": "Figure from Lessons from the colony",
+      "papers/2016_LessonsFromColony/images/highlight-2.webp": "Figure from Lessons from the colony",
+      "papers/2016_LessonsFromColony/images/highlight-3.webp": "Figure from Lessons from the colony"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#Ants",
+      "#UrbanEcology",
+      "#Biomimicry"
+    ],
+    "implications": "Implication: Ant nests use passive thermal gradients rather than powered air handling.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Lessons%20from%20the%20colony%0A%0AA%20short%20Science%20essay%20drawing%20design%20lessons%20for%20cities%20from%20the%20architecture%2C%20collective%20behavior%2C%20hygiene%2C%20and%20brood%20care%20of%20ant%20colonies.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016LessonsFromColony155.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016LessonsFromColony155.html",
+      "x": "https://twitter.com/intent/tweet?text=Lessons%20from%20the%20colony%0A%0AA%20short%20Science%20essay%20drawing%20design%20lessons%20for%20cities%20from%20the%20architecture%2C%20collective%20behavior%2C%20hygiene%2C%20and%20brood%20care%20of%20ant%20colonies.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016LessonsFromColony155.html"
+    },
+    "platforms": {
+      "bluesky": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nhttps://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+      "linkedin": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nImplication: Ant nests use passive thermal gradients rather than powered air handling.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+      "mastodon": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+      "x": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nhttps://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html"
+    },
+    "post": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nImplication: Ant nests use passive thermal gradients rather than powered air handling.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+    "short_post": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nhttps://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+    "summary": "A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "Ant nests use passive thermal gradients rather than powered air handling.",
+      "High-density ant groups escape through a liquid-to-glass transition, unlike human crowds that jam.",
+      "Communal brood care is presented as a model for shared rearing."
+    ],
+    "keywords": [
+      "ants",
+      "urban ecology",
+      "biomimicry",
+      "collective behavior",
+      "thermal regulation",
+      "public health",
+      "brood care"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2016LessonsFromColony155",
+    "doi": null,
+    "doi_url": null,
+    "domain_name": "Entomology",
+    "num": 155,
+    "title": "Lessons from the colony",
+    "type": "Paper",
+    "venue": "Science",
+    "year": 2016
+  }
+}

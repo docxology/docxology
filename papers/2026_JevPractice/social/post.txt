@@ -1,0 +1,9 @@
+daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation
+
+daf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence. This release adds an explicitly bounded native OpenRouter execution contract for TypeSafe Jev, a separately defined Perplexity Decisions contract, and prospective interleaved native-model comparison protocols. The selected native hosted evidence contains 12 successful capability calls, including complete 77-way BANKING77 and 151-way CLINC option vocabularies, with reported billing of USD 0.000556920. These capability checks establish endpoint and task support; they do not establish dataset accuracy or calibrated probability meaning.
+
+Implication: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.
+
+Paper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html
+
+Code: https://github.com/docxology/daf-jev

@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_FarmWorks/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_FarmWorks",
+    "pdf": "https://docxology.github.io/media/papers/2024_FarmWorks/2024_FarmWorks.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2024_FarmWorks/images/cover.webp",
+      "papers/2024_FarmWorks/images/highlight-1.webp",
+      "papers/2024_FarmWorks/images/highlight-2.webp",
+      "papers/2024_FarmWorks/images/highlight-3.webp",
+      "papers/2024_FarmWorks/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+      "caption": "Cover page",
+      "path": "papers/2024_FarmWorks/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from FarmWorks: Decentralized AI Agents for Personalized Solutions, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2024_FarmWorks/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 2 of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2024_FarmWorks/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 4 of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+        "caption": "Page screenshot · page 4",
+        "path": "papers/2024_FarmWorks/images/highlight-3.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Page 8 of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+        "caption": "Page screenshot · page 8",
+        "path": "papers/2024_FarmWorks/images/highlight-4.webp",
+        "source_page": 8
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2024_FarmWorks/images/cover.webp": "Cover page of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+      "papers/2024_FarmWorks/images/highlight-1.webp": "Figure from FarmWorks: Decentralized AI Agents for Personalized Solutions, page 2",
+      "papers/2024_FarmWorks/images/highlight-2.webp": "Page 2 of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+      "papers/2024_FarmWorks/images/highlight-3.webp": "Page 4 of FarmWorks: Decentralized AI Agents for Personalized Solutions",
+      "papers/2024_FarmWorks/images/highlight-4.webp": "Page 8 of FarmWorks: Decentralized AI Agents for Personalized Solutions"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#FarmWorks",
+      "#DecentralizedAI",
+      "#PrecisionAgriculture"
+    ],
+    "implications": "Implication: Proposes FarmWorks, an open-source decentralized platform for human-AI interaction in agriculture intended to resist power concentration from centralized AI.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=FarmWorks%3A%20Decentralized%20AI%20Agents%20for%20Personalized%20Solutions%0A%0AProject%20description%20submitted%20as%20part%20of%20application%20to%20Future%20of%20Life%20Institute%20-%20How%20to%20mitigate%20AI-driven%20power%20concentration%20Climate%20change%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FarmWorksDecentralizedAIAgents035.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FarmWorksDecentralizedAIAgents035.html",
+      "x": "https://twitter.com/intent/tweet?text=FarmWorks%3A%20Decentralized%20AI%20Agents%20for%20Personalized%20Solutions%0A%0AProject%20description%20submitted%20as%20part%20of%20application%20to%20Future%20of%20Life%20Institute%20-%20How%20to%20mitigate%20AI-driven%20power%20concentration%20Climate%20change%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FarmWorksDecentralizedAIAgents035.html"
+    },
+    "platforms": {
+      "bluesky": "FarmWorks: Decentralized AI Agents for Personalized Solutions\n\nProject description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change…\n\nhttps://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html",
+      "linkedin": "FarmWorks: Decentralized AI Agents for Personalized Solutions\n\nProject description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions. Small farmers increasingly rely on technical assistance, which is becoming centralized, dominated by large agricultural corporations and governments imposing sophisticated pre-designated solutions. As AI proliferates within these centralized solutions, diseases mitigation methods, climate credits, government subsidies, and regulations risk monopolizing farmers' activities. This tendency, amplified by AI development, threatens to undermine farmers' autonomy and limit their ability to make independent decisions, converting them into consumers of centralized technological solutions.\n\nImplication: Proposes FarmWorks, an open-source decentralized platform for human-AI interaction in agriculture intended to resist power concentration from centralized AI.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html",
+      "mastodon": "FarmWorks: Decentralized AI Agents for Personalized Solutions\n\nProject description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html",
+      "x": "FarmWorks: Decentralized AI Agents for Personalized Solutions\n\nProject description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power…\n\nhttps://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html"
+    },
+    "post": "FarmWorks: Decentralized AI Agents for Personalized Solutions\n\nProject description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions. Small farmers increasingly rely on technical assistance, which is becoming centralized, dominated by large agricultural corporations and governments imposing sophisticated pre-designated solutions. As AI proliferates within these centralized solutions, diseases mitigation methods, climate credits, government subsidies, and regulations risk monopolizing farmers' activities. This tendency, amplified by AI development, threatens to undermine farmers' autonomy and limit their ability to make independent decisions, converting them into consumers of centralized technological solutions.\n\nImplication: Proposes FarmWorks, an open-source decentralized platform for human-AI interaction in agriculture intended to resist power concentration from centralized AI.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html",
+    "short_post": "FarmWorks: Decentralized AI Agents for Personalized Solutions\n\nProject description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change…\n\nhttps://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html",
+    "summary": "Project description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions. Small farmers increasingly rely on technical assistance, which is becoming centralized, dominated by large agricultural corporations and governments imposing sophisticated pre-designated solutions. As AI proliferates within these centralized solutions, diseases mitigation methods, climate credits, government subsidies, and regulations risk monopolizing farmers' activities. This tendency, amplified by AI development, threatens to undermine farmers' autonomy and limit their ability to make independent decisions, converting them into consumers of centralized technological solutions."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "Proposes FarmWorks, an open-source decentralized platform for human-AI interaction in agriculture intended to resist power concentration from centralized AI.",
+      "Argues that Active Inference models in RxInfer.jl can be more computationally efficient and interpretable than deep or reinforcement learning for decentralized settings.",
+      "Sets as a core design principle a coherent but flexible coupling between users' self-models and FarmWorks, and between users.",
+      "Organizes the work into six work packages over a two-year timeline with stated evaluation metrics and risk mitigations."
+    ],
+    "keywords": [
+      "FarmWorks",
+      "decentralized AI",
+      "precision agriculture",
+      "Active Inference",
+      "sensor networks",
+      "edge computing",
+      "farmer autonomy",
+      "sustainable agriculture",
+      "IoT",
+      "community-driven innovation"
+    ],
+    "methods": [
+      "Planned on-site sensor network (Vin-Q/ROMI) over 4G, 5G and LoRa — WP1 proposes solar-powered sensors measuring soil and climate variables, with pilot installation in 20 Vin-Q fields in Catalonia.",
+      "Farm-local data processing with optional sharing of model updates only — WP2 proposes per-farm instances where training data stays local and only model updates may be shared into a larger model.",
+      "Active Inference generative models built with RxInfer.jl — WP4 plans variational/expected free energy models, including wine-grape epidemiological and intervention models, implemented in RxInfer.jl.",
+      "Telegram-based virtual assistant optionally using local open-source LLMs — WP3 proposes a chat-bot interface to each farm's personalized knowledge database, with custom alerts and recommendations.",
+      "QR/NFC embodied permission transfer for a data-sharing social network — WP5 proposes simple QR code or NFC exchanges to grant data access between farmers within existing networks of trust."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Baulin, Vladimir",
+      "Vyatkin, Alex",
+      "GUÉNIN—CARLUT, Avel",
+      "Friedman, Daniel",
+      "Bolt, John",
+      "Falkenstein, Stefan",
+      "Jassal, Parishrut",
+      "Trois, Celio",
+      "Minchin, Jonathan"
+    ],
+    "citation_key": "Friedman2024FarmWorksDecentralizedAIAgents035",
+    "doi": "10.5281/zenodo.13754585",
+    "doi_url": "https://doi.org/10.5281/zenodo.13754585",
+    "domain_name": "Cognitive Security",
+    "num": 35,
+    "title": "FarmWorks: Decentralized AI Agents for Personalized Solutions",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2024
+  }
+}

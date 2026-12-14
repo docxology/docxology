@@ -1,17 +1,44 @@
-# A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
 
-**Daniel Ari Friedman** (2026) · Methods manuscript · Public release v0.1.0
+# 💻 A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
 
-The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
+**Daniel Ari Friedman** (2026) · *GitHub Releases*
 
-## Read the manuscript
+---
 
-The public release appeared on November 28, 2026. The reader's cover is dated November 26, 2026. The reader archive contains the 43-page PDF and an HTML edition. [Release](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) · [Reader archive](https://raw.githubusercontent.com/docxology/template_advanced_literature_review/e3357b313b13b1a52c7d1b1af04a1d47a58cf513/template_advanced_literature_review-v0.1.0-readers.tar.gz)
+## Abstract
 
-The reader was built from a pinned source revision. Its title page names Daniel Ari Friedman and gives DOI status as forthcoming. The release URL identifies the manuscript for citation. [Verified source](https://github.com/docxology/template_advanced_literature_review/tree/9c291fdddd8fef5b01bf624f8fb6774432a14779) · [Title-page and checksum evidence](authorship-evidence.md)
+> The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
+
+## Keywords
+
+`literature review` · `evidence provenance` · `exoplanet atmospheres` · `reproducible research` · `synthetic data`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+_No paper-specific findings have been summarized yet; see the abstract and the full text._
+
+## Artifacts
+
+- GitHub repository: [docxology/template_advanced_literature_review](https://github.com/docxology/template_advanced_literature_review)
+- GitHub release: [v0.1.0](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0)
+- PDF SHA-256: 33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f
 
 ## Citation
 
-> Friedman, D. A. (2026). *A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres* (Version 0.1.0) [Methods manuscript]. [GitHub release](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0)
+> Daniel Ari Friedman (2026). *A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres*. GitHub Releases.
 
-The release license is [CC BY 4.0](https://github.com/docxology/template_advanced_literature_review/blob/v0.1.0/LICENSE). [Full bibliography](../../pages/BIBLIOGRAPHY.md)
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

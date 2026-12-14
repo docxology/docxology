@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/FOLIO",
+    "full_text": "https://docxology.github.io/media/papers/2026_FOLIO/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FOLIO",
+    "pdf": "https://zenodo.org/api/records/24803915/files/FOLIO-Manuscript.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--folio.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_FOLIO/images/cover.webp",
+      "papers/2026_FOLIO/images/highlight-1.webp",
+      "papers/2026_FOLIO/images/highlight-2.webp",
+      "papers/2026_FOLIO/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of FOLIO for Exact Citation and Traceable Review",
+      "caption": "Cover page",
+      "path": "papers/2026_FOLIO/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of FOLIO for Exact Citation and Traceable Review",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_FOLIO/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 48 of FOLIO for Exact Citation and Traceable Review",
+        "caption": "Page screenshot · page 48",
+        "path": "papers/2026_FOLIO/images/highlight-2.webp",
+        "source_page": 48
+      },
+      {
+        "alt": "Page 96 of FOLIO for Exact Citation and Traceable Review",
+        "caption": "Page screenshot · page 96",
+        "path": "papers/2026_FOLIO/images/highlight-3.webp",
+        "source_page": 96
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_FOLIO/images/cover.webp": "Cover page of FOLIO for Exact Citation and Traceable Review",
+      "papers/2026_FOLIO/images/highlight-1.webp": "Page 2 of FOLIO for Exact Citation and Traceable Review",
+      "papers/2026_FOLIO/images/highlight-2.webp": "Page 48 of FOLIO for Exact Citation and Traceable Review",
+      "papers/2026_FOLIO/images/highlight-3.webp": "Page 96 of FOLIO for Exact Citation and Traceable Review"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ExactCitation",
+      "#Provenance",
+      "#ScholarlyAnnotation"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=FOLIO%20for%20Exact%20Citation%20and%20Traceable%20Review%0A%0AThe%20preprint%20introduces%20the%20Frame-Oriented%20Library%20of%20Inquiry%20Objects%2C%20a%20local-first%20library%20for%20binding%20quotations%20to%20versioned%20documents%20and%20tracing%20evidence%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FOLIOExactCitationTraceable247.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FOLIOExactCitationTraceable247.html",
+      "x": "https://twitter.com/intent/tweet?text=FOLIO%20for%20Exact%20Citation%20and%20Traceable%20Review%0A%0AThe%20preprint%20introduces%20the%20Frame-Oriented%20Library%20of%20Inquiry%20Objects%2C%20a%20local-first%20library%20for%20binding%20quotations%20to%20versioned%20documents%20and%20tracing%20evidence%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FOLIOExactCitationTraceable247.html"
+    },
+    "platforms": {
+      "bluesky": "FOLIO for Exact Citation and Traceable Review\n\nThe preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and…\n\nhttps://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html",
+      "linkedin": "FOLIO for Exact Citation and Traceable Review\n\nThe preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html\n\nCode: https://github.com/docxology/FOLIO",
+      "mastodon": "FOLIO for Exact Citation and Traceable Review\n\nThe preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html\n\nCode: https://github.com/docxology/FOLIO",
+      "x": "FOLIO for Exact Citation and Traceable Review\n\nThe preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and…\n\nhttps://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html"
+    },
+    "post": "FOLIO for Exact Citation and Traceable Review\n\nThe preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html\n\nCode: https://github.com/docxology/FOLIO",
+    "short_post": "FOLIO for Exact Citation and Traceable Review\n\nThe preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and…\n\nhttps://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html",
+    "summary": "The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "exact citation",
+      "provenance",
+      "scholarly annotation",
+      "P3IF",
+      "research software"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026FOLIOExactCitationTraceable247",
+    "doi": "10.5281/zenodo.24803914",
+    "doi_url": "https://doi.org/10.5281/zenodo.24803914",
+    "domain_name": "Computational",
+    "num": 247,
+    "title": "FOLIO for Exact Citation and Traceable Review",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

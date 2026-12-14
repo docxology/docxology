@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_template",
+    "full_text": "https://docxology.github.io/media/papers/2026_TemplateApproachReproducible/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_TemplateApproachReproducible",
+    "pdf": "https://zenodo.org/api/records/24987671/files/Friedman_2026_Template_ca30ec30.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--template_template.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_TemplateApproachReproducible/images/cover.webp",
+      "papers/2026_TemplateApproachReproducible/images/highlight-1.webp",
+      "papers/2026_TemplateApproachReproducible/images/highlight-2.webp",
+      "papers/2026_TemplateApproachReproducible/images/highlight-3.webp",
+      "papers/2026_TemplateApproachReproducible/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A template/ approach to Reproducible Generative Research",
+      "caption": "Cover page",
+      "path": "papers/2026_TemplateApproachReproducible/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_TemplateApproachReproducible/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_TemplateApproachReproducible/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research, page 25",
+        "caption": "Highlight figure · page 25",
+        "path": "papers/2026_TemplateApproachReproducible/images/highlight-3.webp",
+        "source_page": 25
+      },
+      {
+        "alt": "Figure from A template/ approach to Reproducible Generative Research, page 25",
+        "caption": "Highlight figure · page 25",
+        "path": "papers/2026_TemplateApproachReproducible/images/highlight-4.webp",
+        "source_page": 25
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_TemplateApproachReproducible/images/cover.webp": "Cover page of A template/ approach to Reproducible Generative Research",
+      "papers/2026_TemplateApproachReproducible/images/highlight-1.webp": "Figure from A template/ approach to Reproducible Generative Research, page 1",
+      "papers/2026_TemplateApproachReproducible/images/highlight-2.webp": "Figure from A template/ approach to Reproducible Generative Research, page 1",
+      "papers/2026_TemplateApproachReproducible/images/highlight-3.webp": "Figure from A template/ approach to Reproducible Generative Research, page 25",
+      "papers/2026_TemplateApproachReproducible/images/highlight-4.webp": "Figure from A template/ approach to Reproducible Generative Research, page 25"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ReproducibleResearch",
+      "#InfrastructureAsCode",
+      "#Steganography"
+    ],
+    "implications": "Implication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20template%2F%20approach%20to%20Reproducible%20Generative%20Research%0A%0AThe%20reproducibility%20problem%20in%20computational%20research%20is%20partly%20structural%3A%20research%20artifacts%20are%20often%20distributed%20across%20editors%2C%20notebooks%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative123.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative123.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20template%2F%20approach%20to%20Reproducible%20Generative%20Research%0A%0AThe%20reproducibility%20problem%20in%20computational%20research%20is%20partly%20structural%3A%20research%20artifacts%20are%20often%20distributed%20across%20editors%2C%20notebooks%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative123.html"
+    },
+    "platforms": {
+      "bluesky": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks,…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html",
+      "linkedin": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.\n\nImplication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
+      "mastodon": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
+      "x": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html"
+    },
+    "post": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.\n\nImplication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
+    "short_post": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks,…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html",
+    "summary": "The reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.",
+      "The manuscript was itself produced by the pipeline it describes, with metrics injected from repository introspection.",
+      "The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.",
+      "States that the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures.",
+      "Acknowledges the pipeline is single-machine, without native distributed execution, where Snakemake, Nextflow and CWL are superior."
+    ],
+    "keywords": [
+      "reproducible research",
+      "infrastructure-as-code",
+      "steganography",
+      "cryptographic provenance",
+      "LaTeX rendering",
+      "modular infrastructure",
+      "publication integrity",
+      "zero-mock testing",
+      "thin orchestrator",
+      "two-layer architecture",
+      "FAIR4RS",
+      "research software engineering"
+    ],
+    "methods": [
+      "Two-Layer Architecture separating shared infrastructure from project workspaces — Describes a repository design where N independent research projects share infrastructure packages without coupling to each other.",
+      "YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX rendering — Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.",
+      "Zero-Mock testing policy with 90% project and 60% infrastructure coverage gates — Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.",
+      "Feature comparison against nine peer tools across fourteen dimensions — Compares template/ with workflow managers, literate-programming systems, DVC, Overleaf and OpenAI Prism on enforcement features.",
+      "Multi-project pipeline runs measuring coverage, timing, integrity and watermarking — Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings."
+    ],
+    "related_software": [
+      "docxology/template_template"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026TemplateApproachReproducibleGenerative123",
+    "doi": "10.5281/zenodo.20419007",
+    "doi_url": "https://doi.org/10.5281/zenodo.20419007",
+    "domain_name": "Computational",
+    "num": 123,
+    "title": "A template/ approach to Reproducible Generative Research",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

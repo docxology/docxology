@@ -1,0 +1,9 @@
+SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
+
+For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber.
+
+Implication: On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html
+
+Code: https://github.com/docxology/SEMWEFT

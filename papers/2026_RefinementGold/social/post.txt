@@ -1,0 +1,9 @@
+Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition
+
+This template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay. Its purity and karat vocabulary summarizes configured local validation states rather than external manuscript quality. The deposited edition reports its own contribution checks; external empirical validation of manuscript-quality metrics remains future work, and this catalog review does not rerun the pipeline.
+
+Implication: The reported purity value is a local descriptive validation state, not an externally validated quality measurement.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html
+
+Code: https://github.com/docxology/template_gold_refinement

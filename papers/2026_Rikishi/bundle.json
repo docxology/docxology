@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/rikishi",
+    "full_text": "https://docxology.github.io/media/papers/2026_Rikishi/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_Rikishi",
+    "pdf": "https://zenodo.org/api/records/23987671/files/rikishi-1.1.0-paper.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--rikishi.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_Rikishi/images/cover.webp",
+      "papers/2026_Rikishi/images/highlight-1.webp",
+      "papers/2026_Rikishi/images/highlight-2.webp",
+      "papers/2026_Rikishi/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology",
+      "caption": "Cover page",
+      "path": "papers/2026_Rikishi/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_Rikishi/images/highlight-1.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_Rikishi/images/highlight-2.webp",
+        "source_page": 16
+      },
+      {
+        "alt": "Figure from Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology, page 27",
+        "caption": "Highlight figure · page 27",
+        "path": "papers/2026_Rikishi/images/highlight-3.webp",
+        "source_page": 27
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_Rikishi/images/cover.webp": "Cover page of Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology",
+      "papers/2026_Rikishi/images/highlight-1.webp": "Figure from Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology, page 15",
+      "papers/2026_Rikishi/images/highlight-2.webp": "Figure from Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology, page 16",
+      "papers/2026_Rikishi/images/highlight-3.webp": "Figure from Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology, page 27"
+    },
+    "hashtags": [
+      "#Computational",
+      "#SUMO",
+      "#SUOKIF",
+      "#Ontology"
+    ],
+    "implications": "Implication: Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Rikishi%3A%20Reproducible%20operation%20and%20analysis%20of%20the%20Suggested%20Upper%20Merged%20Ontology%0A%0AThe%20Suggested%20Upper%20Merged%20Ontology%20%28SUMO%29%20supplies%20general%20categories%2C%20relations%20and%20axioms%20for%20knowledge%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RikishiReproducibleOperationAnalysis236.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RikishiReproducibleOperationAnalysis236.html",
+      "x": "https://twitter.com/intent/tweet?text=Rikishi%3A%20Reproducible%20operation%20and%20analysis%20of%20the%20Suggested%20Upper%20Merged%20Ontology%0A%0AThe%20Suggested%20Upper%20Merged%20Ontology%20%28SUMO%29%20supplies%20general%20categories%2C%20relations%20and%20axioms%20for%20knowledge%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RikishiReproducibleOperationAnalysis236.html"
+    },
+    "platforms": {
+      "bluesky": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology\n\nThe Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge…\n\nhttps://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html",
+      "linkedin": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology\n\nThe Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation. Its source language, Standard Upper Ontology Knowledge Interchange Format (SUO-KIF), and its reasoning environment, Sigma Knowledge Engineering Environment (KEE), have different roles. Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence. This paper asks how that infrastructure can make a scientific modeling connection inspectable.\n\nImplication: Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html\n\nCode: https://github.com/docxology/rikishi",
+      "mastodon": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology\n\nThe Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html\n\nCode: https://github.com/docxology/rikishi",
+      "x": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology\n\nThe Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for…\n\nhttps://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html"
+    },
+    "post": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology\n\nThe Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation. Its source language, Standard Upper Ontology Knowledge Interchange Format (SUO-KIF), and its reasoning environment, Sigma Knowledge Engineering Environment (KEE), have different roles. Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence. This paper asks how that infrastructure can make a scientific modeling connection inspectable.\n\nImplication: Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html\n\nCode: https://github.com/docxology/rikishi",
+    "short_post": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology\n\nThe Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge…\n\nhttps://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html",
+    "summary": "The Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation. Its source language, Standard Upper Ontology Knowledge Interchange Format (SUO-KIF), and its reasoning environment, Sigma Knowledge Engineering Environment (KEE), have different roles. Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence. This paper asks how that infrastructure can make a scientific modeling connection inspectable."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.",
+      "Permutation and rescaling invariance tests keep absolute posterior errors within declared 1e-12 ordinary and 1e-10 extreme tolerances without equating numerical checks with FOL axiomatization.",
+      "The workbench explicitly separates active logical axioms from explanatory documentation strings and does not claim full SUMO consistency or an automated SUMO-to-Lean preservation theorem."
+    ],
+    "keywords": [
+      "SUMO",
+      "SUO-KIF",
+      "ontology",
+      "automated theorem proving",
+      "Lean",
+      "Free Energy Principle",
+      "finite probability",
+      "reproducible research",
+      "provenance",
+      "Active Inference"
+    ],
+    "methods": [
+      "Source-bound SUO-KIF ontology inspection and FOL theorem prover integration — Connects SUMO SUO-KIF axioms and Sigma KEE / E and Vampire first-order logic runs to explicit provenance records distinguishing documentation assertions from active logical formulas.",
+      "Shared finite witness bridging ontology, Lean formalization, and numerical simulation — Binds one explicitly specified probability model across SUO-KIF expressions, pinned FEP_Formal Lean statements, exact finite arithmetic checks, and permutation/rescaling controls."
+    ],
+    "related_software": [
+      "docxology/rikishi"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026RikishiReproducibleOperationAnalysis236",
+    "doi": "10.5281/zenodo.23987670",
+    "doi_url": "https://doi.org/10.5281/zenodo.23987670",
+    "domain_name": "Computational",
+    "num": 236,
+    "title": "Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

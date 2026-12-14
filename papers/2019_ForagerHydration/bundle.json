@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2019_ForagerHydration/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2019_ForagerHydration",
+    "pdf": "https://docxology.github.io/media/papers/2019_ForagerHydration/2019_ForagerHydration.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2019_ForagerHydration/images/cover.webp",
+      "papers/2019_ForagerHydration/images/highlight-1.webp",
+      "papers/2019_ForagerHydration/images/highlight-2.webp",
+      "papers/2019_ForagerHydration/images/highlight-3.webp",
+      "papers/2019_ForagerHydration/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
+      "caption": "Cover page",
+      "path": "papers/2019_ForagerHydration/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2019_ForagerHydration/images/highlight-1.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2019_ForagerHydration/images/highlight-2.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2019_ForagerHydration/images/highlight-3.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2019_ForagerHydration/images/highlight-4.webp",
+        "source_page": 7
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2019_ForagerHydration/images/cover.webp": "Cover page of The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
+      "papers/2019_ForagerHydration/images/highlight-1.webp": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 4",
+      "papers/2019_ForagerHydration/images/highlight-2.webp": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 5",
+      "papers/2019_ForagerHydration/images/highlight-3.webp": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 6",
+      "papers/2019_ForagerHydration/images/highlight-4.webp": "Figure from The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior, page 7"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#PogonomyrmexBarbatus",
+      "#DesiccationPhysiology",
+      "#ForagingBehavior"
+    ],
+    "implications": "Implication: Pooled across five colonies, hydrated ants made 1.18-fold more foraging trips than unhydrated nestmates (paired Wilcoxon p = 0.0006).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20physiology%20of%20forager%20hydration%20and%20variation%20among%20harvester%20ant%20%28Pogonomyrmex%20barbatus%29%20colonies%20in%20collective%20foraging%20behavior%0A%0ARed%20harvester%20ant%20colonies%20must%20spend%20water%20to%20obtain%20water%3A%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2019PhysiologyForagerHydrationVariation095.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2019PhysiologyForagerHydrationVariation095.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20physiology%20of%20forager%20hydration%20and%20variation%20among%20harvester%20ant%20%28Pogonomyrmex%20barbatus%29%20colonies%20in%20collective%20foraging%20behavior%0A%0ARed%20harvester%20ant%20colonies%20must%20spend%20water%20to%20obtain%20water%3A%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2019PhysiologyForagerHydrationVariation095.html"
+    },
+    "platforms": {
+      "bluesky": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior\n\nRed harvester ant colonies must spend water to obtain water:…\n\nhttps://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html",
+      "linkedin": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior\n\nRed harvester ant colonies must spend water to obtain water: colonies lose water as workers forage outside the nest, and gain water through seeds collected.\n\nImplication: Pooled across five colonies, hydrated ants made 1.18-fold more foraging trips than unhydrated nestmates (paired Wilcoxon p = 0.0006).\n\nPaper: https://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html",
+      "mastodon": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior\n\nRed harvester ant colonies must spend water to obtain water: colonies lose water as workers forage outside the nest, and gain water through seeds collected.\n\nPaper: https://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html",
+      "x": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior\n\nRed harvester ant colonies must spend water to…\n\nhttps://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html"
+    },
+    "post": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior\n\nRed harvester ant colonies must spend water to obtain water: colonies lose water as workers forage outside the nest, and gain water through seeds collected.\n\nImplication: Pooled across five colonies, hydrated ants made 1.18-fold more foraging trips than unhydrated nestmates (paired Wilcoxon p = 0.0006).\n\nPaper: https://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html",
+    "short_post": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior\n\nRed harvester ant colonies must spend water to obtain water:…\n\nhttps://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html",
+    "summary": "Red harvester ant colonies must spend water to obtain water: colonies lose water as workers forage outside the nest, and gain water through seeds collected."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "Pooled across five colonies, hydrated ants made 1.18-fold more foraging trips than unhydrated nestmates (paired Wilcoxon p = 0.0006).",
+      "The hydration effect on foraging grew with desiccation risk (VPD), with a quadratic model fitting better than linear, supporting a non-linear effect.",
+      "Foragers from colonies that reduce foraging in dry conditions lost water faster and reached morbidity and death sooner, without differing in total or critical water content.",
+      "Surprisingly, colonies with offspring colonies had foragers with lower desiccation tolerance, which the authors suggest may reflect more cautious, water-conserving foraging.",
+      "The authors infer that an ant's threshold response to olfactory interactions that trigger foraging is influenced by its current hydration level."
+    ],
+    "keywords": [
+      "Pogonomyrmex barbatus",
+      "desiccation physiology",
+      "foraging behavior",
+      "water balance",
+      "colony variation",
+      "collective behavior",
+      "behavioral ecology",
+      "reproductive fitness"
+    ],
+    "methods": [
+      "Field hydration manipulation of marked P. barbatus foragers — Foragers from five colonies were cold-anesthetized, paint-marked by treatment, given 0.2 μL water or none, returned to the nest, and their next-day foraging trips counted.",
+      "Vapor Pressure Deficit regression of hydrated/unhydrated trip ratio — Field temperature and humidity (iButton) were combined into VPD and regressed (linear vs quadratic, AIC/ANOVA) against the ratio of hydrated to unhydrated trips.",
+      "Laboratory desiccation assays on 74 foragers from 24 colonies — Ants were held over Drierite at about 40 °C and weighed every 20 minutes, recording time to morbidity and death, blinded, to derive water loss rates and water contents.",
+      "Colony grouping by offspring success and foraging regulation — Colonies were classified by prior parentage-analysis offspring status and by whether they reduce foraging in dry conditions, then compared with Wilcoxon and Chi-square tests.",
+      "PCA of five water-loss physiology measures — Principal Component Analysis (factoextra in R) on water contents, times to morbidity and death, and area-independent water loss rate."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel A.",
+      "Greene, Michael J.",
+      "Gordon, Deborah M."
+    ],
+    "citation_key": "Friedman2019PhysiologyForagerHydrationVariation095",
+    "doi": "10.1038/s41598-019-41586-3",
+    "doi_url": "https://doi.org/10.1038/s41598-019-41586-3",
+    "domain_name": "Entomology",
+    "num": 95,
+    "title": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
+    "type": "Paper",
+    "venue": "Scientific Reports",
+    "year": 2019
+  }
+}

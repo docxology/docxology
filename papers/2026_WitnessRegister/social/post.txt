@@ -1,0 +1,9 @@
+The Witness Register: Co-Registration Without Aggregation
+
+The selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture. The text distinguishes intake shape checks from truth checks, notes that the chain tip needs an external anchor, and denies that its posture supplies a decision or permission. These are manuscript-reported design boundaries, not newly executed software guarantees.
+
+Implication: The manuscript explicitly distinguishes intake shape validation from a truth check.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html
+
+Code: https://github.com/docxology/witness_register

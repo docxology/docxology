@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2025_ConCatEnate2/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_ConCatEnate2",
+    "pdf": "https://docxology.github.io/media/papers/2025_ConCatEnate2/catpilot.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_ConCatEnate2/images/cover.webp",
+      "papers/2025_ConCatEnate2/images/highlight-1.webp",
+      "papers/2025_ConCatEnate2/images/highlight-2.webp",
+      "papers/2025_ConCatEnate2/images/highlight-3.webp",
+      "papers/2025_ConCatEnate2/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Con-cat-enate: pilot overview",
+      "caption": "Cover page",
+      "path": "papers/2025_ConCatEnate2/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Con-cat-enate: pilot overview, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2025_ConCatEnate2/images/highlight-1.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Page 2 of Con-cat-enate: pilot overview",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2025_ConCatEnate2/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 17 of Con-cat-enate: pilot overview",
+        "caption": "Page screenshot · page 17",
+        "path": "papers/2025_ConCatEnate2/images/highlight-3.webp",
+        "source_page": 17
+      },
+      {
+        "alt": "Page 33 of Con-cat-enate: pilot overview",
+        "caption": "Page screenshot · page 33",
+        "path": "papers/2025_ConCatEnate2/images/highlight-4.webp",
+        "source_page": 33
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_ConCatEnate2/images/cover.webp": "Cover page of Con-cat-enate: pilot overview",
+      "papers/2025_ConCatEnate2/images/highlight-1.webp": "Figure from Con-cat-enate: pilot overview, page 3",
+      "papers/2025_ConCatEnate2/images/highlight-2.webp": "Page 2 of Con-cat-enate: pilot overview",
+      "papers/2025_ConCatEnate2/images/highlight-3.webp": "Page 17 of Con-cat-enate: pilot overview",
+      "papers/2025_ConCatEnate2/images/highlight-4.webp": "Page 33 of Con-cat-enate: pilot overview"
+    },
+    "hashtags": [
+      "#GeneticsBiomedical"
+    ],
+    "implications": "Implication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Con-cat-enate%3A%20pilot%20overview%0A%0AShort%20overview%20of%20the%20concatenate%20amateur%20cat%20Combined%20with%20Beacons%20Bevcyc%20and%20demo%200.01%20plan%E2%80%A6%20Con-cat-enate%3A%20pilot%20overview%20is%20a%20Paper%20in%20the%20Genetics%20%26%20Biomedical%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnatePilot133.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnatePilot133.html",
+      "x": "https://twitter.com/intent/tweet?text=Con-cat-enate%3A%20pilot%20overview%0A%0AShort%20overview%20of%20the%20concatenate%20amateur%20cat%20Combined%20with%20Beacons%20Bevcyc%20and%20demo%200.01%20plan%E2%80%A6%20Con-cat-enate%3A%20pilot%20overview%20is%20a%20Paper%20in%20the%20Genetics%20%26%20Biomedical%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnatePilot133.html"
+    },
+    "platforms": {
+      "bluesky": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+      "linkedin": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nImplication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+      "mastodon": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+      "x": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html"
+    },
+    "post": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nImplication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+    "short_post": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+    "summary": "Short overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain."
+  },
+  "structured": {
+    "domain_name": "Genetics & Biomedical",
+    "findings": [
+      "The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
+      "The authors state the methods are currently handwritten and optimization is still in progress.",
+      "The authors state they lack a consistent automated formula but believe they can produce a full behavior table for any requested video or activity."
+    ],
+    "keywords": [],
+    "methods": [
+      "Proposed decomposable action-sequence cat agent with ROS-style checkpoints — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.",
+      "BEACONS: pulse-and-response-table emulation of a social cortex — Tagged objects are assigned pulses with a response table so the cat can decide how to respond, hedge or prepare toward each object.",
+      "BEV-CYC: inherited-then-learned chains of decomposable behavior nodes — Behavioral drives are represented as node chains, hardcoded from birth and then edited by learning, decomposed down to muscle-tension decisions.",
+      "Time-limited SIM resolution with 'quickcalc' free-energy shortcuts — Each simulation is resolved within a time limit and updates parameters; low-novelty SIM types are converted to quickcalc formulas over a free-energy range."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "djuwidja, andrew",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2025ConCatEnatePilot133",
+    "doi": "10.5281/zenodo.14737042",
+    "doi_url": "https://doi.org/10.5281/zenodo.14737042",
+    "domain_name": "Genetics & Biomedical",
+    "num": 133,
+    "title": "Con-cat-enate: pilot overview",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2025
+  }
+}

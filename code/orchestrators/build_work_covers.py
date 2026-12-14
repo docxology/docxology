@@ -38,6 +38,7 @@ from docxology_tools.work_visuals import (  # noqa: E402
     OG_DIR,
     OG_HEIGHT,
     OG_WIDTH,
+    is_generated_work_media,
     render_work_cover_webp,
     render_work_og_jpeg,
     select_cover_figure,
@@ -82,6 +83,8 @@ def _source_fingerprint(repo_root: Path = REPO_ROOT) -> str:
         if rel.startswith("papers/") and (
             "/images/" in rel or rel.lower().endswith(".pdf")
         ):
+            if is_generated_work_media(Path(rel)):
+                continue
             path = root / rel
             if path.is_file():
                 stat = path.stat()
@@ -239,14 +242,21 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
         manifest = json.loads(raw)
     except json.JSONDecodeError as exc:
         return [f"Invalid JSON in {COVERS_MANIFEST}: {exc}"]
-    if not isinstance(manifest, dict) or manifest.get("schema_version") != COVERS_MANIFEST_VERSION:
+    if (
+        not isinstance(manifest, dict)
+        or manifest.get("schema_version") != COVERS_MANIFEST_VERSION
+    ):
         return [f"Unexpected schema_version in {COVERS_MANIFEST}"]
 
     expected_fp = _source_fingerprint(root)
     if manifest.get("source_fingerprint") != expected_fp:
-        errors.append(f"{COVERS_MANIFEST}: stale source_fingerprint; re-run build_work_covers.py")
+        errors.append(
+            f"{COVERS_MANIFEST}: stale source_fingerprint; re-run build_work_covers.py"
+        )
 
-    works = json.loads((root / "data" / "works.json").read_text(encoding="utf-8")).get("works", [])
+    works = json.loads((root / "data" / "works.json").read_text(encoding="utf-8")).get(
+        "works", []
+    )
     expected_keys = sorted({canonical_work_key(w["citation_key"]) for w in works})
     covers = manifest.get("covers")
     if not isinstance(covers, dict):
@@ -255,9 +265,13 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
         missing = sorted(set(expected_keys) - set(covers))
         extra = sorted(set(covers) - set(expected_keys))
         if missing:
-            errors.append(f"{COVERS_MANIFEST}: missing cover entries: {', '.join(missing[:5])}")
+            errors.append(
+                f"{COVERS_MANIFEST}: missing cover entries: {', '.join(missing[:5])}"
+            )
         if extra:
-            errors.append(f"{COVERS_MANIFEST}: unexpected cover entries: {', '.join(extra[:5])}")
+            errors.append(
+                f"{COVERS_MANIFEST}: unexpected cover entries: {', '.join(extra[:5])}"
+            )
 
     covers_dir = root / COVERS_DIR
     expected_files: set[Path] = set()
@@ -279,7 +293,9 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
             continue
         expected_rel = work_cover_rel_path(key)
         if entry.get("path") != expected_rel:
-            errors.append(f"{COVERS_MANIFEST}: mismatched cover path for {key}: {entry.get('path')!r}")
+            errors.append(
+                f"{COVERS_MANIFEST}: mismatched cover path for {key}: {entry.get('path')!r}"
+            )
             continue
         asset = safe_generated_output_path(root, root / expected_rel)
         expected_files.add(asset)
@@ -287,7 +303,9 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
             errors.append(f"Missing work cover image: {expected_rel}")
         else:
             if asset.stat().st_nlink != 1:
-                errors.append(f"Hardlinked work cover image not allowed: {expected_rel}")
+                errors.append(
+                    f"Hardlinked work cover image not allowed: {expected_rel}"
+                )
             else:
                 content = asset.read_bytes()
                 if len(content) != entry.get("bytes"):
@@ -296,8 +314,13 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
                     errors.append(f"SHA-256 drift on {expected_rel}")
                 try:
                     with Image.open(io.BytesIO(content)) as im:
-                        if im.format != "WEBP" or im.size != (COVER_WIDTH, COVER_HEIGHT):
-                            errors.append(f"Unexpected format/dimensions on {expected_rel}: {im.format} {im.size}")
+                        if im.format != "WEBP" or im.size != (
+                            COVER_WIDTH,
+                            COVER_HEIGHT,
+                        ):
+                            errors.append(
+                                f"Unexpected format/dimensions on {expected_rel}: {im.format} {im.size}"
+                            )
                         im.verify()
                 except Exception as exc:
                     errors.append(f"Invalid WebP image {expected_rel}: {exc}")
@@ -306,7 +329,9 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
             continue
         expected_og_rel = work_og_rel_path(key)
         if entry.get("og_path") != expected_og_rel:
-            errors.append(f"{COVERS_MANIFEST}: mismatched social image path for {key}: {entry.get('og_path')!r}")
+            errors.append(
+                f"{COVERS_MANIFEST}: mismatched social image path for {key}: {entry.get('og_path')!r}"
+            )
             continue
         if entry.get("og_width") != OG_WIDTH or entry.get("og_height") != OG_HEIGHT:
             errors.append(
@@ -319,7 +344,9 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
             errors.append(f"Missing work social image: {expected_og_rel}")
             continue
         if og_asset.stat().st_nlink != 1:
-            errors.append(f"Hardlinked work social image not allowed: {expected_og_rel}")
+            errors.append(
+                f"Hardlinked work social image not allowed: {expected_og_rel}"
+            )
             continue
         og_content = og_asset.read_bytes()
         if len(og_content) != entry.get("og_bytes"):
@@ -329,7 +356,9 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
         try:
             with Image.open(io.BytesIO(og_content)) as im:
                 if im.format != "JPEG" or im.size != (OG_WIDTH, OG_HEIGHT):
-                    errors.append(f"Unexpected format/dimensions on {expected_og_rel}: {im.format} {im.size}")
+                    errors.append(
+                        f"Unexpected format/dimensions on {expected_og_rel}: {im.format} {im.size}"
+                    )
                 im.verify()
         except Exception as exc:
             errors.append(f"Invalid JPEG social image {expected_og_rel}: {exc}")
@@ -357,12 +386,18 @@ def check_covers(repo_root: Path = REPO_ROOT) -> list[str]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Verify cover images and manifest without writing")
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Verify cover images and manifest without writing",
+    )
     args = parser.parse_args()
     if args.check:
         errors = check_covers()
         if errors:
-            raise SystemExit("Stale or invalid work covers:\n- " + "\n- ".join(errors[:20]))
+            raise SystemExit(
+                "Stale or invalid work covers:\n- " + "\n- ".join(errors[:20])
+            )
         manifest = json.loads((REPO_ROOT / COVERS_MANIFEST).read_text(encoding="utf-8"))
         print(
             f"checked {manifest['count']} work cover thumbnails "

@@ -38,7 +38,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24910333](https://doi.org/10.5281/zenodo.24910333)
 - Artifact DOI: [10.5281/zenodo.24910334](https://doi.org/10.5281/zenodo.24910334)
 - Zenodo record: [https://zenodo.org/records/24910334](https://zenodo.org/records/24910334)
+- Historical local PDF: [SEMWEFT.pdf](https://docxology.github.io/media/papers/2026_SEMWEFT/SEMWEFT.pdf)
 - Current PDF (Zenodo, version 0.20.0): [SEMWEFT.pdf](https://zenodo.org/api/records/24910334/files/SEMWEFT.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 9e9d1db24d67ed2c6aecaef13b85d40d3e07404dbd5d68c2d3f8b60ead0ee7b0
 
@@ -50,3 +52,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

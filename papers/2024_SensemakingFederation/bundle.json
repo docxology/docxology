@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_SensemakingFederation/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_SensemakingFederation",
+    "pdf": "https://docxology.github.io/media/papers/2024_SensemakingFederation/2024_SensemakingFederation.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2024_SensemakingFederation/images/cover.webp",
+      "papers/2024_SensemakingFederation/images/highlight-1.webp",
+      "papers/2024_SensemakingFederation/images/highlight-2.webp",
+      "papers/2024_SensemakingFederation/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+      "caption": "Cover page",
+      "path": "papers/2024_SensemakingFederation/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2024_SensemakingFederation/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 15 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+        "caption": "Page screenshot · page 15",
+        "path": "papers/2024_SensemakingFederation/images/highlight-2.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Page 29 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+        "caption": "Page screenshot · page 29",
+        "path": "papers/2024_SensemakingFederation/images/highlight-3.webp",
+        "source_page": 29
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2024_SensemakingFederation/images/cover.webp": "Cover page of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+      "papers/2024_SensemakingFederation/images/highlight-1.webp": "Page 2 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+      "papers/2024_SensemakingFederation/images/highlight-2.webp": "Page 15 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+      "papers/2024_SensemakingFederation/images/highlight-3.webp": "Page 29 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\""
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#SensemakingFederation",
+      "#DigitalInnovation",
+      "#KnowledgeFederation"
+    ],
+    "implications": "Implication: Jack Park describes his vision of a federation of servers acting as digital public libraries indexing knowledge artifacts created in epistemic communities he calls K-Hubs.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Transcript%20of%3A%20%22Sensemaking%20Federation%3A%20Exploring%20the%20Frontiers%20of%20Digital%20Innovation%22%0A%0AThis%20transcript%20comes%20from%20an%20event%20%E2%80%9CSensemaking%20Federation%3A%20Exploring%20the%20Frontiers%20of%20Digital%20Innovation%E2%80%9D%20on%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024SensemakingFederationExploringFrontiers039.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024SensemakingFederationExploringFrontiers039.html",
+      "x": "https://twitter.com/intent/tweet?text=Transcript%20of%3A%20%22Sensemaking%20Federation%3A%20Exploring%20the%20Frontiers%20of%20Digital%20Innovation%22%0A%0AThis%20transcript%20comes%20from%20an%20event%20%E2%80%9CSensemaking%20Federation%3A%20Exploring%20the%20Frontiers%20of%20Digital%20Innovation%E2%80%9D%20on%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024SensemakingFederationExploringFrontiers039.html"
+    },
+    "platforms": {
+      "bluesky": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"\n\nThis transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on…\n\nhttps://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html",
+      "linkedin": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"\n\nThis transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024:, hosted by the Sensemaking Scenius. The panel was facilitated by Kristen Pavle and featured Jack Park, Marc-Antoine Parent, Aaditya (Sonny) Bhatia, and Daniel Friedman, as well as other participants at the meeting. This version of the transcript has been lightly edited for readability. For verbatim quotations, please refer to the original recording.\n\nImplication: Jack Park describes his vision of a federation of servers acting as digital public libraries indexing knowledge artifacts created in epistemic communities he calls K-Hubs.\n\nPaper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html",
+      "mastodon": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"\n\nThis transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024:, hosted by the Sensemaking Scenius.\n\nPaper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html",
+      "x": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"\n\nThis transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of…\n\nhttps://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html"
+    },
+    "post": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"\n\nThis transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024:, hosted by the Sensemaking Scenius. The panel was facilitated by Kristen Pavle and featured Jack Park, Marc-Antoine Parent, Aaditya (Sonny) Bhatia, and Daniel Friedman, as well as other participants at the meeting. This version of the transcript has been lightly edited for readability. For verbatim quotations, please refer to the original recording.\n\nImplication: Jack Park describes his vision of a federation of servers acting as digital public libraries indexing knowledge artifacts created in epistemic communities he calls K-Hubs.\n\nPaper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html",
+    "short_post": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"\n\nThis transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on…\n\nhttps://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html",
+    "summary": "This transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024:, hosted by the Sensemaking Scenius. The panel was facilitated by Kristen Pavle and featured Jack Park, Marc-Antoine Parent, Aaditya (Sonny) Bhatia, and Daniel Friedman, as well as other participants at the meeting. This version of the transcript has been lightly edited for readability. For verbatim quotations, please refer to the original recording."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "Jack Park describes his vision of a federation of servers acting as digital public libraries indexing knowledge artifacts created in epistemic communities he calls K-Hubs.",
+      "Marc-Antoine Parent proposes nested, recursive frames as the unit of knowledge to bridge informal stories and formal data for federation.",
+      "Parent proposes 'forking meaning': concepts found ambiguous get a distinguishing question and branches, producing an update cascade to reduce ambiguity in the federation.",
+      "Sonny Bhatia argues trust is easier under a final decision authority with set protocols, but must be built slowly in ad hoc communities.",
+      "Park rejects the premise of a single ontology for sensemaking, describing instead a plurality of ontologies, with IBIS used for structured conversation in SenseCraft."
+    ],
+    "keywords": [
+      "sensemaking federation",
+      "digital innovation",
+      "knowledge federation",
+      "collaborative sensemaking",
+      "decentralized infrastructure"
+    ],
+    "methods": [
+      "Lightly edited transcript of a recorded Sensemaking Scenius panel — The work is a readability-edited transcript of a December 5, 2024 online panel; the recording is the reference for verbatim quotes.",
+      "Facilitated panel (~45 min) followed by open Q&A with participants — Kristen Pavle facilitated, Daniel Friedman moderated panelists Park, Parent and Bhatia, with chat questions taken in a later discussion phase."
+    ],
+    "related_software": [],
+    "type": "Presentation"
+  },
+  "work": {
+    "authors": [
+      "Sensemaking Scenius"
+    ],
+    "citation_key": "Friedman2024SensemakingFederationExploringFrontiers039",
+    "doi": "10.5281/zenodo.14574046",
+    "doi_url": "https://doi.org/10.5281/zenodo.14574046",
+    "domain_name": "Media & Teaching",
+    "num": 39,
+    "title": "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"",
+    "type": "Presentation",
+    "venue": "Presentation",
+    "year": 2024
+  }
+}

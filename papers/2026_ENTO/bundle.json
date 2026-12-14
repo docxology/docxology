@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/entofile",
+    "full_text": "https://docxology.github.io/media/papers/2026_ENTO/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ENTO",
+    "pdf": "https://docxology.github.io/media/papers/2026_ENTO/entofile-0.4.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--entofile.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ENTO/images/cover.webp",
+      "papers/2026_ENTO/images/highlight-1.webp",
+      "papers/2026_ENTO/images/highlight-2.webp",
+      "papers/2026_ENTO/images/highlight-3.webp",
+      "papers/2026_ENTO/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
+      "caption": "Cover page",
+      "path": "papers/2026_ENTO/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_ENTO/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_ENTO/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_ENTO/images/highlight-3.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_ENTO/images/highlight-4.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ENTO/images/cover.webp": "Cover page of ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
+      "papers/2026_ENTO/images/highlight-1.webp": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1",
+      "papers/2026_ENTO/images/highlight-2.webp": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1",
+      "papers/2026_ENTO/images/highlight-3.webp": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9",
+      "papers/2026_ENTO/images/highlight-4.webp": "Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ResearchDataFormats",
+      "#AuthenticatedEncryption",
+      "#AES256GCM"
+    ],
+    "implications": "Implication: Tamper detection succeeded on all 2400 benchmark rows (rate 1.0).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=ENTO%3A%20an%20ENcrypted%2C%20Typed%2C%20Omnitrack%20container%20format%20for%20multimodal%20research%20data%0A%0AENTO%20%28ENcrypted%2C%20Typed%2C%20Omnitrack%29%20is%20a%20flat%20ZIP%20container%20format%20and%20reference%20implementation%20for%20bundling%20heterogeneous%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ENTOENcryptedTypedOmnitrack167.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ENTOENcryptedTypedOmnitrack167.html",
+      "x": "https://twitter.com/intent/tweet?text=ENTO%3A%20an%20ENcrypted%2C%20Typed%2C%20Omnitrack%20container%20format%20for%20multimodal%20research%20data%0A%0AENTO%20%28ENcrypted%2C%20Typed%2C%20Omnitrack%29%20is%20a%20flat%20ZIP%20container%20format%20and%20reference%20implementation%20for%20bundling%20heterogeneous%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ENTOENcryptedTypedOmnitrack167.html"
+    },
+    "platforms": {
+      "bluesky": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data\n\nENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous…\n\nhttps://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html",
+      "linkedin": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data\n\nENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous research artifacts — time series, genomics slices, spectrograms, provenance proofs — into a single verifiable file. Each track is sealed under per-track AES-256-GCM authenticated encryption with format+track associated-data binding and PADMÉ length padding. The default wire format is 0.4.0; formats 0.2.0, 0.3.0, and 0.3.1 remain read/write compatibility profiles. Graded observability levels control how much manifest metadata a recipient sees, and an optional hash-chained proof export provides tamper-evident lineage.\n\nImplication: Tamper detection succeeded on all 2400 benchmark rows (rate 1.0).\n\nPaper: https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html\n\nCode: https://github.com/docxology/entofile",
+      "mastodon": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data\n\nENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous research artifacts — time series, genomics slices, spectrograms, provenance proofs — into a single verifiable file.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html\n\nCode: https://github.com/docxology/entofile",
+      "x": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data\n\nENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling…\n\nhttps://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html"
+    },
+    "post": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data\n\nENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous research artifacts — time series, genomics slices, spectrograms, provenance proofs — into a single verifiable file. Each track is sealed under per-track AES-256-GCM authenticated encryption with format+track associated-data binding and PADMÉ length padding. The default wire format is 0.4.0; formats 0.2.0, 0.3.0, and 0.3.1 remain read/write compatibility profiles. Graded observability levels control how much manifest metadata a recipient sees, and an optional hash-chained proof export provides tamper-evident lineage.\n\nImplication: Tamper detection succeeded on all 2400 benchmark rows (rate 1.0).\n\nPaper: https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html\n\nCode: https://github.com/docxology/entofile",
+    "short_post": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data\n\nENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous…\n\nhttps://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html",
+    "summary": "ENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous research artifacts — time series, genomics slices, spectrograms, provenance proofs — into a single verifiable file. Each track is sealed under per-track AES-256-GCM authenticated encryption with format+track associated-data binding and PADMÉ length padding. The default wire format is 0.4.0; formats 0.2.0, 0.3.0, and 0.3.1 remain read/write compatibility profiles. Graded observability levels control how much manifest metadata a recipient sees, and an optional hash-chained proof export provides tamper-evident lineage."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Tamper detection succeeded on all 2400 benchmark rows (rate 1.0).",
+      "Mean pack throughput was 78.9296 MiB/s on the medium-track condition at observability level 3 (n = 150, CV 15.3%); the paper makes no superiority claim.",
+      "Ciphertext expansion on fixture tracks was an exact, zero-variance 1.7113.",
+      "Length is not hidden exactly: non-sealed levels disclose byte_length in the manifest, and sealed export still reveals the PADMÉ bucket.",
+      "Concludes that a flat ZIP container can carry typed multimodal tracks, authenticated encryption, graded observability and proof export without becoming a repository or hosted service."
+    ],
+    "keywords": [
+      "research data formats",
+      "authenticated encryption",
+      "AES-256-GCM",
+      "reproducible research",
+      "multimodal containers"
+    ],
+    "methods": [
+      "Flat ZIP layout: manifest.json, one encrypted member per track, optional proof — Defines the container as a ZIP archive with a typed manifest, per-track .ento members and an optional hash-chain proof file.",
+      "Per-track AES-256-GCM envelopes with HKDF-derived keys — Each track is sealed with authenticated encryption under a fixed nonce||tag||ciphertext header, specified in a Kaitai Struct file.",
+      "Four graded observability levels for export-time manifest redaction — Observability levels 0–3 control which manifest metadata a recipient sees, without re-encrypting the track payloads.",
+      "Associated-data binding and PADMÉ length padding in the default profile — The 0.4.0 default binds associated data and pads ciphertext members to PADMÉ buckets to coarsen the length channel.",
+      "Scripted benchmark: 150 repetitions over observability levels on fixture tracks — Benchmarks on committed EEG, VCF and spectrogram fixtures plus a synthetic throughput track measure throughput, latency, expansion and tamper detection."
+    ],
+    "related_software": [
+      "docxology/entofile"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ENTOENcryptedTypedOmnitrack167",
+    "doi": "10.5281/zenodo.20396328",
+    "doi_url": "https://doi.org/10.5281/zenodo.20396328",
+    "domain_name": "Computational",
+    "num": 167,
+    "title": "ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

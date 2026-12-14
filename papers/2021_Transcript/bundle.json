@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2021_Transcript/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_Transcript",
+    "pdf": "https://docxology.github.io/media/papers/2021_Transcript/v2%20-%20Karl%20Friston%2C%20Applied%20Active%20Inference%20Symposium%2C%20ActInfLab%2C%20June%2021%2C%202021.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2021_Transcript/images/cover.webp",
+      "papers/2021_Transcript/images/highlight-1.webp",
+      "papers/2021_Transcript/images/highlight-2.webp",
+      "papers/2021_Transcript/images/highlight-3.webp",
+      "papers/2021_Transcript/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
+      "caption": "Cover page",
+      "path": "papers/2021_Transcript/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2021_Transcript/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2021_Transcript/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2021_Transcript/images/highlight-3.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2021_Transcript/images/highlight-4.webp",
+        "source_page": 3
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2021_Transcript/images/cover.webp": "Cover page of Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
+      "papers/2021_Transcript/images/highlight-1.webp": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 1",
+      "papers/2021_Transcript/images/highlight-2.webp": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2",
+      "papers/2021_Transcript/images/highlight-3.webp": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2",
+      "papers/2021_Transcript/images/highlight-4.webp": "Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 3"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FreeEnergyPrinciple",
+      "#Symposium",
+      "#ActInfLab"
+    ],
+    "implications": "Implication: Friston recommends toy simulations as the best way to demystify Active Inference for learners in an academic setting.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Transcript%20of%3A%20Karl%20Friston%2C%201st%20Applied%20Active%20Inference%20Symposium%2C%20Active%20Inference%20Lab%2C%20June%2021%2C%202021%0A%0AOn%20June%2021st%2C%202021%2C%20Active%20Inference%20Lab%20%28%20activeinference.org%2F%20%29%20hosted%20its%20first%20Applied%20Active%20Inference%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021TranscriptKarlFriston1st146.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021TranscriptKarlFriston1st146.html",
+      "x": "https://twitter.com/intent/tweet?text=Transcript%20of%3A%20Karl%20Friston%2C%201st%20Applied%20Active%20Inference%20Symposium%2C%20Active%20Inference%20Lab%2C%20June%2021%2C%202021%0A%0AOn%20June%2021st%2C%202021%2C%20Active%20Inference%20Lab%20%28%20activeinference.org%2F%20%29%20hosted%20its%20first%20Applied%20Active%20Inference%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021TranscriptKarlFriston1st146.html"
+    },
+    "platforms": {
+      "bluesky": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021\n\nOn June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference…\n\nhttps://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html",
+      "linkedin": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021\n\nOn June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston. The Symposium was structured in three sections, corresponding to the Organizational Units of the Active Inference Lab: Education, Communication, and Tools. This publication reflects an edited and enriched transcript of the proceedings of the Symposium.\n\nImplication: Friston recommends toy simulations as the best way to demystify Active Inference for learners in an academic setting.\n\nPaper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html",
+      "mastodon": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021\n\nOn June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston.\n\nPaper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html",
+      "x": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021\n\nOn June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first…\n\nhttps://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html"
+    },
+    "post": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021\n\nOn June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston. The Symposium was structured in three sections, corresponding to the Organizational Units of the Active Inference Lab: Education, Communication, and Tools. This publication reflects an edited and enriched transcript of the proceedings of the Symposium.\n\nImplication: Friston recommends toy simulations as the best way to demystify Active Inference for learners in an academic setting.\n\nPaper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html",
+    "short_post": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021\n\nOn June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference…\n\nhttps://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html",
+    "summary": "On June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston. The Symposium was structured in three sections, corresponding to the Organizational Units of the Active Inference Lab: Education, Communication, and Tools. This publication reflects an edited and enriched transcript of the proceedings of the Symposium."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Friston recommends toy simulations as the best way to demystify Active Inference for learners in an academic setting.",
+      "Friston stresses that getting the generative model right is central: if it is apt for the target system, everything else usually follows.",
+      "Friston distinguishes Active Inference from predictive coding: minimizing variational free energy is only half the game, with expected free energy needed for future-oriented action.",
+      "On tools, Friston argues anything can be written as a generative model and hence as a variational free-energy-minimizing message-passing scheme, citing ForneyLab.",
+      "Friston describes epidemic modeling with PCR incidence and mobility data, using Bayesian optimal design to judge whether including a data source is worth the complexity."
+    ],
+    "keywords": [
+      "Active Inference",
+      "Free Energy Principle",
+      "Symposium",
+      "ActInfLab",
+      "Bayesian Inference",
+      "Education",
+      "Communication",
+      "Tools",
+      "Generative Model"
+    ],
+    "methods": [
+      "Edited transcript of a three-session moderated symposium — Records the first Applied Active Inference Symposium with Karl Friston, organized into .edu, .comms and .tools sessions mirroring the lab's organizational units.",
+      "Prepared question slides posed by lab participants to Friston — Lab members developed questions in weekly meetings and presented them as slides; Friston answered and moderators gave recaps.",
+      "Presentation of the lab's Active Inference terms list and ontology work — The .edu session presented the lab's terms list and working ontology, developed within the SUMO ontology framework as a backbone for education."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friston, Karl",
+      "Douglass, David Standish",
+      "Iennaco de Vasconcelos, Maria Luiza",
+      "Sillett, Stephen",
+      "Sganzerla, Lorena",
+      "Tickles, Dean",
+      "Metelkin, Ivan",
+      "Vyatkin, Alex",
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2021TranscriptKarlFriston1st146",
+    "doi": "10.5281/zenodo.5797040",
+    "doi_url": "https://doi.org/10.5281/zenodo.5797040",
+    "domain_name": "Active Inference",
+    "num": 146,
+    "title": "Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2021
+  }
+}

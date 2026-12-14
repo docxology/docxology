@@ -30,21 +30,21 @@ from that computation.
 | --- | --- | --- | --- |
 | Persistent identifier | 240 / 257 | 93% | Resolve a DOI instead of trusting a live URL. |
 | Public archive | 198 / 257 | 77% | Fetch a deposited copy from a third-party archive. |
-| Open full text | 233 / 257 | 91% | Read the full text without a paywall or request. |
-| Source documents | 255 / 257 | 99% | Inspect the working folder behind the entry. |
+| Open full text | 236 / 257 | 92% | Read the full text without a paywall or request. |
+| Source documents | 257 / 257 | 100% | Inspect the working folder behind the entry. |
 | Executable code | 117 / 257 | 46% | Run the software that produced or accompanies it. |
-| Agent-readable guidance | 255 / 257 | 99% | Parse structured guidance without scraping prose. |
+| Agent-readable guidance | 257 / 257 | 100% | Parse structured guidance without scraping prose. |
 
-Mean score 5.051 of 6.
+Mean score 5.078 of 6.
 
 ## Bands
 
 | Band | Works | Share | Meaning |
 | --- | --- | --- | --- |
-| independently reproducible | 196 | 76% | Code, archive, and text are all reachable without contacting the author. |
-| independently checkable | 52 | 20% | Enough is public to confirm the record and read the argument. |
-| citable only | 7 | 3% | The record resolves, but little beyond it is machine-checkable. |
-| unverified | 2 | 1% | Nothing here is independently checkable from this site alone. |
+| independently reproducible | 197 | 77% | Code, archive, and text are all reachable without contacting the author. |
+| independently checkable | 51 | 20% | Enough is public to confirm the record and read the argument. |
+| citable only | 9 | 4% | The record resolves, but little beyond it is machine-checkable. |
+| unverified | 0 | 0% | Nothing here is independently checkable from this site alone. |
 
 ## Weakest entries
 
@@ -53,8 +53,8 @@ evidence of anything.
 
 | Work | Year | Score | Missing |
 | --- | --- | --- | --- |
-| [Active Inference Journal — 500+ videos on Active Inference with transcripts](../works/Friedman2026ActiveInferenceJournal500002.html) | 2026 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
-| [Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions](../works/Friedman2026PersonalYouTube200Livestreams006.html) | 2026 | 0 / 6 | Persistent identifier, Public archive, Open full text, Source documents, Executable code, Agent-readable guidance |
+| [Active Inference Journal — 500+ videos on Active Inference with transcripts](../works/Friedman2026ActiveInferenceJournal500002.html) | 2026 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
+| [Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions](../works/Friedman2026PersonalYouTube200Livestreams006.html) | 2026 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | 2021 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Communication for Remote Teams](../works/Friedman2020CommunicationRemoteTeams083.html) | 2020 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | 2020 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
