@@ -25,7 +25,7 @@ def test_pages_deploy_waits_for_the_authoritative_validation_job():
     # -n auto parallelises across cores; --dist loadfile keeps every test in a
     # file on one worker, so module-level caches and fixtures behave as written.
     assert (
-        'uv run python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile'
+        'uv run --extra pdf-extraction python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile'
         in validate_job
     )
     # The lint gate is configured in pyproject.toml ([tool.ruff.lint]) rather
