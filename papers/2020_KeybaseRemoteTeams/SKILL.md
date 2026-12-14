@@ -43,7 +43,7 @@ Verification points for this work:
 - Canonical DOI: Not assigned
 - PDF SHA-256: Not recorded
 - Pairing confidence: unknown
-- Last checked: 2026-12-10
+- Last checked: 2026-12-10T00:00:00Z
 
 ## Prerequisites
 
