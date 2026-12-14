@@ -125,6 +125,10 @@ PAPER_MEDIA_INPUTS_EXCLUDE = (
     "papers/*/images/cover.webp",
     "papers/*/images/highlight-*.webp",
 )
+# The first media pass runs before work-figures; the final pass consumes it.
+PAPER_MEDIA_FIRST_INPUTS = tuple(
+    value for value in PAPER_MEDIA_INPUTS if value != "data/work-figures-manifest.json"
+)
 PAPER_BUNDLE_INPUTS = (
     "data/works.json",
     "data/work-enrichment.json",
@@ -165,15 +169,6 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ),
     ),
     GenerationStep(
-        "paper-media",
-        "build_paper_media.py",
-        ("--apply",),
-        ("--check",),
-        "Per-paper cover and highlight media",
-        PAPER_MEDIA_INPUTS,
-        PAPER_MEDIA_INPUTS_EXCLUDE,
-    ),
-    GenerationStep(
         "work-covers",
         "build_work_covers.py",
         (),
@@ -192,18 +187,16 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ),
     ),
     GenerationStep(
-        "paper-media-final",
+        "paper-media",
         "build_paper_media.py",
         ("--apply",),
         ("--check",),
-        "Per-paper media fixed point after work covers",
-        PAPER_MEDIA_INPUTS,
+        "Per-paper cover and highlight media",
+        PAPER_MEDIA_FIRST_INPUTS,
         PAPER_MEDIA_INPUTS_EXCLUDE,
     ),
     # Bounded local previews of the same three figures each work page selects.
     # Work pages fall back to the exact GitHub raw URLs when a preview is absent.
-    # This runs after the media fixed point so generated cover/highlight assets
-    # are stable before their selection is recorded.
     GenerationStep(
         "work-figures",
         "build_work_figures.py",
@@ -220,12 +213,13 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ),
     ),
     GenerationStep(
-        "paper-bundles",
-        "build_paper_bundles.py",
+        "paper-media-final",
+        "build_paper_media.py",
         ("--apply",),
         ("--check",),
-        "Per-work social posting bundles and aggregate",
-        PAPER_BUNDLE_INPUTS,
+        "Per-paper media fixed point after work figures",
+        PAPER_MEDIA_INPUTS,
+        PAPER_MEDIA_INPUTS_EXCLUDE,
     ),
     # Full re-render of publications.html + publications-ld.json from the
     # curated table and template. This first pass may legally read
@@ -560,6 +554,14 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/data/youtube_institute.json",
             "code/data/youtube_personal.json",
         ),
+    ),
+    GenerationStep(
+        "paper-bundles",
+        "build_paper_bundles.py",
+        ("--apply",),
+        ("--check",),
+        "Per-work social posting bundles and aggregate",
+        PAPER_BUNDLE_INPUTS,
     ),
     GenerationStep(
         "video-pages",
