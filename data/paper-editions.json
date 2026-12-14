@@ -1,12 +1,12 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-13T23:24:22Z",
-  "total": 252,
+  "generated_at": "2026-12-14T05:50:38Z",
+  "total": 256,
   "counts": {
-    "current": 210,
+    "current": 212,
     "checksum_mismatch": 19,
     "missing_remote": 1,
-    "no_source": 22
+    "no_source": 24
   },
   "entries": {
     "2015_CryptoJews": {
@@ -1894,6 +1894,19 @@
       "checked_at": "2026-08-10T17:11:39Z",
       "error": null
     },
+    "2026_AgenticEnergyInformation": {
+      "status": "current",
+      "local_pdf": "papers/2026_AgenticEnergyInformation/energy_ledger_combined.pdf",
+      "sha256": "e3f11221a3406cd4f389e22a42c3ca80fb74c98dd73e80a362ad0d086c2edcf7",
+      "bytes": 771792,
+      "expected_sha256": "e3f11221a3406cd4f389e22a42c3ca80fb74c98dd73e80a362ad0d086c2edcf7",
+      "expected_checksum": "sha256:e3f11221a3406cd4f389e22a42c3ca80fb74c98dd73e80a362ad0d086c2edcf7",
+      "remote_url": "https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content",
+      "doi": "10.5281/zenodo.25024885",
+      "version": "0.1.0",
+      "checked_at": null,
+      "error": null
+    },
     "2026_AgenticSecurityOperating": {
       "status": "current",
       "local_pdf": "papers/2026_AgenticSecurityOperating/agentic_os_security_combined.pdf",
@@ -2388,6 +2401,19 @@
       "checked_at": "2026-10-12T18:48:29Z",
       "error": null
     },
+    "2026_EntoTech": {
+      "status": "current",
+      "local_pdf": "papers/2026_EntoTech/EntoTech-manuscript.pdf",
+      "sha256": "78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586",
+      "bytes": 8304242,
+      "expected_sha256": "78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586",
+      "expected_checksum": "sha256:78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586",
+      "remote_url": "https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content",
+      "doi": "10.5281/zenodo.25130682",
+      "version": "0.1.0",
+      "checked_at": null,
+      "error": null
+    },
     "2026_EntomologicalLaw": {
       "status": "current",
       "local_pdf": "papers/2026_EntomologicalLaw/Friedman_2026_Entomological_5a189170.pdf",
@@ -2412,6 +2438,19 @@
       "doi": "10.5281/zenodo.24522521",
       "version": "0.1.0",
       "checked_at": "2026-12-07T22:00:00Z",
+      "error": null
+    },
+    "2026_ExoplanetReviewPipeline": {
+      "status": "no_source",
+      "local_pdf": null,
+      "sha256": null,
+      "bytes": null,
+      "expected_sha256": null,
+      "expected_checksum": null,
+      "remote_url": null,
+      "doi": null,
+      "version": "0.1.0",
+      "checked_at": "2026-12-12",
       "error": null
     },
     "2026_ExploratoryDataAnalysis": {
@@ -2908,6 +2947,19 @@
       "checked_at": "2026-09-24T18:29:57Z",
       "error": null
     },
+    "2026_RecognizingMindWandering": {
+      "status": "no_source",
+      "local_pdf": null,
+      "sha256": null,
+      "bytes": null,
+      "expected_sha256": null,
+      "expected_checksum": null,
+      "remote_url": null,
+      "doi": "10.48550/arXiv.2607.14833",
+      "version": "arXiv v2",
+      "checked_at": "2026-12-12",
+      "error": null
+    },
     "2026_RecoveringLLMPersona": {
       "status": "current",
       "local_pdf": "papers/2026_RecoveringLLMPersona/Friedman_2026_Recovering_e1196698.pdf",
@@ -3212,10 +3264,10 @@
       "local_pdf": "papers/2026_ThanksNothing/thanks-for-nothing-v0.11.0-manuscript.pdf",
       "sha256": "f0b749cae68cce7ce0917aca4243097dba81ef6f6972e57140de96b207a075a2",
       "bytes": 19287664,
-      "expected_sha256": null,
-      "expected_checksum": null,
-      "remote_url": null,
-      "doi": "10.5281/zenodo.24638641",
+      "expected_sha256": "f0b749cae68cce7ce0917aca4243097dba81ef6f6972e57140de96b207a075a2",
+      "expected_checksum": "sha256:f0b749cae68cce7ce0917aca4243097dba81ef6f6972e57140de96b207a075a2",
+      "remote_url": "https://zenodo.org/api/records/23402517/files/thanks-for-nothing-v0.11.0-manuscript.pdf/content",
+      "doi": "10.5281/zenodo.23402516",
       "version": "0.11.0",
       "checked_at": "2026-12-11T21:11:00Z",
       "error": null

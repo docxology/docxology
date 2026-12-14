@@ -31,7 +31,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - DOI: [10.5281/zenodo.25024885](https://doi.org/10.5281/zenodo.25024885)
 - Artifact DOI: [10.5281/zenodo.25024886](https://doi.org/10.5281/zenodo.25024886)
 - Zenodo record: [https://zenodo.org/records/25024886](https://zenodo.org/records/25024886)
+- Historical local PDF: [energy_ledger_combined.pdf](https://docxology.github.io/media/papers/2026_AgenticEnergyInformation/energy_ledger_combined.pdf)
 - Current PDF (Zenodo, version 0.1.0): [energy_ledger_combined.pdf](https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: e3f11221a3406cd4f389e22a42c3ca80fb74c98dd73e80a362ad0d086c2edcf7
 
 ## Citation

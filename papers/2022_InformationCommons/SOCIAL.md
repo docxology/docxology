@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCom
 
 ## Alt text
 
-- `papers/2022_InformationCommons/images/cover.webp` — Cover page of InformationCommons
-- `papers/2022_InformationCommons/images/highlight-1.webp` — Figure from InformationCommons, page 1
-- `papers/2022_InformationCommons/images/highlight-2.webp` — Figure from InformationCommons, page 2
-- `papers/2022_InformationCommons/images/highlight-3.webp` — Figure from InformationCommons, page 68
-- `papers/2022_InformationCommons/images/highlight-4.webp` — Figure from InformationCommons, page 69
+- `papers/2022_InformationCommons/images/cover.webp` — Cover page of Structuring the Information Commons: Open Standards and Cognitive Security
+- `papers/2022_InformationCommons/images/highlight-1.webp` — Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 1
+- `papers/2022_InformationCommons/images/highlight-2.webp` — Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 2
+- `papers/2022_InformationCommons/images/highlight-3.webp` — Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 68
+- `papers/2022_InformationCommons/images/highlight-4.webp` — Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 69
 
 ## Images
 

@@ -20,10 +20,10 @@ Paper: https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059
 
 ## Alt text
 
-- `papers/2023_OpenScienceSensemaking/images/cover.webp` — Cover page of Open Access science needs Open Science Sensemaking (OSSm)
-- `papers/2023_OpenScienceSensemaking/images/highlight-1.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6
-- `papers/2023_OpenScienceSensemaking/images/highlight-2.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6
-- `papers/2023_OpenScienceSensemaking/images/highlight-3.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6
+- `papers/2023_OpenScienceSensemaking/images/cover.webp` — Cover page of Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
+- `papers/2023_OpenScienceSensemaking/images/highlight-1.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6
+- `papers/2023_OpenScienceSensemaking/images/highlight-2.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6
+- `papers/2023_OpenScienceSensemaking/images/highlight-3.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6
 
 ## Images
 

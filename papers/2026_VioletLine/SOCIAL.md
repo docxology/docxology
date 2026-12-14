@@ -22,11 +22,11 @@ Code: https://github.com/docxology/violet_line_public
 
 ## Alt text
 
-- `papers/2026_VioletLine/images/cover.webp` — Cover page of Violet Line: Reviewing Records of Affected-Party Consent
-- `papers/2026_VioletLine/images/highlight-1.webp` — Figure from Violet Line: Reviewing Records of Affected-Party Consent, page 1
-- `papers/2026_VioletLine/images/highlight-2.webp` — Page 2 of Violet Line: Reviewing Records of Affected-Party Consent
-- `papers/2026_VioletLine/images/highlight-3.webp` — Page 6 of Violet Line: Reviewing Records of Affected-Party Consent
-- `papers/2026_VioletLine/images/highlight-4.webp` — Page 12 of Violet Line: Reviewing Records of Affected-Party Consent
+- `papers/2026_VioletLine/images/cover.webp` — Cover page of The Violet Line: A Consent Ledger of Affected Parties
+- `papers/2026_VioletLine/images/highlight-1.webp` — Figure from The Violet Line: A Consent Ledger of Affected Parties, page 1
+- `papers/2026_VioletLine/images/highlight-2.webp` — Page 2 of The Violet Line: A Consent Ledger of Affected Parties
+- `papers/2026_VioletLine/images/highlight-3.webp` — Page 6 of The Violet Line: A Consent Ledger of Affected Parties
+- `papers/2026_VioletLine/images/highlight-4.webp` — Page 12 of The Violet Line: A Consent Ledger of Affected Parties
 
 ## Images
 

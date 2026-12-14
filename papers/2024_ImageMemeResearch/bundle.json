@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T05:49:37Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_ImageMemeResearch/full_text.md",
@@ -18,31 +18,31 @@
       "papers/2024_ImageMemeResearch/images/highlight-4.webp"
     ],
     "cover": {
-      "alt": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm",
+      "alt": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses",
       "caption": "Cover page",
       "path": "papers/2024_ImageMemeResearch/images/cover.webp"
     },
     "highlights": [
       {
-        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2",
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 2",
         "caption": "Highlight figure · page 2",
         "path": "papers/2024_ImageMemeResearch/images/highlight-1.webp",
         "source_page": 2
       },
       {
-        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5",
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 5",
         "caption": "Highlight figure · page 5",
         "path": "papers/2024_ImageMemeResearch/images/highlight-2.webp",
         "source_page": 5
       },
       {
-        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9",
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 9",
         "caption": "Highlight figure · page 9",
         "path": "papers/2024_ImageMemeResearch/images/highlight-3.webp",
         "source_page": 9
       },
       {
-        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10",
+        "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 10",
         "caption": "Highlight figure · page 10",
         "path": "papers/2024_ImageMemeResearch/images/highlight-4.webp",
         "source_page": 10
@@ -52,11 +52,11 @@
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2024_ImageMemeResearch/images/cover.webp": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm",
-      "papers/2024_ImageMemeResearch/images/highlight-1.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2",
-      "papers/2024_ImageMemeResearch/images/highlight-2.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5",
-      "papers/2024_ImageMemeResearch/images/highlight-3.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9",
-      "papers/2024_ImageMemeResearch/images/highlight-4.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10"
+      "papers/2024_ImageMemeResearch/images/cover.webp": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses",
+      "papers/2024_ImageMemeResearch/images/highlight-1.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 2",
+      "papers/2024_ImageMemeResearch/images/highlight-2.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 5",
+      "papers/2024_ImageMemeResearch/images/highlight-3.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 9",
+      "papers/2024_ImageMemeResearch/images/highlight-4.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 10"
     },
     "hashtags": [
       "#CognitiveSecurity",

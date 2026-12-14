@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T05:49:37Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_OpenScienceSensemaking/full_text.md",
@@ -17,25 +17,25 @@
       "papers/2023_OpenScienceSensemaking/images/highlight-3.webp"
     ],
     "cover": {
-      "alt": "Cover page of Open Access science needs Open Science Sensemaking (OSSm)",
+      "alt": "Cover page of Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data",
       "caption": "Cover page",
       "path": "papers/2023_OpenScienceSensemaking/images/cover.webp"
     },
     "highlights": [
       {
-        "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
+        "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
         "caption": "Highlight figure · page 6",
         "path": "papers/2023_OpenScienceSensemaking/images/highlight-1.webp",
         "source_page": 6
       },
       {
-        "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
+        "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
         "caption": "Highlight figure · page 6",
         "path": "papers/2023_OpenScienceSensemaking/images/highlight-2.webp",
         "source_page": 6
       },
       {
-        "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
+        "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
         "caption": "Highlight figure · page 6",
         "path": "papers/2023_OpenScienceSensemaking/images/highlight-3.webp",
         "source_page": 6
@@ -45,10 +45,10 @@
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2023_OpenScienceSensemaking/images/cover.webp": "Cover page of Open Access science needs Open Science Sensemaking (OSSm)",
-      "papers/2023_OpenScienceSensemaking/images/highlight-1.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
-      "papers/2023_OpenScienceSensemaking/images/highlight-2.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
-      "papers/2023_OpenScienceSensemaking/images/highlight-3.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6"
+      "papers/2023_OpenScienceSensemaking/images/cover.webp": "Cover page of Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data",
+      "papers/2023_OpenScienceSensemaking/images/highlight-1.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
+      "papers/2023_OpenScienceSensemaking/images/highlight-2.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
+      "papers/2023_OpenScienceSensemaking/images/highlight-3.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6"
     },
     "hashtags": [
       "#CognitiveSecurity",
