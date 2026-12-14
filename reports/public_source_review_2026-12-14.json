@@ -2205,12 +2205,12 @@
   ],
   "policy": "Review-only evidence report. It never modifies curated bibliography rows, paper metadata, claims, Scholar metrics, repository classifications, or generated site data. Public observations become curated changes only through an explicit review.",
   "refresh_context": {
-    "pairing_refresh_note": "Scoped intake: sync_paired_publications.py --include-aii --since 2026-12-14 --apply (Lean Scripture v0.3.0). Candidates from earlier release windows remain recorded in public_source_review_2026-12-13.",
+    "pairing_refresh_note": "",
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "366abb08b8bf29d35ccabe6227bf3849d8a2c16b",
-  "source_tree_sha": "1d7bf56a63f245c4dc6e383e45ebf5366fa4975a",
+  "source_commit": "b9c069df9a347ff744481d19f16a27bc88a08829",
+  "source_tree_sha": "2dcb3cb16d41422054fe1473e4f260618d505e64",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {

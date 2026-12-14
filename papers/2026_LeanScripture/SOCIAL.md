@@ -23,16 +23,16 @@ Code: https://github.com/docxology/Lean_Scripture
 ## Alt text
 
 - `papers/2026_LeanScripture/images/cover.webp` — Cover page of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
-- `papers/2026_LeanScripture/images/highlight-1.webp` — Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
-- `papers/2026_LeanScripture/images/highlight-2.webp` — Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
-- `papers/2026_LeanScripture/images/highlight-3.webp` — Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+- `papers/2026_LeanScripture/images/highlight-1.webp` — Page 2 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+- `papers/2026_LeanScripture/images/highlight-2.webp` — Page 40 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+- `papers/2026_LeanScripture/images/highlight-3.webp` — Page 79 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
 
 ## Images
 
 - `papers/2026_LeanScripture/images/cover.webp` — Cover page
-- `papers/2026_LeanScripture/images/highlight-1.webp` — Highlight figure
-- `papers/2026_LeanScripture/images/highlight-2.webp` — Highlight figure
-- `papers/2026_LeanScripture/images/highlight-3.webp` — Highlight figure
+- `papers/2026_LeanScripture/images/highlight-1.webp` — Page screenshot · page 2
+- `papers/2026_LeanScripture/images/highlight-2.webp` — Page screenshot · page 40
+- `papers/2026_LeanScripture/images/highlight-3.webp` — Page screenshot · page 79
 
 ## Structured
 

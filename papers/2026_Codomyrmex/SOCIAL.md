@@ -24,15 +24,15 @@ Code: https://github.com/docxology/codomyrmex
 
 - `papers/2026_Codomyrmex/images/cover.webp` — Cover page of Codomyrmex: An Artificial Ecology for Agentic Software Development
 - `papers/2026_Codomyrmex/images/highlight-1.webp` — Page 2 of Codomyrmex: An Artificial Ecology for Agentic Software Development
-- `papers/2026_Codomyrmex/images/highlight-2.webp` — Page 38 of Codomyrmex: An Artificial Ecology for Agentic Software Development
-- `papers/2026_Codomyrmex/images/highlight-3.webp` — Page 76 of Codomyrmex: An Artificial Ecology for Agentic Software Development
+- `papers/2026_Codomyrmex/images/highlight-2.webp` — Page 39 of Codomyrmex: An Artificial Ecology for Agentic Software Development
+- `papers/2026_Codomyrmex/images/highlight-3.webp` — Page 78 of Codomyrmex: An Artificial Ecology for Agentic Software Development
 
 ## Images
 
 - `papers/2026_Codomyrmex/images/cover.webp` — Cover page
 - `papers/2026_Codomyrmex/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_Codomyrmex/images/highlight-2.webp` — Page screenshot · page 38
-- `papers/2026_Codomyrmex/images/highlight-3.webp` — Page screenshot · page 76
+- `papers/2026_Codomyrmex/images/highlight-2.webp` — Page screenshot · page 39
+- `papers/2026_Codomyrmex/images/highlight-3.webp` — Page screenshot · page 78
 
 ## Structured
 

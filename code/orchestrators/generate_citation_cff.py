@@ -36,6 +36,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from typing import Any
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
 
@@ -67,6 +69,27 @@ def _yaml_unquoted(value: str) -> str:
     if len(value) >= 2 and value[:1] == value[-1:] == '"':
         return value[1:-1].replace('\\"', '"').replace("\\\\", "\\")
     return value
+
+
+def cff_yaml_failure(path: Path) -> str | None:
+    """Return one strict YAML parse failure for a CFF path, or ``None`` if valid."""
+    try:
+        yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as exc:
+        return f"Invalid CITATION.cff YAML: {path}: {exc}"
+    return None
+
+
+def cff_yaml_failures(papers_dir: Path = PAPERS_DIR) -> list[str]:
+    """Return strict YAML parse failures for every existing paper CFF."""
+    failures: list[str] = []
+    for path in sorted(papers_dir.glob("*/CITATION.cff")):
+        if not path.is_file():
+            continue
+        failure = cff_yaml_failure(path)
+        if failure is not None:
+            failures.append(failure)
+    return failures
 
 
 def normalize_doi(value: object, *, field: str, paper_dir: Path) -> str:
@@ -657,6 +680,11 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     try:
+        if args.check:
+            failures = cff_yaml_failures()
+            if failures:
+                print("\n".join(failures))
+                raise SystemExit(1)
         outputs = render_outputs()
         stale = stale_output_paths(outputs, repo_root=REPO_ROOT)
         if args.check:
