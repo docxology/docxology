@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2018PartnerPenPlayParallel099
 
 ## Alt text
 
-- `papers/2018_PPPiP/images/cover.webp` — Cover page of Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement
-- `papers/2018_PPPiP/images/highlight-1.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 1
-- `papers/2018_PPPiP/images/highlight-2.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 1
-- `papers/2018_PPPiP/images/highlight-3.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 7
-- `papers/2018_PPPiP/images/highlight-4.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 8
+- `papers/2018_PPPiP/images/cover.webp` — Cover page of Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement
+- `papers/2018_PPPiP/images/highlight-1.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1
+- `papers/2018_PPPiP/images/highlight-2.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1
+- `papers/2018_PPPiP/images/highlight-3.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 7
+- `papers/2018_PPPiP/images/highlight-4.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 8
 
 ## Images
 

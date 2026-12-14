@@ -29,7 +29,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - DOI: [10.5281/zenodo.25130682](https://doi.org/10.5281/zenodo.25130682)
 - Artifact DOI: [10.5281/zenodo.25130683](https://doi.org/10.5281/zenodo.25130683)
 - Zenodo record: [https://zenodo.org/records/25130683](https://zenodo.org/records/25130683)
+- Historical local PDF: [EntoTech-manuscript.pdf](https://docxology.github.io/media/papers/2026_EntoTech/EntoTech-manuscript.pdf)
 - Current PDF (Zenodo, version 0.1.0): [EntoTech-manuscript.pdf](https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586
 
 ## Citation

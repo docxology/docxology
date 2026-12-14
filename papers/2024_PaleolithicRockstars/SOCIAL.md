@@ -20,10 +20,10 @@ Paper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWe
 
 ## Alt text
 
-- `papers/2024_PaleolithicRockstars/images/cover.webp` — Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic
-- `papers/2024_PaleolithicRockstars/images/highlight-1.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic
-- `papers/2024_PaleolithicRockstars/images/highlight-2.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic
-- `papers/2024_PaleolithicRockstars/images/highlight-3.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic
+- `papers/2024_PaleolithicRockstars/images/cover.webp` — Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+- `papers/2024_PaleolithicRockstars/images/highlight-1.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+- `papers/2024_PaleolithicRockstars/images/highlight-2.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+- `papers/2024_PaleolithicRockstars/images/highlight-3.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
 
 ## Images
 

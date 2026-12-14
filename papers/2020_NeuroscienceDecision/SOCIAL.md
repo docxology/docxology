@@ -20,10 +20,10 @@ Paper: https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakin
 
 ## Alt text
 
-- `papers/2020_NeuroscienceDecision/images/cover.webp` — Cover page of The neuroscience of decision making (interview with Timothy Hanks)
-- `papers/2020_NeuroscienceDecision/images/highlight-1.webp` — Page 2 of The neuroscience of decision making (interview with Timothy Hanks)
-- `papers/2020_NeuroscienceDecision/images/highlight-2.webp` — Page 7 of The neuroscience of decision making (interview with Timothy Hanks)
-- `papers/2020_NeuroscienceDecision/images/highlight-3.webp` — Page 13 of The neuroscience of decision making (interview with Timothy Hanks)
+- `papers/2020_NeuroscienceDecision/images/cover.webp` — Cover page of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+- `papers/2020_NeuroscienceDecision/images/highlight-1.webp` — Page 2 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+- `papers/2020_NeuroscienceDecision/images/highlight-2.webp` — Page 7 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+- `papers/2020_NeuroscienceDecision/images/highlight-3.webp` — Page 13 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
 
 ## Images
 

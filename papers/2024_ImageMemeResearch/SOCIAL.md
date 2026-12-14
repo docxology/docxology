@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.
 
 ## Alt text
 
-- `papers/2024_ImageMemeResearch/images/cover.webp` — Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm
-- `papers/2024_ImageMemeResearch/images/highlight-1.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2
-- `papers/2024_ImageMemeResearch/images/highlight-2.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5
-- `papers/2024_ImageMemeResearch/images/highlight-3.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9
-- `papers/2024_ImageMemeResearch/images/highlight-4.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10
+- `papers/2024_ImageMemeResearch/images/cover.webp` — Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses
+- `papers/2024_ImageMemeResearch/images/highlight-1.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 2
+- `papers/2024_ImageMemeResearch/images/highlight-2.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 5
+- `papers/2024_ImageMemeResearch/images/highlight-3.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 9
+- `papers/2024_ImageMemeResearch/images/highlight-4.webp` — Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 10
 
 ## Images
 

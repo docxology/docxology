@@ -23,16 +23,18 @@ Code: https://github.com/docxology/agentic-energy-ledger
 ## Alt text
 
 - `papers/2026_AgenticEnergyInformation/images/cover.webp` — Cover page of An Agentic Energy and Information Ledger
-- `papers/2026_AgenticEnergyInformation/images/highlight-1.webp` — Figure from An Agentic Energy and Information Ledger
-- `papers/2026_AgenticEnergyInformation/images/highlight-2.webp` — Figure from An Agentic Energy and Information Ledger
-- `papers/2026_AgenticEnergyInformation/images/highlight-3.webp` — Figure from An Agentic Energy and Information Ledger
+- `papers/2026_AgenticEnergyInformation/images/highlight-1.webp` — Figure from An Agentic Energy and Information Ledger, page 3
+- `papers/2026_AgenticEnergyInformation/images/highlight-2.webp` — Figure from An Agentic Energy and Information Ledger, page 7
+- `papers/2026_AgenticEnergyInformation/images/highlight-3.webp` — Figure from An Agentic Energy and Information Ledger, page 8
+- `papers/2026_AgenticEnergyInformation/images/highlight-4.webp` — Figure from An Agentic Energy and Information Ledger, page 9
 
 ## Images
 
 - `papers/2026_AgenticEnergyInformation/images/cover.webp` — Cover page
-- `papers/2026_AgenticEnergyInformation/images/highlight-1.webp` — Highlight figure
-- `papers/2026_AgenticEnergyInformation/images/highlight-2.webp` — Highlight figure
-- `papers/2026_AgenticEnergyInformation/images/highlight-3.webp` — Highlight figure
+- `papers/2026_AgenticEnergyInformation/images/highlight-1.webp` — Highlight figure · page 3
+- `papers/2026_AgenticEnergyInformation/images/highlight-2.webp` — Highlight figure · page 7
+- `papers/2026_AgenticEnergyInformation/images/highlight-3.webp` — Highlight figure · page 8
+- `papers/2026_AgenticEnergyInformation/images/highlight-4.webp` — Highlight figure · page 9
 
 ## Structured
 

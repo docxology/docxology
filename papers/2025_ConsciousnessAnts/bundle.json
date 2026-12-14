@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T05:49:37Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_ConsciousnessAnts/full_text.md",
@@ -18,31 +18,31 @@
       "papers/2025_ConsciousnessAnts/images/highlight-4.webp"
     ],
     "cover": {
-      "alt": "Cover page of ConsciousnessAnts",
+      "alt": "Cover page of Towards a Science of Consciousness and Social Complexity... For Ants",
       "caption": "Cover page",
       "path": "papers/2025_ConsciousnessAnts/images/cover.webp"
     },
     "highlights": [
       {
-        "alt": "Figure from ConsciousnessAnts, page 1",
+        "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 1",
         "caption": "Highlight figure · page 1",
         "path": "papers/2025_ConsciousnessAnts/images/highlight-1.webp",
         "source_page": 1
       },
       {
-        "alt": "Figure from ConsciousnessAnts, page 4",
+        "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 4",
         "caption": "Highlight figure · page 4",
         "path": "papers/2025_ConsciousnessAnts/images/highlight-2.webp",
         "source_page": 4
       },
       {
-        "alt": "Figure from ConsciousnessAnts, page 122",
+        "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 122",
         "caption": "Highlight figure · page 122",
         "path": "papers/2025_ConsciousnessAnts/images/highlight-3.webp",
         "source_page": 122
       },
       {
-        "alt": "Figure from ConsciousnessAnts, page 125",
+        "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 125",
         "caption": "Highlight figure · page 125",
         "path": "papers/2025_ConsciousnessAnts/images/highlight-4.webp",
         "source_page": 125
@@ -52,11 +52,11 @@
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2025_ConsciousnessAnts/images/cover.webp": "Cover page of ConsciousnessAnts",
-      "papers/2025_ConsciousnessAnts/images/highlight-1.webp": "Figure from ConsciousnessAnts, page 1",
-      "papers/2025_ConsciousnessAnts/images/highlight-2.webp": "Figure from ConsciousnessAnts, page 4",
-      "papers/2025_ConsciousnessAnts/images/highlight-3.webp": "Figure from ConsciousnessAnts, page 122",
-      "papers/2025_ConsciousnessAnts/images/highlight-4.webp": "Figure from ConsciousnessAnts, page 125"
+      "papers/2025_ConsciousnessAnts/images/cover.webp": "Cover page of Towards a Science of Consciousness and Social Complexity... For Ants",
+      "papers/2025_ConsciousnessAnts/images/highlight-1.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 1",
+      "papers/2025_ConsciousnessAnts/images/highlight-2.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 4",
+      "papers/2025_ConsciousnessAnts/images/highlight-3.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 122",
+      "papers/2025_ConsciousnessAnts/images/highlight-4.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 125"
     },
     "hashtags": [
       "#Entomology",

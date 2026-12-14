@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccou
 
 ## Alt text
 
-- `papers/2023_SinglePheromone/images/cover.webp` — Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging
-- `papers/2023_SinglePheromone/images/highlight-1.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1
-- `papers/2023_SinglePheromone/images/highlight-2.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1
-- `papers/2023_SinglePheromone/images/highlight-3.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 3
-- `papers/2023_SinglePheromone/images/highlight-4.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 4
+- `papers/2023_SinglePheromone/images/cover.webp` — Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
+- `papers/2023_SinglePheromone/images/highlight-1.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1
+- `papers/2023_SinglePheromone/images/highlight-2.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1
+- `papers/2023_SinglePheromone/images/highlight-3.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 3
+- `papers/2023_SinglePheromone/images/highlight-4.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 4
 
 ## Images
 

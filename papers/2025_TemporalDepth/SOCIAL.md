@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf
 
 ## Alt text
 
-- `papers/2025_TemporalDepth/images/cover.webp` — Cover page of Temporal Depth in a Coherent Self and in Depersonalization
-- `papers/2025_TemporalDepth/images/highlight-1.webp` — Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 5
-- `papers/2025_TemporalDepth/images/highlight-2.webp` — Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 6
-- `papers/2025_TemporalDepth/images/highlight-3.webp` — Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 11
-- `papers/2025_TemporalDepth/images/highlight-4.webp` — Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 11
+- `papers/2025_TemporalDepth/images/cover.webp` — Cover page of Temporal depth in a coherent self and in depersonalization: theoretical model
+- `papers/2025_TemporalDepth/images/highlight-1.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 5
+- `papers/2025_TemporalDepth/images/highlight-2.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 6
+- `papers/2025_TemporalDepth/images/highlight-3.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11
+- `papers/2025_TemporalDepth/images/highlight-4.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11
 
 ## Images
 

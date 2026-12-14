@@ -20,10 +20,10 @@ Paper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterview
 
 ## Alt text
 
-- `papers/2019_DennettExplained/images/cover.webp` — Cover page of Dennett Explained (interview with Daniel Dennett)
-- `papers/2019_DennettExplained/images/highlight-1.webp` — Page 2 of Dennett Explained (interview with Daniel Dennett)
-- `papers/2019_DennettExplained/images/highlight-2.webp` — Page 8 of Dennett Explained (interview with Daniel Dennett)
-- `papers/2019_DennettExplained/images/highlight-3.webp` — Page 15 of Dennett Explained (interview with Daniel Dennett)
+- `papers/2019_DennettExplained/images/cover.webp` — Cover page of Dennett Explained. An interview with Daniel Dennett.
+- `papers/2019_DennettExplained/images/highlight-1.webp` — Page 2 of Dennett Explained. An interview with Daniel Dennett.
+- `papers/2019_DennettExplained/images/highlight-2.webp` — Page 8 of Dennett Explained. An interview with Daniel Dennett.
+- `papers/2019_DennettExplained/images/highlight-3.webp` — Page 15 of Dennett Explained. An interview with Daniel Dennett.
 
 ## Images
 

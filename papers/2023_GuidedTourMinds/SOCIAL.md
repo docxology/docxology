@@ -20,9 +20,9 @@ Paper: https://danielarifriedman.com/works/Friedman2023GuidedTourThroughSpaces04
 
 ## Alt text
 
-- `papers/2023_GuidedTourMinds/images/cover.webp` — Cover page of A guided tour through the spaces of particular "minds"
-- `papers/2023_GuidedTourMinds/images/highlight-1.webp` — Figure from A guided tour through the spaces of particular "minds", page 1
-- `papers/2023_GuidedTourMinds/images/highlight-2.webp` — Figure from A guided tour through the spaces of particular "minds", page 1
+- `papers/2023_GuidedTourMinds/images/cover.webp` — Cover page of A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”
+- `papers/2023_GuidedTourMinds/images/highlight-1.webp` — Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1
+- `papers/2023_GuidedTourMinds/images/highlight-2.webp` — Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1
 
 ## Images
 
