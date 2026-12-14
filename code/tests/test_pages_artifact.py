@@ -306,6 +306,133 @@ def _init_pages_fixture(repo: Path) -> None:
     _git(repo, "config", "user.name", "Pages fixture")
 
 
+def _git_stdout(repo: Path, *args: str) -> str:
+    return subprocess.run(
+        ["git", *args], cwd=repo, check=True, capture_output=True, text=True
+    ).stdout.strip()
+
+
+def _commit_squash_merge_of_a_control_tail(repo: Path) -> tuple[str, str]:
+    """Build base -> feature payload -> control tail, then squash both onto base.
+
+    Returns the branch's payload revision and the single squash commit whose
+    tree is the control tail.
+    """
+    base_branch = _git_stdout(repo, "rev-parse", "--abbrev-ref", "HEAD")
+    _git(repo, "checkout", "-qb", "feature")
+    payload = repo / "pages" / "SOFTWARE.md"
+    payload.write_text("branch payload\n", encoding="utf-8")
+    _git(repo, "add", ".")
+    _git(repo, "commit", "-qm", "branch payload")
+    branch_payload = _git_stdout(repo, "rev-parse", "HEAD")
+    manifest = repo / "data" / "pages-artifact-manifest.json"
+    manifest.parent.mkdir()
+    manifest.write_text(
+        json.dumps({"source_commit_at_generation": branch_payload}) + "\n",
+        encoding="utf-8",
+    )
+    _git(repo, "add", ".")
+    _git(repo, "commit", "-qm", "control tail")
+    _git(repo, "checkout", "-q", base_branch)
+    _git(repo, "merge", "--squash", "feature")
+    _git(repo, "commit", "-qm", "squash merge")
+    return branch_payload, _git_stdout(repo, "rev-parse", "HEAD")
+
+
+def test_payload_tree_equivalence_accepts_a_squash_merged_control_tail(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The squash tree is the PR control tail; only control metadata differs."""
+    _init_pages_fixture(tmp_path)
+    payload = tmp_path / "pages" / "BIBLIOGRAPHY.md"
+    payload.parent.mkdir()
+    payload.write_text("main payload\n", encoding="utf-8")
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-qm", "main payload")
+    monkeypatch.setattr(bpa, "REPO_ROOT", tmp_path)
+
+    branch_payload, squash = _commit_squash_merge_of_a_control_tail(tmp_path)
+
+    assert squash != branch_payload
+    assert bpa.release_controls.payload_trees_match(
+        tmp_path, branch_payload, squash
+    )
+    assert (
+        bpa.validate_source_commit_at_generation(
+            branch_payload, expected_source_commit=squash
+        )
+        == branch_payload
+    )
+
+
+def test_payload_tree_equivalence_rejects_a_real_payload_difference(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Only control metadata may differ; a published byte still forces rebinding."""
+    _init_pages_fixture(tmp_path)
+    payload = tmp_path / "pages" / "BIBLIOGRAPHY.md"
+    payload.parent.mkdir()
+    payload.write_text("main payload\n", encoding="utf-8")
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-qm", "main payload")
+    monkeypatch.setattr(bpa, "REPO_ROOT", tmp_path)
+
+    branch_payload, squash = _commit_squash_merge_of_a_control_tail(tmp_path)
+    assert bpa.release_controls.payload_trees_match(
+        tmp_path, branch_payload, squash
+    )
+    payload.write_text("drifted payload\n", encoding="utf-8")
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-qm", "payload drift")
+    drifted = _git_stdout(tmp_path, "rev-parse", "HEAD")
+
+    assert not bpa.release_controls.payload_trees_match(
+        tmp_path, branch_payload, drifted
+    )
+    with pytest.raises(SystemExit, match="source_commit_at_generation"):
+        bpa.validate_source_commit_at_generation(
+            branch_payload, expected_source_commit=drifted
+        )
+
+
+def test_source_binding_uses_the_manifest_payload_when_the_commit_is_gone(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """A deleted PR branch leaves the recorded payload snapshot as the proof."""
+    expected = {field: {} for field in bpa.MANIFEST_COMPARISON_FIELDS}
+    recorded = "a" * 40
+    manifest = {**expected, "source_commit_at_generation": recorded}
+    monkeypatch.setattr(
+        bpa.release_controls, "payload_trees_match", lambda *args: False
+    )
+    monkeypatch.setattr(bpa, "_source_commit", lambda: "b" * 40)
+    monkeypatch.setattr(
+        bpa, "_manifest_payload", lambda existing=None, **kwargs: dict(expected)
+    )
+    assert (
+        bpa.validate_source_commit_at_generation(recorded, manifest=manifest)
+        == recorded
+    )
+
+    drifted = {**expected, "included_files": [{"path": "index.html"}]}
+    with pytest.raises(SystemExit, match="source_commit_at_generation"):
+        bpa.validate_source_commit_at_generation(recorded, manifest=drifted)
+
+
+def test_equivalent_source_label_is_preserved_until_the_payload_moves() -> None:
+    current = {field: {} for field in bpa.MANIFEST_COMPARISON_FIELDS}
+    current["source_commit_at_generation"] = "b" * 40
+    existing = {**current, "source_commit_at_generation": "a" * 40}
+
+    bpa._preserve_equivalent_source_commit(current, existing)
+    assert current["source_commit_at_generation"] == "a" * 40
+
+    drifted = {**current, "included_files": [{"path": "index.html"}]}
+    drifted["source_commit_at_generation"] = "b" * 40
+    bpa._preserve_equivalent_source_commit(drifted, existing)
+    assert drifted["source_commit_at_generation"] == "b" * 40
+
+
 def test_dated_report_family_extraction_takes_the_first_date():
     """The FIRST _YYYY-MM-DD occurrence delimits the family and its date."""
     assert bpa._dated_report_family_date(

@@ -29,7 +29,7 @@ _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 import docxology_tools  # noqa: E402,F401
-from docxology_tools.release_controls import source_payload_commit  # noqa: E402
+import build_pages_artifact  # noqa: E402
 from docxology_tools.scholar_pdf_projection import (  # noqa: E402
     PDF_BYTE_LIMIT,
     PILOT_BYTE_LIMIT,
@@ -553,10 +553,14 @@ def main() -> None:
     except (OSError, ValueError, subprocess.CalledProcessError) as exc:
         parser.error(str(exc))
     manifest = json.loads((REPO_ROOT / MANIFEST_PATH).read_text(encoding="utf-8"))
-    if manifest.get("source_commit_at_generation") != source_payload_commit(REPO_ROOT):
-        parser.error(
-            "Pages manifest must bind the candidate checkout's current payload commit"
+    try:
+        build_pages_artifact.validate_source_commit_at_generation(
+            manifest.get("source_commit_at_generation"),
+            manifest_path=REPO_ROOT / MANIFEST_PATH,
+            manifest=manifest,
         )
+    except SystemExit as exc:
+        parser.error(str(exc))
     receipt = check_deployment(
         REPO_ROOT / MANIFEST_PATH,
         commit=head,
