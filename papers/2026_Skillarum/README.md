@@ -1,46 +1,57 @@
-# Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22663906.svg)](https://doi.org/10.5281/zenodo.22663906)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22663906-blue)](https://doi.org/10.5281/zenodo.22663906)
 
 ---
 
 ## Abstract
 
-Skillarum turns selected public website pages into portable SKILL.md documents for agent harnesses such as Codex, Claude Code, and Hermes. Work is separated into five inspectable stages: acquire, prepare, process, parse, and render. The crawler restricts acquisition to configured HTTP(S) origins, honours robots.txt, validates redirects, and records provenance for every page. Source text is delimited as untrusted data for LLM generation; generated code is never executed. The deterministic backend is offline and source-extractive; optional OpenAI and Ollama backends provide provider generation with typed fallback traces. Rendered skills carry provenance manifests, and an evidence-gated research package aggregates run observations into descriptive statistics, figures, and a scholarly manuscript. This release pairs the software source snapshot with the companion manuscript PDF.
+> The selected Skillarum manuscript describes a five-stage pipeline that compiles selected server-rendered website pages into portable SKILL.md artifacts with provenance, resumability and explicit provider/fallback histories. Its current report summarizes 538 persisted observations from three source profiles and 535 target bundles. A reported 100% package-valid rate applies only to completed runs and is not an end-to-end success probability or population estimate. Human-review agreement is pending, and this catalog refresh does not rerun or independently validate those observations.
 
 ## Keywords
 
-website extraction · agent skills · provenance · reproducibility · prompt injection · static compilation
+`website extraction` · `agent skills` · `provenance` · `reproducibility` · `prompt injection` · `static compilation` · `index-derived profiles` · `investigation skills` · `Math 4 Wisdom`
+
+## Methods
+
+- **Separated acquisition-to-rendering pipeline with provenance** — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.
+- **Typed contracts and content-aware cache identities** — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.
+
+## Key Findings
+
+- The current manuscript reports 538 observations, three source profiles and 535 target bundles, superseding the older seven-observation summary.
+- Completed-run package validity is descriptive and conditional; human-review agreement remains pending.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
-| Field | Value |
-|------|-------|
-| **DOI** | [10.5281/zenodo.22663906](https://doi.org/10.5281/zenodo.22663906) |
-| **Artifact DOI (archived version)** | [10.5281/zenodo.22663907](https://doi.org/10.5281/zenodo.22663907) |
-| **Published** | 2026-09-08 |
-| **Version** | 0.2.0 |
-| **Zenodo record** | https://zenodo.org/records/22663906 |
-| **GitHub release** | https://github.com/docxology/Skillarum/releases/tag/v0.2.0 |
-| **Source repository** | https://github.com/docxology/Skillarum |
-
-## Files
-
-- `Skillarum_combined.pdf` - Zenodo PDF
+- GitHub repository: [docxology/Skillarum](https://github.com/docxology/Skillarum)
+- GitHub release: [v0.3.1](https://github.com/docxology/Skillarum/releases/tag/v0.3.1)
+- DOI: [10.5281/zenodo.22663906](https://doi.org/10.5281/zenodo.22663906)
+- Artifact DOI: [10.5281/zenodo.23271010](https://doi.org/10.5281/zenodo.23271010)
+- Zenodo record: [https://zenodo.org/records/23271010](https://zenodo.org/records/23271010)
+- Historical local PDF: [Skillarum_combined.pdf](https://docxology.github.io/media/papers/2026_Skillarum/Skillarum_combined.pdf)
+- Current PDF (Zenodo, version 0.3.1): [Skillarum_combined.pdf](https://zenodo.org/api/records/23271010/files/Skillarum_combined.pdf/content)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
+- PDF SHA-256: 97b26c9a8b558a280f804875c6023fbbd2db31a705f11874c5e993837336abee
 
 ## Citation
 
-> Friedman, D. A. (2026). *Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation*. Zenodo. DOI: 10.5281/zenodo.22663906. URL: https://doi.org/10.5281/zenodo.22663906.
+> Daniel Ari Friedman (2026). *Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation*. Zenodo. DOI: 10.5281/zenodo.22663906. URL: https://doi.org/10.5281/zenodo.22663906.
 
 ## Related
 
-- GitHub release: https://github.com/docxology/Skillarum/releases/tag/v0.3.1
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
 
-- GitHub release: https://github.com/docxology/Skillarum/releases/tag/v0.3.0
-
-- Zenodo record: https://zenodo.org/records/22663906
-- GitHub release: https://github.com/docxology/Skillarum/releases/tag/v0.2.0
-- Source repository: https://github.com/docxology/Skillarum
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md) · [All Papers](../README.md)
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

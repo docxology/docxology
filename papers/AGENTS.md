@@ -42,6 +42,7 @@
 | Script | Purpose |
 |--------|---------|
 | [regenerate_docs.py](../code/orchestrators/regenerate_docs.py) | Check or rebuild manifest-owned README.md, AGENTS.md, and SKILL.md from metadata |
+| [audit_paper_docs.py](../code/orchestrators/audit_paper_docs.py) | Read-only check that every paper folder's README.md and AGENTS.md are complete, manifest-owned, counts-linked, and free of hardcoded repository totals (`--check`, `--json`) |
 | [sync_publications_html.py](../code/orchestrators/sync_publications_html.py) | Rebuild `publications.html` head meta and `data/publications-ld.json` JSON-LD **mainEntity** from the unified bibliography table (`pages/BIBLIOGRAPHY.md`); run after adds/reorders in that table |
 | [../code/orchestrators/sync_paired_publications.py](../code/orchestrators/sync_paired_publications.py) | Dry-run or apply strong GitHub release + Zenodo record pairs using the runbook in [`docs/operations/publication-sync.md`](../docs/operations/publication-sync.md) |
 | [build_paper_media.py](../code/orchestrators/build_paper_media.py) | Generate `images/cover.webp`, up to four `images/highlight-N.webp`, and `social/images/manifest.json` per folder |
@@ -74,6 +75,29 @@ determines which guides the renderer owns. Managed guides use the template’s
 additional citation and domain metadata and standard sections. Reviewed
 historical guides may have a different structure. Pipeline-managed folders
 also carry `metadata.json` and `CITATION.cff` for citation and source tracking.
+
+---
+
+## Per-folder documentation contract
+
+Every folder under `papers/` carries a generated `README.md` and `AGENTS.md`;
+ownership is the explicit manifest in
+[`generated-documents.json`](generated-documents.json). README keeps
+`## Abstract`, `## Keywords`, `## Methods`, `## Key Findings`, `## Artifacts`,
+`## Citation`, and `## Related`; AGENTS keeps `## Agent Roles`,
+`## Extraction Log`, `## Cross-References`, and `## Repository Context`. Both
+link [`reports/current_counts.md`](../reports/current_counts.md) and
+[`data/current-counts.json`](../data/current-counts.json) — as
+`../../reports/current_counts.md` and `../../data/current-counts.json` from the
+folder — instead of hardcoding repository totals.
+
+Rebuild managed guides with `regenerate_docs.py --apply`; audit completeness,
+ownership, and evergreen links with `audit_paper_docs.py --check`:
+
+```bash
+uv run --no-sync python3 code/orchestrators/regenerate_docs.py --apply
+uv run --no-sync python3 code/orchestrators/audit_paper_docs.py --check
+```
 
 ---
 
@@ -113,5 +137,5 @@ Counts follow the **Domain** column in [`pages/BIBLIOGRAPHY.md`](../pages/BIBLIO
 | 2026-05-15 | ARCHIVIST | Updated AII v2/v3 rows to version-specific Zenodo DOIs and ActInfMetaAnalysis to current v2 DOI/title; retained concept/v1 DOIs only as version-chain context | ✅ |
 | 2026-05-19 | ARCHIVIST | Added `2026_CrescentCity` (DOI 10.5281/zenodo.20286171); Cognitive Security domain 20→21; bibliography 115→116 (row 116); Papers 97→98; paper folders and metadata 108→109; README/AGENTS/SKILL/CITATION.cff/metadata.json; publications.html resynced | ✅ |
 | 2026-05-26 | ARCHIVIST | Added `2026_BiologyTextbook` (DOI 10.5281/zenodo.20286478); Computational 7→8; Books 3→4; bibliography 116→117 (row 117); paper folders and metadata 109→110; README/AGENTS/SKILL/CITATION.cff/metadata.json; publications + works.json resynced | ✅ |
-| 2026-12-13 | INTEGRATOR | Added folders for the two Series rows; generated cover/highlight media and PaperBundle/SocialBundles for all 253 works; added paper edition audit and dry-run-first paper-social skill | ✅ |
+| 2026-12-13 | INTEGRATOR | Added folders for the two Series rows; generated cover/highlight media and PaperBundle/SocialBundles for all catalogued works ([counts](../reports/current_counts.md)); added paper edition audit and dry-run-first paper-social skill | ✅ |
 

@@ -1,31 +1,45 @@
-# Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 🛡️ Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22134545.svg)](https://doi.org/10.5281/zenodo.22134545)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22134545-blue)](https://doi.org/10.5281/zenodo.22134545)
 
 ---
 
 ## Abstract
 
-This paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation. Real pipeline evaluation across 30 seeds yields a mean detection rate of 86.3% (95% CI 85.5%-87.1%) at an 18.5% false-positive rate on the Claude Code architecture, measured on an injection-only 100-sample-per-seed arm. LLM-backed validation (N=10, Gemma 3 4B) reaches 80-100% across two topologies and is reported as preliminary and underpowered. Colony benchmarks at 20-100 agents reach 81-100% on structured adversarial scenarios, with emergent misalignment the hardest case at 74.3% detection and a 25.5% false-positive rate. Parametric simulation (N=3,800) characterises a 96-100% design-level ceiling across four production architectures, and is labelled a simulation rather than a measurement wherever it appears. Ablation on a 100-attack corpus attributes almost all marginal detection to the Invariants module: the full pipeline reaches 89.0% true-positive rate, removing Invariants costs 65 percentage points, removing the Tripwire costs two, and removing any other module costs nothing the corpus can measure. The layered architecture is therefore only partly borne out, and the paper says so. An undefended control arm places the defense's cost at +0.610 ms at the median and +32 KiB peak. Measured as ranked scorers, the drift score and the firewall pattern matcher fall below chance (AUC 0.374 and 0.383, intervals excluding 0.5). Every quantity the three papers share is derived from a single ledger and gated in continuous integration; no reported number is typed by hand. All experiments are deterministically reproducible at seed 42, and the code, corpora and artifacts are at https://github.com/docxology/cognitive_integrity. This is Part 2 of the three-part Cognitive Security for Multiagent Operators series: - Part 1 (DOI: 10.5281/zenodo.18364119): formal foundations and theoretical analysis - Part 2 (this paper): computational validation and implementation - Part 3+4 merged (DOI: 10.5281/zenodo.18364130): unified practitioner guidance and cross-domain applications
+> This paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation. Real pipeline evaluation across 30 seeds yields a mean detection rate of 86.3% (95% CI 85.5%-87.1%) at an 18.5% false-positive rate on the Claude Code architecture, measured on an injection-only 100-sample-per-seed arm. LLM-backed validation (N=10, Gemma 3 4B) reaches 80-100% across two topologies and is reported as preliminary and underpowered. Colony benchmarks at 20-100 agents reach 81-100% on structured adversarial scenarios, with emergent misalignment the hardest case at 74.3% detection and a 25.5% false-positive rate. Parametric simulation (N=3,800) characterises a 96-100% design-level ceiling across four production architectures, and is labelled a simulation rather than a measurement wherever it appears. Ablation on a 100-attack corpus attributes almost all marginal detection to the Invariants module: the full pipeline reaches 89.0% true-positive rate, removing Invariants costs 65 percentage points, removing the Tripwire costs two, and removing any other module costs nothing the corpus can measure. The layered architecture is therefore only partly borne out, and the paper says so. An undefended control arm places the defense's cost at +0.610 ms at the median and +32 KiB peak. Measured as ranked scorers, the drift score and the firewall pattern matcher fall below chance (AUC 0.374 and 0.383, intervals excluding 0.5). Every quantity the three papers share is derived from a single ledger and gated in continuous integration; no reported number is typed by hand. All experiments are deterministically reproducible at seed 42, and the code, corpora and artifacts are at https://github.com/docxology/cognitive_integrity. …
 
 ## Keywords
 
-cognitive security · multiagent systems · AI safety · prompt injection · trust calculus · defense in depth
+`cognitive security` · `multiagent systems` · `AI safety` · `prompt injection` · `trust calculus` · `defense in depth`
+
+## Methods
+
+- **Python implementation of the CIF defense suite** — Cognitive firewalls, belief sandboxes, trust calculus with bounded delegation, tripwires, behavioral invariants and Byzantine-tolerant consensus were built as tested modules.
+- **Synthetic template-generated attack corpus (seed 42)** — Attacks are generated by deterministic template expansion, not drawn from published benchmarks; the paper describes both a 950-item and a 1,475-item integrated version.
+- **Multi-seed pipeline evaluation and leave-one-out ablation studies** — The real pipeline was run across 30 seeds on an injection-only arm, and ablations on a 100-attack corpus measured each module's marginal contribution.
+- **LLM-backed multiagent validation with Gemma 3 4B via Ollama (N=10)** — A small LLM-backed arm tested Claude Code and CrewAI topologies; the author reports it as preliminary and underpowered.
+- **Colony benchmarks (20-100 agents) and parametric simulation (N=3,800)** — Structured adversarial colony scenarios and a calibrated parametric simulation across four architectures characterize scale behavior and the design-level ceiling.
+
+## Key Findings
+
+- Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).
+- The author reports a 9.7-11 percentage-point gap between the parametric ceiling (96-100%) and measured pipeline performance (86.3% multi-seed, 89.0% ablation).
+- The layered defense architecture is only partly borne out: the strongest pairwise synergies were about +0.050, far below the Invariants module's contribution.
+- Trust decay with bounded delegation prevented trust amplification, with 100% sybil detection at 0% FPR in colony-scale simulation.
+- Emergent misalignment without explicit adversaries was the hardest colony scenario (74.3% detection, 25.5% FPR).
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
-| Field | Value |
-|------|-------|
-| **DOI** | [10.5281/zenodo.22134545](https://doi.org/10.5281/zenodo.22134545) |
-| **Published** | 2026-08-26 |
-| **Version** | 2.0 |
-| **Zenodo record** | https://zenodo.org/records/22134545 |
-
-## Files
-
-- `cogsec_multiagent_2_computational_combined.pdf` - Zenodo PDF
+- DOI: [10.5281/zenodo.22134545](https://doi.org/10.5281/zenodo.22134545)
+- Zenodo record: [https://zenodo.org/records/22134545](https://zenodo.org/records/22134545)
+- PDF: [cogsec_multiagent_2_computational_combined.pdf](https://docxology.github.io/media/papers/2026_CognitiveIntegrityFramework/cogsec_multiagent_2_computational_combined.pdf)
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/22134545)
 
 ## Citation
 
@@ -33,5 +47,11 @@ cognitive security · multiagent systems · AI safety · prompt injection · tru
 
 ## Related
 
-- Zenodo record: https://zenodo.org/records/22134545
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md) · [All Papers](../README.md)
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

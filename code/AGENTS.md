@@ -24,6 +24,7 @@ Thin Python utilities and orchestrators for site-adjacent data, generated export
 | `orchestrators/sync_paired_publications.py` | Dry-run/apply checker for paired GitHub release + Zenodo DOI publications |
 | `orchestrators/check_zenodo_uncatalogued.py` | Report Zenodo candidates that need a reviewed bibliography or software decision |
 | `orchestrators/audit_publication_skills.py` | Validate publication `SKILL.md` coverage, frontmatter, instructions, and canonical-link hygiene |
+| `orchestrators/audit_paper_docs.py` | Read-only completeness/evergreen check for `papers/*/README.md` and `AGENTS.md`: required sections, manifest ownership, counts signposts, no hardcoded repository totals (`--check`, `--json`) |
 | `orchestrators/build_domain_pages.py` | Generate `domains.html`, `domain-*.html`, `synergetics.html`, and `pages/DOMAINS.md` |
 | `orchestrators/generate_pillar_pages.py` | Generate the 5 high-authority pillar content explainers with FAQ and defined-term schemas |
 | `orchestrators/build_work_covers.py` | Generate and verify per-work 384x202 WebP cover thumbnails (`assets/work-covers/*.webp`, `data/work-covers-manifest.json`) |

@@ -1,23 +1,54 @@
-# AGENTS.md - Active Computeference
+<!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
+
+# AGENTS.md — Active Computeference: Bayesian Generative Models of the Computer Stack
 
 **Paper**: Active Computeference: Bayesian Generative Models of the Computer Stack (2026)
-**DOI**: [10.5281/zenodo.25071358](https://doi.org/10.5281/zenodo.25071358)
-**Public software DOI**: [10.5281/zenodo.25071354](https://doi.org/10.5281/zenodo.25071354)
+**Domain**: Computational
+**Authors**: Daniel Ari Friedman
 
 ---
 
 ## Agent Roles
 
-### Citation Agent
-- Use the Zenodo DOI as the canonical citation.
-- Track future public Zenodo versions and software records.
+### 📖 ARCHIVIST
+- Maintains bibliographic metadata and cross-references
+- Tracks citation links and DOI consistency for ActiveComputeference
+- Updates related_papers links when new connections are identified
 
-### Integration Agent
-- Keep README, CITATION.cff, metadata.json, paper_metadata.json, and BIBLIOGRAPHY.md synchronized.
-- Preserve the public/private boundary: the source repository is private and must not be linked as a public repository.
+### 🔬 RESEARCHER
+- Extracts methods: See paper
+- Identifies findings: See paper
+- Maps contributions to Computational literature
+
+### 🎓 EDUCATOR
+- Creates learning pathways for Computational concepts
+- Develops SKILL.md with executable instructions
+- Maintains prerequisite knowledge mapping
+
+### 🔗 INTEGRATOR
+- Connects Active Computeference: Bayesian Generative Models of the Computer Stack to related works in the bibliography
+- Maps paper-to-software relationships
+- Updates cross-domain connections
+
+---
 
 ## Extraction Log
 
-- **Zenodo record**: https://zenodo.org/records/25071359
-- **Public software record**: https://zenodo.org/records/25071355
-- **Source**: public preprint and software records; private source repository
+| Source | Agent | Action | Status |
+|--------|-------|--------|--------|
+| Metadata | ARCHIVIST | Cataloged metadata | ✅ |
+| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | EDUCATOR | Generated documentation | ✅ |
+
+## Cross-References
+
+- None recorded; see the [full bibliography](../../pages/BIBLIOGRAPHY.md).
+
+## Repository Context
+
+- Volatile repository totals are generated: [reports/current_counts.md](../../reports/current_counts.md) · [data/current-counts.json](../../data/current-counts.json)
+- Canonical catalog: [pages/BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md)
+- Folder rules: [papers/AGENTS.md](../AGENTS.md)
+- Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

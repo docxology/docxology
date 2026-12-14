@@ -89,6 +89,7 @@ Scripts under `code/orchestrators/` that do not produce a matrix artifact row: r
 | `code/orchestrators/render_manuscript.py` | manual-render | Explicit pinned offline draft render to a new external review directory (HTML/PDF/EPUB/PPTX and hash-bound receipt); excluded from ordinary regeneration, human/editorial review remain separate |
 | `code/orchestrators/build_generated_manifest.py` | meta | Writes GENERATED.md + data/generated-manifest.json from the ARTIFACTS/UTILITIES lists in this file |
 | `code/orchestrators/audit_publication_skills.py` | audit | Validates papers/*/SKILL.md against data/works.json docs_path references; runs in validate_repo.py |
+| `code/orchestrators/audit_paper_docs.py` | audit | Read-only completeness, ownership, counts-signpost, and hardcoded-total audit for papers/*/README.md and AGENTS.md; runs in validate_repo.py |
 | `code/orchestrators/sync_paper_editions.py` | audit/network | Audits and verifies local paper PDF editions against declared metadata; downloads missing reviewed remote primaries with checksum/size receipts |
 | `code/orchestrators/post_social.py` | delivery/manual-approval | Dry-run-first delivery of an approved social bundle to Bluesky or Mastodon; LinkedIn and X stay manual, and no credentials are committed |
 | `code/orchestrators/build_reconciliation_report.py` | audit | Builds the public-source reconciliation report from local indexes and the freshness snapshot |

@@ -16,9 +16,7 @@
 >
 > Contributions are methodological and architectural. On the methods side, we relate empirical iteration counts and error decay to the scalar contraction factor $\rho(\alpha) = |1-\alpha|$ and document cases where runs hit $N_{\max} = 80$ before meeting the gradient tolerance. On the architecture side, we demonstrate a zero-mock test suite on project src/ (see test_optimizer.py (https://github.com/docxology/template/blob/main/projects/templates/template_code_project/tests/core/test_optimizer.py)), automated six-figure analysis, and reproducibility metadata (configuration hash, artifact counts) injected into .
 >
-> Results (this configuration). 3 of 4 runs met the configured gradient tolerance. The CSV records the termination reason for every step size. The analytical minimizer is $x^\ast = 1.0$ with $f(x^\ast) = -0.5$ for the configured $(A,b)$.
->
-> Keywords: optimization algorithms, gradient descent, convergence analysis, numerical methods, mathematical programming, reproducible research, infrastructure automation
+> Results (this configuration). 3 of 4 runs met the configured gradient tolerance. The CSV records the termination reason for every step size. The analytical minimizer is $x^\ast = 1.0$ with $f(x^\ast) = -0.5$ for the configured $(A,b)$. …
 
 ## Keywords
 
@@ -64,3 +62,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

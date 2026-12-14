@@ -11,8 +11,6 @@
 ## Abstract
 
 > A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet. Rule checks and a separate arithmetic audit establish what the implementation computes. Matched-deal comparisons of fixed GNN, rule-based policies, uniform play, and neural reinforcement learning show why payoff and matchup conclusions depend on the game and tested peers. Joint likelihood and transition learning yields mixed held-out mean contrasts, with most pointwise intervals including zero. Executable declarations, a tensor inspector, and archived outcomes let readers trace the calculations and reproduce the comparisons.
->
-> GitHub repository: https://github.com/ActiveInferenceInstitute/Active_Cardference
 
 ## Keywords
 
@@ -52,3 +50,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

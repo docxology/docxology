@@ -11,8 +11,6 @@
 ## Abstract
 
 > Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations. A pinned parser and family checks connect the declarations to executable agents. The measurements compare move choice, computational effort, posterior forecasts, and internal ratings within the recorded synthetic opponents and schedules.
->
-> GitHub repository: https://github.com/ActiveInferenceInstitute/Active_Chessference
 
 ## Keywords
 
@@ -52,3 +50,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
