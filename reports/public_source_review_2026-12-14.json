@@ -30656,8 +30656,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "a2ad706c33f80a2d9c1c319c938ae6acb6980110",
-  "source_tree_sha": "97d671cdbd8b8e1b49314a7aac0de5d93a3f19a0",
+  "source_commit": "afc397e81d02868f74d504d9cec9bb41cdb02143",
+  "source_tree_sha": "64528a5efd8c72a1436f4df86e91685fad14599c",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
