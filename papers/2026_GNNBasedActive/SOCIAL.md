@@ -24,15 +24,15 @@ Code: https://github.com/ActiveInferenceInstitute/active_inference_battleship
 
 - `papers/2026_GNNBasedActive/images/cover.webp` — Cover page of GNN-based active inference for Battleship
 - `papers/2026_GNNBasedActive/images/highlight-1.webp` — Page 2 of GNN-based active inference for Battleship
-- `papers/2026_GNNBasedActive/images/highlight-2.webp` — Page 20 of GNN-based active inference for Battleship
-- `papers/2026_GNNBasedActive/images/highlight-3.webp` — Page 40 of GNN-based active inference for Battleship
+- `papers/2026_GNNBasedActive/images/highlight-2.webp` — Page 12 of GNN-based active inference for Battleship
+- `papers/2026_GNNBasedActive/images/highlight-3.webp` — Page 24 of GNN-based active inference for Battleship
 
 ## Images
 
 - `papers/2026_GNNBasedActive/images/cover.webp` — Cover page
 - `papers/2026_GNNBasedActive/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNBasedActive/images/highlight-2.webp` — Page screenshot · page 20
-- `papers/2026_GNNBasedActive/images/highlight-3.webp` — Page screenshot · page 40
+- `papers/2026_GNNBasedActive/images/highlight-2.webp` — Page screenshot · page 12
+- `papers/2026_GNNBasedActive/images/highlight-3.webp` — Page screenshot · page 24
 
 ## Structured
 

@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html) | [PDF](https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_2d42bfd0.pdf) | [Code](https://github.com/docxology/grateful_data) | [DOI](https://doi.org/10.5281/zenodo.20482025) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html) | [PDF](https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_296b3b5c.pdf) | [Code](https://github.com/docxology/grateful_data) | [DOI](https://doi.org/10.5281/zenodo.20482025) |
 
 ## Post
 

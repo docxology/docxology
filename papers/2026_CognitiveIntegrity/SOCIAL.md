@@ -24,15 +24,15 @@ Code: https://github.com/docxology/cognitive_integrity
 
 - `papers/2026_CognitiveIntegrity/images/cover.webp` — Cover page of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
 - `papers/2026_CognitiveIntegrity/images/highlight-1.webp` — Page 2 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
-- `papers/2026_CognitiveIntegrity/images/highlight-2.webp` — Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
-- `papers/2026_CognitiveIntegrity/images/highlight-3.webp` — Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
+- `papers/2026_CognitiveIntegrity/images/highlight-2.webp` — Page 67 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
+- `papers/2026_CognitiveIntegrity/images/highlight-3.webp` — Page 133 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
 
 ## Images
 
 - `papers/2026_CognitiveIntegrity/images/cover.webp` — Cover page
 - `papers/2026_CognitiveIntegrity/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_CognitiveIntegrity/images/highlight-2.webp` — Page screenshot · page 51
-- `papers/2026_CognitiveIntegrity/images/highlight-3.webp` — Page screenshot · page 101
+- `papers/2026_CognitiveIntegrity/images/highlight-2.webp` — Page screenshot · page 67
+- `papers/2026_CognitiveIntegrity/images/highlight-3.webp` — Page screenshot · page 133
 
 ## Structured
 

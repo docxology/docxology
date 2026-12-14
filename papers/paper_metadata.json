@@ -1304,7 +1304,9 @@
       "cyber-physical systems",
       "simulation"
     ],
-    "doi": "10.5281/zenodo.13273682",
+    "doi": "10.5281/zenodo.13273681",
+    "version_doi": "10.5281/zenodo.13273682",
+    "note": "Bibliography row 33 is the concept DOI; row 162 is the version DOI record sharing this folder.",
     "venue": "Zenodo"
   },
   "2024_FarmWorks": {

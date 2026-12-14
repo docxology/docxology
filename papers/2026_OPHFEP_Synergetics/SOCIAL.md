@@ -24,15 +24,15 @@ Code: https://github.com/docxology/OPH-FEP-Synergetics
 
 - `papers/2026_OPHFEP_Synergetics/images/cover.webp` — Cover page of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
 - `papers/2026_OPHFEP_Synergetics/images/highlight-1.webp` — Page 2 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
-- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page 25 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
-- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
 
 ## Images
 
 - `papers/2026_OPHFEP_Synergetics/images/cover.webp` — Cover page
 - `papers/2026_OPHFEP_Synergetics/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page screenshot · page 25
-- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page screenshot · page 50
+- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page screenshot · page 52
+- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page screenshot · page 103
 
 ## Structured
 

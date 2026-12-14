@@ -36,6 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - Artifact DOI: [10.5281/zenodo.23676081](https://doi.org/10.5281/zenodo.23676081)
 - Zenodo record: [https://zenodo.org/records/23676081](https://zenodo.org/records/23676081)
 - Historical local PDF: [Active_Inference_Battleship_slides.pdf](https://docxology.github.io/media/papers/2026_GNNBasedActive/Active_Inference_Battleship_slides.pdf)
+- Historical local PDF: [active_inference_battleship_combined.pdf](https://docxology.github.io/media/papers/2026_GNNBasedActive/active_inference_battleship_combined.pdf)
 - Current PDF (Zenodo, version 0.5.0): [active_inference_battleship_combined.pdf](https://zenodo.org/api/records/23676081/files/active_inference_battleship_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.

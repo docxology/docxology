@@ -39,7 +39,7 @@
   "related_resources": [],
   "github_repo": "",
   "source": "zenodo-only",
-  "checked_at": "2026-11-06T18:27:13.394678+00:00",
+  "checked_at": "2026-12-14",
   "methods": [
     {
       "name": "Envelope co-registration with separate authored relations",
@@ -144,5 +144,16 @@
     "scope": "Repository ZIP archive; retained manuscript PDF, extracted text and scientific summary are earlier independent editions."
   },
   "domain": "Computational",
-  "type": "Paper"
+  "type": "Paper",
+  "primary_pdf": "witness_register_combined.pdf",
+  "edition_version": "0.1.1",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_WitnessRegister/editions/witness_register_combined.pdf",
+      "sha256": "b50b8d1106003ce027caabb79fccadce650167795287ea75539c029cad958088",
+      "bytes": 674133,
+      "reason": "Checksum did not match the declared current remote edition 0.1.1; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

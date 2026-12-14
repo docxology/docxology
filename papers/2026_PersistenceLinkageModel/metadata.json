@@ -65,5 +65,9 @@
     "source": "none",
     "date": "2026-12-08",
     "notes": "Software and simulation results deposit (persistence_linkage_model_v1.1_code.zip, CC-BY-4.0); accompanying manuscript is in preparation by S. L. Macrine and D. A. Friedman, so PDF full_text.md is not yet present."
-  }
+  },
+  "methods_status": "not_extracted",
+  "key_findings_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record."
 }

@@ -72,7 +72,7 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-11-06T18:30:30.130532+00:00",
+  "checked_at": "2026-12-14",
   "methods": [
     {
       "name": "Separated acquisition-to-rendering pipeline with provenance",
@@ -158,5 +158,16 @@
   },
   "document_title": "Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation",
   "domain": "Computational",
-  "type": "Paper"
+  "type": "Paper",
+  "primary_pdf": "Skillarum_combined.pdf",
+  "edition_version": "0.3.1",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_Skillarum/editions/Skillarum_combined.pdf",
+      "sha256": "f3b3e1d8176bd0c148dd66f19202f321e0046e5bd89aa9953d9188fd370251fa",
+      "bytes": 3629479,
+      "reason": "Checksum did not match the declared current remote edition 0.3.1; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

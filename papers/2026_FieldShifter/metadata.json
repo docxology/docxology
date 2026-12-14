@@ -91,5 +91,7 @@
   "related_software": [
     "ActiveInferenceInstitute/FieldShifter"
   ],
-  "rights_note": "ActiveInferenceInstitute/FieldShifter RIGHTS.md reserves all rights in the manuscript, figures, and study material; full_text.md is omitted while versioned Zenodo and GitHub release links remain active."
+  "rights_note": "ActiveInferenceInstitute/FieldShifter RIGHTS.md reserves all rights in the manuscript, figures, and study material; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
+  "methods_status": "not_extracted",
+  "key_findings_status": "not_extracted"
 }

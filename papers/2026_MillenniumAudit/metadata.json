@@ -65,7 +65,7 @@
     "reviewed_at": "2026-11-06T19:09:15Z",
     "historical_summary": "Complete prior folder metadata and master prose are preserved in source_evidence.json beside the retained historical extraction."
   },
-  "checked_at": "2026-11-06T18:29:04.484232+00:00",
+  "checked_at": "2026-12-14",
   "pages": 12,
   "pdf_sha256": "b56db71bf6b31757e45cd3b19217b14f2acbb258d763d4d24ba5ab292074e4ae",
   "abstract": "This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit.",
@@ -227,5 +227,16 @@
   },
   "document_title": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
   "domain": "Other",
-  "type": "Report"
+  "type": "Report",
+  "primary_pdf": "Millennium_Audit_combined.pdf",
+  "edition_version": "1.0.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_MillenniumAudit/Friedman_2026_MillenniumAudit.pdf",
+      "sha256": "c8125890cba1be893b86e2ec27212e5c0952a4edf212414a38bedb1a76836151",
+      "bytes": 69262,
+      "reason": "Checksum did not match the declared current remote edition 1.0.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

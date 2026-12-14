@@ -71,5 +71,9 @@
     "date": "2026-12-12",
     "notes": "The example corpus is synthetic. The evidence note binds the title page to the verified archive and PDF."
   },
-  "checked_at": "2026-12-12"
+  "checked_at": "2026-12-12",
+  "methods_status": "not_extracted",
+  "key_findings_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

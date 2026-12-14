@@ -18,5 +18,11 @@
     "paper discussions"
   ],
   "source": "youtube",
-  "checked_at": "2026-12-13T00:00:00Z"
+  "checked_at": "2026-12-13T00:00:00Z",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "key_findings": [],
+  "key_findings_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

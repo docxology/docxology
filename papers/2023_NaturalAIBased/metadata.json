@@ -168,5 +168,6 @@
     "source": "full_text.md",
     "date": "2026-12-08",
     "notes": "Catalog summary written from the 5-page policy letter full_text.md, replacing the terse Zenodo snippet."
-  }
+  },
+  "methods_status": "not_extracted"
 }
