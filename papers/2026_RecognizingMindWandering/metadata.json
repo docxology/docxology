@@ -1,0 +1,63 @@
+{
+  "title": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+  "version": "arXiv v2",
+  "doi": "10.48550/arXiv.2607.14833",
+  "doi_url": "https://doi.org/10.48550/arXiv.2607.14833",
+  "publication_date": "2026-07-16",
+  "latest_update_date": "2026-11-11",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Kavi, Prakash Chandra"
+    },
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    },
+    {
+      "name": "Patow, Gustavo"
+    }
+  ],
+  "description": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.",
+  "abstract": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.",
+  "abstract_provenance": {
+    "source": "original catalog synopsis of the arXiv v2 abstract",
+    "url": "https://arxiv.org/abs/2607.14833v2",
+    "date": "2026-12-12"
+  },
+  "keywords": [
+    "Active Inference",
+    "focused-attention meditation",
+    "mind wandering",
+    "meta-awareness"
+  ],
+  "methods": [],
+  "key_findings": [],
+  "related_papers": [
+    "2026_FocusedAttentionMeditation",
+    "2025_Thoughtseeds"
+  ],
+  "related_resources": [
+    {
+      "type": "preprint",
+      "url": "https://arxiv.org/abs/2607.14833v2"
+    },
+    {
+      "type": "source",
+      "url": "https://api.datacite.org/dois/10.48550/arxiv.2607.14833"
+    }
+  ],
+  "license": "arXiv non-exclusive distribution license 1.0",
+  "rights_note": "arXiv hosts the v2 text under its perpetual non-exclusive distribution license.",
+  "summary_provenance": {
+    "source": "arXiv v2 abstract",
+    "date": "2026-12-12",
+    "notes": "The catalog synopsis describes a simulation. Methods and findings require review of the full preprint."
+  },
+  "checked_at": "2026-12-12"
+}

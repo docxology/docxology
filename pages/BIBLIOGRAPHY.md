@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**253 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**257 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**228** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **1** Report
+**231** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **2** Reports
 
-> **253** works in the table below **·** **252** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **257** works in the table below **·** **256** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -268,7 +268,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 226 | 2026 | 💻 | Paper | antropy: native multidimensional entropy and configurable complexity analysis | *Zenodo* | [10.5281/zenodo.23306200](https://doi.org/10.5281/zenodo.23306200) | [📁](../papers/2026_Antropy/) | Friedman, Daniel Ari |
 | 227 | 2026 | 🧠 | Paper | Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision | *Zenodo* | [10.5281/zenodo.23397452](https://doi.org/10.5281/zenodo.23397452) | [📁](../papers/2026_ActiveInferenceAs/) | Friedman, Daniel Ari |
 | 228 | 2026 | 💻 | Paper | Active Assembly Theory and Practice | *Zenodo* | [10.5281/zenodo.23484107](https://doi.org/10.5281/zenodo.23484107) | [📁](../papers/2026_ActiveAssemblyTheory/) | Friedman, Daniel Ari |
-| 229 | 2026 | 💻 | Paper | Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness | *Zenodo* | [10.5281/zenodo.24638641](https://doi.org/10.5281/zenodo.24638641) | [📁](../papers/2026_ThanksNothing/) | Friedman, Daniel Ari |
+| 229 | 2026 | 💻 | Paper | Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness | *Zenodo* | [10.5281/zenodo.23402516](https://doi.org/10.5281/zenodo.23402516) | [📁](../papers/2026_ThanksNothing/) | Friedman, Daniel Ari |
 | 230 | 2026 | 💻 | Paper | Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics | *PhilPapers (preprint)* | [PhilPapers: MUEFOC](https://philpapers.org/rec/MUEFOC) | [📁](../papers/2026_ObserversReadUniverse/) | Mueller, Bernhard; Poneder, Mario; Osika, Alexander; Xue, Kai; Cassie, Ben; Nguyen, Peter; Kim, Jinwook; Matscheko, David; Friedman, Daniel Ari; Hill, Jonathan; Glynn, William T.; Visser, Maarten Antonie; Anirudha, Kale Arnav; de La Fournière, Brieuc |
 | 231 | 2026 | 💻 | Paper | Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method | *Zenodo* | [10.5281/zenodo.22409418](https://doi.org/10.5281/zenodo.22409418) | [📁](../papers/2026_ActiveInferenceLanguage/) | Friedman, Daniel Ari |
 | 232 | 2026 | 💻 | Paper | GNN-based active inference for Battleship | *Zenodo* | [10.5281/zenodo.23670187](https://doi.org/10.5281/zenodo.23670187) | [📁](../papers/2026_GNNBasedActive/) | Friedman, Daniel Ari |
@@ -297,6 +297,10 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 255 | 2026 | 💻 | Paper | Reading Declared Resource Use and Commitments with Copper Line | *Zenodo* | [10.5281/zenodo.25069690](https://doi.org/10.5281/zenodo.25069690) | [📁](../papers/2026_ReadingDeclaredResource/) | Friedman, Daniel Ari |
 | 256 | 2026 | 💻 | Paper | The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets | *Zenodo* | [10.5281/zenodo.25069692](https://doi.org/10.5281/zenodo.25069692) | [📁](../papers/2026_IronLine/) | Friedman, Daniel Ari |
 | 257 | 2026 | 💻 | Paper | Active Computeference: Bayesian Generative Models of the Computer Stack | *Zenodo (preprint)* | [10.5281/zenodo.25071358](https://doi.org/10.5281/zenodo.25071358) | [📁](../papers/2026_ActiveComputeference/) | Friedman, Daniel Ari |
+| 258 | 2026 | 🐜 | Report | Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework | *Zenodo* | [10.5281/zenodo.25130682](https://doi.org/10.5281/zenodo.25130682) | [📁](../papers/2026_EntoTech/) | Friedman, Daniel Ari; Chambers, Tucker; Dietz, Joel |
+| 259 | 2026 | 💻 | Paper | An Agentic Energy and Information Ledger | *Zenodo* | [10.5281/zenodo.25024885](https://doi.org/10.5281/zenodo.25024885) | [📁](../papers/2026_AgenticEnergyInformation/) | Friedman, Daniel |
+| 260 | 2026 | 🧠 | Paper | Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation | *arXiv (preprint)* | [10.48550/arXiv.2607.14833](https://doi.org/10.48550/arXiv.2607.14833) | [📁](../papers/2026_RecognizingMindWandering/) | Kavi, Prakash Chandra; Friedman, Daniel Ari; Patow, Gustavo |
+| 261 | 2026 | 💻 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | *GitHub Releases* | [Public manuscript release](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) | [📁](../papers/2026_ExoplanetReviewPipeline/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index
@@ -305,6 +309,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 
 > Current domain total: [current totals](../reports/current_counts.md)
 
+- **2026** — Entomology Technology (EntoTech) · [📁](../papers/2026_EntoTech/)
 - **2026** — Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology · [📁](../papers/2026_EntoLinguistics/)
 - **2025** — Computational Complexity and Energetics of the Ant Stack · [📁](../papers/2025_AntStackComplexity/)
 - **2025** — The Ant Stack · [📁](../papers/2025_AntStack/)

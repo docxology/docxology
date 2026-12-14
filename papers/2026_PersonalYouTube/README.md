@@ -8,7 +8,7 @@
 
 ## Abstract
 
-> Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. This local catalog indexes 420 archived video records spanning 2015-05-17 to 2026-08-03 (3 bundled transcript files in this repository).
+> Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. The local catalog indexes the archived video records and bundled transcripts in this repository; counts are generated in reports/current_counts.md and data/current-counts.json.
 
 ## Keywords
 

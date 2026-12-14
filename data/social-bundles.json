@@ -7536,7 +7536,7 @@
       }
     },
     "Friedman2023ActiveInferenceInstituteActive061": {
-      "generated_at": "2026-12-14T01:46:04Z",
+      "generated_at": "2026-12-14T02:28:48Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_AII_v1/full_text.md",
@@ -7634,7 +7634,7 @@
           "community building"
         ],
         "methods": [
-          "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's state as reported in the 2023 v001.1 document and sets out future directions; the document is designed to be versioned and updated.",
+          "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's current state and future directions in a document meant to be versioned and updated over time.",
           "PubMed citation-share trend for \"Active Inference\" (2006-July 2023) — Plots the proportion of PubMed citations per 100,000 publications for \"Active Inference\" to illustrate growth of the field.",
           "Keyword scrape of affiliations in the Institute's livestream roster — Scrapes affiliation keywords from people who appeared or were invited on livestreams, acknowledged as a partial sample.",
           "Three-scale evaluation plan: participant, Institute, Ecosystem — Proposes evaluation of quality, performance and growth at three scales, using metrics such as surveys, commits, and course completion."
@@ -17197,6 +17197,82 @@
         "year": 2026
       }
     },
+    "Friedman2026AgenticEnergyInformationLedger259": {
+      "generated_at": "2026-12-14T02:28:48Z",
+      "links": {
+        "codebase": "https://github.com/docxology/agentic-energy-ledger",
+        "full_text": null,
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_AgenticEnergyInformation",
+        "pdf": "https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content",
+        "pdf_source": "remote",
+        "software_page": "software/docxology--agentic-energy-ledger.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_AgenticEnergyInformation/images/cover.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of An Agentic Energy and Information Ledger",
+          "caption": "Cover page",
+          "path": "papers/2026_AgenticEnergyInformation/images/cover.webp"
+        },
+        "highlights": []
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_AgenticEnergyInformation/images/cover.webp": "Cover page of An Agentic Energy and Information Ledger"
+        },
+        "hashtags": [
+          "#Computational",
+          "#AgenticResearch",
+          "#EnergyAccounting",
+          "#Provenance"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=An%20Agentic%20Energy%20and%20Information%20Ledger%0A%0AA%20methods%20manuscript%20for%20recording%20tokens%2C%20joules%20and%20changes%20in%20measured%20uncertainty%20per%20step%20of%20an%20agentic%20project.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AgenticEnergyInformationLedger259.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fagentic-energy-ledger",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AgenticEnergyInformationLedger259.html",
+          "x": "https://twitter.com/intent/tweet?text=An%20Agentic%20Energy%20and%20Information%20Ledger%0A%0AA%20methods%20manuscript%20for%20recording%20tokens%2C%20joules%20and%20changes%20in%20measured%20uncertainty%20per%20step%20of%20an%20agentic%20project.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AgenticEnergyInformationLedger259.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fagentic-energy-ledger"
+        },
+        "platforms": {
+          "bluesky": "An Agentic Energy and Information Ledger\n\nA methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project.\n\nhttps://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html\n\nhttps://github.com/docxology/agentic-energy-ledger",
+          "linkedin": "An Agentic Energy and Information Ledger\n\nA methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html\n\nCode: https://github.com/docxology/agentic-energy-ledger",
+          "mastodon": "An Agentic Energy and Information Ledger\n\nA methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html\n\nCode: https://github.com/docxology/agentic-energy-ledger",
+          "x": "An Agentic Energy and Information Ledger\n\nA methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project.\n\nhttps://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html"
+        },
+        "post": "An Agentic Energy and Information Ledger\n\nA methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html\n\nCode: https://github.com/docxology/agentic-energy-ledger",
+        "short_post": "An Agentic Energy and Information Ledger\n\nA methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project.\n\nhttps://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html\n\nhttps://github.com/docxology/agentic-energy-ledger",
+        "summary": "A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "agentic-research",
+          "energy-accounting",
+          "provenance"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel"
+        ],
+        "citation_key": "Friedman2026AgenticEnergyInformationLedger259",
+        "doi": "10.5281/zenodo.25024885",
+        "doi_url": "https://doi.org/10.5281/zenodo.25024885",
+        "domain_name": "Computational",
+        "num": 259,
+        "title": "An Agentic Energy and Information Ledger",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026AgenticSecurityOperatingSystems218": {
       "generated_at": "2026-12-13T23:13:45Z",
       "links": {
@@ -21824,6 +21900,83 @@
         "year": 2026
       }
     },
+    "Friedman2026EntomologyTechnologyEntoTechQuantitative258": {
+      "generated_at": "2026-12-14T02:28:48Z",
+      "links": {
+        "codebase": null,
+        "full_text": null,
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EntoTech",
+        "pdf": "https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content",
+        "pdf_source": "remote",
+        "software_page": null,
+        "work_page": "https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_EntoTech/images/cover.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+          "caption": "Cover page",
+          "path": "papers/2026_EntoTech/images/cover.webp"
+        },
+        "highlights": []
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_EntoTech/images/cover.webp": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework"
+        },
+        "hashtags": [
+          "#Entomology",
+          "#Technology",
+          "#MarketScenarios"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Entomology%20Technology%20%28EntoTech%29%3A%20A%20Quantitative%20Cross-Sector%20Analysis%20and%20Business-Diligence%20Framework%0A%0AA%20cross-sector%20report%20on%20entomology%20technology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "x": "https://twitter.com/intent/tweet?text=Entomology%20Technology%20%28EntoTech%29%3A%20A%20Quantitative%20Cross-Sector%20Analysis%20and%20Business-Diligence%20Framework%0A%0AA%20cross-sector%20report%20on%20entomology%20technology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html"
+        },
+        "platforms": {
+          "bluesky": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "linkedin": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "mastodon": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "x": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html"
+        },
+        "post": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+        "short_post": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+        "summary": "A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence."
+      },
+      "structured": {
+        "domain_name": "Entomology",
+        "findings": [],
+        "keywords": [
+          "entomology",
+          "technology",
+          "market-scenarios"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Report"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari",
+          "Chambers, Tucker",
+          "Dietz, Joel"
+        ],
+        "citation_key": "Friedman2026EntomologyTechnologyEntoTechQuantitative258",
+        "doi": "10.5281/zenodo.25130682",
+        "doi_url": "https://doi.org/10.5281/zenodo.25130682",
+        "domain_name": "Entomology",
+        "num": 258,
+        "title": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+        "type": "Report",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026ExploratoryDataAnalysisReproducible181": {
       "generated_at": "2026-12-13T23:22:39Z",
       "links": {
@@ -26400,6 +26553,85 @@
         "year": 2026
       }
     },
+    "Friedman2026RecognizingMindWanderingComputational260": {
+      "generated_at": "2026-12-14T02:28:48Z",
+      "links": {
+        "codebase": null,
+        "full_text": null,
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_RecognizingMindWandering",
+        "pdf": null,
+        "pdf_source": null,
+        "software_page": null,
+        "work_page": "https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_RecognizingMindWandering/images/cover.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+          "caption": "Cover page",
+          "path": "papers/2026_RecognizingMindWandering/images/cover.webp"
+        },
+        "highlights": []
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_RecognizingMindWandering/images/cover.webp": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation"
+        },
+        "hashtags": [
+          "#ActiveInference",
+          "#FocusedAttentionMeditation",
+          "#MindWandering",
+          "#MetaAwareness"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Recognizing%20Mind%20Wandering%3A%20A%20Computational%20Phenomenology%20of%20Focused-Attention%20Meditation%0A%0AThis%20preprint%20models%20how%20attention%20can%20recover%20from%20mind%20wandering%20during%20focused-attention%20meditation.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html",
+          "x": "https://twitter.com/intent/tweet?text=Recognizing%20Mind%20Wandering%3A%20A%20Computational%20Phenomenology%20of%20Focused-Attention%20Meditation%0A%0AThis%20preprint%20models%20how%20attention%20can%20recover%20from%20mind%20wandering%20during%20focused-attention%20meditation.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html"
+        },
+        "platforms": {
+          "bluesky": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation.\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+          "linkedin": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+          "mastodon": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+          "x": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention…\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html"
+        },
+        "post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+        "short_post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation.\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+        "summary": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath."
+      },
+      "structured": {
+        "domain_name": "Active Inference",
+        "findings": [],
+        "keywords": [
+          "Active Inference",
+          "focused-attention meditation",
+          "mind wandering",
+          "meta-awareness"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Kavi, Prakash Chandra",
+          "Friedman, Daniel Ari",
+          "Patow, Gustavo"
+        ],
+        "citation_key": "Friedman2026RecognizingMindWanderingComputational260",
+        "doi": "10.48550/arXiv.2607.14833",
+        "doi_url": "https://doi.org/10.48550/arXiv.2607.14833",
+        "domain_name": "Active Inference",
+        "num": 260,
+        "title": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+        "type": "Paper",
+        "venue": "arXiv (preprint)",
+        "year": 2026
+      }
+    },
     "Friedman2026RecoveringClassicalEvolutionaryEcology242": {
       "generated_at": "2026-12-13T23:22:39Z",
       "links": {
@@ -27238,6 +27470,86 @@
         "title": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference",
         "type": "Paper",
         "venue": "Zenodo",
+        "year": 2026
+      }
+    },
+    "Friedman2026ReproducibleMultiPhaseLiterature261": {
+      "generated_at": "2026-12-14T02:28:48Z",
+      "links": {
+        "codebase": "https://github.com/docxology/template_advanced_literature_review",
+        "full_text": null,
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ExoplanetReviewPipeline",
+        "pdf": null,
+        "pdf_source": null,
+        "software_page": "software/docxology--template_advanced_literature_review.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_ExoplanetReviewPipeline/images/cover.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+          "caption": "Cover page",
+          "path": "papers/2026_ExoplanetReviewPipeline/images/cover.webp"
+        },
+        "highlights": []
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_ExoplanetReviewPipeline/images/cover.webp": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
+        },
+        "hashtags": [
+          "#Computational",
+          "#LiteratureReview",
+          "#EvidenceProvenance",
+          "#ExoplanetAtmospheres"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=A%20Reproducible%20Multi-Phase%20Literature-Review%20Pipeline%20for%20Exoplanet%20Atmospheres%0A%0AThe%20methods%20manuscript%20presents%20a%20configurable%20literature-review%20pipeline%20using%20a%20synthetic%20exoplanet-atmosphere%20corpus.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleMultiPhaseLiterature261.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleMultiPhaseLiterature261.html",
+          "x": "https://twitter.com/intent/tweet?text=A%20Reproducible%20Multi-Phase%20Literature-Review%20Pipeline%20for%20Exoplanet%20Atmospheres%0A%0AThe%20methods%20manuscript%20presents%20a%20configurable%20literature-review%20pipeline%20using%20a%20synthetic%20exoplanet-atmosphere%20corpus.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleMultiPhaseLiterature261.html"
+        },
+        "platforms": {
+          "bluesky": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus.\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html",
+          "linkedin": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
+          "mastodon": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
+          "x": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic…\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html"
+        },
+        "post": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
+        "short_post": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus.\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html",
+        "summary": "The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "literature review",
+          "evidence provenance",
+          "exoplanet atmospheres",
+          "reproducible research",
+          "synthetic data"
+        ],
+        "methods": [],
+        "related_software": [
+          "template_advanced_literature_review"
+        ],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026ReproducibleMultiPhaseLiterature261",
+        "doi": null,
+        "doi_url": null,
+        "domain_name": "Computational",
+        "num": 261,
+        "title": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+        "type": "Paper",
+        "venue": "GitHub Releases",
         "year": 2026
       }
     },
@@ -29253,7 +29565,7 @@
       }
     },
     "Friedman2026ThanksNothingGratitudeModel229": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T02:28:48Z",
       "links": {
         "codebase": "https://github.com/docxology/thanks_for_nothing",
         "full_text": "https://docxology.github.io/media/papers/2026_ThanksNothing/full_text.md",
@@ -29353,8 +29665,8 @@
           "Friedman, Daniel Ari"
         ],
         "citation_key": "Friedman2026ThanksNothingGratitudeModel229",
-        "doi": "10.5281/zenodo.24638641",
-        "doi_url": "https://doi.org/10.5281/zenodo.24638641",
+        "doi": "10.5281/zenodo.23402516",
+        "doi_url": "https://doi.org/10.5281/zenodo.23402516",
         "domain_name": "Computational",
         "num": 229,
         "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
@@ -30089,7 +30401,7 @@
       }
     }
   },
-  "count": 253,
-  "generated_at": "2026-12-14T01:46:04Z",
+  "count": 257,
+  "generated_at": "2026-12-14T02:28:48Z",
   "schema_version": "SocialBundles.v1"
 }
