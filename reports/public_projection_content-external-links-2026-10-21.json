@@ -15643,11 +15643,11 @@
       "category": "ok"
     },
     {
-      "url": "[non-public repository]",
+      "url": "https://github.com/docxology/oh-my-pi",
       "ok": true,
       "status": 200,
       "method": "HEAD",
-      "final_url": "[non-public repository]",
+      "final_url": "https://github.com/docxology/oh-my-pi",
       "error": "",
       "elapsed_ms": 1125,
       "sources": [

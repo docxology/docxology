@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "25168405",
+    "concept_doi": "10.5281/zenodo.25168404",
+    "artifact_doi": "10.5281/zenodo.25168405",
+    "version": "0.3.0",
+    "url": "https://zenodo.org/api/records/25168405/files/Lean_Scripture-v0.3.0.pdf/content",
+    "name": "Lean_Scripture-v0.3.0.pdf",
+    "bytes": 6692101,
+    "sha256": "9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3",
+    "md5": "b8478ba05e8ae2e9037c222e295cda81",
+    "pages": 79,
+    "storage": "remote primary; source PDF hosted at Zenodo, not duplicated in Git",
+    "review_scope": "Streamed exact bytes from versioned Zenodo API endpoint; verified byte count and MD5 against the record manifest, and SHA-256 against the GitHub release v0.3.0 SHA256SUMS."
+  },
+  "registry_observation": {
+    "record_id": "25168405",
+    "doi": "10.5281/zenodo.25168405",
+    "conceptdoi": "10.5281/zenodo.25168404",
+    "title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+    "publication_date": "2026-12-13",
+    "version": "0.3.0",
+    "license": {
+      "id": "apache2.0"
+    },
+    "record_json_sha256": "199db50e3f6bb6d5ae69e3228723c5b257b2f57e71605450dcfa749169ec1a02",
+    "observed": "2026-12-14"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "831fef2ad95397aee278c9b7b455c49e9a15d8a5a86cb016f8e4486cc9ead568",
+    "source_pdf_sha256": "9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3",
+    "tool": "PyMuPDF",
+    "method": "All 79 pages extracted in document order with page markers; no OCR; embedded images not extracted."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo record 25168405 declares Apache-2.0; full text extracted from versioned manuscript PDF.",
+    "observed": "2026-12-14"
+  }
+}

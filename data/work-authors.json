@@ -6771,6 +6771,22 @@
           "given": "Daniel Ari"
         }
       ]
+    },
+    "Friedman2026LeanScriptureFiveLayer262": {
+      "num": 262,
+      "doi": "10.5281/zenodo.25168404",
+      "title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "registration_agency": "DataCite",
+      "resolved_title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
     }
   }
 }
