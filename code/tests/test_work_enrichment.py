@@ -320,7 +320,8 @@ def test_readme_keeps_the_full_abstract_and_omits_synthetic_topic_keywords(
         ),
     )
     assert f"> {abstract}" in readme
-    assert "## Keywords" not in readme
+    assert "## Keywords" in readme
+    assert "_No keywords recorded for this work._" in readme
     assert "`Example`" not in readme
 
 
