@@ -1,10 +1,10 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-14T05:50:38Z",
-  "total": 256,
+  "generated_at": "2026-12-14T16:30:13Z",
+  "total": 257,
   "counts": {
-    "current": 212,
-    "checksum_mismatch": 19,
+    "current": 218,
+    "checksum_mismatch": 14,
     "missing_remote": 1,
     "no_source": 24
   },
@@ -1843,17 +1843,17 @@
       "error": null
     },
     "2026_ActiveInferenceMulti": {
-      "status": "checksum_mismatch",
-      "local_pdf": "papers/2026_ActiveInferenceMulti/Friedman_2026_Active_158b2fe2.pdf",
-      "sha256": "158b2fe21682d299420ef8eee577b45b3ddb04878dcf5a1fc0e88f1ece472812",
-      "bytes": 4011794,
+      "status": "current",
+      "local_pdf": "papers/2026_ActiveInferenceMulti/Friedman_2026_Active_f191b48f.pdf",
+      "sha256": "f191b48f94394cab17069fd04502c59fc1c287e7893eb078e05ba4be04d4a04c",
+      "bytes": 4101185,
       "expected_sha256": "f191b48f94394cab17069fd04502c59fc1c287e7893eb078e05ba4be04d4a04c",
       "expected_checksum": "sha256:f191b48f94394cab17069fd04502c59fc1c287e7893eb078e05ba4be04d4a04c",
-      "remote_url": null,
+      "remote_url": "https://zenodo.org/api/records/20931870/files/Friedman_2026_Active_f191b48f.pdf/content",
       "doi": "10.5281/zenodo.20417021",
       "version": "0.3.2",
       "checked_at": "2026-09-24T18:29:54Z",
-      "error": "sha256 158b2fe21682d299420ef8eee577b45b3ddb04878dcf5a1fc0e88f1ece472812 != expected f191b48f94394cab17069fd04502c59fc1c287e7893eb078e05ba4be04d4a04c"
+      "error": null
     },
     "2026_ActiveInferencePower": {
       "status": "current",
@@ -2064,17 +2064,17 @@
       "error": null
     },
     "2026_BoundedAutoResearchTiny": {
-      "status": "checksum_mismatch",
-      "local_pdf": "papers/2026_BoundedAutoResearchTiny/Friedman_2026_Bounded_537dd8a6.pdf",
-      "sha256": "537dd8a6ebc38252294ed71d2fdb7a423898db8e6c757ca14b13bb12b450189a",
-      "bytes": 1343238,
+      "status": "current",
+      "local_pdf": "papers/2026_BoundedAutoResearchTiny/Friedman_2026_Bounded_e07b6285.pdf",
+      "sha256": "e07b62850a1995935283d37a45c21d71fa7c4e69cdcc451c5a1ea8aee6d0c94a",
+      "bytes": 1344238,
       "expected_sha256": "e07b62850a1995935283d37a45c21d71fa7c4e69cdcc451c5a1ea8aee6d0c94a",
       "expected_checksum": "sha256:e07b62850a1995935283d37a45c21d71fa7c4e69cdcc451c5a1ea8aee6d0c94a",
-      "remote_url": null,
+      "remote_url": "https://zenodo.org/api/records/20931907/files/Friedman_2026_Bounded_e07b6285.pdf/content",
       "doi": "10.5281/zenodo.20417016",
       "version": "0.3.2",
       "checked_at": "2026-09-24T18:29:54Z",
-      "error": "sha256 537dd8a6ebc38252294ed71d2fdb7a423898db8e6c757ca14b13bb12b450189a != expected e07b62850a1995935283d37a45c21d71fa7c4e69cdcc451c5a1ea8aee6d0c94a"
+      "error": null
     },
     "2026_COGANT": {
       "status": "current",
@@ -2129,17 +2129,17 @@
       "error": null
     },
     "2026_Codomyrmex": {
-      "status": "checksum_mismatch",
-      "local_pdf": "papers/2026_Codomyrmex/codomyrmex-1.3.0-content.pdf",
-      "sha256": "6f1fdb260832464ac5650fd503691bb27316a278b256700812cd047472bd7f0a",
-      "bytes": 6876519,
+      "status": "current",
+      "local_pdf": "papers/2026_Codomyrmex/codomyrmex-1.3.0.pdf",
+      "sha256": "eda76ad12a50bce01b113894c785e0915b6ba367f5bf67d17c8f586416102b93",
+      "bytes": 6883385,
       "expected_sha256": "eda76ad12a50bce01b113894c785e0915b6ba367f5bf67d17c8f586416102b93",
       "expected_checksum": "sha256:eda76ad12a50bce01b113894c785e0915b6ba367f5bf67d17c8f586416102b93",
-      "remote_url": "https://zenodo.org/api/records/21750801/files/codomyrmex-1.3.0-content.pdf/content",
+      "remote_url": "https://zenodo.org/api/records/21750801/files/codomyrmex-1.3.0.pdf/content",
       "doi": "10.5281/zenodo.21750800",
       "version": "1.3.0",
       "checked_at": "2026-09-24T18:29:58Z",
-      "error": "sha256 6f1fdb260832464ac5650fd503691bb27316a278b256700812cd047472bd7f0a != expected eda76ad12a50bce01b113894c785e0915b6ba367f5bf67d17c8f586416102b93"
+      "error": null
     },
     "2026_CogSecSkills": {
       "status": "current",
@@ -2687,6 +2687,19 @@
       "checked_at": "2026-10-12T18:48:29Z",
       "error": null
     },
+    "2026_LeanScripture": {
+      "status": "current",
+      "local_pdf": "papers/2026_LeanScripture/Lean_Scripture-v0.3.0.pdf",
+      "sha256": "9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3",
+      "bytes": 6692101,
+      "expected_sha256": "9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3",
+      "expected_checksum": "sha256:9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3",
+      "remote_url": "https://zenodo.org/api/records/25168405/files/Lean_Scripture-v0.3.0.pdf/content",
+      "doi": "10.5281/zenodo.25168404",
+      "version": "0.3.0",
+      "checked_at": "2026-12-14T07:50:52Z",
+      "error": null
+    },
     "2026_LineSet": {
       "status": "checksum_mismatch",
       "local_pdf": "papers/2026_LineSet/line_set_combined.pdf",
@@ -3221,17 +3234,17 @@
       "error": null
     },
     "2026_TemplateMadlib": {
-      "status": "checksum_mismatch",
-      "local_pdf": "papers/2026_TemplateMadlib/Friedman_2026_Template_a593c1fe.pdf",
-      "sha256": "a593c1fedd4b4762c59b3e4f0b678efb84af0b1fa09f1ddff2995a9a805b7bc5",
-      "bytes": 1001108,
+      "status": "current",
+      "local_pdf": "papers/2026_TemplateMadlib/Friedman_2026_Template_d9248f4f.pdf",
+      "sha256": "d9248f4f372fc3baf21cbf5cc5cdb7daffe0e22e62ac6fa2e3a697a26f3308b6",
+      "bytes": 1001791,
       "expected_sha256": "d9248f4f372fc3baf21cbf5cc5cdb7daffe0e22e62ac6fa2e3a697a26f3308b6",
       "expected_checksum": "sha256:d9248f4f372fc3baf21cbf5cc5cdb7daffe0e22e62ac6fa2e3a697a26f3308b6",
-      "remote_url": null,
+      "remote_url": "https://zenodo.org/api/records/20932025/files/Friedman_2026_Template_d9248f4f.pdf/content",
       "doi": "10.5281/zenodo.20786638",
       "version": "0.1.1",
       "checked_at": "2026-09-24T18:29:56Z",
-      "error": "sha256 a593c1fedd4b4762c59b3e4f0b678efb84af0b1fa09f1ddff2995a9a805b7bc5 != expected d9248f4f372fc3baf21cbf5cc5cdb7daffe0e22e62ac6fa2e3a697a26f3308b6"
+      "error": null
     },
     "2026_TemplatePitchDeck": {
       "status": "current",
@@ -3273,17 +3286,17 @@
       "error": null
     },
     "2026_Triplicate": {
-      "status": "checksum_mismatch",
-      "local_pdf": "papers/2026_Triplicate/Friedman_2026_Triplicate_5c991b5c.pdf",
-      "sha256": "5c991b5c4c7bb59fd7d7253d7293ec3c3ba2f6262a9e3ba8f1fc224b1c276f03",
-      "bytes": 54757,
+      "status": "current",
+      "local_pdf": "papers/2026_Triplicate/Friedman_2026_Triplicate_6c693dbd.pdf",
+      "sha256": "6c693dbd80a4234d30d99f6a890191ff47faf197a0636753fa9785588c550a77",
+      "bytes": 58491,
       "expected_sha256": "6c693dbd80a4234d30d99f6a890191ff47faf197a0636753fa9785588c550a77",
       "expected_checksum": "sha256:6c693dbd80a4234d30d99f6a890191ff47faf197a0636753fa9785588c550a77",
-      "remote_url": null,
+      "remote_url": "https://zenodo.org/api/records/20932039/files/Friedman_2026_Triplicate_6c693dbd.pdf/content",
       "doi": "10.5281/zenodo.20533675",
       "version": "1.0.2",
       "checked_at": "2026-09-24T18:29:55Z",
-      "error": "sha256 5c991b5c4c7bb59fd7d7253d7293ec3c3ba2f6262a9e3ba8f1fc224b1c276f03 != expected 6c693dbd80a4234d30d99f6a890191ff47faf197a0636753fa9785588c550a77"
+      "error": null
     },
     "2026_VioletLine": {
       "status": "current",

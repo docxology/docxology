@@ -91,7 +91,9 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - DOI: [10.5281/zenodo.25168404](https://doi.org/10.5281/zenodo.25168404)
 - Artifact DOI: [10.5281/zenodo.25168405](https://doi.org/10.5281/zenodo.25168405)
 - Zenodo record: [https://zenodo.org/records/25168404](https://zenodo.org/records/25168404)
+- Historical local PDF: [Lean_Scripture-v0.3.0.pdf](https://docxology.github.io/media/papers/2026_LeanScripture/Lean_Scripture-v0.3.0.pdf)
 - Current PDF (Zenodo, version 0.3.0): [Lean_Scripture-v0.3.0.pdf](https://zenodo.org/api/records/25168405/files/Lean_Scripture-v0.3.0.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3
 

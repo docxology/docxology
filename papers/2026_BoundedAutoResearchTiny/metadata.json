@@ -46,6 +46,7 @@
   "release_tag": "v0.3.2",
   "release_name": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task (v0.3.2)",
   "pdf_sha256": "e07b62850a1995935283d37a45c21d71fa7c4e69cdcc451c5a1ea8aee6d0c94a",
+  "primary_pdf": "Friedman_2026_Bounded_e07b6285.pdf",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",

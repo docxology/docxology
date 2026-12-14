@@ -6,9 +6,6 @@ authors:
   - family-names: "Friedman"
     given-names: "Daniel"
     orcid: "https://orcid.org/0000-0001-6232-9096"
-- family-names: Friedman
-  given-names: Daniel
-  orcid: https://orcid.org/0000-0001-6232-9096
 date-released: '2026-12-09'
 doi: 10.5281/zenodo.25024885
 url: "https://doi.org/10.5281/zenodo.25024885"

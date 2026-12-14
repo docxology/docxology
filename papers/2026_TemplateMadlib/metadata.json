@@ -51,6 +51,7 @@
   "release_tag": "v0.1.1",
   "release_name": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts (v0.1.1)",
   "pdf_sha256": "d9248f4f372fc3baf21cbf5cc5cdb7daffe0e22e62ac6fa2e3a697a26f3308b6",
+  "primary_pdf": "Friedman_2026_Template_d9248f4f.pdf",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",
