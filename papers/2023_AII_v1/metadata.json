@@ -152,7 +152,7 @@
   "methods": [
     {
       "name": "Versioned living-document survey of the Institute and Ecosystem",
-      "description": "Surveys the Institute's current state and future directions in a document meant to be versioned and updated over time.",
+      "description": "Surveys the Institute's state as reported in the 2023 v001.1 document and sets out future directions; the document is designed to be versioned and updated.",
       "evidence": "It will be versioned as a living representation (both cyclic and updating) of ecosystems both general and local, describing the past, present, and future actions of the Active Inference Institute."
     },
     {

@@ -1,0 +1,9 @@
+FOLIO for Exact Citation and Traceable Review
+
+The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.
+
+The paper's stated implications are documented in the linked work.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html
+
+Code: https://github.com/docxology/FOLIO

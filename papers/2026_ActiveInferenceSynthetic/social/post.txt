@@ -1,0 +1,9 @@
+Active Inference -- A Synthetic Overview
+
+Public distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata. Scientific package/manuscript version remains 0.5.0; the paper and lecture preserve the verified edition_v15 teaching-release bytes. Documentation is updated throughout the public repository.
+
+Implication: Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html
+
+Code: https://github.com/docxology/ActiveInferenceSynthetic

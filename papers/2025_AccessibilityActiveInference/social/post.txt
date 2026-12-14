@@ -1,0 +1,7 @@
+Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development
+
+This letter was submitted to the Dana Frontiers program in January 2025, on behalf of the Active Inference Institute, in pursuit of funding several promising activities (generative playbooks for applying Active Inference, and a Summer School program). Though this application was not funded, we have uploaded it as an open source artefact here, seeking participation and resourcing for these and other projects, in due time, place, and fashion.
+
+Implication: The letter commits to producing playbooks for Active Inference adoption targeted at neuroscience graduate students, educators and policy-makers.
+
+Paper: https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityApplicabilityActive013.html

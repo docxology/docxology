@@ -1,0 +1,9 @@
+The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value
+
+This manuscript overlays the history of British and American bimetallism with the mythopoetic architecture of William Blake’s prophetic corpus, reading the disintegration of the gold–silver standard as a material enactment of the catastrophic cosmological fracture Blake dramatized. We trace this trajectory from the Newtonian golden compass of rigid, atomistic metrology, identifying the 1717 Mint ratio (.21) not merely as a failed economic policy but as the operationalization of "Newton's sleep"—a cognitive pathology of pathologically rigid priors that crushed variable sensory evidence of silver’s circulation.
+
+Implication: The author reads Newton's 1717 Mint ratio (.21) as an operationalization of 'Newton's sleep', a rigid prior that ignored evidence of silver's circulation.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html
+
+Code: https://github.com/docxology/blake_bimetalism

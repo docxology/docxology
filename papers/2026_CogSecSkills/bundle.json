@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/CogSecSkills",
+    "full_text": "https://docxology.github.io/media/papers/2026_CogSecSkills/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CogSecSkills",
+    "pdf": "https://docxology.github.io/media/papers/2026_CogSecSkills/Friedman_2026_Cogsecskills_1a99a2e4.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--cogsecskills.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CogSecSkills/images/cover.webp",
+      "papers/2026_CogSecSkills/images/highlight-1.webp",
+      "papers/2026_CogSecSkills/images/highlight-2.webp",
+      "papers/2026_CogSecSkills/images/highlight-3.webp",
+      "papers/2026_CogSecSkills/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+      "caption": "Cover page",
+      "path": "papers/2026_CogSecSkills/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_CogSecSkills/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_CogSecSkills/images/highlight-2.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2026_CogSecSkills/images/highlight-3.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2026_CogSecSkills/images/highlight-4.webp",
+        "source_page": 12
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CogSecSkills/images/cover.webp": "Cover page of CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+      "papers/2026_CogSecSkills/images/highlight-1.webp": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 1",
+      "papers/2026_CogSecSkills/images/highlight-2.webp": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 7",
+      "papers/2026_CogSecSkills/images/highlight-3.webp": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 11",
+      "papers/2026_CogSecSkills/images/highlight-4.webp": "Figure from CogSecSkills: Multiharness Agentic Skills for Cognitive Security, page 12"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#StructuredAnalyticTechniques",
+      "#AgenticAI",
+      "#IntelligenceAnalysis"
+    ],
+    "implications": "Implication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=CogSecSkills%3A%20Multiharness%20Agentic%20Skills%20for%20Cognitive%20Security%0A%0AA%20defensive%2C%20educational%2C%20harness-neutral%20library%20of%20100%20agentic%20tool-use%20skills%20for%20Cognitive%20Security%20and%20analytic%20tradecraft%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
+      "x": "https://twitter.com/intent/tweet?text=CogSecSkills%3A%20Multiharness%20Agentic%20Skills%20for%20Cognitive%20Security%0A%0AA%20defensive%2C%20educational%2C%20harness-neutral%20library%20of%20100%20agentic%20tool-use%20skills%20for%20Cognitive%20Security%20and%20analytic%20tradecraft%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
+    },
+    "platforms": {
+      "bluesky": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
+      "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+      "mastodon": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex,…\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+      "x": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
+    },
+    "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+    "short_post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
+    "summary": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+      "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
+      "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
+      "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
+      "The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field."
+    ],
+    "keywords": [
+      "cognitive security",
+      "structured analytic techniques",
+      "agentic AI",
+      "intelligence analysis",
+      "OSINT",
+      "counterintelligence",
+      "multiharness skills"
+    ],
+    "methods": [
+      "Plan/Build/Teach architecture: registry, definitions, skills tree, AGEINT — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
+      "Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.",
+      "Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.",
+      "Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.",
+      "Evidence ladder: 28 scenario fixtures and per-skill worked examples — Checks curated safe and unsafe scenarios against the local router and verifies one reviewed worked example per skill."
+    ],
+    "related_software": [
+      "docxology/CogSecSkills"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026CogSecSkillsMultiharnessAgenticSkills174",
+    "doi": "10.5281/zenodo.21513316",
+    "doi_url": "https://doi.org/10.5281/zenodo.21513316",
+    "domain_name": "Cognitive Security",
+    "num": 174,
+    "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

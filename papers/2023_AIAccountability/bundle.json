@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_AIAccountability/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_AIAccountability",
+    "pdf": "https://docxology.github.io/media/papers/2023_AIAccountability/2023_AIAccountability.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_AIAccountability/images/cover.webp",
+      "papers/2023_AIAccountability/images/highlight-1.webp",
+      "papers/2023_AIAccountability/images/highlight-2.webp",
+      "papers/2023_AIAccountability/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC",
+      "caption": "Cover page",
+      "path": "papers/2023_AIAccountability/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_AIAccountability/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_AIAccountability/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_AIAccountability/images/highlight-3.webp",
+        "source_page": 1
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_AIAccountability/images/cover.webp": "Cover page of Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC",
+      "papers/2023_AIAccountability/images/highlight-1.webp": "Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1",
+      "papers/2023_AIAccountability/images/highlight-2.webp": "Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1",
+      "papers/2023_AIAccountability/images/highlight-3.webp": "Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#AIAccountability",
+      "#NTIA",
+      "#PolicyComment"
+    ],
+    "implications": "Implication: The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Comments%20on%20AI%20Accountability%20Policy%20Submitted%20to%20NTIA%20Docket%202023-0005-0001%20by%20IRSIRI%2C%20AII%2C%20PFH%2C%20and%20COGSEC%0A%0AComments%20Submitted%20by%20University%20of%20Washington%20APL%20Information%20Risk%20and%20Synthetic%20Intelligence%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentsAIAccountabilityPolicy052.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentsAIAccountabilityPolicy052.html",
+      "x": "https://twitter.com/intent/tweet?text=Comments%20on%20AI%20Accountability%20Policy%20Submitted%20to%20NTIA%20Docket%202023-0005-0001%20by%20IRSIRI%2C%20AII%2C%20PFH%2C%20and%20COGSEC%0A%0AComments%20Submitted%20by%20University%20of%20Washington%20APL%20Information%20Risk%20and%20Synthetic%20Intelligence%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentsAIAccountabilityPolicy052.html"
+    },
+    "platforms": {
+      "bluesky": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC\n\nComments Submitted by University of Washington APL Information Risk and Synthetic Intelligence…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html",
+      "linkedin": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC\n\nComments Submitted by University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Active Inference Institute (AII), Pivot for Humanity (PFH), and Cognitive Security and Education Forum (COGSEC) to the National Telecommunications and Information Administration’s Request for Comment on AI Accountability Policy. Docket No NTIA-2023-0005-0001.\n\nImplication: The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html",
+      "mastodon": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC\n\nComments Submitted by University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Active Inference Institute (AII), Pivot for Humanity (PFH), and Cognitive Security and Education Forum (COGSEC) to the National Telecommunications and Information…\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html",
+      "x": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC\n\nComments Submitted by University of Washington APL Information Risk and…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html"
+    },
+    "post": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC\n\nComments Submitted by University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Active Inference Institute (AII), Pivot for Humanity (PFH), and Cognitive Security and Education Forum (COGSEC) to the National Telecommunications and Information Administration’s Request for Comment on AI Accountability Policy. Docket No NTIA-2023-0005-0001.\n\nImplication: The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html",
+    "short_post": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC\n\nComments Submitted by University of Washington APL Information Risk and Synthetic Intelligence…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html",
+    "summary": "Comments Submitted by University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Active Inference Institute (AII), Pivot for Humanity (PFH), and Cognitive Security and Education Forum (COGSEC) to the National Telecommunications and Information Administration’s Request for Comment on AI Accountability Policy. Docket No NTIA-2023-0005-0001."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.",
+      "They argue sectoral standards (e.g. 'AI in medicine') built on existing licensure and duties of care are more practical than standards for AI as a whole.",
+      "The comment describes HIPPO, a no-fault mutual self-insurance structure considered in forthcoming proposals by several contributors, with strict liability, pooled reserve and mass contract components.",
+      "They call for data 'meta-standards' covering stable external reference to data and abstract entities, verified clearinghouses/data trusts, and annotation affordances.",
+      "They recommend NTIA act as facilitating and convening authority for professionalization, data standardization/stable reference, and insurance-like structures."
+    ],
+    "keywords": [
+      "AI accountability",
+      "NTIA",
+      "policy comment",
+      "cognitive security",
+      "P3IF",
+      "information risk",
+      "AI governance",
+      "synthetic intelligence"
+    ],
+    "methods": [
+      "Joint public comment to NTIA docket NTIA-2023-0005-0001 — Four organizations (IRSIRI, AII, PFH, COGSEC) submitted a policy comment organized as background/basis followed by recommendations.",
+      "BOLTS (business, operations, legal, technical, social) framing — The authors frame AI use-cases and risks across business, operations, legal, technical and social contexts drawing on their combined backgrounds."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "David, Scott",
+      "Abu-Ghazaleh, Jumana",
+      "Friedman, Daniel",
+      "Cordes, RJ"
+    ],
+    "citation_key": "Friedman2023CommentsAIAccountabilityPolicy052",
+    "doi": "10.5281/zenodo.8025956",
+    "doi_url": "https://doi.org/10.5281/zenodo.8025956",
+    "domain_name": "Cognitive Security",
+    "num": 52,
+    "title": "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC",
+    "type": "Paper",
+    "venue": "NTIA",
+    "year": 2023
+  }
+}

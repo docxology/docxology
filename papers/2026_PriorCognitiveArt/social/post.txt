@@ -1,0 +1,9 @@
+Prior Cognitive Art
+
+A prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation. This working paper argues that Tinbergen's four questions are not stacked levels in one causal chain. They are crossed axes: proximate versus ultimate, and static versus developmental.
+
+Implication: The author argues the regress is not forced by Tinbergen's framework but arises when an ontogenetic answer is asked to do the work of every quadrant.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html
+
+Code: https://github.com/docxology/prior_cognitive_art

@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_AntsAging/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_AntsAging",
+    "pdf": "https://docxology.github.io/media/papers/2023_AntsAging/2023_AntsAging.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023AntsAging058.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_AntsAging/images/cover.webp",
+      "papers/2023_AntsAging/images/highlight-1.webp",
+      "papers/2023_AntsAging/images/highlight-2.webp",
+      "papers/2023_AntsAging/images/highlight-3.webp",
+      "papers/2023_AntsAging/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Of Ants & Aging",
+      "caption": "Cover page",
+      "path": "papers/2023_AntsAging/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Of Ants & Aging, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_AntsAging/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Of Ants & Aging, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_AntsAging/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Of Ants & Aging, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2023_AntsAging/images/highlight-3.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Of Ants & Aging, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2023_AntsAging/images/highlight-4.webp",
+        "source_page": 5
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_AntsAging/images/cover.webp": "Cover page of Of Ants & Aging",
+      "papers/2023_AntsAging/images/highlight-1.webp": "Figure from Of Ants & Aging, page 1",
+      "papers/2023_AntsAging/images/highlight-2.webp": "Figure from Of Ants & Aging, page 1",
+      "papers/2023_AntsAging/images/highlight-3.webp": "Figure from Of Ants & Aging, page 2",
+      "papers/2023_AntsAging/images/highlight-4.webp": "Figure from Of Ants & Aging, page 5"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#Ants",
+      "#Aging",
+      "#Senescence"
+    ],
+    "implications": "Implication: The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Of%20Ants%20%26%20Aging%0A%0AOf%20Ants%20%26%20Aging%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AntsAging058.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AntsAging058.html",
+      "x": "https://twitter.com/intent/tweet?text=Of%20Ants%20%26%20Aging%0A%0AOf%20Ants%20%26%20Aging%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AntsAging058.html"
+    },
+    "platforms": {
+      "bluesky": "Of Ants & Aging\n\nOf Ants & Aging is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023AntsAging058.html",
+      "linkedin": "Of Ants & Aging\n\nOf Ants & Aging is a Presentation in the Media & Teaching domain. A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.\n\nImplication: The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AntsAging058.html",
+      "mastodon": "Of Ants & Aging\n\nOf Ants & Aging is a Presentation in the Media & Teaching domain. A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AntsAging058.html",
+      "x": "Of Ants & Aging\n\nOf Ants & Aging is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023AntsAging058.html"
+    },
+    "post": "Of Ants & Aging\n\nOf Ants & Aging is a Presentation in the Media & Teaching domain. A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.\n\nImplication: The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AntsAging058.html",
+    "short_post": "Of Ants & Aging\n\nOf Ants & Aging is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023AntsAging058.html",
+    "summary": "Of Ants & Aging is a Presentation in the Media & Teaching domain. A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.",
+      "The slides note that some ant species have colonies that do not age, possibly via asexual or intra-nest sexual reproduction.",
+      "On the utility of aging, the talk suggests one shared answer for ants and humans may be that there is no specific utility, only an order-vs-disorder tradeoff.",
+      "At nestmate scale, the speaker proposes turnover of damaged nestmate bodies may be favorable, favoring aging processes at that scale."
+    ],
+    "keywords": [
+      "ants",
+      "aging",
+      "senescence",
+      "lifespan",
+      "caste",
+      "queen longevity",
+      "social insects",
+      "evolutionary biology"
+    ],
+    "methods": [
+      "Tinbergen's four questions applied to ant and human aging — The talk organizes its question of why aging occurs around Tinbergen's 4 Questions, comparing ants (nestmate and colony scales) with humans.",
+      "Decayed-house example illustrating four kinds of explanation — A worked example explains why a house is decayed in developmental, material, functional and deep-time terms before applying the scheme to aging.",
+      "Insulin signaling as a focal example of aging mechanism — Mechanism discussion is restricted to insulin signaling, drawing on cited work such as Yan et al. 2022 on long-lived reproductive ant castes.",
+      "Kin selection vs. multi-level selection distilled from a prior stream — The evolutionary account is limited to kin selection and multi-level selection, presented as a distillation of ActInf PaperStream #001.0."
+    ],
+    "related_software": [],
+    "type": "Presentation"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2023AntsAging058",
+    "doi": "10.5281/zenodo.7855581",
+    "doi_url": "https://doi.org/10.5281/zenodo.7855581",
+    "domain_name": "Media & Teaching",
+    "num": 58,
+    "title": "Of Ants & Aging",
+    "type": "Presentation",
+    "venue": "Presentation",
+    "year": 2023
+  }
+}

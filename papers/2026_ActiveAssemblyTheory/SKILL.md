@@ -1,59 +1,63 @@
 ---
-name: "ActiveAssemblyTheory"
-description: "Use for Active Assembly Theory and Practice, a Zenodo publication with DOI 10.5281/zenodo.23484107."
-domain: "Computational"
-citation: "Daniel Ari Friedman (2026). Active Assembly Theory and Practice. Zenodo. DOI: 10.5281/zenodo.23484107."
-doi: "10.5281/zenodo.23484107"
+# docxology:generated-document SKILL.md; ownership=explicit-manifest
+name: "Active Assembly Theory and Practice"
+description: "Assembly traces can support explicit probabilistic inference without being treated as recovered program meaning. Active Assembly Theory and Practice makes that distinction executable: transparent x86-64 fixtures are decoded with Capstone, traced unde..."
 tags: ["active-inference", "assembly-analysis", "generative-models", "gnn", "pymdp", "rxinfer", "reproducible-research"]
+domain: "Computational"
+citation: "Daniel Ari Friedman (2026). *Active Assembly Theory and Practice*. Zenodo."
+doi: "10.5281/zenodo.23484107"
+artifact_doi: "10.5281/zenodo.23484108"
 ---
 
 # Active Assembly Theory and Practice
 
-## Instructions
-
-Use this skill when working with the publication **Active Assembly Theory and Practice** or its archival record.
-
-1. Ground citations in DOI `10.5281/zenodo.23484107`.
-2. Treat the Zenodo record as the archival source.
-
-## Key Concepts
-
-- **active inference**
-- **assembly analysis**
-- **generative models**
-- **GNN**
-- **pymdp**
-- **RxInfer**
-- **reproducible research**
-
-## Related
-
-- [README.md](README.md)
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+**Daniel Ari Friedman** (2026) · Computational
 
 ## Context
 
-This folder indexes the public Zenodo publication. Use the [README abstract](README.md#abstract), [extracted text](full_text.md), and archived PDF for source context.
+This work addresses topics in **Computational**: active inference, assembly analysis, generative models, GNN.
 
 ## Methods
 
-Read the publication's Methodology section in the [extracted text](full_text.md) or archived PDF. This index skill does not certify execution or replication of the reported methods.
+Primary methods and techniques applied in this work:
+
+- **Capstone static decode and bounded Unicorn emulation to typed observations** — Decodes transparent x86-64 fixtures using Capstone, executes them under bounded Unicorn emulation, and maps outputs to typed observations distinguishing missing, unseen, and unsupported evidence.
+- **Dual-backend GNN specification in pymdp and native Julia/RxInfer** — Specifies passive-phase and prospective sensor models in Generalized Notation Notation (GNN) whose tensors drive both pymdp execution and a native categorical Julia/RxInfer companion.
 
 ## Key Findings
 
-Consult the author's abstract and Results in the archived publication for reported findings and stated limits. The index records publication metadata and source availability; independent scientific validation is not asserted here.
+Core contributions and results:
+
+- In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation.
+- For the normalized categorical tree model, the native Julia/RxInfer Bethe free energy matches the exact scaled-forward negative log evidence, and stepwise register/flag checks agree across 4 of 4 steps and 12 of 12 modeled flag comparisons.
+- Under the fixed informative likelihood over the 10-fixture corpus, the memoryless per-step decoder outperforms the temporal filter, whereas temporal filtering shows advantages only under synthetic observation ambiguity; the quotient benchmark spans 64 transformation families and 4,096 rows.
+
+Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
 ## Related Works
 
-Use the [unified bibliography](../../pages/BIBLIOGRAPHY.md#computational) to locate related computational publications.
+See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 
 ## Validation
 
-- Curated citation DOI: `10.5281/zenodo.23484107`.
-- Version artifact: [10.5281/zenodo.23484108](https://zenodo.org/records/23484108), version `0.1.0`, published 2026-10-19.
-- The local PDF matches the public record's file size and MD5 checksum `ab5a49cce72ed625e8d0daee5561d1bf`; its SHA-256 is retained in [metadata.json](metadata.json).
-- Text was extracted from that PDF with pypdf. File identity and text availability are separate from full-paper reading and independent citation checks.
+Verification points for this work:
+
+- Canonical DOI: 10.5281/zenodo.23484107
+- PDF SHA-256: b561d54eb82b309ab32e3ef13e6ad1e5aec99eeb11b6ce033b64d88be6ccf99c
+- Pairing confidence: unknown
+- Last checked: 2026-10-22T15:00:42Z
+- Artifact DOI: 10.5281/zenodo.23484108
 
 ## Prerequisites
 
-Read the paper's declared assumptions and scope before using its reported results. Access to the archived source and familiarity with active inference and assembly analysis support further review.
+- Familiarity with active inference, assembly analysis, generative models
+- Background in Computational fundamentals
+- Access to source repository: N/A
+
+## Instructions
+
+When working with this paper:
+
+1. Reference the DOI for citation: `10.5281/zenodo.23484107`
+2. Apply methods listed in the Methods section for related analysis.
+3. Check reported findings against the published source and metadata.

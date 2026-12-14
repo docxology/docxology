@@ -1,0 +1,7 @@
+Distributed physiology and the molecular basis of social life in eusocial insects
+
+Ant colonies regulate collective behavior through interactions among individual workers, creating colony-level physiological processes that are distributed across all individuals.
+
+Implication: The authors argue the Reproductive Groundplan / toolkit idea is true to a degree but insufficient as a complete explanation for evolution of superorganismal complexity.
+
+Paper: https://danielarifriedman.com/works/Friedman2020DistributedPhysiologyMolecularBasis084.html

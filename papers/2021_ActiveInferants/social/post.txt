@@ -1,0 +1,9 @@
+Active Inferants: An Active Inference Framework for Ant Colony Behavior
+
+In this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.
+
+Implication: Colonies of foragers with no internal map of the T-maze foraged successfully using local pheromone-following and return-trip deposition rules.
+
+Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html
+
+Code: https://github.com/docxology/MetaInformAnt

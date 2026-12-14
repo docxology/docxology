@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/active_inference_battleship",
+    "full_text": "https://docxology.github.io/media/papers/2026_GNNBasedActive/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNBasedActive",
+    "pdf": "https://zenodo.org/api/records/23676081/files/active_inference_battleship_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--active_inference_battleship.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNBasedActive/images/cover.webp",
+      "papers/2026_GNNBasedActive/images/highlight-1.webp",
+      "papers/2026_GNNBasedActive/images/highlight-2.webp",
+      "papers/2026_GNNBasedActive/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of GNN-based active inference for Battleship",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNBasedActive/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of GNN-based active inference for Battleship",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNBasedActive/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 20 of GNN-based active inference for Battleship",
+        "caption": "Page screenshot · page 20",
+        "path": "papers/2026_GNNBasedActive/images/highlight-2.webp",
+        "source_page": 20
+      },
+      {
+        "alt": "Page 40 of GNN-based active inference for Battleship",
+        "caption": "Page screenshot · page 40",
+        "path": "papers/2026_GNNBasedActive/images/highlight-3.webp",
+        "source_page": 40
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNBasedActive/images/cover.webp": "Cover page of GNN-based active inference for Battleship",
+      "papers/2026_GNNBasedActive/images/highlight-1.webp": "Page 2 of GNN-based active inference for Battleship",
+      "papers/2026_GNNBasedActive/images/highlight-2.webp": "Page 20 of GNN-based active inference for Battleship",
+      "papers/2026_GNNBasedActive/images/highlight-3.webp": "Page 40 of GNN-based active inference for Battleship"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#Battleship",
+      "#GeneralizedNotationNotation"
+    ],
+    "implications": "Implication: The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=GNN-based%20active%20inference%20for%20Battleship%0A%0AThe%20selected%200.5.0%20Battleship%20manuscript%20describes%20exact%20categorical%20Bayesian%20inference%20conditional%20on%20a%20reproducibly%20sampled%20finite%20fleet%20catalog%20and%20a%20one-step%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNBasedActiveInference232.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNBasedActiveInference232.html",
+      "x": "https://twitter.com/intent/tweet?text=GNN-based%20active%20inference%20for%20Battleship%0A%0AThe%20selected%200.5.0%20Battleship%20manuscript%20describes%20exact%20categorical%20Bayesian%20inference%20conditional%20on%20a%20reproducibly%20sampled%20finite%20fleet%20catalog%20and%20a%20one-step%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNBasedActiveInference232.html"
+    },
+    "platforms": {
+      "bluesky": "GNN-based active inference for Battleship\n\nThe selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html",
+      "linkedin": "GNN-based active inference for Battleship\n\nThe selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective. It reports a prospectively specified 1280-search follow-up across 256 paired units and five strategies, with strategy comparisons limited to the declared generator and objectives. The text explicitly disclaims an unrestricted Battleship solver, a new inference principle or a validated educational intervention. This catalog refresh does not reproduce its seeded analyses or statistical results.\n\nImplication: The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html\n\nCode: https://github.com/ActiveInferenceInstitute/active_inference_battleship",
+      "mastodon": "GNN-based active inference for Battleship\n\nThe selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html\n\nCode: https://github.com/ActiveInferenceInstitute/active_inference_battleship",
+      "x": "GNN-based active inference for Battleship\n\nThe selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html"
+    },
+    "post": "GNN-based active inference for Battleship\n\nThe selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective. It reports a prospectively specified 1280-search follow-up across 256 paired units and five strategies, with strategy comparisons limited to the declared generator and objectives. The text explicitly disclaims an unrestricted Battleship solver, a new inference principle or a validated educational intervention. This catalog refresh does not reproduce its seeded analyses or statistical results.\n\nImplication: The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html\n\nCode: https://github.com/ActiveInferenceInstitute/active_inference_battleship",
+    "short_post": "GNN-based active inference for Battleship\n\nThe selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html",
+    "summary": "The selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective. It reports a prospectively specified 1280-search follow-up across 256 paired units and five strategies, with strategy comparisons limited to the declared generator and objectives. The text explicitly disclaims an unrestricted Battleship solver, a new inference principle or a validated educational intervention. This catalog refresh does not reproduce its seeded analyses or statistical results."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.",
+      "The manuscript presents an inspectable implementation rather than an unrestricted solver or validated educational intervention."
+    ],
+    "keywords": [
+      "active inference",
+      "Battleship",
+      "Generalized Notation Notation",
+      "Bayesian inference",
+      "active sensing",
+      "reproducible software"
+    ],
+    "methods": [
+      "Finite-catalog Bayesian inference and one-step objective — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "Specified paired strategy comparison — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNBasedActiveInference232",
+    "doi": "10.5281/zenodo.23670187",
+    "doi_url": "https://doi.org/10.5281/zenodo.23670187",
+    "domain_name": "Computational",
+    "num": 232,
+    "title": "GNN-based active inference for Battleship",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

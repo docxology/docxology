@@ -1,0 +1,9 @@
+The Silver Line: A Memory-and-Succession Instrument
+
+A memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest. A KEPT verdict describes declared custody at a review date; it is never permission and never a promise that anything survives. Subtitle: What is preserved, what is entrusted to whom, what is allowed to lapse Code is MIT licensed; see LICENSE in the repository.
+
+Implication: On the worked lab-archive example, the reading returns NEEDS_PROVISION, while the empty-registry control fails closed.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html
+
+Code: https://github.com/docxology/silver_line

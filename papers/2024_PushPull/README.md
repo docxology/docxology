@@ -12,6 +12,10 @@
 
 > The primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert , attentional) and bodily ( overt ) behaviors , and to provide a sequence of hands-on computer exercises for further exploration . The priming sequence of exercises is presented to inform an individual’s understanding of how their attention interacts with computer use movements, such as controlling the on-screen cursor with mouse, touchpad, or eye movements. What is presented here is only an initial sequence to complement other and future development of “hand-I” uncouplings, in principle and in practice.
 
+## Keywords
+
+_No keywords recorded for this work._
+
 ## Methods
 
 - **Eight-step self-guided computer exercise sequence (A-to-B cursor/eye movement)** — Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.
@@ -41,3 +45,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

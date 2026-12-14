@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-13T23:57:06Z",
+  "links": {
+    "codebase": null,
+    "full_text": null,
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2020_KeybaseRemoteTeams",
+    "pdf": null,
+    "pdf_source": null,
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2020_KeybaseRemoteTeams/images/cover.webp",
+      "papers/2020_KeybaseRemoteTeams/images/highlight-1.webp",
+      "papers/2020_KeybaseRemoteTeams/images/highlight-2.webp",
+      "papers/2020_KeybaseRemoteTeams/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of How to use Keybase for remote teams",
+      "caption": "Cover page",
+      "path": "papers/2020_KeybaseRemoteTeams/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from How to use Keybase for remote teams",
+        "caption": "Highlight figure",
+        "path": "papers/2020_KeybaseRemoteTeams/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from How to use Keybase for remote teams",
+        "caption": "Highlight figure",
+        "path": "papers/2020_KeybaseRemoteTeams/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from How to use Keybase for remote teams",
+        "caption": "Highlight figure",
+        "path": "papers/2020_KeybaseRemoteTeams/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2020_KeybaseRemoteTeams/images/cover.webp": "Cover page of How to use Keybase for remote teams",
+      "papers/2020_KeybaseRemoteTeams/images/highlight-1.webp": "Figure from How to use Keybase for remote teams",
+      "papers/2020_KeybaseRemoteTeams/images/highlight-2.webp": "Figure from How to use Keybase for remote teams",
+      "papers/2020_KeybaseRemoteTeams/images/highlight-3.webp": "Figure from How to use Keybase for remote teams"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#Keybase",
+      "#RemoteWork",
+      "#EncryptedChat"
+    ],
+    "implications": "Implication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=How%20to%20use%20Keybase%20for%20remote%20teams%0A%0AA%202020%20Udemy%20course%20created%20by%20Remotor%20Consulting%20with%20Daniel%20A%20Friedman%20as%20primary%20lecturer%2C%20introducing%20Keybase%20through%20mobile%20and%20desktop%20walkthroughs.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020HowUseKeybaseRemote087.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020HowUseKeybaseRemote087.html",
+      "x": "https://twitter.com/intent/tweet?text=How%20to%20use%20Keybase%20for%20remote%20teams%0A%0AA%202020%20Udemy%20course%20created%20by%20Remotor%20Consulting%20with%20Daniel%20A%20Friedman%20as%20primary%20lecturer%2C%20introducing%20Keybase%20through%20mobile%20and%20desktop%20walkthroughs.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020HowUseKeybaseRemote087.html"
+    },
+    "platforms": {
+      "bluesky": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nhttps://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+      "linkedin": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nImplication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+      "mastodon": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+      "x": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nhttps://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html"
+    },
+    "post": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nImplication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+    "short_post": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nhttps://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+    "summary": "A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.",
+      "The catalog links the archived public course page; course media is not redistributed."
+    ],
+    "keywords": [
+      "Keybase",
+      "remote work",
+      "encrypted chat",
+      "file sharing",
+      "cryptocurrency",
+      "Udemy"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Course"
+  },
+  "work": {
+    "authors": [
+      "Remotor Consulting"
+    ],
+    "citation_key": "Friedman2020HowUseKeybaseRemote087",
+    "doi": null,
+    "doi_url": null,
+    "domain_name": "Media & Teaching",
+    "num": 87,
+    "title": "How to use Keybase for remote teams",
+    "type": "Course",
+    "venue": "Udemy",
+    "year": 2020
+  }
+}

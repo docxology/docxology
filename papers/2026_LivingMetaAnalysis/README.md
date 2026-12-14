@@ -41,9 +41,7 @@
 > roster, subfield taxonomy, and hypotheses — is injected from a single configuration file
 > and the pipeline's own outputs; re-targeting the configuration re-targets the entire
 > paper. The result is a reusable architecture for living literature reviews:
-> continuously re-runnable, evidence-bound syntheses for any topic.
->
-> Keywords: modafinil, meta-analysis, literature retrieval, bibliometrics, record de-duplication, full-text mining, document embeddings, citation network, topic modeling, entity extraction, wakefulness, cognitive enhancement, reproducible research
+> continuously re-runnable, evidence-bound syntheses for any topic. …
 
 ## Keywords
 
@@ -84,3 +82,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

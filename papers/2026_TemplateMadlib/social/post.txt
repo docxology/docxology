@@ -1,0 +1,9 @@
+Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts
+
+This exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering. The project deliberately keeps playful Mad Lib mechanics inside a serious reproducibility contract: the manuscript shell names large placeholders, the config declares allowable language, and the source code decides what text is emitted. The committed seed is 431 and the current schema expands 22 slot rule(s) into 40 token choice(s) across 10 lexicon categories. The configured narrative moves are state the manuscript-generation problem, name the deterministic intervention, and summarize the audit surface.
+
+Implication: With seed 431, the schema expands 22 slot rules into 40 token choices across 10 lexicon categories.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html
+
+Code: https://github.com/docxology/template_madlib

@@ -1,0 +1,9 @@
+The Line Set: Holding Instruments Apart
+
+The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.
+
+Implication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html
+
+Code: https://github.com/docxology/line_set

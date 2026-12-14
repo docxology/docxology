@@ -1,0 +1,7 @@
+Systems Modeling and Cognitive Audits for Hypercert Ecosystems
+
+This document is a grant application to Protocol Labs, from Active Inference Institute (Active Blockference project). The grant was submitted in October 2022 and was not funded.
+
+Implication: The proposal identifies limitations in DeSci systems design, including ad hoc flowcharts with informal ontologies and a lack of engineering-grade standards.
+
+Paper: https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveAudits072.html

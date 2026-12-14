@@ -1,0 +1,9 @@
+Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
+
+The authors propose Observer Patch Holography as a self-referential account in which observers recover and realize their world's rules. Finite comparisons and repairs establish shared records within the model. The abstract reports a finite consensus theorem, a three-direction slow response for a specified twelve-port carrier, and conditional links to gauge structure, quantum measurements, interacting finite energy levels, field theory and gravitational response. These results depend on stated mathematical structures and premises.
+
+Implication: The paper presents finite consensus and selected mathematical constructions within its proposed observer framework; catalog intake does not independently verify those results (r2061 abstract).
+
+Paper: https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html
+
+Code: https://github.com/FloatingPragma/observer-patch-holography

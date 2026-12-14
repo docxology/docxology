@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+    "full_text": "https://docxology.github.io/media/papers/2026_EvolutionaryEcology/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EvolutionaryEcology",
+    "pdf": "https://zenodo.org/api/records/24522522/files/fep_evolution-0.1.0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--fep_evolution.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_EvolutionaryEcology/images/cover.webp",
+      "papers/2026_EvolutionaryEcology/images/highlight-1.webp",
+      "papers/2026_EvolutionaryEcology/images/highlight-2.webp",
+      "papers/2026_EvolutionaryEcology/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "caption": "Cover page",
+      "path": "papers/2026_EvolutionaryEcology/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_EvolutionaryEcology/images/highlight-1.webp",
+        "source_page": 16
+      },
+      {
+        "alt": "Figure from Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference, page 22",
+        "caption": "Highlight figure · page 22",
+        "path": "papers/2026_EvolutionaryEcology/images/highlight-2.webp",
+        "source_page": 22
+      },
+      {
+        "alt": "Figure from Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference, page 64",
+        "caption": "Highlight figure · page 64",
+        "path": "papers/2026_EvolutionaryEcology/images/highlight-3.webp",
+        "source_page": 64
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_EvolutionaryEcology/images/cover.webp": "Cover page of Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+      "papers/2026_EvolutionaryEcology/images/highlight-1.webp": "Figure from Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference, page 16",
+      "papers/2026_EvolutionaryEcology/images/highlight-2.webp": "Figure from Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference, page 22",
+      "papers/2026_EvolutionaryEcology/images/highlight-3.webp": "Figure from Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference, page 64"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FreeEnergyPrinciple",
+      "#EvolutionaryEcology",
+      "#PriceEquation"
+    ],
+    "implications": "Implication: Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Recovering%20Classical%20Evolutionary%20Ecology%20from%20Generative%20Models%3A%20Selection%2C%20Drift%2C%20and%20Coarse-Graining%20under%20Active%20Inference%0A%0AOrganisms%20adjust%20their%20behavior%20within%20a%20lifetime.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "x": "https://twitter.com/intent/tweet?text=Recovering%20Classical%20Evolutionary%20Ecology%20from%20Generative%20Models%3A%20Selection%2C%20Drift%2C%20and%20Coarse-Graining%20under%20Active%20Inference%0A%0AOrganisms%20adjust%20their%20behavior%20within%20a%20lifetime.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecoveringClassicalEvolutionaryEcology242.html"
+    },
+    "platforms": {
+      "bluesky": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\n\nOrganisms adjust their behavior within a lifetime.\n\nhttps://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
+      "linkedin": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\n\nOrganisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet. Active inference describes the first process as inference and action under a generative model. Classical evolutionary theory describes the second with laws for selection, drift, inheritance and growth.\n\nImplication: Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html\n\nCode: https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+      "mastodon": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\n\nOrganisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html\n\nCode: https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+      "x": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\n\nOrganisms adjust their behavior within a lifetime.\n\nhttps://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html"
+    },
+    "post": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\n\nOrganisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet. Active inference describes the first process as inference and action under a generative model. Classical evolutionary theory describes the second with laws for selection, drift, inheritance and growth.\n\nImplication: Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html\n\nCode: https://github.com/ActiveInferenceInstitute/FEP_Evolution",
+    "short_post": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference\n\nOrganisms adjust their behavior within a lifetime.\n\nhttps://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html",
+    "summary": "Organisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet. Active inference describes the first process as inference and action under a generative model. Classical evolutionary theory describes the second with laws for selection, drift, inheritance and growth."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.",
+      "Coarse-graining a cyclic Moran process across a full cycle recovers the forecast, whereas per-census state reconstruction and thresholded models lose accuracy.",
+      "In empirical mouse patch-foraging comparisons, the belief-state reward rate rule achieved the lowest held-out loss both within animal and on held-out animals."
+    ],
+    "keywords": [
+      "active inference",
+      "free energy principle",
+      "evolutionary ecology",
+      "Price equation",
+      "selection and drift",
+      "coarse-graining",
+      "renormalization",
+      "patch foraging",
+      "Generalized Notation Notation",
+      "Lean"
+    ],
+    "methods": [
+      "Finite GNN active-inference agents paired with separate reproductive laws — Authors agent inference models in Generalized Notation Notation (GNN) while evaluating reproductive output, transmission, and environmental updates separately across nine classical evolutionary ecology settings.",
+      "Multi-method verification across exact laws, Lean 4 proofs, and held-out mouse foraging — Combines exact enumeration, analytical identities, machine-checked Lean proofs, controlled simulations, and leaving-rule evaluation on public mouse patch-foraging sessions."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/FEP_Evolution"
+    ],
+    "type": "Book"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026RecoveringClassicalEvolutionaryEcology242",
+    "doi": "10.5281/zenodo.24522521",
+    "doi_url": "https://doi.org/10.5281/zenodo.24522521",
+    "domain_name": "Active Inference",
+    "num": 242,
+    "title": "Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference",
+    "type": "Book",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

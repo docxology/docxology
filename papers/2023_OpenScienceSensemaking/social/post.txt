@@ -1,0 +1,7 @@
+Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
+
+While open access publishing broadens access to research products, making sense of volumes of new information is increasingly acute.
+
+Implication: Contends that frictions in scientific sensemaking arise from deficiencies in open access to diverse sensemaking data such as annotations and usage traces.
+
+Paper: https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059.html

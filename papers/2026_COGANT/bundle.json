@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/COGANT",
+    "full_text": "https://docxology.github.io/media/papers/2026_COGANT/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_COGANT",
+    "pdf": "https://docxology.github.io/media/papers/2026_COGANT/COGANT-0.6.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--cogant.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_COGANT/images/cover.webp",
+      "papers/2026_COGANT/images/highlight-1.webp",
+      "papers/2026_COGANT/images/highlight-2.webp",
+      "papers/2026_COGANT/images/highlight-3.webp",
+      "papers/2026_COGANT/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of COGANT: Deterministic Codebase-to-GNN Translation",
+      "caption": "Cover page",
+      "path": "papers/2026_COGANT/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_COGANT/images/highlight-1.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 21",
+        "caption": "Highlight figure · page 21",
+        "path": "papers/2026_COGANT/images/highlight-2.webp",
+        "source_page": 21
+      },
+      {
+        "alt": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 25",
+        "caption": "Highlight figure · page 25",
+        "path": "papers/2026_COGANT/images/highlight-3.webp",
+        "source_page": 25
+      },
+      {
+        "alt": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 28",
+        "caption": "Highlight figure · page 28",
+        "path": "papers/2026_COGANT/images/highlight-4.webp",
+        "source_page": 28
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_COGANT/images/cover.webp": "Cover page of COGANT: Deterministic Codebase-to-GNN Translation",
+      "papers/2026_COGANT/images/highlight-1.webp": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 8",
+      "papers/2026_COGANT/images/highlight-2.webp": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 21",
+      "papers/2026_COGANT/images/highlight-3.webp": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 25",
+      "papers/2026_COGANT/images/highlight-4.webp": "Figure from COGANT: Deterministic Codebase-to-GNN Translation, page 28"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ProgramAnalysis",
+      "#GeneralizedNotationNotation",
+      "#GNN"
+    ],
+    "implications": "Implication: On the v0.6.0 roundtrip ledger, all 25 targets are role-preserved, but only 1 of 25 meets strict structural isomorphism.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=COGANT%3A%20Deterministic%20Codebase-to-GNN%20Translation%0A%0ACOGANT%20%28Codebase-to-GNN%20Translation%29%20deterministically%20converts%20software%20repositories%20into%20structured%20Active%20Inference%20artifacts%20expressed%20in%20the%20Active%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026COGANTDeterministicCodebaseGNN169.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026COGANTDeterministicCodebaseGNN169.html",
+      "x": "https://twitter.com/intent/tweet?text=COGANT%3A%20Deterministic%20Codebase-to-GNN%20Translation%0A%0ACOGANT%20%28Codebase-to-GNN%20Translation%29%20deterministically%20converts%20software%20repositories%20into%20structured%20Active%20Inference%20artifacts%20expressed%20in%20the%20Active%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026COGANTDeterministicCodebaseGNN169.html"
+    },
+    "platforms": {
+      "bluesky": "COGANT: Deterministic Codebase-to-GNN Translation\n\nCOGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active…\n\nhttps://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html",
+      "linkedin": "COGANT: Deterministic Codebase-to-GNN Translation\n\nCOGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active Inference Institute's Generalized Notation Notation (GNN). It is an evidence compiler: it propagates reviewable program facts through a finite fixpoint rule pipeline and emits graph, matrix, provenance, visualization, and round-trip artifacts with confidence and provenance, rather than a single opaque embedding. A reverse synthesizer reconstructs a runnable Python package from an emitted GNN bundle, closing a forward-reverse-forward evaluation loop. This is the first public release (v0.6.0).\n\nImplication: On the v0.6.0 roundtrip ledger, all 25 targets are role-preserved, but only 1 of 25 meets strict structural isomorphism.\n\nPaper: https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html\n\nCode: https://github.com/ActiveInferenceInstitute/COGANT",
+      "mastodon": "COGANT: Deterministic Codebase-to-GNN Translation\n\nCOGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active Inference Institute's Generalized Notation Notation (GNN).\n\nPaper: https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html\n\nCode: https://github.com/ActiveInferenceInstitute/COGANT",
+      "x": "COGANT: Deterministic Codebase-to-GNN Translation\n\nCOGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed…\n\nhttps://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html"
+    },
+    "post": "COGANT: Deterministic Codebase-to-GNN Translation\n\nCOGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active Inference Institute's Generalized Notation Notation (GNN). It is an evidence compiler: it propagates reviewable program facts through a finite fixpoint rule pipeline and emits graph, matrix, provenance, visualization, and round-trip artifacts with confidence and provenance, rather than a single opaque embedding. A reverse synthesizer reconstructs a runnable Python package from an emitted GNN bundle, closing a forward-reverse-forward evaluation loop. This is the first public release (v0.6.0).\n\nImplication: On the v0.6.0 roundtrip ledger, all 25 targets are role-preserved, but only 1 of 25 meets strict structural isomorphism.\n\nPaper: https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html\n\nCode: https://github.com/ActiveInferenceInstitute/COGANT",
+    "short_post": "COGANT: Deterministic Codebase-to-GNN Translation\n\nCOGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active…\n\nhttps://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html",
+    "summary": "COGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active Inference Institute's Generalized Notation Notation (GNN). It is an evidence compiler: it propagates reviewable program facts through a finite fixpoint rule pipeline and emits graph, matrix, provenance, visualization, and round-trip artifacts with confidence and provenance, rather than a single opaque embedding. A reverse synthesizer reconstructs a runnable Python package from an emitted GNN bundle, closing a forward-reverse-forward evaluation loop. This is the first public release (v0.6.0)."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "On the v0.6.0 roundtrip ledger, all 25 targets are role-preserved, but only 1 of 25 meets strict structural isomorphism.",
+      "The author cautions that fixtures are in-sample, with no held-out split or confidence intervals, so scores upper-bound rather than estimate out-of-sample performance.",
+      "The fixpoint ablation shows a single pass suffices on every shipped fixture, with the K=10 cap serving as a safety valve.",
+      "Rule-family ablation indicates structural rules drive HIDDEN_STATE while semantic rules drive OBSERVATION/ACTION/POLICY/PREFERENCE roles.",
+      "The author states the passing test suite, coverage and type-check gates support reliability and reproducibility but do not by themselves establish semantic adequacy."
+    ],
+    "keywords": [
+      "program analysis",
+      "Generalized Notation Notation",
+      "GNN",
+      "intermediate representation",
+      "code property graph",
+      "active inference",
+      "reproducible research",
+      "codebase-to-model translation",
+      "cognitive ecosystem modeling"
+    ],
+    "methods": [
+      "Program-graph IR with confidence and provenance on nodes and edges — Repositories are parsed (primarily via Python's standard-library ast) into a program graph IR whose nodes and edges carry confidence and provenance.",
+      "Fixpoint translation engine with 22 declarative rules in five families — Rules (structural, semantic, control, behavioural, resilience) map nodes to 7 Active Inference mapping kinds, with priority-and-score conflict resolution.",
+      "A/B/C/D matrix derivation and GNN (Generalized Notation Notation) export — Derives likelihood, transition, preference and prior matrices from the compiled state space and program-graph edges, normalized for the upstream GNN validator.",
+      "Forward-reverse-forward roundtrip over a 25-target regression corpus — A reverse synthesizer rebuilds a Python package from each GNN bundle; role_preservation_score and strict isomorphism are recorded per target.",
+      "Rule-family and fixpoint-iteration ablations on packaged fixtures — Removes each rule family and varies the iteration cap K in {1, 2, 5, 10}, recording changes in SemanticMapping counts on the shipped fixtures."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/COGANT"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026COGANTDeterministicCodebaseGNN169",
+    "doi": "10.5281/zenodo.20705350",
+    "doi_url": "https://doi.org/10.5281/zenodo.20705350",
+    "domain_name": "Computational",
+    "num": 169,
+    "title": "COGANT: Deterministic Codebase-to-GNN Translation",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

@@ -1,0 +1,9 @@
+Rendering H3 Cells on Mercator and Dymaxion Maps
+
+The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.
+
+Implication: Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html
+
+Code: https://github.com/docxology/h3-dymaxion

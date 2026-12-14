@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/codomyrmex",
+    "full_text": "https://docxology.github.io/media/papers/2026_Codomyrmex/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_Codomyrmex",
+    "pdf": "https://docxology.github.io/media/papers/2026_Codomyrmex/codomyrmex-1.3.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--codomyrmex.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_Codomyrmex/images/cover.webp",
+      "papers/2026_Codomyrmex/images/highlight-1.webp",
+      "papers/2026_Codomyrmex/images/highlight-2.webp",
+      "papers/2026_Codomyrmex/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+      "caption": "Cover page",
+      "path": "papers/2026_Codomyrmex/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_Codomyrmex/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 38 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+        "caption": "Page screenshot · page 38",
+        "path": "papers/2026_Codomyrmex/images/highlight-2.webp",
+        "source_page": 38
+      },
+      {
+        "alt": "Page 76 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+        "caption": "Page screenshot · page 76",
+        "path": "papers/2026_Codomyrmex/images/highlight-3.webp",
+        "source_page": 76
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_Codomyrmex/images/cover.webp": "Cover page of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+      "papers/2026_Codomyrmex/images/highlight-1.webp": "Page 2 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+      "papers/2026_Codomyrmex/images/highlight-2.webp": "Page 38 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+      "papers/2026_Codomyrmex/images/highlight-3.webp": "Page 76 of Codomyrmex: An Artificial Ecology for Agentic Software Development"
+    },
+    "hashtags": [
+      "#Computational",
+      "#AiAgents",
+      "#ModelContextProtocol",
+      "#Mcp"
+    ],
+    "implications": "Implication: The scoped Colony Kernel surface has 819 passing tests with 76.6% branch coverage, 0 Ruff errors, and 0 ty diagnostics.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Codomyrmex%3A%20An%20Artificial%20Ecology%20for%20Agentic%20Software%20Development%0A%0AAgentic%20software%20can%20preserve%20task%20state%20while%20still%20forgetting%20the%20consequences%20of%20prior%20actions.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CodomyrmexArtificialEcologyAgentic206.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcodomyrmex",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CodomyrmexArtificialEcologyAgentic206.html",
+      "x": "https://twitter.com/intent/tweet?text=Codomyrmex%3A%20An%20Artificial%20Ecology%20for%20Agentic%20Software%20Development%0A%0AAgentic%20software%20can%20preserve%20task%20state%20while%20still%20forgetting%20the%20consequences%20of%20prior%20actions.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CodomyrmexArtificialEcologyAgentic206.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcodomyrmex"
+    },
+    "platforms": {
+      "bluesky": "Codomyrmex: An Artificial Ecology for Agentic Software Development\n\nAgentic software can preserve task state while still forgetting the consequences of prior actions.\n\nhttps://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html\n\nhttps://github.com/docxology/codomyrmex",
+      "linkedin": "Codomyrmex: An Artificial Ecology for Agentic Software Development\n\nAgentic software can preserve task state while still forgetting the consequences of prior actions. Codomyrmex studies a narrow control-plane question: after a caller reports a failed action at one software location, can the system deterministically increase friction for a materially similar proposal at that location without changing an unrelated target? Its Colony Control Plane records consequence reports and couples them to target-indexed signal pressure, agent trust, role labels, resource accounting, adversarial checks, and an explicit EXECUTE/HOLD/REFUSE gate. The implementation comprises 8 cooperating subsystems.\n\nImplication: The scoped Colony Kernel surface has 819 passing tests with 76.6% branch coverage, 0 Ruff errors, and 0 ty diagnostics.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html\n\nCode: https://github.com/docxology/codomyrmex",
+      "mastodon": "Codomyrmex: An Artificial Ecology for Agentic Software Development\n\nAgentic software can preserve task state while still forgetting the consequences of prior actions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html\n\nCode: https://github.com/docxology/codomyrmex",
+      "x": "Codomyrmex: An Artificial Ecology for Agentic Software Development\n\nAgentic software can preserve task state while still forgetting the consequences of prior actions.\n\nhttps://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html"
+    },
+    "post": "Codomyrmex: An Artificial Ecology for Agentic Software Development\n\nAgentic software can preserve task state while still forgetting the consequences of prior actions. Codomyrmex studies a narrow control-plane question: after a caller reports a failed action at one software location, can the system deterministically increase friction for a materially similar proposal at that location without changing an unrelated target? Its Colony Control Plane records consequence reports and couples them to target-indexed signal pressure, agent trust, role labels, resource accounting, adversarial checks, and an explicit EXECUTE/HOLD/REFUSE gate. The implementation comprises 8 cooperating subsystems.\n\nImplication: The scoped Colony Kernel surface has 819 passing tests with 76.6% branch coverage, 0 Ruff errors, and 0 ty diagnostics.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html\n\nCode: https://github.com/docxology/codomyrmex",
+    "short_post": "Codomyrmex: An Artificial Ecology for Agentic Software Development\n\nAgentic software can preserve task state while still forgetting the consequences of prior actions.\n\nhttps://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html\n\nhttps://github.com/docxology/codomyrmex",
+    "summary": "Agentic software can preserve task state while still forgetting the consequences of prior actions. Codomyrmex studies a narrow control-plane question: after a caller reports a failed action at one software location, can the system deterministically increase friction for a materially similar proposal at that location without changing an unrelated target? Its Colony Control Plane records consequence reports and couples them to target-indexed signal pressure, agent trust, role labels, resource accounting, adversarial checks, and an explicit EXECUTE/HOLD/REFUSE gate. The implementation comprises 8 cooperating subsystems."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The scoped Colony Kernel surface has 819 passing tests with 76.6% branch coverage, 0 Ruff errors, and 0 ty diagnostics.",
+      "After a reported failure, the paired replay moves the same-target proposal from 0.875/EXECUTE to 0.725/HOLD while an unrelated target is unchanged.",
+      "The author states these results support reproducible software contracts, not ecological optimality, calibrated risk, production harm reduction, or generalization to external workloads.",
+      "The proposed comparative benchmark has not been run, and no raw trial traces are included in this release.",
+      "Default state is in memory, so the artifact does not support claims that pressure, trust, or gate state survive process restarts, model swaps, or deployment across machines."
+    ],
+    "keywords": [
+      "ai-agents",
+      "model-context-protocol",
+      "mcp",
+      "multi-agent",
+      "orchestration",
+      "colony-control-plane",
+      "stigmergy",
+      "artificial-ecology",
+      "agentic-software-engineering",
+      "falsification-worker",
+      "actuation-gate",
+      "trust-scoring"
+    ],
+    "methods": [
+      "Colony Control Plane with 8 named subsystems — The implementation separates signal storage, resource accounting, actuation gating, consequence records, role inference, pruning, deterministic falsification, and integration.",
+      "Ternary EXECUTE/HOLD/REFUSE gate with weighted bounded score — Budget, effective local hazard, trust credit, and proposal completeness are combined into a weighted score with hard overrides that route each proposal.",
+      "Stigmergic signal field with FAILURE and RISK pressure at target locations — Reported failures and prospective risks are stored separately in a process-local field, and the gate uses their maximum as the local hazard.",
+      "Contract test suite using real subsystem instances — Tests check same-target inhibition, cross-target isolation, linear decay recovery, score bounds, trust updates, and interface behavior.",
+      "Paired deterministic replay of same-target vs. unrelated-target proposals — Identical proposals are evaluated with and without a reported failure at the target location to test failure-to-gate coupling."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026CodomyrmexArtificialEcologyAgentic206",
+    "doi": "10.5281/zenodo.21750800",
+    "doi_url": "https://doi.org/10.5281/zenodo.21750800",
+    "domain_name": "Computational",
+    "num": 206,
+    "title": "Codomyrmex: An Artificial Ecology for Agentic Software Development",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

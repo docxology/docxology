@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/BeeStack",
+    "full_text": "https://docxology.github.io/media/papers/2026_BeeStack/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_BeeStack",
+    "pdf": "https://docxology.github.io/media/papers/2026_BeeStack/BeeStack_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--beestack.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_BeeStack/images/cover.webp",
+      "papers/2026_BeeStack/images/highlight-1.webp",
+      "papers/2026_BeeStack/images/highlight-2.webp",
+      "papers/2026_BeeStack/images/highlight-3.webp",
+      "papers/2026_BeeStack/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation",
+      "caption": "Cover page",
+      "path": "papers/2026_BeeStack/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_BeeStack/images/highlight-1.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2026_BeeStack/images/highlight-2.webp",
+        "source_page": 12
+      },
+      {
+        "alt": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_BeeStack/images/highlight-3.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_BeeStack/images/highlight-4.webp",
+        "source_page": 16
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_BeeStack/images/cover.webp": "Cover page of BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation",
+      "papers/2026_BeeStack/images/highlight-1.webp": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 10",
+      "papers/2026_BeeStack/images/highlight-2.webp": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 12",
+      "papers/2026_BeeStack/images/highlight-3.webp": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 15",
+      "papers/2026_BeeStack/images/highlight-4.webp": "Figure from BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation, page 16"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Honeybee",
+      "#ApisMellifera",
+      "#ActiveInference"
+    ],
+    "implications": "Implication: The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=BeeStack%3A%20An%20Evidence-Typed%20Scaffold%20for%20Whole-Colony%20Honeybee%20Simulation%0A%0ABeeStack%20is%20an%20executable%2C%20evidence-typed%20research%20scaffold%20for%20whole-colony%20simulation%20of%20the%20Western%20honey%20bee%20%28Apis%20mellifera%29%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BeeStackEvidenceTypedScaffold125.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BeeStackEvidenceTypedScaffold125.html",
+      "x": "https://twitter.com/intent/tweet?text=BeeStack%3A%20An%20Evidence-Typed%20Scaffold%20for%20Whole-Colony%20Honeybee%20Simulation%0A%0ABeeStack%20is%20an%20executable%2C%20evidence-typed%20research%20scaffold%20for%20whole-colony%20simulation%20of%20the%20Western%20honey%20bee%20%28Apis%20mellifera%29%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BeeStackEvidenceTypedScaffold125.html"
+    },
+    "platforms": {
+      "bluesky": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation\n\nBeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera),…\n\nhttps://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html",
+      "linkedin": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation\n\nBeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera), organized as five layers (Body, Brain, Mind, Swarm, Niche). It pairs FlyBody/MuJoCo body and small-scene swarm renders with curated empirical BeeBrain datasets and reduced deterministic kernels, keeping fidelity a declared per-module property: every quoted number is traceable from configuration to artifact to manuscript, gaps are catalogued rather than hidden, and the validation rate is a config-band self-test measure, not a biological-realism score. This 1.0 release accompanies the manuscript 'BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation' and includes the combined PDF and the full source archive.\n\nImplication: The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html\n\nCode: https://github.com/docxology/BeeStack",
+      "mastodon": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation\n\nBeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera), organized as five layers (Body, Brain, Mind, Swarm, Niche).\n\nPaper: https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html\n\nCode: https://github.com/docxology/BeeStack",
+      "x": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation\n\nBeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee…\n\nhttps://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html"
+    },
+    "post": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation\n\nBeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera), organized as five layers (Body, Brain, Mind, Swarm, Niche). It pairs FlyBody/MuJoCo body and small-scene swarm renders with curated empirical BeeBrain datasets and reduced deterministic kernels, keeping fidelity a declared per-module property: every quoted number is traceable from configuration to artifact to manuscript, gaps are catalogued rather than hidden, and the validation rate is a config-band self-test measure, not a biological-realism score. This 1.0 release accompanies the manuscript 'BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation' and includes the combined PDF and the full source archive.\n\nImplication: The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html\n\nCode: https://github.com/docxology/BeeStack",
+    "short_post": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation\n\nBeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera),…\n\nhttps://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html",
+    "summary": "BeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera), organized as five layers (Body, Brain, Mind, Swarm, Niche). It pairs FlyBody/MuJoCo body and small-scene swarm renders with curated empirical BeeBrain datasets and reduced deterministic kernels, keeping fidelity a declared per-module property: every quoted number is traceable from configuration to artifact to manuscript, gaps are catalogued rather than hidden, and the validation rate is a config-band self-test measure, not a biological-realism score. This 1.0 release accompanies the manuscript 'BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation' and includes the combined PDF and the full source archive."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.",
+      "All module contract self-tests pass (rate 1.000) alongside 11 catalogued open gaps; the authors stress this is contract conformance, not biological validation.",
+      "BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.",
+      "Strict swarm scenes are small scripted-pose contact scenes (3 scenes, 15 unique contact pairs); colony dynamics use reduced kernels with 50 agents representing 20,000 workers.",
+      "The authors state the results do not show BeeStack can yet predict colony survival, pesticide response, full dance-language use, or field foraging success."
+    ],
+    "keywords": [
+      "honeybee",
+      "Apis mellifera",
+      "active inference",
+      "simulation scaffold",
+      "swarm intelligence",
+      "niche construction",
+      "FlyBody",
+      "MuJoCo",
+      "antennal lobe",
+      "mushroom body",
+      "central complex",
+      "waggle dance",
+      "BEEHAVE",
+      "reproducible research"
+    ],
+    "methods": [
+      "Five typed Python modules (Body, Brain, Mind, Swarm, Niche) with contracts — A five-layer honeybee specification is converted into five typed Python modules with explicit contracts, deterministic seeding and a hydrated manuscript.",
+      "BeeBody: FlyBody walking/flight tasks on a generated honeybee MJCF in MuJoCo — Body renders use FlyBody walking and wing-beat flight tasks through a generated honeybee MJCF body plan in MuJoCo; strict swarm scenes use scripted poses with real contact detection.",
+      "BeeBrain ingestion of curated public Apis mellifera datasets — Public anatomy and activity datasets (Honey-Bee Standard Brain, glomerular odor codes, calcium imaging, etc.) are parsed into anatomy inventories, response panels and dance templates.",
+      "Reduced deterministic kernels for BeeMind, BeeSwarm and BeeNiche — Active-inference-style policy scoring, dance recruitment and comb/thermal stepping are implemented as reduced, hand-calibrated deterministic kernels with diagnostics.",
+      "Claim ledger and manuscript hydration from run-time JSON — A claim ledger maps each claim class to evidence and what it does not prove; manuscript numbers are read from pipeline-generated JSON, and tests use no mocks."
+    ],
+    "related_software": [
+      "docxology/BeeStack"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Chambers, Tucker Cahill"
+    ],
+    "citation_key": "Friedman2026BeeStackEvidenceTypedScaffold125",
+    "doi": "10.5281/zenodo.20420556",
+    "doi_url": "https://doi.org/10.5281/zenodo.20420556",
+    "domain_name": "Computational",
+    "num": 125,
+    "title": "BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

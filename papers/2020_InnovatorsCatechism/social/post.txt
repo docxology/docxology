@@ -1,0 +1,7 @@
+The Innovator's Catechism
+
+Innovation teams formed in incubators, research accelerators, hackathon weekends, and within organizations need to quickly align on narrative, workflow, and objectives in order to achieve success. Many of these teams disintegrate or fail to perform due to lack of alignment. Operations orders, such as those in use by the military, have demonstrable impact on organizational efficacy and success. This paper summarizes the history, development, and impact of military operations orders, discusses the history and development of their business counterparts, and presents the “The Innovator’s Catechism”, a catechism-styled operations order for use by early-stage innovation teams.
+
+Implication: Presents the Innovator's Catechism, a catechism-styled operations order for early-stage, market-facing innovation teams.
+
+Paper: https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.html

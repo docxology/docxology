@@ -1,0 +1,7 @@
+Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
+
+Colonies of the red harvester ant regulate foraging activity based on food availability and local conditions.
+
+Implication: The method achieved detection limits of 1 nM dopamine, 2 nM serotonin, 5 nM octopamine, and 4 nM tyramine.
+
+Paper: https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html

@@ -35,9 +35,10 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub release: [v0.1.0](https://github.com/docxology/Frontier_Studio/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.24690125](https://doi.org/10.5281/zenodo.24690125)
 - Artifact DOI: [10.5281/zenodo.24690126](https://doi.org/10.5281/zenodo.24690126)
+- Historical local PDF: [Frontier_Studio_Architecture-0.1.0.pdf](https://docxology.github.io/media/papers/2026_FrontierStudio/Frontier_Studio_Architecture-0.1.0.pdf)
 - Current PDF (Zenodo, version 0.1.0): [Frontier_Studio_Architecture-0.1.0.pdf](https://zenodo.org/api/records/24690126/files/Frontier_Studio_Architecture-0.1.0.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF download: [Frontier_Studio_Architecture-0.1.0.pdf](https://github.com/docxology/Frontier_Studio/releases/download/v0.1.0/Frontier_Studio_Architecture-0.1.0.pdf)
 - PDF SHA-256: 37a000ee1960c8e4ae255d03ebf00a2033a143d78043e5195505c49c1b50a46b
 
 ## Citation
@@ -48,3 +49,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

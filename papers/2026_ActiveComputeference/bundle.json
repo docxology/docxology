@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2026_ActiveComputeference/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveComputeference",
+    "pdf": "https://docxology.github.io/media/papers/2026_ActiveComputeference/main.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ActiveComputeference/images/cover.webp",
+      "papers/2026_ActiveComputeference/images/highlight-1.webp",
+      "papers/2026_ActiveComputeference/images/highlight-2.webp",
+      "papers/2026_ActiveComputeference/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "caption": "Cover page",
+      "path": "papers/2026_ActiveComputeference/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_ActiveComputeference/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 32 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+        "caption": "Page screenshot · page 32",
+        "path": "papers/2026_ActiveComputeference/images/highlight-2.webp",
+        "source_page": 32
+      },
+      {
+        "alt": "Page 64 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+        "caption": "Page screenshot · page 64",
+        "path": "papers/2026_ActiveComputeference/images/highlight-3.webp",
+        "source_page": 64
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ActiveComputeference/images/cover.webp": "Cover page of Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "papers/2026_ActiveComputeference/images/highlight-1.webp": "Page 2 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "papers/2026_ActiveComputeference/images/highlight-2.webp": "Page 32 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "papers/2026_ActiveComputeference/images/highlight-3.webp": "Page 64 of Active Computeference: Bayesian Generative Models of the Computer Stack"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#ComputerSystems"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Computeference%3A%20Bayesian%20Generative%20Models%20of%20the%20Computer%20Stack%0A%0AActive%20Computeference%20links%20interface-level%20observation%20contracts%20to%20executable%20Generalized%20Notation%20Notation%20models%20across%2030%20computing-stack%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveComputeference257.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveComputeference257.html",
+      "x": "https://twitter.com/intent/tweet?text=Active%20Computeference%3A%20Bayesian%20Generative%20Models%20of%20the%20Computer%20Stack%0A%0AActive%20Computeference%20links%20interface-level%20observation%20contracts%20to%20executable%20Generalized%20Notation%20Notation%20models%20across%2030%20computing-stack%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveComputeference257.html"
+    },
+    "platforms": {
+      "bluesky": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+      "linkedin": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+      "mastodon": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+      "x": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html"
+    },
+    "post": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+    "short_post": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+    "summary": "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "active inference",
+      "Generalized Notation Notation",
+      "computer systems",
+      "Bayesian modeling",
+      "reproducibility"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ActiveComputeference257",
+    "doi": "10.5281/zenodo.25071358",
+    "doi_url": "https://doi.org/10.5281/zenodo.25071358",
+    "domain_name": "Computational",
+    "num": 257,
+    "title": "Active Computeference: Bayesian Generative Models of the Computer Stack",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

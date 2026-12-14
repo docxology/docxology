@@ -1,0 +1,9 @@
+Pools, Rules, and Tools: A Template-Integrated Resource Architecture
+
+Research software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume without re-implementing discovery logic: data pools (bibliographies, contacts, datasets), governance rules (style guides, coverage thresholds, citation schemas), and executable tools (code executors, validators, skill invocations). Without a canonical integration pattern, projects either duplicate discovery logic or silently ignore resources that fail to load — both outcomes degrade reproducibility and collaborative cohesion [Wilson et al 2014, Taschuk and Wilson, 2017].
+
+Implication: In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html
+
+Code: https://github.com/docxology/template_pools_rules_tools

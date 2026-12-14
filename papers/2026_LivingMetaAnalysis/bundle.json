@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_literature_meta_analysis",
+    "full_text": "https://docxology.github.io/media/papers/2026_LivingMetaAnalysis/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_LivingMetaAnalysis",
+    "pdf": "https://docxology.github.io/media/papers/2026_LivingMetaAnalysis/Friedman_2026_Living_412d4fcf.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_literature_meta_analysis.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_LivingMetaAnalysis/images/cover.webp",
+      "papers/2026_LivingMetaAnalysis/images/highlight-1.webp",
+      "papers/2026_LivingMetaAnalysis/images/highlight-2.webp",
+      "papers/2026_LivingMetaAnalysis/images/highlight-3.webp",
+      "papers/2026_LivingMetaAnalysis/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A Living Meta-Analysis of the Modafinil Literature",
+      "caption": "Cover page",
+      "path": "papers/2026_LivingMetaAnalysis/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2026_LivingMetaAnalysis/images/highlight-1.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_LivingMetaAnalysis/images/highlight-2.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_LivingMetaAnalysis/images/highlight-3.webp",
+        "source_page": 16
+      },
+      {
+        "alt": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 17",
+        "caption": "Highlight figure · page 17",
+        "path": "papers/2026_LivingMetaAnalysis/images/highlight-4.webp",
+        "source_page": 17
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_LivingMetaAnalysis/images/cover.webp": "Cover page of A Living Meta-Analysis of the Modafinil Literature",
+      "papers/2026_LivingMetaAnalysis/images/highlight-1.webp": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 14",
+      "papers/2026_LivingMetaAnalysis/images/highlight-2.webp": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 15",
+      "papers/2026_LivingMetaAnalysis/images/highlight-3.webp": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 16",
+      "papers/2026_LivingMetaAnalysis/images/highlight-4.webp": "Figure from A Living Meta-Analysis of the Modafinil Literature, page 17"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Modafinil",
+      "#MetaAnalysis",
+      "#LiteratureRetrieval"
+    ],
+    "implications": "Implication: The live run retrieved and de-duplicated a corpus of 2302 modafinil records spanning 2000-2026.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20Living%20Meta-Analysis%20of%20the%20Modafinil%20Literature%0A%0AManual%20synthesis%20cannot%20keep%20pace%20with%20a%20fast-growing%20research%20literature%2C%20and%20ad-hoc%20reviews%20bind%20no%20evidence%20to%20a%20reproducible%20pipeline.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisModafinil176.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisModafinil176.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20Living%20Meta-Analysis%20of%20the%20Modafinil%20Literature%0A%0AManual%20synthesis%20cannot%20keep%20pace%20with%20a%20fast-growing%20research%20literature%2C%20and%20ad-hoc%20reviews%20bind%20no%20evidence%20to%20a%20reproducible%20pipeline.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisModafinil176.html"
+    },
+    "platforms": {
+      "bluesky": "A Living Meta-Analysis of the Modafinil Literature\n\nManual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html",
+      "linkedin": "A Living Meta-Analysis of the Modafinil Literature\n\nManual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline. We present a configurable reproducible meta-analysis framework that takes a single search term and produces a complete quantitative portrait of its literature. For this instance the term is Modafinil. The pipeline dispatches across 7 literature engines (arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv, and ChinaRxiv), each degrading gracefully to a skipped source when an API key or the network is unavailable, then merges and de-duplicates records by a canonical identifier hierarchy (DOI $>$ arXiv ID $>$ Semantic Scholar ID $>$ OpenAlex ID $>$ title digest) into a corpus of $N = 2302$ records spanning 2000--2026 (26 years).\n\nImplication: The live run retrieved and de-duplicated a corpus of 2302 modafinil records spanning 2000-2026.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html\n\nCode: https://github.com/docxology/template_literature_meta_analysis",
+      "mastodon": "A Living Meta-Analysis of the Modafinil Literature\n\nManual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html\n\nCode: https://github.com/docxology/template_literature_meta_analysis",
+      "x": "A Living Meta-Analysis of the Modafinil Literature\n\nManual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html"
+    },
+    "post": "A Living Meta-Analysis of the Modafinil Literature\n\nManual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline. We present a configurable reproducible meta-analysis framework that takes a single search term and produces a complete quantitative portrait of its literature. For this instance the term is Modafinil. The pipeline dispatches across 7 literature engines (arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv, and ChinaRxiv), each degrading gracefully to a skipped source when an API key or the network is unavailable, then merges and de-duplicates records by a canonical identifier hierarchy (DOI $>$ arXiv ID $>$ Semantic Scholar ID $>$ OpenAlex ID $>$ title digest) into a corpus of $N = 2302$ records spanning 2000--2026 (26 years).\n\nImplication: The live run retrieved and de-duplicated a corpus of 2302 modafinil records spanning 2000-2026.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html\n\nCode: https://github.com/docxology/template_literature_meta_analysis",
+    "short_post": "A Living Meta-Analysis of the Modafinil Literature\n\nManual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html",
+    "summary": "Manual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline. We present a configurable reproducible meta-analysis framework that takes a single search term and produces a complete quantitative portrait of its literature. For this instance the term is Modafinil. The pipeline dispatches across 7 literature engines (arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv, and ChinaRxiv), each degrading gracefully to a skipped source when an API key or the network is unavailable, then merges and de-duplicates records by a canonical identifier hierarchy (DOI $>$ arXiv ID $>$ Semantic Scholar ID $>$ OpenAlex ID $>$ title digest) into a corpus of $N = 2302$ records spanning 2000--2026 (26 years)."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The live run retrieved and de-duplicated a corpus of 2302 modafinil records spanning 2000-2026.",
+      "In the retrieved corpus (2000–2026), modafinil publications grow at a CAGR of 3.45%, doubling every 11.3 years, with a peak of 112 publications in 2025.",
+      "Clinical Sleep is the largest subfield, at 64.3% of the classified corpus.",
+      "The citation network has 2204 nodes, 8,772 edges and 1377 communities, with 22.6% of outgoing references resolving inside the retrieved corpus.",
+      "The author notes the corpus is a bounded sample: a 1,000-per-engine cap applied and Semantic Scholar was rate-limited, returning zero records."
+    ],
+    "keywords": [
+      "modafinil",
+      "meta-analysis",
+      "literature retrieval",
+      "bibliometrics",
+      "record de-duplication",
+      "full-text mining",
+      "document embeddings",
+      "citation network",
+      "topic modeling",
+      "entity extraction",
+      "wakefulness",
+      "cognitive enhancement",
+      "reproducible research"
+    ],
+    "methods": [
+      "Multi-engine literature retrieval across 7 engines with graceful degradation — Dispatches the 'modafinil' query to arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv and ChinaRxiv; unavailable engines report skipped without aborting.",
+      "Canonical-identifier de-duplication and keyword relevance filtering — Merges records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > title digest, keeping the most complete version, then filters by relevance keywords and start year 2000.",
+      "Keyword-based 6-bucket subfield classification and growth metrics — Classifies records into Clinical Sleep, Cognition, Pharmacology, Psychiatry, Safety and Neuroscience and computes year counts, CAGR and doubling time.",
+      "TF-IDF (500 features) + NMF topic model and TF-IDF/SVD embeddings — Builds a 500-feature TF-IDF representation of titles/abstracts, extracts 5 NMF topics, and embeds texts with offline deterministic TF-IDF/SVD.",
+      "Intra-corpus citation network and config-driven token-injected manuscript — Builds a citation graph with community detection; all manuscript numbers are injected from a single config file and pipeline outputs with fixed seeds."
+    ],
+    "related_software": [
+      "docxology/template_literature_meta_analysis"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026LivingMetaAnalysisModafinil176",
+    "doi": "10.5281/zenodo.20931964",
+    "doi_url": "https://doi.org/10.5281/zenodo.20931964",
+    "domain_name": "Computational",
+    "num": 176,
+    "title": "A Living Meta-Analysis of the Modafinil Literature",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

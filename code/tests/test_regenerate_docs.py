@@ -19,6 +19,10 @@ import regenerate_docs as rd  # noqa: E402
 
 CANONICAL_DOI = "10.5281/zenodo.10000001"
 ARTIFACT_DOI = "10.5281/zenodo.10000002"
+GENERATED_SOURCE_LINE = (
+    "_Generated from `metadata.json`; edit the metadata source, then run "
+    "`regenerate_docs.py --apply`._"
+)
 
 
 def _write_paper_fixture(
@@ -89,7 +93,11 @@ def test_generate_readme_renders_only_safe_related_resources(tmp_path: Path):
         "2026_Example", rd.load_metadata(paths=paths), paths=paths
     )
     meta["related_resources"] = [
-        {"type": "web", "label": "Public source", "url": "https://example.org/source?q=1"},
+        {
+            "type": "web",
+            "label": "Public source",
+            "url": "https://example.org/source?q=1",
+        },
         {"type": "web", "label": "Unsafe", "url": "javascript:alert(1)"},
         {
             "type": "web",
@@ -104,6 +112,69 @@ def test_generate_readme_renders_only_safe_related_resources(tmp_path: Path):
     assert "[Public source](https://example.org/source?q=1)" in readme
     assert "javascript:" not in readme
     assert "user:secret" not in readme
+
+
+def test_generate_readme_renders_keyword_fallback_and_count_signposts(
+    tmp_path: Path,
+):
+    _papers, _folder, paths = _write_paper_fixture(tmp_path)
+    meta = rd.resolved_metadata(
+        "2026_Example", rd.load_metadata(paths=paths), paths=paths
+    )
+    meta["keywords"] = []
+
+    readme = rd.generate_readme("2026_Example", meta, None, paths=paths)
+
+    assert "## Keywords\n\n_No keywords recorded for this work._" in readme
+    assert "- [Generated repository counts](../../reports/current_counts.md)" in readme
+    assert "- [Machine-readable counts](../../data/current-counts.json)" in readme
+    assert "- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)" in readme
+    assert "- [Folder rules](../AGENTS.md)" in readme
+    assert readme.endswith(GENERATED_SOURCE_LINE)
+
+
+def test_generate_agents_always_renders_cross_references_and_repository_context():
+    meta = {"name": "Example Paper", "authors": "Daniel Ari Friedman"}
+
+    agents = rd.generate_agents("2026_Example", meta)
+
+    assert "## Cross-References" in agents
+    assert (
+        "- None recorded; see the [full bibliography](../../pages/BIBLIOGRAPHY.md)."
+        in agents
+    )
+    assert "## Repository Context" in agents
+    assert (
+        "- Volatile repository totals are generated: "
+        "[reports/current_counts.md](../../reports/current_counts.md) · "
+        "[data/current-counts.json](../../data/current-counts.json)"
+    ) in agents
+    assert (
+        "- Canonical catalog: [pages/BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md)"
+        in agents
+    )
+    assert "- Folder rules: [papers/AGENTS.md](../AGENTS.md)" in agents
+    assert (
+        "- Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)"
+        in agents
+    )
+    assert agents.endswith(GENERATED_SOURCE_LINE)
+
+
+def test_generate_agents_keeps_related_sections_when_present():
+    meta = {
+        "name": "Example Paper",
+        "related_papers": ["2025_Other"],
+        "related_software": ["docxology/docxology"],
+    }
+
+    agents = rd.generate_agents("2026_Example", meta)
+
+    assert "### Related Papers" in agents
+    assert "- [2025_Other](../2025_Other/)" in agents
+    assert "### Related Software" in agents
+    assert "- https://github.com/docxology/docxology" in agents
+    assert "None recorded" not in agents
 
 
 def test_truncate_display_text_avoids_mid_token_urls():
@@ -517,9 +588,41 @@ def test_bibliography_doi_is_rendered_as_canonical_while_artifact_is_labeled(
 
 def test_skill_with_missing_summaries_identifies_the_paper_and_routes_to_source():
     skill = rd.generate_skill("2026_Example", {"title": "A documented study"})
-    assert 'description: "Use this guide to cite or inspect A documented study."' in skill
+    assert (
+        'description: "Use this guide to cite or inspect A documented study."' in skill
+    )
     assert skill.count("[paper overview](README.md) for the source.") == 2
     assert "see the abstract and the full text" not in skill
+
+
+def test_clean_abstract_text_strips_artifact_tail_and_completes_sentences():
+    abstract = (
+        "A complete first sentence explains the paper. "
+        "A second sentence supplies enough detail to pass the minimum excerpt length "
+        "and carries the argument forward without stopping in the middle of a word. "
+        + ("More explanatory prose follows here. " * 8)
+        + "\n\nGitHub repository: https://github.com/example/repo"
+    )
+
+    cleaned = rd.clean_abstract_text(abstract)
+
+    assert "GitHub repository:" not in cleaned
+    assert cleaned.endswith(".")
+    assert "…" not in cleaned
+
+
+def test_clean_abstract_text_marks_a_truncated_source_without_mid_word_cut():
+    abstract = (
+        "The first sentence is complete and sets up the problem. "
+        + ("Additional prose continues the explanation in a readable way. " * 10)
+        + "The final fragment stops in the middle of a senten"
+    )
+
+    cleaned = rd.clean_abstract_text(abstract)
+
+    assert cleaned.endswith("…")
+    assert "senten…" not in cleaned
+    assert cleaned.count(".") >= 1
 
 
 def test_removed_force_flag_fails_before_writes():

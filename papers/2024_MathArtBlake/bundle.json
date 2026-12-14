@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_MathArtBlake/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_MathArtBlake",
+    "pdf": "https://docxology.github.io/media/papers/2024_MathArtBlake/WilliamBlake_MathArt-Stream_DAF_9_6_2024.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2024_MathArtBlake/images/cover.webp",
+      "papers/2024_MathArtBlake/images/highlight-1.webp",
+      "papers/2024_MathArtBlake/images/highlight-2.webp",
+      "papers/2024_MathArtBlake/images/highlight-3.webp",
+      "papers/2024_MathArtBlake/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of MathArt Stream #8 ~ William Blake and Active Inference",
+      "caption": "Cover page",
+      "path": "papers/2024_MathArtBlake/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2024_MathArtBlake/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2024_MathArtBlake/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2024_MathArtBlake/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2024_MathArtBlake/images/highlight-4.webp",
+        "source_page": 5
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2024_MathArtBlake/images/cover.webp": "Cover page of MathArt Stream #8 ~ William Blake and Active Inference",
+      "papers/2024_MathArtBlake/images/highlight-1.webp": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 1",
+      "papers/2024_MathArtBlake/images/highlight-2.webp": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 2",
+      "papers/2024_MathArtBlake/images/highlight-3.webp": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 3",
+      "papers/2024_MathArtBlake/images/highlight-4.webp": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 5"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#WilliamBlake",
+      "#Mathematics",
+      "#Art"
+    ],
+    "implications": "Implication: Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=MathArt%20Stream%20%238%20~%20William%20Blake%20and%20Active%20Inference%0A%0AMathArt%20Stream%20%238%20~%20William%20Blake%20and%20Active%20Inference%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024MathArtStream8William038.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024MathArtStream8William038.html",
+      "x": "https://twitter.com/intent/tweet?text=MathArt%20Stream%20%238%20~%20William%20Blake%20and%20Active%20Inference%0A%0AMathArt%20Stream%20%238%20~%20William%20Blake%20and%20Active%20Inference%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024MathArtStream8William038.html"
+    },
+    "platforms": {
+      "bluesky": "MathArt Stream #8 ~ William Blake and Active Inference\n\nMathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html",
+      "linkedin": "MathArt Stream #8 ~ William Blake and Active Inference\n\nMathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain. What might Blake have to do with any of this?\n\nImplication: Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.\n\nPaper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html",
+      "mastodon": "MathArt Stream #8 ~ William Blake and Active Inference\n\nMathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain. What might Blake have to do with any of this?\n\nPaper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html",
+      "x": "MathArt Stream #8 ~ William Blake and Active Inference\n\nMathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html"
+    },
+    "post": "MathArt Stream #8 ~ William Blake and Active Inference\n\nMathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain. What might Blake have to do with any of this?\n\nImplication: Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.\n\nPaper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html",
+    "short_post": "MathArt Stream #8 ~ William Blake and Active Inference\n\nMathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html",
+    "summary": "MathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain. What might Blake have to do with any of this?"
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.",
+      "Poses, as an open question, how Blake's tetrahedral four-fold concordances could connect with the four-fold particular partition of the Free Energy Principle.",
+      "Links Blake's 'Minute Particulars' to the particular partition, glossed as what makes an agent of every thing within a scale-free framework.",
+      "Highlights a quoted line from a featured page of Narrative Unbound that “deep structures” are misnomers of “unstable structures”, and relates it to hierarchical depth in Active Inference generative models."
+    ],
+    "keywords": [
+      "William Blake",
+      "mathematics",
+      "art",
+      "prophetic vision",
+      "geometric structures",
+      "Active Inference"
+    ],
+    "methods": [
+      "Four-part livestream slide outline on Blake's views — The slide deck structures the stream around Blake's view on art, on math, and on Active Inference, with an open fourth section.",
+      "Curated quotations and secondary Blake scholarship — Slides juxtapose Blake quotations with cited secondary works on Blake, mathematics, science and cognition (e.g. White, Kobayashi, Lee, McGilchrist).",
+      "ActiveInferAnts package scans of Blake's works for terms — Points to methods in the open-source ActiveInferAnts package that scan Blake's works and extract references to terms like System, Math, Science."
+    ],
+    "related_software": [],
+    "type": "Presentation"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2024MathArtStream8William038",
+    "doi": "10.5281/zenodo.13711301",
+    "doi_url": "https://doi.org/10.5281/zenodo.13711301",
+    "domain_name": "Media & Teaching",
+    "num": 38,
+    "title": "MathArt Stream #8 ~ William Blake and Active Inference",
+    "type": "Presentation",
+    "venue": "Presentation",
+    "year": 2024
+  }
+}

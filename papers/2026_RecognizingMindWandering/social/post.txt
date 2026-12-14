@@ -1,0 +1,7 @@
+Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+
+This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.
+
+The paper's stated implications are documented in the linked work.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html

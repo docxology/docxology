@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/cognitive_integrity",
+    "full_text": "https://docxology.github.io/media/papers/2026_CognitiveIntegrity/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CognitiveIntegrity",
+    "pdf": "https://zenodo.org/api/records/22134544/files/cogsec_multiagent_1_theory_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--cognitive_integrity.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CognitiveIntegrity/images/cover.webp",
+      "papers/2026_CognitiveIntegrity/images/highlight-1.webp",
+      "papers/2026_CognitiveIntegrity/images/highlight-2.webp",
+      "papers/2026_CognitiveIntegrity/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+      "caption": "Cover page",
+      "path": "papers/2026_CognitiveIntegrity/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_CognitiveIntegrity/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+        "caption": "Page screenshot · page 51",
+        "path": "papers/2026_CognitiveIntegrity/images/highlight-2.webp",
+        "source_page": 51
+      },
+      {
+        "alt": "Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+        "caption": "Page screenshot · page 101",
+        "path": "papers/2026_CognitiveIntegrity/images/highlight-3.webp",
+        "source_page": 101
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CognitiveIntegrity/images/cover.webp": "Cover page of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+      "papers/2026_CognitiveIntegrity/images/highlight-1.webp": "Page 2 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+      "papers/2026_CognitiveIntegrity/images/highlight-2.webp": "Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+      "papers/2026_CognitiveIntegrity/images/highlight-3.webp": "Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#CognitiveIntegrity",
+      "#MultiagentSecurity",
+      "#ActiveInference"
+    ],
+    "implications": "Implication: The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Cognitive%20Integrity%20Framework%3A%20Formal%20Foundations%20%28Part%201%20of%203%3A%20Theoretical%20Foundations%29%0A%0AThis%20theoretical%20manuscript%20presents%20a%20Cognitive%20Integrity%20Framework%20for%20multiagent%20security%20through%20trust%20calculus%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveIntegrityFrameworkFormal005.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveIntegrityFrameworkFormal005.html",
+      "x": "https://twitter.com/intent/tweet?text=Cognitive%20Integrity%20Framework%3A%20Formal%20Foundations%20%28Part%201%20of%203%3A%20Theoretical%20Foundations%29%0A%0AThis%20theoretical%20manuscript%20presents%20a%20Cognitive%20Integrity%20Framework%20for%20multiagent%20security%20through%20trust%20calculus%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveIntegrityFrameworkFormal005.html"
+    },
+    "platforms": {
+      "bluesky": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)\n\nThis theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus,…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html",
+      "linkedin": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)\n\nThis theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy. The selected Part 1 edition states formal models and assumptions; claims about computational validation and deployment belong to the separately identified Parts 2 and 3. Catalog review checks the source text and provenance, without independently certifying its theorems, security coverage or implementation.\n\nImplication: The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html\n\nCode: https://github.com/docxology/cognitive_integrity",
+      "mastodon": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)\n\nThis theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html\n\nCode: https://github.com/docxology/cognitive_integrity",
+      "x": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)\n\nThis theoretical manuscript presents a Cognitive Integrity Framework for multiagent security…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html"
+    },
+    "post": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)\n\nThis theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy. The selected Part 1 edition states formal models and assumptions; claims about computational validation and deployment belong to the separately identified Parts 2 and 3. Catalog review checks the source text and provenance, without independently certifying its theorems, security coverage or implementation.\n\nImplication: The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html\n\nCode: https://github.com/docxology/cognitive_integrity",
+    "short_post": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)\n\nThis theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus,…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html",
+    "summary": "This theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy. The selected Part 1 edition states formal models and assumptions; claims about computational validation and deployment belong to the separately identified Parts 2 and 3. Catalog review checks the source text and provenance, without independently certifying its theorems, security coverage or implementation."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.",
+      "The selected work is the theoretical Part 1; computational validation and deployment are attributed to separate companion works."
+    ],
+    "keywords": [
+      "cognitive integrity",
+      "multiagent security",
+      "cognitive security",
+      "Active Inference",
+      "category theory",
+      "formal foundations",
+      "threat modeling"
+    ],
+    "methods": [
+      "Formal multiagent threat and defense framework — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "Operational semantics and invariant specifications — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026CognitiveIntegrityFrameworkFormal005",
+    "doi": "10.5281/zenodo.18364118",
+    "doi_url": "https://doi.org/10.5281/zenodo.18364118",
+    "domain_name": "Cognitive Security",
+    "num": 5,
+    "title": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

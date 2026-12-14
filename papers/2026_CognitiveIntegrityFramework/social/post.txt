@@ -1,0 +1,7 @@
+Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
+
+This paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation.
+
+Implication: Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:22:30Z",
+  "generated_at": "2026-12-14T03:01:38Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -200,8 +200,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-13.json",
-        "reports/source_coverage_2026-12-13.md"
+        "reports/source_coverage_2026-12-14.json",
+        "reports/source_coverage_2026-12-14.md"
       ],
       "sources": [
         "data/works.json",
@@ -344,7 +344,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-13.json"
+        "reports/pages_artifact_growth_2026-12-14.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -668,6 +668,64 @@
       "command": "python3 code/orchestrators/build_work_figures.py"
     },
     {
+      "name": "Paper media bundles",
+      "outputs": [
+        "papers/*/images/cover.webp",
+        "papers/*/images/highlight-*.webp",
+        "papers/*/social/images/manifest.json"
+      ],
+      "sources": [
+        "data/works.json",
+        "papers/paper_metadata.json",
+        "papers/*/metadata.json",
+        "papers/*/images/*",
+        "papers/*/*.[pP][dD][fF]",
+        "data/work-covers-manifest.json",
+        "data/work-figures-manifest.json",
+        "code/src/paper_media.py",
+        "code/orchestrators/build_paper_media.py"
+      ],
+      "command": "python3 code/orchestrators/build_paper_media.py --apply"
+    },
+    {
+      "name": "Paper social bundles",
+      "outputs": [
+        "papers/*/bundle.json",
+        "papers/*/SOCIAL.md",
+        "papers/*/social/post.txt",
+        "papers/*/social/*.json",
+        "data/social-bundles.json",
+        "social/README.md"
+      ],
+      "sources": [
+        "data/works.json",
+        "data/work-enrichment.json",
+        "data/software.json",
+        "data/publishing-status.json",
+        "papers/paper_metadata.json",
+        "papers/*/metadata.json",
+        "papers/*/social/images/manifest.json",
+        "data/work-covers-manifest.json",
+        "data/work-figures-manifest.json",
+        "code/src/paper_bundles.py",
+        "code/orchestrators/build_paper_bundles.py"
+      ],
+      "command": "python3 code/orchestrators/build_paper_bundles.py --apply"
+    },
+    {
+      "name": "Paper edition audit",
+      "outputs": [
+        "data/paper-editions.json",
+        "reports/paper_editions_2026-12-13.json"
+      ],
+      "sources": [
+        "papers/*/metadata.json",
+        "papers/*/*.[pP][dD][fF]",
+        "code/orchestrators/sync_paper_editions.py"
+      ],
+      "command": "python3 code/orchestrators/sync_paper_editions.py --apply"
+    },
+    {
       "name": "Scholar prerequisite audit",
       "outputs": [
         "data/scholar-readiness.json",
@@ -878,7 +936,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-13.json"
+        "reports/external_links_2026-12-14.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -908,8 +966,8 @@
     {
       "name": "Public-source review record",
       "outputs": [
-        "reports/public_source_review_2026-12-13.json",
-        "reports/public_source_review_2026-12-13.md"
+        "reports/public_source_review_2026-12-14.json",
+        "reports/public_source_review_2026-12-14.md"
       ],
       "sources": [
         "reports/public_source_snapshot_*.json",
@@ -928,18 +986,18 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-13.json",
-        "reports/external_links_triage_2026-12-13.md"
+        "reports/external_links_triage_2026-12-14.json",
+        "reports/external_links_triage_2026-12-14.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-13.json"
+        "reports/external_links_2026-12-14.json"
       ],
       "command": "python3 code/orchestrators/build_external_link_triage.py"
     },
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-13.json"
+        "reports/asset_size_2026-12-14.json"
       ],
       "sources": [
         "root HTML pages",
@@ -955,7 +1013,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-13.json"
+        "reports/accessibility_static_2026-12-14.json"
       ],
       "sources": [
         "root HTML pages",

@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2025_BeaconsPreEmulation/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_BeaconsPreEmulation",
+    "pdf": "https://docxology.github.io/media/papers/2025_BeaconsPreEmulation/beacons.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_BeaconsPreEmulation/images/cover.webp",
+      "papers/2025_BeaconsPreEmulation/images/highlight-1.webp",
+      "papers/2025_BeaconsPreEmulation/images/highlight-2.webp",
+      "papers/2025_BeaconsPreEmulation/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Beacons - pre emulation of social cortex",
+      "caption": "Cover page",
+      "path": "papers/2025_BeaconsPreEmulation/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Beacons - pre emulation of social cortex",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2025_BeaconsPreEmulation/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 4 of Beacons - pre emulation of social cortex",
+        "caption": "Page screenshot · page 4",
+        "path": "papers/2025_BeaconsPreEmulation/images/highlight-2.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Page 8 of Beacons - pre emulation of social cortex",
+        "caption": "Page screenshot · page 8",
+        "path": "papers/2025_BeaconsPreEmulation/images/highlight-3.webp",
+        "source_page": 8
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_BeaconsPreEmulation/images/cover.webp": "Cover page of Beacons - pre emulation of social cortex",
+      "papers/2025_BeaconsPreEmulation/images/highlight-1.webp": "Page 2 of Beacons - pre emulation of social cortex",
+      "papers/2025_BeaconsPreEmulation/images/highlight-2.webp": "Page 4 of Beacons - pre emulation of social cortex",
+      "papers/2025_BeaconsPreEmulation/images/highlight-3.webp": "Page 8 of Beacons - pre emulation of social cortex"
+    },
+    "hashtags": [
+      "#Computational"
+    ],
+    "implications": "Implication: Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Beacons%20-%20pre%20emulation%20of%20social%20cortex%0A%0Aprimitive%20emulation%20of%20social%20cortex%20currently%20only%20about%20tagging%20object%20types%20and%20labeled%20objects%20in%20simulations%20and%20having%20them%20refer%20to%20a%20table%20of%20category%20and%20response%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025BeaconsPreEmulationSocial132.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025BeaconsPreEmulationSocial132.html",
+      "x": "https://twitter.com/intent/tweet?text=Beacons%20-%20pre%20emulation%20of%20social%20cortex%0A%0Aprimitive%20emulation%20of%20social%20cortex%20currently%20only%20about%20tagging%20object%20types%20and%20labeled%20objects%20in%20simulations%20and%20having%20them%20refer%20to%20a%20table%20of%20category%20and%20response%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025BeaconsPreEmulationSocial132.html"
+    },
+    "platforms": {
+      "bluesky": "Beacons - pre emulation of social cortex\n\nprimitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response,…\n\nhttps://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html",
+      "linkedin": "Beacons - pre emulation of social cortex\n\nprimitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response, which might include a sim of their own sensitive to cues such as mood or transferable cues of when the object type is called; then \"emulated\" in the mind a pulse-to-response only version of the associated objects for this… Beacons - pre emulation of social cortex is a Paper in the Computational domain.\n\nImplication: Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.\n\nPaper: https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html",
+      "mastodon": "Beacons - pre emulation of social cortex\n\nprimitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response, which might include a sim of their own sensitive to cues such as mood or transferable cues of when the object type is called; then \"emulated\" in the mind a pulse-to-response only version of…\n\nPaper: https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html",
+      "x": "Beacons - pre emulation of social cortex\n\nprimitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of…\n\nhttps://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html"
+    },
+    "post": "Beacons - pre emulation of social cortex\n\nprimitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response, which might include a sim of their own sensitive to cues such as mood or transferable cues of when the object type is called; then \"emulated\" in the mind a pulse-to-response only version of the associated objects for this… Beacons - pre emulation of social cortex is a Paper in the Computational domain.\n\nImplication: Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.\n\nPaper: https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html",
+    "short_post": "Beacons - pre emulation of social cortex\n\nprimitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response,…\n\nhttps://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html",
+    "summary": "primitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response, which might include a sim of their own sensitive to cues such as mood or transferable cues of when the object type is called; then \"emulated\" in the mind a pulse-to-response only version of the associated objects for this… Beacons - pre emulation of social cortex is a Paper in the Computational domain."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.",
+      "Introduces a self-social (OTSSA) label so identities can be represented and swapped into social-social simulations in place of another social creature.",
+      "Notes that biologically objects may first be treated as social and then downgraded, but the sketch deliberately starts bottom-up for an optimized working agent.",
+      "States the aim of building an agent by attaching any vision model to a labeling regime, which the authors flag as subject to change."
+    ],
+    "keywords": [],
+    "methods": [
+      "Cat-in-environment thought scenario for a simulated agent — The design is framed around a single agent (a cat) perceiving an environment of objects, each treated as a signal-publishing beacon.",
+      "Pattern-scan and labeling procedure with object-type codes — A numbered formal process scans vision for patterns, ranks them by significance, and assigns labels such as OTSP, OTSA, OTSB and OTSSB by object type.",
+      "Beacons table with confirmation and weight pulses — Sketches building a beacons table, checking nearest object types, then publishing pulses as weights onto the agent's simulation.",
+      "Baseline-to-learned epigenetic reaction tables — Beacon processing trees are encoded in a table that starts from an inherited baseline of reactions and is modified by learning."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "djuwidja, andrew",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2025BeaconsPreEmulationSocial132",
+    "doi": "10.5281/zenodo.14737059",
+    "doi_url": "https://doi.org/10.5281/zenodo.14737059",
+    "domain_name": "Computational",
+    "num": 132,
+    "title": "Beacons - pre emulation of social cortex",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2025
+  }
+}

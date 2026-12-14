@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2018_WoodliceAndMen/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2018_WoodliceAndMen",
+    "pdf": "https://docxology.github.io/media/papers/2018_WoodliceAndMen/2018_WoodliceAndMen.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2018_WoodliceAndMen/images/cover.webp",
+      "papers/2018_WoodliceAndMen/images/highlight-1.webp",
+      "papers/2018_WoodliceAndMen/images/highlight-2.webp",
+      "papers/2018_WoodliceAndMen/images/highlight-3.webp",
+      "papers/2018_WoodliceAndMen/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+      "caption": "Cover page",
+      "path": "papers/2018_WoodliceAndMen/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston), page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2018_WoodliceAndMen/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2018_WoodliceAndMen/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+        "caption": "Page screenshot · page 14",
+        "path": "papers/2018_WoodliceAndMen/images/highlight-3.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+        "caption": "Page screenshot · page 27",
+        "path": "papers/2018_WoodliceAndMen/images/highlight-4.webp",
+        "source_page": 27
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2018_WoodliceAndMen/images/cover.webp": "Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+      "papers/2018_WoodliceAndMen/images/highlight-1.webp": "Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston), page 2",
+      "papers/2018_WoodliceAndMen/images/highlight-2.webp": "Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+      "papers/2018_WoodliceAndMen/images/highlight-3.webp": "Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+      "papers/2018_WoodliceAndMen/images/highlight-4.webp": "Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FreeEnergyPrinciple",
+      "#KarlFriston",
+      "#BayesianBrain"
+    ],
+    "implications": "Implication: Friston recounts that the prototype of the FEP came from noticing, at age eight, that woodlice simply moved faster in the sun and slower in the shade.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Of%20woodlice%20and%20men%3A%20A%20Bayesian%20account%20of%20cognition%2C%20life%20and%20consciousness.%20An%20interview%20with%20Karl%20Friston.%0A%0AIn%20this%20interview%2C%20Karl%20Friston%20discusses%20the%20origins%20and%20implications%20of%20the%20Free%20Energy%20Principle%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2018WoodliceMenBayesianAccount098.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2018WoodliceMenBayesianAccount098.html",
+      "x": "https://twitter.com/intent/tweet?text=Of%20woodlice%20and%20men%3A%20A%20Bayesian%20account%20of%20cognition%2C%20life%20and%20consciousness.%20An%20interview%20with%20Karl%20Friston.%0A%0AIn%20this%20interview%2C%20Karl%20Friston%20discusses%20the%20origins%20and%20implications%20of%20the%20Free%20Energy%20Principle%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2018WoodliceMenBayesianAccount098.html"
+    },
+    "platforms": {
+      "bluesky": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.\n\nIn this interview, Karl Friston discusses the origins and implications of the Free Energy Principle…\n\nhttps://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html",
+      "linkedin": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.\n\nIn this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness. Friston recounts how watching woodlice scurry in sunlight and slow in shade led to the insight that biological self-organization can be explained by principles of self-organization.\n\nImplication: Friston recounts that the prototype of the FEP came from noticing, at age eight, that woodlice simply moved faster in the sun and slower in the shade.\n\nPaper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html",
+      "mastodon": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.\n\nIn this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness.\n\nPaper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html",
+      "x": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.\n\nIn this interview, Karl Friston discusses the origins and implications of the Free…\n\nhttps://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html"
+    },
+    "post": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.\n\nIn this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness. Friston recounts how watching woodlice scurry in sunlight and slow in shade led to the insight that biological self-organization can be explained by principles of self-organization.\n\nImplication: Friston recounts that the prototype of the FEP came from noticing, at age eight, that woodlice simply moved faster in the sun and slower in the shade.\n\nPaper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html",
+    "short_post": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.\n\nIn this interview, Karl Friston discusses the origins and implications of the Free Energy Principle…\n\nhttps://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html",
+    "summary": "In this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness. Friston recounts how watching woodlice scurry in sunlight and slow in shade led to the insight that biological self-organization can be explained by principles of self-organization."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Friston recounts that the prototype of the FEP came from noticing, at age eight, that woodlice simply moved faster in the sun and slower in the shade.",
+      "Friston distinguishes the FEP as an unfalsifiable principle from process theories such as predictive coding, which are empirically testable hypotheses.",
+      "Friston argues the Bayesian brain and predictive coding lack the enactive aspect of the FEP because they do not consider entropy reduction.",
+      "Friston contends that apparent inverted-U 'sweet spots' are all explained by minimizing expected free energy, not by different laws at different levels.",
+      "Friston holds that consciousness is the process of inference, so any free-energy-minimizing system is conscious to some degree; self-awareness requires a self-other model."
+    ],
+    "keywords": [
+      "Free Energy Principle",
+      "Karl Friston",
+      "Bayesian brain",
+      "predictive processing",
+      "Markov blanket",
+      "consciousness",
+      "self-organization",
+      "variational inference",
+      "philosophy of mind"
+    ],
+    "methods": [
+      "Long-form Q&A interview of Karl Friston by Fortier and Friedman — The work is a published interview (ALIUS Bulletin): Martin Fortier and Daniel A. Friedman pose long-form questions and Karl Friston answers them.",
+      "Interviewer-framed contrasts of Bayesian brain, predictive coding and FEP — Questions set out formal Bayesian belief-updating equations and contrast the three frameworks before asking Friston to respond.",
+      "Questions drawing on empirical literatures (fluency, psychosis, altered states) — Interviewers bring in specific prior work, e.g. Chetverikov's fluency/disfluency 'sweet spot' results and competing models of psychosis, as prompts."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friston, Karl",
+      "Fortier, Martin",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2018WoodliceMenBayesianAccount098",
+    "doi": "10.34700/h460-nz89",
+    "doi_url": "https://doi.org/10.34700/h460-nz89",
+    "domain_name": "Active Inference",
+    "num": 98,
+    "title": "Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
+    "type": "Paper",
+    "venue": "ALIUS Bulletin",
+    "year": 2018
+  }
+}

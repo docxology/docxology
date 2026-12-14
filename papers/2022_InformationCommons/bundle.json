@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_InformationCommons/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_InformationCommons",
+    "pdf": "https://docxology.github.io/media/papers/2022_InformationCommons/2022_InformationCommons.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_InformationCommons/images/cover.webp",
+      "papers/2022_InformationCommons/images/highlight-1.webp",
+      "papers/2022_InformationCommons/images/highlight-2.webp",
+      "papers/2022_InformationCommons/images/highlight-3.webp",
+      "papers/2022_InformationCommons/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of InformationCommons",
+      "caption": "Cover page",
+      "path": "papers/2022_InformationCommons/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from InformationCommons, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2022_InformationCommons/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from InformationCommons, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2022_InformationCommons/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from InformationCommons, page 68",
+        "caption": "Highlight figure · page 68",
+        "path": "papers/2022_InformationCommons/images/highlight-3.webp",
+        "source_page": 68
+      },
+      {
+        "alt": "Figure from InformationCommons, page 69",
+        "caption": "Highlight figure · page 69",
+        "path": "papers/2022_InformationCommons/images/highlight-4.webp",
+        "source_page": 69
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_InformationCommons/images/cover.webp": "Cover page of InformationCommons",
+      "papers/2022_InformationCommons/images/highlight-1.webp": "Figure from InformationCommons, page 1",
+      "papers/2022_InformationCommons/images/highlight-2.webp": "Figure from InformationCommons, page 2",
+      "papers/2022_InformationCommons/images/highlight-3.webp": "Figure from InformationCommons, page 68",
+      "papers/2022_InformationCommons/images/highlight-4.webp": "Figure from InformationCommons, page 69"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#InformationCommons",
+      "#OpenStandards",
+      "#Trust"
+    ],
+    "implications": "Implication: The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Structuring%20the%20Information%20Commons%3A%20Open%20Standards%20and%20Cognitive%20Security%0A%0AAn%20edited%20volume%20examining%20open%20standards%20and%20cognitive%20security%20for%20structuring%20the%20information%20commons.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022StructuringInformationCommonsOpen071.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022StructuringInformationCommonsOpen071.html",
+      "x": "https://twitter.com/intent/tweet?text=Structuring%20the%20Information%20Commons%3A%20Open%20Standards%20and%20Cognitive%20Security%0A%0AAn%20edited%20volume%20examining%20open%20standards%20and%20cognitive%20security%20for%20structuring%20the%20information%20commons.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022StructuringInformationCommonsOpen071.html"
+    },
+    "platforms": {
+      "bluesky": "Structuring the Information Commons: Open Standards and Cognitive Security\n\nAn edited volume examining open standards and cognitive security for structuring the information commons.\n\nhttps://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html",
+      "linkedin": "Structuring the Information Commons: Open Standards and Cognitive Security\n\nAn edited volume examining open standards and cognitive security for structuring the information commons.\n\nImplication: The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing.\n\nPaper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html",
+      "mastodon": "Structuring the Information Commons: Open Standards and Cognitive Security\n\nAn edited volume examining open standards and cognitive security for structuring the information commons.\n\nPaper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html",
+      "x": "Structuring the Information Commons: Open Standards and Cognitive Security\n\nAn edited volume examining open standards and cognitive security for structuring the information commons.\n\nhttps://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html"
+    },
+    "post": "Structuring the Information Commons: Open Standards and Cognitive Security\n\nAn edited volume examining open standards and cognitive security for structuring the information commons.\n\nImplication: The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing.\n\nPaper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html",
+    "short_post": "Structuring the Information Commons: Open Standards and Cognitive Security\n\nAn edited volume examining open standards and cognitive security for structuring the information commons.\n\nhttps://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html",
+    "summary": "An edited volume examining open standards and cognitive security for structuring the information commons."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing.",
+      "The editors argue that declining trust online, viewed as a market with growing pains, is a new instance of an old problem traditionally solved by shared exchange protocols and local rule-setting.",
+      "Chapter I (Cordes et al.) proposes Narrative Information Management as a unifying term and framework for the features and challenges of collective sensemaking.",
+      "Chapter V applies Active Inference to model conflict as multiscale processes of communication, trust, and relationship management among agents.",
+      "Chapter XI presents a design document for TrustFinder, a sociotechnical system for clearinghouses of granular, modular information products."
+    ],
+    "keywords": [
+      "information commons",
+      "cognitive security",
+      "open standards",
+      "trust",
+      "governance",
+      "decentralized systems",
+      "information integrity",
+      "collective sensemaking"
+    ],
+    "methods": [
+      "Edited volume of eleven chapters from the VIE program's first year — Collects all work submitted and approved through the UW APL VIE program during Phase 1 of NSF Convergence Accelerator Track F (2021), ordered by submission.",
+      "Catechism-based project management across participating teams — The program coordinated contributing teams using question-based, versionable project documentation adapted from DARPA practice.",
+      "Framing the information environment as a proto-market needing exchange protocols — The program treated online information as a proto-market and aimed to lay foundations for Verified Information Exchange environments (VIEs).",
+      "Expert discussions and interviews feeding market-maturity and design chapters — Chapters such as 'Elements Related to Maturity of Function in Markets' and 'TrustFinder' synthesize program discussions and interviews with experts."
+    ],
+    "related_software": [],
+    "type": "Book"
+  },
+  "work": {
+    "authors": [
+      "David, Scott",
+      "Cordes, R.J.",
+      "Friedman, Daniel A."
+    ],
+    "citation_key": "Friedman2022StructuringInformationCommonsOpen071",
+    "doi": null,
+    "doi_url": null,
+    "domain_name": "Cognitive Security",
+    "num": 71,
+    "title": "Structuring the Information Commons: Open Standards and Cognitive Security",
+    "type": "Book",
+    "venue": "COGSEC.org",
+    "year": 2022
+  }
+}

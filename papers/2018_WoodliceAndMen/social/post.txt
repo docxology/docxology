@@ -1,0 +1,7 @@
+Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+
+In this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness. Friston recounts how watching woodlice scurry in sunlight and slow in shade led to the insight that biological self-organization can be explained by principles of self-organization.
+
+Implication: Friston recounts that the prototype of the FEP came from noticing, at age eight, that woodlice simply moved faster in the sun and slower in the shade.
+
+Paper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html

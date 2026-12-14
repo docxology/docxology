@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/cognitive_case_diagrams",
+    "full_text": "https://docxology.github.io/media/papers/2026_CognitiveCaseDiagrams/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CognitiveCaseDiagrams",
+    "pdf": "https://zenodo.org/api/records/22774403/files/cognitive_case_diagrams-2.7.0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--cognitive_case_diagrams.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CognitiveCaseDiagrams/images/cover.webp",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-1.webp",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-2.webp",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-3.webp",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case",
+      "caption": "Cover page",
+      "path": "papers/2026_CognitiveCaseDiagrams/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_CognitiveCaseDiagrams/images/highlight-1.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_CognitiveCaseDiagrams/images/highlight-2.webp",
+        "source_page": 16
+      },
+      {
+        "alt": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 18",
+        "caption": "Highlight figure · page 18",
+        "path": "papers/2026_CognitiveCaseDiagrams/images/highlight-3.webp",
+        "source_page": 18
+      },
+      {
+        "alt": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 19",
+        "caption": "Highlight figure · page 19",
+        "path": "papers/2026_CognitiveCaseDiagrams/images/highlight-4.webp",
+        "source_page": 19
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CognitiveCaseDiagrams/images/cover.webp": "Cover page of Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-1.webp": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 8",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-2.webp": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 16",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-3.webp": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 18",
+      "papers/2026_CognitiveCaseDiagrams/images/highlight-4.webp": "Figure from Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case, page 19"
+    },
+    "hashtags": [
+      "#ActiveInference"
+    ],
+    "implications": "Implication: A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Cognitive%20Diagrams%3A%20Reviewing%20Categorical%20Accounts%20of%20Linguistic%20Case%0A%0AThe%20deposited%202.7.0%20manuscript%20reviews%20categorical%20approaches%20to%20linguistic%20case%20using%20deliberately%20small%20executable%20examples.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveDiagramsReviewingCategorical112.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveDiagramsReviewingCategorical112.html",
+      "x": "https://twitter.com/intent/tweet?text=Cognitive%20Diagrams%3A%20Reviewing%20Categorical%20Accounts%20of%20Linguistic%20Case%0A%0AThe%20deposited%202.7.0%20manuscript%20reviews%20categorical%20approaches%20to%20linguistic%20case%20using%20deliberately%20small%20executable%20examples.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CognitiveDiagramsReviewingCategorical112.html"
+    },
+    "platforms": {
+      "bluesky": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case\n\nThe deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples.\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html",
+      "linkedin": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case\n\nThe deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples. It distinguishes generated derivations, finite score distributions, presentation statistics and model-unit prediction errors from stronger mathematical or physiological claims. It reports 1883 tests across 94 files and 33 source-generated figures, while all numerical illustrations use synthetic inputs. No corpus study, participant experiment, EEG fit, quantum-hardware run or deployed-agent security evaluation is reported; this catalog refresh does not reproduce the reported software results.\n\nImplication: A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html\n\nCode: https://github.com/docxology/cognitive_case_diagrams",
+      "mastodon": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case\n\nThe deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html\n\nCode: https://github.com/docxology/cognitive_case_diagrams",
+      "x": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case\n\nThe deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small…\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html"
+    },
+    "post": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case\n\nThe deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples. It distinguishes generated derivations, finite score distributions, presentation statistics and model-unit prediction errors from stronger mathematical or physiological claims. It reports 1883 tests across 94 files and 33 source-generated figures, while all numerical illustrations use synthetic inputs. No corpus study, participant experiment, EEG fit, quantum-hardware run or deployed-agent security evaluation is reported; this catalog refresh does not reproduce the reported software results.\n\nImplication: A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html\n\nCode: https://github.com/docxology/cognitive_case_diagrams",
+    "short_post": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case\n\nThe deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples.\n\nhttps://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html",
+    "summary": "The deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples. It distinguishes generated derivations, finite score distributions, presentation statistics and model-unit prediction errors from stronger mathematical or physiological claims. It reports 1883 tests across 94 files and 33 source-generated figures, while all numerical illustrations use synthetic inputs. No corpus study, participant experiment, EEG fit, quantum-hardware run or deployed-agent security evaluation is reported; this catalog refresh does not reproduce the reported software results."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.",
+      "The reported numerical illustrations are synthetic; cognitive, topos-transfer and authorization claims retain explicit validation requirements."
+    ],
+    "keywords": [],
+    "methods": [
+      "Executable categorical and distributional examples — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "Explicit comparison of constructions and assumptions — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026CognitiveDiagramsReviewingCategorical112",
+    "doi": "10.5281/zenodo.19695259",
+    "doi_url": "https://doi.org/10.5281/zenodo.19695259",
+    "domain_name": "Active Inference",
+    "num": 112,
+    "title": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

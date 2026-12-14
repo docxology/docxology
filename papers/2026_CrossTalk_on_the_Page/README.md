@@ -34,7 +34,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24297223](https://doi.org/10.5281/zenodo.24297223)
 - Artifact DOI: [10.5281/zenodo.24297224](https://doi.org/10.5281/zenodo.24297224)
 - Zenodo record: [https://zenodo.org/records/24297223](https://zenodo.org/records/24297223)
+- Historical local PDF: [CrossTalk-on-the-Page-v0.1.0.pdf](https://docxology.github.io/media/papers/2026_CrossTalk_on_the_Page/CrossTalk-on-the-Page-v0.1.0.pdf)
 - Current PDF (Zenodo, version 0.1.0): [CrossTalk-on-the-Page-v0.1.0.pdf](https://zenodo.org/api/records/24297224/files/CrossTalk-on-the-Page-v0.1.0.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 286a6b3a13d333145cc78148886182d850f1112b1771df85ef985b902ed0bcef
 
@@ -46,3 +48,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

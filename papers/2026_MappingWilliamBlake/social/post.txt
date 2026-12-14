@@ -1,0 +1,9 @@
+Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls
+
+William Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries. We present *blake*, a 7-phase pipeline that connects a 104-entry work-level target ledger with retained source records, local analysis, provenance, recoverability checks, and generated publication artifacts. The saved offline run analyzes 727 local source/copy records.
+
+Implication: The saved run contains 727 local source/copy records and represents 69 of 104 work-level targets (66.3%); 45 targets (43.3%) fully meet the declared evidence profile.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html
+
+Code: https://github.com/docxology/blake

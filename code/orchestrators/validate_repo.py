@@ -415,7 +415,9 @@ def iter_local_links(
 
 def _is_bound_historical_extraction(path: Path) -> bool:
     """Recognize only a direct paper extraction with exact historical evidence."""
-    dated = re.fullmatch(r"full_text_before_([0-9]{4}-[0-9]{2}-[0-9]{2})\.md", path.name)
+    dated = re.fullmatch(
+        r"full_text_before_([0-9]{4}-[0-9]{2}-[0-9]{2})\.md", path.name
+    )
     if dated is None:
         return False
     parts = path.relative_to(REPO_ROOT).parts
@@ -455,7 +457,7 @@ def _is_bound_historical_extraction(path: Path) -> bool:
         extraction = read_generated_output_text(
             REPO_ROOT, path, encoding="latin-1", newline="", max_bytes=32 * 1024 * 1024
         )
-    except (OSError, ValueError, RecursionError):
+    except OSError, ValueError, RecursionError:
         return False
     return (
         extraction is not None
@@ -469,9 +471,7 @@ def validate_local_links() -> None:
     # Ordinary documentation fixtures need no Git-backed PDF inventory. A
     # declared registry, including a dangling symlink, must still be validated.
     projected = (
-        verified_projections(REPO_ROOT)
-        if os.path.lexists(REPO_ROOT / REGISTRY)
-        else {}
+        verified_projections(REPO_ROOT) if os.path.lexists(REPO_ROOT / REGISTRY) else {}
     )
     manuscript_sections: set[Path] = set()
     generated_images: frozenset[str] = frozenset()
@@ -526,7 +526,10 @@ def validate_local_links() -> None:
                 if link.startswith("/")
                 else (path.parent / link).resolve()
             )
-            virtual = target.is_relative_to(REPO_ROOT) and target.relative_to(REPO_ROOT).as_posix() in projected
+            virtual = (
+                target.is_relative_to(REPO_ROOT)
+                and target.relative_to(REPO_ROOT).as_posix() in projected
+            )
             if not target.exists() and not virtual:
                 try:
                     target_display = target.relative_to(REPO_ROOT)
@@ -598,8 +601,7 @@ def validate_build_stamp_labels() -> None:
     problems = find_stamp_label_problems(paths)
     if problems:
         lines = [
-            f"{path.relative_to(REPO_ROOT)}: {label!r}"
-            for path, label in problems[:40]
+            f"{path.relative_to(REPO_ROOT)}: {label!r}" for path, label in problems[:40]
         ]
         raise SystemExit(
             "Build stamp label format violations:\n"
@@ -662,7 +664,8 @@ def _resolve_release_commit(value: str | None) -> str:
         capture_output=True,
         text=True,
         check=False,
-    stdin=subprocess.DEVNULL)
+        stdin=subprocess.DEVNULL,
+    )
     if result.returncode != 0:
         raise SystemExit(f"Unable to resolve release commit: {requested}")
     return result.stdout.strip()
@@ -688,7 +691,8 @@ def _release_worktree_errors(repo_root: Path = REPO_ROOT) -> list[str]:
         cwd=repo_root,
         capture_output=True,
         check=False,
-    stdin=subprocess.DEVNULL)
+        stdin=subprocess.DEVNULL,
+    )
     if result.returncode != 0:
         return ["unable to inspect release worktree"]
     changed: list[str] = []
@@ -774,6 +778,7 @@ def run_standard_validation(
     run([sys.executable, "code/orchestrators/build_github_inventory.py", "--check"])
     run([sys.executable, "code/orchestrators/sync_paired_publications.py", "--check"])
     run([sys.executable, "code/orchestrators/audit_publication_skills.py", "--check"])
+    run([sys.executable, "code/orchestrators/audit_paper_docs.py", "--check"])
     run([sys.executable, "code/orchestrators/check_external_links.py", "--check"])
     run([sys.executable, "code/orchestrators/build_external_link_triage.py", "--check"])
     run([sys.executable, "code/orchestrators/browser_smoke.py", "--check"])
@@ -848,7 +853,8 @@ def run_isolated_candidate_validation(
             ],
             cwd=repo_root,
             check=True,
-        stdin=subprocess.DEVNULL)
+            stdin=subprocess.DEVNULL,
+        )
         try:
             print("Validating committed release source in an isolated worktree")
             subprocess.run(list(command), cwd=candidate_root, check=True)
@@ -859,7 +865,8 @@ def run_isolated_candidate_validation(
                 ["git", "worktree", "remove", "--force", str(candidate_root)],
                 cwd=repo_root,
                 check=True,
-            stdin=subprocess.DEVNULL)
+                stdin=subprocess.DEVNULL,
+            )
 
 
 def main() -> None:

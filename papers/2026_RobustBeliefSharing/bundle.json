@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
+    "full_text": "https://docxology.github.io/media/papers/2026_RobustBeliefSharing/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_RobustBeliefSharing",
+    "pdf": "https://zenodo.org/api/records/22149133/files/active_fedference_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--active_fedference.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_RobustBeliefSharing/images/cover.webp",
+      "papers/2026_RobustBeliefSharing/images/highlight-1.webp",
+      "papers/2026_RobustBeliefSharing/images/highlight-2.webp",
+      "papers/2026_RobustBeliefSharing/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+      "caption": "Cover page",
+      "path": "papers/2026_RobustBeliefSharing/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_RobustBeliefSharing/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+        "caption": "Page screenshot · page 38",
+        "path": "papers/2026_RobustBeliefSharing/images/highlight-2.webp",
+        "source_page": 38
+      },
+      {
+        "alt": "Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+        "caption": "Page screenshot · page 75",
+        "path": "papers/2026_RobustBeliefSharing/images/highlight-3.webp",
+        "source_page": 75
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_RobustBeliefSharing/images/cover.webp": "Cover page of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+      "papers/2026_RobustBeliefSharing/images/highlight-1.webp": "Page 2 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+      "papers/2026_RobustBeliefSharing/images/highlight-2.webp": "Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+      "papers/2026_RobustBeliefSharing/images/highlight-3.webp": "Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FederatedLearning",
+      "#GeneralisedVariationalInference",
+      "#BeliefSharing"
+    ],
+    "implications": "Implication: The reported containment result recovers ordinary belief sharing when robustness is turned off.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Robust%20Belief%20Sharing%20in%20Federated%20Active%20Inference%3A%20A%20Recovery-Tested%20Generalized-Variational%20Framework%20for%20Categorical%20Contamination-Aware%20Consensus%0A%0AThe%20selected%20Active%20Fedference%201.1.0%20manuscript%20presents%20a%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RobustBeliefSharingFederated210.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RobustBeliefSharingFederated210.html",
+      "x": "https://twitter.com/intent/tweet?text=Robust%20Belief%20Sharing%20in%20Federated%20Active%20Inference%3A%20A%20Recovery-Tested%20Generalized-Variational%20Framework%20for%20Categorical%20Contamination-Aware%20Consensus%0A%0AThe%20selected%20Active%20Fedference%201.1.0%20manuscript%20presents%20a%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RobustBeliefSharingFederated210.html"
+    },
+    "platforms": {
+      "bluesky": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus\n\nThe selected Active Fedference 1.1.0 manuscript presents a…\n\nhttps://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html",
+      "linkedin": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus\n\nThe selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family. It separately assigns claims to source-conditional client updates, a recovery-only heuristic server rule and an objective-backed variational server rule; no robustness guarantee transfers between those axes. The manuscript reports recovery, contamination, sensitivity and socket-backed studies from deterministic artifacts. This catalog refresh does not reproduce those studies or establish general robustness or real-world deployment efficacy.\n\nImplication: The reported containment result recovers ordinary belief sharing when robustness is turned off.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Fedference",
+      "mastodon": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus\n\nThe selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Fedference",
+      "x": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus\n\nThe selected Active Fedference 1.1.0…\n\nhttps://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html"
+    },
+    "post": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus\n\nThe selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family. It separately assigns claims to source-conditional client updates, a recovery-only heuristic server rule and an objective-backed variational server rule; no robustness guarantee transfers between those axes. The manuscript reports recovery, contamination, sensitivity and socket-backed studies from deterministic artifacts. This catalog refresh does not reproduce those studies or establish general robustness or real-world deployment efficacy.\n\nImplication: The reported containment result recovers ordinary belief sharing when robustness is turned off.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Fedference",
+    "short_post": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus\n\nThe selected Active Fedference 1.1.0 manuscript presents a…\n\nhttps://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html",
+    "summary": "The selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family. It separately assigns claims to source-conditional client updates, a recovery-only heuristic server rule and an objective-backed variational server rule; no robustness guarantee transfers between those axes. The manuscript reports recovery, contamination, sensitivity and socket-backed studies from deterministic artifacts. This catalog refresh does not reproduce those studies or establish general robustness or real-world deployment efficacy."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The reported containment result recovers ordinary belief sharing when robustness is turned off.",
+      "Client, heuristic-server and variational-server statements are explicitly kept separate rather than inheriting one another's guarantees."
+    ],
+    "keywords": [
+      "active inference",
+      "federated learning",
+      "generalised variational inference",
+      "belief sharing",
+      "robustness",
+      "FedGVI"
+    ],
+    "methods": [
+      "Discrete-categorical generalized-Bayes belief sharing — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "Separate robustness claim owners — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026RobustBeliefSharingFederated210",
+    "doi": "10.5281/zenodo.21864003",
+    "doi_url": "https://doi.org/10.5281/zenodo.21864003",
+    "domain_name": "Active Inference",
+    "num": 210,
+    "title": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

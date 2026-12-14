@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_TrackingPublicSensemaking/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_TrackingPublicSensemaking",
+    "pdf": "https://docxology.github.io/media/papers/2022_TrackingPublicSensemaking/ECOMEME2-v1.0.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_TrackingPublicSensemaking/images/cover.webp",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-1.webp",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-2.webp",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-3.webp",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Tracking Public Sensemaking through Rhetorical Annotation of Image Memes",
+      "caption": "Cover page",
+      "path": "papers/2022_TrackingPublicSensemaking/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2022_TrackingPublicSensemaking/images/highlight-1.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2022_TrackingPublicSensemaking/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2022_TrackingPublicSensemaking/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2022_TrackingPublicSensemaking/images/highlight-4.webp",
+        "source_page": 14
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_TrackingPublicSensemaking/images/cover.webp": "Cover page of Tracking Public Sensemaking through Rhetorical Annotation of Image Memes",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-1.webp": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 3",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-2.webp": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 6",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-3.webp": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 8",
+      "papers/2022_TrackingPublicSensemaking/images/highlight-4.webp": "Figure from Tracking Public Sensemaking through Rhetorical Annotation of Image Memes, page 14"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#Sensemaking",
+      "#Memes",
+      "#KnowledgeManagement"
+    ],
+    "implications": "Implication: Argues that image memes function as quasi-arguments whose parsimonious form hides warrants, so interventions should target spurious evidence and hidden warrants.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Tracking%20Public%20Sensemaking%20through%20Rhetorical%20Annotation%20of%20Image%20Memes%0A%0APolitical%20polarization%20and%20declining%20trust%20in%20institutions%20are%20driving%20societal%20destabilization%20and%20radicalization.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022TrackingPublicSensemakingThrough145.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022TrackingPublicSensemakingThrough145.html",
+      "x": "https://twitter.com/intent/tweet?text=Tracking%20Public%20Sensemaking%20through%20Rhetorical%20Annotation%20of%20Image%20Memes%0A%0APolitical%20polarization%20and%20declining%20trust%20in%20institutions%20are%20driving%20societal%20destabilization%20and%20radicalization.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022TrackingPublicSensemakingThrough145.html"
+    },
+    "platforms": {
+      "bluesky": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes\n\nPolitical polarization and declining trust in institutions are driving societal destabilization and radicalization.\n\nhttps://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html",
+      "linkedin": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes\n\nPolitical polarization and declining trust in institutions are driving societal destabilization and radicalization. Recently there has been increased interest in online misinformation intervention and deterrence, for example through the use of machine learning on language use. We argue that addressing crises in the information environment will require a sharper situational awareness and a deeper understanding of how beliefs emerge and crystallize, as well as greater connectivity in the work of teams and organizations in order to reduce the effects of bias and partisanship in collection and analysis. Image memes play an increasingly important role in public sensemaking and discourse and the emergence of public beliefs.\n\nImplication: Argues that image memes function as quasi-arguments whose parsimonious form hides warrants, so interventions should target spurious evidence and hidden warrants.\n\nPaper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html",
+      "mastodon": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes\n\nPolitical polarization and declining trust in institutions are driving societal destabilization and radicalization. Recently there has been increased interest in online misinformation intervention and deterrence, for example through the use of machine learning on language use.\n\nPaper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html",
+      "x": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes\n\nPolitical polarization and declining trust in institutions are driving societal destabilization and radicalization.\n\nhttps://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html"
+    },
+    "post": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes\n\nPolitical polarization and declining trust in institutions are driving societal destabilization and radicalization. Recently there has been increased interest in online misinformation intervention and deterrence, for example through the use of machine learning on language use. We argue that addressing crises in the information environment will require a sharper situational awareness and a deeper understanding of how beliefs emerge and crystallize, as well as greater connectivity in the work of teams and organizations in order to reduce the effects of bias and partisanship in collection and analysis. Image memes play an increasingly important role in public sensemaking and discourse and the emergence of public beliefs.\n\nImplication: Argues that image memes function as quasi-arguments whose parsimonious form hides warrants, so interventions should target spurious evidence and hidden warrants.\n\nPaper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html",
+    "short_post": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes\n\nPolitical polarization and declining trust in institutions are driving societal destabilization and radicalization.\n\nhttps://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html",
+    "summary": "Political polarization and declining trust in institutions are driving societal destabilization and radicalization. Recently there has been increased interest in online misinformation intervention and deterrence, for example through the use of machine learning on language use. We argue that addressing crises in the information environment will require a sharper situational awareness and a deeper understanding of how beliefs emerge and crystallize, as well as greater connectivity in the work of teams and organizations in order to reduce the effects of bias and partisanship in collection and analysis. Image memes play an increasingly important role in public sensemaking and discourse and the emergence of public beliefs."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "Argues that image memes function as quasi-arguments whose parsimonious form hides warrants, so interventions should target spurious evidence and hidden warrants.",
+      "Argues that framing the information crisis as true versus false information has not been effective at regaining trust of disaffected audiences.",
+      "Concludes that current image meme collection by emergent teams falls short of needs even though the needed affordances are within technological reach.",
+      "Recommends system requirements such as on-site information, dynamic web annotations, and proximal collection and tagging affordances.",
+      "Proposes digital ecosystem and API economy approaches as a viable route to many of the challenges, while noting data standardization and integration remain problems."
+    ],
+    "keywords": [
+      "Sensemaking",
+      "Memes",
+      "Knowledge Management",
+      "Narrative",
+      "Rhetorical Analysis"
+    ],
+    "methods": [
+      "Toulmin claim/evidence/warrant annotation of example image memes — Applies the Toulmin argument model to worked examples (e.g. a NASA meme, 'Condescending Wonka') to expose implicit warrants.",
+      "Archetypal-phase vignettes of three emergent-team collection approaches — Describes Haphazard, Methodological, and Automated Collection and Analysis approaches, drawn from the authors' experiences, with challenge tables.",
+      "Russo-Ukrainian War memes as illustrative examples — Uses memes about the ongoing Russo-Ukrainian War to illustrate how memetic analysis can reveal shared public beliefs.",
+      "Extension of the Digital Rhetorical Ecosystem (DRE3) framework — Builds on the authors' prior computational framework combining rhetorical analysis with an ecosystem approach."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Mascarenhas, Mridula",
+      "Cordes, RJ",
+      "Knight, Bleu",
+      "Murphy, Sarah",
+      "Friedman, Daniel A."
+    ],
+    "citation_key": "Friedman2022TrackingPublicSensemakingThrough145",
+    "doi": "10.5281/zenodo.6904426",
+    "doi_url": "https://doi.org/10.5281/zenodo.6904426",
+    "domain_name": "Cognitive Security",
+    "num": 145,
+    "title": "Tracking Public Sensemaking through Rhetorical Annotation of Image Memes",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2022
+  }
+}

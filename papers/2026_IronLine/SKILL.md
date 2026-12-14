@@ -1,31 +1,56 @@
 ---
-name: "IronLine"
-description: "Use for The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets, a paired GitHub and Zenodo publication with DOI 10.5281/zenodo.25069692."
+# docxology:generated-document SKILL.md; ownership=explicit-manifest
+name: "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets"
+description: "A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environme..."
 tags: ["documented-recovery", "scenario-bound-exercises", "recorded-target-comparisons"]
+domain: "Computational"
+citation: "Daniel Ari Friedman (2026). *The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets*. Zenodo."
+doi: "10.5281/zenodo.25069692"
 ---
 
 # The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
 
-## Instructions
+**Daniel Ari Friedman** (2026) · Computational
 
-Use this skill when working with the publication **The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets** or its paired release artifacts.
+## Context
 
-1. Ground citations in DOI `10.5281/zenodo.25069692`.
-2. Treat the Zenodo record as the archival source and the GitHub release as the executable/source release.
-3. Keep release tag `v0.2.1` and repository `docxology/iron_line` linked when updating catalog surfaces.
+This work addresses topics in **Computational**: documented recovery, scenario-bound exercises, recorded target comparisons.
 
-## Key Concepts
+## Methods
 
-- **documented recovery**
-- **scenario-bound exercises**
-- **recorded target comparisons**
+Primary methods and techniques applied in this work:
+
+No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+
+## Key Findings
+
+Core contributions and results:
+
+No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+
+## Related Works
+
+See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
+
+## Validation
+
+Verification points for this work:
+
+- Canonical DOI: 10.5281/zenodo.25069692
+- PDF SHA-256: Not recorded
+- Pairing confidence: strong
+- Last checked: 2026-12-11T21:11:00Z
 
 ## Prerequisites
 
-- Familiarity with the source repository and Zenodo record.
-- Awareness that new versions may update both GitHub and Zenodo surfaces.
+- Familiarity with documented recovery, scenario-bound exercises, recorded target comparisons
+- Background in Computational fundamentals
+- Access to source repository: docxology/iron_line
 
-## Related
+## Instructions
 
-- [README.md](README.md)
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+When working with this paper:
+
+1. Reference the DOI for citation: `10.5281/zenodo.25069692`
+2. Consult the published source for the methods before reusing this work.
+3. Check reported findings against the published source and metadata.

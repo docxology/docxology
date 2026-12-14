@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/Active_Cardference",
+    "full_text": "https://docxology.github.io/media/papers/2026_ActiveCardference/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveCardference",
+    "pdf": "https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--active_cardference.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ActiveCardference/images/cover.webp",
+      "papers/2026_ActiveCardference/images/highlight-1.webp",
+      "papers/2026_ActiveCardference/images/highlight-2.webp",
+      "papers/2026_ActiveCardference/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Active Inference at the Card Table",
+      "caption": "Cover page",
+      "path": "papers/2026_ActiveCardference/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Active Inference at the Card Table",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_ActiveCardference/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 36 of Active Inference at the Card Table",
+        "caption": "Page screenshot · page 36",
+        "path": "papers/2026_ActiveCardference/images/highlight-2.webp",
+        "source_page": 36
+      },
+      {
+        "alt": "Page 71 of Active Inference at the Card Table",
+        "caption": "Page screenshot · page 71",
+        "path": "papers/2026_ActiveCardference/images/highlight-3.webp",
+        "source_page": 71
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ActiveCardference/images/cover.webp": "Cover page of Active Inference at the Card Table",
+      "papers/2026_ActiveCardference/images/highlight-1.webp": "Page 2 of Active Inference at the Card Table",
+      "papers/2026_ActiveCardference/images/highlight-2.webp": "Page 36 of Active Inference at the Card Table",
+      "papers/2026_ActiveCardference/images/highlight-3.webp": "Page 71 of Active Inference at the Card Table"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#CardGames",
+      "#GeneralizedNotationNotation",
+      "#BayesianInference"
+    ],
+    "implications": "Implication: Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20at%20the%20Card%20Table%0A%0AA%20move%20in%20a%20card%20game%20can%20change%20what%20a%20player%20earns%2C%20learns%2C%20and%20reveals.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceAtCard250.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FActive_Cardference",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceAtCard250.html",
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20at%20the%20Card%20Table%0A%0AA%20move%20in%20a%20card%20game%20can%20change%20what%20a%20player%20earns%2C%20learns%2C%20and%20reveals.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceAtCard250.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FActive_Cardference"
+    },
+    "platforms": {
+      "bluesky": "Active Inference at the Card Table\n\nA move in a card game can change what a player earns, learns, and reveals.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html\n\nhttps://github.com/ActiveInferenceInstitute/Active_Cardference",
+      "linkedin": "Active Inference at the Card Table\n\nA move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet.\n\nImplication: Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Cardference",
+      "mastodon": "Active Inference at the Card Table\n\nA move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Cardference",
+      "x": "Active Inference at the Card Table\n\nA move in a card game can change what a player earns, learns, and reveals.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html\n\nhttps://github.com/ActiveInferenceInstitute/Active_Cardference"
+    },
+    "post": "Active Inference at the Card Table\n\nA move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet.\n\nImplication: Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Cardference",
+    "short_post": "Active Inference at the Card Table\n\nA move in a card game can change what a player earns, learns, and reveals.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html\n\nhttps://github.com/ActiveInferenceInstitute/Active_Cardference",
+    "summary": "A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.",
+      "In Five-card Draw, fixed GNN earned 64.1% of available score directly against the neural policy even though the roster-wide fitted rating assigned that pairing 44.0%.",
+      "Across 11,520 training and 50,816 held-out episodes, joint likelihood/transition learning had positive mean contrasts in 7 configurations (pointwise intervals included zero in 14 of 15)."
+    ],
+    "keywords": [
+      "active inference",
+      "card games",
+      "Generalized Notation Notation",
+      "Bayesian inference",
+      "Kuhn poker",
+      "game replay"
+    ],
+    "methods": [
+      "Replayable seat-level card engine linked to GNN encoders — Separates hidden card deals from per-seat legal observations and actions in a deterministic replay engine wired to executable Generalized Notation Notation models.",
+      "Matched-deal cross-game evaluation and independent decision verification — Independently verifies 423 decisions across 15 game/seat configurations and contrasts fixed/learned GNN policies against deterministic, stochastic, random, and neural baselines."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/Active_Cardference"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ActiveInferenceAtCard250",
+    "doi": "10.5281/zenodo.24837981",
+    "doi_url": "https://doi.org/10.5281/zenodo.24837981",
+    "domain_name": "Active Inference",
+    "num": 250,
+    "title": "Active Inference at the Card Table",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

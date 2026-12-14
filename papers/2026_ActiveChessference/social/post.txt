@@ -1,0 +1,9 @@
+Chess as Generative Models
+
+Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations.
+
+Implication: Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).
+
+Paper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Chessference

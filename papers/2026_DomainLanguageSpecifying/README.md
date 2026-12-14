@@ -59,9 +59,7 @@
 > (1 figures, 7 data files,
 > 10 reports) per pipeline run, and injects reproducibility
 > metadata (configuration hash 80531a993e16723d, build timestamp
-> 2026-12-08T20:41:10Z) into .
->
-> Keywords: methods paper, domain-specific language, controlled methods, deterministic compilation, staged validation, dimensional analysis
+> 2026-12-08T20:41:10Z) into . …
 
 ## Keywords
 
@@ -106,3 +104,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

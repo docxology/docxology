@@ -1,0 +1,9 @@
+py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
+
+py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data. Source code: (release v0.9.3).
+
+Implication: Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5).
+
+Paper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html
+
+Code: https://github.com/docxology/py-CIPro

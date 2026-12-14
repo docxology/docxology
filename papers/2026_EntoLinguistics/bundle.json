@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/ento_linguistics",
+    "full_text": "https://docxology.github.io/media/papers/2026_EntoLinguistics/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EntoLinguistics",
+    "pdf": "https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--ento_linguistics.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_EntoLinguistics/images/cover.webp",
+      "papers/2026_EntoLinguistics/images/highlight-1.webp",
+      "papers/2026_EntoLinguistics/images/highlight-2.webp",
+      "papers/2026_EntoLinguistics/images/highlight-3.webp",
+      "papers/2026_EntoLinguistics/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology",
+      "caption": "Cover page",
+      "path": "papers/2026_EntoLinguistics/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_EntoLinguistics/images/highlight-1.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2026_EntoLinguistics/images/highlight-2.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_EntoLinguistics/images/highlight-3.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 52",
+        "caption": "Highlight figure · page 52",
+        "path": "papers/2026_EntoLinguistics/images/highlight-4.webp",
+        "source_page": 52
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_EntoLinguistics/images/cover.webp": "Cover page of Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology",
+      "papers/2026_EntoLinguistics/images/highlight-1.webp": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 7",
+      "papers/2026_EntoLinguistics/images/highlight-2.webp": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 14",
+      "papers/2026_EntoLinguistics/images/highlight-3.webp": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 15",
+      "papers/2026_EntoLinguistics/images/highlight-4.webp": "Figure from Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology, page 52"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#ScientificTerminology",
+      "#LanguageAnalysis",
+      "#DiscourseAnalysis"
+    ],
+    "implications": "Implication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Ento-Linguistics%3A%20Language%2C%20Ambiguity%2C%20and%20Scientific%20Communication%20in%20Entomology%0A%0AEnto-Linguistics%20v1.3.1%20is%20a%20corpus-custody%20patch%20to%20the%20v1.3.0%20complexity%20edition.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntoLinguisticsLanguageAmbiguity109.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntoLinguisticsLanguageAmbiguity109.html",
+      "x": "https://twitter.com/intent/tweet?text=Ento-Linguistics%3A%20Language%2C%20Ambiguity%2C%20and%20Scientific%20Communication%20in%20Entomology%0A%0AEnto-Linguistics%20v1.3.1%20is%20a%20corpus-custody%20patch%20to%20the%20v1.3.0%20complexity%20edition.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntoLinguisticsLanguageAmbiguity109.html"
+    },
+    "platforms": {
+      "bluesky": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nhttps://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html",
+      "linkedin": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports. Six overlapping terminology domains and four source layers retain their descriptive scope; fixed-margin comparisons and heuristic entropy/CACE measures remain distinct from biological interactions, validated meaning or causal reader effects.\n\nImplication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
+      "mastodon": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
+      "x": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nhttps://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html"
+    },
+    "post": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports.\n\nImplication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
+    "short_post": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nhttps://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html",
+    "summary": "Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports. Six overlapping terminology domains and four source layers retain their descriptive scope; fixed-margin comparisons and heuristic entropy/CACE measures remain distinct from biological interactions, validated meaning or causal reader effects."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.",
+      "Terminology networks are strongly modular with cross-domain bridging, most prominently in Power and Labor, which has 43 bridging terms.",
+      "16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.",
+      "Economics terms have the highest mean semantic entropy (1.21 bits) of all domains despite having zero bridging terms.",
+      "CACE scoring of the \"slave\" to \"host worker\" reform shows aggregate scores rising from 0.38 to 0.81."
+    ],
+    "keywords": [
+      "entomology",
+      "scientific terminology",
+      "language analysis",
+      "discourse analysis",
+      "ant biology",
+      "eusociality",
+      "conceptual frameworks",
+      "active inference",
+      "terminology networks",
+      "computational linguistics",
+      "complex systems",
+      "complexity",
+      "representation sensitivity"
+    ],
+    "methods": [
+      "Corpus of 369 entomology publications mined from PubMed and arXiv — Literature-mining classes queried PubMed (ants/eusocial/colony terms) and arXiv q-bio, then deduplicated and quality-filtered the records.",
+      "Seed-expansion term extraction into six Ento-Linguistic domains — Tokens matched to domain seed lexicons (e.g. Power & Labor, Kin & Relatedness, Economics) are extended to co-occurring tokens in a 3-token window.",
+      "Semantic entropy of terms via k-means over TF-IDF usage contexts — Ambiguity of each sufficiently attested term is scored as Shannon entropy (bits) over clustered usage contexts.",
+      "Six-layer deterministic analysis pipeline including networks and CACE scoring — Layers cover extraction, entropy, domain statistics, conceptual networks/centrality, rhetorical scoring, and CACE meta-standard evaluation."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Chambers, Tucker Cahill"
+    ],
+    "citation_key": "Friedman2026EntoLinguisticsLanguageAmbiguity109",
+    "doi": "10.5281/zenodo.19574117",
+    "doi_url": "https://doi.org/10.5281/zenodo.19574117",
+    "domain_name": "Entomology",
+    "num": 109,
+    "title": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

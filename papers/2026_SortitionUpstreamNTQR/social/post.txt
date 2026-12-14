@@ -1,0 +1,9 @@
+Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation
+
+How should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key? A panel can be selected many ways — by competence, by a representative lottery (sortition), by ideological bloc, or at random — and, separately, its noisy judgments can be evaluated blind: given the agreement/disagreement pattern among three binary judges, the ntqr package's error-independent (EIE) evaluator returns logically consistent estimates of item prevalence and per-judge accuracy with no labels at all. But that evaluator takes the panel as given.
+
+Implication: Formation rule, not panel size, was the dominant lever: competence-first selection had the lowest recovery error (0.037), while the other three strategies clustered around 0.147-0.148.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html
+
+Code: https://github.com/docxology/ntqr_allotment

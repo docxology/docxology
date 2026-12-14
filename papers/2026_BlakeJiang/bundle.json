@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/blake_jiang",
+    "full_text": "https://docxology.github.io/media/papers/2026_BlakeJiang/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_BlakeJiang",
+    "pdf": "https://docxology.github.io/media/papers/2026_BlakeJiang/blake_jiang_DAF_v1_05-12-2026.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--blake_jiang.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_BlakeJiang/images/cover.webp",
+      "papers/2026_BlakeJiang/images/highlight-1.webp",
+      "papers/2026_BlakeJiang/images/highlight-2.webp",
+      "papers/2026_BlakeJiang/images/highlight-3.webp",
+      "papers/2026_BlakeJiang/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
+      "caption": "Cover page",
+      "path": "papers/2026_BlakeJiang/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2026_BlakeJiang/images/highlight-1.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_BlakeJiang/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2026_BlakeJiang/images/highlight-3.webp",
+        "source_page": 12
+      },
+      {
+        "alt": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_BlakeJiang/images/highlight-4.webp",
+        "source_page": 15
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_BlakeJiang/images/cover.webp": "Cover page of The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
+      "papers/2026_BlakeJiang/images/highlight-1.webp": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 5",
+      "papers/2026_BlakeJiang/images/highlight-2.webp": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 6",
+      "papers/2026_BlakeJiang/images/highlight-3.webp": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 12",
+      "papers/2026_BlakeJiang/images/highlight-4.webp": "Figure from The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision, page 15"
+    },
+    "hashtags": [
+      "#ArtSynergetics",
+      "#WilliamBlake",
+      "#ActiveInference",
+      "#ArtificialIntelligence"
+    ],
+    "implications": "Implication: Argues the three vocabularies converge structurally-functionally on one failure mode: closure of a perceiving system around its own top-down expectations.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Architecture%20of%20False%20Gods%3A%20William%20Blake%2C%20Professor%20Jiang%2C%20and%20the%20Active%20Inference%20Corrective%20to%20Single%20Vision%0A%0AThis%20rapid-publication%20essay%20synthesizes%20three%20intellectual%20frameworks%20examining%20cognitive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ArchitectureFalseGodsWilliam115.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ArchitectureFalseGodsWilliam115.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Architecture%20of%20False%20Gods%3A%20William%20Blake%2C%20Professor%20Jiang%2C%20and%20the%20Active%20Inference%20Corrective%20to%20Single%20Vision%0A%0AThis%20rapid-publication%20essay%20synthesizes%20three%20intellectual%20frameworks%20examining%20cognitive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ArchitectureFalseGodsWilliam115.html"
+    },
+    "platforms": {
+      "bluesky": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision\n\nThis rapid-publication essay synthesizes three intellectual frameworks examining cognitive…\n\nhttps://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html",
+      "linkedin": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision\n\nThis rapid-publication essay synthesizes three intellectual frameworks examining cognitive closure. The author analyzes Professor Jiang Xueqin's commentary on artificial intelligence through William Blake's late-18th-century perceptual analysis and Active Inference terminology. The core convergence identified is closure of the perceiving system around its own top-down expectations, which Blake termed Newton's Sleep, Jiang calls consciousness capture, and Active Inference designates as pathological prior dominance. The work maps Jiang's concepts, including persuasion machinery, data sanitization, edge-case suppression, and engagement directives, onto Blake's cosmological schema and Active Inference's generative models.\n\nImplication: Argues the three vocabularies converge structurally-functionally on one failure mode: closure of a perceiving system around its own top-down expectations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html\n\nCode: https://github.com/docxology/blake_jiang",
+      "mastodon": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision\n\nThis rapid-publication essay synthesizes three intellectual frameworks examining cognitive closure.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html\n\nCode: https://github.com/docxology/blake_jiang",
+      "x": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision\n\nThis rapid-publication essay synthesizes three intellectual frameworks…\n\nhttps://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html"
+    },
+    "post": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision\n\nThis rapid-publication essay synthesizes three intellectual frameworks examining cognitive closure. The author analyzes Professor Jiang Xueqin's commentary on artificial intelligence through William Blake's late-18th-century perceptual analysis and Active Inference terminology. The core convergence identified is closure of the perceiving system around its own top-down expectations, which Blake termed Newton's Sleep, Jiang calls consciousness capture, and Active Inference designates as pathological prior dominance. The work maps Jiang's concepts, including persuasion machinery, data sanitization, edge-case suppression, and engagement directives, onto Blake's cosmological schema and Active Inference's generative models.\n\nImplication: Argues the three vocabularies converge structurally-functionally on one failure mode: closure of a perceiving system around its own top-down expectations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html\n\nCode: https://github.com/docxology/blake_jiang",
+    "short_post": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision\n\nThis rapid-publication essay synthesizes three intellectual frameworks examining cognitive…\n\nhttps://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html",
+    "summary": "This rapid-publication essay synthesizes three intellectual frameworks examining cognitive closure. The author analyzes Professor Jiang Xueqin's commentary on artificial intelligence through William Blake's late-18th-century perceptual analysis and Active Inference terminology. The core convergence identified is closure of the perceiving system around its own top-down expectations, which Blake termed Newton's Sleep, Jiang calls consciousness capture, and Active Inference designates as pathological prior dominance. The work maps Jiang's concepts, including persuasion machinery, data sanitization, edge-case suppression, and engagement directives, onto Blake's cosmological schema and Active Inference's generative models."
+  },
+  "structured": {
+    "domain_name": "Art & Synergetics",
+    "findings": [
+      "Argues the three vocabularies converge structurally-functionally on one failure mode: closure of a perceiving system around its own top-down expectations.",
+      "Treats the Blake-Active Inference mapping as a functional analogy across incompatible metaphysics, not a translation or identity.",
+      "Argues that deployed systems such as LLMs and recommendation engines instantiate this closure as an architectural property, making it a design choice.",
+      "Reads the twelve thematic nodes as suggesting, not establishing, that the architectural corrective is multi-agent and precision-balanced."
+    ],
+    "keywords": [
+      "William Blake",
+      "Active Inference",
+      "Artificial Intelligence",
+      "Cognitive Science",
+      "Free Energy Principle",
+      "AI Architecture",
+      "Consciousness Capture",
+      "Generative Models",
+      "Newton's Sleep",
+      "Single Vision"
+    ],
+    "methods": [
+      "Triangulation of Jiang's AI commentary, Blake's 1790s diagnostics and Active Inference — Reads Jiang Xueqin's YouTube AI commentary through Blake's perceptual vocabulary and the formal vocabulary of Active Inference.",
+      "Reconstruction of Jiang's May 2026 diagnosis from four timestamped primary sources — Draws on the Bartlett interview, Game Theory #23 and #24, and the Diesen podcast, with earlier lecture corpus as background.",
+      "Mapping of Jiang's claims onto Blake's Four Zoas and a factorized generative model — Maps claims such as the persuasion machine and edge-case suppression onto the Four Zoas and Active Inference, across twelve thematic nodes.",
+      "Same-day AI-augmented rapid publication with author in the loop — Drafted within hours of the trigger lecture using AI assistance for transcript research, mapping, derivation and figures."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ArchitectureFalseGodsWilliam115",
+    "doi": "10.5281/zenodo.20144983",
+    "doi_url": "https://doi.org/10.5281/zenodo.20144983",
+    "domain_name": "Art & Synergetics",
+    "num": 115,
+    "title": "The Architecture of False Gods: William Blake, Professor Jiang, and the Active Inference Corrective to Single Vision",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

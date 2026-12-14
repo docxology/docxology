@@ -34,7 +34,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.5034808](https://doi.org/10.5281/zenodo.5034808)
 - Artifact DOI: [10.5281/zenodo.5034809](https://doi.org/10.5281/zenodo.5034809)
 - Zenodo record: [https://zenodo.org/records/5034808](https://zenodo.org/records/5034808)
+- Historical local PDF: [KnowledgeManagementArchipelago_1_0.pdf](https://docxology.github.io/media/papers/2021_KnowledgeManagementArchipelago/KnowledgeManagementArchipelago_1_0.pdf)
 - Current PDF (Zenodo, version v1.0): [KnowledgeManagementArchipelago_1_0.pdf](https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: d9e1310eff7d8cbee4299cd24a05d4ae4315c3b4f498b672288a7a65fe579691
 
@@ -46,3 +48,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

@@ -1,0 +1,7 @@
+Catechism for: "Towards Active Diffusion: A Tale of Multiple (den)Cities"
+
+This document is a call for participation in the initiative "Towards Active Diffusion: A Tale of Multiple (den)Cities" (2023-AD). The work will characterize mathematical formalisms and computational applications of Active Inference and Diffusion Models, and explore relevant applications.
+
+Implication: The document states the 2023-AD mission: characterizing mathematical formalisms and computational applications of Active Inference and Diffusion Models.
+
+Paper: https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDiffusion067.html

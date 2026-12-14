@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/Frontier_Studio",
+    "full_text": "https://docxology.github.io/media/papers/2026_FrontierHandbook/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FrontierHandbook",
+    "pdf": "https://zenodo.org/api/records/24690128/files/Frontier_Studio_Player_Handbook-0.1.0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--frontier_studio.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_FrontierHandbook/images/cover.webp",
+      "papers/2026_FrontierHandbook/images/highlight-1.webp",
+      "papers/2026_FrontierHandbook/images/highlight-2.webp",
+      "papers/2026_FrontierHandbook/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Frontier Handbook",
+      "caption": "Cover page",
+      "path": "papers/2026_FrontierHandbook/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of The Frontier Handbook",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_FrontierHandbook/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 27 of The Frontier Handbook",
+        "caption": "Page screenshot · page 27",
+        "path": "papers/2026_FrontierHandbook/images/highlight-2.webp",
+        "source_page": 27
+      },
+      {
+        "alt": "Page 53 of The Frontier Handbook",
+        "caption": "Page screenshot · page 53",
+        "path": "papers/2026_FrontierHandbook/images/highlight-3.webp",
+        "source_page": 53
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_FrontierHandbook/images/cover.webp": "Cover page of The Frontier Handbook",
+      "papers/2026_FrontierHandbook/images/highlight-1.webp": "Page 2 of The Frontier Handbook",
+      "papers/2026_FrontierHandbook/images/highlight-2.webp": "Page 27 of The Frontier Handbook",
+      "papers/2026_FrontierHandbook/images/highlight-3.webp": "Page 53 of The Frontier Handbook"
+    },
+    "hashtags": [
+      "#Computational",
+      "#InteractiveNarrative",
+      "#PlayerHandbook",
+      "#Storybook"
+    ],
+    "implications": "Implication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Frontier%20Handbook%0A%0AAn%20illustrated%20player%20handbook%20for%20Frontier%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Frontier%20Handbook%0A%0AAn%20illustrated%20player%20handbook%20for%20Frontier%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio"
+    },
+    "platforms": {
+      "bluesky": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio",
+      "linkedin": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nImplication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio",
+      "mastodon": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio",
+      "x": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio"
+    },
+    "post": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nImplication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio",
+    "short_post": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio",
+    "summary": "An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).",
+      "Players can switch at any moment via V, keys 1–3, or gamepad without altering world state, while browser local storage persists session progress.",
+      "The Studio workshop exposes modular tabs for Creatures, Moves, Dialogue and events, Encounters, Art, Sound, and Rules and Look."
+    ],
+    "keywords": [
+      "interactive narrative",
+      "player handbook",
+      "storybook",
+      "browser games"
+    ],
+    "methods": [
+      "Five-stage exploration reveal scale — Explains how per-tile familiarity advances through five named perceptual stages (Unseen, Sketch, Mono, Spectrum, Metallic) starting at thresholds 0, 0.15, 0.4, 0.6, and 0.85.",
+      "Simultaneous three-camera player navigation and workshop guide — Documents switching seamlessly among top-down, chase, and first-person views over one shared world state and introduces the Studio workshops for authoring creatures, moves, dialogue, and look."
+    ],
+    "related_software": [],
+    "type": "Book"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Mendez, Pru"
+    ],
+    "citation_key": "Friedman2026FrontierHandbook245",
+    "doi": "10.5281/zenodo.24690127",
+    "doi_url": "https://doi.org/10.5281/zenodo.24690127",
+    "domain_name": "Computational",
+    "num": 245,
+    "title": "The Frontier Handbook",
+    "type": "Book",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

@@ -1,0 +1,7 @@
+Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+
+The Generative Research Team (GRT) is a synthesis of human, computational, and informational entities that employs Active Inference, systems engineering, and cognitive security to explore research topics. Roles within the GRT are modular and composable, allowing for flexible resource and attention allocation. The GRT can be designed to address various areas of concern such as Research, Peer Review, Funding, Communication, Cryptography, and more, using implementations that blend human and computational capacities. Tools like Active Blockference and cadCAD, along with Cognitive Security concepts like Narrative Information Management (NIM) and Verifiable Information Ecosystem (VIE), ensure situational awareness and reliability in research trajectories.
+
+Implication: The authors found it preferable to split browsing/gathering and curation across two agents rather than one agent doing all tasks.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html

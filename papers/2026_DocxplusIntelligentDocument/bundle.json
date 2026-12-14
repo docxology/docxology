@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/docxplus",
+    "full_text": "https://docxology.github.io/media/papers/2026_DocxplusIntelligentDocument/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_DocxplusIntelligentDocument",
+    "pdf": "https://docxology.github.io/media/papers/2026_DocxplusIntelligentDocument/manuscript.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--docxplus.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_DocxplusIntelligentDocument/images/cover.webp",
+      "papers/2026_DocxplusIntelligentDocument/images/highlight-1.webp",
+      "papers/2026_DocxplusIntelligentDocument/images/highlight-2.webp",
+      "papers/2026_DocxplusIntelligentDocument/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of docxplus — the Intelligent Document Container",
+      "caption": "Cover page",
+      "path": "papers/2026_DocxplusIntelligentDocument/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of docxplus — the Intelligent Document Container",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_DocxplusIntelligentDocument/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 9 of docxplus — the Intelligent Document Container",
+        "caption": "Page screenshot · page 9",
+        "path": "papers/2026_DocxplusIntelligentDocument/images/highlight-2.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Page 17 of docxplus — the Intelligent Document Container",
+        "caption": "Page screenshot · page 17",
+        "path": "papers/2026_DocxplusIntelligentDocument/images/highlight-3.webp",
+        "source_page": 17
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_DocxplusIntelligentDocument/images/cover.webp": "Cover page of docxplus — the Intelligent Document Container",
+      "papers/2026_DocxplusIntelligentDocument/images/highlight-1.webp": "Page 2 of docxplus — the Intelligent Document Container",
+      "papers/2026_DocxplusIntelligentDocument/images/highlight-2.webp": "Page 9 of docxplus — the Intelligent Document Container",
+      "papers/2026_DocxplusIntelligentDocument/images/highlight-3.webp": "Page 17 of docxplus — the Intelligent Document Container"
+    },
+    "hashtags": [
+      "#Computational",
+      "#OOXML",
+      "#DOCX",
+      "#OpenPackagingConventions"
+    ],
+    "implications": "Implication: In the reference dossier, all 5 modules across all 4 sealing lineages extracted and verified, and the container passed OPC conformance.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=docxplus%20%E2%80%94%20the%20Intelligent%20Document%20Container%0A%0AA%20standards-first%20reference%20implementation%20of%20a%20byte-valid%20OOXML.docx%20that%20also%20carries%20a%20modular%2C%20Ed25519-signed%2C%20AES-256-GCM-encrypted%20intelligence%20layer%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DocxplusIntelligentDocumentContainer212.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DocxplusIntelligentDocumentContainer212.html",
+      "x": "https://twitter.com/intent/tweet?text=docxplus%20%E2%80%94%20the%20Intelligent%20Document%20Container%0A%0AA%20standards-first%20reference%20implementation%20of%20a%20byte-valid%20OOXML.docx%20that%20also%20carries%20a%20modular%2C%20Ed25519-signed%2C%20AES-256-GCM-encrypted%20intelligence%20layer%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DocxplusIntelligentDocumentContainer212.html"
+    },
+    "platforms": {
+      "bluesky": "docxplus — the Intelligent Document Container\n\nA standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer…\n\nhttps://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html",
+      "linkedin": "docxplus — the Intelligent Document Container\n\nA standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend.\n\nImplication: In the reference dossier, all 5 modules across all 4 sealing lineages extracted and verified, and the container passed OPC conformance.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html\n\nCode: https://github.com/docxology/docxplus",
+      "mastodon": "docxplus — the Intelligent Document Container\n\nA standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html\n\nCode: https://github.com/docxology/docxplus",
+      "x": "docxplus — the Intelligent Document Container\n\nA standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted…\n\nhttps://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html"
+    },
+    "post": "docxplus — the Intelligent Document Container\n\nA standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend.\n\nImplication: In the reference dossier, all 5 modules across all 4 sealing lineages extracted and verified, and the container passed OPC conformance.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html\n\nCode: https://github.com/docxology/docxplus",
+    "short_post": "docxplus — the Intelligent Document Container\n\nA standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer…\n\nhttps://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html",
+    "summary": "A standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "In the reference dossier, all 5 modules across all 4 sealing lineages extracted and verified, and the container passed OPC conformance.",
+      "Carrying a 14-file, 9-directory project tree into both .docx and .odt containers, all 18 of 18 round-trip invariants held, with byte-identical packed payloads between profiles.",
+      "The round-trip harness found that packing followed symbolic links, embedding link targets such as an SSH key; symlinks are now refused by default.",
+      "The chi-squared detector flags fully embedded sealed (ciphertext) carriers but does not detect unsealed low-entropy payloads at any fill rate.",
+      "Fourteen adversarial review cycles closed 88 confirmed findings, and a sample-pair analysis estimator was withdrawn after proving mis-scaled by roughly an order of magnitude."
+    ],
+    "keywords": [
+      "OOXML",
+      "DOCX",
+      "Open Packaging Conventions",
+      "steganography",
+      "document security",
+      "reproducible research"
+    ],
+    "methods": [
+      "Dual-contract design: OPC/ODF surface contract plus signed intelligence manifest — A single archive is both a conforming .docx/.odt and a carrier of typed payload modules indexed by an Ed25519-signed manifest.",
+      "Per-module sealing (Argon2id/Scrypt + AES-256-GCM, X25519, Shamir k-of-n, decoys) — Payloads are sealed individually rather than encrypting the whole package, with slot names bound as AES-GCM additional authenticated data.",
+      "Five spec-sanctioned transport channels incl. LSB steganography — Implements custom XML parts, auxiliary package parts, custom document properties, MCE choice blocks, and LSB embedding in displayed images.",
+      "Merkle-tree provenance with composite surface digest and transparency log — Signs a Merkle root over modules together with a digest of every part, content type and relationship; attestations go into a log anchored by a signed tree head.",
+      "Mock-free test harness, project round-trip, chi-squared steganalysis and red-team review — Evaluated with 467 mock-free tests at a 90% coverage gate, an in-tree chi-squared LSB detector, a project round-trip harness, and 14 adversarial review cycles."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026DocxplusIntelligentDocumentContainer212",
+    "doi": "10.5281/zenodo.21983948",
+    "doi_url": "https://doi.org/10.5281/zenodo.21983948",
+    "domain_name": "Computational",
+    "num": 212,
+    "title": "docxplus — the Intelligent Document Container",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/green_line",
+    "full_text": "https://docxology.github.io/media/papers/2026_GreenLine/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GreenLine",
+    "pdf": "https://docxology.github.io/media/papers/2026_GreenLine/green_line_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--green_line.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GreenLine/images/cover.webp",
+      "papers/2026_GreenLine/images/highlight-1.webp",
+      "papers/2026_GreenLine/images/highlight-2.webp",
+      "papers/2026_GreenLine/images/highlight-3.webp",
+      "papers/2026_GreenLine/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Green Line: a capacity-under-development instrument",
+      "caption": "Cover page",
+      "path": "papers/2026_GreenLine/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Green Line: a capacity-under-development instrument, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_GreenLine/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Page 2 of Green Line: a capacity-under-development instrument",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GreenLine/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 5 of Green Line: a capacity-under-development instrument",
+        "caption": "Page screenshot · page 5",
+        "path": "papers/2026_GreenLine/images/highlight-3.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Page 10 of Green Line: a capacity-under-development instrument",
+        "caption": "Page screenshot · page 10",
+        "path": "papers/2026_GreenLine/images/highlight-4.webp",
+        "source_page": 10
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GreenLine/images/cover.webp": "Cover page of Green Line: a capacity-under-development instrument",
+      "papers/2026_GreenLine/images/highlight-1.webp": "Figure from Green Line: a capacity-under-development instrument, page 1",
+      "papers/2026_GreenLine/images/highlight-2.webp": "Page 2 of Green Line: a capacity-under-development instrument",
+      "papers/2026_GreenLine/images/highlight-3.webp": "Page 5 of Green Line: a capacity-under-development instrument",
+      "papers/2026_GreenLine/images/highlight-4.webp": "Page 10 of Green Line: a capacity-under-development instrument"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#Governance",
+      "#Apprenticeship"
+    ],
+    "implications": "Implication: A read returns one of four staged statuses describing marker coverage at a review date, explicitly not competence, mastery or permission.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Green%20Line%3A%20a%20capacity-under-development%20instrument%0A%0AA%20capacity-under-development%20instrument%3A%20the%20green%20line%20of%20the%20docxology%20line-set.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GreenLineCapacityUnder220.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fgreen_line",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GreenLineCapacityUnder220.html",
+      "x": "https://twitter.com/intent/tweet?text=Green%20Line%3A%20a%20capacity-under-development%20instrument%0A%0AA%20capacity-under-development%20instrument%3A%20the%20green%20line%20of%20the%20docxology%20line-set.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GreenLineCapacityUnder220.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fgreen_line"
+    },
+    "platforms": {
+      "bluesky": "Green Line: a capacity-under-development instrument\n\nA capacity-under-development instrument: the green line of the docxology line-set.\n\nhttps://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html\n\nhttps://github.com/docxology/green_line",
+      "linkedin": "Green Line: a capacity-under-development instrument\n\nA capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry. Observations phrased as certification or credential language are staged aside with a note, never scored. It measures what is still growing — never competence, mastery, or virtue.\n\nImplication: A read returns one of four staged statuses describing marker coverage at a review date, explicitly not competence, mastery or permission.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html\n\nCode: https://github.com/docxology/green_line",
+      "mastodon": "Green Line: a capacity-under-development instrument\n\nA capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html\n\nCode: https://github.com/docxology/green_line",
+      "x": "Green Line: a capacity-under-development instrument\n\nA capacity-under-development instrument: the green line of the docxology line-set.\n\nhttps://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html\n\nhttps://github.com/docxology/green_line"
+    },
+    "post": "Green Line: a capacity-under-development instrument\n\nA capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry. Observations phrased as certification or credential language are staged aside with a note, never scored. It measures what is still growing — never competence, mastery, or virtue.\n\nImplication: A read returns one of four staged statuses describing marker coverage at a review date, explicitly not competence, mastery or permission.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html\n\nCode: https://github.com/docxology/green_line",
+    "short_post": "Green Line: a capacity-under-development instrument\n\nA capacity-under-development instrument: the green line of the docxology line-set.\n\nhttps://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html\n\nhttps://github.com/docxology/green_line",
+    "summary": "A capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry. Observations phrased as certification or credential language are staged aside with a note, never scored. It measures what is still growing — never competence, mastery, or virtue."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "A read returns one of four staged statuses describing marker coverage at a review date, explicitly not competence, mastery or permission.",
+      "In the worked example, one applied record reads STAGED and the rest NEEDS_MARKER, so the overall status is NEEDS_MARKER.",
+      "Adding a 'certified as expert' observation leaves the read unchanged because certification language is staged aside rather than scored.",
+      "The author states the limit that a read describes marker declarations, not verified practice or skill growth.",
+      "The author notes counter-signal detection is lexical, so an innocently phrased resume-shaped record passes intake."
+    ],
+    "keywords": [
+      "active inference",
+      "governance",
+      "apprenticeship",
+      "growth records",
+      "capacity under development",
+      "open science"
+    ],
+    "methods": [
+      "Three-stage read: intake, tag-intersection matching, status projection — Self-declared observations are normalized fail-closed, matched to growth records whose tags intersect the attempt's tags, then projected into present/missing/stale marker surfaces.",
+      "Formal definitions of growth records, freshness windows and aggregation — Defines growth records, cultivation attempts, freshness relative to a review date and window, a finding rule, and an aggregation rule over four statuses.",
+      "Lexical counter-signal staging of certification/credential language — Observations labeled with certification, credential or resume language are set aside with a note and not counted toward any marker surface.",
+      "Canonical serialization pinned by SHA-256 digests (pure stdlib package) — Each read is a pure function of attempt, registry and review config, serialized canonically and pinned by a SHA-256 digest of reading and registry."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GreenLineCapacityUnder220",
+    "doi": "10.5281/zenodo.24069456",
+    "doi_url": "https://doi.org/10.5281/zenodo.24069456",
+    "domain_name": "Computational",
+    "num": 220,
+    "title": "Green Line: a capacity-under-development instrument",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

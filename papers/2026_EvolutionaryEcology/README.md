@@ -44,7 +44,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24522521](https://doi.org/10.5281/zenodo.24522521)
 - Artifact DOI: [10.5281/zenodo.24522522](https://doi.org/10.5281/zenodo.24522522)
 - Zenodo record: [https://zenodo.org/records/24522522](https://zenodo.org/records/24522522)
+- Historical local PDF: [fep_evolution-0.1.0.pdf](https://docxology.github.io/media/papers/2026_EvolutionaryEcology/fep_evolution-0.1.0.pdf)
 - Current PDF (Zenodo, version 0.1.0): [fep_evolution-0.1.0.pdf](https://zenodo.org/api/records/24522522/files/fep_evolution-0.1.0.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: f0ba39cf43565b5a48aa2bd3f4f1512389893bab9043a2805382e0d000d883e7
 
@@ -56,3 +58,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

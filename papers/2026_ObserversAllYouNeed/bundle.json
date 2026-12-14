@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-13T23:57:06Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ObserversAllYouNeed",
+    "pdf": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
+    "pdf_source": "remote",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ObserversAllYouNeed/images/cover.webp",
+      "papers/2026_ObserversAllYouNeed/images/highlight-1.webp",
+      "papers/2026_ObserversAllYouNeed/images/highlight-2.webp",
+      "papers/2026_ObserversAllYouNeed/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Observers are all you need",
+      "caption": "Cover page",
+      "path": "papers/2026_ObserversAllYouNeed/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Observers are all you need",
+        "caption": "Highlight figure",
+        "path": "papers/2026_ObserversAllYouNeed/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Observers are all you need",
+        "caption": "Highlight figure",
+        "path": "papers/2026_ObserversAllYouNeed/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Observers are all you need",
+        "caption": "Highlight figure",
+        "path": "papers/2026_ObserversAllYouNeed/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ObserversAllYouNeed/images/cover.webp": "Cover page of Observers are all you need",
+      "papers/2026_ObserversAllYouNeed/images/highlight-1.webp": "Figure from Observers are all you need",
+      "papers/2026_ObserversAllYouNeed/images/highlight-2.webp": "Figure from Observers are all you need",
+      "papers/2026_ObserversAllYouNeed/images/highlight-3.webp": "Figure from Observers are all you need"
+    },
+    "hashtags": [
+      "#Computational",
+      "#EmergentSpacetime",
+      "#QuantumGravity",
+      "#HolographicPrinciple"
+    ],
+    "implications": "Implication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Observers%20are%20all%20you%20need%0A%0AObserver%20Patch%20Holography%20models%20finite%20observer%20patches%20that%20retain%20records%2C%20compare%20overlap%20readbacks%20and%20repair%20disagreement.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ObserversAreAllYou235.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ObserversAreAllYou235.html",
+      "x": "https://twitter.com/intent/tweet?text=Observers%20are%20all%20you%20need%0A%0AObserver%20Patch%20Holography%20models%20finite%20observer%20patches%20that%20retain%20records%2C%20compare%20overlap%20readbacks%20and%20repair%20disagreement.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ObserversAreAllYou235.html"
+    },
+    "platforms": {
+      "bluesky": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.\n\nhttps://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+      "linkedin": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.\n\nImplication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+      "mastodon": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+      "x": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.\n\nhttps://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html"
+    },
+    "post": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.\n\nImplication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+    "short_post": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.\n\nhttps://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+    "summary": "Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
+      "On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.",
+      "Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises."
+    ],
+    "keywords": [
+      "Emergent spacetime",
+      "Quantum gravity",
+      "Holographic principle",
+      "Observer-centric physics",
+      "Information-theoretic foundations",
+      "Emergent gravity",
+      "Entanglement entropy",
+      "Einstein equations derivation",
+      "Lorentz invariance emergence",
+      "Modular Hamiltonian",
+      "Modular flow",
+      "Null surfaces",
+      "Measurement problem",
+      "Born rule",
+      "Quantum information",
+      "Quantum Markov property",
+      "Algebraic quantum field theory",
+      "Operator algebras",
+      "Cosmological constant problem",
+      "de Sitter space",
+      "Horizon entropy",
+      "Cosmic horizons",
+      "Holographic cosmology",
+      "Black hole information paradox",
+      "Hawking radiation",
+      "Event horizons",
+      "Edge modes",
+      "Entanglement wedge",
+      "Gauge symmetry emergence",
+      "Standard Model structure",
+      "Tannaka–Krein reconstruction",
+      "Doplicher–Roberts reconstruction",
+      "Massless gauge bosons",
+      "Dark matter phenomenology",
+      "MOND",
+      "Emergent dark matter",
+      "Galaxy rotation curves",
+      "Observer-dependent reality",
+      "No global wavefunction",
+      "Relational physics",
+      "Foundations of quantum mechanics",
+      "Foundations of spacetime",
+      "Observer-based ontology",
+      "First-person perspective",
+      "Hard problem of consciousness",
+      "Information and consciousness"
+    ],
+    "methods": [
+      "Finite observer-patch carrier and consensus-repair formalism — Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.",
+      "Machine-checked conditional theorem chain and interval diagnostics — Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Mueller, Bernhard",
+      "Poneder, Mario",
+      "Osika, Alexander",
+      "Xue, Kai",
+      "Cassie, Ben",
+      "Nguyen, Peter",
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ObserversAreAllYou235",
+    "doi": "10.5281/zenodo.18288113",
+    "doi_url": "https://doi.org/10.5281/zenodo.18288113",
+    "domain_name": "Computational",
+    "num": 235,
+    "title": "Observers are all you need",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

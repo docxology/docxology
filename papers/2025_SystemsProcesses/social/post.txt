@@ -1,0 +1,7 @@
+Systems Processes, Active Inference, and Beyond
+
+Slides for a session at "Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale", an online event in September 2025.
+
+Implication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html

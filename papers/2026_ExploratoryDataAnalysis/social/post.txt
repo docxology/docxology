@@ -1,0 +1,9 @@
+Exploratory Data Analysis: A Reproducible Notebook Template
+
+Exploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them. This paper presents the computational-notebook exemplar of the Research Project Template an interactive walkthrough notebook (projects/templates/template_eda_notebook/notebooks/eda_walkthrough.ipynb) that imports a small, fully-tested EDA library rather than carrying logic in its We ship a deterministic dataset (data/measurements.csv) with a designed correlation structure and a handful of missing values, then load, clean summarize, correlate, and visualize it entirely through tested functions in src/eda/.
+
+Implication: With the shipped data, four rows with missing values are removed, leaving a complete-case dataset.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html
+
+Code: https://github.com/docxology/template_eda_notebook

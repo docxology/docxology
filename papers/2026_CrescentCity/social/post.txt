@@ -1,0 +1,9 @@
+Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast
+
+This manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton, 1979b).
+
+Implication: Argues that Crescent City is an emergent place in which Space, Time, People and Ideas continually alter one another.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html
+
+Code: https://github.com/docxology/crescent_city

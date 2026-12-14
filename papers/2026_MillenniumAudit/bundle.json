@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/millennium_audit",
+    "full_text": "https://docxology.github.io/media/papers/2026_MillenniumAudit/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_MillenniumAudit",
+    "pdf": "https://zenodo.org/api/records/22243473/files/Millennium_Audit_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--millennium_audit.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_MillenniumAudit/images/cover.webp",
+      "papers/2026_MillenniumAudit/images/highlight-1.webp",
+      "papers/2026_MillenniumAudit/images/highlight-2.webp",
+      "papers/2026_MillenniumAudit/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+      "caption": "Cover page",
+      "path": "papers/2026_MillenniumAudit/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_MillenniumAudit/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 6 of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+        "caption": "Page screenshot · page 6",
+        "path": "papers/2026_MillenniumAudit/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Page 12 of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+        "caption": "Page screenshot · page 12",
+        "path": "papers/2026_MillenniumAudit/images/highlight-3.webp",
+        "source_page": 12
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_MillenniumAudit/images/cover.webp": "Cover page of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+      "papers/2026_MillenniumAudit/images/highlight-1.webp": "Page 2 of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+      "papers/2026_MillenniumAudit/images/highlight-2.webp": "Page 6 of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+      "papers/2026_MillenniumAudit/images/highlight-3.webp": "Page 12 of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)"
+    },
+    "hashtags": [
+      "#Other",
+      "#Lean4",
+      "#FormalVerification",
+      "#MillenniumPrizeProblems"
+    ],
+    "implications": "Implication: The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Forensic%20Audit%20of%20the%20MillenniumLean%20Clay-Proof%20Package%20%28AIX%20Global%29%0A%0AThis%20deposited%20report%20audits%20the%20MillenniumLean%20package%27s%20claims%20about%20six%20Clay%20Millennium%20Problems.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ForensicAuditMillenniumLeanClay215.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ForensicAuditMillenniumLeanClay215.html",
+      "x": "https://twitter.com/intent/tweet?text=Forensic%20Audit%20of%20the%20MillenniumLean%20Clay-Proof%20Package%20%28AIX%20Global%29%0A%0AThis%20deposited%20report%20audits%20the%20MillenniumLean%20package%27s%20claims%20about%20six%20Clay%20Millennium%20Problems.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ForensicAuditMillenniumLeanClay215.html"
+    },
+    "platforms": {
+      "bluesky": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)\n\nThis deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.\n\nhttps://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html",
+      "linkedin": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)\n\nThis deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit.\n\nImplication: The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html\n\nCode: https://github.com/docxology/millennium_audit",
+      "mastodon": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)\n\nThis deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html\n\nCode: https://github.com/docxology/millennium_audit",
+      "x": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)\n\nThis deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.\n\nhttps://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html"
+    },
+    "post": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)\n\nThis deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit.\n\nImplication: The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html\n\nCode: https://github.com/docxology/millennium_audit",
+    "short_post": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)\n\nThis deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.\n\nhttps://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html",
+    "summary": "This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit."
+  },
+  "structured": {
+    "domain_name": "Other",
+    "findings": [
+      "The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems.",
+      "The author's stated verdict is that the package resolves none of the six problems; this remains an attributed audit conclusion."
+    ],
+    "keywords": [
+      "lean-4",
+      "formal-verification",
+      "millennium-prize-problems",
+      "claim-audit",
+      "adversarial-review",
+      "evidence-first"
+    ],
+    "methods": [
+      "Pinned-package source and theorem-statement audit — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "Itemized source quotes and probe reports — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+    ],
+    "related_software": [],
+    "type": "Report"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ForensicAuditMillenniumLeanClay215",
+    "doi": "10.5281/zenodo.22243472",
+    "doi_url": "https://doi.org/10.5281/zenodo.22243472",
+    "domain_name": "Other",
+    "num": 215,
+    "title": "Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)",
+    "type": "Report",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

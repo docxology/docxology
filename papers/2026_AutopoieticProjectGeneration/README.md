@@ -41,18 +41,7 @@
 > - graph), 493 tests exercise both fixed ground-truth
 > checks and Hypothesis-driven property invariants at 96.28% branch
 > coverage, with an explicit negative control per domain distinguishing the
-> real kernel from a deliberately-wrong one.
->
-> Generation pipeline
->
-> Grammar product space
->
-> - Domain count: 5
-> - Effective product size: 45
-> - Total product size: 360
-> - Reserved slots: 3 (figure_profile, qr_profile, integrity_profile)
-> - Grammar hash: f84a8f9dbcb18e37
-> - Tests: 493 · Coverage: 96.28%
+> real kernel from a deliberately-wrong one. …
 
 ## Keywords
 
@@ -93,3 +82,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

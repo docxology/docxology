@@ -45,3 +45,12 @@
 ### Related Papers
 - [2025_Thoughtseeds](../2025_Thoughtseeds/)
 - [2026_FocusedAttentionMeditation](../2026_FocusedAttentionMeditation/)
+
+## Repository Context
+
+- Volatile repository totals are generated: [reports/current_counts.md](../../reports/current_counts.md) · [data/current-counts.json](../../data/current-counts.json)
+- Canonical catalog: [pages/BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md)
+- Folder rules: [papers/AGENTS.md](../AGENTS.md)
+- Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

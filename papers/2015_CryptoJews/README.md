@@ -10,7 +10,7 @@
 
 ## Abstract
 
-> This commentary critiques Nogueiro et al. (2015), who used Y chromosome and mitochondrial DNA haplotype data from contemporary Iberian and non-Iberian populations to explore a diagnostic genetic signature of Portuguese "crypto-Jews." The authors identify two main weaknesses: (1) the matrilineal and patrilineal markers reviewed are methodologically inadequate as "reliable Jewish ancestry predictors" due to haplotype polyphyly and molecular clock ambiguity — many ostensibly "Jewish" haplotypes are
+> This commentary critiques Nogueiro et al. (2015), who used Y chromosome and mitochondrial DNA haplotype data from contemporary Iberian and non-Iberian populations to explore a diagnostic genetic signature of Portuguese "crypto-Jews." …
 
 ## Keywords
 
@@ -45,3 +45,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

@@ -1,0 +1,9 @@
+Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations
+
+Sparse waypoint analysis is privacy-sensitive: it must separate movement from irregular reporting, missingness, spatial coarsening, and corruption while preserving uncertainty about hidden location. Active FractalRabbit provides a controlled, artifact-bound benchmark whose headline lane uses a deterministic project-local synthetic FractalRabbit-format fixture; a separately retained lane exercises pinned open-source software from the National Security Agency as an independent simulator surface.
+
+Implication: On the synthetic fixture, soft Bayesian marginalization beats a hard point estimate as emissions degrade: 0 nats at a clean channel to 0.739 nats at flip probability 0.400 on the primary draw, with a mean of 0.495 nats.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSyntheticBenchmark195.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
