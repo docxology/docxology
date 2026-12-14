@@ -30,19 +30,19 @@ from that computation.
 | --- | --- | --- | --- |
 | Persistent identifier | 240 / 257 | 93% | Resolve a DOI instead of trusting a live URL. |
 | Public archive | 198 / 257 | 77% | Fetch a deposited copy from a third-party archive. |
-| Open full text | 236 / 257 | 92% | Read the full text without a paywall or request. |
+| Open full text | 238 / 257 | 93% | Read the full text without a paywall or request. |
 | Source documents | 257 / 257 | 100% | Inspect the working folder behind the entry. |
 | Executable code | 117 / 257 | 46% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 257 / 257 | 100% | Parse structured guidance without scraping prose. |
 
-Mean score 5.078 of 6.
+Mean score 5.086 of 6.
 
 ## Bands
 
 | Band | Works | Share | Meaning |
 | --- | --- | --- | --- |
-| independently reproducible | 197 | 77% | Code, archive, and text are all reachable without contacting the author. |
-| independently checkable | 51 | 20% | Enough is public to confirm the record and read the argument. |
+| independently reproducible | 198 | 77% | Code, archive, and text are all reachable without contacting the author. |
+| independently checkable | 50 | 19% | Enough is public to confirm the record and read the argument. |
 | citable only | 9 | 4% | The record resolves, but little beyond it is machine-checkable. |
 | unverified | 0 | 0% | Nothing here is independently checkable from this site alone. |
 

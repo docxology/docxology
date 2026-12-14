@@ -1,13 +1,13 @@
 # Current Source Coverage
 
-Generated: `2026-12-14T02:29:33Z`
+Generated: `2026-12-14T06:13:31Z`
 
 This report records legitimate bibliography coverage gaps explicitly. A gap is not evidence that a work is invalid; it identifies what is or is not available in the repository projection.
 
 ## Summary
 
 - no_paper_folder: `0`
-- no_full_text: `21`
+- no_full_text: `19`
 - no_doi: `17`
 - no_canonical_url: `2`
 - non_paper_record: `26`
@@ -57,7 +57,6 @@ This report records legitimate bibliography coverage gaps explicitly. A gap is n
 | Friedman2026StepByStepActiveInference243 | Course | non_paper_record | legitimate_gap |
 | Friedman2026FrontierHandbook245 | Book | non_paper_record | legitimate_gap |
 | Friedman2026PersistenceLinkageModel253 | Paper | no_full_text | legitimate_gap |
-| Friedman2026EntomologyTechnologyEntoTechQuantitative258 | Report | no_full_text, non_paper_record | legitimate_gap |
-| Friedman2026AgenticEnergyInformationLedger259 | Paper | no_full_text | needs_review |
+| Friedman2026EntomologyTechnologyEntoTechQuantitative258 | Report | non_paper_record | legitimate_gap |
 | Friedman2026RecognizingMindWanderingComputational260 | Paper | no_full_text | needs_review |
 | Friedman2026ReproducibleMultiPhaseLiterature261 | Paper | no_full_text, no_doi | needs_review |
