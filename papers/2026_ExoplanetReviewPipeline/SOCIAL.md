@@ -23,10 +23,16 @@ Code: https://github.com/docxology/template_advanced_literature_review
 ## Alt text
 
 - `papers/2026_ExoplanetReviewPipeline/images/cover.webp` — Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
 
 ## Images
 
 - `papers/2026_ExoplanetReviewPipeline/images/cover.webp` — Cover page
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Highlight figure
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Highlight figure
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Highlight figure
 
 ## Structured
 
