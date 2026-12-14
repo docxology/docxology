@@ -204,6 +204,24 @@
         9646
       ]
     },
+    "2026_FieldShifter": {
+      "relation": "catalog_mention",
+      "note": "Page 15 lists 'William-Blake' as one research-field category in a field-shifter inventory, not as a Blake citation or subject.",
+      "full_text_sha256": "d3fb8b99e5e5634f434df8cdcca014f83fd166ede9a2b11beec12c4c5b73d63d",
+      "evidence_lines": [
+        525
+      ]
+    },
+    "2026_FOLIO": {
+      "relation": "discussion",
+      "note": "The contraries section cites Blake's Milton, plate 40, lines 32-36 (E142) as a literary motivation and lists the Erdman edition in its references.",
+      "full_text_sha256": "fe1ca9bfcb29d1132e92ddb48d5e54440509cd6a16b32a2d0d10725402bcf38d",
+      "evidence_lines": [
+        587,
+        589,
+        5003
+      ]
+    },
     "2026_FourfoldVision": {
       "relation": "title",
       "note": "William Blake is an explicit subject in the publication title and text.",
