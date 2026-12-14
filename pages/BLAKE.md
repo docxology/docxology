@@ -8,7 +8,7 @@ Explore the [Art gallery](https://danielarifriedman.com/art.html) and the [Syner
 
 This pathway references the existing bibliography identities. Citation DOIs identify the curated work; version DOIs and Zenodo record links identify a particular deposited artifact. A concept DOI may resolve to a newer version. An absent version label means the API did not supply one; consult the record page.
 
-The current scan covers **253 catalog works** and **232 local full texts**: **8 Blake-titled works**, **16 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
+The current scan covers **253 catalog works** and **235 local full texts**: **8 Blake-titled works**, **18 additional William Blake text matches**, and **0 unclassified matches**. These are indexing counts, not counts of papers read.
 
 ## Core treatments
 
@@ -46,9 +46,11 @@ The relation describes the located passage, including short quotations, referenc
 | [Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision](../works/Friedman2026ActiveInferenceAsMeta227.html) | Section 3.15 and references cite Before Pragmatism and Synthesis of Agent and Niche as conceptual context. | [text, line 326](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceAs/full_text.md?plain=1#L326) |
 | [Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)](../works/Friedman2026CognitiveIntegrityFrameworkFormal005.html) | The front-matter epigraph attributes Mental Fight and Sword lines to William Blake. This classifies the located attribution without independently validating the quotation source. | [text, line 815](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrity/full_text.md?plain=1#L815) |
 | [Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon](../works/Friedman2026EntomologicalLawFieldMap183.html) | Closing discussion quotes One law for the lion and ox; reference lists The Marriage of Heaven and Hell (1790). | [text, line 1160](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/full_text.md?plain=1#L1160) |
+| [FOLIO for Exact Citation and Traceable Review](../works/Friedman2026FOLIOExactCitationTraceable247.html) | The contraries section cites Blake's Milton, plate 40, lines 32-36 (E142) as a literary motivation and lists the Erdman edition in its references. | [text, line 587](https://github.com/docxology/docxology/blob/main/papers/2026_FOLIO/full_text.md?plain=1#L587) |
+| [FieldShifter: Directed research transfer across 31 fields](../works/Friedman2026FieldShifterDirectedResearchTransfer252.html) | Page 15 lists 'William-Blake' as one research-field category in a field-shifter inventory, not as a Blake citation or subject. | [text, line 525](https://github.com/docxology/docxology/blob/main/papers/2026_FieldShifter/full_text.md?plain=1#L525) |
 | [Introduction to Biology: A Generative Approach](../works/Friedman2026IntroductionBiologyGenerativeApproach117.html) | Opening epigraph attributes a quotation about nature and imagination to William Blake. | [text, line 37](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/full_text.md?plain=1#L37) |
 
-The pathway classifies **11 core treatments** and **13 related or peripheral works**. Core classification and title matching are separate fields in the JSON.
+The pathway classifies **11 core treatments** and **15 related or peripheral works**. Core classification and title matching are separate fields in the JSON.
 
 ## Deposited versions and printed DOI discrepancies
 
