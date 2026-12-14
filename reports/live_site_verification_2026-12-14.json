@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:57:13Z",
+  "generated_at": "2026-12-14T20:01:48Z",
   "base_url": "https://danielarifriedman.com/",
   "expected_counts": {
     "works": 258,
@@ -20,34 +20,34 @@
     },
     "html_url": "https://danielarifriedman.com/",
     "deployment_run": {
-      "workflow_run_id": 49351427669,
+      "workflow_run_id": 49375171041,
       "workflow_name": "Deploy bounded GitHub Pages artifact",
       "workflow_path": ".github/workflows/pages.yml",
-      "workflow_url": "https://github.com/docxology/docxology/actions/runs/49351427669",
-      "head_sha": "dd86b010cce7822ca8c4f65ce807f488bdb2e129",
+      "workflow_url": "https://github.com/docxology/docxology/actions/runs/49375171041",
+      "head_sha": "ff025ca57bb6246fa3a16694647ebd71acf64470",
       "head_branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-14T17:44:20Z",
-      "updated_at": "2026-12-14T17:54:05Z"
+      "created_at": "2026-12-14T19:39:14Z",
+      "updated_at": "2026-12-14T20:01:24Z"
     }
   },
   "deployment": {
-    "workflow_run_id": 49351427669,
+    "workflow_run_id": 49375171041,
     "workflow_name": "Deploy bounded GitHub Pages artifact",
     "workflow_path": ".github/workflows/pages.yml",
-    "workflow_url": "https://github.com/docxology/docxology/actions/runs/49351427669",
-    "head_sha": "dd86b010cce7822ca8c4f65ce807f488bdb2e129",
+    "workflow_url": "https://github.com/docxology/docxology/actions/runs/49375171041",
+    "head_sha": "ff025ca57bb6246fa3a16694647ebd71acf64470",
     "head_branch": "main",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-14T17:44:20Z",
-    "updated_at": "2026-12-14T17:54:05Z"
+    "created_at": "2026-12-14T19:39:14Z",
+    "updated_at": "2026-12-14T20:01:24Z"
   },
   "deployment_binding": {
     "required": true,
-    "expected_commit": "dd86b010cce7822ca8c4f65ce807f488bdb2e129",
-    "requested_workflow_run_id": 49351427669,
+    "expected_commit": "ff025ca57bb6246fa3a16694647ebd71acf64470",
+    "requested_workflow_run_id": 49375171041,
     "ok": true,
     "checks": {
       "checkout_matches": true,
@@ -60,11 +60,11 @@
       "triggering_run_matches": true
     }
   },
-  "source_commit": "dd86b010cce7822ca8c4f65ce807f488bdb2e129",
+  "source_commit": "ff025ca57bb6246fa3a16694647ebd71acf64470",
   "source_dirty": false,
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
-  "source_tree_sha": "686778f8a74212ff32ab6cef5e68df12ce308e10",
+  "source_tree_sha": "3897cc69c19603304a82fa945e0cfef539a9c88c",
   "deployment_sha_mismatch": false,
   "deployment_pending_reason": "",
   "observed_counts": {
@@ -84,7 +84,7 @@
       "ok": true,
       "status": 200,
       "bytes": 46260,
-      "elapsed_ms": 835,
+      "elapsed_ms": 479,
       "markers": {
         "danielarifriedman.com": true,
         "publications": true,
@@ -94,12 +94,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-b4b4\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-b4b4\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc10071-SJC"
+        "x-served-by": "cache-sjc10065-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -114,7 +114,7 @@
       "ok": true,
       "status": 200,
       "bytes": 419531,
-      "elapsed_ms": 693,
+      "elapsed_ms": 440,
       "markers": {
         "Publications": true,
         "Research Works": true,
@@ -123,12 +123,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-666cb\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-666cb\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000144-SJC"
+        "x-served-by": "cache-sjc10068-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -143,7 +143,7 @@
       "ok": true,
       "status": 200,
       "bytes": 422215,
-      "elapsed_ms": 459,
+      "elapsed_ms": 530,
       "markers": {
         "Software": true,
         "application/ld+json": true,
@@ -155,12 +155,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-67147\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-67147\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000142-SJC"
+        "x-served-by": "cache-sjc10049-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -173,7 +173,7 @@
       "ok": true,
       "status": 200,
       "bytes": 189731,
-      "elapsed_ms": 466,
+      "elapsed_ms": 494,
       "markers": {
         "\"@type\"": true,
         "\"mainEntity\"": true,
@@ -187,12 +187,12 @@
         "software_total": 235
       },
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-2e523\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-2e523\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000124-SJC"
+        "x-served-by": "cache-sjc10066-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -205,7 +205,7 @@
       "ok": true,
       "status": 200,
       "bytes": 11678,
-      "elapsed_ms": 319,
+      "elapsed_ms": 388,
       "markers": {
         "Search": true,
         "search-index.json": true,
@@ -214,12 +214,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-2d9e\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-2d9e\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000093-SJC"
+        "x-served-by": "cache-sjc10052-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -232,7 +232,7 @@
       "ok": true,
       "status": 200,
       "bytes": 57009,
-      "elapsed_ms": 371,
+      "elapsed_ms": 387,
       "markers": {
         "Data Catalog": true,
         "\"@context\"": true,
@@ -242,12 +242,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-deb1\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-deb1\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000130-SJC"
+        "x-served-by": "cache-sjc10040-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -260,7 +260,7 @@
       "ok": true,
       "status": 200,
       "bytes": 293209,
-      "elapsed_ms": 514,
+      "elapsed_ms": 592,
       "markers": {
         "Updates": true,
         "update-card": true,
@@ -269,12 +269,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-47959\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-47959\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc10032-SJC"
+        "x-served-by": "cache-sjc10027-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -287,7 +287,7 @@
       "ok": true,
       "status": 200,
       "bytes": 529,
-      "elapsed_ms": 305,
+      "elapsed_ms": 301,
       "markers": {
         "OpenSearchDescription": true,
         "search.html?q={searchTerms}": true
@@ -295,12 +295,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:45 GMT",
-        "etag": "\"6b202d29-211\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-211\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000086-SJC"
+        "x-served-by": "cache-sjc10051-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -313,7 +313,7 @@
       "ok": true,
       "status": 200,
       "bytes": 480272,
-      "elapsed_ms": 505,
+      "elapsed_ms": 772,
       "markers": {
         "sitemap": true,
         "publications.html": true,
@@ -322,12 +322,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-75410\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-75410\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000102-SJC"
+        "x-served-by": "cache-sjc10071-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -340,7 +340,7 @@
       "ok": true,
       "status": 200,
       "bytes": 14831,
-      "elapsed_ms": 303,
+      "elapsed_ms": 381,
       "markers": {
         "Human search page": true,
         "Data catalog": true,
@@ -349,12 +349,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-39ef\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-39ef\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000084-SJC"
+        "x-served-by": "cache-sjc10053-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -367,7 +367,7 @@
       "ok": true,
       "status": 200,
       "bytes": 3277239,
-      "elapsed_ms": 751,
+      "elapsed_ms": 2990,
       "markers": {
         "\"count\"": true,
         "\"items\"": true,
@@ -380,12 +380,12 @@
       },
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:45 GMT",
-        "etag": "\"6b202d29-3201b7\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-3201b7\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000095-SJC"
+        "x-served-by": "cache-sjc1000096-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -398,7 +398,7 @@
       "ok": true,
       "status": 200,
       "bytes": 184210,
-      "elapsed_ms": 576,
+      "elapsed_ms": 495,
       "markers": {
         "\"works\"": true,
         "\"count\"": true
@@ -411,12 +411,12 @@
         "works": 258
       },
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-2cf92\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:18 GMT",
+        "etag": "\"6b204ad2-2cf92\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc10044-SJC"
+        "x-served-by": "cache-sjc10052-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -429,7 +429,7 @@
       "ok": true,
       "status": 200,
       "bytes": 58855,
-      "elapsed_ms": 754,
+      "elapsed_ms": 496,
       "markers": {
         "\"schema_version\"": true,
         "\"routes\"": true,
@@ -447,12 +447,12 @@
         "agent_works": 258
       },
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-e5e7\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:18 GMT",
+        "etag": "\"6b204ad2-e5e7\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc10080-SJC"
+        "x-served-by": "cache-sjc10028-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -465,7 +465,7 @@
       "ok": true,
       "status": 200,
       "bytes": 34012,
-      "elapsed_ms": 407,
+      "elapsed_ms": 385,
       "markers": {
         "DataCatalog": true,
         "External Link Triage": true,
@@ -477,12 +477,12 @@
       },
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-84dc\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:18 GMT",
+        "etag": "\"6b204ad2-84dc\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000093-SJC"
+        "x-served-by": "cache-sjc10034-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -495,7 +495,7 @@
       "ok": true,
       "status": 200,
       "bytes": 32435,
-      "elapsed_ms": 716,
+      "elapsed_ms": 343,
       "markers": {
         "# Generated Files": true,
         "Rebuild command": true,
@@ -504,12 +504,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-7eb3\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-7eb3\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000086-SJC"
+        "x-served-by": "cache-sjc10047-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -522,7 +522,7 @@
       "ok": true,
       "status": 200,
       "bytes": 875,
-      "elapsed_ms": 786,
+      "elapsed_ms": 347,
       "markers": {
         "Daniel Ari Friedman": true,
         "docxology": true
@@ -530,12 +530,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:45 GMT",
-        "etag": "\"6b202d29-36b\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-36b\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000147-SJC"
+        "x-served-by": "cache-sjc1000113-SJC"
       },
       "error": "",
       "local_exists": true,
@@ -548,7 +548,7 @@
       "ok": true,
       "status": 200,
       "bytes": 394,
-      "elapsed_ms": 395,
+      "elapsed_ms": 445,
       "markers": {
         "Contact:": true,
         "Policy:": true
@@ -556,12 +556,12 @@
       "json_checks": {},
       "observed_counts": {},
       "cache": {
-        "last-modified": "Mon, 14 Dec 2026 17:53:46 GMT",
-        "etag": "\"6b202d2a-18a\"",
+        "last-modified": "Mon, 14 Dec 2026 20:00:17 GMT",
+        "etag": "\"6b204ad1-18a\"",
         "cache-control": "max-age=600",
         "age": "0",
         "x-cache": "MISS",
-        "x-served-by": "cache-sjc1000130-SJC"
+        "x-served-by": "cache-sjc1000122-SJC"
       },
       "error": "",
       "local_exists": true,
