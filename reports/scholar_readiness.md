@@ -170,7 +170,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Collaborative Writing for Catechism-Based Teams](../works/Friedman2021CollaborativeWritingCatechismBased147.html) | individual work | 152916 | pdf_directory_differs_from_abstract |
 | [Reimagining Maps](../works/Friedman2020ReimaginingMaps148.html) | individual work | 725370 | pdf_directory_differs_from_abstract |
 | [Infinite Games for Infinite Teams](../works/Friedman2020InfiniteGamesInfiniteTeams149.html) | individual work | 381535 | pdf_directory_differs_from_abstract |
-| [The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation](../works/Friedman2026MusicNeverStoppedGrateful150.html) | individual work | 4142162 | pdf_directory_differs_from_abstract |
+| [The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation](../works/Friedman2026MusicNeverStoppedGrateful150.html) | individual work | 4142817 | pdf_directory_differs_from_abstract |
 | [A Deterministic Testbed for Self-Organizing Agent-Team Coordination](../works/Friedman2026DeterministicTestbedSelfOrganizing151.html) | individual work | 272080 | pdf_directory_differs_from_abstract |
 | [Recovering LLM-Persona Accuracies from Unlabeled Votes](../works/Friedman2026RecoveringLLMPersonaAccuracies152.html) | individual work | 2270020 | pdf_directory_differs_from_abstract |
 | [The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine](../works/Friedman2026TriplicateDataDrivenLarge153.html) | individual work | 58491 | pdf_directory_differs_from_abstract |
