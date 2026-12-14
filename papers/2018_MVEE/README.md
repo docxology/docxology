@@ -14,15 +14,15 @@
 
 ## Keywords
 
-`MVEE` · `evolutionary theory` · `multilevel evolution` · `phenotypic plasticity` · `eco-evo-devo` · `variational methods` · `multilevel selection` · `open-ended evolution`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Extension of Variational Neuroethology (Ramstead et al. 2017) to evolution** — Builds the proposed MVEE framework by extending VNE toward a general framework for evolutionary studies.
+- **Extension of Variational Neuroethology (Ramstead et al. 2017)** — Builds the proposed MVEE framework by extending VNE toward a general framework for evolutionary studies.
 - **Genotype-Environment-Phenotype tensor representation through time** — Represents evolving systems as a dynamic multiscale G-E-P tensor over time, using only measurable quantities instead of fitness.
 - **Pairing of state models and process models across scales** — Distinguishes predictive state theories (e.g. R = h2S) from algorithmic process theories and combines them via coarse-graining.
 - **Proposed compute-graph (TensorFlow) machine-learning architecture** — Proposes a single integrated ML framework on existing biological data to jointly consider coarse-grained state and process models.
-- **Worked example: 'Pogo Foraging' state/process models across three scales** — Sketches state and process models for one ant colony over a day, a population of colonies over a summer, and populations over intergenerational time.
+- **Worked example: 'Pogo Foraging' state/process models across three** — Sketches state and process models for one ant colony over a day, a population of colonies over a summer, and populations over intergenerational time.
 
 ## Key Findings
 

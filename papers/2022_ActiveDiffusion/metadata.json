@@ -45,12 +45,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Proposed theoretical analysis of formal relations between ActInf and diffusion models",
+      "name": "Proposed theoretical analysis of formal relations between ActInf",
       "description": "The catechism plans (for 2023) an analytical paper and literature review comparing Latent Diffusion Models with belief propagation in Active Inference.",
       "evidence": "Write an analytical paper on the formal relationships between ActInf and DM. Provide a thorough review of the relevant literature on LDM and belief propagation in ActInf."
     },
     {
-      "name": "Proposed integration of diffusion models into the Active Inference formalism",
+      "name": "Proposed integration of diffusion models into the Active",
       "description": "Planned applied work: build on existing implementations and design experiments testing DMs as learned representations within the action-perception loop.",
       "evidence": "we will integrate diffusion models within the active inference formalism, building on top of existing implementations, and devise experiments to test the effectiveness of DMs in learning representations of a dynamic environment within the action-perception loop."
     },

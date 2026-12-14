@@ -19,7 +19,7 @@
 ## Methods
 
 - **Comparative historical review of roadmapping and working-group cases** — Reviews fifteen historical roadmapping and working-group coordination cases alongside seven coordination-gap cases across engineering and scientific communities.
-- **Chartered working-group pilot design with stop rules and conflict-of-interest controls** — Specifies a twelve-month pilot convened by the Active Inference Institute with open membership, a five-member formation floor, recusal provisions, and a self-dissolve rule.
+- **Chartered working-group pilot design with stop rules and** — Specifies a twelve-month pilot convened by the Active Inference Institute with open membership, a five-member formation floor, recusal provisions, and a self-dissolve rule.
 - **Terminology correspondence and implementation comparison protocol** — Tasks the Field Working Group with building a terminology correspondence matrix, an implementation comparison protocol with version pins, and a shared assessment framework.
 
 ## Key Findings

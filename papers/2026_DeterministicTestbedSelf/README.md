@@ -20,7 +20,7 @@
 
 ## Methods
 
-- **Deterministic re-implementation of AutoScientists coordination mechanisms** — Re-implements AutoScientists' mechanisms (confirmation, dead-end registry, effect-size ranking, reorganization, team partitioning) as individually switchable modules.
+- **Deterministic re-implementation of AutoScientists coordination** — Re-implements AutoScientists' mechanisms (confirmation, dead-end registry, effect-size ranking, reorganization, team partitioning) as individually switchable modules.
 - **Synthetic rippled quadratic objective with seeded noise (d=4)** — Optimizes a 4-D objective with a global peak at the origin, cosine ripples and seeded bounded noise, allowing reported vs clean metric comparison.
 - **Matched 60-experiment sequential budget vs single-thread baseline** — Coordinated teams partition the same sequential budget as a single-thread baseline rather than adding parallel compute.
 - **One-at-a-time per-mechanism ablation via SearchConfig** — Starts from the full coordinated configuration and switches off exactly one mechanism per ablation run.

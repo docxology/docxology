@@ -13,7 +13,7 @@ From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognitio
 
 Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.
 
-The paper's stated implications are documented in the linked work.
+Implication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.
 
 Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
 ```
@@ -38,7 +38,7 @@ Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThough
 | --- | --- |
 | Domain | Active Inference |
 | Type | Paper |
-| Keywords | thoughtseeds; Active Inference; neuronal packets; Global Workspace; meditation |
-| Findings | — |
-| Methods | — |
+| Keywords | thoughtseeds; Active Inference; neuronal packets; Global Workspace |
+| Findings | Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.; Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.; Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.; Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms. |
+| Methods | Theoretical framework integrating evolutionary theory, neuronal — Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.; Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains — Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.; Formalizes thoughtseed dynamics with a mathematical framework grounded — Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,. |
 | Related software | — |

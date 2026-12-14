@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Executable categorical and distributional examples, Explicit comparison of constructions and assumptions
-- Identifies findings: A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent., The reported numerical illustrations are synthetic; cognitive, topos-transfer and authorization claims retain explicit validation requirements.
+- Extracts methods: Executable categorical and distributional examples, Explicit comparison of constructions and assumptions, Coverage-enforced test suite with source-fingerprinted quality receipt
+- Identifies findings: A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent., The reported numerical illustrations are synthetic; cognitive, topos-transfer and authorization claims retain explicit validation requirements., The executable suite separates generated derivations from illustrative drawings, finite score distributions from Bellman return distributions, and model-unit prediction errors from physiological measurements.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR

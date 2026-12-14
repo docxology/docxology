@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T21:53:26Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/CEREBRUM",
     "full_text": "https://docxology.github.io/media/papers/2025_CEREBRUM/full_text.md",
@@ -59,7 +59,10 @@
       "papers/2025_CEREBRUM/images/highlight-4.webp": "Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 10"
     },
     "hashtags": [
-      "#ActiveInference"
+      "#ActiveInference",
+      "#CEREBRUM",
+      "#LinguisticCaseSystems",
+      "#ModelDeclension"
     ],
     "implications": "Implication: Introduces CEREBRUM, which treats models as case-bearing entities, like declinable nouns, to give a formal linguistic-type calculus for model use and transformation.",
     "intents": {
@@ -86,7 +89,14 @@
       "Proposes speculative novel cases beyond traditional grammar, including conjunctive, recursive and metaphorical cases.",
       "Releases the code that generates the paper as open source on GitHub as a 1.0 milestone."
     ],
-    "keywords": [],
+    "keywords": [
+      "CEREBRUM",
+      "linguistic case systems",
+      "model declension",
+      "active inference",
+      "category theory",
+      "intelligence production"
+    ],
     "methods": [
       "Mapping linguistic case grammar onto generative model roles — Defines eight cases (NOM, ACC, GEN, DAT, INS, LOC, ABL, VOC), each specifying a relationship between models or between a model and data.",
       "Category-theoretic formalization of case transformations as morphisms — Treats models with case assignments as objects in a category and case transformations as morphisms between them.",

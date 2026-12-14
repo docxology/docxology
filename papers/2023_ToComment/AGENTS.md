@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Short-form peer commentary in Physics of Life Reviews, Title-level framing of the act of commenting, Brief argumentative response rather than an empirical study
+- Identifies findings: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment., Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect., No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results.
 - Maps contributions to Genetics & Biomedical literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

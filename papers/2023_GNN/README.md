@@ -14,13 +14,13 @@
 
 ## Keywords
 
-`GNN` · `Generalized Notation Notation` · `meta-notation` · `symbolic systems` · `notation translation` · `formal representation` · `interoperability`
+`Active Inference` · `Generative models` · `Bayesian statistics` · `Hierarchical cognitive models` · `Cognitive models` · `Model representation`
 
 ## Methods
 
-- **GNN specification: ASCII model description in Markdown-structured source files** — Defines Generalized Notation Notation, which writes Active Inference generative models with ASCII letters and punctuation in a Markdown-style source file.
-- **Worked example re-expressing the Smith, Friston & Whyte 2022 step-by-step tutorial** — Demonstrates GNN by following the same progressive model-building sequence as the 2022 step-by-step Active Inference tutorial.
-- **'Triple Play' framing: text, graphical, and executable model renderings** — Proposes expressing a GNN model across three modalities: text-based models, statistical graphical models, and executable cognitive models.
+- **GNN specification: ASCII model description in Markdown-structured source** — Defines Generalized Notation Notation, which writes Active Inference generative models with ASCII letters and punctuation in a Markdown-style source file.
+- **Worked example re-expressing the Smith, Friston & Whyte** — Demonstrates GNN by following the same progressive model-building sequence as the 2022 step-by-step Active Inference tutorial.
+- **'Triple Play' framing: text, graphical, and executable model** — Proposes expressing a GNN model across three modalities: text-based models, statistical graphical models, and executable cognitive models.
 
 ## Key Findings
 

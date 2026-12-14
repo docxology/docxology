@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_SystemsProcesses/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2025_SystemsProcesses/images/highlight-4.webp": "Figure from Systems Processes, Active Inference, and Beyond, page 2"
     },
     "hashtags": [
-      "#MediaTeaching",
-      "#SystemsProcesses",
-      "#ActiveInference",
-      "#SystemsScience"
+      "#MediaTeaching"
     ],
     "implications": "Implication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
     "intents": {
@@ -86,14 +83,7 @@
       "The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
       "The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view."
     ],
-    "keywords": [
-      "systems processes",
-      "Active Inference",
-      "systems science",
-      "metatheory",
-      "process philosophy",
-      "anticipatory systems"
-    ],
+    "keywords": [],
     "methods": [
       "Mapping of SoSPT systems processes onto Active Inference concepts — The slides pair Troncale-style systems processes with Active Inference counterparts, e.g. Boundaries with Markov blankets and Feedback & Cycles with predictive coding loops.",
       "Terminology alignment via the Active Inference Ontology — Uses the Active Inference Ontology repository to frame cross-vocabulary correspondences between systems science and Active Inference terms.",

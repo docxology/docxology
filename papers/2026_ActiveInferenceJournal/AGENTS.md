@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Curated video catalog, Format-based episode taxonomy, Generated episode pages with volatile count reporting
+- Identifies findings: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course., Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode., Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

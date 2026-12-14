@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management"
 description: "The ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains. The antecedent to ATLAS was the Atlas of Risk, an informal ..."
-tags: ["atlas2"]
+tags: ["atlas", "pattern-languages", "knowledge-management", "question-oriented-design", "dynamic-type-system", "information-interoperability"]
 domain: "Cognitive Security"
 citation: "R.J. Cordes, Scott David, Daniel Friedman, Alexandra Mikhailova, Andrew Penland, Sam Young, Colten Zacharias (2023). *ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management*. Zenodo."
 doi: "10.5281/zenodo.10296601"
@@ -15,14 +15,14 @@ artifact_doi: "10.5281/zenodo.10362561"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: ATLAS2.
+This work addresses topics in **Cognitive Security**: ATLAS, pattern languages, knowledge management, question-oriented design.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
 - **Alpha COGSEC ATLAS prototype built on Coda.io (2023)** — A first digital ATLAS prototype applied to cognitive-security vulnerabilities and exploits, built on a low-code platform, informed the specification.
-- **Object-class specification: Entity, Pattern, iQuery, Attribute, Prompt Interface** — Defines core ATLAS components with properties and methods, sufficient for digital or paper-and-pencil implementation.
+- **Object-class specification: Entity, Pattern, iQuery, Attribute, Prompt** — Defines core ATLAS components with properties and methods, sufficient for digital or paper-and-pencil implementation.
 - **Question Oriented Design via iQuery routers and pattern QKits** — Structured queries route answers to attributes and assign implied Patterns, which in turn attach new question kits (dynamic typing).
 - **IXE and VIE designations for interoperating ATLAS instances** — Defines Information Exchange Environments and Verified Information Exchange Environments with quality assurance and enforcement criteria.
 
@@ -56,7 +56,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with ATLAS2
+- Familiarity with ATLAS, pattern languages, knowledge management
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

@@ -20,9 +20,9 @@ This work addresses topics in **Computational**: prose analysis, readability, ed
 
 Primary methods and techniques applied in this work:
 
-- **Five-stage pure-function pipeline: read, analyse, cross-check, evaluate, render** — template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.
-- **Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning Fog** — Per-file metrics are computed with textbook readability formulae over a vowel-group syllable heuristic.
-- **Heuristic quality flags: passive voice, hedge density, citation density** — A quality analyser flags passive-voice candidates, hedge words, Pandoc [@key] citation density, and long sentences.
+- **Five-stage pure-function pipeline: read, analyse, cross-check** — template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.
+- **Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning** — Per-file metrics are computed with textbook readability formulae over a vowel-group syllable heuristic.
+- **Heuristic quality flags: passive voice, hedge density, citation** — A quality analyser flags passive-voice candidates, hedge words, Pandoc [@key] citation density, and long sentences.
 - **Citation-key cross-check against references.bib with configurable policy** — Every cited key is matched against the BibTeX file, with fail_on_missing / fail_on_unused settings in config.yaml.
 - **Run-twice diff test for byte-identical JSON output** — Reproducibility is checked locally by running the pipeline twice and diffing manuscript_report.json.
 

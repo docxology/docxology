@@ -24,7 +24,14 @@
     }
   ],
   "description": "Posits a bev-cyc as primitive driver of creatures / to use in agentic system represents a cycle of homeostasis to accomplish by divisible action sequences; that are actually states that break down onto muscle % tension follows / posits to experiment / emulate ideas of morphogenesis / morphospace (dr levin's) on differing scale of time &amp; checkpoints to run with a modulator layer ; to then apply in either a static | n n n n n n | autofilling nodes for inputs from hippocampus systems; or a decreasing one that emulates stage-of-state or the cycle involved",
-  "keywords": [],
+  "keywords": [
+    "Behavioral cycle",
+    "Epigenetic cycle",
+    "Action sequence",
+    "Hierarchical decomposition",
+    "Muscle tension",
+    "Homeostasis"
+  ],
   "files": [
     {
       "name": "bevcyc.pdf",
@@ -61,7 +68,7 @@
       "evidence": "these are ROS nodes (with their usual Checkpoint for completion)"
     },
     {
-      "name": "Proposed conversion node/table to robotics frameworks (BT, HTN, STRIPS)",
+      "name": "Proposed conversion node/table to robotics frameworks (BT, HTN",
       "description": "Suggests converting BevCycles to behavior trees, HTNs, motor primitives or STRIPS planning by adding a conversion node and table.",
       "evidence": "simply by adding a conversion node - and a conversion table"
     }
@@ -98,5 +105,12 @@
     "basis": "Passage recovered from the document",
     "evidence_source": "full_text.md"
   },
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2025_BevCycPositPrimitive/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

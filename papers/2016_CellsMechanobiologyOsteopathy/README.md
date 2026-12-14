@@ -16,12 +16,13 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Issue-level museum cataloging** — Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 69(1) (February 2016, 16 pages), including cover text for the 2016 annual conference.
+- **Name and search-term indexing links Daniel Friedman and** — Name and search-term indexing links Daniel Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.
 
 ## Key Findings
 
-- The museum record identifies the containing issue, its date, and its extent.
-- Daniel Friedman appears in the issue-level people index and the article title appears in the record's search terms.
+- The museum record identifies The Cranial Letter 69(1), dated February 2016, 16 pages, and published by the Osteopathic Cranial Academy.
+- The issue's cover advertises the 2016 annual conference, and the record lists Daniel Friedman in the people index and the article title among its search terms.
 - No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
 
 ## Artifacts

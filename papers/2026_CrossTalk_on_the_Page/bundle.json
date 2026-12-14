@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/CrossTalk-study",
     "full_text": "https://docxology.github.io/media/papers/2026_CrossTalk_on_the_Page/full_text.md",
@@ -84,13 +84,11 @@
       "software engineering",
       "literature review",
       "corpus linguistics",
-      "visual analysis",
-      "reproducibility",
-      "provenance"
+      "visual analysis"
     ],
     "methods": [
-      "Source-linked archival inventory with native/OCR text and layout measurement — Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.",
-      "Corpus-wide AI-assisted article appraisal and cross-edition reconciliation — Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits."
+      "Source-linked archival inventory with native/OCR text and layout — Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.",
+      "Corpus-wide AI-assisted article appraisal and cross-edition — Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits."
     ],
     "related_software": [],
     "type": "Paper"

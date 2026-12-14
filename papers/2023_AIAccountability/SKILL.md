@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC"
 description: "As a result of recent advances in Large Language Models (LLMs), Artificial Intelligence (AI) has become a focus of popular discussion. Risks associated with AI have been considered for as long as such technologies have been imagined, and have been co..."
-tags: ["ai-accountability", "ntia", "policy-comment", "cognitive-security", "p3if", "information-risk", "ai-governance", "synthetic-intelligence"]
+tags: ["artificial-intelligence", "cyberinsurance", "professionalization", "regulation", "self-regulation", "policy"]
 domain: "Cognitive Security"
 citation: "Scott David, Jumana Abu-Ghazaleh, Daniel Friedman, RJ Cordes (2023). *Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC*. NTIA."
 doi: "10.5281/zenodo.8025956"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.8025956"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: AI accountability, NTIA, policy comment, cognitive security.
+This work addresses topics in **Cognitive Security**: Artificial Intelligence, Cyberinsurance, Professionalization, Regulation.
 
 ## Methods
 
@@ -52,7 +52,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with AI accountability, NTIA, policy comment
+- Familiarity with Artificial Intelligence, Cyberinsurance, Professionalization
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

@@ -34,7 +34,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Two-Layer Architecture: 12 shared infrastructure subpackages + standalone projects",
+      "name": "Two-Layer Architecture: 12 shared infrastructure subpackages +",
       "description": "template/ separates a reusable infrastructure/ layer (~150 Python modules) from self-contained projects/ workspaces that consume it.",
       "evidence": "Infrastructure Layer (infrastructure/): 12 Python subpackages comprising ~150 modules and providing reusable services."
     },

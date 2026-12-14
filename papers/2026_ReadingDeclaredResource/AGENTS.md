@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Deterministic Python evaluator (copper-line CLI) with staged strict-JSON, Per-pool interval arithmetic over nonnegative integer bounds, Pool-state precedence COPPER_LIMIT_EXCEEDED
+- Identifies findings: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT., Adding a separate three-hour commitment raises complete exposure to [10, 10] with headroom [-2, -2] (exceeded); widening the remaining band to [5, 7] gives exposure [7, 9] and headroom [-1, 1] (uncertain)., A known subtotal [9, 9] plus an unknown commitment already proves exceedance of capacity 8 while headroom stays null; an unknown proposal leaves exposure [7, 7] and headroom [1, 1] and marks only proposal completeness false.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

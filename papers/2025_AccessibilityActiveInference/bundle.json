@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_AccessibilityActiveInference/full_text.md",
@@ -44,9 +44,8 @@
     },
     "hashtags": [
       "#ActiveInference",
-      "#Accessibility",
-      "#Pedagogy",
-      "#SummerSchoolCurriculum"
+      "#Education",
+      "#Application"
     ],
     "implications": "Implication: The letter commits to producing playbooks for Active Inference adoption targeted at neuroscience graduate students, educators and policy-makers.",
     "intents": {
@@ -73,15 +72,9 @@
       "The proposed budget totals $100,000, split between personnel for the two initiatives and computing resources."
     ],
     "keywords": [
-      "accessibility",
       "Active Inference",
-      "pedagogy",
-      "summer school curriculum",
-      "Generative Playbooks",
-      "open-source education",
-      "neurotechnology",
-      "neurodiversity",
-      "cognitive security"
+      "Education",
+      "Application"
     ],
     "methods": [
       "Proposed stipended community working groups to co-create playbooks — The letter proposes Institute officers coordinating weekly working groups of paid community members to co-create Active Inference playbooks for target audiences.",

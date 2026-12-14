@@ -19,7 +19,14 @@
     }
   ],
   "description": "The deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples. It distinguishes generated derivations, finite score distributions, presentation statistics and model-unit prediction errors from stronger mathematical or physiological claims. It reports 1883 tests across 94 files and 33 source-generated figures, while all numerical illustrations use synthetic inputs. No corpus study, participant experiment, EEG fit, quantum-hardware run or deployed-agent security evaluation is reported; this catalog refresh does not reproduce the reported software results.",
-  "keywords": [],
+  "keywords": [
+    "linguistic case",
+    "category theory",
+    "compositional distributional semantics",
+    "case-role diagrams",
+    "synthetic validation",
+    "active inference"
+  ],
   "files": [
     {
       "name": "cognitive_case_diagrams-2.6.0-synthetic-results.json",
@@ -67,11 +74,23 @@
       "name": "Explicit comparison of constructions and assumptions",
       "description": "Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
       "evidence": "their mathematical relationships require separate assumptions"
+    },
+    {
+      "name": "Coverage-enforced test suite with source-fingerprinted quality receipt",
+      "description": "Runs lint and type checks plus 1883 tests across 94 files in 12 subpackages; a passing run counts only when the quality receipt matches the source fingerprint, which records 6976 of 7450 statements covered (92.13%).",
+      "evidence": "records 1883 passed, 0 failed, and 0 skipped tests with 6976 of 7450 statements covered (92.13% combined)"
+    },
+    {
+      "name": "Seeded synthetic studies and negative controls",
+      "description": "Section 17 exercises filtering and transition ablation, quantile coverage, projection identities, sensitivity sweeps, and aggregation and localization diagnostics on synthetic inputs, alongside deliberately invalid negative controls.",
+      "evidence": "Negative controls include malformed probability inputs, impossible observations, non-Hermitian effects"
     }
   ],
   "key_findings": [
     "A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.",
-    "The reported numerical illustrations are synthetic; cognitive, topos-transfer and authorization claims retain explicit validation requirements."
+    "The reported numerical illustrations are synthetic; cognitive, topos-transfer and authorization claims retain explicit validation requirements.",
+    "The executable suite separates generated derivations from illustrative drawings, finite score distributions from Bellman return distributions, and model-unit prediction errors from physiological measurements.",
+    "Topos-theoretic transfer, cognitive advantages of case diagrams, and case-based authorization remain research proposals with explicit validation requirements."
   ],
   "related_papers": [
     "2018_WoodliceAndMen",
@@ -88,7 +107,9 @@
   ],
   "key_findings_evidence": [
     "a common diagrammatic vocabulary does not\nestablish their equivalence",
-    "All numerical\nillustrations use synthetic inputs"
+    "All numerical\nillustrations use synthetic inputs",
+    "We distinguish generated derivations from illustrative drawings, finite score distributions from Bellman return distributions, presentation statistics from topos invariants, and model-unit prediction errors from physiological measurements.",
+    "Topos-theoretic transfer, cognitive advantages of case diagrams, and case-based authorization remain research proposals with explicit validation requirements."
   ],
   "summary_provenance": {
     "source": "full_text.md",
@@ -147,5 +168,12 @@
       "preserved_at": "2026-12-14"
     }
   ],
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_CognitiveCaseDiagrams/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

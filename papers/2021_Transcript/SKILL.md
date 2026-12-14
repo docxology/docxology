@@ -23,7 +23,7 @@ Primary methods and techniques applied in this work:
 
 - **Edited transcript of a three-session moderated symposium** — Records the first Applied Active Inference Symposium with Karl Friston, organized into .edu, .comms and .tools sessions mirroring the lab's organizational units.
 - **Prepared question slides posed by lab participants to Friston** — Lab members developed questions in weekly meetings and presented them as slides; Friston answered and moderators gave recaps.
-- **Presentation of the lab's Active Inference terms list and ontology work** — The .edu session presented the lab's terms list and working ontology, developed within the SUMO ontology framework as a backbone for education.
+- **Presentation of the lab's Active Inference terms list** — The .edu session presented the lab's terms list and working ontology, developed within the SUMO ontology framework as a backbone for education.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Synthesis of Agent and Niche"
 description: "This paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake'..."
-tags: ["william-blake", "marriage-of-heaven-and-hell", "ecological-psychology", "active-inference", "synergetics", "contraries", "predictive-processing", "markov-blankets", "visionary-epistemology", "art-science-synthesis"]
+tags: ["agentandniche"]
 domain: "Art & Synergetics"
 citation: "Daniel Friedman (2025). *Synthesis of Agent and Niche*. Zenodo."
 doi: "10.5281/zenodo.17235137"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.17235137"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: William Blake, Marriage of Heaven and Hell, ecological psychology, Active Inference.
+This work addresses topics in **Art & Synergetics**: AgentAndNiche.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Section-by-section dialogue between Blake's text and ecological-psychology prose** — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.
-- **Paraphrastic rewriting of Blake's lines in information-theoretic vocabulary** — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.
+- **Section-by-section dialogue between Blake's text** — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.
+- **Paraphrastic rewriting of Blake's lines in information-theoretic** — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.
 - **Self-declared speculative epistemic status** — The author labels the work's epistemic status 'Definitely Speculative & Claude 4.5-pilled', framing it as speculative rather than empirical.
 
 ## Key Findings
@@ -51,7 +51,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with William Blake, Marriage of Heaven and Hell, ecological psychology
+- Familiarity with AgentAndNiche
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

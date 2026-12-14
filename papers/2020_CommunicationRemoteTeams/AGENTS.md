@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: The archived course describes a three-section, eight-lecture program on remote-team communication., It addresses inclusive communication, productivity, alignment, and healthy distributed teams., The catalog links the archived public course page; course media is not redistributed.
+- Extracts methods: Eight-lecture video course in three sections, Lecture-based instruction pairing general principles with situational, Audience-targeted curriculum for remote workers and leaders
+- Identifies findings: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques., The course identifies inclusive communication, accountability, delegation, and culture as core principles for remote teams., Improved communication practices are linked to productivity, alignment, and healthy virtual teams.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR

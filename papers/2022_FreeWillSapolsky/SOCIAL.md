@@ -38,7 +38,7 @@ Paper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
 | --- | --- |
 | Domain | Genetics & Biomedical |
 | Type | Paper |
-| Keywords | free will; determinism; Robert Sapolsky; neuroscience; behavioral genetics; philosophy; consciousness; moral philosophy |
+| Keywords | Free Will; Human Behavior; Legal System; Philosophy; Complexity |
 | Findings | Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.; Sapolsky argues that our conscious sense of agency is usually a post-hoc attribution.; Responding to claims that disbelief in free will increases cheating, Sapolsky says those studies have not been replicated and that people already disbelieving are not less ethical.; Sapolsky cites roughly a 35% rise in likelihood of serious anti-social behavior with each increase in childhood adversity, arguing group-level science bears on legal responsibility.; Sapolsky says a key lesson to teach researchers is the very limited usefulness of reductionism, given chaos and emergent complexity. |
 | Methods | Written Q&A interview of Robert Sapolsky by Mikhailova and Friedman — The interviewers pose questions on free will, consciousness, law, and education; Sapolsky answers in prose, anticipating his book Determined.; Questions seeded from Sapolsky's prior podcast appearances — The opening question picks up statements Sapolsky made on the Huberman, Here We Are, and Freakonomics Radio podcasts. |
 | Related software | — |

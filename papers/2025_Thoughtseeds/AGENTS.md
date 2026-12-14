@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Three-level agent-based model of focused-attention Vipassana meditation, Novice and expert state-transition matrices drawn from prior empirical research, Rule-based hybrid learning of attractor weight matrices
+- Extracts methods: Three-level agent-based model of focused-attention Vipassana meditation, Novice and expert state-transition matrices drawn from prior, Rule-based hybrid learning of attractor weight matrices
 - Identifies findings: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded., Simulated experts sustain control dominance of focused attention, whereas novices show more frequent, prolonged mind_wandering episodes., Learned weights show stronger breath_focus activation during breath_control in experts (0.98) than novices (0.78).
 - Maps contributions to Active Inference literature
 

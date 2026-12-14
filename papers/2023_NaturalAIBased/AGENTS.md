@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Multi-signatory open policy letter, Cross-disciplinary synthesis of neuroscience, biology and physics, Policy recommendations for interdisciplinary public engagement
 - Identifies findings: The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box., The signatories argue that research in computational neuroscience, biology and physics supports a more nuanced and positive narrative of intelligence than AGI/existential-threat narratives., The letter contends AI need not be monolithic or concentrated in Big Tech to be commercialized and regulated, anticipating distributed, biologically grounded intelligences on mobile devices.
 - Maps contributions to Computational literature
 

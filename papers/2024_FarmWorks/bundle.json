@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_FarmWorks/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2024_FarmWorks/images/highlight-4.webp": "Page 8 of FarmWorks: Decentralized AI Agents for Personalized Solutions"
     },
     "hashtags": [
-      "#CognitiveSecurity",
-      "#FarmWorks",
-      "#DecentralizedAI",
-      "#PrecisionAgriculture"
+      "#CognitiveSecurity"
     ],
     "implications": "Implication: Proposes FarmWorks, an open-source decentralized platform for human-AI interaction in agriculture intended to resist power concentration from centralized AI.",
     "intents": {
@@ -88,18 +85,7 @@
       "Sets as a core design principle a coherent but flexible coupling between users' self-models and FarmWorks, and between users.",
       "Organizes the work into six work packages over a two-year timeline with stated evaluation metrics and risk mitigations."
     ],
-    "keywords": [
-      "FarmWorks",
-      "decentralized AI",
-      "precision agriculture",
-      "Active Inference",
-      "sensor networks",
-      "edge computing",
-      "farmer autonomy",
-      "sustainable agriculture",
-      "IoT",
-      "community-driven innovation"
-    ],
+    "keywords": [],
     "methods": [
       "Planned on-site sensor network (Vin-Q/ROMI) over 4G, 5G and LoRa — WP1 proposes solar-powered sensors measuring soil and climate variables, with pilot installation in 20 Vin-Q fields in Catalonia.",
       "Farm-local data processing with optional sharing of model updates only — WP2 proposes per-farm instances where training data stays local and only model updates may be shared into a larger model.",

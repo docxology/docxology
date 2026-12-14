@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/mhh",
     "full_text": "https://docxology.github.io/media/papers/2025_AgentAndNiche/full_text.md",
@@ -51,10 +51,7 @@
       "papers/2025_AgentAndNiche/images/highlight-3.webp": "Page 46 of Synthesis of Agent and Niche"
     },
     "hashtags": [
-      "#ArtSynergetics",
-      "#WilliamBlake",
-      "#MarriageOfHeavenAndHell",
-      "#EcologicalPsychology"
+      "#ArtSynergetics"
     ],
     "implications": "Implication: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.",
     "intents": {
@@ -79,21 +76,10 @@
       "It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate.",
       "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems."
     ],
-    "keywords": [
-      "William Blake",
-      "Marriage of Heaven and Hell",
-      "ecological psychology",
-      "Active Inference",
-      "Synergetics",
-      "contraries",
-      "predictive processing",
-      "Markov blankets",
-      "visionary epistemology",
-      "art-science synthesis"
-    ],
+    "keywords": [],
     "methods": [
-      "Section-by-section dialogue between Blake's text and ecological-psychology prose — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.",
-      "Paraphrastic rewriting of Blake's lines in information-theoretic vocabulary — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.",
+      "Section-by-section dialogue between Blake's text — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.",
+      "Paraphrastic rewriting of Blake's lines in information-theoretic — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.",
       "Self-declared speculative epistemic status — The author labels the work's epistemic status 'Definitely Speculative & Claude 4.5-pilled', framing it as speculative rather than empirical."
     ],
     "related_software": [],

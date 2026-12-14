@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T21:53:26Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_Graphspeak/full_text.md",
@@ -59,7 +59,10 @@
       "papers/2025_Graphspeak/images/highlight-4.webp": "Figure from Graphspeak: of language and handshake, page 10"
     },
     "hashtags": [
-      "#ActiveInference"
+      "#ActiveInference",
+      "#GraphTheory",
+      "#PermutativeGraphs",
+      "#Handshake"
     ],
     "implications": "Implication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.",
     "intents": {
@@ -84,7 +87,14 @@
       "Argues that such a language's success depends not on rigor but on empathy, framed as composing the recipient's capability with their context.",
       "States planned objectives of testing deployment for kids, for cross-language generalizability, and for rigor."
     ],
-    "keywords": [],
+    "keywords": [
+      "Graph theory",
+      "Permutative graphs",
+      "Handshake",
+      "Transmutation",
+      "Communication",
+      "Empathy"
+    ],
     "methods": [
       "Proposed three-layer graph sampling, conversion and decomposition scheme — Outlines Layer 0-2 steps: sampling nodes with graph theory, converting via chosen permutative formats, then decomposing and comparing similarity.",
       "Three provisional 'transmute' rules for node composition (Tr1-Tr3) — Defines three temporary notational norms for combining and decomposing nodes, illustrated with car-component examples.",

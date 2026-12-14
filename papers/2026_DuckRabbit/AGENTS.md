@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Typed immutable stimulus request (identifier, parameters, seed, encoding), Canonical little-endian float32 serialization with SHA digests and v2 manifests, Encode-decode verification with format-specific tolerances
+- Extracts methods: Typed immutable stimulus request (identifier, parameters, seed, Canonical little-endian float32 serialization with SHA digests and, Encode-decode verification with format-specific tolerances
 - Identifies findings: Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records., The publication workflow generates 15 publication figures and 10 machine-derived tables from the live registry., The package is framed around falsifiable engineering hypotheses, including that identical typed requests yield identical canonical arrays and digests.
 - Maps contributions to Computational literature
 

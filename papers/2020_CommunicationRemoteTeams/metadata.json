@@ -47,8 +47,37 @@
   },
   "source": "Udemy course page archived 2021-12-05; current page is bot-protected",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Eight-lecture video course in three sections",
+      "description": "A 1h55m course: Introduction (Introduction, Remote Teams Mindset, Terms & Memes), Principles of Communication for Remote Teams (Foundations, Accountability, Delegation, Culture), and Conclusions.",
+      "evidence": "Course content: 3 sections • 8 lectures • 1h 55m total length"
+    },
+    {
+      "name": "Lecture-based instruction pairing general principles with situational",
+      "description": "Frames the material as general principles and lessons that apply across team types, plus situational specifics, and is designed to be revisited as teams develop.",
+      "evidence": "The course covers general principles and lessons that apply across a range of types of teams, and situational specifics."
+    },
+    {
+      "name": "Audience-targeted curriculum for remote workers and leaders",
+      "description": "Addresses everyone involved in remote work or remote learning, people in leadership and management roles, and those interested in the future of work.",
+      "evidence": "Everyone involved in remote work and remote learning. People with leadership and management roles in organizations."
+    }
+  ],
+  "key_findings": [
+    "A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.",
+    "The course identifies inclusive communication, accountability, delegation, and culture as core principles for remote teams.",
+    "Improved communication practices are linked to productivity, alignment, and healthy virtual teams.",
+    "The material is designed as a durable reference rather than a one-off training."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "external",
+    "evidence": [
+      "https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "pdf_status": "no_open_pdf",
   "pdf_access_note": "No public PDF identified for this work."
 }

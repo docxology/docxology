@@ -68,11 +68,13 @@
   "methods": [
     {
       "name": "Finite consensus through comparisons and repair",
-      "description": "The authors model finite observers comparing overlapping records and repairing disagreements; the abstract reports a canonical consensus theorem (r2061 abstract)."
+      "description": "The authors model finite observers comparing overlapping records and repairing disagreements; the abstract reports a canonical consensus theorem (r2061 abstract).",
+      "evidence": " overlapping records and repair"
     },
     {
       "name": "Conditional reconstruction from specified finite structures",
-      "description": "The paper relates a twelve-port carrier, supplied quantum structures and a specified finite source to gauge, measurement, field and geometric-response statements under declared premises (r2061 abstract and Introduction)."
+      "description": "The paper relates a twelve-port carrier, supplied quantum structures and a specified finite source to gauge, measurement, field and geometric-response statements under declared premises (r2061 abstract and Introduction).",
+      "evidence": " a specified finite source "
     }
   ],
   "key_findings": [

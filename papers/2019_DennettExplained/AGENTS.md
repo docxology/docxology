@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and Friedman
+- Extracts methods: Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and, Theory testing by predicted effects of targeted disruptions
 - Identifies findings: Dennett argues that anybody can, in principle, tell scientists how to do better science, since scientists are as vulnerable to illusion and sloppy thinking as anyone., Dennett recalls arguing, with Hurley and Adams, that all control in nervous systems is accomplished by 'emotional' signals with no highest-level executive., Dennett says dream content is not random and that theories are best confirmed by showing how a model predicts the results of targeted disruptions.
 - Maps contributions to Genetics & Biomedical literature
 

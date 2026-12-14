@@ -13,7 +13,7 @@ Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention M
 
 This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.
 
-The paper's stated implications are documented in the linked work.
+Implication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.
 
 Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingC
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | Active Inference; focused-attention meditation; mind wandering; meta-awareness |
-| Findings | — |
-| Methods | — |
+| Findings | Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.; Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.; Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.; Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse. |
+| Methods | Computational phenomenology combining Buddhist analyses of mind and — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.; Three-layer architecture in which thoughtseeds are inferred from — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.; A separate graded monitor supports discrete recognition of — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks. |
 | Related software | — |

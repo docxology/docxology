@@ -39,7 +39,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Multi-source retrieval (arXiv, Semantic Scholar, OpenAlex) with ID-hierarchy dedup",
+      "name": "Multi-source retrieval (arXiv, Semantic Scholar, OpenAlex)",
       "description": "Literature was retrieved from three databases and deduplicated to 819 papers using a DOI > arXiv > Semantic Scholar > OpenAlex identifier hierarchy.",
       "evidence": "The pipeline retrieves literature from arXiv, Semantic Scholar, and OpenAlex, deduplicating 𝑁= 819 papers via a canonical identifier hierarchy (DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID)."
     },
@@ -54,7 +54,7 @@
       "evidence": "The default model is gemma3:4b on a local Ollama instance, configurable via --llm-model and --llm-url flags."
     },
     {
-      "name": "Nanopublication knowledge graph with citation-weighted hypothesis scoring",
+      "name": "Nanopublication knowledge graph with citation-weighted hypothesis",
       "description": "Extracted assertions became structured nanopublications in an RDF-compatible knowledge graph scored by a citation-weighted evidence function.",
       "evidence": "producing structured nanopublications—each encoding directionality, a confidence score, and natural-language reasoning—that populate an RDF-compatible knowledge graph scored by a citation-weighted evidence function."
     },

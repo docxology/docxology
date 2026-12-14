@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Behavioral cycle` · `Epigenetic cycle` · `Action sequence` · `Hierarchical decomposition` · `Muscle tension` · `Homeostasis`
 
 ## Methods
 
@@ -22,7 +22,7 @@ _No keywords recorded for this work._
 - **Hierarchical decomposition down to muscle tension %** — Nodes are decomposed hierarchically until they resolve to a muscle tension percentage at the lowest level.
 - **Shrinking $$$] / $$] / $] scaffold with interruption slots** — Experiments with a scaffold whose earlier nodes have more slots (L) for interruption or vision/theme injection than later ones.
 - **Worked sketch: cat food-seeking cycle (EpiFoodPlau) as ROS-style nodes** — Illustrates the idea with a cat morning routine of chained triplets (wake–roam–sleep, roam–hunt–roam) treated as ROS nodes with completion checkpoints.
-- **Proposed conversion node/table to robotics frameworks (BT, HTN, STRIPS)** — Suggests converting BevCycles to behavior trees, HTNs, motor primitives or STRIPS planning by adding a conversion node and table.
+- **Proposed conversion node/table to robotics frameworks (BT, HTN** — Suggests converting BevCycles to behavior trees, HTNs, motor primitives or STRIPS planning by adding a conversion node and table.
 
 ## Key Findings
 

@@ -73,7 +73,7 @@
       "evidence": "A fixpoint translation engine applies 22 declarative rules (structural, semantic, control, behavioural, and resilience families) to map nodes onto 7 Active Inference mapping kinds"
     },
     {
-      "name": "A/B/C/D matrix derivation and GNN (Generalized Notation Notation) export",
+      "name": "A/B/C/D matrix derivation and GNN (Generalized Notation Notation)",
       "description": "Derives likelihood, transition, preference and prior matrices from the compiled state space and program-graph edges, normalized for the upstream GNN validator.",
       "evidence": "derives the likelihood matrix A[n_obs x n_states], the transition matrix B[n_states x n_states x n_actions], the preference vector C over observations, and the prior D over hidden states"
     },

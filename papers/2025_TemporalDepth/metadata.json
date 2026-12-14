@@ -38,12 +38,12 @@
   ],
   "methods": [
     {
-      "name": "Framework combining FEP, nonlinear dynamics, clinical and neurobiology views",
+      "name": "Framework combining FEP, nonlinear dynamics, clinical and neurobiology",
       "description": "The authors build a model of dissociation by combining a first-principles (FEP/TAME) perspective with dynamical systems, clinical and neurobiological perspectives.",
       "evidence": "This framework combines a first-principles-based perspective with nonlinear dynamical systems, clinical, and neurobiological perspectives."
     },
     {
-      "name": "Self modelled as a hierarchical component of the organism's generative model",
+      "name": "Self modelled as a hierarchical component of the",
       "description": "Using TAME and the Free Energy Principle, the Self is defined as part of a generative model with a Core Self and peripheral layers bounded by informational Markov blankets.",
       "evidence": "We see the Self as a component of a system’s generative model that"
     },
@@ -53,7 +53,7 @@
       "evidence": "The system’s change from one regime to another can be described as a phase transition."
     },
     {
-      "name": "Literature analysis of co-occurring temporal depth collapse and dissociation",
+      "name": "Literature analysis of co-occurring temporal depth collapse and",
       "description": "Lacking an experimental design for humans, the authors rely on published literature showing co-occurrence as indirect illustration of the thesis.",
       "evidence": "In the absence of the experimental design to prove or falsify our hypothesis for humans, we are left with the analysis of the literature where temporal depth collapse and dissociative experiences co-occur."
     }

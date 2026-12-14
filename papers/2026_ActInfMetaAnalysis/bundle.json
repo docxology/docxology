@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2026_ActInfMetaAnalysis/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2026_ActInfMetaAnalysis/images/highlight-4.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 21"
     },
     "hashtags": [
-      "#ActiveInference",
-      "#MetaAnalysis",
-      "#Nanopublications",
-      "#AssertionExtraction"
+      "#ActiveInference"
     ],
     "implications": "Implication: Application domains dominated the corpus (Domain C 64.0%), with tools (B) at 20.8% and core theory (A) at 15.2%.",
     "intents": {
@@ -89,21 +86,12 @@
       "The authors caution that all assertions are automatically generated and not manually validated, so hypothesis scores are preliminary.",
       "Preliminary experiments indicated about 15-20% over-extraction, and error rates for the 819-paper run were not quantified."
     ],
-    "keywords": [
-      "Active Inference",
-      "meta-analysis",
-      "nanopublications",
-      "assertion extraction",
-      "citation-weighted scoring",
-      "literature review architecture",
-      "Free Energy Principle",
-      "computational bibliography"
-    ],
+    "keywords": [],
     "methods": [
-      "Multi-source retrieval (arXiv, Semantic Scholar, OpenAlex) with ID-hierarchy dedup — Literature was retrieved from three databases and deduplicated to 819 papers using a DOI > arXiv > Semantic Scholar > OpenAlex identifier hierarchy.",
+      "Multi-source retrieval (arXiv, Semantic Scholar, OpenAlex) — Literature was retrieved from three databases and deduplicated to 819 papers using a DOI > arXiv > Semantic Scholar > OpenAlex identifier hierarchy.",
       "Keyword-based A/B/C domain taxonomy (200+ indicators, 8 categories) — Papers were classified into Core Theory, Tools & Translation and Application Domains by keyword matching rather than expert annotation.",
       "Abstract-only LLM assertion extraction with gemma3:4b on local Ollama — Each abstract was assessed against eight hypotheses via a JSON-schema prompt returning direction, confidence and reasoning.",
-      "Nanopublication knowledge graph with citation-weighted hypothesis scoring — Extracted assertions became structured nanopublications in an RDF-compatible knowledge graph scored by a citation-weighted evidence function.",
+      "Nanopublication knowledge graph with citation-weighted hypothesis — Extracted assertions became structured nanopublications in an RDF-compatible knowledge graph scored by a citation-weighted evidence function.",
       "NMF topic modelling and intra-corpus citation network analysis — Non-negative matrix factorization was used to find latent topics, and citation edges among corpus papers were analyzed for network topology."
     ],
     "related_software": [],

@@ -57,12 +57,12 @@
   "checked_at": "2026-09-24T18:29:58Z",
   "methods": [
     {
-      "name": "Typed immutable stimulus request (identifier, parameters, seed, encoding)",
+      "name": "Typed immutable stimulus request (identifier, parameters, seed",
       "description": "Each stimulus is generated from an immutable request whose value objects validate finite parameter ranges, yielding a canonical image, audio, video or audiovisual artifact.",
       "evidence": "Its basic unit is an immutable request containing an illusion identifier, validated parameters, a seed, and an encoding specification."
     },
     {
-      "name": "Canonical little-endian float32 serialization with SHA digests and v2 manifests",
+      "name": "Canonical little-endian float32 serialization with SHA digests and",
       "description": "Canonical arrays plus shape, clock and units are hashed independently of PNG/WAV/GIF/MP4/NPZ delivery, and a v2 manifest records parameters, metrics and verification status.",
       "evidence": "Canonical arrays are contiguous little-endian float32 buffers with explicit metadata. Serialization includes the array values, shape, clock, and units"
     },
@@ -72,7 +72,7 @@
       "evidence": "The manifest 𝑀 binds 𝐴, 𝐹 , and 𝐼 through hashes, typed summaries, and format-specific tolerances."
     },
     {
-      "name": "Objective media metrics (luminance, RMS, spectral centroid, frame deltas, sync offsets)",
+      "name": "Objective media metrics (luminance, RMS, spectral centroid, frame",
       "description": "Computes physical or decoded-media metrics with units and computation versions, explicitly kept separate from observer responses.",
       "evidence": "Luminance statistics, quantization levels, RMS and peak amplitude, spectral summaries, frame deltas, stream durations, and syn- chronization offsets are physical or decoded-media facts."
     },

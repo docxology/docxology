@@ -14,12 +14,12 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`ATLAS` · `pattern languages` · `knowledge management` · `question-oriented design` · `dynamic type system` · `information interoperability`
 
 ## Methods
 
 - **Alpha COGSEC ATLAS prototype built on Coda.io (2023)** — A first digital ATLAS prototype applied to cognitive-security vulnerabilities and exploits, built on a low-code platform, informed the specification.
-- **Object-class specification: Entity, Pattern, iQuery, Attribute, Prompt Interface** — Defines core ATLAS components with properties and methods, sufficient for digital or paper-and-pencil implementation.
+- **Object-class specification: Entity, Pattern, iQuery, Attribute, Prompt** — Defines core ATLAS components with properties and methods, sufficient for digital or paper-and-pencil implementation.
 - **Question Oriented Design via iQuery routers and pattern QKits** — Structured queries route answers to attributes and assign implied Patterns, which in turn attach new question kits (dynamic typing).
 - **IXE and VIE designations for interoperating ATLAS instances** — Defines Information Exchange Environments and Verified Information Exchange Environments with quality assurance and enforcement criteria.
 

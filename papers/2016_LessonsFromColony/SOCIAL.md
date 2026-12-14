@@ -13,7 +13,7 @@ Lessons from the colony
 
 A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.
 
-Implication: Ant nests use passive thermal gradients rather than powered air handling.
+Implication: Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.
 
 Paper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
 | Domain | Entomology |
 | Type | Paper |
 | Keywords | ants; urban ecology; biomimicry; collective behavior; thermal regulation; public health; brood care |
-| Findings | Ant nests use passive thermal gradients rather than powered air handling.; High-density ant groups escape through a liquid-to-glass transition, unlike human crowds that jam.; Communal brood care is presented as a model for shared rearing. |
-| Methods | — |
+| Findings | Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.; Ant groups escape from high-density spaces through a liquid-to-glass transition, whereas human crowds tend to jam; the contrast is proposed as a design lesson.; Hygiene practices that limit disease spread in colonies are presented as a model for public health in dense settlements.; Communal brood care is presented as a model for shared rearing in cities. |
+| Methods | Short Science essay/commentary synthesizing ant-colony biology—nest — Short Science essay/commentary synthesizing ant-colony biology—nest architecture, collective behavior, hygiene, and brood care—into design lessons for human cities.; Argues by example from colony biology rather than — Argues by example from colony biology rather than presenting new experiments, measurements, or a formal model. |
 | Related software | — |

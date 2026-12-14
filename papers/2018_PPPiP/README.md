@@ -19,7 +19,7 @@
 ## Methods
 
 - **Definition and practice description of Partner Pen Play in Parallel** — Specifies PPPiP as two people simultaneously drawing on one sheet with pens, and outlines how sessions begin, proceed, and end.
-- **Interdisciplinary synthesis from art therapy, sexology, neuroscience, aesthetics** — In the absence of direct studies, the authors synthesize prior research to argue a plausible scientific basis for PPPiP.
+- **Interdisciplinary synthesis from art therapy, sexology, neuroscience** — In the absence of direct studies, the authors synthesize prior research to argue a plausible scientific basis for PPPiP.
 - **Mapping PPPiP onto Wadeson's five-element art therapy framework** — Re-enumerates Wadeson's five advantages of art therapy (Immediate, Genuine, Spatial Expression, Permanent, Shared Pleasure) and checks PPPiP against them.
 - **Free Energy Principle framing of partner modeling (FEPPPPiP)** — Interprets joint drawing as building a generative model of the partner and as collective self-evidencing of the relationship.
 - **Appendix of example drawings by the authors** — Presents author-made examples of the two PPPiP categories, fontplay and pure abstraction.

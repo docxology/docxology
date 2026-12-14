@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#Synergetics",
       "#PenDrawings"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Personal%20YouTube%20%E2%80%94%20200%2B%20livestreams%3A%20drawings%2C%20Synergetics%2C%20paper%20discussions%0A%0ALong-form%20creative%20and%20intellectual%20livestreams%20including%20pen%20drawings%2C%20Synergetics%20explorations%2C%20paper%20read-throughs%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html",
@@ -64,17 +64,22 @@
     },
     "platforms": {
       "bluesky": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and…\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
-      "linkedin": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
+      "linkedin": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nImplication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
       "mastodon": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
       "x": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper…\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html"
     },
-    "post": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
+    "post": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nImplication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
     "short_post": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and…\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
     "summary": "Long-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions."
   },
   "structured": {
     "domain_name": "Media & Teaching",
-    "findings": [],
+    "findings": [
+      "The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.",
+      "Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.",
+      "The catalog documents process-oriented creative and research practice—pen drawing, Synergetics explorations, paper read-throughs, and collaborative discussions—rather than only finished outputs.",
+      "Volatile totals are regenerated from catalog data, keeping the descriptive record stable."
+    ],
     "keywords": [
       "livestreams",
       "Synergetics",
@@ -83,7 +88,11 @@
       "research software",
       "paper discussions"
     ],
-    "methods": [],
+    "methods": [
+      "Curated video catalog — Indexes archived personal-channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.",
+      "Thematic curation of creative and research streams — Groups the archive by recurring stream topics: pen-and-ink art, Synergetics and geometric explorations, independent-researcher guides, myrmecology footage, and software demonstrations.",
+      "Generated episode pages with transcript excerpts and related-work — Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage."
+    ],
     "related_software": [],
     "type": "Series"
   },

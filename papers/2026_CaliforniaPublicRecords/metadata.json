@@ -47,7 +47,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Registry-first compilation of CPRA statutes, portals, exemptions and datasets",
+      "name": "Registry-first compilation of CPRA statutes, portals, exemptions and",
       "description": "Held every cited section number, portal URL, schema field and dataset in Python registries under src/, with prose counts resolved from them at build time.",
       "evidence": "every section number, portal URL, schema field, and dataset cited in the prose comes from a Python registry under src/"
     },

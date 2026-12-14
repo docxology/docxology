@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Narrative Information Management"
 description: "There are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, discipl..."
-tags: ["narrative-information-management", "nim", "collective-sensemaking", "knowledge-management", "information-systems", "cognitive-load", "interdisciplinary-synthesis"]
+tags: ["sensemaking", "nim", "narrative", "information-management", "knowledge-management"]
 domain: "Cognitive Security"
 citation: "Richard J. Cordes, Shaun Applegate-Swanson, Daniel Ari Friedman, Virginia Bleu Knight, Alexandra Mikhailova (2021). *Narrative Information Management*. Zenodo."
 doi: "10.5281/zenodo.5565577"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.5565577"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: Narrative Information Management, NIM, collective sensemaking, knowledge management.
+This work addresses topics in **Cognitive Security**: Sensemaking, NIM, Narrative, Information Management.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Synthesis of common features of information systems from KM-type literature** — The authors draw on literature from information-focused disciplines such as knowledge management to compile an initial common set of NIM system features.
-- **Exploratory domain studies in five fields sampled from coauthor experience** — Challenges and ad hoc solutions are examined in personal finance, ancestry research, hybrid cloud security, translational neuroscience and genomics.
+- **Synthesis of common features of information systems from** — The authors draw on literature from information-focused disciplines such as knowledge management to compile an initial common set of NIM system features.
+- **Exploratory domain studies in five fields sampled from** — Challenges and ad hoc solutions are examined in personal finance, ancestry research, hybrid cloud security, translational neuroscience and genomics.
 - **Cross-domain comparison of NIM features in the Discussion** — Each common feature (e.g. managing information gaps, situational awareness) is compared across the five domains to identify overlaps and new features.
 
 ## Key Findings
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Narrative Information Management, NIM, collective sensemaking
+- Familiarity with Sensemaking, NIM, Narrative
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

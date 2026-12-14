@@ -38,7 +38,7 @@
 
 ## Methods
 
-- **Dual browser-game implementation over shared quadray and tetravolume code** — Embeds Buckminster Fuller's synergetic geometry inside a Three.js first-person field station and a 2D canvas storybook patrol running QuadCraft's quadray coordinates byte-for-byte alongside a JavaScript port of QuadMath.
+- **Dual browser-game implementation over shared quadray and tetravolume** — Embeds Buckminster Fuller's synergetic geometry inside a Three.js first-person field station and a 2D canvas storybook patrol running QuadCraft's quadray coordinates byte-for-byte alongside a JavaScript port of QuadMath.
 - **Code-computed manuscript token injection and jitterbug parameter sweep** — Generates every numerical claim and figure directly from the browser games' JavaScript geometry engine, including a 1,001-point sweep of the jitterbug transformation.
 
 ## Key Findings

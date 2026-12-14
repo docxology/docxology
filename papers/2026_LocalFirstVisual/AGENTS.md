@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Dependency-free, resumable local-first archive pipeline, Rendition policy capped at 4096 pixels on the long edge, On-device Apple Vision FeaturePrint embeddings
+- Identifies findings: The version 1.0.0 manifest is complete: 943 high-resolution images, 943 thumbnails and no failures, with the high-resolution tree at 3.04 GB and thumbnails at 103 MB., Rendition quality follows what Flickr served: 867 works (91.9%) at X-Large 4K, 920 (97.6%) at least 2048 pixels on the long edge and 940 (99.7%) at least 1024 pixels, with only three 640-pixel fallbacks., The 943 works form 12 k-means clusters of 53 to 141 works; nine labels begin with a dominant curated collection, and cluster overlap is expected because the partition lives in a 64-dimensional PCA space while the displayed map is a nonlinear 2D view.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

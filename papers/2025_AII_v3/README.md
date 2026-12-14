@@ -14,11 +14,11 @@
 
 ## Keywords
 
-`Active Inference Institute` · `organizational overview` · `research programs` · `educational initiatives` · `community`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Collaboratively edited living Coda document (v3 snapshot) by a named author team** — Snapshot of the Institute & Ecosystem living document, which authors edited with a full trace of edits; earlier versions date from 2023 and 2024.
+- **Collaboratively edited living Coda document (v3 snapshot) by** — Snapshot of the Institute & Ecosystem living document, which authors edited with a full trace of edits; earlier versions date from 2023 and 2024.
 - **Structure inherited from the 2023 paper and extended Sept-Nov 2024** — The document's sections derive from the 2023 paper and were expanded by contributors in late 2024.
 - **Preparation and Measurement stages for project proposals and reporting** — Describes how Institute projects are proposed and reported, with Measurement form updates feeding the monthly newsletter.
 

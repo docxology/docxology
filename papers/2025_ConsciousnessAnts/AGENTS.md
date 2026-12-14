@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: System-Measurement-Theory framing under scientific pluralism, Comparative review of GWT, IIT, quantum, and FEP-based consciousness models, Operationalizing Birch et al. (2020) dimensions via Active Inference (Table 1)
+- Extracts methods: System-Measurement-Theory framing under scientific pluralism, Comparative review of GWT, IIT, quantum, and FEP-based, Operationalizing Birch et al. (2020) dimensions via Active
 - Identifies findings: The authors argue that consciousness and social complexity are both potentially scale-independent descriptors, and that Active Inference can operationalize their study separately and jointly., They argue multidimensional measures of consciousness or social complexity have no simple higher/lower ordering unless collapsed to a single value, paralleling critiques of a social 'ladder' in insects., They note that some ant social-complexity measures resemble consciousness properties yet carry little metaphysical baggage in ants, suggesting empirical measurement alone may not resolve philosophical debates.
 - Maps contributions to Entomology literature
 

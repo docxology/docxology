@@ -19,14 +19,18 @@ This work addresses topics in **Presentations & Media**: Keybase, remote work, e
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Five-lecture introductory course** — Lecture 1 introduces the Keybase platform and its history; lectures 2-5 are video walkthroughs of the software.
+- **Simultaneous mobile and desktop video walkthroughs** — Each walkthrough runs the mobile and desktop versions of Keybase side by side, so the same operations are demonstrated on both.
+- **Student use-case solicitation for future course versions** — Invites students to submit real-world use cases for inclusion in future versions of the course.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.
-- The catalog links the archived public course page; course media is not redistributed.
+- Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.
+- The dual-device walkthrough shows the platform's core operations on mobile and desktop in parallel.
+- Lecture 1 positions Keybase historically and by comparison with other platforms.
+- The course is introductory and demonstration-based rather than an evaluation of the platform.
 
 ## Related Works
 
@@ -52,5 +56,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

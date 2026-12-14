@@ -21,7 +21,7 @@
 - **Application of the FAIR data principles to scientific sensemaking data** — Works through what Findable, Accessible, Interoperable and Re-usable would mean for annotations, ratings and bookmarks.
 - **Design of the Open Science Sensemaking Graph with three node types** — Specifies a public knowledge graph of actors (SenseMakers), content (URLs) and stigmergic markers, starting from social bookmarking.
 - **Protocol-based, Murmurations-inspired four-module network architecture** — Outlines decentralized storage (e.g. Solid pods, IPFS), indexing/querying, content discovery services and user-facing apps.
-- **Minimum viable implementation sketch: bookmarking app and rating aggregator** — Proposes a reference bookmarking app and a Goodreads-like review/rating aggregator, with collaborative filtering for recommendation.
+- **Minimum viable implementation sketch: bookmarking app and rating** — Proposes a reference bookmarking app and a Goodreads-like review/rating aggregator, with collaborative filtering for recommendation.
 
 ## Key Findings
 

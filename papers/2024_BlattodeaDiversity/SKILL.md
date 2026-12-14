@@ -20,10 +20,10 @@ This work addresses topics in **Entomology**: Blattodea, cockroach diversity, te
 
 Primary methods and techniques applied in this work:
 
-- **Seven Blattodea species spanning solitary cockroaches to OPT and ST termites** — Two cockroaches and five termite species of low (one-piece) and high (separate life type) social complexity were sampled from BAM Berlin lab colonies and populations.
+- **Seven Blattodea species spanning solitary cockroaches to OPT** — Two cockroaches and five termite species of low (one-piece) and high (separate life type) social complexity were sampled from BAM Berlin lab colonies and populations.
 - **Hexane extraction and GC-MS/MS profiling of cuticular hydrocarbons** — CHCs from single cockroaches or pools of three termite workers were analyzed by GC-MS/MS and quantified as relative proportions in MassHunter.
-- **UPGMA chemical dendrogram on Manhattan distances vs published phylogeny (Mantel test)** — A chemical dendrogram from Manhattan CHC distances was compared with the He et al. (2021) molecular phylogeny using Mantel tests with 9999 permutations.
-- **HMM-based counting of CHC biosynthesis gene transcripts in whole-body transcriptomes** — HMMs built from orthologs across 17 insect proteomes were searched against the seven species' proteomes with hmmsearch, then verified against Swiss-Prot.
+- **UPGMA chemical dendrogram on Manhattan distances vs published** — A chemical dendrogram from Manhattan CHC distances was compared with the He et al. (2021) molecular phylogeny using Mantel tests with 9999 permutations.
+- **HMM-based counting of CHC biosynthesis gene transcripts in** — HMMs built from orthologs across 17 insect proteomes were searched against the seven species' proteomes with hmmsearch, then verified against Swiss-Prot.
 - **Poisson GLM and chi-square tests of transcript and compound counts** — A Poisson GLM compared transcript counts across social complexity levels, and a chi-square test compared transcript counts with CHC compound counts per species.
 
 ## Key Findings

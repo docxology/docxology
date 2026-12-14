@@ -14,11 +14,11 @@
 
 ## Keywords
 
-`reproducible research` · `infrastructure as code` · `build pipeline` · `open science` · `Model Context Protocol`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Two-Layer Architecture: 12 shared infrastructure subpackages + standalone projects** — template/ separates a reusable infrastructure/ layer (~150 Python modules) from self-contained projects/ workspaces that consume it.
+- **Two-Layer Architecture: 12 shared infrastructure subpackages +** — template/ separates a reusable infrastructure/ layer (~150 Python modules) from self-contained projects/ workspaces that consume it.
 - **Eight-stage build pipeline from environment setup to LLM review** — Stages run sequentially: setup, tests with coverage, analysis scripts, Pandoc/XeLaTeX rendering, hashing/watermarking, PDF validation, LLM review.
 - **Zero-Mock testing policy with 90%/60% coverage gates** — Tests use real filesystem operations and subprocesses instead of mocks, with coverage thresholds of 90% for projects and 60% for infrastructure.
 - **SHA-256 hashing with steganographic watermarking for provenance** — Rendered PDFs carry SHA-256 hashes in metadata plus alpha-channel overlays and QR codes for tamper detection.

@@ -32,7 +32,7 @@ Paper: https://danielarifriedman.com/works/Friedman2025Time017.html
 | --- | --- |
 | Domain | Art & Synergetics |
 | Type | Paper |
-| Keywords | temporal dynamics; Active Inference; synchronization; collective behavior; temporal coordination |
+| Keywords | Knowledge; Wisdom; Time; Tetralemma; Metacognition; Perspective |
 | Findings | Proposes that knowledge is learning in time from sequences of observations, while wisdom is learning from time, from sequences of observed sequences as time passes.; Offers a counterpose in which knowledge is learning from time (causal consequences, patterns) and wisdom is learning in time, including learning "to know when".; Combines both framings into a four-quadrant tetralemma in which knowledge and wisdom can each be in and from time.; Argues this tetralemmal framing enables a perspective swap between unity and plurality (Blake's Innocence and Experience), i.e. between being out of and in time. |
-| Methods | — |
+| Methods | Definitional contrast of knowledge and wisdom across two — The essay first defines knowledge and wisdom as learning in time and learning from time, then inverts the pairing in a counterpose that treats them as learning from time and learning in time.; Tetralemma construction and perspective-swap analysis — The two framings are combined into a four-quadrant tetralemma in which knowledge and wisdom are each both in and from time, then used to swap between unity and plurality, or being out of and in time. |
 | Related software | — |

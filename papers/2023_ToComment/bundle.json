@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#Copying",
       "#PeerCommentary"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=To%20comment%20or%20not%20to%20comment%2C%20that%20is%20the%20question%21%0A%0AA%20three-page%202023%20commentary%20by%20Dean%20Tickles%20and%20Daniel%20Friedman%20in%20Physics%20of%20Life%20Reviews%2C%20published%20as%20a%20comment%20on%20H%C3%A9ctor%20M%20Manrique%20and%20Michael%20J%20Walker%27s%20article%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html",
@@ -64,17 +64,21 @@
     },
     "platforms": {
       "bluesky": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
-      "linkedin": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
+      "linkedin": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nImplication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
       "mastodon": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
       "x": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html"
     },
-    "post": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
+    "post": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nImplication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
     "short_post": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
     "summary": "A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\"."
   },
   "structured": {
     "domain_name": "Genetics & Biomedical",
-    "findings": [],
+    "findings": [
+      "The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.",
+      "Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.",
+      "No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results."
+    ],
     "keywords": [
       "commentary",
       "copying",
@@ -82,7 +86,11 @@
       "Physics of Life Reviews",
       "bibliographic record"
     ],
-    "methods": [],
+    "methods": [
+      "Short-form peer commentary in Physics of Life Reviews — A three-page comment (vol. 46, pp. 85-87, September 2023) on Héctor M. Manrique and Michael J. Walker's article 'To copy or not to copy?...'.",
+      "Title-level framing of the act of commenting — The title restages the decision to write a comment as the question itself—'To comment or not to comment, that is the question!'—rather than announcing a summary of the target article.",
+      "Brief argumentative response rather than an empirical study — The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset."
+    ],
     "related_software": [],
     "type": "Paper"
   },

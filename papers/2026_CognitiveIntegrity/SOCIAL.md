@@ -40,7 +40,7 @@ Code: https://github.com/docxology/cognitive_integrity
 | --- | --- |
 | Domain | Cognitive Security |
 | Type | Paper |
-| Keywords | cognitive integrity; multiagent security; cognitive security; Active Inference; category theory; formal foundations; threat modeling |
+| Keywords | Cognitive Security; Multiagent |
 | Findings | The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.; The selected work is the theoretical Part 1; computational validation and deployment are attributed to separate companion works. |
 | Methods | Formal multiagent threat and defense framework — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.; Operational semantics and invariant specifications — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method. |
 | Related software | — |

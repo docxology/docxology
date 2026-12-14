@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2021_ModelingConflict/full_text.md",
@@ -60,9 +60,9 @@
     },
     "hashtags": [
       "#ActiveInference",
-      "#ConflictModeling",
-      "#AICModel",
-      "#OODALoops"
+      "#Conflict",
+      "#BOLTS",
+      "#NIM"
     ],
     "implications": "Implication: The survey indicated existing warfare models are underdeveloped for non-kinetic, information-based conflict and are rarely interoperable.",
     "intents": {
@@ -91,13 +91,9 @@
     ],
     "keywords": [
       "Active Inference",
-      "conflict modeling",
-      "AIC model",
-      "OODA loops",
-      "cognitive security",
-      "information warfare",
-      "BOLTS framework",
-      "trust management"
+      "Conflict",
+      "BOLTS",
+      "NIM"
     ],
     "methods": [
       "Survey of qualitative and quantitative models of military conflict — Reviews narrative models (heuristics, military revolutions, generations of warfare), quantitative models (Lanchester, fault trees, DoDAF) and decision models (OODA, Rumsfeld Matrix).",

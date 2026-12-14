@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/CogSecSkills",
     "full_text": "https://docxology.github.io/media/papers/2026_CogSecSkills/full_text.md",
@@ -99,7 +99,7 @@
       "multiharness skills"
     ],
     "methods": [
-      "Plan/Build/Teach architecture: registry, definitions, skills tree, AGEINT — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
+      "Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
       "Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.",
       "Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.",
       "Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.",

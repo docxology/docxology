@@ -19,13 +19,18 @@ This work addresses topics in **Presentations & Media**: Active Inference, Free 
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Curated video catalog** — Indexes archived Institute channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.
+- **Format-based episode taxonomy** — Sorts episodes by production format—livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied symposium recordings—rather than treating the series as one uniform lecture feed.
+- **Generated episode pages with volatile count reporting** — Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.
+- Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.
+- Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.
+- The collection provides a public, transcript-backed record of the Institute's primary educational output for browsing, search, and citation.
 
 ## Related Works
 
@@ -51,5 +56,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

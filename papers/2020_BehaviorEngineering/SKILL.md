@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Active Inference & Behavior Engineering for Teams"
 description: "Comprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, m..."
-tags: ["behavior-engineering", "systems-engineering", "organizational-behavior", "complex-adaptive-systems", "team-formation", "behavioral-design"]
+tags: ["active-inference", "free-energy-principle", "remote-teams", "communication", "technology"]
 domain: "Active Inference"
 citation: "Alexander Vyatkin, Ivan Metelkin, Alexandra Mikhailova, RJ Cordes, Daniel Ari Friedman (2020). *Active Inference & Behavior Engineering for Teams*. Zenodo."
 doi: "10.5281/zenodo.4021162"
@@ -14,16 +14,16 @@ doi: "10.5281/zenodo.4021162"
 
 ## Context
 
-This work addresses topics in **Active Inference**: behavior engineering, systems engineering, organizational behavior, complex adaptive systems.
+This work addresses topics in **Active Inference**: Active Inference, Free Energy Principle, Remote Teams, Communication.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Synthesis of FEP/Active Inference narrative work with Systems Engineering** — The authors combine the FEP-ActInf-Narrative literature with Systems Engineering to begin formalizing Remote Team formation and lifecycle management.
+- **Synthesis of FEP/Active Inference narrative work with Systems** — The authors combine the FEP-ActInf-Narrative literature with Systems Engineering to begin formalizing Remote Team formation and lifecycle management.
 - **OMG Essence Alphas (States and Checklists) applied to Remote Teams** — The Essence framework's seven Alphas, and their SE extension to System Definition and System Realization, are summarized in tables and applied to teams.
 - **Markov Blanket definition of a team as a shared informational niche** — A team is defined as the set of human and non-human agents sharing a specific informational niche, bounded by a Markov Blanket.
-- **ONFT (Ontologies, Narratives, Formal documents, Tools) application framework** — The ONFT framework organizes proposed applications of Active Inference to Remote Team communication design.
+- **ONFT (Ontologies, Narratives, Formal documents, Tools) application** — The ONFT framework organizes proposed applications of Active Inference to Remote Team communication design.
 - **Reflexive case: the authors' own all-online team writing this paper** — The authors describe how their Remote Team, formed via a Discord channel and moved to Keybase, used Division of Labor, ONFT and Alphas to produce the paper.
 
 ## Key Findings
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with behavior engineering, systems engineering, organizational behavior
+- Familiarity with Active Inference, Free Energy Principle, Remote Teams
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

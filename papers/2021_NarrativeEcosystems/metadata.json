@@ -29,7 +29,7 @@
   ],
   "methods": [
     {
-      "name": "Cross-field survey of information challenges (finance, ancestry, genomics, etc.)",
+      "name": "Cross-field survey of information challenges (finance, ancestry",
       "description": "Chapter I synthesizes features of information systems from knowledge-management literature and examines ad hoc solutions in several applied fields.",
       "evidence": "explore what insights and ad-hoc solutions may be found in an eclectic set of fields facing information challenges, including personal finance, ancestry research, hybrid cloud infrastructure security, translational neuroscience, and genomics."
     },
@@ -44,7 +44,7 @@
       "evidence": "Search-strings associated with selected areas of research were used to query Google Scholar in various combinations in search of co-occurrence, results were quantified and visualized."
     },
     {
-      "name": "Survey of conflict models and Active Inference Conflict (AIC) formalization",
+      "name": "Survey of conflict models and Active Inference Conflict",
       "description": "Chapter IV surveys prior war/conflict models (OODA, generations of warfare, Rumsfeld Matrix) and recasts conflict using Active Inference.",
       "evidence": "In this paper, we have briefly surveyed models of conflict, considered their strengths and inadequacies, proposed a unifying model based upon the application of Active Inference (ActInf)"
     }

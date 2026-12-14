@@ -76,7 +76,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Dual browser-game implementation over shared quadray and tetravolume code",
+      "name": "Dual browser-game implementation over shared quadray and tetravolume",
       "description": "Embeds Buckminster Fuller's synergetic geometry inside a Three.js first-person field station and a 2D canvas storybook patrol running QuadCraft's quadray coordinates byte-for-byte alongside a JavaScript port of QuadMath.",
       "evidence": "Both run QuadCraft’s quadray coordinates byte for byte [Friedman, 2026a] and a JavaScript port of QuadMath’s exact tetravolume [Friedman, 2025], held to QuadMath’s own answers on 245 tetrahedra."
     },

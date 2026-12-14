@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Six-level discrete Active Inference generative model in GNN and pymdp, Gate-audit verification with trivial baselines, comparators, and broken controls
+- Extracts methods: Six-level discrete Active Inference generative model in GNN and pymdp, Gate-audit verification with trivial baselines, comparators, and broken
 - Identifies findings: On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed., Decoder equivalence passes with zero disagreements across the checked 13,224 of 42,820 held-out positions, while full-stream closed-vocabulary word loss stays infinite due to out-of-vocabulary tokens receiving zero probability., At the clause level, the case-only ablation fails its bigram-order gate over punctuation-typed sentences, illustrating that named linguistic state labels do not self-validate without controlled ablation.
 - Maps contributions to Computational literature
 

@@ -206,7 +206,7 @@
       "evidence": "pours the flowables into the frames with ReportLab’s Frame.addFromList, which splits paragraphs across columns automatically."
     },
     {
-      "name": "Nine single-responsibility modules with a deterministic four-step pipeline",
+      "name": "Nine single-responsibility modules with a deterministic four-step",
       "description": "Editions are produced by Load, Measure, Compose and Emit steps across modules such as geometry, content, typography, figures, layout and engine.",
       "evidence": "Producing an edition is a deterministic, four-step method, run by the pipeline and covered end-to-end by the test suite:"
     },

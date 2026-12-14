@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`Active Inference` · `conflict modeling` · `AIC model` · `OODA loops` · `cognitive security` · `information warfare` · `BOLTS framework` · `trust management`
+`Active Inference` · `Conflict` · `BOLTS` · `NIM`
 
 ## Methods
 

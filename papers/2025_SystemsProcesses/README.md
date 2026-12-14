@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`systems processes` · `Active Inference` · `systems science` · `metatheory` · `process philosophy` · `anticipatory systems`
+_No keywords recorded for this work._
 
 ## Methods
 

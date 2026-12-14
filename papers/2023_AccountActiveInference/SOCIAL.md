@@ -32,7 +32,7 @@ Paper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceMod
 | --- | --- |
 | Domain | Active Inference |
 | Type | Paper |
-| Keywords | Active Inference; generative modeling; accounting metaphor; Active AccountAnts; cognitive modeling; epistemic agency; model development |
+| Keywords | Active Inference |
 | Findings | The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.; Building even simple cognitive phenomena (e.g. learning, attention) into the core formulation would, the author argues, restrict the scope of analysis to systems with that character.; Natural-language descriptors of cognitive phenomena are treated as secondary relational attributions about a realized generative model, not intrinsic aspects of the system.; The essay suggests the financial–cognitive accounting connection may run deeper than analogy, via category theory, but leaves this to future work. |
 | Methods | Analogy between financial accounting and generative modeling — The essay frames building Active Inference generative models as accounting rather than calculation, using a spreadsheet/financial accounting situation as the guiding analogy.; Research vs. Application distinction illustrated with a spreadsheet — Uses the example of validating spreadsheet addition to separate Research questions from question-driven Application. |
 | Related software | — |

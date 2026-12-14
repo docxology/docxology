@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Portable Record References with CallSigner"
 description: "CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding est..."
-tags: ["identity-codes", "hmac", "registry-integrity", "canonical-encoding", "reference-implementation", "provenance", "reproducibility", "research-software"]
+tags: ["identity-codes", "hmac", "registry-integrity", "canonical-encoding", "reference-implementation"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Portable Record References with CallSigner*. Zenodo (preprint)."
 doi: "10.5281/zenodo.24908939"
@@ -22,7 +22,7 @@ This work addresses topics in **Computational**: identity codes, HMAC, registry 
 Primary methods and techniques applied in this work:
 
 - **HMAC-SHA-256 scoped code derivation and reversible public surfaces** — Derives 128-bit scoped values from a 32-byte seed, namespace, epoch, and UUIDv7, encoding them into Proquints, z-base-32, and Emoji16 with transcription checksums.
-- **SHA-256-pinned offline registry, typed graph lookup, and portfolio comparison** — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence.
+- **SHA-256-pinned offline registry, typed graph lookup, and portfolio** — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence.
 
 ## Key Findings
 

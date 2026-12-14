@@ -75,12 +75,12 @@
   "primary_pdf": "Friedman_2026_Templatepitchdeck_66941950.pdf",
   "methods": [
     {
-      "name": "Shared format-agnostic DeckContent/Slide content model with slide budgets",
+      "name": "Shared format-agnostic DeckContent/Slide content model with slide",
       "description": "Defines Slide, DeckContent and SlideBudget (short <=10, medium <=22, long <=45 slides) consumed by both renderers, with a pure function truncating decks to a budget.",
       "evidence": "SlideBudget — the three published lengths (SHORT ≤10 slides, MEDIUM ≤22, LONG ≤45)"
     },
     {
-      "name": "Dual PDF (ReportLab) and PPTX (python-pptx) renderers with a parity test",
+      "name": "Dual PDF (ReportLab) and PPTX (python-pptx) renderers with",
       "description": "Renders the same resolved content via ReportLab canvas onto 16:9 pages and via python-pptx, with a test asserting PDF page count equals PPTX slide count.",
       "evidence": "including a direct parity test that renders the same DeckContent through both paths and asserts the PDF page count equals the PPTX slide count."
     },

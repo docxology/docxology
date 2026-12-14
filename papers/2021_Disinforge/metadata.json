@@ -52,8 +52,26 @@
   },
   "source": "Containing Science feature and Crossref registry; no standalone record",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Containing-work catalog analysis linking the title Disinforge to",
+      "description": "Containing-work catalog analysis linking the title Disinforge to the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904).",
+      "evidence": "https://doi.org/10.1126/science.abg0904"
+    },
+    {
+      "name": "Publisher-page and Crossref verification of the containing feature's",
+      "description": "Publisher-page and Crossref verification of the containing feature's authors, date, and citation boundary; no standalone article, byline, abstract, or full text was located.",
+      "evidence": "https://doi.org/10.1126/science.abg0904"
+    }
+  ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_access_note": "No public PDF identified for this work.",
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "https://doi.org/10.1126/science.abg0904"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

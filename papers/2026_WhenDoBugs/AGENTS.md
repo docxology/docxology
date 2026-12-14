@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Integration of literature morphometrics, ATR-FTIR evidence, ORN timing, and EM models, Coarse atmospheric IR transmission window model with sensitivity terms, Quarter-/half-wave resonance estimates for sensilla as dielectric antennas
+- Extracts methods: Integration of literature morphometrics, ATR-FTIR evidence, ORN timing, Coarse atmospheric IR transmission window model with sensitivity terms, Quarter-/half-wave resonance estimates for sensilla as dielectric
 - Identifies findings: The computed figures show where sensillum dimensions, CHC-associated mid-IR bands, and atmospheric windows overlap, but do not by themselves establish biological IR olfaction., The framework yields five preregistered falsifiers, including spectral nulls under matched thermal load and geometric mismatch between sensilla and predicted resonances., Published insect ORN timing is fast enough that any IR stage would need to be experimentally separated from already-rapid molecular responses.
 - Maps contributions to Computational literature
 

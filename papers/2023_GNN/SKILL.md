@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Generalized Notation Notation for Active Inference Models"
 description: "This paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains. GNN complements the Active Infer..."
-tags: ["gnn", "generalized-notation-notation", "meta-notation", "symbolic-systems", "notation-translation", "formal-representation", "interoperability"]
+tags: ["active-inference", "generative-models", "bayesian-statistics", "hierarchical-cognitive-models", "cognitive-models", "model-representation"]
 domain: "Active Inference"
 citation: "Jakub Smékal, Daniel Ari Friedman (2023). *Generalized Notation Notation for Active Inference Models*. Zenodo."
 doi: "10.5281/zenodo.7803327"
@@ -14,15 +14,15 @@ doi: "10.5281/zenodo.7803327"
 
 ## Context
 
-This work addresses topics in **Active Inference**: GNN, Generalized Notation Notation, meta-notation, symbolic systems.
+This work addresses topics in **Active Inference**: Active Inference, Generative models, Bayesian statistics, Hierarchical cognitive models.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **GNN specification: ASCII model description in Markdown-structured source files** — Defines Generalized Notation Notation, which writes Active Inference generative models with ASCII letters and punctuation in a Markdown-style source file.
-- **Worked example re-expressing the Smith, Friston & Whyte 2022 step-by-step tutorial** — Demonstrates GNN by following the same progressive model-building sequence as the 2022 step-by-step Active Inference tutorial.
-- **'Triple Play' framing: text, graphical, and executable model renderings** — Proposes expressing a GNN model across three modalities: text-based models, statistical graphical models, and executable cognitive models.
+- **GNN specification: ASCII model description in Markdown-structured source** — Defines Generalized Notation Notation, which writes Active Inference generative models with ASCII letters and punctuation in a Markdown-style source file.
+- **Worked example re-expressing the Smith, Friston & Whyte** — Demonstrates GNN by following the same progressive model-building sequence as the 2022 step-by-step Active Inference tutorial.
+- **'Triple Play' framing: text, graphical, and executable model** — Proposes expressing a GNN model across three modalities: text-based models, statistical graphical models, and executable cognitive models.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with GNN, Generalized Notation Notation, meta-notation
+- Familiarity with Active Inference, Generative models, Bayesian statistics
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

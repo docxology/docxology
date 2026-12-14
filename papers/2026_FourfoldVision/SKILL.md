@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing"
 description: "Published by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system.\" This paper tests one qualified route through that problem. ..."
-tags: ["fourfoldvision"]
+tags: ["william-blake", "fourfold-vision", "buckminster-fuller", "synergetics", "quadray-coordinates", "tetrahedral-geometry"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman (2026). *Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing*. Zenodo."
 doi: "10.5281/zenodo.21388456"
@@ -14,17 +14,17 @@ doi: "10.5281/zenodo.21388456"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: FourfoldVision.
+This work addresses topics in **Art & Synergetics**: William Blake, fourfold vision, Buckminster Fuller, Synergetics.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Comparative reading of Blake's fourfold vision anchored in the 1802 Butts letter** — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.
-- **Exact rational Quadray/tetrahedral geometry with face-visibility classifier** — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.
+- **Comparative reading of Blake's fourfold vision anchored in** — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.
+- **Exact rational Quadray/tetrahedral geometry with face-visibility** — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.
 - **Proof of face cardinality via area-weighted face-plane dependence** — Proves that an exterior camera sees between 1 and 3 faces of any non-degenerate tetrahedron using the identity that area-weighted outward normals sum to zero.
 - **Argument graph with 'golden thread' path, ledgers and rights gate** — Encodes claims in an argument graph traversed by a selected path, with citation/claim ledgers, a rights-aware corpus ledger, and pinned upstream checks.
-- **Ablation of the tetrahedral model against four-channel and planar alternatives** — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses.
+- **Ablation of the tetrahedral model against four-channel and** — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with FourfoldVision
+- Familiarity with William Blake, fourfold vision, Buckminster Fuller
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

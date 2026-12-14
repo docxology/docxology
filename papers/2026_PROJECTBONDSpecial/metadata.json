@@ -55,7 +55,7 @@
   ],
   "methods": [
     {
-      "name": "33-package software fleet: 27 film packages plus 6 infrastructure packages",
+      "name": "33-package software fleet: 27 film packages plus 6",
       "description": "Each James Bond film gets a standalone package implementing its concepts as tested algorithms; six packages supply shared utilities, protocol, control, orchestration, CLI and ops.",
       "evidence": "PROJECT BOND is a fleet of 33 independent software packages — 27 film packages , one per James Bond motion picture, plus 6 mission-infrastructure packages"
     },
@@ -75,7 +75,7 @@
       "evidence": "the architecture chapter, the full-text package chapters, the reference list, and the bibliography are produced by scripts/generate_compendium.py and are regenerable on demand."
     },
     {
-      "name": "Example film model (Dr. No): gamma-spectrum ID, Gaussian plume, threat bands",
+      "name": "Example film model (Dr. No): gamma-spectrum ID, Gaussian",
       "description": "The CRAB KEY chapter couples isotope identification on a 10-isotope line library, Pasquill-Gifford plume dispersion and a 5-band island threat assessor.",
       "evidence": "a gamma-spectrum isotope-identification engine built on a real emission-line library (10 isotopes, 23 principal lines)"
     }

@@ -14,11 +14,11 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Cat agent` · `BEACONS` · `BEV-CYC` · `ROS action checkpoints` · `Active inference` · `Simulation`
 
 ## Methods
 
-- **Proposed decomposable action-sequence cat agent with ROS-style checkpoints** — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.
+- **Proposed decomposable action-sequence cat agent with ROS-style** — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.
 - **BEACONS: pulse-and-response-table emulation of a social cortex** — Tagged objects are assigned pulses with a response table so the cat can decide how to respond, hedge or prepare toward each object.
 - **BEV-CYC: inherited-then-learned chains of decomposable behavior nodes** — Behavioral drives are represented as node chains, hardcoded from birth and then edited by learning, decomposed down to muscle-tension decisions.
 - **Time-limited SIM resolution with 'quickcalc' free-energy shortcuts** — Each simulation is resolved within a time limit and updates parameters; low-novelty SIM types are converted to quickcalc formulas over a free-energy range.

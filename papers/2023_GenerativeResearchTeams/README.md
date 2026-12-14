@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`Generative Research Team` · `Active Inference` · `generative model` · `cognitive modeling` · `LLMs` · `autonomous agents` · `open science` · `decentralized science` · `Active Blockference` · `meta-prompting`
+`Active Inference` · `Generative Model` · `Generative Research Team` · `Cognitive Modeling` · `Large Language Models` · `Autonomous Agents` · `Research Team` · `Open Science` · `Decentralized Science`
 
 ## Methods
 

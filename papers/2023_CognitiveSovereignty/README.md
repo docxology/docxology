@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`cognitive sovereignty` · `Agamben` · `Homo Sacer` · `Active Inference` · `state of exception` · `Thomas Kuhn` · `paradigm shifts` · `epistemic agency` · `biopolitics` · `bare life`
+`Active Inference` · `Homo Sacer` · `Biopolitics`
 
 ## Methods
 

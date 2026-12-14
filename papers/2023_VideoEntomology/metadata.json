@@ -28,6 +28,11 @@
       "name": "Editorial synthesis of four JoVE entomology protocol articles",
       "description": "Summarizes four video protocols on Atta ant rearing, honey bee pollen collection, bee tissue histology, and agrochemical effects on queens.",
       "evidence": "This editorial summarizes the protocols associated with modern entomology and aims to communicate recent methodological developments in entomology in order to facilitate their adoption."
+    },
+    {
+      "name": "Comparative analysis of laboratory and field constraints across",
+      "description": "The editorial compares how the reviewed protocols handle in vivo eusocial-insect difficulties such as direct manipulation and observation of nestmates, long generation times, and colony-level scale-up, contrasting Fine et al.'s single-chemical queen fecundity assay with Nogueira et al.'s large-scale Atta rearing system.",
+      "evidence": "The study of eusocial insects in vivo has long been complicated by difficulties in the laboratory and field in terms of the direct manipulation and observation of nestmates, the long generation time of many species, and challenges in scaling up experiments to the colony level. Two methods here1,4 address these challenges with different approaches."
     }
   ],
   "key_findings": [
@@ -93,5 +98,13 @@
     "method": "Extract PDF bytes at offsets 119 through 98575 inclusive from the archived HTTP capture.",
     "bytes": 98457,
     "sha256": "5a1d152031cf669850deefd8c51929f26a4a716067beb4f462e93b2764a41a17"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2023_VideoEntomology/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
   }
 }

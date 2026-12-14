@@ -19,14 +19,15 @@ This work addresses topics in **Genetics & Biomedical**: osteopathy, mechanobiol
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Issue-level museum cataloging** — Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 69(1) (February 2016, 16 pages), including cover text for the 2016 annual conference.
+- **Name and search-term indexing links Daniel Friedman and** — Name and search-term indexing links Daniel Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The museum record identifies the containing issue, its date, and its extent.
-- Daniel Friedman appears in the issue-level people index and the article title appears in the record's search terms.
+- The museum record identifies The Cranial Letter 69(1), dated February 2016, 16 pages, and published by the Osteopathic Cranial Academy.
+- The issue's cover advertises the 2016 annual conference, and the record lists Daniel Friedman in the people index and the article title among its search terms.
 - No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
 
 ## Related Works
@@ -53,5 +54,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

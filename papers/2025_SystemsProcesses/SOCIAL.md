@@ -40,7 +40,7 @@ Paper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInf
 | --- | --- |
 | Domain | Media & Teaching |
 | Type | Presentation |
-| Keywords | systems processes; Active Inference; systems science; metatheory; process philosophy; anticipatory systems |
+| Keywords | — |
 | Findings | The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.; The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view. |
 | Methods | Mapping of SoSPT systems processes onto Active Inference concepts — The slides pair Troncale-style systems processes with Active Inference counterparts, e.g. Boundaries with Markov blankets and Feedback & Cycles with predictive coding loops.; Terminology alignment via the Active Inference Ontology — Uses the Active Inference Ontology repository to frame cross-vocabulary correspondences between systems science and Active Inference terms.; Curated literature pointers per systems process — Each of five processes (boundaries, feedback, self-organization, flows/fields, hierarchies) is linked to specific FEP/Active Inference papers, some also to 2022 textbook figures. |
 | Related software | — |

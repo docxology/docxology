@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:10:09Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#OnlineCollaboration",
       "#Trust"
     ],
-    "implications": "Implication: The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.",
+    "implications": "Implication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Innovator%27s%20Digital%20Playbook%0A%0AA%20public%20web%20playbook%20for%20modern%20online%20teams%2C%20covering%20trust%2C%20roles%2C%20and%20the%20integration%20of%20synchronous%20meetings%20with%20asynchronous%20workflows.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021InnovatorSDigitalPlaybook078.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021InnovatorSDigitalPlaybook078.html",
@@ -64,20 +64,20 @@
     },
     "platforms": {
       "bluesky": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nhttps://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
-      "linkedin": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
+      "linkedin": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
       "mastodon": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
       "x": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nhttps://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html"
     },
-    "post": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
+    "post": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
     "short_post": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nhttps://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
     "summary": "A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows."
   },
   "structured": {
     "domain_name": "Media & Teaching",
     "findings": [
-      "The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.",
-      "It introduces the Innovator's Catechism as a customizable interactive project document.",
-      "The resource is web-native; the catalog links it rather than copying its text or media."
+      "The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.",
+      "It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.",
+      "It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism."
     ],
     "keywords": [
       "remote teams",
@@ -88,7 +88,11 @@
       "Innovator's Catechism",
       "playbook"
     ],
-    "methods": [],
+    "methods": [
+      "Web-native playbook structured as a sequence of ideas and questions — Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.",
+      "Three-concept curriculum for online work — Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.",
+      "Innovator's Catechism as a customizable interactive project document — Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context."
+    ],
     "related_software": [],
     "type": "Playbook"
   },

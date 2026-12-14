@@ -14,15 +14,15 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`William Blake` · `fourfold vision` · `Buckminster Fuller` · `Synergetics` · `Quadray coordinates` · `tetrahedral geometry`
 
 ## Methods
 
-- **Comparative reading of Blake's fourfold vision anchored in the 1802 Butts letter** — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.
-- **Exact rational Quadray/tetrahedral geometry with face-visibility classifier** — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.
+- **Comparative reading of Blake's fourfold vision anchored in** — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.
+- **Exact rational Quadray/tetrahedral geometry with face-visibility** — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.
 - **Proof of face cardinality via area-weighted face-plane dependence** — Proves that an exterior camera sees between 1 and 3 faces of any non-degenerate tetrahedron using the identity that area-weighted outward normals sum to zero.
 - **Argument graph with 'golden thread' path, ledgers and rights gate** — Encodes claims in an argument graph traversed by a selected path, with citation/claim ledgers, a rights-aware corpus ledger, and pinned upstream checks.
-- **Ablation of the tetrahedral model against four-channel and planar alternatives** — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses.
+- **Ablation of the tetrahedral model against four-channel and** — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses.
 
 ## Key Findings
 

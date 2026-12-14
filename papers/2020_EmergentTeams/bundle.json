@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2020_EmergentTeams/full_text.md",
@@ -52,9 +52,9 @@
     },
     "hashtags": [
       "#CognitiveSecurity",
-      "#EmergentTeams",
-      "#OperationsOrders",
-      "#TeamFormation"
+      "#GrayZoneWarfare",
+      "#OSINT",
+      "#RemoteTeams"
     ],
     "implications": "Implication: Across the analyses reviewed, the authors identify superior information and OSINT exploitation for rapid planning and reorganization as the common explanation for the Mumbai attackers' success.",
     "intents": {
@@ -82,14 +82,19 @@
       "The paper concludes that the ability to rapidly reorganize, propagate information, and reassemble teams differentiated event outcomes, and calls for further work on information-sharing design and OSINT."
     ],
     "keywords": [
-      "emergent teams",
-      "operations orders",
-      "team formation",
-      "innovation",
-      "facilitation",
-      "collective intelligence",
-      "hackathons",
-      "research accelerators"
+      "Gray Zone Warfare",
+      "OSINT",
+      "Remote Teams",
+      "Small Teams",
+      "Organizational Sensemaking",
+      "High Reliability Organizations",
+      "Complex Threat Surfaces",
+      "Counterterrorism",
+      "Complexity",
+      "Insurgency",
+      "Counterinsurgency",
+      "Terrorism",
+      "Low Intensity Conflict"
     ],
     "methods": [
       "Complexity Science framing of counterinsurgency and team assembly — Applies a Complexity Science lens to link rapid team assembly with counterinsurgency and counterterrorism outcomes.",

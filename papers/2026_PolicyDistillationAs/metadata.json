@@ -68,7 +68,7 @@
       "evidence": "In the construction, the intractable teacher policy plays the role of the generative model"
     },
     {
-      "name": "Bernoulli-Ising oracle with closed-form and recomputed mutual-information sweeps",
+      "name": "Bernoulli-Ising oracle with closed-form and recomputed",
       "description": "A binary toy couples a teacher's privileged variable to the answer through a coupling parameter; MI and the free-energy gap are computed analytically.",
       "evidence": "A Bernoulli-Ising oracle couples a teacher’s privileged variable to the answer through"
     },

@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`interoception` · `allostasis` · `stochastic optimal control` · `active inference` · `affordance competition` · `predictive coding`
 
 ## Methods
 

@@ -21,6 +21,11 @@
       "name": "Catalogue table of all 30 Curio Cards with on-chain metadata",
       "description": "Lists each card's artist, title, timestamp, medium, chain, contract address, token ID and edition size.",
       "evidence": "ARTIST NAME TITLE TIMESTAMP MEDIUM CHAIN CONTRACT ADDRESS TOKEN ID EDITION SIZE"
+    },
+    {
+      "name": "Provenance analysis of Curio Cards' technical firsts on Ethereum",
+      "description": "Traces the project's place in NFT history, including its launch as the first art NFT project on Ethereum on 9 May 2017, its mixed-media physical and animated works, and its citation in the original ERC-721 standard.",
+      "evidence": "Curio Cards are referenced in the original ERC-721 Non-Fungible Token Standard, and introduced several other computational features that were novel for the time."
     }
   ],
   "key_findings": [
@@ -65,5 +70,13 @@
     "date": "2026-10-01",
     "basis": "Terms selected from the document subject and methods; replaces inaccurate hand-seeded keywords"
   },
-  "venue": "Taschen"
+  "venue": "Taschen",
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2024_CurioCards/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

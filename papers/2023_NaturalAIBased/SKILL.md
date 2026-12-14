@@ -21,7 +21,9 @@ This work addresses topics in **Computational**: Active Inference, AI, Natural, 
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Multi-signatory open policy letter** — The work is issued as an open letter signed by researchers and practitioners across universities, industry and policy organizations, each listed with affiliations as of 12/11/2023.
+- **Cross-disciplinary synthesis of neuroscience, biology and physics** — The letter contrasts corpus-bound LLMs with a body of work in computational neuroscience, biology and physics, and with the emerging field of Diverse Intelligence, to argue for biologically grounded AI.
+- **Policy recommendations for interdisciplinary public engagement** — The signatories call for science-based public voice on AI's biological foundations and for workshops convening legislators, regulators, technologists, investors, scientists, journalists, NGOs, faith communities, the public and business leaders.
 
 ## Key Findings
 
@@ -61,5 +63,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.10360056`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

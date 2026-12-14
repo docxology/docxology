@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Graphspeak: of language and handshake"
 description: "An experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool related transmutes) (t1,t2,t3) then upon some layers of decomposition finding..."
-tags: ["graphspeak"]
+tags: ["graph-theory", "permutative-graphs", "handshake", "transmutation", "communication", "empathy"]
 domain: "Active Inference"
 citation: "andrew djuwidja, Daniel Friedman (2025). *Graphspeak: of language and handshake*. Zenodo."
 doi: "10.5281/zenodo.14737156"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.14737157"
 
 ## Context
 
-This work addresses topics in **Active Inference**: Graphspeak.
+This work addresses topics in **Active Inference**: Graph theory, Permutative graphs, Handshake, Transmutation.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Graphspeak
+- Familiarity with Graph theory, Permutative graphs, Handshake
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

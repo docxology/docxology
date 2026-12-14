@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator lane, Discrete POMDP generative model over grid cells with four categorical modalities, Matched-information comparison of 14 predictors incl. HMM, particle, pymdp
+- Extracts methods: Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator, Discrete POMDP generative model over grid cells with, Matched-information comparison of 14 predictors incl. HMM, particle
 - Identifies findings: On the synthetic fixture, soft Bayesian marginalization beats a hard point estimate as emissions degrade: 0 nats at a clean channel to 0.739 nats at flip probability 0.400 on the primary draw, with a mean of 0.495 nats., Under noisy emission, active inference ranks 1 of 14 but leads the strongest non-AIF belief filter by only 0.005 nats, a statistical tie., No directional comparison in the clustered-bootstrap family survives multiplicity correction.
 - Maps contributions to Cognitive Security literature
 

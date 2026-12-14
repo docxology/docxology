@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Comparative reading of Blake's fourfold vision anchored in the 1802 Butts letter, Exact rational Quadray/tetrahedral geometry with face-visibility classifier, Proof of face cardinality via area-weighted face-plane dependence
+- Extracts methods: Comparative reading of Blake's fourfold vision anchored in, Exact rational Quadray/tetrahedral geometry with face-visibility, Proof of face cardinality via area-weighted face-plane dependence
 - Identifies findings: For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4., The author's central claim is a qualified structural analogy: Blake's fourfold vision is analogous to a tetrahedral totality, not a historical identity between Blake and Fuller., The author argues the Fuller Conjecture becomes tractable when presentation is a coupled graph, atlas, and golden thread.
 - Maps contributions to Art & Synergetics literature
 

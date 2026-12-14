@@ -14,15 +14,20 @@
 
 ## Keywords
 
-`thoughtseeds` · `Active Inference` · `neuronal packets` · `Global Workspace` · `meditation`
+`thoughtseeds` · `Active Inference` · `neuronal packets` · `Global Workspace`
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Theoretical framework integrating evolutionary theory, neuronal** — Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.
+- **Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains** — Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.
+- **Formalizes thoughtseed dynamics with a mathematical framework grounded** — Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.
+- Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.
+- Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.
+- Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms.
 
 ## Artifacts
 

@@ -40,7 +40,14 @@
     }
   ],
   "description": "Transcript of discussions of the 2022 paper &ldquo;Interoception as modeling, allostasis as control&rdquo; by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, &amp; Karen S. Quigley&nbsp; https://www.sciencedirect.com/science/article/abs/pii/S0301051121002350 Session 050.0, October 17, 2022&nbsp; https://www.youtube.com/watch?v=l7r0ISlr-Hc &nbsp; Session 050.1, October 20, 2022&nbsp; https://www.youtube.com/watch?v=tGd-mgSdbio Session 050.2, November 3, 2022&nbsp; https://www.youtube.com/watch?v=4o-LmkycAC0 &nbsp;",
-  "keywords": [],
+  "keywords": [
+    "interoception",
+    "allostasis",
+    "stochastic optimal control",
+    "active inference",
+    "affordance competition",
+    "predictive coding"
+  ],
   "files": [
     {
       "name": "ActInf Livestream ",
@@ -107,7 +114,14 @@
     "date": "2026-10-01",
     "basis": "Retained source-grounded summary"
   },
-  "keywords_status": "not_extracted",
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record."
+  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2022_InteroceptionAsModeling/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

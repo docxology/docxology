@@ -16,12 +16,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Five-lecture introductory course** — Lecture 1 introduces the Keybase platform and its history; lectures 2-5 are video walkthroughs of the software.
+- **Simultaneous mobile and desktop video walkthroughs** — Each walkthrough runs the mobile and desktop versions of Keybase side by side, so the same operations are demonstrated on both.
+- **Student use-case solicitation for future course versions** — Invites students to submit real-world use cases for inclusion in future versions of the course.
 
 ## Key Findings
 
-- The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.
-- The catalog links the archived public course page; course media is not redistributed.
+- Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.
+- The dual-device walkthrough shows the platform's core operations on mobile and desktop in parallel.
+- Lecture 1 positions Keybase historically and by comparison with other platforms.
+- The course is introductory and demonstration-based rather than an evaluation of the platform.
 
 ## Artifacts
 

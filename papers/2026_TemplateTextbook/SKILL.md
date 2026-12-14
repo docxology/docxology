@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Template Textbook"
 description: "A modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine."
-tags: ["templatetextbook"]
+tags: ["textbook-template", "reproducible-publishing", "pandoc", "data-driven-manuscript", "computational-backbone", "book-length-technical-works"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *The Template Textbook*. Zenodo."
 doi: "10.5281/zenodo.20533125"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.20533125"
 
 ## Context
 
-This work addresses topics in **Computational**: TemplateTextbook.
+This work addresses topics in **Computational**: textbook template, reproducible publishing, Pandoc, data-driven manuscript.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with TemplateTextbook
+- Familiarity with textbook template, reproducible publishing, Pandoc
 - Background in Computational fundamentals
 - Access to source repository: docxology/template_textbook
 

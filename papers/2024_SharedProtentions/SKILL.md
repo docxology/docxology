@@ -21,7 +21,7 @@ This work addresses topics in **Active Inference**: shared protentions, multi-ag
 Primary methods and techniques applied in this work:
 
 - **Husserlian time-consciousness as conceptual basis for shared goals** — Uses Husserl's retention, primal impression, and protention, extended to intersubjectivity, to cast shared goals as shared protentions.
-- **Polynomial-functor formalization of agent boundaries and generative models** — Represents agents' Markov blankets as polynomial functors with stochastic feedback, using tensors and hom polynomials to model multi-agent prediction.
+- **Polynomial-functor formalization of agent boundaries and generative** — Represents agents' Markov blankets as polynomial functors with stochastic feedback, using tensors and hom polynomials to model multi-agent prediction.
 - **Sheaf- and topos-theoretic gluing of agents' world models** — Proposes gluing agents' spatial generative models into a sheaf of world models and their toposes into a consensus topos representing shared understanding.
 
 ## Key Findings

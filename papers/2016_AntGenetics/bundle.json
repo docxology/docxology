@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2016_AntGenetics/full_text.md",
@@ -102,7 +102,7 @@
     ],
     "methods": [
       "Literature review organized by phenotypic trait — Structures the review of ant genetics by trait: species comparisons, sex, reproductive status, queen number, worker body size, then behavior.",
-      "Coverage of quantitative-genetic, phylogenetic, omic and physiological studies — Within each section, discusses studies using heritability, DNA sequence homology, RNA abundance, chromatin regulation and enzyme-activity approaches.",
+      "Coverage of quantitative-genetic, phylogenetic, omic and physiological — Within each section, discusses studies using heritability, DNA sequence homology, RNA abundance, chromatin regulation and enzyme-activity approaches.",
       "Comparative survey of published ant genomes — Draws on the first seven published ant genomes and later public genomes/transcriptomes for cross-species comparisons."
     ],
     "related_software": [],

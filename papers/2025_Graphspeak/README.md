@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Graph theory` · `Permutative graphs` · `Handshake` · `Transmutation` · `Communication` · `Empathy`
 
 ## Methods
 

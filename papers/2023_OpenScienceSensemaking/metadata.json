@@ -38,7 +38,7 @@
       "evidence": "Broadly, the network architecture is inspired by the Murmurations pro- tocol for decentralized, interoperable data-sharing (for further details see §5.3, [6]). The network will consist of 4 main modules"
     },
     {
-      "name": "Minimum viable implementation sketch: bookmarking app and rating aggregator",
+      "name": "Minimum viable implementation sketch: bookmarking app and rating",
       "description": "Proposes a reference bookmarking app and a Goodreads-like review/rating aggregator, with collaborative filtering for recommendation.",
       "evidence": "A simple user-facing bookmarking app will be built as a reference implementation, providing an interface to enter input data as well as handling network registration and storage configuration."
     }

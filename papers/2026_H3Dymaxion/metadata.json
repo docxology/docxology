@@ -70,7 +70,7 @@
       "evidence": "The two routes share the geographic boundary and use different coordinate orders, units, and rules at seams. We specify those interfaces and test point round trips and rendered seams."
     },
     {
-      "name": "Bounded viewport sampling comparison and spherical tangent distortion probes",
+      "name": "Bounded viewport sampling comparison and spherical tangent distortion",
       "description": "Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.",
       "evidence": "We also compare a bounded grid sampler with exhaustive cell-center membership through H3 resolution 4, and estimate local map distortion with spherical tangent probes calibrated against analytic Mercator."
     }

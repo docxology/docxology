@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Postdoc review (2020-2023) ~ September 25, 2023"
 description: "A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts. The presentation ..."
-tags: ["postdoctoral-review", "research-portfolio", "active-inference", "entomology", "cognitive-security", "meta-science", "philosophy", "biology", "interdisciplinary-research"]
+tags: ["active-inference", "cognitive-security", "biology", "entomology", "biology"]
 domain: "Presentations & Media"
 citation: "Daniel Ari Friedman (2023). *Postdoc review (2020-2023) ~ September 25, 2023*. Presentation."
 doi: "10.5281/zenodo.8377987"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.8377987"
 
 ## Context
 
-This work addresses topics in **Presentations & Media**: postdoctoral review, research portfolio, Active Inference, entomology.
+This work addresses topics in **Presentations & Media**: Active Inference, Cognitive Security, Biology, Entomology.
 
 ## Methods
 
@@ -52,7 +52,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with postdoctoral review, research portfolio, Active Inference
+- Familiarity with Active Inference, Cognitive Security, Biology
 - Background in Presentations & Media fundamentals
 - Access to source repository: N/A
 

@@ -47,8 +47,37 @@
   },
   "source": "Udemy course page archived 2022-01-25; current page is bot-protected",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Five-lecture introductory course",
+      "description": "Lecture 1 introduces the Keybase platform and its history; lectures 2-5 are video walkthroughs of the software.",
+      "evidence": "you will get an introduction to the Keybase platform (Lecture 1), then have access to video walkthroughs of the Keybase software (Lectures 2-5)"
+    },
+    {
+      "name": "Simultaneous mobile and desktop video walkthroughs",
+      "description": "Each walkthrough runs the mobile and desktop versions of Keybase side by side, so the same operations are demonstrated on both.",
+      "evidence": "does a simultaneous walkthrough of the desktop and mobile versions of the Keybase application"
+    },
+    {
+      "name": "Student use-case solicitation for future course versions",
+      "description": "Invites students to submit real-world use cases for inclusion in future versions of the course.",
+      "evidence": "we welcome all students to submit \"Real World Use Cases\" for Keybase, which we will provide video walkthroughs for in future versions of the course."
+    }
+  ],
+  "key_findings": [
+    "Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.",
+    "The dual-device walkthrough shows the platform's core operations on mobile and desktop in parallel.",
+    "Lecture 1 positions Keybase historically and by comparison with other platforms.",
+    "The course is introductory and demonstration-based rather than an evaluation of the platform."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "external",
+    "evidence": [
+      "https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "pdf_status": "no_open_pdf",
   "pdf_access_note": "No public PDF identified for this work."
 }

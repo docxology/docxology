@@ -20,10 +20,10 @@ This work addresses topics in **Computational**: insect olfaction, infrared dete
 
 Primary methods and techniques applied in this work:
 
-- **Integration of literature morphometrics, ATR-FTIR evidence, ORN timing, and EM models** — Combines published sensilla ranges, FTIR insect-chemistry evidence, olfactory neuron timing constraints, and deterministic electromagnetic models.
+- **Integration of literature morphometrics, ATR-FTIR evidence, ORN timing** — Combines published sensilla ranges, FTIR insect-chemistry evidence, olfactory neuron timing constraints, and deterministic electromagnetic models.
 - **Coarse atmospheric IR transmission window model with sensitivity terms** — A baseline window model plus humidity, temperature, scattering, and path-length terms, explicitly framed as a scenario generator.
-- **Quarter-/half-wave resonance estimates for sensilla as dielectric antennas** — Representative sensilla classes, anchored to published Thripidae measurements, are compared against IR wavelengths via resonance and waveguide calculations.
-- **Unit-tested deterministic code (CohereAnts) with fixed seeds and coverage gate** — All models are implemented in tested src/ modules with seed 42 and a 90% coverage gate, with seven appendix case studies.
+- **Quarter-/half-wave resonance estimates for sensilla as dielectric** — Representative sensilla classes, anchored to published Thripidae measurements, are compared against IR wavelengths via resonance and waveguide calculations.
+- **Unit-tested deterministic code (CohereAnts) with fixed seeds and** — All models are implemented in tested src/ modules with seed 42 and a 90% coverage gate, with seven appendix case studies.
 - **Preregistered IR-only assay protocols with thermal-matched controls** — Specifies single-sensillum electrophysiology, behavioral IR-only assays, and SEM morphometrics with QCL/LED bands and N>=50 per condition.
 
 ## Key Findings

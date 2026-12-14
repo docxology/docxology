@@ -49,7 +49,7 @@
 - **Five-step protocol for typing 'why' questions about priors** — Applies a protocol per question: type the request, expose deferral, name the stop, state the ceiling, then render and validate.
 - **Three regress-termination families: pragmatic, selection, fixed-point** — Organizes responses to the hyperprior regress into pragmatic closure, selection closure and fixed-point termination, explicitly non-exhaustive.
 - **Source-owned deterministic diagrams, formal claims and glossary** — Renders diagrams, formal claims and a symbol glossary from recorded source inventories (quadrants, termination modes, modules, figure specs).
-- **One deterministic illustrative simulation trace over authored formal states** — Includes a single deterministic trace and explicitly no stochastic simulation, synthetic data, empirical estimates or benchmarks.
+- **One deterministic illustrative simulation trace over authored formal** — Includes a single deterministic trace and explicitly no stochastic simulation, synthetic data, empirical estimates or benchmarks.
 
 ## Key Findings
 

@@ -14,11 +14,11 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Bayesian mechanics` · `classical mechanics` · `free energy principle` · `constrained maximum entropy` · `path tracking` · `supersymmetry`
 
 ## Methods
 
-- **Transcripts of ActInf Livestream #049.0–049.2 discussing Sakthivadivel's preprint** — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.
+- **Transcripts of ActInf Livestream #049.0–049.2 discussing** — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.
 - **Background/context session (49.0) by facilitators before author sessions** — The 49.0 session by Friedman, Rahmjoo and Smékal gives background and a preliminary discussion rather than a review or synthesis.
 - **Section-by-section walk-through of the paper in 49.2** — In 49.2 the participants go through the paper's sections, building toward its equation 15 for Bayesian classical mechanics.
 

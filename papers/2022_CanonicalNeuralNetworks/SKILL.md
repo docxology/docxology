@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Canonical neural networks perform active inference"
 description: "Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J. Friston. https://www.nature.com/articles/s42003-021-02994-2 LS #051.0: Background and..."
-tags: ["canonicalneuralnetworks"]
+tags: ["canonical-neural-networks", "variational-bayesian-inference", "active-inference", "complete-class-theorem", "partially-observable-markov-decision-process", "free-energy-principle"]
 domain: "Active Inference"
 citation: "Takuya Isomura, Daniel Friedman (2022). *Canonical neural networks perform active inference*. Zenodo."
 doi: "10.5281/zenodo.7400525"
@@ -15,14 +15,14 @@ artifact_doi: "10.5281/zenodo.7400536"
 
 ## Context
 
-This work addresses topics in **Active Inference**: CanonicalNeuralNetworks.
+This work addresses topics in **Active Inference**: canonical neural networks, variational Bayesian inference, active inference, complete class theorem.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Three-session Active Inference livestream (#051) on Isomura et al. 2022** — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.
-- **Solo slide walkthrough by Daniel Friedman with colour-coded paper quotes** — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.
+- **Three-session Active Inference livestream (#051) on Isomura et** — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.
+- **Solo slide walkthrough by Daniel Friedman with colour-coded** — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.
 - **Discussion of the complete class theorem via external online resources** — Friedman introduces the complete class theorem using external blog/LessWrong posts, inviting others with more expertise to contribute.
 
 ## Key Findings
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with CanonicalNeuralNetworks
+- Familiarity with canonical neural networks, variational Bayesian inference, active inference
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

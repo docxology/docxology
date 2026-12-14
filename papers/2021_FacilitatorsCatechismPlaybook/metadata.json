@@ -30,7 +30,6 @@
   "keywords": [
     "operations orders",
     "remote teams",
-    "project management",
     "catechism",
     "organizational alignment",
     "single source of truth",
@@ -63,6 +62,40 @@
   },
   "source": "Zenodo record 4579414; remote link only, no local PDF or extracted text",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted"
+  "methods": [
+    {
+      "name": "Question-and-answer operations brief",
+      "description": "Adapts the structure of military five-paragraph orders and DARPA’s Heilmeier Catechism into a compact question-and-answer project brief.",
+      "evidence": "It translates the structure of military five-paragraph orders and DARPA’s Heilmeier Catechism into a question-and-answer project brief covering situation, mission, approaches, milestones, implications, and administration, logistics, and communications."
+    },
+    {
+      "name": "Playbook walkthrough",
+      "description": "Explains how to prepare a Facilitator’s Catechism, customize its rendering, and iterate as a project changes.",
+      "evidence": "The playbook explains why teams need a shared, renderable single source of truth, then walks through preparing an FC, customizing its rendering, and iterating as a project changes."
+    },
+    {
+      "name": "Templates and worked resources",
+      "description": "Supplies examples, templates and supplemental resources intended to support first-time adoption.",
+      "evidence": "Examples, templates, and supplemental resources support first-time adoption."
+    }
+  ],
+  "key_findings": [
+    "The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams.",
+    "The brief covers situation, mission, approaches, milestones, implications, and administration, logistics, and communications.",
+    "It is designed to be completed quickly and to sit alongside, rather than replace, fuller project documentation."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "abstract",
+    "evidence": [
+      "papers/2021_FacilitatorsCatechismPlaybook/metadata.json"
+    ],
+    "completed_at": "2026-12-14"
+  },
+  "summary_provenance": {
+    "source": "abstract",
+    "date": "2026-12-14",
+    "method": "Curated from the public abstract; the stricter document license reserves derivative redistribution."
+  },
+  "key_findings_evidence": []
 }

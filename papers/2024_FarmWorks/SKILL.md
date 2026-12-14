@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "FarmWorks: Decentralized AI Agents for Personalized Solutions"
 description: "Project description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions. Small farme..."
-tags: ["farmworks", "decentralized-ai", "precision-agriculture", "active-inference", "sensor-networks", "edge-computing", "farmer-autonomy", "sustainable-agriculture", "iot", "community-driven-innovation"]
+tags: ["farmworks"]
 domain: "Cognitive Security"
 citation: "Vladimir Baulin, Alex Vyatkin, Avel GUÉNIN—CARLUT, Daniel Friedman, John Bolt, Stefan Falkenstein, Parishrut Jassal, Celio Trois, Jonathan Minchin (2024). *FarmWorks: Decentralized AI Agents for Personalized Solutions*. Zenodo."
 doi: "10.5281/zenodo.13754585"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.13754585"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: FarmWorks, decentralized AI, precision agriculture, Active Inference.
+This work addresses topics in **Cognitive Security**: FarmWorks.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with FarmWorks, decentralized AI, precision agriculture
+- Familiarity with FarmWorks
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

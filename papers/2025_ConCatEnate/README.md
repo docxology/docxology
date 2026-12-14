@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`cat hippocampus emulation` · `behavioral CYC drivers` · `chem pool` · `process reward model` · `simulation tables` · `cognitive architecture`
 
 ## Methods
 

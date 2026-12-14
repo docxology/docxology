@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`Active Inference Institute` · `open science` · `research organization` · `Free Energy Principle` · `community building`
+`Active Inference` · `Active Inference Ecosystem` · `Active Inference Institute`
 
 ## Methods
 

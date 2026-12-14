@@ -18,9 +18,9 @@
 
 ## Methods
 
-- **Triangulation of Jiang's AI commentary, Blake's 1790s diagnostics and Active Inference** — Reads Jiang Xueqin's YouTube AI commentary through Blake's perceptual vocabulary and the formal vocabulary of Active Inference.
-- **Reconstruction of Jiang's May 2026 diagnosis from four timestamped primary sources** — Draws on the Bartlett interview, Game Theory #23 and #24, and the Diesen podcast, with earlier lecture corpus as background.
-- **Mapping of Jiang's claims onto Blake's Four Zoas and a factorized generative model** — Maps claims such as the persuasion machine and edge-case suppression onto the Four Zoas and Active Inference, across twelve thematic nodes.
+- **Triangulation of Jiang's AI commentary, Blake's 1790s diagnostics** — Reads Jiang Xueqin's YouTube AI commentary through Blake's perceptual vocabulary and the formal vocabulary of Active Inference.
+- **Reconstruction of Jiang's May 2026 diagnosis from four** — Draws on the Bartlett interview, Game Theory #23 and #24, and the Diesen podcast, with earlier lecture corpus as background.
+- **Mapping of Jiang's claims onto Blake's Four Zoas** — Maps claims such as the persuasion machine and edge-case suppression onto the Four Zoas and Active Inference, across twelve thematic nodes.
 - **Same-day AI-augmented rapid publication with author in the loop** — Drafted within hours of the trigger lecture using AI assistance for transcript research, mapping, derivation and figures.
 
 ## Key Findings

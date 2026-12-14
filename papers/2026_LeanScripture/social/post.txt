@@ -2,7 +2,7 @@ Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural a
 
 We describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiqh and Qurʾānic inheritance), Vedic (Pāṇinian grammar, Mīmāṃsā and the Upaniṣads), Navya-Nyāya, Buddhist (Pāli, Madhyamaka and Dignāga's logic), Jain, Chinese (Mohist, Yijing and the Confucian classics), Stoic logic as inherited by Patristic authors, Sikh (the Japji Sahib) and Latter-day Saint (the Book of Mormon) scripture, together with one oral-combinatorial corpus (Ifá).
 
-The paper's stated implications are documented in the linked work.
+Implication: The library compiles with no sorry and no custom axiom outside one registered Layer-4 premise: 90,248 lines of Mathlib-free Lean, 4,204 named theorems and 81 kernel-checked examples across 175 modules.
 
 Paper: https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html
 

@@ -332,7 +332,7 @@
   "type": "Book",
   "methods": [
     {
-      "name": "Compiled presenter-program curation with explicit public-abstract status tracking",
+      "name": "Compiled presenter-program curation with explicit public-abstract",
       "description": "Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.",
       "evidence": "This working program collection contains approved public abstracts and explicitly marks entries awaiting an abstract. Inclusion does not assert that a presentation has occurred or that a recording has been received."
     },

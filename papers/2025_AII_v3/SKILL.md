@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Active Inference Institute & Active Inference Ecosystem"
 description: "This document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem , in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an instit..."
-tags: ["active-inference-institute", "organizational-overview", "research-programs", "educational-initiatives", "community"]
+tags: ["aii_v3"]
 domain: "AII Ecosystem"
 citation: "Active Inference Institute, Alex Vyatkin, Alexandra Mikhailova, Andrea Hiott, Andrew Pashea, Ben Elers, Bert Berkers, Bleu Knight, Chris Fields, Dan Whittet, Daniel Friedman, Déan Ticklẽs, Fraser Paterson, Gareth Stubbs, Holly Grimm, Jakub Smekal, Jeremy Cooper, John Boik, Libor Burian, Mahault Albarracin, Maria Luiza Iennaco, Matthew Brown, Mick Thacker, Peter Gilli, Rafael Kaufmann, RJ Cordes, Ryan Henry, Sandeep Ramesh, Scott David, Sebastian Alvarado, Zach Baker (2025). *The Active Inference Institute & Active Inference Ecosystem*. Zenodo."
 doi: "10.5281/zenodo.17982447"
@@ -14,13 +14,13 @@ doi: "10.5281/zenodo.17982447"
 
 ## Context
 
-This work addresses topics in **AII Ecosystem**: Active Inference Institute, organizational overview, research programs, educational initiatives.
+This work addresses topics in **AII Ecosystem**: AII_v3.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Collaboratively edited living Coda document (v3 snapshot) by a named author team** — Snapshot of the Institute & Ecosystem living document, which authors edited with a full trace of edits; earlier versions date from 2023 and 2024.
+- **Collaboratively edited living Coda document (v3 snapshot) by** — Snapshot of the Institute & Ecosystem living document, which authors edited with a full trace of edits; earlier versions date from 2023 and 2024.
 - **Structure inherited from the 2023 paper and extended Sept-Nov 2024** — The document's sections derive from the 2023 paper and were expanded by contributors in late 2024.
 - **Preparation and Measurement stages for project proposals and reporting** — Describes how Institute projects are proposed and reported, with Measurement form updates feeding the monthly newsletter.
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Inference Institute, organizational overview, research programs
+- Familiarity with AII_v3
 - Background in AII Ecosystem fundamentals
 - Access to source repository: N/A
 

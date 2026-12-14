@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_NSFReporting/full_text.md",
@@ -27,9 +27,9 @@
     },
     "hashtags": [
       "#Computational",
-      "#NSFReporting",
-      "#PostdoctoralResearch",
-      "#SyntheticIntelligence"
+      "#PostdoctoralReporting",
+      "#NationalScienceFoundation",
+      "#GenerativeIntelligence"
     ],
     "implications": "Implication: Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination.",
     "intents": {
@@ -56,14 +56,19 @@
       "Proposes a dynamic system generating real-time, evolving reports, which the author expects to reduce administrative demands on postdocs and program managers."
     ],
     "keywords": [
-      "NSF reporting",
-      "postdoctoral research",
-      "synthetic intelligence",
-      "automated reporting",
-      "research dissemination",
-      "prompt engineering"
+      "Postdoctoral reporting",
+      "National Science Foundation",
+      "Generative intelligence",
+      "Prompt engineering",
+      "Synthetic intelligence",
+      "Dynamic reporting"
     ],
-    "methods": [],
+    "methods": [
+      "Updatable postdoc profiles as the system's data layer — The proposed system has postdocs supply structured and unstructured data on deliverables, research progress, insights and collaborations, optionally including social media and websites for a comprehensive digital footprint.",
+      "Prompt-engineered normalization of report content — Prompt engineering and synthetic intelligence approaches reformat and standardize submissions without distorting factual content, for example converting publication details into bullet points.",
+      "Dynamic, multi-format real-time reporting system — A dynamic reporting component generates real-time, evolving reports that can be adapted in length, language, genre and media form, including imagery, video and augmented/virtual reality.",
+      "Implementation strategy spanning architecture, interface, security — The proposal outlines implementation through system composition, a user-centric interface, robust cyber and cognitive security, and ongoing adaptive refinement based on feedback and technological progress."
+    ],
     "related_software": [],
     "type": "Paper"
   },

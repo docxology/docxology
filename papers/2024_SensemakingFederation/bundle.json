@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_SensemakingFederation/full_text.md",
@@ -51,10 +51,7 @@
       "papers/2024_SensemakingFederation/images/highlight-3.webp": "Page 29 of Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\""
     },
     "hashtags": [
-      "#MediaTeaching",
-      "#SensemakingFederation",
-      "#DigitalInnovation",
-      "#KnowledgeFederation"
+      "#MediaTeaching"
     ],
     "implications": "Implication: Jack Park describes his vision of a federation of servers acting as digital public libraries indexing knowledge artifacts created in epistemic communities he calls K-Hubs.",
     "intents": {
@@ -81,13 +78,7 @@
       "Sonny Bhatia argues trust is easier under a final decision authority with set protocols, but must be built slowly in ad hoc communities.",
       "Park rejects the premise of a single ontology for sensemaking, describing instead a plurality of ontologies, with IBIS used for structured conversation in SenseCraft."
     ],
-    "keywords": [
-      "sensemaking federation",
-      "digital innovation",
-      "knowledge federation",
-      "collaborative sensemaking",
-      "decentralized infrastructure"
-    ],
+    "keywords": [],
     "methods": [
       "Lightly edited transcript of a recorded Sensemaking Scenius panel — The work is a readability-edited transcript of a December 5, 2024 online panel; the recording is the reference for verbatim quotes.",
       "Facilitated panel (~45 min) followed by open Q&A with participants — Kristen Pavle facilitated, Daniel Friedman moderated panelists Park, Parent and Bhatia, with chat questions taken in a later discussion phase."

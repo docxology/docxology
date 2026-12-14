@@ -65,7 +65,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Integration of literature morphometrics, ATR-FTIR evidence, ORN timing, and EM models",
+      "name": "Integration of literature morphometrics, ATR-FTIR evidence, ORN timing",
       "description": "Combines published sensilla ranges, FTIR insect-chemistry evidence, olfactory neuron timing constraints, and deterministic electromagnetic models.",
       "evidence": "We integrate: (i) literature-grounded morphometric ranges for antennal sensilla, (ii) ATR-FTIR evidence that insect body chemistry can support species discrimination, (iii) published olfactory receptor neuron timing constraints"
     },
@@ -75,12 +75,12 @@
       "evidence": "The code should therefore be read as a scenario generator, not as a substitute for line-by-line radiative transfer."
     },
     {
-      "name": "Quarter-/half-wave resonance estimates for sensilla as dielectric antennas",
+      "name": "Quarter-/half-wave resonance estimates for sensilla as dielectric",
       "description": "Representative sensilla classes, anchored to published Thripidae measurements, are compared against IR wavelengths via resonance and waveguide calculations.",
       "evidence": "Insect antennae host micron-scale sensilla that can be compared against IR wavelengths using simple quarter- and half-wave estimates."
     },
     {
-      "name": "Unit-tested deterministic code (CohereAnts) with fixed seeds and coverage gate",
+      "name": "Unit-tested deterministic code (CohereAnts) with fixed seeds and",
       "description": "All models are implemented in tested src/ modules with seed 42 and a 90% coverage gate, with seven appendix case studies.",
       "evidence": "All models are unit-tested and reproducible with fixed random seeds (42)."
     },

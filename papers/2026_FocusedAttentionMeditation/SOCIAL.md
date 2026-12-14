@@ -13,7 +13,7 @@ Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computa
 
 Three-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.
 
-The paper's stated implications are documented in the linked work.
+Implication: Expert-meditator simulations show 49% lower free energy during breath focus.
 
 Paper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsF
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | Active Inference; focused attention meditation; thoughtseeds; Free Energy Principle; hierarchical modeling; expert-novice differences; DMN; precision weighting; Neuronal Packet Hypothesis; contemplative neuroscience |
-| Findings | — |
-| Methods | — |
+| Findings | Expert-meditator simulations show 49% lower free energy during breath focus.; Simulated expert meditators show suppressed DMN activity (0.18 vs. 0.31).; Experts recover from distraction faster in the simulations.; The authors present the framework as a foundation for advanced Active Inference implementations of meditation. |
+| Methods | Three-level hierarchical Active Inference model of focused attention — Models FA meditation as a predictive-processing system grounded in the Free Energy Principle and the Neuronal Packet Hypothesis.; Thoughtseed agents as transient Markov blankets coupled to — Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.; Simulation sweep over biologically plausible parameters — Runs simulations across biologically plausible parameter ranges to compare expert and novice meditators. |
 | Related software | — |

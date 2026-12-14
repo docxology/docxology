@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Shared format-agnostic DeckContent/Slide content model with slide budgets, Dual PDF (ReportLab) and PPTX (python-pptx) renderers with a parity test, {{TOKEN}} resolution against deck_tokens.yaml with fail-loud checks
+- Extracts methods: Shared format-agnostic DeckContent/Slide content model with slide, Dual PDF (ReportLab) and PPTX (python-pptx) renderers with, {{TOKEN}} resolution against deck_tokens.yaml with fail-loud checks
 - Identifies findings: The tool generates six artifacts (short, medium and long decks, each as PDF and PPTX) from one token-resolved content source., PDF and PPTX decks built from identical content carry identical slide counts and text, verified by reading back both file formats rather than by inspection., Rendering is deterministic: given the same repository state, two consecutive runs produce byte-identical PDF and PPTX output, with generation time kept only in deck metadata.
 - Maps contributions to Computational literature
 

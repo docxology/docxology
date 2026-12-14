@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Minimal discrete Active Inference model implemented in NumPy, Three-site world (nest, neutral site, and repair site), Controlled simulation grids
+- Identifies findings: In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences., At the same kappa with placement=none, persistence-linked preferences reached a mean lifetime of 85.704 steps (76.8% full runs), versus 57.654 for specified preferences., The learned_int and learned_ext preference variants reached 92.942 and 87.620 mean steps in the boundary/full cell, between persistence-linked and specified performance.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

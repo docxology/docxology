@@ -87,7 +87,7 @@
       "evidence": "To quantify terminological ambiguity, we compute Semantic Entropy 𝐻(𝑡) for each term 𝑡with suﬀicient attestation (≥5 valid contexts):"
     },
     {
-      "name": "Six-layer deterministic analysis pipeline including networks and CACE scoring",
+      "name": "Six-layer deterministic analysis pipeline including networks and CACE",
       "description": "Layers cover extraction, entropy, domain statistics, conceptual networks/centrality, rhetorical scoring, and CACE meta-standard evaluation.",
       "evidence": "(4) conceptual network construction and centrality analysis, (5) rhetorical and discourse pattern scoring, and (6) CACE meta-standard evaluation."
     }

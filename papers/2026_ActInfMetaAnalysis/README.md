@@ -14,14 +14,14 @@
 
 ## Keywords
 
-`Active Inference` · `meta-analysis` · `nanopublications` · `assertion extraction` · `citation-weighted scoring` · `literature review architecture` · `Free Energy Principle` · `computational bibliography`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Multi-source retrieval (arXiv, Semantic Scholar, OpenAlex) with ID-hierarchy dedup** — Literature was retrieved from three databases and deduplicated to 819 papers using a DOI > arXiv > Semantic Scholar > OpenAlex identifier hierarchy.
+- **Multi-source retrieval (arXiv, Semantic Scholar, OpenAlex)** — Literature was retrieved from three databases and deduplicated to 819 papers using a DOI > arXiv > Semantic Scholar > OpenAlex identifier hierarchy.
 - **Keyword-based A/B/C domain taxonomy (200+ indicators, 8 categories)** — Papers were classified into Core Theory, Tools & Translation and Application Domains by keyword matching rather than expert annotation.
 - **Abstract-only LLM assertion extraction with gemma3:4b on local Ollama** — Each abstract was assessed against eight hypotheses via a JSON-schema prompt returning direction, confidence and reasoning.
-- **Nanopublication knowledge graph with citation-weighted hypothesis scoring** — Extracted assertions became structured nanopublications in an RDF-compatible knowledge graph scored by a citation-weighted evidence function.
+- **Nanopublication knowledge graph with citation-weighted hypothesis** — Extracted assertions became structured nanopublications in an RDF-compatible knowledge graph scored by a citation-weighted evidence function.
 - **NMF topic modelling and intra-corpus citation network analysis** — Non-negative matrix factorization was used to find latent topics, and citation edges among corpus papers were analyzed for network topology.
 
 ## Key Findings

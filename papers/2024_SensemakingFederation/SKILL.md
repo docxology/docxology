@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\""
 description: "This transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024: https://www.youtube.com/watch?v=5R3VmqrE2Zg , hosted by the Sensemaking Scenius http://welcome.scenius.space . The panel ..."
-tags: ["sensemaking-federation", "digital-innovation", "knowledge-federation", "collaborative-sensemaking", "decentralized-infrastructure"]
+tags: ["sensemakingfederation"]
 domain: "Presentations & Media"
 citation: "Sensemaking Scenius (2024). *Transcript of: \"Sensemaking Federation: Exploring the Frontiers of Digital Innovation\"*. Presentation."
 doi: "10.5281/zenodo.14574046"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.14574046"
 
 ## Context
 
-This work addresses topics in **Presentations & Media**: sensemaking federation, digital innovation, knowledge federation, collaborative sensemaking.
+This work addresses topics in **Presentations & Media**: SensemakingFederation.
 
 ## Methods
 
@@ -52,7 +52,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with sensemaking federation, digital innovation, knowledge federation
+- Familiarity with SensemakingFederation
 - Background in Presentations & Media fundamentals
 - Access to source repository: N/A
 

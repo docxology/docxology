@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Twelve-family GNN chess hierarchy with digest-pinned rules oracle, Differential rule verification, objective ablations, and closed-pool ratings
+- Extracts methods: Twelve-family GNN chess hierarchy with digest-pinned rules oracle, Differential rule verification, objective ablations, and closed-pool
 - Identifies findings: Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements)., In restricted Kriegspiel KRK endgames, adding epistemic information gain yielded 19 vs. 2 mates out of 30 against a seeded uniform defender., In the closed pool, search depth spanned 382 internal Elo (99% of between-cell variance), with selective metareasoning reaching 1,052 Elo vs. 932 at fixed horizon two.
 - Maps contributions to Active Inference literature
 

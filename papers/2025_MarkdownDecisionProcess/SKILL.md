@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization"
 description: "The Markdown Decision Process (MDP) framework treats Markdown documents as stochastic decision processes, enabling intelligent analysis, generation, and optimization through probabilistic modeling. Drawing from Markov Decision Process and POMDP theor..."
-tags: ["markdown-decision-process", "document-analysis", "markov-chains", "reinforcement-learning", "pomdp", "probabilistic-modeling", "document-generation"]
+tags: ["markdowndecisionprocess"]
 domain: "Computational"
 citation: "Daniel Friedman (2025). *Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization*. Zenodo."
 doi: "10.5281/zenodo.17244386"
@@ -23,7 +23,7 @@ This review is bound to the linked source commit. Current summaries, downloads a
 
 ## Context
 
-This work addresses topics in **Computational**: Markdown Decision Process, document analysis, Markov chains, reinforcement learning.
+This work addresses topics in **Computational**: MarkdownDecisionProcess.
 
 ## Methods
 
@@ -64,7 +64,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Markdown Decision Process, document analysis, Markov chains
+- Familiarity with MarkdownDecisionProcess
 - Background in Computational fundamentals
 - Access to source repository: N/A
 

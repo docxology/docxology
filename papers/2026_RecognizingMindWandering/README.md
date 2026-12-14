@@ -18,11 +18,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Computational phenomenology combining Buddhist analyses of mind and** — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.
+- **Three-layer architecture in which thoughtseeds are inferred from** — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.
+- **A separate graded monitor supports discrete recognition of** — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.
+- Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.
+- Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.
+- Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse.
 
 ## Artifacts
 

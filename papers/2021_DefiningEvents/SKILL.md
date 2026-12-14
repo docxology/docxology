@@ -20,13 +20,16 @@ This work addresses topics in **Cognitive Security**: COVID-19, 2020, neologisms
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Multi-author Science feature collecting short contributor-written** — Multi-author Science feature collecting short contributor-written entries that coin and define terms for distinctive experiences of 2020.
+- **The preserved tourbivalence entry supplies a term, definition** — The preserved tourbivalence entry supplies a term, definition, illustrative example, and etymology; the UNSW accepted manuscript records Samuel Nathan Kirshner's contribution in this format.
+- **Catalog verification against the publisher DOI and the** — Catalog verification against the publisher DOI and the green open-access accepted manuscript, which contains one contribution rather than the complete feature.
 
 ## Key Findings
 
 Core contributions and results:
 
 - The article collects contributor-defined terms for shared experiences of 2020.
+- The preserved entry defines tourbivalence as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by Venice debates between residents earning reduced wages and those enjoying quieter streets.
 - The linked UNSW accepted version is a two-page partial contribution, not the complete Science feature.
 - The accepted version is CC BY-NC-ND 4.0 and remains remote-only; no local copy is committed.
 
@@ -54,5 +57,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.1126/science.abg0904`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

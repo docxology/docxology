@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_ConCatEnate2/full_text.md",
@@ -59,7 +59,10 @@
       "papers/2025_ConCatEnate2/images/highlight-4.webp": "Page 33 of Con-cat-enate: pilot overview"
     },
     "hashtags": [
-      "#GeneticsBiomedical"
+      "#GeneticsBiomedical",
+      "#CatAgent",
+      "#BEACONS",
+      "#BEVCYC"
     ],
     "implications": "Implication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
     "intents": {
@@ -84,9 +87,16 @@
       "The authors state the methods are currently handwritten and optimization is still in progress.",
       "The authors state they lack a consistent automated formula but believe they can produce a full behavior table for any requested video or activity."
     ],
-    "keywords": [],
+    "keywords": [
+      "Cat agent",
+      "BEACONS",
+      "BEV-CYC",
+      "ROS action checkpoints",
+      "Active inference",
+      "Simulation"
+    ],
     "methods": [
-      "Proposed decomposable action-sequence cat agent with ROS-style checkpoints — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.",
+      "Proposed decomposable action-sequence cat agent with ROS-style — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.",
       "BEACONS: pulse-and-response-table emulation of a social cortex — Tagged objects are assigned pulses with a response table so the cat can decide how to respond, hedge or prepare toward each object.",
       "BEV-CYC: inherited-then-learned chains of decomposable behavior nodes — Behavioral drives are represented as node chains, hardcoded from birth and then edited by learning, decomposed down to muscle-tension decisions.",
       "Time-limited SIM resolution with 'quickcalc' free-energy shortcuts — Each simulation is resolved within a time limit and updates parameters; low-novelty SIM types are converted to quickcalc formulas over a free-energy range."

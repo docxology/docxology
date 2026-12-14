@@ -14,13 +14,13 @@
 
 ## Keywords
 
-`OPORD` · `operations orders` · `organizational sensemaking` · `high reliability organizations` · `complexity` · `remote teams` · `Active Inference` · `cognitive security`
+`OPORD` · `Operations Orders` · `Military History` · `Remote Teams` · `Complexity` · `High Reliability Organizations` · `Organizational Sensemaking` · `Complex Threat Surfaces` · `Small Teams` · `Systems Engineering` · `Active Inference`
 
 ## Methods
 
-- **Historical analysis of Operations Orders from Roman origins to the present** — Traced the origins and evolution of military Operations Orders (OPORDs), beginning with the Roman Army, and their civilian counterparts.
-- **Multidisciplinary synthesis (complexity, HROs, memetics, Active Inference, etc.)** — Drew on complexity science, organizational psychology, high reliability organizations, memetics, logistics, knowledge management and Active Inference to frame OPORD requirements.
-- **Design of a sectioned OPORD template with guiding questions (Heilmeier-style)** — Designed a new OPORD format with a header, footer and six sections, each paired with questions modeled on the Heilmeier Catechism.
+- **Historical analysis of Operations Orders from Roman origins** — Traced the origins and evolution of military Operations Orders (OPORDs), beginning with the Roman Army, and their civilian counterparts.
+- **Multidisciplinary synthesis (complexity, HROs, memetics, Active** — Drew on complexity science, organizational psychology, high reliability organizations, memetics, logistics, knowledge management and Active Inference to frame OPORD requirements.
+- **Design of a sectioned OPORD template with guiding** — Designed a new OPORD format with a header, footer and six sections, each paired with questions modeled on the Heilmeier Catechism.
 
 ## Key Findings
 

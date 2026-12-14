@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_DigitalTwins/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2024_DigitalTwins/images/highlight-4.webp": "Figure from Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379, page 2"
     },
     "hashtags": [
-      "#CognitiveSecurity",
-      "#DigitalTwins",
-      "#ActiveInference",
-      "#GenerativeModels"
+      "#CognitiveSecurity"
     ],
     "implications": "Implication: The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused.",
     "intents": {
@@ -89,15 +86,13 @@
       "They recommend treating common data and reference management as critical infrastructure for Digital Twin ecosystems.",
       "They recommend treating cognitive security of Digital Twin interfaces as equally important to cyber- and network-security in the research portfolio."
     ],
-    "keywords": [
-      "digital twins",
-      "Active Inference",
-      "generative models",
-      "predictive processing",
-      "cyber-physical systems",
-      "simulation"
+    "keywords": [],
+    "methods": [
+      "Structured policy comment — Structured policy comment: submittal letter and contributing organizations, three background sections (information twins as time-tested prior art; the model-reality-specification gap; Digital Twins as a threat surface), and summary recommendations mapped to the RFI's data-management, trustworthiness, standardization, responsible-use, workforce, commercial and sustainability topics.",
+      "Cross-disciplinary synthesis across business, operations, legal — Cross-disciplinary synthesis across business, operations, legal, technical and social (BOLTS) domains, drawing on control theory, cybernetics, model-based systems engineering, library and reference management, cognitive security, standards, and mechanism, market and institution design.",
+      "Argument by analogy from decades of information-twin practice — Argument by analogy from decades of information-twin practice in aeronautics, robotics, finance, governance, military command and control, library science and logistics to identify transferable vulnerabilities, exploits and remedies.",
+      "Recommendation development rather than empirical testing — Recommendation development rather than empirical testing: numbered recommendations (CVE-style pattern databases, common data and reference management as critical infrastructure, initial and assured provisioning, cognitive-security parity) derived from the background analysis."
     ],
-    "methods": [],
     "related_software": [],
     "type": "Paper"
   },

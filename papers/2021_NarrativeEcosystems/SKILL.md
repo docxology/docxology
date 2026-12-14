@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier"
 description: "COGSEC's 2021 edited volume collects research outputs of the Narrative Information Management initiative, spanning information management across disciplines, digital rhetorical ecosystem analysis of image memes, knowledge management field synthesis, ..."
-tags: ["narrative-information-ecosystems", "cognitive-security", "sensemaking", "narrative-information-management", "digital-rhetoric", "knowledge-management", "active-inference", "conflict-modeling"]
+tags: ["narrative-ecosystems", "active-inference", "remote-teams", "onft-framework", "epistemic-foraging", "niche-construction", "collective-intelligence", "systems-engineering"]
 domain: "Cognitive Security"
 citation: "Richard J. Cordes, Daniel A. Friedman (eds.) (2021). *Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier*. COGSEC.org."
 ---
@@ -13,16 +13,16 @@ citation: "Richard J. Cordes, Daniel A. Friedman (eds.) (2021). *Narrative Infor
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: narrative information ecosystems, cognitive security, sensemaking, Narrative Information Management.
+This work addresses topics in **Cognitive Security**: narrative ecosystems, Active Inference, Remote Teams, ONFT framework.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Cross-field survey of information challenges (finance, ancestry, genomics, etc.)** — Chapter I synthesizes features of information systems from knowledge-management literature and examines ad hoc solutions in several applied fields.
+- **Cross-field survey of information challenges (finance, ancestry** — Chapter I synthesizes features of information systems from knowledge-management literature and examines ad hoc solutions in several applied fields.
 - **Rhetorical plus ecological analysis of image memes (DRE3 model)** — Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloguing and studying digital image memes.
 - **Exploratory bibliometric co-occurrence analysis via Google Scholar** — Chapter III queried Google Scholar with combined search strings for knowledge-management-related fields, then quantified and visualized co-occurrence.
-- **Survey of conflict models and Active Inference Conflict (AIC) formalization** — Chapter IV surveys prior war/conflict models (OODA, generations of warfare, Rumsfeld Matrix) and recasts conflict using Active Inference.
+- **Survey of conflict models and Active Inference Conflict** — Chapter IV surveys prior war/conflict models (OODA, generations of warfare, Rumsfeld Matrix) and recasts conflict using Active Inference.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with narrative information ecosystems, cognitive security, sensemaking
+- Familiarity with narrative ecosystems, Active Inference, Remote Teams
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

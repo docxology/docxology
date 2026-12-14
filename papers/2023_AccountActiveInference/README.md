@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`Active Inference` · `generative modeling` · `accounting metaphor` · `Active AccountAnts` · `cognitive modeling` · `epistemic agency` · `model development`
+`Active Inference`
 
 ## Methods
 

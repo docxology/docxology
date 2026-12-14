@@ -18,10 +18,10 @@
 
 ## Methods
 
-- **Concept white paper responding to the NGA 'Reimagining Maps' Polyplexus incubator** — The paper is structured around the incubator's driving questions about how emerging knowledge could make maps more flexible and understandable.
-- **Survey of the current geospatial problem space and its key challenge areas** — Part I reviews issues such as interoperability, skill gaps, uncertainty, threat actors, data volume, and accessibility, then condenses them into three challenge areas.
+- **Concept white paper responding to the NGA 'Reimagining** — The paper is structured around the incubator's driving questions about how emerging knowledge could make maps more flexible and understandable.
+- **Survey of the current geospatial problem space and** — Part I reviews issues such as interoperability, skill gaps, uncertainty, threat actors, data volume, and accessibility, then condenses them into three challenge areas.
 - **Cross-field review of 'maps' in fields adjacent to cartography** — Part II examines how maps are used in process mapping, software, complex systems, communications, knowledge management, education, ecology, and mathematics.
-- **Narrative case study based on DASA's 'Map the Gap' wet-gap crossing scenario** — A bridge-construction scenario for expeditionary forces in adversarial settings is used to illustrate what reimagined maps might look like.
+- **Narrative case study based on DASA's 'Map the** — A bridge-construction scenario for expeditionary forces in adversarial settings is used to illustrate what reimagined maps might look like.
 
 ## Key Findings
 

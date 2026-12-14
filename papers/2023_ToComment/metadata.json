@@ -10,8 +10,36 @@
       "name": "Daniel Friedman"
     }
   ],
-  "methods": [],
-  "key_findings": [],
+  "methods": [
+    {
+      "name": "Short-form peer commentary in Physics of Life Reviews",
+      "description": "A three-page comment (vol. 46, pp. 85-87, September 2023) on Héctor M. Manrique and Michael J. Walker's article 'To copy or not to copy?...'.",
+      "evidence": "10.1016/j.plrev.2023.06.002 (Physics of Life Reviews 46: 85-87)"
+    },
+    {
+      "name": "Title-level framing of the act of commenting",
+      "description": "The title restages the decision to write a comment as the question itself—'To comment or not to comment, that is the question!'—rather than announcing a summary of the target article.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/37331216/"
+    },
+    {
+      "name": "Brief argumentative response rather than an empirical study",
+      "description": "The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset.",
+      "evidence": "Crossref resource_type journal-article, 3 pages (pp. 85-87)"
+    }
+  ],
+  "key_findings": [
+    "The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.",
+    "Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.",
+    "No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results."
+  ],
+  "content_completion": {
+    "status": "limited",
+    "source": "metadata",
+    "evidence": [
+      "papers/2023_ToComment/metadata.json"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "related_papers": [
     "2015_CryptoJews",
     "2015_EhrlichialInfection",
@@ -46,9 +74,9 @@
     }
   ],
   "summary_provenance": {
-    "source": "pubmed_and_crossref_metadata",
-    "date": "2026-12-10",
-    "notes": "Original catalog summary of the PubMed citation and Crossref volume/pages record. No abstract is exposed and no copy of the Physics of Life Reviews commentary (10.1016/j.plrev.2023.06.002) is archived here."
+    "source": "metadata",
+    "date": "2026-12-14",
+    "method": "Bibliographic metadata only; no licensed full text was used."
   },
   "publication_date": "2023-09",
   "citation_metadata": {
@@ -62,8 +90,7 @@
     "pages": "85-87",
     "issn": "1571-0645"
   },
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted",
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "key_findings_evidence": []
 }

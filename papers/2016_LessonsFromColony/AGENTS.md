@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: Ant nests use passive thermal gradients rather than powered air handling., High-density ant groups escape through a liquid-to-glass transition, unlike human crowds that jam., Communal brood care is presented as a model for shared rearing.
+- Extracts methods: Short Science essay/commentary synthesizing ant-colony biology—nest, Argues by example from colony biology rather than
+- Identifies findings: Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC., Ant groups escape from high-density spaces through a liquid-to-glass transition, whereas human crowds tend to jam; the contrast is proposed as a design lesson., Hygiene practices that limit disease spread in colonies are presented as a model for public health in dense settlements.
 - Maps contributions to Entomology literature
 
 ### 🎓 EDUCATOR

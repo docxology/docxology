@@ -40,7 +40,7 @@ Paper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.
 | --- | --- |
 | Domain | Media & Teaching |
 | Type | Presentation |
-| Keywords | William Blake; mathematics; art; prophetic vision; geometric structures; Active Inference |
+| Keywords | — |
 | Findings | Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.; Poses, as an open question, how Blake's tetrahedral four-fold concordances could connect with the four-fold particular partition of the Free Energy Principle.; Links Blake's 'Minute Particulars' to the particular partition, glossed as what makes an agent of every thing within a scale-free framework.; Highlights a quoted line from a featured page of Narrative Unbound that “deep structures” are misnomers of “unstable structures”, and relates it to hierarchical depth in Active Inference generative models. |
 | Methods | Four-part livestream slide outline on Blake's views — The slide deck structures the stream around Blake's view on art, on math, and on Active Inference, with an open fourth section.; Curated quotations and secondary Blake scholarship — Slides juxtapose Blake quotations with cited secondary works on Blake, mathematics, science and cognition (e.g. White, Kobayashi, Lee, McGilchrist).; ActiveInferAnts package scans of Blake's works for terms — Points to methods in the open-source ActiveInferAnts package that scan Blake's works and extract references to terms like System, Math, Science. |
 | Related software | — |

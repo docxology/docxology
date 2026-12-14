@@ -31,7 +31,14 @@
     }
   ],
   "description": "Discussion with an author of the 2021 paper &ldquo;Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior&rdquo; by Remi Tison &amp; Pierre Poirier.&nbsp; https://www.tandfonline.com/doi/abs/10.1080/10407413.2021.1965480 &nbsp; Session #048.0, September 2, 2022&nbsp; https://www.youtube.com/watch?v=zqiZjjY9H7M Session 048.1, September 7, 2022&nbsp; https://www.youtube.com/watch?v=nWFM5zrdmG8 Session 048.1, September 7, 2022&nbsp; https://www.youtube.com/watch?v=nWFM5zrdmG8",
-  "keywords": [],
+  "keywords": [
+    "communication",
+    "socially extended active inference",
+    "ecological psychology",
+    "affordances",
+    "enactive cognition",
+    "language"
+  ],
   "files": [
     {
       "name": "ActInf Livestream 048 ~ 'Communication as Socially Extended Active Inference'.odt",
@@ -92,7 +99,14 @@
     "notes": "Automatic speech transcript with many recognition errors (e.g., 'inactive' for enactive, 'Philadelphia of mind'); speaker labels (Speaker B/C/D, even 'Daniel') are unreliable, so author attributions are inferred from self-introductions and content. The 48.1 session text appears twice in the file. Paper's second author name is transcribed as 'Pierre Pouyer'/'Kia Pouri'.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "keywords_status": "not_extracted",
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record."
+  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2022_TranscriptDiscussions/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

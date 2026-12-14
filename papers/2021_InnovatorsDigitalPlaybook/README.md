@@ -16,13 +16,15 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Web-native playbook structured as a sequence of ideas and questions** — Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.
+- **Three-concept curriculum for online work** — Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.
+- **Innovator's Catechism as a customizable interactive project document** — Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context.
 
 ## Key Findings
 
-- The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.
-- It introduces the Innovator's Catechism as a customizable interactive project document.
-- The resource is web-native; the catalog links it rather than copying its text or media.
+- The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.
+- It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.
+- It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism.
 
 ## Artifacts
 

@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`William Blake` · `pragmatism` · `anticipatory epistemology` · `America a Prophecy` · `Peirce` · `Dewey` · `James` · `prophetic vision`
+`William Blake`
 
 ## Methods
 
-- **Primary textual analysis of Blake's America a Prophecy (Erdman edition)** — Each convergence dimension is grounded in verified quotations from America a Prophecy, using Erdman's edition as the source.
-- **Structural-correspondence method rather than causal or genealogical claims** — The manuscript identifies shared topological features across Blake, Pragmatism and Active Inference without claiming historical influence.
+- **Primary textual analysis of Blake's America a Prophecy** — Each convergence dimension is grounded in verified quotations from America a Prophecy, using Erdman's edition as the source.
+- **Structural-correspondence method rather than causal or genealogical** — The manuscript identifies shared topological features across Blake, Pragmatism and Active Inference without claiming historical influence.
 - **Synthesis of pragmatist scholarship from Peirce to Brandom** — Six convergence dimensions are developed against an account of American Pragmatism informed by Menand, Misak and Bernstein.
 - **Active Inference formalization in a nine-row triadic synthesis atlas** — Uses Parr, Pezzulo and Friston (2022) as technical reference to map nine Blake–Pragmatism–Active Inference correspondences (Table 6).
 

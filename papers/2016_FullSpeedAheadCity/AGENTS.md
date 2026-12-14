@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Science Letter in the Ingenuity, Editorial compilation rather than a single research study, Public first-page headings group responses under pollution and
 - Identifies findings: The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection., Crossref records Science volume 352, issue 6288, pages 886-889, dated 20 May 2016., No author list or abstract is exposed, and the publisher full text is access-controlled; the catalog does not attribute individual responses.
 - Maps contributions to AII Ecosystem literature
 

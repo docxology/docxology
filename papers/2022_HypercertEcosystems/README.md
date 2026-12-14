@@ -14,11 +14,11 @@
 
 ## Keywords
 
-`Hypercerts` · `DeSci` · `decentralized science` · `Active Blockference` · `AEOS` · `cognitive audits` · `public goods funding` · `systems modeling`
+`Active Inference` · `Hypercerts` · `Active Blockference` · `cadCAD` · `Systems Engineering`
 
 ## Methods
 
-- **Proposed AEOS specification and Active Blockference models for Hypercerts** — The proposal plans to build an Active Entity Ontology for Science (AEOS) specification and Active Blockference implementation for Hypercert ecosystems.
+- **Proposed AEOS specification and Active Blockference models for** — The proposal plans to build an Active Entity Ontology for Science (AEOS) specification and Active Blockference implementation for Hypercert ecosystems.
 - **Planned extension of Active Blockference to multi-agent simulation** — Plans to expand the currently single-agent Active Blockference simulation into a multi-agent model of Hypercert ecosystems.
 - **Planned informative stakeholder interviews** — The research strategy begins with interviews with Protocol Labs, Hypercert developers and stakeholders before milestone development.
 - **Planned comparative simulations of funding models** — A milestone deliverable is comparable simulations of traditional, DeSci and Hypercert funding models.

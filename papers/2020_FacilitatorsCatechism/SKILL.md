@@ -14,15 +14,15 @@ doi: "10.5281/zenodo.4062540"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: OPORD, operations orders, organizational sensemaking, high reliability organizations.
+This work addresses topics in **Cognitive Security**: OPORD, Operations Orders, Military History, Remote Teams.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Historical analysis of Operations Orders from Roman origins to the present** — Traced the origins and evolution of military Operations Orders (OPORDs), beginning with the Roman Army, and their civilian counterparts.
-- **Multidisciplinary synthesis (complexity, HROs, memetics, Active Inference, etc.)** — Drew on complexity science, organizational psychology, high reliability organizations, memetics, logistics, knowledge management and Active Inference to frame OPORD requirements.
-- **Design of a sectioned OPORD template with guiding questions (Heilmeier-style)** — Designed a new OPORD format with a header, footer and six sections, each paired with questions modeled on the Heilmeier Catechism.
+- **Historical analysis of Operations Orders from Roman origins** — Traced the origins and evolution of military Operations Orders (OPORDs), beginning with the Roman Army, and their civilian counterparts.
+- **Multidisciplinary synthesis (complexity, HROs, memetics, Active** — Drew on complexity science, organizational psychology, high reliability organizations, memetics, logistics, knowledge management and Active Inference to frame OPORD requirements.
+- **Design of a sectioned OPORD template with guiding** — Designed a new OPORD format with a header, footer and six sections, each paired with questions modeled on the Heilmeier Catechism.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with OPORD, operations orders, organizational sensemaking
+- Familiarity with OPORD, Operations Orders, Military History
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

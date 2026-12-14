@@ -37,12 +37,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Closed-form per-module complexity for AntBody, AntBrain, and AntMind loops",
+      "name": "Closed-form per-module complexity for AntBody, AntBrain, and AntMind",
       "description": "Derives time and space complexity for the body (contact dynamics), brain (sparse spiking network), and mind (active inference planning) loops of the Ant Stack.",
       "evidence": "We derive closed-form expressions for per-module time and space complexity in core computational loops, incorporating analytical scaling relationships from computational experiments."
     },
     {
-      "name": "Device-coefficient energy model for compute, memory, spikes, and actuation",
+      "name": "Device-coefficient energy model for compute, memory, spikes, and",
       "description": "Converts workload counts to Joules per decision using assumed coefficients such as 1.0 pJ per FLOP, SRAM/DRAM per-byte costs, and 1.0 aJ per spike.",
       "evidence": "compute operations (FLOPs at 1.0 pJ each), memory hierarchy (SRAM at 0.10 pJ/byte, DRAM at 20.0 pJ/byte), neuromorphic spikes (1.0 aJ each), and physical actuation"
     },

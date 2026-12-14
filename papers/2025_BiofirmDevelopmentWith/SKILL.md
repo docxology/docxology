@@ -22,6 +22,7 @@ This work addresses topics in **Active Inference**: Active Inference, biofirm, b
 Primary methods and techniques applied in this work:
 
 - **Mapping biofirm design to Ostrom's commons governance principles** — The slides use Ostrom's commons design principles and social-ecological system concept as the reference framework for biofirm governance.
+- **Specification of operational criteria for an open-source** — The slides enumerate concrete design criteria: first-principles Bayesian and Markov-blanket grounding, scale- and domain-free sensing and MRV metrics, an open-source homeostatic biofirm kernel, LLM-enabled automation, secure edge networks, polycentric nested governance, and free-energy-principle and Shapley-value incentives.
 
 ## Key Findings
 

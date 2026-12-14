@@ -46,7 +46,7 @@
       "evidence": "Growth records whose tags intersect the attempt’s declared tags apply. An empty intersection is the outcome OUTSIDE_SCOPE, not an exception."
     },
     {
-      "name": "Formal definitions of growth records, freshness windows and aggregation",
+      "name": "Formal definitions of growth records, freshness windows and",
       "description": "Defines growth records, cultivation attempts, freshness relative to a review date and window, a finding rule, and an aggregation rule over four statuses.",
       "evidence": "Given a review date 𝑟and window 𝑤, an observation dated 𝑡is fresh if 𝑡≤𝑟and 𝑟−𝑡≤𝑤; stale if 𝑡≤𝑟and 𝑟−𝑡> 𝑤; not counted otherwise. Undated observations are fresh."
     },
@@ -56,7 +56,7 @@
       "evidence": "counter-signal labels (certification, credential, resume language) are staged aside with an explanatory note and never counted. Nothing crashes on hostile input and no value is invented."
     },
     {
-      "name": "Canonical serialization pinned by SHA-256 digests (pure stdlib package)",
+      "name": "Canonical serialization pinned by SHA-256 digests (pure stdlib",
       "description": "Each read is a pure function of attempt, registry and review config, serialized canonically and pinned by a SHA-256 digest of reading and registry.",
       "evidence": "Reads are serialized canonically (sorted keys, declaration order preserved with explicit sorts before emit) and pinned by a SHA-256 digest of both the reading and the registry that produced it."
     }

@@ -43,7 +43,7 @@
   "checked_at": "2026-07-10T19:31:26Z",
   "methods": [
     {
-      "name": "Simulated ant-robot colony: agents with own SQLite DB and protocol endpoint",
+      "name": "Simulated ant-robot colony: agents with own SQLite DB",
       "description": "Each simulated colony member owns one on-disk SQLite database and one fault-injectable protocol endpoint, with no shared storage or network state.",
       "evidence": "Each colony member is an Agent that owns exactly one real, on-disk SQLite database and one in-process, fault-injectable protocol endpoint; no agent ever touches another agent’s storage or network state."
     },
@@ -53,17 +53,17 @@
       "evidence": "runs mypy --strict as a real subprocess against every fixture under tests/mypy_fixtures/ — six known- bad programs, one per ISC-2/4/15/18/31/32"
     },
     {
-      "name": "Seeded fault injection (drop/reorder/duplicate/corrupt) over an in-process bus",
+      "name": "Seeded fault injection (drop/reorder/duplicate/corrupt) over",
       "description": "Drives real handshakes through an in-process bus with each fault mode enabled, checking typed error results and seed determinism.",
       "evidence": "drive a real handshake through the in-process bus (network/bus.py) with each fault mode enabled independently."
     },
     {
-      "name": "Pre-registered seeded experiments with Wilson CIs, Fisher and Cochran–Armitage tests",
+      "name": "Pre-registered seeded experiments with Wilson CIs, Fisher and",
       "description": "Tests colony convergence over independently seeded trials at a calibrated baseline (8 agents, 2 locations, 30 ticks) using Wilson intervals, Fisher and trend tests.",
       "evidence": "at the calibrated baseline configuration (8 heterogeneous agents, 2 locations, 30 ticks, sensing-noise 𝜎= 0.5, decay = 0.46)"
     },
     {
-      "name": "Design lenses: schema as functor; decision as expected-free-energy minimizer",
+      "name": "Design lenses: schema as functor; decision as expected-free-energy",
       "description": "Frames per-agent storage as a functor Schema→Set and decisions via expected free energy, explicitly as design lenses rather than proofs.",
       "evidence": "Both framings are declared as design lenses, not machine-checked mathematical results"
     }

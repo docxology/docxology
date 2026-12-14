@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Interoception as modeling, allostasis as control"
 description: "Transcript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S. …"
-tags: ["interoceptionasmodeling"]
+tags: ["interoception", "allostasis", "stochastic-optimal-control", "active-inference", "affordance-competition", "predictive-coding"]
 domain: "Active Inference"
 citation: "Eli Sennesh, Jordan Theriault, Dave Douglass, Ian Tennant, Dean Tickles, Daniel Friedman (2022). *Interoception as modeling, allostasis as control*. Zenodo."
 doi: "10.5281/zenodo.7400708"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.7400709"
 
 ## Context
 
-This work addresses topics in **Active Inference**: InteroceptionAsModeling.
+This work addresses topics in **Active Inference**: interoception, allostasis, stochastic optimal control, active inference.
 
 ## Methods
 
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with InteroceptionAsModeling
+- Familiarity with interoception, allostasis, stochastic optimal control
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

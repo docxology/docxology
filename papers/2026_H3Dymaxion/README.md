@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`H3` · `cartography` · `Mercator` · `Dymaxion` · `map distortion` · `geospatial sampling` · `Buckminster Fuller` · `reproducibility` · `research software`
+`H3` · `cartography` · `Mercator` · `Dymaxion` · `map distortion` · `geospatial sampling`
 
 ## Methods
 
 - **Coordinate-order interface specification and round-trip grid testing** — Separates Leaflet/H3 latitude-first boundaries from D3/GeoJSON longitude-first coordinates and tests point projection round-trip residuals across a 2,376-point grid and six cities.
-- **Bounded viewport sampling comparison and spherical tangent distortion probes** — Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.
+- **Bounded viewport sampling comparison and spherical tangent distortion** — Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.
 
 ## Key Findings
 

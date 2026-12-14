@@ -2,7 +2,7 @@ Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and 
 
 An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter.
 
-The paper's stated implications are documented in the linked work.
+Implication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.
 
 Paper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
 

@@ -24,7 +24,14 @@
     }
   ],
   "description": "primitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of&nbsp; category and response, which might include a sim of their own sensitive to cues such as mood or transferable cues of&nbsp; when the object type is called; then \"emulated\" in the mind a pulse-to-response only version of the associated objects for this purpose ( should update with more social cortex posits soon )",
-  "keywords": [],
+  "keywords": [
+    "Social cortex",
+    "Beacons",
+    "Object labeling",
+    "Signal pulses",
+    "Epigenetic table",
+    "Agent simulation"
+  ],
   "files": [
     {
       "name": "beacons.pdf",
@@ -94,5 +101,12 @@
     "date": "2026-10-01",
     "basis": "Retained source-grounded summary"
   },
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2025_BeaconsPreEmulation/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

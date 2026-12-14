@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Infinite Games for Infinite Teams"
 description: "Infinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are glo..."
-tags: ["infinitegamesinfinite"]
+tags: ["infinite-games", "instantaneous-remote-teams", "complex-adaptive-systems", "memetics", "narrative-design", "cognitive-security"]
 domain: "Cognitive Security"
 citation: "Daniel Friedman, RJ Cordes (2020). *Infinite Games for Infinite Teams*. Zenodo."
 doi: "10.5281/zenodo.12601674"
@@ -15,15 +15,15 @@ artifact_doi: "10.5281/zenodo.12601675"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: InfiniteGamesInfinite.
+This work addresses topics in **Cognitive Security**: Infinite Games, Instantaneous Remote Teams, Complex Adaptive Systems, memetics.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Complex Adaptive Systems framing of remote teams and narrative ecosystems** — Uses the CAS framework to explore how games played by remote teams could be harnessed through platform design choices.
+- **Complex Adaptive Systems framing of remote teams and** — Uses the CAS framework to explore how games played by remote teams could be harnessed through platform design choices.
 - **World of Warcraft PvE/PvP play as a case study of rapid team formation** — Draws on WoW raid and player-vs-player teams to illustrate rapidly assembled teams and cultural transmission.
-- **Design sketch: formal-informal interface for collaborative world-building** — Idea I proposes formal memetics where technical users set world parameters while prose and art contributors co-evolve the narrative.
+- **Design sketch: formal-informal interface for collaborative** — Idea I proposes formal memetics where technical users set world parameters while prose and art contributors co-evolve the narrative.
 - **Design sketch: Red/Blue/Green 'Cadavre Exquis' role-playing game** — Idea II proposes a case-management-like knowledge-mapping game with sword, shield and integrating roles plus role-specific guiding questions.
 
 ## Key Findings
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with InfiniteGamesInfinite
+- Familiarity with Infinite Games, Instantaneous Remote Teams, Complex Adaptive Systems
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`sensemaking federation` · `digital innovation` · `knowledge federation` · `collaborative sensemaking` · `decentralized infrastructure`
+_No keywords recorded for this work._
 
 ## Methods
 

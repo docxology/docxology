@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "An Account of Active Inference Modeling"
 description: "In Active Inference, we develop (ensembles of) generative models of ecosystems of shared intelligence by accounting for cognitive system and phenomena. The work of developing generative models is more like doing accounting than doing calculation, mem..."
-tags: ["active-inference", "generative-modeling", "accounting-metaphor", "active-accountants", "cognitive-modeling", "epistemic-agency", "model-development"]
+tags: ["active-inference"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2023). *An Account of Active Inference Modeling*. Zenodo."
 doi: "10.5281/zenodo.8415312"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.8415312"
 
 ## Context
 
-This work addresses topics in **Active Inference**: Active Inference, generative modeling, accounting metaphor, Active AccountAnts.
+This work addresses topics in **Active Inference**: Active Inference.
 
 ## Methods
 
@@ -51,7 +51,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Inference, generative modeling, accounting metaphor
+- Familiarity with Active Inference
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

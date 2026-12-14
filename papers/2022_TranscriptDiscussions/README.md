@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`communication` · `socially extended active inference` · `ecological psychology` · `affordances` · `enactive cognition` · `language`
 
 ## Methods
 

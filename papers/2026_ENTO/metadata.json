@@ -61,7 +61,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Flat ZIP layout: manifest.json, one encrypted member per track, optional proof",
+      "name": "Flat ZIP layout: manifest.json, one encrypted member per",
       "description": "Defines the container as a ZIP archive with a typed manifest, per-track .ento members and an optional hash-chain proof file.",
       "evidence": "Concretely, an ENTO file is a ZIP archive holding a single manifest.json, one encrypted tracks/{id}.ento member per track, and an optional proof/chain.json."
     },
@@ -76,12 +76,12 @@
       "evidence": "Graded export — observability levels redact manifests without re-encrypting payloads (sec. 5)."
     },
     {
-      "name": "Associated-data binding and PADMÉ length padding in the default profile",
+      "name": "Associated-data binding and PADMÉ length padding in the",
       "description": "The 0.4.0 default binds associated data and pads ciphertext members to PADMÉ buckets to coarsen the length channel.",
       "evidence": "The default profile includes associated-data binding [McGrew, 2008] and PADMÉ length padding [Nikitin et al., 2019], bounding the on-disk ciphertext member-size channel to a coarse bucket."
     },
     {
-      "name": "Scripted benchmark: 150 repetitions over observability levels on fixture tracks",
+      "name": "Scripted benchmark: 150 repetitions over observability levels on",
       "description": "Benchmarks on committed EEG, VCF and spectrogram fixtures plus a synthetic throughput track measure throughput, latency, expansion and tamper detection.",
       "evidence": "This configuration runs 150 repetitions across observability levels 0,1,2,3."
     }

@@ -18,11 +18,11 @@
 
 ## Methods
 
-- **Conversion of the SIST Guide TOC and bibliography into a modular curriculum** — Restructures an inherited source guide into parts, modules, methods appendices, named patterns, and parsed references while preserving source identities.
+- **Conversion of the SIST Guide TOC and bibliography** — Restructures an inherited source guide into parts, modules, methods appendices, named patterns, and parsed references while preserving source identities.
 - **Synthetic practice studios using safe fixtures instead of live targets** — Exercises use classroom records, declassified examples, owned-lab logs, toy datasets, and tabletop incidents, ending in a bounded evidence-packet artifact.
-- **Source-lane and tier system separating official, standards, scholarly, and vendor sources** — Each claim class is matched to a required evidence type; discovery tools may suggest sources but citations must resolve to checked anchors.
+- **Source-lane and tier system separating official, standards, scholarly** — Each claim class is matched to a required evidence type; discovery tools may suggest sources but citations must resolve to checked anchors.
 - **Automated claim-calibration audit of generated manuscript language** — A verifier scans high-risk empirical, statistical, governance, and safety language and fails unsupported proof-language, p-values, or measured-performance claims.
-- **Generated manuscript from version-controlled Markdown, tested Python, and registry figures** — The textbook is built reproducibly from curriculum shards, Pandoc citation keys, and registry-backed figures with captions, alt text, and provenance.
+- **Generated manuscript from version-controlled Markdown, tested Python** — The textbook is built reproducibly from curriculum shards, Pandoc citation keys, and registry-backed figures with captions, alt text, and provenance.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "On Cognitive Art & Science: Toward Wholeness From Both Sides"
 description: "Positioning cognitive science as the systematic study of intra-action and cognitive art as its reflexive twin, this paper traces a bidirectional trajectory toward systemic wholeness. Procedural craft (firstness) and conceptual articulation (secondnes..."
-tags: ["cognitive-art-science", "aesthetic-experience", "creative-cognition", "active-inference", "art-science-integration"]
+tags: ["cognitiveartscience"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman (2025). *On Cognitive Art & Science: Toward Wholeness From Both Sides*. Zenodo."
 doi: "10.5281/zenodo.16740438"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.16740438"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: cognitive art-science, aesthetic experience, creative cognition, Active Inference.
+This work addresses topics in **Art & Synergetics**: CognitiveArtScience.
 
 ## Methods
 
@@ -50,7 +50,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with cognitive art-science, aesthetic experience, creative cognition
+- Familiarity with CognitiveArtScience
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

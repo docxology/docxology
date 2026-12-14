@@ -40,7 +40,7 @@ Code: https://github.com/docxology/SEMWEFT
 | --- | --- |
 | Domain | Computational |
 | Type | Paper |
-| Keywords | interpretability; language models; word senses; hidden states; kernel density; reproducibility; research software |
+| Keywords | interpretability; language models; word senses; hidden states; kernel density |
 | Findings | On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.; Across 8 nouns, 5 retained sense-matched projected density peaks in both checkpoints under every held-out format and clue omission; the intended token won 1,574 of 2,048 comparisons in Qwen and 1,331 in SmolLM2.; In decoders trained from 10 fresh seeds at fixed loss weight, field-label training outperformed shuffled labels by +5.50 percentage points (+2.72 to +8.39 exact interval) on new grammar frames. |
 | Methods | Calibration-fitted coordinate charts with explicit fiber decomposition — Projects contextual LLM hidden states onto 2D calibration charts while isolating the off-chart fiber contribution via exact terminal log-odds decomposition and raw-state donor edits.; Multi-noun density-peak robustness and crossed answer-vocabulary battery — Evaluates held-out sense peaks and downstream decoder choices across 8,192 prompts per checkpoint (Qwen3-0.6B and SmolLM2-135M), 3,072 donor edits, and 10 matched decoder seeds. |
 | Related software | docxology/SEMWEFT |

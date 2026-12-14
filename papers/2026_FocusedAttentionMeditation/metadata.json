@@ -27,8 +27,37 @@
     "Neuronal Packet Hypothesis",
     "contemplative neuroscience"
   ],
-  "methods": [],
-  "key_findings": [],
+  "methods": [
+    {
+      "name": "Three-level hierarchical Active Inference model of focused attention",
+      "description": "Models FA meditation as a predictive-processing system grounded in the Free Energy Principle and the Neuronal Packet Hypothesis.",
+      "evidence": "We develop a three-level hierarchical framework to model the attentional dynamics of focused attention (FA) meditation"
+    },
+    {
+      "name": "Thoughtseed agents as transient Markov blankets coupled to",
+      "description": "Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.",
+      "evidence": "'thoughtseeds'—transient, agent-like entities forming Markov blankets—minimize variational free energy via bidirectional coupling with attentional networks (DMN, VAN, DAN, FPN)."
+    },
+    {
+      "name": "Simulation sweep over biologically plausible parameters",
+      "description": "Runs simulations across biologically plausible parameter ranges to compare expert and novice meditators.",
+      "evidence": "Simulations across biologically plausible parameters reproduce expert–novice differences"
+    }
+  ],
+  "key_findings": [
+    "Expert-meditator simulations show 49% lower free energy during breath focus.",
+    "Simulated expert meditators show suppressed DMN activity (0.18 vs. 0.31).",
+    "Experts recover from distraction faster in the simulations.",
+    "The authors present the framework as a foundation for advanced Active Inference implementations of meditation."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "abstract",
+    "evidence": [
+      "https://link.springer.com/chapter/10.1007/978-3-032-16955-6_11"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "related_papers": [
     "2018_WoodliceAndMen",
     "2020_BehaviorEngineering",
@@ -55,8 +84,6 @@
     "checked_at": "2026-10-12T21:03:05Z",
     "resource_type": "book-chapter"
   },
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted",
   "pdf_status": "no_open_pdf",
   "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
 }

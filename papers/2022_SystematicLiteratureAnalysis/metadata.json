@@ -64,7 +64,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Publish or Perish / Google Scholar search for FEP, ActInf and Friston papers",
+      "name": "Publish or Perish / Google Scholar search for",
       "description": "Citations from 1990–2021 matching the two terms or authored by Karl Friston were collected and de-duplicated manually by title.",
       "evidence": "we used Publish or Perish version 8 [16] for the terms “active inference” and/or “free energy principle” as well as papers authored by Karl J. Friston, from 1990 through 2021, searched with Google Scholar."
     },

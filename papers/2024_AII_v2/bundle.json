@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_AII_v2/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2024_AII_v2/images/highlight-4.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 7"
     },
     "hashtags": [
-      "#AIIEcosystem",
-      "#ActiveInferenceInstitute",
-      "#OrganizationalUpdate",
-      "#OpenScience"
+      "#AIIEcosystem"
     ],
     "implications": "Implication: Reports that in 2024 the Institute received official recognition as a 501(c)(3) non-profit, with pro bono support from the Fried Frank law firm.",
     "intents": {
@@ -89,15 +86,10 @@
       "Reports that the Institute had released over 500 videos to date.",
       "Frames the Institute as recognizing the benefits of an 'open' ecosystem approach rather than taking a closed, laboratory-centric approach alone, which might have siloed Active Inference."
     ],
-    "keywords": [
-      "Active Inference Institute",
-      "organizational update",
-      "open science",
-      "community"
-    ],
+    "keywords": [],
     "methods": [
-      "Collaboratively edited living document published as a linear v2 snapshot — The Institute & Ecosystem living document, edited with a full trace of edits, is concatenated into a linear 2024 v2 snapshot with a Zenodo DOI.",
-      "Structure derived from the 2023 paper, extended September-November 2024 — The document's sections come from the 2023 paper and were added to by the contributor team in late 2024.",
+      "Collaboratively edited living document published as a linear — The Institute & Ecosystem living document, edited with a full trace of edits, is concatenated into a linear 2024 v2 snapshot with a Zenodo DOI.",
+      "Structure derived from the 2023 paper, extended September-November — The document's sections come from the 2023 paper and were added to by the contributor team in late 2024.",
       "Prepare and Measure goal-setting and reporting system — Describes the Institute's 2024 low-stakes reporting system in which members set goals and report back, with updates surfaced in the newsletter."
     ],
     "related_software": [],

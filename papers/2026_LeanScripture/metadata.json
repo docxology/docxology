@@ -28,11 +28,7 @@
     "comparative philosophy of logic",
     "textual criticism",
     "hadith authentication",
-    "deontic logic",
-    "paraconsistent logic",
-    "Navya-Nyaya",
-    "cognitive security",
-    "active inference"
+    "deontic logic"
   ],
   "files": [
     {
@@ -79,8 +75,40 @@
   "related_software": [
     "docxology/Lean_Scripture"
   ],
-  "methods": [],
-  "methods_status": "not_extracted",
-  "key_findings": [],
-  "key_findings_status": "not_extracted"
+  "methods": [
+    {
+      "name": "Five-layer Lean 4 library (canon-parametric corpora, grammars and",
+      "description": "Five-layer Lean 4 library (canon-parametric corpora, grammars and recitation, transmission graphs, executable deontic/ritual/legal semantics, non-classical logics) with one-way dependencies across 175 registered modules.",
+      "evidence": "canon-parametric corpora, "
+    },
+    {
+      "name": "Kernel-side metaprogram run during lake build that enforces",
+      "description": "Kernel-side metaprogram run during lake build that enforces layer order, rejects sorry and custom axioms outside a registered Layer-4 premise ledger, and audits declarations; the paper reports 21,789 declarations audited.",
+      "evidence": " registered layer-4 premise"
+    },
+    {
+      "name": "Content-addressed corpus pipeline",
+      "description": "Content-addressed corpus pipeline: 23 pinned corpora rebuilt byte-for-byte into 96,267 units, a pure-Lean SHA-256 re-deriving the Python ingester identifiers, and certified versification and calendar alignments.",
+      "evidence": " certified versification a"
+    },
+    {
+      "name": "Deep and shallow embeddings of each object logic",
+      "description": "Deep and shallow embeddings of each object logic over explicit models, with domain censuses computed by evaluating the formal definitions and a kernel-anchored gate tested on 14 hand-written and 10 blind language-model candidates.",
+      "evidence": "deep and shallow embeddings of each object logic over explicit models, "
+    }
+  ],
+  "key_findings": [
+    "The library compiles with no sorry and no custom axiom outside one registered Layer-4 premise: 90,248 lines of Mathlib-free Lean, 4,204 named theorems and 81 kernel-checked examples across 175 modules.",
+    "Kernel-counted agreement of five printed editions with the SBL Greek New Testament across all 773 apparatus units of John; 23 corpora were rebuilt into 96,267 content-addressed units.",
+    "A weak Menger duality proves a shared narrator caps hadith corroboration at one however many chains are counted, and the cut checker was run on a real isnad dataset.",
+    "Six of a published cubical treatment's fifteen theorems are false as stated; Godel's original ontological axioms are inconsistent, proved without ontological axioms; Anselm's Proslogion II needs only one premise."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_LeanScripture/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "ResNei: Solution Design Document"
 description: "ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distil..."
-tags: ["resnei", "research-neighbourhood", "collaborative-research", "distributed-collaboration", "interdisciplinary", "knowledge-sharing"]
+tags: ["resnei"]
 domain: "Computational"
 citation: "Janna Lumiruusu, Daniel Friedman, Shagor Rahman, Vladimir Baulin, Andrew Pashea (2025). *ResNei: Solution Design Document*. Zenodo."
 doi: "10.5281/zenodo.15389682"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.15389682"
 
 ## Context
 
-This work addresses topics in **Computational**: ResNei, Research Neighbourhood, collaborative research, distributed collaboration.
+This work addresses topics in **Computational**: ResNei.
 
 ## Methods
 
@@ -22,7 +22,7 @@ Primary methods and techniques applied in this work:
 
 - **Action-Intention interaction model (no predictive intent inference yet)** — Design treats explicit user actions (uploading, annotating, opening a concept map) as signals of research direction; the document states intent is not yet inferred predictively.
 - **Knowledge graph of Conceptual Nexus Models (Research Discovery Engine)** — The proposed core engine builds a knowledge graph structured as Conceptual Nexus Models, modular representations of connected ideas from a research corpus.
-- **Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB, Docker)** — Specifies frontend/backend components including PDF.js and LaTeX rendering, NLP document processing, ElasticSearch indexing, a graph database, and Docker/CI deployment.
+- **Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB** — Specifies frontend/backend components including PDF.js and LaTeX rendering, NLP document processing, ElasticSearch indexing, a graph database, and Docker/CI deployment.
 - **Assumptions and harms/risks/amelioration tables** — Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalisation of less-cited research) with proposed mitigations.
 - **Neuro-informed cognitive load design principles** — Applies progressive disclosure, contextual cues, fault tolerance (undo/redo, version history), and adaptive complexity, referencing a neuroscience-informed UX table.
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with ResNei, Research Neighbourhood, collaborative research
+- Familiarity with ResNei
 - Background in Computational fundamentals
 - Access to source repository: N/A
 

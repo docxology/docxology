@@ -18,7 +18,10 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **News and Views commentary on Romiguier et al.'s** — News and Views commentary on Romiguier et al.'s RNA-sequencing demonstration of a dependent-lineage system in Messor harvester ants, read against earlier microsatellite and population-genetic work in Pogonomyrmex.
+- **Comparative evaluation of hybridization and hybridogenesis hypotheses** — Comparative evaluation of hybridization and hybridogenesis hypotheses against the cited phylogenetic evidence (Anderson et al. 2008; Sirvio et al. 2011; Mott et al. 2015).
+- **Synthesis of the authors' long-term Pogonomyrmex population data** — Synthesis of the authors' long-term Pogonomyrmex population data (survival, mortality, nest mound size, foraging behaviour) to weigh ecological explanations against lineage differences in male production for asymmetric lineage ratios.
+- **Argument by analogy to sex-ratio theory, plus identification** — Argument by analogy to sex-ratio theory, plus identification of open questions about gene flow across lineages and broader sampling with high-throughput sequencing.
 
 ## Key Findings
 

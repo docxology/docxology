@@ -21,7 +21,9 @@ This work addresses topics in **Cognitive Security**: Remote Teams, Collaborativ
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Catechism-aligned protocol guide organized before, during and after** — The guide structures concrete procedures and etiquette around a team catechism or operations order, covering preparation before work, conduct during the project and follow-up after the product is complete.
+- **Taxonomy of five collaborative writing styles** — Teams are advised to converge on one of five writing approaches - single primary writer, partition, joint, scribe or hybrid - which can be mixed and developed further.
+- **Documented change control and post-project hotwash** — Changes to approaches, processes and expectations are declared and compared against the original catechism, and a concluding debrief or hotwash reviews next steps, future meetings and publicity.
 
 ## Key Findings
 
@@ -62,5 +64,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.4624298`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

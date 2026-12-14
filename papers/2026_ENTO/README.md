@@ -20,11 +20,11 @@
 
 ## Methods
 
-- **Flat ZIP layout: manifest.json, one encrypted member per track, optional proof** — Defines the container as a ZIP archive with a typed manifest, per-track .ento members and an optional hash-chain proof file.
+- **Flat ZIP layout: manifest.json, one encrypted member per** — Defines the container as a ZIP archive with a typed manifest, per-track .ento members and an optional hash-chain proof file.
 - **Per-track AES-256-GCM envelopes with HKDF-derived keys** — Each track is sealed with authenticated encryption under a fixed nonce||tag||ciphertext header, specified in a Kaitai Struct file.
 - **Four graded observability levels for export-time manifest redaction** — Observability levels 0–3 control which manifest metadata a recipient sees, without re-encrypting the track payloads.
-- **Associated-data binding and PADMÉ length padding in the default profile** — The 0.4.0 default binds associated data and pads ciphertext members to PADMÉ buckets to coarsen the length channel.
-- **Scripted benchmark: 150 repetitions over observability levels on fixture tracks** — Benchmarks on committed EEG, VCF and spectrogram fixtures plus a synthetic throughput track measure throughput, latency, expansion and tamper detection.
+- **Associated-data binding and PADMÉ length padding in the** — The 0.4.0 default binds associated data and pads ciphertext members to PADMÉ buckets to coarsen the length channel.
+- **Scripted benchmark: 150 repetitions over observability levels on** — Benchmarks on committed EEG, VCF and spectrogram fixtures plus a synthetic throughput track measure throughput, latency, expansion and tamper detection.
 
 ## Key Findings
 

@@ -13,7 +13,7 @@ The Facilitator's Catechism Playbook
 
 A 35-page playbook that adapts the five-paragraph operations order and DARPA's Heilmeier Catechism into a reusable, question-and-answer project brief for remote and emergent teams.
 
-Implication: The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism.
+Implication: The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams.
 
 Paper: https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html
 ```
@@ -40,7 +40,7 @@ Paper: https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlay
 | --- | --- |
 | Domain | Media & Teaching |
 | Type | Playbook |
-| Keywords | operations orders; remote teams; project management; catechism; organizational alignment; single source of truth; facilitation |
-| Findings | The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism.; It is designed to be completed quickly and to accompany, not replace, fuller project documentation.; The document states CC BY-NC-ND 4.0 while the Zenodo record declares CC BY 4.0; the catalog links rather than redistributes it. |
-| Methods | — |
+| Keywords | operations orders; remote teams; catechism; organizational alignment; single source of truth; facilitation |
+| Findings | The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams.; The brief covers situation, mission, approaches, milestones, implications, and administration, logistics, and communications.; It is designed to be completed quickly and to sit alongside, rather than replace, fuller project documentation. |
+| Methods | Question-and-answer operations brief — Adapts the structure of military five-paragraph orders and DARPA’s Heilmeier Catechism into a compact question-and-answer project brief.; Playbook walkthrough — Explains how to prepare a Facilitator’s Catechism, customize its rendering, and iterate as a project changes.; Templates and worked resources — Supplies examples, templates and supplemental resources intended to support first-time adoption. |
 | Related software | — |

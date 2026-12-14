@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "On Time"
 description: "This work explores the interplay between knowledge and wisdom as dynamic processes within the passage of time. Knowledge is framed as learning in time—sequentially accumulating observations—and learning from time, discerning causal patterns and tende..."
-tags: ["temporal-dynamics", "active-inference", "synchronization", "collective-behavior", "temporal-coordination"]
+tags: ["knowledge", "wisdom", "time", "tetralemma", "metacognition", "perspective"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman (2025). *On Time*. Zenodo."
 doi: "10.5281/zenodo.15168382"
@@ -14,13 +14,14 @@ doi: "10.5281/zenodo.15168382"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: temporal dynamics, Active Inference, synchronization, collective behavior.
+This work addresses topics in **Art & Synergetics**: Knowledge, Wisdom, Time, Tetralemma.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Definitional contrast of knowledge and wisdom across two** — The essay first defines knowledge and wisdom as learning in time and learning from time, then inverts the pairing in a counterpose that treats them as learning from time and learning in time.
+- **Tetralemma construction and perspective-swap analysis** — The two framings are combined into a four-quadrant tetralemma in which knowledge and wisdom are each both in and from time, then used to swap between unity and plurality, or being out of and in time.
 
 ## Key Findings
 
@@ -50,7 +51,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with temporal dynamics, Active Inference, synchronization
+- Familiarity with Knowledge, Wisdom, Time
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 
@@ -59,5 +60,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.15168382`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

@@ -62,14 +62,40 @@
     "sha256": "5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8"
   },
   "summary_provenance": {
-    "source": "none",
-    "date": "2026-12-07",
-    "notes": "Full text is omitted because Zenodo record 24803915 is closed-license (other-closed)."
+    "source": "metadata",
+    "date": "2026-12-14",
+    "method": "Curated from the public preprint description; restricted full text was not used."
   },
   "rights_note": "Zenodo record 24803915 declares other-closed and the repository LICENSE reserves rights; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
-  "methods": [],
-  "key_findings": [],
+  "methods": [
+    {
+      "name": "Local-first inquiry-object library",
+      "description": "Stores quotations as anchors on versioned documents and records the inquiry, assessment and review that used each one in a local-first workspace.",
+      "evidence": "The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review."
+    },
+    {
+      "name": "Exact-quotation replay and verified-absence checks",
+      "description": "Replays anchored quotations against retained source representations and distinguishes present quotations from verified-absent records.",
+      "evidence": "It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements."
+    },
+    {
+      "name": "Synthetic workload benchmarks and reproducibility supplements",
+      "description": "Exercises the local-first workspace with synthetic workloads and ships reproducibility supplements for the reported checks.",
+      "evidence": "It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements."
+    }
+  ],
+  "key_findings": [
+    "FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.",
+    "Its replay checks cover both present quotations and verified-absent records.",
+    "The preprint supplies synthetic workload benchmarks and reproducibility supplements for the local-first implementation."
+  ],
   "key_findings_evidence": [],
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "papers/2026_FOLIO/metadata.json"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

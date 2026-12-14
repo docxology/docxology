@@ -21,11 +21,11 @@ This work addresses topics in **Cognitive Security**: California, Cascadia, Cres
 
 Primary methods and techniques applied in this work:
 
-- **Archival analysis, secondary-source synthesis and quantitative data analysis** — Combines historical sources with census, labor, seismological and oceanographic data in one reproducible repository workflow.
-- **Narrative history from published sources, without original fieldwork or interviews** — Relies on published secondary sources, archives, federal datasets and peer-reviewed science; Indigenous material is drawn from public published sources.
+- **Archival analysis, secondary-source synthesis and quantitative data** — Combines historical sources with census, labor, seismological and oceanographic data in one reproducible repository workflow.
+- **Narrative history from published sources, without original fieldwork** — Relies on published secondary sources, archives, federal datasets and peer-reviewed science; Indigenous material is drawn from public published sources.
 - **Four-lens nested-systems structure: Space, Time, People, Ideas** — Organizes forty-six topical chapters into four parts rather than one strict chronology, drawing on hierarchy, social-ecological and resilience theory.
 - **Explicit evidence-class labeling in prose and figure captions** — Distinguishes counts, measured records, model outputs, post-event reconstructions and dated public-status claims.
-- **Peng (2011) reproducibility workflow with registry-backed generated figures** — Versions analytical choices, twenty-four registry-backed figures, data and plotting scripts alongside the manuscript.
+- **Peng (2011) reproducibility workflow with registry-backed generated** — Versions analytical choices, twenty-four registry-backed figures, data and plotting scripts alongside the manuscript.
 
 ## Key Findings
 
