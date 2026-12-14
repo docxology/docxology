@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:51:31Z",
+  "generated_at": "2026-12-14T00:56:12Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -986,8 +986,8 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-11.json",
-        "reports/external_links_triage_2026-12-11.md"
+        "reports/external_links_triage_2026-12-14.json",
+        "reports/external_links_triage_2026-12-14.md"
       ],
       "sources": [
         "reports/external_links_2026-12-14.json"
