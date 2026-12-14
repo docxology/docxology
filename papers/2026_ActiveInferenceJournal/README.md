@@ -16,11 +16,16 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Curated video catalog** — Indexes archived Institute channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.
+- **Format-based episode taxonomy** — Sorts episodes by production format—livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied symposium recordings—rather than treating the series as one uniform lecture feed.
+- **Generated episode pages with volatile count reporting** — Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.
+- Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.
+- Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.
+- The collection provides a public, transcript-backed record of the Institute's primary educational output for browsing, search, and citation.
 
 ## Artifacts
 

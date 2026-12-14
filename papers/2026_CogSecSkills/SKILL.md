@@ -20,7 +20,7 @@ This work addresses topics in **Cognitive Security**: cognitive security, struct
 
 Primary methods and techniques applied in this work:
 
-- **Plan/Build/Teach architecture: registry, definitions, skills tree, AGEINT** — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.
+- **Plan/Build/Teach architecture: registry, definitions, skills tree** — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.
 - **Harness-neutral skill contract over a closed set of eight tool verbs** — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.
 - **Deterministic rendering into Claude, Codex, and Hermes adapters** — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.
 - **Automated anti-boilerplate per-skill quality audit** — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.

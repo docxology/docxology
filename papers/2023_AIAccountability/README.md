@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`AI accountability` · `NTIA` · `policy comment` · `cognitive security` · `P3IF` · `information risk` · `AI governance` · `synthetic intelligence`
+`Artificial Intelligence` · `Cyberinsurance` · `Professionalization` · `Regulation` · `Self-Regulation` · `Policy`
 
 ## Methods
 

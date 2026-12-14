@@ -87,7 +87,7 @@
       "evidence": "The issuer uses a secret seed with HMAC-SHA-256 to derive a 128-bit value from a UUIDv7, namespace, and epoch."
     },
     {
-      "name": "SHA-256-pinned offline registry, typed graph lookup, and portfolio comparison",
+      "name": "SHA-256-pinned offline registry, typed graph lookup, and portfolio",
       "description": "Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence.",
       "evidence": "A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export"
     }

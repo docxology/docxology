@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`CrossTalk` · `software engineering` · `literature review` · `corpus linguistics` · `visual analysis` · `reproducibility` · `provenance`
+`CrossTalk` · `software engineering` · `literature review` · `corpus linguistics` · `visual analysis`
 
 ## Methods
 
-- **Source-linked archival inventory with native/OCR text and layout measurement** — Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.
-- **Corpus-wide AI-assisted article appraisal and cross-edition reconciliation** — Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits.
+- **Source-linked archival inventory with native/OCR text and layout** — Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.
+- **Corpus-wide AI-assisted article appraisal and cross-edition** — Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits.
 
 ## Key Findings
 

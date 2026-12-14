@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#UrbanEcology",
       "#Biomimicry"
     ],
-    "implications": "Implication: Ant nests use passive thermal gradients rather than powered air handling.",
+    "implications": "Implication: Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Lessons%20from%20the%20colony%0A%0AA%20short%20Science%20essay%20drawing%20design%20lessons%20for%20cities%20from%20the%20architecture%2C%20collective%20behavior%2C%20hygiene%2C%20and%20brood%20care%20of%20ant%20colonies.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016LessonsFromColony155.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016LessonsFromColony155.html",
@@ -64,20 +64,21 @@
     },
     "platforms": {
       "bluesky": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nhttps://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
-      "linkedin": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nImplication: Ant nests use passive thermal gradients rather than powered air handling.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+      "linkedin": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nImplication: Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
       "mastodon": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
       "x": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nhttps://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html"
     },
-    "post": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nImplication: Ant nests use passive thermal gradients rather than powered air handling.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
+    "post": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nImplication: Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.\n\nPaper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
     "short_post": "Lessons from the colony\n\nA short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.\n\nhttps://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html",
     "summary": "A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies."
   },
   "structured": {
     "domain_name": "Entomology",
     "findings": [
-      "Ant nests use passive thermal gradients rather than powered air handling.",
-      "High-density ant groups escape through a liquid-to-glass transition, unlike human crowds that jam.",
-      "Communal brood care is presented as a model for shared rearing."
+      "Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.",
+      "Ant groups escape from high-density spaces through a liquid-to-glass transition, whereas human crowds tend to jam; the contrast is proposed as a design lesson.",
+      "Hygiene practices that limit disease spread in colonies are presented as a model for public health in dense settlements.",
+      "Communal brood care is presented as a model for shared rearing in cities."
     ],
     "keywords": [
       "ants",
@@ -88,7 +89,10 @@
       "public health",
       "brood care"
     ],
-    "methods": [],
+    "methods": [
+      "Short Science essay/commentary synthesizing ant-colony biology—nest — Short Science essay/commentary synthesizing ant-colony biology—nest architecture, collective behavior, hygiene, and brood care—into design lessons for human cities.",
+      "Argues by example from colony biology rather than — Argues by example from colony biology rather than presenting new experiments, measurements, or a formal model."
+    ],
     "related_software": [],
     "type": "Paper"
   },

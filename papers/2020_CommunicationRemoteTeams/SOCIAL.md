@@ -13,7 +13,7 @@ Communication for Remote Teams
 
 A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.
 
-Implication: The archived course describes a three-section, eight-lecture program on remote-team communication.
+Implication: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.
 
 Paper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams0
 | Domain | Media & Teaching |
 | Type | Course |
 | Keywords | remote work; distributed teams; communication; team leadership; online collaboration; Udemy |
-| Findings | The archived course describes a three-section, eight-lecture program on remote-team communication.; It addresses inclusive communication, productivity, alignment, and healthy distributed teams.; The catalog links the archived public course page; course media is not redistributed. |
-| Methods | — |
+| Findings | A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.; The course identifies inclusive communication, accountability, delegation, and culture as core principles for remote teams.; Improved communication practices are linked to productivity, alignment, and healthy virtual teams.; The material is designed as a durable reference rather than a one-off training. |
+| Methods | Eight-lecture video course in three sections — A 1h55m course: Introduction (Introduction, Remote Teams Mindset, Terms & Memes), Principles of Communication for Remote Teams (Foundations, Accountability, Delegation, Culture), and Conclusions.; Lecture-based instruction pairing general principles with situational — Frames the material as general principles and lessons that apply across team types, plus situational specifics, and is designed to be revisited as teams develop.; Audience-targeted curriculum for remote workers and leaders — Addresses everyone involved in remote work or remote learning, people in leadership and management roles, and those interested in the future of work. |
 | Related software | — |

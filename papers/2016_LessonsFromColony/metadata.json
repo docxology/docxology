@@ -30,6 +30,12 @@
     "public health",
     "brood care"
   ],
+  "key_findings": [
+    "Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.",
+    "Ant groups escape from high-density spaces through a liquid-to-glass transition, whereas human crowds tend to jam; the contrast is proposed as a design lesson.",
+    "Hygiene practices that limit disease spread in colonies are presented as a model for public health in dense settlements.",
+    "Communal brood care is presented as a model for shared rearing in cities."
+  ],
   "files": [],
   "related_resources": [
     {
@@ -45,8 +51,26 @@
   },
   "source": "Science digital issue page; web source only, no local PDF",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Short Science essay/commentary synthesizing ant-colony biology—nest",
+      "description": "Short Science essay/commentary synthesizing ant-colony biology—nest architecture, collective behavior, hygiene, and brood care—into design lessons for human cities.",
+      "evidence": "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24"
+    },
+    {
+      "name": "Argues by example from colony biology rather than",
+      "description": "Argues by example from colony biology rather than presenting new experiments, measurements, or a formal model.",
+      "evidence": "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24"
+    }
+  ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_access_note": "No public PDF identified for this work.",
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

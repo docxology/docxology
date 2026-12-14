@@ -22,7 +22,7 @@ Primary methods and techniques applied in this work:
 
 - **Bayesian mechanics of particular partitions (free energy principle)** — Particular partitions are used to analyze how slow phylogenetic processes constrain and are constrained by fast phenotypic processes.
 - **Two coupled random dynamical systems linked by a renormalisation group** — Phylogenetic and phenotypic processes are modelled as two random dynamical systems coupled via renormalisation-group reduction and grouping operators.
-- **Variational recipe: Bayesian filtering plus stochastic gradient descent on action** — A four-step protocol samples particles, finds least-action paths by generalised Bayesian filtering, scores the free-energy path integral, and updates parameters.
+- **Variational recipe: Bayesian filtering plus stochastic gradient descent** — A four-step protocol samples particles, finds least-action paths by generalised Bayesian filtering, scores the free-energy path integral, and updates parameters.
 - **Numerical simulation of synaptic selection in a single neuron** — A single dendrite with 20 synapses over five segments was simulated over 64 cycles, with synapses eliminated via Bayesian model reduction on synaptic precision.
 
 ## Key Findings

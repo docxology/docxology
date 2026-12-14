@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_MathArtBlake/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2024_MathArtBlake/images/highlight-4.webp": "Figure from MathArt Stream #8 ~ William Blake and Active Inference, page 5"
     },
     "hashtags": [
-      "#MediaTeaching",
-      "#WilliamBlake",
-      "#Mathematics",
-      "#Art"
+      "#MediaTeaching"
     ],
     "implications": "Implication: Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.",
     "intents": {
@@ -88,14 +85,7 @@
       "Links Blake's 'Minute Particulars' to the particular partition, glossed as what makes an agent of every thing within a scale-free framework.",
       "Highlights a quoted line from a featured page of Narrative Unbound that “deep structures” are misnomers of “unstable structures”, and relates it to hierarchical depth in Active Inference generative models."
     ],
-    "keywords": [
-      "William Blake",
-      "mathematics",
-      "art",
-      "prophetic vision",
-      "geometric structures",
-      "Active Inference"
-    ],
+    "keywords": [],
     "methods": [
       "Four-part livestream slide outline on Blake's views — The slide deck structures the stream around Blake's view on art, on math, and on Active Inference, with an open fourth section.",
       "Curated quotations and secondary Blake scholarship — Slides juxtapose Blake quotations with cited secondary works on Blake, mathematics, science and cognition (e.g. White, Kobayashi, Lee, McGilchrist).",

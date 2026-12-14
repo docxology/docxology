@@ -18,7 +18,9 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Science Letter in the Ingenuity** — Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, compiling short responses on how science can prepare for a mostly urban future.
+- **Editorial compilation rather than a single research study** — Editorial compilation rather than a single research study; the publisher exposes no individual byline or author list, and the full text is access-controlled.
+- **Public first-page headings group responses under pollution and** — The public first-page heading identifies the issue’s Pollution and Waste Management theme.
 
 ## Key Findings
 

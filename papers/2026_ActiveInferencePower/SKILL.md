@@ -20,10 +20,10 @@ This work addresses topics in **Active Inference**: multiple testing, false disc
 
 Primary methods and techniques applied in this work:
 
-- **Power estimated as an operating characteristic of an investigator-declared design** — Defines power over replications of a declared model/process/setting/policy design, scoring traces against evaluator-only hidden truth.
+- **Power estimated as an operating characteristic of an** — Defines power over replications of a declared model/process/setting/policy design, scoring traces against evaluator-only hidden truth.
 - **Seeded Monte Carlo comparison of 9 FWER/FDR correction procedures** — Compares Bonferroni, Šidák, Holm, Hochberg, BH, BY, Storey, adaptive BH and weighted BH on a seeded two-groups design with MC SE bands.
 - **Dependence-regime stress grid for BH and BY** — Evaluates BH and BY FDR and power under negative equicorrelation, independence, positive-factor and block covariance regimes.
-- **Discrete-state active-inference agent: posterior threshold vs BH on calibrated p-values** — Runs identical streams through a posterior-threshold decision and a BH-calibrated evidence rule under strong and weak evidence regimes.
+- **Discrete-state active-inference agent: posterior threshold vs BH on** — Runs identical streams through a posterior-threshold decision and a BH-calibrated evidence rule under strong and weak evidence regimes.
 - **Action-in-the-loop policies with sensing reliability, cost and stopping** — Compares fixed-horizon, posterior-cutoff, information-gain, cost-aware, posterior-sampling and e-process stopping policies in a synthetic action loop.
 
 ## Key Findings

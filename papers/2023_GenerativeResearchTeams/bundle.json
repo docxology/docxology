@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:49:37Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_GenerativeResearchTeams/full_text.md",
@@ -60,8 +60,8 @@
     },
     "hashtags": [
       "#ActiveInference",
-      "#GenerativeResearchTeam",
       "#GenerativeModel",
+      "#GenerativeResearchTeam",
       "#CognitiveModeling"
     ],
     "implications": "Implication: The authors found it preferable to split browsing/gathering and curation across two agents rather than one agent doing all tasks.",
@@ -90,16 +90,15 @@
       "States the primary contributions as augmented architectures, Active Inference as a cognitive kernel in GRTs, and cognitive models for research processes."
     ],
     "keywords": [
-      "Generative Research Team",
       "Active Inference",
-      "generative model",
-      "cognitive modeling",
-      "LLMs",
-      "autonomous agents",
-      "open science",
-      "decentralized science",
-      "Active Blockference",
-      "meta-prompting"
+      "Generative Model",
+      "Generative Research Team",
+      "Cognitive Modeling",
+      "Large Language Models",
+      "Autonomous Agents",
+      "Research Team",
+      "Open Science",
+      "Decentralized Science"
     ],
     "methods": [
       "Two-agent AutoGPT literature-review GRT (Professor Karl, RA Joe) — A worked example built on open-source AutoGPT runs two LLM agents that forage for Active Inference literature and write a report.",

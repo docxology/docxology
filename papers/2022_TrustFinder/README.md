@@ -14,14 +14,14 @@
 
 ## Keywords
 
-`TrustFinder` · `trust systems` · `information evaluation` · `cognitive security` · `verified information` · `collaborative assessment` · `sociotechnical systems`
+`Sensemaking` · `Mechanism Design` · `System Specification`
 
 ## Methods
 
 - **Design recommendations built on expert feedback to UW APL VIEE program** — The report draws on feedback from dozens of experts submitted to the University of Washington Applied Physics Lab's Verified Information Exchange Environments Program.
-- **Object model of 10 informational classes (Claims, Claim Combinators, etc.)** — Specifies workspace contents such as Content, References, Claims, Questions, Claim/Question Instances, Claim Clusters, Claim Combinators, User Assertions and Stigmergic Tags.
+- **Object model of 10 informational classes (Claims, Claim** — Specifies workspace contents such as Content, References, Claims, Questions, Claim/Question Instances, Claim Clusters, Claim Combinators, User Assertions and Stigmergic Tags.
 - **Set-cardinality reputation metrics with one decay-based score** — Defines five reputation types, most via set construction and cardinality, with the Network Impact Score also using a standard decay function.
-- **Toulmin argument framework and crowdsourcing principles as design basis** — The Background section synthesizes frameworks such as Toulmin's six-component argument structure to inform the design.
+- **Toulmin argument framework and crowdsourcing principles as design** — The Background section synthesizes frameworks such as Toulmin's six-component argument structure to inform the design.
 
 ## Key Findings
 

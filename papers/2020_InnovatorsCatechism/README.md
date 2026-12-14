@@ -14,11 +14,11 @@
 
 ## Keywords
 
-`operations orders` · `innovation teams` · `Innovator's Catechism` · `team alignment` · `military transfer` · `organizational design` · `hackathons`
+`Entrepreneurship` · `Remote Teams` · `OPORD` · `High Reliability Organizations` · `Small Teams`
 
 ## Methods
 
-- **Historical review of military, business and gray-zone operations orders** — Reviews the history, development and organizational impact of military OPORDs and their business counterparts as the basis for the proposed catechism.
+- **Historical review of military, business and gray-zone operations** — Reviews the history, development and organizational impact of military OPORDs and their business counterparts as the basis for the proposed catechism.
 - **Adapting the Facilitator's Catechism with Blank's innovation pipeline** — Combines the authors' earlier catechism-styled OPORD with Steve Blank's innovation pipeline to derive stage-specific question sets.
 - **Six-stage partition from Ideation to Integration** — Partitions a startup's journey into Ideation, Curation, Pitch, Exploration, Incubation and Integration, each with its own mission and information requirements.
 - **Example renderings of the catechism to NABC, canvas and slide formats** — Illustrates reformatting a filled-in catechism into other pitch formats such as canvas variants, the Heilmeier Catechism and NABC.

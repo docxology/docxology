@@ -14,11 +14,14 @@
 
 ## Keywords
 
-`digital twins` · `Active Inference` · `generative models` · `predictive processing` · `cyber-physical systems` · `simulation`
+_No keywords recorded for this work._
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Structured policy comment** — Structured policy comment: submittal letter and contributing organizations, three background sections (information twins as time-tested prior art; the model-reality-specification gap; Digital Twins as a threat surface), and summary recommendations mapped to the RFI's data-management, trustworthiness, standardization, responsible-use, workforce, commercial and sustainability topics.
+- **Cross-disciplinary synthesis across business, operations, legal** — Cross-disciplinary synthesis across business, operations, legal, technical and social (BOLTS) domains, drawing on control theory, cybernetics, model-based systems engineering, library and reference management, cognitive security, standards, and mechanism, market and institution design.
+- **Argument by analogy from decades of information-twin practice** — Argument by analogy from decades of information-twin practice in aeronautics, robotics, finance, governance, military command and control, library science and logistics to identify transferable vulnerabilities, exploits and remedies.
+- **Recommendation development rather than empirical testing** — Recommendation development rather than empirical testing: numbered recommendations (CVE-style pattern databases, common data and reference management as critical infrastructure, initial and assured provisioning, cognitive-security parity) derived from the background analysis.
 
 ## Key Findings
 

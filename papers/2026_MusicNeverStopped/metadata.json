@@ -68,17 +68,17 @@
       "evidence": "every primary key is computed by a canonical-slug function so that joins across sources reduce to dictionary lookups."
     },
     {
-      "name": "Completeness audit, figure-validation gate, and first-principles claim ledger",
+      "name": "Completeness audit, figure-validation gate, and first-principles claim",
       "description": "Runtime checks certify referential integrity and non-degenerate figures; a ledger classifies each major result by inputs, assumptions, and limits.",
       "evidence": "A runtime completeness audit and figure-validation gate certify referential integrity and non-degenerate out- puts on every pipeline run."
     },
     {
-      "name": "First-order Markov model of within-show song order with permutation-null FDR screen",
+      "name": "First-order Markov model of within-show song order with",
       "description": "Fits song-to-song transition probabilities, audits support thresholds, and screens transitions against a permutation null under FDR control.",
       "evidence": "A first-order Markov model fit on within-show song order (see src/analysis/transitions.py) yields the sub-block in Figure 12."
     },
     {
-      "name": "Category-theoretic constructions: date poset, show category, functors, spans",
+      "name": "Category-theoretic constructions: date poset, show category, functors",
       "description": "Builds setlist and lineup functors from dates into sets, an active-roster presheaf, and performances as spans between show and song.",
       "evidence": "a span representation that takes each performance to be the apex of a span between its show and its song."
     }

@@ -14,15 +14,15 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`research software engineering` · `monorepo architecture` · `reproducibility` · `fonds` · `governance rules` · `tool discovery`
 
 ## Methods
 
-- **Four-module reader architecture: fonds_reader, rules_applier, tools_invoker, integration** — One Python reader module per resource category (data pools, governance rules, executable tools) plus an orchestrator that runs all three.
+- **Four-module reader architecture: fonds_reader, rules_applier** — One Python reader module per resource category (data pools, governance rules, executable tools) plus an orchestrator that runs all three.
 - **Typed YAML manifests (fonds.yaml, rules.yaml, tools.yaml) for discovery** — Each shared resource exposes a typed manifest that its reader uses for discovery and validation; consumers never modify resources.
 - **Repo-root-relative path resolution and graceful-degradation readers** — Paths resolve via pathlib parents[N]; readers check existence, catch yaml.YAMLError, log warnings and return empty values rather than raising.
 - **{{TOKEN}} injection of runtime statistics into the manuscript** — A script hydrates manuscript tokens from integration-run JSON just before pandoc renders, so counts in the prose come from the pipeline.
-- **Real-file tests (no mocks), property-based tests and a negative control** — Nine test files exercise the eight src/ modules with real YAML/BibTeX files; one test monkeypatches the source to prove tokens are live-wired.
+- **Real-file tests (no mocks), property-based tests and a** — Nine test files exercise the eight src/ modules with real YAML/BibTeX files; one test monkeypatches the source to prove tokens are live-wired.
 
 ## Key Findings
 

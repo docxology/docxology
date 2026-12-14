@@ -19,14 +19,15 @@ This work addresses topics in **Genetics & Biomedical**: osteopathy, cranial fie
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Issue-level museum cataloging** — Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 70(4) (November 2017, 23 pages), including cover, dimensions, and condition.
+- **Name and search-term indexing links Daniel A** — Name and search-term indexing links Daniel A. Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The museum record identifies the containing issue and lists the article title among its search terms.
-- Daniel A. Friedman appears in the issue-level people index.
+- The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.
+- The record lists the article title among its search terms and Daniel A. Friedman in the issue-level people index.
 - No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
 
 ## Related Works
@@ -53,5 +54,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

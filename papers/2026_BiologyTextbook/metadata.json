@@ -65,7 +65,7 @@
   "type": "Book",
   "methods": [
     {
-      "name": "Generation from version-controlled Markdown, tested Python, and Mermaid diagrams",
+      "name": "Generation from version-controlled Markdown, tested Python, and Mermaid",
       "description": "The open textbook is built from Markdown manuscript sources, tested Python modules, programmatically generated figures and rendered Mermaid diagrams.",
       "evidence": "This open textbook is generated from version-controlled Markdown, tested Python modules, programmatic figures, and rendered Mermaid diagrams."
     },

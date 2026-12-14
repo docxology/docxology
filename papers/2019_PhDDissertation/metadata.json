@@ -22,12 +22,12 @@
   ],
   "methods": [
     {
-      "name": "RNA-seq of pooled forager brains from 6 P. barbatus colonies (Chapter 1)",
+      "name": "RNA-seq of pooled forager brains from 6 P.",
       "description": "Three libraries per colony, each pooling three forager brains, compared colonies that did or did not strongly reduce foraging on dry days.",
       "evidence": "3 libraries were made for each of 6 colonies. Each library consisted of poly-AAA+ mRNA extracted from the pooled dissected brains of 3 foragers."
     },
     {
-      "name": "kallisto/sleuth expression analysis with Blast2GO annotation and Cytoscape coexpression",
+      "name": "kallisto/sleuth expression analysis with Blast2GO annotation",
       "description": "Reads were pseudoaligned to the P. barbatus reference transcriptome with kallisto and analyzed in sleuth; GO enrichment used Blast2GO and a coexpression network was built in Cytoscape.",
       "evidence": "For the kallisto/sleuth differential gene expression analysis pipeline, the reference transcriptome was indexed by kallisto v.0.42.5 123. RNA-seq reads were pseudoaligned to the indexed reference transcriptome with kallisto."
     },
@@ -37,12 +37,12 @@
       "evidence": "we used mass spectroscopy to quantify the brain biogenic amine levels of single ants after feeding them either water or water with dissolved dopamine at a concentration of either 3 mg/mL or 30 mg/mL"
     },
     {
-      "name": "Field counts of foraging trips by paint-marked dopamine- vs control-treated foragers",
+      "name": "Field counts of foraging trips by paint-marked dopamine",
       "description": "Marked foragers given 0 or 3 mg/mL dopamine in PBS were returned to their nests and their foraging trips counted the next morning in 30-second intervals.",
       "evidence": "Each group was administered either 0 mg/mL or 3 mg/mL dopamine in 1x PBS."
     },
     {
-      "name": "Hydration manipulations, single-brain RNA-seq and individual-trip analyses (Chapters 2-4)",
+      "name": "Hydration manipulations, single-brain RNA-seq and individual-trip",
       "description": "Later chapters tested forager desiccation physiology and exogenous hydration, RNA-seq on single forager brains, and trip distributions of individually marked treated ants.",
       "evidence": "Chapter 3 uses RNA-seq on single forager brains to investigate how variation in gene expression variation within and among colonies is associated with colony traits"
     }

@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`William Blake` · `mathematics` · `art` · `prophetic vision` · `geometric structures` · `Active Inference`
+_No keywords recorded for this work._
 
 ## Methods
 

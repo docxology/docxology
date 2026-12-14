@@ -11,9 +11,9 @@
 ```text
 The Shape Between: A Full-Page Illustrated Storybook Template
 
-template_storybook demonstrates a public, standalone picture-book workflow in the research template repository. The bundled project renders a deterministic fourteen-page storybook subtitled A geometric fable of belonging, bracing, and reciprocal form: a clear cover, a publication-and-acknowledgements page, and twelve story pages in which a child tetrahedron raised by cubes meets a child cube raised by tetrahedra. The story uses a large reciprocal symbol, a tetrahedron-inside-cube stability spread, a shadow-projection lesson, a tensegrity lantern, and a vector garden to frame belonging without sameness square and triangle families remain distinct while the space between them becomes navigable. The project separates story data, rendering logic, and orchestration.
+template_storybook demonstrates a public, standalone picture-book workflow in the research template repository. The bundled project renders a deterministic fourteen-page storybook subtitled A geometric fable of belonging, bracing, and reciprocal form: a clear cover, a publication-and-acknowledgements page, and twelve story pages in which a child tetrahedron raised by cubes meets a child cube raised by tetrahedra. The story uses a large reciprocal symbol, a tetrahedron-inside-cube stability spread, a shadow-projection lesson, a tensegrity lantern, and a vector garden to frame belonging without sameness square and triangle families remain distinct while the space between them becomes navigable.
 
-The paper's stated implications are documented in the linked work.
+Implication: The fourteen-page fable stages belonging without sameness: Tessa, a tetrahedron raised by cubes, and Ciro, a cube raised by tetrahedra, keep their own geometry while each family learns to make room for the other.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html
 
@@ -43,6 +43,6 @@ Code: https://github.com/docxology/template_storybook
 | Domain | Computational |
 | Type | Paper |
 | Keywords | storybook; illustration; procedural graphics; reportlab; reproducible publishing |
-| Findings | — |
+| Findings | The fourteen-page fable stages belonging without sameness: Tessa, a tetrahedron raised by cubes, and Ciro, a cube raised by tetrahedra, keep their own geometry while each family learns to make room for the other.; Synergetics supplies the structural lessons: lines of strength brace the hollow square room from within (a tetrahedron inside the cube), and a tensegrity lantern holds balance through struts that push and threads that pull.; The shadow school makes perspective explicit, since the same turning body yields triangles, kites and arrows or squares, diamonds and doors as the light moves, and the closing mega-symbol sets square inside triangle and triangle inside square while the space between the families becomes navigable. |
 | Methods | Storybook PDF generated from a public research-template repository — The illustrated storybook is presented as a template exemplar produced by a research-template repository, with story and images labeled as illustrative fiction.; Geometric fable drawing on Fuller's Synergetics (tetrahedron in cube) — The narrative uses geometric motifs (a tetrahedron bracing a cube, tensegrity lantern, vector garden) acknowledged as drawn from Fuller's Synergetics. |
 | Related software | — |

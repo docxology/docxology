@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
 description: "This theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy. The selected Part 1 edition states formal models and as..."
-tags: ["cognitive-integrity", "multiagent-security", "cognitive-security", "active-inference", "category-theory", "formal-foundations", "threat-modeling"]
+tags: ["cognitive-security", "multiagent"]
 domain: "Cognitive Security"
 citation: "Daniel Ari Friedman (2026). *Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)*. Zenodo."
 doi: "10.5281/zenodo.18364118"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.22134544"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: cognitive integrity, multiagent security, cognitive security, Active Inference.
+This work addresses topics in **Cognitive Security**: Cognitive Security, Multiagent.
 
 ## Methods
 
@@ -51,7 +51,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with cognitive integrity, multiagent security, cognitive security
+- Familiarity with Cognitive Security, Multiagent
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

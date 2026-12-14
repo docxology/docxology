@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`postdoctoral review` · `research portfolio` · `Active Inference` · `entomology` · `cognitive security` · `meta-science` · `philosophy` · `biology` · `interdisciplinary research`
+`Active Inference` · `Cognitive Security` · `Biology` · `Entomology` · `Biology`
 
 ## Methods
 

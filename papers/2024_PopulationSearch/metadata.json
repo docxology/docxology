@@ -33,7 +33,7 @@
       "evidence": "computes the free energy for a given tour, combining the expected path length and associated uncertainty:"
     },
     {
-      "name": "Benchmark against basic ACO and Nearest Neighbor on random symmetric graphs",
+      "name": "Benchmark against basic ACO and Nearest Neighbor on",
       "description": "The AI-enhanced ACO was compared to basic ACO and a Nearest Neighbor heuristic on randomly generated symmetric graphs of several sizes.",
       "evidence": "we conducted a series of experiments comparing it against a basic ACO, and a baseline Nearest Neighbor heuristic (NN)."
     },

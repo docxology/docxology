@@ -21,7 +21,7 @@ This work addresses topics in **Active Inference**: Thoughtseeds, meditation, th
 Primary methods and techniques applied in this work:
 
 - **Three-level agent-based model of focused-attention Vipassana meditation** — Levels are knowledge domains, a Thoughtseed Network of five competing thoughtseeds, and a meta-cognition layer regulating state transitions.
-- **Novice and expert state-transition matrices drawn from prior empirical research** — Reference transition probabilities among four meditation states for experts and novices were derived from published focused-attention research.
+- **Novice and expert state-transition matrices drawn from prior** — Reference transition probabilities among four meditation states for experts and novices were derived from published focused-attention research.
 - **Rule-based hybrid learning of attractor weight matrices** — Rule-based constraints optimize thoughtseed weights and interaction patterns, avoiding manual parameter tuning.
 - **Granger causality extraction of thoughtseed interaction network** — Pairwise Granger tests (max lag five timesteps, chi-squared significance) define directional thoughtseed influences, then scaled and thresholded.
 - **Modified Wilson-Cowan network dynamics with winner-takes-all dominance** — Competing thoughtseed populations are simulated with facilitatory/inhibitory connections and top-down meta-awareness; the most active thoughtseed dominates each timestep.

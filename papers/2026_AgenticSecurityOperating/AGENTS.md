@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Evaluation of 24 OS candidates against 9 security properties, Document-based analysis with no penetration testing and no numeric scores, Deterministic candidate-property and defensive-stack matrices from pinned data
+- Extracts methods: Evaluation of 24 OS candidates against 9 security properties, Document-based analysis with no penetration testing and no, Deterministic candidate-property and defensive-stack matrices
 - Identifies findings: The review argues that delegated legitimate authority, not exploit difficulty, should be the primary evaluation axis for agent-bearing systems., Across the documented agentic incidents reviewed, damage was bounded by a boundary or human gate rather than by model restraint., Qubes is judged to supply the strongest deployable compartmentalization, while NixOS supplies reproducible, auditable operations that are not by themselves confinement.
 - Maps contributions to Computational literature
 

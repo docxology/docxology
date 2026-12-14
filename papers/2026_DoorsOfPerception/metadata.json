@@ -41,12 +41,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Close reading of Blake's Marriage of Heaven and Hell, Milton, Jerusalem",
+      "name": "Close reading of Blake's Marriage of Heaven and",
       "description": "Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.",
       "evidence": "Through close reading of The Marriage of Heaven and Hell, Milton, Jerusalem, and other works, we trace eight structural correspondences between Blake’s perceptual philosophy and the Active Inference framework"
     },
     {
-      "name": "Eight-theme correspondence mapping (Boundary to Collectives) with equations",
+      "name": "Eight-theme correspondence mapping (Boundary to Collectives)",
       "description": "Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.",
       "evidence": "Each correspondence begins with Blake’s phenomenologi- cal fire—his exact words, his illuminated images—and follows the mathematical shadow that Active Inference casts across the same ground"
     },

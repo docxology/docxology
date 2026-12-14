@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`free will` · `determinism` · `Robert Sapolsky` · `neuroscience` · `behavioral genetics` · `philosophy` · `consciousness` · `moral philosophy`
+`Free Will` · `Human Behavior` · `Legal System` · `Philosophy` · `Complexity`
 
 ## Methods
 

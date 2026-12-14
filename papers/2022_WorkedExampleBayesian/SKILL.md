@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "A Worked Example of the Bayesian Mechanics of Classical Objects"
 description: "Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel. …"
-tags: ["workedexamplebayesian"]
+tags: ["bayesian-mechanics", "classical-mechanics", "free-energy-principle", "constrained-maximum-entropy", "path-tracking", "supersymmetry"]
 domain: "Active Inference"
 citation: "Dalton AR Sakthivadivel, Ali Rahmjoo, Jakub Smékal, Daniel Friedman (2022). *A Worked Example of the Bayesian Mechanics of Classical Objects*. Zenodo."
 doi: "10.5281/zenodo.7400785"
@@ -15,13 +15,13 @@ artifact_doi: "10.5281/zenodo.7400786"
 
 ## Context
 
-This work addresses topics in **Active Inference**: WorkedExampleBayesian.
+This work addresses topics in **Active Inference**: Bayesian mechanics, classical mechanics, free energy principle, constrained maximum entropy.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Transcripts of ActInf Livestream #049.0–049.2 discussing Sakthivadivel's preprint** — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.
+- **Transcripts of ActInf Livestream #049.0–049.2 discussing** — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.
 - **Background/context session (49.0) by facilitators before author sessions** — The 49.0 session by Friedman, Rahmjoo and Smékal gives background and a preliminary discussion rather than a review or synthesis.
 - **Section-by-section walk-through of the paper in 49.2** — In 49.2 the participants go through the paper's sections, building toward its equation 15 for Bayesian classical mechanics.
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with WorkedExampleBayesian
+- Familiarity with Bayesian mechanics, classical mechanics, free energy principle
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

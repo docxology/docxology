@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Free Energy Principle & Active Inference: a Systematic Literature Analysis"
 description: "Here we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston. For a subset of papers with accessible full texts, we pe..."
-tags: ["systematic-literature-analysis", "free-energy-principle", "active-inference", "karl-friston", "history-of-science", "bibliometrics", "ontology"]
+tags: ["active-inference", "free-energy-principle", "literature-analysis", "history-of-science", "ontology"]
 domain: "Active Inference"
 citation: "Virginia Bleu Knight, RJ Cordes, Daniel Friedman (2022). *The Free Energy Principle & Active Inference: a Systematic Literature Analysis*. Zenodo."
 doi: "10.5281/zenodo.7449367"
@@ -14,13 +14,13 @@ doi: "10.5281/zenodo.7449367"
 
 ## Context
 
-This work addresses topics in **Active Inference**: systematic literature analysis, Free Energy Principle, Active Inference, Karl Friston.
+This work addresses topics in **Active Inference**: Active Inference, Free Energy Principle, Literature analysis, History of Science.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Publish or Perish / Google Scholar search for FEP, ActInf and Friston papers** — Citations from 1990–2021 matching the two terms or authored by Karl Friston were collected and de-duplicated manually by title.
+- **Publish or Perish / Google Scholar search for** — Citations from 1990–2021 matching the two terms or authored by Karl Friston were collected and de-duplicated manually by title.
 - **BioPython query of open-access PubMed papers for full-text subset** — The BioPython API was used to restrict analysis to open-source PubMed papers with the terms in title/abstract.
 - **PyPDF2 term-frequency extraction using Active Inference Ontology terms** — A custom PyPDF2 script counted 74 core, 250 supplement and 74 entailed ontology terms in each abstract and PDF.
 - **Manual annotation of figures, equations, tables, boxes, supplements** — Each analyzed paper was hand-annotated for structural/mathematical features and estimated citations per year.
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with systematic literature analysis, Free Energy Principle, Active Inference
+- Familiarity with Active Inference, Free Energy Principle, Literature analysis
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

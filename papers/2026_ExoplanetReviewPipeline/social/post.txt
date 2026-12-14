@@ -2,7 +2,7 @@ A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
 
 The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
 
-The paper's stated implications are documented in the linked work.
+Implication: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
 

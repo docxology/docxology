@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Dependency-free Python reference engine (src/synthobs/), Native libobs C plugin (FractiSynth) with libcurl-backed telemetry, Golden-ratio constant for viewport splits, video scale, limiter knee, spiral
+- Extracts methods: Dependency-free Python reference engine (src/synthobs/), Native libobs C plugin (FractiSynth) with libcurl-backed telemetry, Golden-ratio constant for viewport splits, video scale, limiter
 - Identifies findings: All six required live-OBS gates passed in the versioned run 20260717T153649Z., The materials table reports a test collection of 1217 tests with 96.09% coverage., The author states that the golden-ratio choices are engineering decisions and the manuscript does not infer perceptual or broadcast-quality benefits from them.
 - Maps contributions to Computational literature
 

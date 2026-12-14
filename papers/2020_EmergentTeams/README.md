@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`emergent teams` · `operations orders` · `team formation` · `innovation` · `facilitation` · `collective intelligence` · `hackathons` · `research accelerators`
+`Gray Zone Warfare` · `OSINT` · `Remote Teams` · `Small Teams` · `Organizational Sensemaking` · `High Reliability Organizations` · `Complex Threat Surfaces` · `Counterterrorism` · `Complexity` · `Insurgency` · `Counterinsurgency` · `Terrorism`
 
 ## Methods
 

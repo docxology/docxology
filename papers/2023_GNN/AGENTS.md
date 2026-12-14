@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: GNN specification: ASCII model description in Markdown-structured source files, Worked example re-expressing the Smith, Friston & Whyte 2022 step-by-step tutorial, 'Triple Play' framing: text, graphical, and executable model renderings
+- Extracts methods: GNN specification: ASCII model description in Markdown-structured source, Worked example re-expressing the Smith, Friston & Whyte, 'Triple Play' framing: text, graphical, and executable model
 - Identifies findings: Introduces GNN as a standardized method for describing cognitive models that complements the Active Inference Ontology for education and modeling., Argues GNN's plain-text basis allows rendering into mathematical notation, figures, natural language, pseudocode and executable simulations, and use with regular expressions and LLMs., As pseudocode, GNN does not restrict which programming language or package implements a model, which the authors argue aids backward and forward compatibility.
 - Maps contributions to Active Inference literature
 

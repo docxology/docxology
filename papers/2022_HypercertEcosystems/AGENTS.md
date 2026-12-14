@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Proposed AEOS specification and Active Blockference models for Hypercerts, Planned extension of Active Blockference to multi-agent simulation, Planned informative stakeholder interviews
+- Extracts methods: Proposed AEOS specification and Active Blockference models for, Planned extension of Active Blockference to multi-agent simulation, Planned informative stakeholder interviews
 - Identifies findings: The proposal identifies limitations in DeSci systems design, including ad hoc flowcharts with informal ontologies and a lack of engineering-grade standards., It argues agent-based methods are needed to move design from bulk or mean-field approaches to the granularity of single actions by particular entities., It lays out tentative milestones beginning with entity model construction within 4 months of funding, budgeted at $20,000.
 - Maps contributions to Cognitive Security literature
 

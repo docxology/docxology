@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`cognitive art-science` · `aesthetic experience` · `creative cognition` · `Active Inference` · `art-science integration`
+_No keywords recorded for this work._
 
 ## Methods
 

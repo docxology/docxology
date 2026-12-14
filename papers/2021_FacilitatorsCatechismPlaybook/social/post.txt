@@ -2,6 +2,6 @@ The Facilitator's Catechism Playbook
 
 A 35-page playbook that adapts the five-paragraph operations order and DARPA's Heilmeier Catechism into a reusable, question-and-answer project brief for remote and emergent teams.
 
-Implication: The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism.
+Implication: The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams.
 
 Paper: https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html

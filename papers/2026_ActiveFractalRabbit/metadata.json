@@ -19,7 +19,14 @@
     }
   ],
   "description": "Sparse waypoint analysis is privacy-sensitive: it must separate movement from irregular reporting, missingness, spatial coarsening, and corruption while preserving uncertainty about hidden location. Active FractalRabbit provides a controlled, artifact-bound benchmark whose headline lane uses a deterministic project-local synthetic FractalRabbit-format fixture; a separately retained lane exercises pinned open-source software from the National Security Agency as an independent simulator surface. The benchmark converts sporadic reports into categorical evidence, fits explicit hidden-state generative models, and compares transparent temporal, Markov, sequence, state-space, neural, latent-state, and active inference predictors under matched information sets. Under noisy partial-observability, Active Inference is the lowest-loss implemented predictor: it clearly leads point-estimate and raw-observation families and sits in a statistical tie with the strongest non-AIF belief-preserving comparator. The shared mechanism is soft Bayesian marginalization, which preserves probability across plausible cells instead of committing early to one state. Point estimates suffice for clean observations, an online base-rate predictor leads under regime switching, transparent temporal and disclosed kinematic controls anchor sparse reporting gaps, and withholding location sharply limits specific-cell recovery from metadata. The partially observable Markov decision process (POMDP) formulation also exposes variational and expected-free-energy diagnostics for belief, minimization, and integrity. These results establish a regime-specific synthetic model map and a reproducible evidence chain. The present contract covers synthetic software behavior; separate evidence protocols govern privacy and empirical evaluation. Code, fixtures, manuscript source, and the release manifest are public at github.com/ActiveInferenceInstitute/active_fractal_rabbit (https://github.com/ActiveInferenceInstitute/active_fractal_rabbit).\n\n---\nAssociated artifacts\nGitHub release: v0.2.0 (https://github.com/ActiveInferenceInstitute/active_fractal_rabbit/releases/tag/v0.2.0)\nDOI: https://doi.org/10.5281/zenodo.21330636\nZenodo: https://zenodo.org/records/21330636\nPDF SHA-256: d676159d149a12a1e990457329ad4cf52d2d8ab4ffcf09f55b42bad8e0c3c052",
-  "keywords": [],
+  "keywords": [
+    "active inference",
+    "POMDP",
+    "belief filtering",
+    "synthetic benchmark",
+    "sparse waypoint observations",
+    "pymdp"
+  ],
   "files": [
     {
       "name": "Friedman_2026_Active_d676159d.pdf",
@@ -51,27 +58,27 @@
   ],
   "methods": [
     {
-      "name": "Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator lane",
+      "name": "Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator",
       "description": "The headline lane uses a deterministic synthetic FractalRabbit-format fixture; a separate lane runs the pinned open-source NSA FractalRabbit software.",
       "evidence": "Active FractalRabbit provides a controlled, artifact-bound benchmark whose headline lane uses a deterministic project-local synthetic FractalRabbit-format fixture"
     },
     {
-      "name": "Discrete POMDP generative model over grid cells with four categorical modalities",
+      "name": "Discrete POMDP generative model over grid cells with",
       "description": "Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
       "evidence": "The default configuration uses the grid spatial discretizer with 4 bins per axis, 4 time-of-day bins, speed thresholds 10, 50, 150 km/day"
     },
     {
-      "name": "Matched-information comparison of 14 predictors incl. HMM, particle, pymdp",
+      "name": "Matched-information comparison of 14 predictors incl. HMM, particle",
       "description": "Temporal, Markov, sequence, state-space, neural, latent-state and active inference predictors are scored on held-out next-cell log-loss under matched information sets.",
       "evidence": "compares transparent temporal, Markov, sequence, state-space, neural, latent-state, and active inference predictors under matched information sets."
     },
     {
-      "name": "Soft-vs-hard marginalization protocol under a K-ary symmetric noisy emission",
+      "name": "Soft-vs-hard marginalization protocol under a K-ary symmetric noisy",
       "description": "Soft belief, hard MAP and observed-Markov predictors share transition, emission and priors, differing only in marginalize-versus-commit, across emission flip probabilities.",
       "evidence": "Soft marginalizes the full belief; hard collapses it to its maximum-a-posteriori cell before propagating; observed-Markov commits to the raw noisy observation"
     },
     {
-      "name": "Traveller-clustered bootstrap with Holm and Benjamini-Hochberg correction",
+      "name": "Traveller-clustered bootstrap with Holm and Benjamini-Hochberg",
       "description": "Paired loss differences use traveller-clustered bootstrap intervals (B = 2000) with Holm-Bonferroni primary and BH secondary correction.",
       "evidence": "Multiplicity is controlled at significance level 0.050 by Holm-Bonferroni (primary; valid under arbitrary dependence) with Benjamini-Hochberg at q = 0.100 as a secondary false-discovery report"
     }
@@ -100,5 +107,12 @@
   },
   "domain": "Cognitive Security",
   "type": "Paper",
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_ActiveFractalRabbit/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

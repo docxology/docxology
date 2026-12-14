@@ -13,7 +13,7 @@ FOLIO for Exact Citation and Traceable Review
 
 The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.
 
-The paper's stated implications are documented in the linked work.
+Implication: FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.
 
 Paper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html
 
@@ -41,6 +41,6 @@ Code: https://github.com/docxology/FOLIO
 | Domain | Computational |
 | Type | Paper |
 | Keywords | exact citation; provenance; scholarly annotation; P3IF; research software |
-| Findings | — |
-| Methods | — |
+| Findings | FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.; Its replay checks cover both present quotations and verified-absent records.; The preprint supplies synthetic workload benchmarks and reproducibility supplements for the local-first implementation. |
+| Methods | Local-first inquiry-object library — Stores quotations as anchors on versioned documents and records the inquiry, assessment and review that used each one in a local-first workspace.; Exact-quotation replay and verified-absence checks — Replays anchored quotations against retained source representations and distinguishes present quotations from verified-absent records.; Synthetic workload benchmarks and reproducibility supplements — Exercises the local-first workspace with synthetic workloads and ships reproducibility supplements for the reported checks. |
 | Related software | — |

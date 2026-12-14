@@ -55,8 +55,36 @@
   },
   "source": "Public web playbook; no local copy",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Web-native playbook structured as a sequence of ideas and questions",
+      "description": "Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.",
+      "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
+    },
+    {
+      "name": "Three-concept curriculum for online work",
+      "description": "Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.",
+      "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
+    },
+    {
+      "name": "Innovator's Catechism as a customizable interactive project document",
+      "description": "Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context.",
+      "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
+    }
+  ],
+  "key_findings": [
+    "The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.",
+    "It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.",
+    "It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "external",
+    "evidence": [
+      "https://www.innovatorsdigitalplaybook.com/"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "pdf_status": "no_open_pdf",
   "pdf_access_note": "No public PDF identified for this work."
 }

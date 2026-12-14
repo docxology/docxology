@@ -64,7 +64,7 @@
       "evidence": "Generation proceeds through five stages, each implemented as a pure function in its own module (src/grammar.py, src/expand.py, src/ma terialize.py, src/verify.py, src/sealing.py)."
     },
     {
-      "name": "Entropy-free seeded slot selection via SHA-256 digest modulo option count",
+      "name": "Entropy-free seeded slot selection via SHA-256 digest modulo",
       "description": "Each slot choice is derived from a digest of seed, slot name, ordinal and options, with no RNG calls in the expansion path.",
       "evidence": "a SHA-256 digest of the seed, slot name, ordinal position, and option list, taken modulo the option count, with no call to random.random() or any other entropy source anywhere in the expansion path"
     },

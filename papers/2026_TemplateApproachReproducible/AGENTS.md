@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Two-Layer Architecture separating shared infrastructure from project workspaces, YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX rendering, Zero-Mock testing policy with 90% project and 60% infrastructure coverage gates
+- Extracts methods: Two-Layer Architecture separating shared infrastructure from project, YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX, Zero-Mock testing policy with 90% project and 60%
 - Identifies findings: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative., The manuscript was itself produced by the pipeline it describes, with metrics injected from repository introspection., The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.
 - Maps contributions to Computational literature
 

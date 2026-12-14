@@ -55,12 +55,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Concept white paper responding to the NGA 'Reimagining Maps' Polyplexus incubator",
+      "name": "Concept white paper responding to the NGA 'Reimagining",
       "description": "The paper is structured around the incubator's driving questions about how emerging knowledge could make maps more flexible and understandable.",
       "evidence": "Reimagining Maps was written in response to the National Geospatial-Intelligence Incubator of the same name hosted on the platform Polyplexus"
     },
     {
-      "name": "Survey of the current geospatial problem space and its key challenge areas",
+      "name": "Survey of the current geospatial problem space and",
       "description": "Part I reviews issues such as interoperability, skill gaps, uncertainty, threat actors, data volume, and accessibility, then condenses them into three challenge areas.",
       "evidence": "Here we distill the challenges listed above into three key contemporary challenge areas for geospatial mapping"
     },
@@ -70,7 +70,7 @@
       "evidence": "We then reviewed a variety of fields adjacent to cartography where “maps” play a key role, such as mathematics, ecology, project management, and complex adaptive systems."
     },
     {
-      "name": "Narrative case study based on DASA's 'Map the Gap' wet-gap crossing scenario",
+      "name": "Narrative case study based on DASA's 'Map the",
       "description": "A bridge-construction scenario for expeditionary forces in adversarial settings is used to illustrate what reimagined maps might look like.",
       "evidence": "We now consider the potential impacts of a future of maps which includes these priorities and findings through the use of a narrative use-case based on a scenario offered by the United Kingdom’s Defence and Security Accelerator (DASA) “Map the Gap” competition [157,158]."
     }

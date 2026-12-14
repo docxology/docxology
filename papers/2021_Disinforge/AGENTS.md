@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Containing-work catalog analysis linking the title Disinforge to, Publisher-page and Crossref verification of the containing feature's
 - Identifies findings: The catalog title links to a containing Science feature, not to a standalone article DOI., Crossref identifies the linked DOI as 'Defining events: 2020 in hindsight'., No standalone 'Disinforge' byline, abstract, or full text was located; the catalog does not invent them.
 - Maps contributions to Cognitive Security literature
 

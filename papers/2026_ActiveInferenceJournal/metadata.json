@@ -19,10 +19,42 @@
   ],
   "source": "youtube",
   "checked_at": "2026-12-13T00:00:00Z",
-  "methods": [],
-  "methods_status": "not_extracted",
-  "key_findings": [],
-  "key_findings_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Curated video catalog",
+      "description": "Indexes archived Institute channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.",
+      "evidence": "The local catalog indexes the archived video records and bundled transcripts in this repository; counts are generated in reports/current_counts.md and data/current-counts.json."
+    },
+    {
+      "name": "Format-based episode taxonomy",
+      "description": "Sorts episodes by production format—livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied symposium recordings—rather than treating the series as one uniform lecture feed.",
+      "evidence": "Episodes span livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied Active Inference symposium recordings."
+    },
+    {
+      "name": "Generated episode pages with volatile count reporting",
+      "description": "Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage.",
+      "evidence": "Build videos/*.html plus data/videos.json and data/videos-index.json from cached YouTube channel payloads (code/data/youtube_*.json) and the transcript cache (data/video-transcripts/*.txt)."
+    }
+  ],
+  "key_findings": [
+    "The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.",
+    "Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.",
+    "Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.",
+    "The collection provides a public, transcript-backed record of the Institute's primary educational output for browsing, search, and citation."
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "papers/2026_ActiveInferenceJournal/metadata.json"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_access_note": "No public PDF identified for this work.",
+  "summary_provenance": {
+    "source": "metadata",
+    "date": "2026-12-14",
+    "method": "Curated from the series metadata and local catalog; transcript coverage is partial."
+  }
 }

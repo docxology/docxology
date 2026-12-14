@@ -56,7 +56,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Plan/Build/Teach architecture: registry, definitions, skills tree, AGEINT",
+      "name": "Plan/Build/Teach architecture: registry, definitions, skills tree",
       "description": "Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
       "evidence": "A description of the Plan/Build/Teach architecture that keeps registry/, skills/, and docs/ageint/ coherent."
     },

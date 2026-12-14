@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/FractiSkills",
     "full_text": "https://docxology.github.io/media/papers/2026_FractiSkills/full_text.md",
@@ -99,7 +99,7 @@
       "provenance"
     ],
     "methods": [
-      "Four-stage discover-render-publish-research pipeline built on Skillarum v0.2.0 — Normalizes every reachable page of a website into one SKILL.md-style skill, with each stage a separately testable module.",
+      "Four-stage discover-render-publish-research pipeline built on Skillarum — Normalizes every reachable page of a website into one SKILL.md-style skill, with each stage a separately testable module.",
       "Sitemap-union-crawl discovery with canonical alias resolution — Unions the declared sitemap with a bounded, robots-respecting BFS crawl, deduplicating URLs by canonical or final post-redirect identity.",
       "Declared same-origin JSON augmentation for client-rendered pages — An AugmentedGenerator retrieves documents behind client-rendered shells from reviewed endpoints and stamps per-fetch receipts.",
       "Case study: crawl of the SS Vibelandia Omniversal Canvas website — Applies the pipeline to the SS Vibelandia site, which mixes static pages, client-rendered readers, JSON catalogs and redirect stubs.",

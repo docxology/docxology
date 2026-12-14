@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Catechism-aligned protocol guide organized before, during and after, Taxonomy of five collaborative writing styles, Documented change control and post-project hotwash
 - Identifies findings: Sets out procedures, protocols and etiquette for asynchronous, remote catechism-based writing teams, organized by before, during and after the project., Recommends that teams converge on a writing approach, describing at least five styles: single primary writer, partition, joint, scribe and hybrid., Advises that changes to approaches, processes and expectations be declared and compared against the catechism to prevent mission creep.
 - Maps contributions to Cognitive Security literature
 

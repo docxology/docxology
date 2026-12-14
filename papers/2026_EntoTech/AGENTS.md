@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Configuration-as-data corpus, Typed calculation engines for exact CAGR compounding, logistic, Portfolio analytics
+- Identifies findings: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens., Sericulture & Silk Biomaterials is the largest 2024 sector at $6.0B, but insect-based animal feed is the fastest grower at 25% CAGR, so the 2024 ranking inverts by 2035., The tech tree contains 36 capabilities and 49 dependencies with a longest critical chain of seven; computed leverage, downstream reach and betweenness replace hand-picked bottleneck claims.
 - Maps contributions to Entomology literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

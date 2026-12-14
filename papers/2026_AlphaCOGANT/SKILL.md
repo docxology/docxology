@@ -21,10 +21,10 @@ This work addresses topics in **Computational**: active inference, expected free
 Primary methods and techniques applied in this work:
 
 - **Construct-by-construct AlphaFund-to-Active Inference dictionary** — Mapped each AlphaFund whitepaper construct (corporation tuple, EWM, filtration, action vector, t-RSI, etc.) to an Active Inference object.
-- **GNN model file of the five-channel firm produced via the COGANT pattern** — Wrote AlphaFund's Economic World Model as a Generalized Notation Notation file with channel factors, A/B matrices, log-preferences and an EFE objective, using COGANT's codebase-to-GNN step.
+- **GNN model file of the five-channel firm produced** — Wrote AlphaFund's Economic World Model as a Generalized Notation Notation file with channel factors, A/B matrices, log-preferences and an EFE objective, using COGANT's codebase-to-GNN step.
 - **Deterministic tested NumPy Active Inference engine (src/alphacogant/)** — Implemented state inference over channels, the epistemic/pragmatic EFE split, the marginal-return vector, and t-RSI certificate evaluation.
 - **Engine-gated manuscript numbers and figure-provenance registry** — Generated every cited numeric from one function and cross-checked it by test, and registered each figure with its producer script and hashed manifest.
-- **Bootstrap of create/decay posteriors with Dirichlet concentration sensitivity** — Bootstrapped belief uncertainty to compute standardized t-RSI and reported its sensitivity to the Dirichlet concentration parameter alpha.
+- **Bootstrap of create/decay posteriors with Dirichlet concentration** — Bootstrapped belief uncertainty to compute standardized t-RSI and reported its sensitivity to the Dirichlet concentration parameter alpha.
 
 ## Key Findings
 

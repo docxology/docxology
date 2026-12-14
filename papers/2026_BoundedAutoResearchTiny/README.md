@@ -43,10 +43,10 @@
 ## Methods
 
 - **Offline MNIST subset: 2000 train / 500 test images, seed 20260525** — Uses a committed, class-balanced local MNIST subset with recorded provenance hashes; no data are downloaded at runtime.
-- **Bounded candidate search over MLP, softmax, nearest-centroid, patch-attention** — Evaluates at most 4 configured candidates against a nearest-centroid baseline, choosing by test accuracy with deterministic tie-breaks.
+- **Bounded candidate search over MLP, softmax, nearest-centroid** — Evaluates at most 4 configured candidates against a nearest-centroid baseline, choosing by test accuracy with deterministic tie-breaks.
 - **Seven-stage AutoResearch pipeline with file-backed ledgers** — Runs 7 configured stages, writing proposal, candidate, run, phase and review ledgers that hydrate manuscript variables.
 - **Safety controls: proposal-only autonomy, no LLM calls, deferred review** — Defaults to proposal_only autonomy, records 0 LLM calls and no cost, never executes generated code, and leaves publication approval to a human.
-- **Statistical diagnostics: Wilson intervals, bootstrap, McNemar, calibration** — Reports Wilson score intervals, deterministic bootstrap intervals, paired discordance tests, Brier score and negative log likelihood.
+- **Statistical diagnostics: Wilson intervals, bootstrap, McNemar** — Reports Wilson score intervals, deterministic bootstrap intervals, paired discordance tests, Brier score and negative log likelihood.
 
 ## Key Findings
 

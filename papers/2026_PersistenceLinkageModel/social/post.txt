@@ -2,6 +2,6 @@ Persistence-linkage model: code and results
 
 Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code.
 
-The paper's stated implications are documented in the linked work.
+Implication: In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences.
 
 Paper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html

@@ -115,7 +115,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Active Inference modeling of centralized (CeSci) vs decentralized (DeSci) science",
+      "name": "Active Inference modeling of centralized (CeSci) vs decentralized",
       "description": "Used the Active Inference framework to model similarities and differences between Decentralized Science and Centralized Science as collective epistemic processes.",
       "evidence": "In this paper, we model the similarities and differences between Decentralized Science (DeSci) and Centralized Science (CeSci) through the Active Inference framework"
     },

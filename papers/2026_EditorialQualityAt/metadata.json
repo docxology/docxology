@@ -241,17 +241,17 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Five-stage pure-function pipeline: read, analyse, cross-check, evaluate, render",
+      "name": "Five-stage pure-function pipeline: read, analyse, cross-check",
       "description": "template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.",
       "evidence": "The pipeline runs in five stages, each a pure function in the project’s src/ modules; the orchestrator script in scripts/ does only argument parsing and filesystem I/O."
     },
     {
-      "name": "Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning Fog",
+      "name": "Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning",
       "description": "Per-file metrics are computed with textbook readability formulae over a vowel-group syllable heuristic.",
       "evidence": "The implementations are textbook formulae over a vowel-group syllable heuristic; they’re good enough for a writer-facing signal, not for linguistic research."
     },
     {
-      "name": "Heuristic quality flags: passive voice, hedge density, citation density",
+      "name": "Heuristic quality flags: passive voice, hedge density, citation",
       "description": "A quality analyser flags passive-voice candidates, hedge words, Pandoc [@key] citation density, and long sentences.",
       "evidence": "passive-voice candidates (heuristic: “be” form + past participle), hedge-word density, citation density (Pandoc-style [@key] extraction), long-sentence flagging."
     },

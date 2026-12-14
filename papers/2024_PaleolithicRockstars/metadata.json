@@ -12,9 +12,44 @@
   ],
   "description": "",
   "abstract": "",
-  "keywords": [],
-  "methods": [],
-  "key_findings": [],
+  "keywords": [
+    "paleoanthropology",
+    "Paleolithic archaeology",
+    "cognitive surprise",
+    "skillfulness",
+    "peer commentary",
+    "Physics of Life Reviews"
+  ],
+  "methods": [
+    {
+      "name": "Short-form peer commentary in Physics of Life Reviews",
+      "description": "A three-page comment (vol. 50, pp. 4-6, 2024) responding to Manrique, Friston, and Walker's 'Snakes and Ladders in paleoanthropology: From cognitive surprise to skillfulness a million years ago'.",
+      "evidence": "10.1016/j.plrev.2024.04.010 (Physics of Life Reviews 50: 4-6)"
+    },
+    {
+      "name": "Argument-level engagement with a free-energy account of Paleolithic",
+      "description": "Takes up the target article's explanatory frame: cognitive surprise, the principle of stationary action, and a snakes-and-ladders pattern of appearances and disappearances of Paleolithic skills in the Early and Middle Pleistocene record.",
+      "evidence": "https://doi.org/10.31234/osf.io/9rkgh (target article abstract)"
+    },
+    {
+      "name": "Interpretive comment rather than a data paper",
+      "description": "The work argues at the level of interpretation of the archaeological record; its contribution is the argument, not a new measurement program.",
+      "evidence": "journal-article comment, 3 pages (pp. 4-6)"
+    }
+  ],
+  "key_findings": [
+    "The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.",
+    "Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.",
+    "No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results."
+  ],
+  "content_completion": {
+    "status": "limited",
+    "source": "metadata",
+    "evidence": [
+      "papers/2024_PaleolithicRockstars/metadata.json"
+    ],
+    "completed_at": "2026-12-14"
+  },
   "related_papers": [
     "2015_CryptoJews",
     "2015_EhrlichialInfection",
@@ -24,9 +59,9 @@
   "doi": "10.1016/j.plrev.2024.04.010",
   "doi_url": "https://doi.org/10.1016/j.plrev.2024.04.010",
   "summary_provenance": {
-    "source": "none",
-    "date": "2026-10-01",
-    "notes": "No licensed full text is archived; domain-template methods and ungrounded findings have been cleared."
+    "source": "metadata",
+    "date": "2026-12-14",
+    "method": "Bibliographic metadata only; no licensed full text was used."
   },
   "tags": [],
   "abstract_provenance": {
@@ -45,9 +80,7 @@
     "pages": "4-6",
     "issn": "1571-0645"
   },
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted",
-  "keywords_status": "not_extracted",
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "key_findings_evidence": []
 }

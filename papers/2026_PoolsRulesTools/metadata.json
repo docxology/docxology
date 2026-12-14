@@ -19,7 +19,14 @@
     }
   ],
   "description": "",
-  "keywords": [],
+  "keywords": [
+    "research software engineering",
+    "monorepo architecture",
+    "reproducibility",
+    "fonds",
+    "governance rules",
+    "tool discovery"
+  ],
   "files": [
     {
       "name": "Friedman_2026_Pools_6908c1a0.pdf",
@@ -34,7 +41,7 @@
   "checked_at": "2026-07-10T19:31:22Z",
   "methods": [
     {
-      "name": "Four-module reader architecture: fonds_reader, rules_applier, tools_invoker, integration",
+      "name": "Four-module reader architecture: fonds_reader, rules_applier",
       "description": "One Python reader module per resource category (data pools, governance rules, executable tools) plus an orchestrator that runs all three.",
       "evidence": "This paper introduces template_pools_rules_tools, a meta-project exemplar that resolves this dilemma with a four-module archi- tecture (fig. 1). Each module handles one resource category plus a fourth orchestration module:"
     },
@@ -54,7 +61,7 @@
       "evidence": "Hydrate {{TOKEN}} values and inject them into output/manuscript/ immediately before rendering"
     },
     {
-      "name": "Real-file tests (no mocks), property-based tests and a negative control",
+      "name": "Real-file tests (no mocks), property-based tests and a",
       "description": "Nine test files exercise the eight src/ modules with real YAML/BibTeX files; one test monkeypatches the source to prove tokens are live-wired.",
       "evidence": "Tests use real file paths, real YAML files, and real BibTeX content rather than mocks, ensuring that coverage numbers reflect genuine code paths through the resource-discovery logic."
     }
@@ -90,5 +97,12 @@
   },
   "domain": "Active Inference",
   "type": "Paper",
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_PoolsRulesTools/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

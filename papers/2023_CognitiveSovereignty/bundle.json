@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_CognitiveSovereignty/full_text.md",
@@ -52,9 +52,9 @@
     },
     "hashtags": [
       "#CognitiveSecurity",
-      "#CognitiveSovereignty",
-      "#Agamben",
-      "#HomoSacer"
+      "#ActiveInference",
+      "#HomoSacer",
+      "#Biopolitics"
     ],
     "implications": "Implication: Asserts that realized epistemic agency is grounded in the enacted policy selection of the cognitive sovereign.",
     "intents": {
@@ -82,16 +82,9 @@
       "Notes that the current model considers only one agent and outlines extensions to multi-agent 'Active GovernAnts', cognitive security and quantum settings."
     ],
     "keywords": [
-      "cognitive sovereignty",
-      "Agamben",
-      "Homo Sacer",
       "Active Inference",
-      "state of exception",
-      "Thomas Kuhn",
-      "paradigm shifts",
-      "epistemic agency",
-      "biopolitics",
-      "bare life"
+      "Homo Sacer",
+      "Biopolitics"
     ],
     "methods": [
       "Close reading of Agamben's Homo Sacer — Summarizes and contextualizes Agamben's account of bare life, sovereignty and the state of exception as the foundation for later sections.",

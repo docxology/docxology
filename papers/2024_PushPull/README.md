@@ -14,12 +14,12 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Attention` · `Push-pull` · `Embodied cognition` · `Computer use` · `Motor behavior` · `Hand-I uncoupling`
 
 ## Methods
 
-- **Eight-step self-guided computer exercise sequence (A-to-B cursor/eye movement)** — Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.
-- **Layering push/pull movement with lip pursing, vocalization, and language generation** — Later steps add bodily constraints (pursed lips), repeated syllables, memorized text, and freeform speech while alternating push and pull movements.
+- **Eight-step self-guided computer exercise sequence (A-to-B cursor/eye** — Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.
+- **Layering push/pull movement with lip pursing, vocalization, and** — Later steps add bodily constraints (pursed lips), repeated syllables, memorized text, and freeform speech while alternating push and pull movements.
 
 ## Key Findings
 

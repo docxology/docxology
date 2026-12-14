@@ -16,7 +16,8 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Containing-work catalog analysis linking the title Disinforge to** — Containing-work catalog analysis linking the title Disinforge to the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904).
+- **Publisher-page and Crossref verification of the containing feature's** — Publisher-page and Crossref verification of the containing feature's authors, date, and citation boundary; no standalone article, byline, abstract, or full text was located.
 
 ## Key Findings
 

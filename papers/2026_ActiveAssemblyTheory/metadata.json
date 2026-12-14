@@ -77,7 +77,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Capstone static decode and bounded Unicorn emulation to typed observations",
+      "name": "Capstone static decode and bounded Unicorn emulation to",
       "description": "Decodes transparent x86-64 fixtures using Capstone, executes them under bounded Unicorn emulation, and maps outputs to typed observations distinguishing missing, unseen, and unsupported evidence.",
       "evidence": "transparent x86-64 fixtures are decoded with Capstone, traced under bounded Unicorn emulation, and mapped to typed observations that distinguish missing, unseen, and unsupported evidence."
     },

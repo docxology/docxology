@@ -31,7 +31,7 @@ Primary methods and techniques applied in this work:
 
 - **Active Inference-augmented Ant Colony Optimization for the TSP** — ACO is extended with a belief-update mechanism and a free-energy calculation so ant node selection adapts to current tour quality.
 - **Belief-weighted node selection and free-energy tour scoring** — Belief is set from current versus best path length, scales pheromone/distance selection probabilities, and enters a free energy of path length plus entropy.
-- **Benchmark against basic ACO and Nearest Neighbor on random symmetric graphs** — The AI-enhanced ACO was compared to basic ACO and a Nearest Neighbor heuristic on randomly generated symmetric graphs of several sizes.
+- **Benchmark against basic ACO and Nearest Neighbor on** — The AI-enhanced ACO was compared to basic ACO and a Nearest Neighbor heuristic on randomly generated symmetric graphs of several sizes.
 - **Paired t-test, Wilcoxon signed-rank, and Mann-Whitney U tests** — Tour length and computation time differences between basic and AI-enhanced ACO were assessed with paired and non-parametric tests.
 - **Python implementation released with appendix code and GitHub repo** — Python implementations of all methods are given in the appendix, with extended ANOVA results in the haailabs/ActiveACO repository.
 

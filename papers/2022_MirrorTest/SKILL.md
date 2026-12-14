@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition"
 description: "The \"mirror test\" has been used as a behavioral measure of mirror self-recognition for a variety of species. In this article we apply a predictive processing interpretation to the results of the mirror test in order to offer a novel perspective with ..."
-tags: ["mirror-test", "predictive-processing", "self-recognition", "reflection-prediction", "active-inference", "self-awareness", "prediction-error"]
+tags: ["mirror-self-recognition", "mirror-test", "self-directed-behavior", "active-inference", "predictive-processing", "sensory-attenuation", "mirror-neuron", "body-image", "psycopathology", "autism"]
 domain: "Art & Synergetics"
 citation: "Sean O'Connor, Daniel Ari Friedman (2022). *Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition*. Zenodo."
 doi: "10.5281/zenodo.7377255"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.7377255"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: mirror test, predictive processing, self-recognition, reflection prediction.
+This work addresses topics in **Art & Synergetics**: Mirror self-recognition, Mirror test, Self-directed behavior, Active inference.
 
 ## Methods
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with mirror test, predictive processing, self-recognition
+- Familiarity with Mirror self-recognition, Mirror test, Self-directed behavior
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

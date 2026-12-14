@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2021_CollaborativeWritingCatechism/full_text.md",
@@ -87,7 +87,11 @@
       "Catechisms",
       "OPORDs"
     ],
-    "methods": [],
+    "methods": [
+      "Catechism-aligned protocol guide organized before, during and after — The guide structures concrete procedures and etiquette around a team catechism or operations order, covering preparation before work, conduct during the project and follow-up after the product is complete.",
+      "Taxonomy of five collaborative writing styles — Teams are advised to converge on one of five writing approaches - single primary writer, partition, joint, scribe or hybrid - which can be mixed and developed further.",
+      "Documented change control and post-project hotwash — Changes to approaches, processes and expectations are declared and compared against the original catechism, and a concluding debrief or hotwash reviews next steps, future meetings and publicity."
+    ],
     "related_software": [],
     "type": "Paper"
   },

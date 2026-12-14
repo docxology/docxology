@@ -38,7 +38,7 @@ Paper: https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImagina
 | --- | --- |
 | Domain | Art & Synergetics |
 | Type | Paper |
-| Keywords | epistemic tempos; knowledge production; creative exploration; way finding; imagination; operational frameworks |
+| Keywords | Active Inference; Dark Imaginarium; Epistemic value; Pragmatic value |
 | Findings | The essay contrasts "gap-filling" epistemic modes (solid, wide, slow) with "gap-respecting" modes (diaphanous, fast).; It argues that responding to a question involves at least two archetypal modes: resolving it toward known answers, or "canal jumping" to reframe it.; The second response mode is said to reflect Subject Matter Expertise and also present as Prediction Matter Expertise.; It concludes that language is gap-respecting. |
 | Methods | Spatial metaphor of Known territory, Gray Zone, and Dark Imaginarium — The essay frames inquiry as a situation divided into known, peripheral, and unknown territories.; Domino and Jenga-tower metaphors for speech acts and questions — Uses stacked dominoes for uttered phonemes and verbal expression, and a Jenga tower for a question built by the questioner.; Illustrative student-librarian example (Alice and Bob) — Walks through Alice asking librarian Bob where a geometry book is to illustrate factual versus tacit know-how responses. |
 | Related software | — |

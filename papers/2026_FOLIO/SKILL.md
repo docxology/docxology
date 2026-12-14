@@ -21,13 +21,17 @@ This work addresses topics in **Computational**: exact citation, provenance, sch
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Local-first inquiry-object library** — Stores quotations as anchors on versioned documents and records the inquiry, assessment and review that used each one in a local-first workspace.
+- **Exact-quotation replay and verified-absence checks** — Replays anchored quotations against retained source representations and distinguishes present quotations from verified-absent records.
+- **Synthetic workload benchmarks and reproducibility supplements** — Exercises the local-first workspace with synthetic workloads and ships reproducibility supplements for the reported checks.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.
+- Its replay checks cover both present quotations and verified-absent records.
+- The preprint supplies synthetic workload benchmarks and reproducibility supplements for the local-first implementation.
 
 ## Related Works
 
@@ -54,5 +58,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.24803914`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

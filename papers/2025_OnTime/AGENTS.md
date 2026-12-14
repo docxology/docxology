@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Definitional contrast of knowledge and wisdom across two, Tetralemma construction and perspective-swap analysis
 - Identifies findings: Proposes that knowledge is learning in time from sequences of observations, while wisdom is learning from time, from sequences of observed sequences as time passes., Offers a counterpose in which knowledge is learning from time (causal consequences, patterns) and wisdom is learning in time, including learning "to know when"., Combines both framings into a four-quadrant tetralemma in which knowledge and wisdom can each be in and from time.
 - Maps contributions to Art & Synergetics literature
 

@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`AntStack` · `complexity science` · `information theory` · `complex adaptive systems` · `ant colonies` · `non-equilibrium thermodynamics`
+`Ant`
 
 ## Methods
 
-- **Closed-form per-module complexity for AntBody, AntBrain, and AntMind loops** — Derives time and space complexity for the body (contact dynamics), brain (sparse spiking network), and mind (active inference planning) loops of the Ant Stack.
-- **Device-coefficient energy model for compute, memory, spikes, and actuation** — Converts workload counts to Joules per decision using assumed coefficients such as 1.0 pJ per FLOP, SRAM/DRAM per-byte costs, and 1.0 aJ per spike.
+- **Closed-form per-module complexity for AntBody, AntBrain, and AntMind** — Derives time and space complexity for the body (contact dynamics), brain (sparse spiking network), and mind (active inference planning) loops of the Ant Stack.
+- **Device-coefficient energy model for compute, memory, spikes, and** — Converts workload counts to Joules per decision using assumed coefficients such as 1.0 pJ per FLOP, SRAM/DRAM per-byte costs, and 1.0 aJ per spike.
 - **Manifest-driven experiments with seeding and bootstrap CIs** — Runs scaling sweeps from manifests with seed=123, reporting 1000-sample nonparametric bootstrap intervals and log-log regression fits.
 - **Comparison against Landauer limit and biological cost of transport** — Benchmarks module energies against kT ln 2 per bit and compares the hexapod's cost of transport with values for biological ants.
 

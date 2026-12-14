@@ -19,7 +19,8 @@ This work addresses topics in **Cognitive Security**: cognitive security, neolog
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Containing-work catalog analysis linking the title Disinforge to** — Containing-work catalog analysis linking the title Disinforge to the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904).
+- **Publisher-page and Crossref verification of the containing feature's** — Publisher-page and Crossref verification of the containing feature's authors, date, and citation boundary; no standalone article, byline, abstract, or full text was located.
 
 ## Key Findings
 
@@ -53,5 +54,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

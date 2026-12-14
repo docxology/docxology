@@ -16,13 +16,15 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Short Science essay/commentary synthesizing ant-colony biology—nest** — Short Science essay/commentary synthesizing ant-colony biology—nest architecture, collective behavior, hygiene, and brood care—into design lessons for human cities.
+- **Argues by example from colony biology rather than** — Argues by example from colony biology rather than presenting new experiments, measurements, or a formal model.
 
 ## Key Findings
 
-- Ant nests use passive thermal gradients rather than powered air handling.
-- High-density ant groups escape through a liquid-to-glass transition, unlike human crowds that jam.
-- Communal brood care is presented as a model for shared rearing.
+- Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.
+- Ant groups escape from high-density spaces through a liquid-to-glass transition, whereas human crowds tend to jam; the contrast is proposed as a design lesson.
+- Hygiene practices that limit disease spread in colonies are presented as a model for public health in dense settlements.
+- Communal brood care is presented as a model for shared rearing in cities.
 
 ## Artifacts
 

@@ -18,8 +18,8 @@
 
 ## Methods
 
-- **Source-bound SUO-KIF ontology inspection and FOL theorem prover integration** — Connects SUMO SUO-KIF axioms and Sigma KEE / E and Vampire first-order logic runs to explicit provenance records distinguishing documentation assertions from active logical formulas.
-- **Shared finite witness bridging ontology, Lean formalization, and numerical simulation** — Binds one explicitly specified probability model across SUO-KIF expressions, pinned FEP_Formal Lean statements, exact finite arithmetic checks, and permutation/rescaling controls.
+- **Source-bound SUO-KIF ontology inspection and FOL theorem prover** — Connects SUMO SUO-KIF axioms and Sigma KEE / E and Vampire first-order logic runs to explicit provenance records distinguishing documentation assertions from active logical formulas.
+- **Shared finite witness bridging ontology, Lean formalization, and** — Binds one explicitly specified probability model across SUO-KIF expressions, pinned FEP_Formal Lean statements, exact finite arithmetic checks, and permutation/rescaling controls.
 
 ## Key Findings
 

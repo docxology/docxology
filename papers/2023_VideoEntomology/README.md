@@ -19,6 +19,7 @@
 ## Methods
 
 - **Editorial synthesis of four JoVE entomology protocol articles** — Summarizes four video protocols on Atta ant rearing, honey bee pollen collection, bee tissue histology, and agrochemical effects on queens.
+- **Comparative analysis of laboratory and field constraints across** — The editorial compares how the reviewed protocols handle in vivo eusocial-insect difficulties such as direct manipulation and observation of nestmates, long generation times, and colony-level scale-up, contrasting Fine et al.'s single-chemical queen fecundity assay with Nogueira et al.'s large-scale Atta rearing system.
 
 ## Key Findings
 

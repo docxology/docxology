@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T21:53:26Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_BeaconsPreEmulation/full_text.md",
@@ -51,7 +51,10 @@
       "papers/2025_BeaconsPreEmulation/images/highlight-3.webp": "Page 8 of Beacons - pre emulation of social cortex"
     },
     "hashtags": [
-      "#Computational"
+      "#Computational",
+      "#SocialCortex",
+      "#Beacons",
+      "#ObjectLabeling"
     ],
     "implications": "Implication: Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.",
     "intents": {
@@ -77,7 +80,14 @@
       "Notes that biologically objects may first be treated as social and then downgraded, but the sketch deliberately starts bottom-up for an optimized working agent.",
       "States the aim of building an agent by attaching any vision model to a labeling regime, which the authors flag as subject to change."
     ],
-    "keywords": [],
+    "keywords": [
+      "Social cortex",
+      "Beacons",
+      "Object labeling",
+      "Signal pulses",
+      "Epigenetic table",
+      "Agent simulation"
+    ],
     "methods": [
       "Cat-in-environment thought scenario for a simulated agent — The design is framed around a single agent (a cat) perceiving an environment of objects, each treated as a signal-publishing beacon.",
       "Pattern-scan and labeling procedure with object-type codes — A numbered formal process scans vision for patterns, ranks them by significance, and assigns labels such as OTSP, OTSA, OTSB and OTSSB by object type.",

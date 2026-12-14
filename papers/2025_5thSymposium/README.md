@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`Active Inference symposium` · `conference proceedings` · `international symposium` · `research presentations`
+`Active Inference`
 
 ## Methods
 
 - **Edited compilation of abstracts for the Nov 12-14, 2025 symposium** — Collects presenter abstracts into a DOI-registered abstract book edited by Maria Luiza Iennaco and Daniel Friedman.
-- **Organization by session format: keynotes, pre-recorded, panels, workshops** — Abstracts are grouped by presentation format, from Karl Friston's keynote to live-streamed panels and interactive workshops.
+- **Organization by session format: keynotes, pre-recorded, panels** — Abstracts are grouped by presentation format, from Karl Friston's keynote to live-streamed panels and interactive workshops.
 
 ## Key Findings
 

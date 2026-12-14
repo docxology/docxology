@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Capstone static decode and bounded Unicorn emulation to typed observations** — Decodes transparent x86-64 fixtures using Capstone, executes them under bounded Unicorn emulation, and maps outputs to typed observations distinguishing missing, unseen, and unsupported evidence.
+- **Capstone static decode and bounded Unicorn emulation to** — Decodes transparent x86-64 fixtures using Capstone, executes them under bounded Unicorn emulation, and maps outputs to typed observations distinguishing missing, unseen, and unsupported evidence.
 - **Dual-backend GNN specification in pymdp and native Julia/RxInfer** — Specifies passive-phase and prospective sensor models in Generalized Notation Notation (GNN) whose tensors drive both pymdp execution and a native categorical Julia/RxInfer companion.
 
 ## Key Findings

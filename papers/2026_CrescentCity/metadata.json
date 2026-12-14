@@ -63,12 +63,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Archival analysis, secondary-source synthesis and quantitative data analysis",
+      "name": "Archival analysis, secondary-source synthesis and quantitative data",
       "description": "Combines historical sources with census, labor, seismological and oceanographic data in one reproducible repository workflow.",
       "evidence": "This study combines archival analysis, secondary-source synthesis, and quantitative data analysis."
     },
     {
-      "name": "Narrative history from published sources, without original fieldwork or interviews",
+      "name": "Narrative history from published sources, without original fieldwork",
       "description": "Relies on published secondary sources, archives, federal datasets and peer-reviewed science; Indigenous material is drawn from public published sources.",
       "evidence": "We do not present original archaeological fieldwork or ethnographic interviews, though we draw on such work by others"
     },
@@ -83,7 +83,7 @@
       "evidence": "The manuscript distinguishes among evidence classes in prose and captions wherever the distinction changes interpretation."
     },
     {
-      "name": "Peng (2011) reproducibility workflow with registry-backed generated figures",
+      "name": "Peng (2011) reproducibility workflow with registry-backed generated",
       "description": "Versions analytical choices, twenty-four registry-backed figures, data and plotting scripts alongside the manuscript.",
       "evidence": "The workflow follows Peng’s reproducibility framework (Peng, 2011): analytical choices, twenty-four registry-backed figures (data-backed, schematic, and manuscript-metric)"
     }

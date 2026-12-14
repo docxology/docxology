@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Active Inference in Modeling Conflict"
 description: "In this paper, we integrate conflict studies with Active Inference, a developing framework which provides an integrative and systems-level perspective on cognition and behavior. This formalization, the Active Inference Conflict (AIC) model, situates ..."
-tags: ["active-inference", "conflict-modeling", "aic-model", "ooda-loops", "cognitive-security", "information-warfare", "bolts-framework", "trust-management"]
+tags: ["active-inference", "conflict", "bolts", "nim"]
 domain: "Active Inference"
 citation: "Scott David, Richard J. Cordes, Daniel A. Friedman (2021). *Active Inference in Modeling Conflict*. Zenodo."
 doi: "10.5281/zenodo.5750934"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.5750934"
 
 ## Context
 
-This work addresses topics in **Active Inference**: Active Inference, conflict modeling, AIC model, OODA loops.
+This work addresses topics in **Active Inference**: Active Inference, Conflict, BOLTS, NIM.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Inference, conflict modeling, AIC model
+- Familiarity with Active Inference, Conflict, BOLTS
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

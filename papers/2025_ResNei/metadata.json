@@ -83,7 +83,7 @@
       "evidence": "This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas"
     },
     {
-      "name": "Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB, Docker)",
+      "name": "Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB",
       "description": "Specifies frontend/backend components including PDF.js and LaTeX rendering, NLP document processing, ElasticSearch indexing, a graph database, and Docker/CI deployment.",
       "evidence": "Database Management: Supports full-text search and indexing using ElasticSearch or similar."
     },

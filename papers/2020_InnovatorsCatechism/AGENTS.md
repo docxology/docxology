@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Historical review of military, business and gray-zone operations orders, Adapting the Facilitator's Catechism with Blank's innovation pipeline, Six-stage partition from Ideation to Integration
+- Extracts methods: Historical review of military, business and gray-zone operations, Adapting the Facilitator's Catechism with Blank's innovation pipeline, Six-stage partition from Ideation to Integration
 - Identifies findings: Presents the Innovator's Catechism, a catechism-styled operations order for early-stage, market-facing innovation teams., The IC keeps the Facilitator's Catechism sections but replaces Implications of Outcome with Cost and Benefit., Unlike other OPORDs, the IC's questions depend on the team's pipeline stage, forming a 'family' of catechisms that grows as the team progresses.
 - Maps contributions to Cognitive Security literature
 

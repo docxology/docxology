@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Declarative Demo schema of typed Actions and narration Chunks (JSON/YAML)** — Represents a demo as a validated value of scenes, narration chunks and typed actions that round-trips losslessly through JSON and YAML; rendering is a pure function of it.
+- **Declarative Demo schema of typed Actions and narration** — Represents a demo as a validated value of scenes, narration chunks and typed actions that round-trips losslessly through JSON and YAML; rendering is a pure function of it.
 - **Abstract backend interfaces with pure-Python deterministic defaults** — TTS, transcription, capture, assembly and PDF ingestion each sit behind an abstract interface whose 'auto' factory resolves to a light default; heavy backends are guarded.
 - **TTS-to-STT round-trip with fuzzy trigger-word anchoring** — Narration is synthesized, transcribed back to word-level timestamps, and each action's trigger_word is fuzzy-matched to get an absolute millisecond timestamp.
 - **Poppler-CLI paper subsystem for research-paper demos** — Reads a PDF with poppler utilities to extract title, abstract (skipping the TOC), captions, sections, figures and pages, and composes them into a narrated demo.

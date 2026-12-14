@@ -21,7 +21,7 @@ This work addresses topics in **Cognitive Security**: California Public Records 
 
 Primary methods and techniques applied in this work:
 
-- **Registry-first compilation of CPRA statutes, portals, exemptions and datasets** — Held every cited section number, portal URL, schema field and dataset in Python registries under src/, with prose counts resolved from them at build time.
+- **Registry-first compilation of CPRA statutes, portals, exemptions and** — Held every cited section number, portal URL, schema field and dataset in Python registries under src/, with prose counts resolved from them at build time.
 - **Standard-library Python clients for California API surfaces** — Wrote working clients for CKAN Action API, Socrata SoQL, ArcGIS GeoServices REST, CIMIS REST, OpenJustice CSV and LegiScan endpoints.
 - **Metadata-schema validators (DCAT, CKAN, Dublin Core, RIPA stop data)** — Implemented schema validators that accept a mapping and return a report of missing fields and warnings.
 - **Offline no-mocks test suite with optional live endpoint checks** — Validated registries, clients and schemas against a real local HTTP server, plus optional live checks against California open-data endpoints.

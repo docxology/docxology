@@ -99,7 +99,7 @@
       "evidence": "The implementation separates local spatial extraction from pair selection and estimator semantics. A common typed result preserves finite, undefined and infinite outcomes instead of collapsing them into missing numeric values."
     },
     {
-      "name": "Replicated multidimensional synthetic benchmark and prospective inference protocol",
+      "name": "Replicated multidimensional synthetic benchmark and prospective",
       "description": "Evaluates a 54-row baseline, a 150-field replicated Bernoulli-replacement design (1,650 estimates across 1D/2D/3D geometries), and an 18,432-record prospective simulation comparing 4 estimators under Holm correction.",
       "evidence": "The configured replicated study contains 150 fields and 1650 scalar estimates, including native HDSE, row-major flattened sample entropy and a fixed-alphabet entropy-complexity plane."
     }

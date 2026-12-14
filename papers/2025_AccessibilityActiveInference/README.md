@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`accessibility` · `Active Inference` · `pedagogy` · `summer school curriculum` · `Generative Playbooks` · `open-source education` · `neurotechnology` · `neurodiversity` · `cognitive security`
+`Active Inference` · `Education` · `Application`
 
 ## Methods
 

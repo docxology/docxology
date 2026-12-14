@@ -26,9 +26,14 @@
   ],
   "methods": [
     {
-      "name": "Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and Friedman",
+      "name": "Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and",
       "description": "The interviewers pose long contextualized questions on Quine, Freud, predictive processing, psychedelics and Plato, and Dennett answers each in turn.",
       "evidence": "In this interview, Dennett discusses his philosophical roots, as well as his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens."
+    },
+    {
+      "name": "Theory testing by predicted effects of targeted disruptions",
+      "description": "Dennett proposes that models of consciousness be confirmed by predicting how well-aimed interventions, such as optogenetic biasing of dream content, change the system, rather than by passive observation alone.",
+      "evidence": "The royal road to theory confirmation here, as always, lies in showing how a model predicts the results of well-aimed disruptions of the system."
     }
   ],
   "key_findings": [
@@ -60,5 +65,13 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Interview (ALIUS Bulletin); findings are Dennett's stated views, not research results. The extraction renders em dashes as '¾' in some answers; the quote preserves this.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2019_DennettExplained/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
   }
 }

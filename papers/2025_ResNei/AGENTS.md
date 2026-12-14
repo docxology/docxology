@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Action-Intention interaction model (no predictive intent inference yet), Knowledge graph of Conceptual Nexus Models (Research Discovery Engine), Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB, Docker)
+- Extracts methods: Action-Intention interaction model (no predictive intent inference yet), Knowledge graph of Conceptual Nexus Models (Research Discovery Engine), Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB
 - Identifies findings: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes., It proposes an initial force-directed concept graph, similar to a simplified Obsidian.md structure, deferring clustering and semantic zooming to later work., To counter misplaced trust, the design frames AI outputs as provisional suggestions and the knowledge graph as a navigational aid rather than a definitive map.
 - Maps contributions to Computational literature
 

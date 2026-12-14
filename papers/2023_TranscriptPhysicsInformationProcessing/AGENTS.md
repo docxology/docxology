@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Twelve-session alternating lecture and discussion curriculum, Topological two-system boundary formalism for quantum information exchange
+- Extracts methods: Twelve-session alternating lecture and discussion curriculum, Topological two-system boundary formalism for quantum information
 - Identifies findings: The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics?, Quantum Reference Frames, Communicating Observers, Spacetime, and Biology., The exposition frames quantum information exchange between systems as topological rather than geometric, making no background spacetime assumption., Pages 165–167 record six named transcription contributors alongside a structured Active Inference and Free Energy Principle terminology appendix.
 - Maps contributions to Presentations & Media literature
 

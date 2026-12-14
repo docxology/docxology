@@ -20,7 +20,7 @@
 
 - **Dependency-free Python reference engine (src/synthobs/)** — Geometry, telemetry gates, DSP, console shape, and command grammar are defined in Python with no OBS or third-party runtime imports, serving as the portable source of truth.
 - **Native libobs C plugin (FractiSynth) with libcurl-backed telemetry** — A separate C implementation applies the engine's declared video and audio contracts at the OBS host boundary.
-- **Golden-ratio constant for viewport splits, video scale, limiter knee, spiral** — phi = 1.618 is used as an engineering parameter for layout and DSP contracts; the author explicitly treats it as a design choice.
+- **Golden-ratio constant for viewport splits, video scale, limiter** — phi = 1.618 is used as an engineering parameter for layout and DSP contracts; the author explicitly treats it as a design choice.
 - **Two-plane telemetry model from NOAA space-weather products** — An amplitude plane uses F10.7 cm radio flux and active-region counts, while an independent phase plane maps solar-wind speed through the EGS gateway key.
 - **Live OBS acceptance protocol via obs-websocket with six gates** — A real OBS process and websocket connection are used to fit the console to canvas, capture compositor pixels, compare silent vs. tone audio, and inspect HUD provenance.
 

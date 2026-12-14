@@ -32,7 +32,7 @@
   ],
   "methods": [
     {
-      "name": "Seven Blattodea species spanning solitary cockroaches to OPT and ST termites",
+      "name": "Seven Blattodea species spanning solitary cockroaches to OPT",
       "description": "Two cockroaches and five termite species of low (one-piece) and high (separate life type) social complexity were sampled from BAM Berlin lab colonies and populations.",
       "evidence": "we restricted ourselves to two re- spective laboratory colonies per termite species and two respec- tive laboratory populations per cockroach species."
     },
@@ -42,12 +42,12 @@
       "evidence": "Three microliters of the resuspended extract was then injected into a gas chromato- graph coupled with a tandem mass spectrometer (GC–MS/MS)"
     },
     {
-      "name": "UPGMA chemical dendrogram on Manhattan distances vs published phylogeny (Mantel test)",
+      "name": "UPGMA chemical dendrogram on Manhattan distances vs published",
       "description": "A chemical dendrogram from Manhattan CHC distances was compared with the He et al. (2021) molecular phylogeny using Mantel tests with 9999 permutations.",
       "evidence": "A Mantel test (Mantel, 1967), conducted with the R package “ade4” (Dray & Dufour, 2007), compared the mo- lecular distances based on the published Blattodea phylogeny with the average Manhattan CHC divergence."
     },
     {
-      "name": "HMM-based counting of CHC biosynthesis gene transcripts in whole-body transcriptomes",
+      "name": "HMM-based counting of CHC biosynthesis gene transcripts in",
       "description": "HMMs built from orthologs across 17 insect proteomes were searched against the seven species' proteomes with hmmsearch, then verified against Swiss-Prot.",
       "evidence": "These HMMs were then used to search the proteomes of our seven focal Blattodea species using hmmsearch with a maximum e-­value of 1e−5."
     },

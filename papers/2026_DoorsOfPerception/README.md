@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`William Blake` · `Active Inference` · `perception` · `prediction` · `Thematic Atlas` · `prophetic vision` · `generative models` · `Markov blankets`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Close reading of Blake's Marriage of Heaven and Hell, Milton, Jerusalem** — Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.
-- **Eight-theme correspondence mapping (Boundary to Collectives) with equations** — Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.
+- **Close reading of Blake's Marriage of Heaven and** — Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.
+- **Eight-theme correspondence mapping (Boundary to Collectives)** — Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.
 - **Review of FEP/Active Inference formalisms as theoretical foundation** — Variational free energy, Markov blankets, hierarchical generative models, precision and expected free energy are presented before the synthesis.
 - **Four Zoas modeled as a factorized collective generative model** — Blake's Four Zoas are interpreted as factors of a joint model of collective mind within the Collectives theme.
 

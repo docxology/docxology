@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Mapping concepts between rhetorical studies and ecology, Three-phase DRE3 analysis: entity, rhetorical, hidden-state identification, Qualitative 'boutique' case analyses of two image memes
+- Extracts methods: Mapping concepts between rhetorical studies and ecology, Three-phase DRE3 analysis: entity, rhetorical, hidden-state, Qualitative 'boutique' case analyses of two image memes
 - Identifies findings: The authors argue that a rhetorical approach, emphasizing message form and audience, can improve large-scale tools for categorizing, indexing, searching, and modeling online discourse., They introduce the Digital Rhetorical Ecosystem three-tiered model (DRE3) to explain how memes affect public narratives and beliefs., They suggest current software can perform many sub-tasks of image-meme rhetorical analysis, with crowd-sourced annotation filling gaps where software is insufficient.
 - Maps contributions to Cognitive Security literature
 

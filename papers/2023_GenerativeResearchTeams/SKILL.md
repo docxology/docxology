@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Generative Research Teams: Active Inference Compositions for Research and Meta-Science"
 description: "The Generative Research Team (GRT) is a synthesis of human, computational, and informational entities that employs Active Inference, systems engineering, and cognitive security to explore research topics. Roles within the GRT are modular and composab..."
-tags: ["generative-research-team", "active-inference", "generative-model", "cognitive-modeling", "llms", "autonomous-agents", "open-science", "decentralized-science", "active-blockference", "meta-prompting"]
+tags: ["active-inference", "generative-model", "generative-research-team", "cognitive-modeling", "large-language-models", "autonomous-agents", "research-team", "open-science", "decentralized-science"]
 domain: "Active Inference"
 citation: "Daniel Friedman, Jakub Smékal (2023). *Generative Research Teams: Active Inference Compositions for Research and Meta-Science*. Zenodo."
 doi: "10.5281/zenodo.8164666"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.8164666"
 
 ## Context
 
-This work addresses topics in **Active Inference**: Generative Research Team, Active Inference, generative model, cognitive modeling.
+This work addresses topics in **Active Inference**: Active Inference, Generative Model, Generative Research Team, Cognitive Modeling.
 
 ## Methods
 
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Generative Research Team, Active Inference, generative model
+- Familiarity with Active Inference, Generative Model, Generative Research Team
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

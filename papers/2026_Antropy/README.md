@@ -19,7 +19,7 @@
 ## Methods
 
 - **Decoupled spatial template extraction and typed outcome semantics** — Separates multidimensional local spatial template construction from pair selection and estimator computation in antropy-hd 0.3.1, returning typed finite, undefined, or infinite outcomes.
-- **Replicated multidimensional synthetic benchmark and prospective inference protocol** — Evaluates a 54-row baseline, a 150-field replicated Bernoulli-replacement design (1,650 estimates across 1D/2D/3D geometries), and an 18,432-record prospective simulation comparing 4 estimators under Holm correction.
+- **Replicated multidimensional synthetic benchmark and prospective** — Evaluates a 54-row baseline, a 150-field replicated Bernoulli-replacement design (1,650 estimates across 1D/2D/3D geometries), and an 18,432-record prospective simulation comparing 4 estimators under Holm correction.
 
 ## Key Findings
 

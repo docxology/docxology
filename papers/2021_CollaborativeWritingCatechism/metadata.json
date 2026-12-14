@@ -44,7 +44,23 @@
   "checked_at": "2026-05-30T18:56:33Z",
   "domain": "Cognitive Security",
   "type": "Paper",
-  "methods": [],
+  "methods": [
+    {
+      "name": "Catechism-aligned protocol guide organized before, during and after",
+      "description": "The guide structures concrete procedures and etiquette around a team catechism or operations order, covering preparation before work, conduct during the project and follow-up after the product is complete.",
+      "evidence": "There are a few basic procedures, processes, and protocols that can prevent a good team from going off-the-rails during the work or before the work even begins"
+    },
+    {
+      "name": "Taxonomy of five collaborative writing styles",
+      "description": "Teams are advised to converge on one of five writing approaches - single primary writer, partition, joint, scribe or hybrid - which can be mixed and developed further.",
+      "evidence": "There are at least five primary (effective) collaborative writing styles, which can be mixed together and also developed on:"
+    },
+    {
+      "name": "Documented change control and post-project hotwash",
+      "description": "Changes to approaches, processes and expectations are declared and compared against the original catechism, and a concluding debrief or hotwash reviews next steps, future meetings and publicity.",
+      "evidence": "Changes to approaches, processes, and expectations are good, but they need to be declared and compared to the original or most recent catechism."
+    }
+  ],
   "key_findings": [
     "Sets out procedures, protocols and etiquette for asynchronous, remote catechism-based writing teams, organized by before, during and after the project.",
     "Recommends that teams converge on a writing approach, describing at least five styles: single primary writer, partition, joint, scribe and hybrid.",
@@ -71,8 +87,15 @@
     "date": "2026-10-01",
     "work_kind": "commentary/policy",
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "Short practical guide (5 pages) of team-writing protocols; no research methods.",
+    "notes": "Methods and findings were completed on 2026-12-14 from full_text.md; see content_completion.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "methods_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2021_CollaborativeWritingCatechism/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

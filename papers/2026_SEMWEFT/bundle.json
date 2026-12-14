@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/SEMWEFT",
     "full_text": "https://docxology.github.io/media/papers/2026_SEMWEFT/full_text.md",
@@ -84,9 +84,7 @@
       "language models",
       "word senses",
       "hidden states",
-      "kernel density",
-      "reproducibility",
-      "research software"
+      "kernel density"
     ],
     "methods": [
       "Calibration-fitted coordinate charts with explicit fiber decomposition — Projects contextual LLM hidden states onto 2D calibration charts while isolating the off-chart fiber contribution via exact terminal log-odds decomposition and raw-state donor edits.",

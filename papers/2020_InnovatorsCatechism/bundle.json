@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2020_InnovatorsCatechism/full_text.md",
@@ -60,9 +60,9 @@
     },
     "hashtags": [
       "#CognitiveSecurity",
-      "#OperationsOrders",
-      "#InnovationTeams",
-      "#InnovatorSCatechism"
+      "#Entrepreneurship",
+      "#RemoteTeams",
+      "#OPORD"
     ],
     "implications": "Implication: Presents the Innovator's Catechism, a catechism-styled operations order for early-stage, market-facing innovation teams.",
     "intents": {
@@ -90,16 +90,14 @@
       "The authors recommend IC use in hackathons, accelerators and incubators, and describe it as a first attempt at a catechism-styled OPORD for this area."
     ],
     "keywords": [
-      "operations orders",
-      "innovation teams",
-      "Innovator's Catechism",
-      "team alignment",
-      "military transfer",
-      "organizational design",
-      "hackathons"
+      "Entrepreneurship",
+      "Remote Teams",
+      "OPORD",
+      "High Reliability Organizations",
+      "Small Teams"
     ],
     "methods": [
-      "Historical review of military, business and gray-zone operations orders — Reviews the history, development and organizational impact of military OPORDs and their business counterparts as the basis for the proposed catechism.",
+      "Historical review of military, business and gray-zone operations — Reviews the history, development and organizational impact of military OPORDs and their business counterparts as the basis for the proposed catechism.",
       "Adapting the Facilitator's Catechism with Blank's innovation pipeline — Combines the authors' earlier catechism-styled OPORD with Steve Blank's innovation pipeline to derive stage-specific question sets.",
       "Six-stage partition from Ideation to Integration — Partitions a startup's journey into Ideation, Curation, Pitch, Exploration, Incubation and Integration, each with its own mission and information requirements.",
       "Example renderings of the catechism to NABC, canvas and slide formats — Illustrates reformatting a filled-in catechism into other pitch formats such as canvas variants, the Heilmeier Catechism and NABC."

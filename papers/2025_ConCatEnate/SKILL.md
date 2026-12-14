@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Con-cat-enate: emulation of Cat Hippocampus"
 description: "Updated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those par..."
-tags: ["concatenate"]
+tags: ["cat-hippocampus-emulation", "behavioral-cyc-drivers", "chem-pool", "process-reward-model", "simulation-tables", "cognitive-architecture"]
 domain: "Computational"
 citation: "Andrew Djuwidja, Daniel Friedman (2025). *Con-cat-enate: emulation of Cat Hippocampus*. Zenodo."
 doi: "10.5281/zenodo.13626536"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.14738798"
 
 ## Context
 
-This work addresses topics in **Computational**: ConCatEnate.
+This work addresses topics in **Computational**: cat hippocampus emulation, behavioral CYC drivers, chem pool, process reward model.
 
 ## Methods
 
@@ -56,7 +56,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with ConCatEnate
+- Familiarity with cat hippocampus emulation, behavioral CYC drivers, chem pool
 - Background in Computational fundamentals
 - Access to source repository: N/A
 

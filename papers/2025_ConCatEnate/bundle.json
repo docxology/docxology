@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T21:53:26Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_ConCatEnate/full_text.md",
@@ -51,7 +51,10 @@
       "papers/2025_ConCatEnate/images/highlight-3.webp": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 61"
     },
     "hashtags": [
-      "#Computational"
+      "#Computational",
+      "#CatHippocampusEmulation",
+      "#BehavioralCYCDrivers",
+      "#ChemPool"
     ],
     "implications": "Implication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.",
     "intents": {
@@ -77,7 +80,14 @@
       "The authors argue a process reward model is critical: without it, it would be impossible to check which route or CYC completion was better.",
       "The authors flag as untested whether the proposed decreasing-slot protocol for breaking down CYCs is valid or runs smoothly."
     ],
-    "keywords": [],
+    "keywords": [
+      "cat hippocampus emulation",
+      "behavioral CYC drivers",
+      "chem pool",
+      "process reward model",
+      "simulation tables",
+      "cognitive architecture"
+    ],
     "methods": [
       "Independent vision-processing modules (Scanning Trio, Track Trio) — Proposes organ-like modules (modScan/modLoc/modNav for maps, points, routes; modWatch/modLook/modTude for shading, attention, tests) that process vision input and publish triggers.",
       "Chempool emulation of accumulated chemicals/hormones — Uses chempool nodes attached to modules to tally stacked chemical notations (e.g. STRESS^, #ERROR) that time and combine trigger initiation.",

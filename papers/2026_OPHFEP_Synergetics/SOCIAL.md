@@ -13,7 +13,7 @@ Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and 
 
 An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter.
 
-The paper's stated implications are documented in the linked work.
+Implication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.
 
 Paper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
 
@@ -41,6 +41,6 @@ Code: https://github.com/docxology/OPH-FEP-Synergetics
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | free energy principle; active inference; cellular sheaves; Synergetics; quadray coordinates; icosahedral geometry; executable research |
-| Findings | — |
-| Methods | — |
+| Findings | Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.; The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there.; Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.; A post-release control shows a bridge flux visible locally while a distant face-driven receiver returns the same trace for both preparations. |
+| Methods | Registry of 109 scoped, executable cross-programme claims — Pairs each claim across OPH, the Free Energy Principle and Synergetics with a probe that reports the computed values and a verdict (identification, obstruction or complementarity), plus source pins so every comparison can be rerun.; Finite icosahedral carrier treated as a simplicial complex — Models OPH's carrier with ports as vertices and seams as edges, carries integer load configurations and a native seam event, and reuses one graph Laplacian as free-exchange Hamiltonian, mean repair update and Gaussian precision.; Exact arithmetic and closed-form spectra on the carrier — Derives the port chart, spectra, symmetry group and cohomology of the icosahedral carrier exactly, and separates exact results from numerical corroboration at a stated tolerance.; Gaussian-inference and stability-transfer probes on graphs and lattices — Compares harmonic extension with the predictive-coding fixed point, tests area-weighted field steps on trivalent charts and cuboctahedra, and runs journal/reader experiments on Goldberg duals reconstructed from the carrier’s twenty faces. |
 | Related software | — |

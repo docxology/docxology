@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Active Inference Institute & Active Inference Ecosystem"
 description: "This document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem , in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an instit..."
-tags: ["active-inference-institute", "organizational-update", "open-science", "community"]
+tags: ["aii_v2"]
 domain: "AII Ecosystem"
 citation: "Active Inference Institute, Alex Vyatkin, Alexandra Mikhailova, Andrea Hiott, Andrew Pashea, Ben Elers, Bert Berkers, Bleu Knight, Chris Fields, Dan Whittet, Daniel Friedman, Déan Ticklẽs, Fraser Paterson, Gareth Stubbs, Holly Grimm, Jakub Smekal, Jeremy Cooper, John Boik, Libor Burian, Mahault Albarracin, Maria Luiza Iennaco, Matthew Brown, Mick Thacker, Peter Gilli, Rafael Kaufmann, RJ Cordes, Ryan Henry, Sandeep Ramesh, Scott David, Sebastian Alvarado, Zach Baker (2024). *The Active Inference Institute & Active Inference Ecosystem*. Zenodo."
 doi: "10.5281/zenodo.14108992"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.14108992"
 
 ## Context
 
-This work addresses topics in **AII Ecosystem**: Active Inference Institute, organizational update, open science, community.
+This work addresses topics in **AII Ecosystem**: AII_v2.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Collaboratively edited living document published as a linear v2 snapshot** — The Institute & Ecosystem living document, edited with a full trace of edits, is concatenated into a linear 2024 v2 snapshot with a Zenodo DOI.
-- **Structure derived from the 2023 paper, extended September-November 2024** — The document's sections come from the 2023 paper and were added to by the contributor team in late 2024.
+- **Collaboratively edited living document published as a linear** — The Institute & Ecosystem living document, edited with a full trace of edits, is concatenated into a linear 2024 v2 snapshot with a Zenodo DOI.
+- **Structure derived from the 2023 paper, extended September-November** — The document's sections come from the 2023 paper and were added to by the contributor team in late 2024.
 - **Prepare and Measure goal-setting and reporting system** — Describes the Institute's 2024 low-stakes reporting system in which members set goals and report back, with updates surfaced in the newsletter.
 
 ## Key Findings
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Inference Institute, organizational update, open science
+- Familiarity with AII_v2
 - Background in AII Ecosystem fundamentals
 - Access to source repository: N/A
 

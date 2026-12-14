@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Con-cat-enate: pilot overview"
 description: "Short overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan"
-tags: ["concatenate2"]
+tags: ["cat-agent", "beacons", "bev-cyc", "ros-action-checkpoints", "active-inference", "simulation"]
 domain: "Genetics & Biomedical"
 citation: "andrew djuwidja, Daniel Friedman (2025). *Con-cat-enate: pilot overview*. Zenodo."
 doi: "10.5281/zenodo.14737042"
@@ -15,13 +15,13 @@ artifact_doi: "10.5281/zenodo.14737043"
 
 ## Context
 
-This work addresses topics in **Genetics & Biomedical**: ConCatEnate2.
+This work addresses topics in **Genetics & Biomedical**: Cat agent, BEACONS, BEV-CYC, ROS action checkpoints.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Proposed decomposable action-sequence cat agent with ROS-style checkpoints** — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.
+- **Proposed decomposable action-sequence cat agent with ROS-style** — The pilot sketches a cat agent built from decomposable action sequences using ROS-style action checkpoints.
 - **BEACONS: pulse-and-response-table emulation of a social cortex** — Tagged objects are assigned pulses with a response table so the cat can decide how to respond, hedge or prepare toward each object.
 - **BEV-CYC: inherited-then-learned chains of decomposable behavior nodes** — Behavioral drives are represented as node chains, hardcoded from birth and then edited by learning, decomposed down to muscle-tension decisions.
 - **Time-limited SIM resolution with 'quickcalc' free-energy shortcuts** — Each simulation is resolved within a time limit and updates parameters; low-novelty SIM types are converted to quickcalc formulas over a free-energy range.
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with ConCatEnate2
+- Familiarity with Cat agent, BEACONS, BEV-CYC
 - Background in Genetics & Biomedical fundamentals
 - Access to source repository: N/A
 

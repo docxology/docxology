@@ -61,12 +61,12 @@
       "evidence": "Each candidate is assessed against 9 properties — containment, authority, trusted computing base, application confinement, integrity, persistence and recovery, update operations, supply-chain trust, and human usability"
     },
     {
-      "name": "Document-based analysis with no penetration testing and no numeric scores",
+      "name": "Document-based analysis with no penetration testing and no",
       "description": "Judgments draw on documented designs, advisories, and primary incident reports; the review explicitly avoids testing and composite scores.",
       "evidence": "this review contains no penetration testing, and where defaults were not verifiable the assessment says so or withholds the claim."
     },
     {
-      "name": "Deterministic candidate-property and defensive-stack matrices from pinned data",
+      "name": "Deterministic candidate-property and defensive-stack matrices",
       "description": "A companion codebase encodes the 24x9 stance matrix (strong/partial/weak/n_a) and a 24-candidate x 8-mitigation-class matrix, regenerated reproducibly.",
       "evidence": "registry.py defines the 24-candidate × 9-property matrix as module constants, with each cell holding one qualitative stance (strong, partial, weak, or n_a)"
     },

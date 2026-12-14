@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2026_DoorsOfPerception/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2026_DoorsOfPerception/images/highlight-4.webp": "Figure from The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing, page 26"
     },
     "hashtags": [
-      "#ArtSynergetics",
-      "#WilliamBlake",
-      "#ActiveInference",
-      "#Perception"
+      "#ArtSynergetics"
     ],
     "implications": "Implication: The paper argues Blake's 'doors' correspond to statistical (Markov-blanket) boundaries and 'Newton's sleep' to rigid priors overriding sensory evidence.",
     "intents": {
@@ -89,19 +86,10 @@
       "Three empirical implications are proposed, concerning expert perception, precision modulation in contemplative practice, and psychedelic states.",
       "The paper acknowledges that its predictions remain untested and no experiment has directly tested the Blake–Active Inference correspondence."
     ],
-    "keywords": [
-      "William Blake",
-      "Active Inference",
-      "perception",
-      "prediction",
-      "Thematic Atlas",
-      "prophetic vision",
-      "generative models",
-      "Markov blankets"
-    ],
+    "keywords": [],
     "methods": [
-      "Close reading of Blake's Marriage of Heaven and Hell, Milton, Jerusalem — Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.",
-      "Eight-theme correspondence mapping (Boundary to Collectives) with equations — Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.",
+      "Close reading of Blake's Marriage of Heaven and — Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.",
+      "Eight-theme correspondence mapping (Boundary to Collectives) — Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.",
       "Review of FEP/Active Inference formalisms as theoretical foundation — Variational free energy, Markov blankets, hierarchical generative models, precision and expected free energy are presented before the synthesis.",
       "Four Zoas modeled as a factorized collective generative model — Blake's Four Zoas are interpreted as factors of a joint model of collective mind within the Collectives theme."
     ],

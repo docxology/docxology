@@ -69,7 +69,7 @@
       "evidence": "plugin/fractisynth/ implements the engine’s declared contracts at the libobs video/audio boundary, with libcurl-backed live telemetry and bounded shutdown."
     },
     {
-      "name": "Golden-ratio constant for viewport splits, video scale, limiter knee, spiral",
+      "name": "Golden-ratio constant for viewport splits, video scale, limiter",
       "description": "phi = 1.618 is used as an engineering parameter for layout and DSP contracts; the author explicitly treats it as a design choice.",
       "evidence": "It determines integer viewport splits, the video scale factor, the audio-limiter knee, and the deterministic spiral."
     },

@@ -66,12 +66,12 @@
   ],
   "methods": [
     {
-      "name": "Dual-contract design: OPC/ODF surface contract plus signed intelligence manifest",
+      "name": "Dual-contract design: OPC/ODF surface contract plus signed intelligence",
       "description": "A single archive is both a conforming .docx/.odt and a carrier of typed payload modules indexed by an Ed25519-signed manifest.",
       "evidence": "an author can add, seal, or remove intelligence without ever risking the document’s openability, and a reader who has never heard of docxplus is never inconvenienced."
     },
     {
-      "name": "Per-module sealing (Argon2id/Scrypt + AES-256-GCM, X25519, Shamir k-of-n, decoys)",
+      "name": "Per-module sealing (Argon2id/Scrypt + AES-256-GCM, X25519, Shamir k-of-n",
       "description": "Payloads are sealed individually rather than encrypting the whole package, with slot names bound as AES-GCM additional authenticated data.",
       "evidence": "The design turns on one decision: seal payloads, never the package."
     },
@@ -81,12 +81,12 @@
       "evidence": "We implement and evaluate 5 spec-sanctioned transport channels: custom XML parts, auxiliary package parts, custom document properties, Markup Compatibility and Extensibility (MCE) choice blocks, and least-significant- bit steganography"
     },
     {
-      "name": "Merkle-tree provenance with composite surface digest and transparency log",
+      "name": "Merkle-tree provenance with composite surface digest and transparency",
       "description": "Signs a Merkle root over modules together with a digest of every part, content type and relationship; attestations go into a log anchored by a signed tree head.",
       "evidence": "provenance.py builds a Merkle tree (Merkle 1987) over the module digests, giving logarithmic inclusion proofs: a third party can confirm that one module belongs to the signed set without being shown the others."
     },
     {
-      "name": "Mock-free test harness, project round-trip, chi-squared steganalysis and red-team review",
+      "name": "Mock-free test harness, project round-trip, chi-squared steganalysis and",
       "description": "Evaluated with 467 mock-free tests at a 90% coverage gate, an in-tree chi-squared LSB detector, a project round-trip harness, and 14 adversarial review cycles.",
       "evidence": "The harness comprises 467 test functions under a 90% coverage gate, with no mocks anywhere: tests run against real cryptographic primitives, real ZIP archives, real subprocess CLI invocations"
     }

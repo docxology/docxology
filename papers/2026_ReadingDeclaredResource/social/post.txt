@@ -2,7 +2,7 @@ Reading Declared Resource Use and Commitments with Copper Line
 
 Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.
 
-The paper's stated implications are documented in the linked work.
+Implication: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html
 

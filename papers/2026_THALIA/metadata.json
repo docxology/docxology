@@ -49,12 +49,12 @@
   "checked_at": "2026-08-02T20:55:01Z",
   "methods": [
     {
-      "name": "Five-stage typed pipeline: Inspector, Retriever, Reasoner, Memory Gate, Compiler",
+      "name": "Five-stage typed pipeline: Inspector, Retriever, Reasoner, Memory Gate",
       "description": "Implements a long-context memory harness where each stage has a typed input/output contract, runnable implementation, evidence trace and declared scope.",
       "evidence": "We implement a 5-stage pipeline that makes retrieval, context narrowing, answer generation, memory mutation, and configuration search explicit."
     },
     {
-      "name": "Offline lexical/hashing retrieval fused by weighted reciprocal-rank fusion",
+      "name": "Offline lexical/hashing retrieval fused by weighted reciprocal-rank",
       "description": "The deterministic core uses BM25/grep, hashing-based retrieval, weighted RRF, real SQLite state and bounded MIPRO/GEPA-style configuration search without network calls.",
       "evidence": "The core is deterministic and offline: BM25/grep, hashing-based retrieval, weighted reciprocal-rank fusion, real SQLite state, and bounded MIPRO/GEPA-style search run without network calls or mocks."
     },

@@ -20,8 +20,8 @@ This work addresses topics in **Entomology**: consciousness, ant colonies, Ant C
 Primary methods and techniques applied in this work:
 
 - **System-Measurement-Theory framing under scientific pluralism** — Organizes consciousness studies by target system, empirical measurements, and theories, taking the ant colony as the system of interest.
-- **Comparative review of GWT, IIT, quantum, and FEP-based consciousness models** — Reviews Global Workspace Theory, Integrated Information Theory, quantum and 'inner screen' models, and FEP-AI syntheses for their applicability to non-human systems such as ants.
-- **Operationalizing Birch et al. (2020) dimensions via Active Inference (Table 1)** — Maps Birch et al.'s five dimensions of animal consciousness to Active Inference constructs and to ant social-complexity phenotypes in a juxtaposition table.
+- **Comparative review of GWT, IIT, quantum, and FEP-based** — Reviews Global Workspace Theory, Integrated Information Theory, quantum and 'inner screen' models, and FEP-AI syntheses for their applicability to non-human systems such as ants.
+- **Operationalizing Birch et al. (2020) dimensions via Active** — Maps Birch et al.'s five dimensions of animal consciousness to Active Inference constructs and to ant social-complexity phenotypes in a juxtaposition table.
 
 ## Key Findings
 

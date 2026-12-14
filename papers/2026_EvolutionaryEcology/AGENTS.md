@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Finite GNN active-inference agents paired with separate reproductive laws, Multi-method verification across exact laws, Lean 4 proofs, and held-out mouse foraging
+- Extracts methods: Finite GNN active-inference agents paired with separate reproductive, Multi-method verification across exact laws, Lean 4 proofs
 - Identifies findings: Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment., Coarse-graining a cyclic Moran process across a full cycle recovers the forecast, whereas per-census state reconstruction and thresholded models lose accuracy., In empirical mouse patch-foraging comparisons, the belief-state reward rate rule achieved the lowest held-out loss both within animal and on held-out animals.
 - Maps contributions to Active Inference literature
 

@@ -95,7 +95,7 @@
       "evidence": "We express these problems as a family of generative models in Generalized Notation Notation (GNN), from Hexapawn and tablebase endgames to full chess, Kriegspiel, and noisy perception."
     },
     {
-      "name": "Differential rule verification, objective ablations, and closed-pool ratings",
+      "name": "Differential rule verification, objective ablations, and closed-pool",
       "description": "Audits 74,843 plies against the rules oracle, ablates KL risk vs. expected cost, and evaluates epistemic probing, metareasoning, and search cost in closed-pool matches.",
       "evidence": "Every number is bound to a recorded run (sec. 13). The failure modes concern Kullback-Leibler risk in a win/draw/loss outcome space, and they motivate the objective the full-board model declares (sec. 6.4)."
     }

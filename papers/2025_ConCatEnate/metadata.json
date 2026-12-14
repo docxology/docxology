@@ -23,7 +23,14 @@
     }
   ],
   "description": "Updated &nbsp; added a number of pages at the start&nbsp; (from page 2) that describes the entire system and whats missing apologies for not giving this overview of&nbsp; what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems as mentioned; and thus imply correct behavior some of the documents mentioning demo 0.01 and its motivation wasnt included (mentioned in the catpilot) therefore might cause confusion&nbsp; (ontop of also not really mentioning what would each of the missing part cause,) much apologies &nbsp; part 1 and part 2 updated of the emulated cat goes along with these documents: pilot:&nbsp; https://zenodo.org/records/14737043 beacons: https://zenodo.org/records/14737060 bevcyc: https://zenodo.org/records/14737076 &nbsp;",
-  "keywords": [],
+  "keywords": [
+    "cat hippocampus emulation",
+    "behavioral CYC drivers",
+    "chem pool",
+    "process reward model",
+    "simulation tables",
+    "cognitive architecture"
+  ],
   "files": [
     {
       "name": "0125cat.pdf",
@@ -92,5 +99,12 @@
     "notes": "Informal, slide/notes-style conceptual design document for a cat-hippocampus agent; nothing has been implemented or tested in the text, and the authors repeatedly flag uncertainty ('We are not quite sure yet!'). Extraction of several pages is fragmentary (columns split). Bibliography domain is 'Genetics & Biomedical', which fits the content poorly (it is an agent-architecture proposal), though the text makes no genetics claims beyond a 'speculative Epigenetic Basis' framing.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2025_ConCatEnate/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

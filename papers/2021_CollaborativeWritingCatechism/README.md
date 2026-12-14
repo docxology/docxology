@@ -18,7 +18,9 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Catechism-aligned protocol guide organized before, during and after** — The guide structures concrete procedures and etiquette around a team catechism or operations order, covering preparation before work, conduct during the project and follow-up after the product is complete.
+- **Taxonomy of five collaborative writing styles** — Teams are advised to converge on one of five writing approaches - single primary writer, partition, joint, scribe or hybrid - which can be mixed and developed further.
+- **Documented change control and post-project hotwash** — Changes to approaches, processes and expectations are declared and compared against the original catechism, and a concluding debrief or hotwash reviews next steps, future meetings and publicity.
 
 ## Key Findings
 

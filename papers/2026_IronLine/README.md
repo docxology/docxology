@@ -16,15 +16,21 @@
 
 ## Keywords
 
-`documented recovery` · `scenario-bound exercises` · `recorded target comparisons`
+`documented recovery` · `scenario-bound exercises` · `recorded target comparisons` · `restoration time` · `recovery-point gap` · `replayable reports`
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Deterministic Python evaluator (iron-line CLI) over strict typed** — Deterministic Python evaluator (iron-line CLI) over strict typed JSON scenario and exercise records: integer seconds, exact top-level keys, duplicate-field and non-finite rejection, and nullable measurements or targets that never become zero.
+- **Canonical sorted-key JSON SHA-256 identity binds the full** — Canonical sorted-key JSON SHA-256 identity binds the full scenario (targets, required outcomes, procedure and environment digests, review window); applicability requires matching scenario, procedure and environment spellings.
+- **Per-episode comparison of measured restoration time and recovery-point** — Per-episode comparison of measured restoration time and recovery-point gap against integer targets at an explicit review date, with signed deltas and independent miss, missing-material, aging and inapplicability precedence.
+- **Complete JSON report plus lossless archive, explicit replay** — Complete JSON report plus lossless archive, explicit replay and a ten-field line.report-envelope/1.0; behavior tests cover boundary equality, aging, future dates, malformed intake and incomplete-episode round trips.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- In the synthetic teaching declaration, an earlier episode restoring in 2,400 s against a 1,800 s limit (+600 s) is a target miss, while a later 1,200 s restoration (-600 s) with a 600 s recovery-point gap (-300 s) is within declared targets.
+- Precedence retains contrary evidence: an old episode with a failed manifest and a missing reference stays target-missed while carrying both aged and missing-material flags.
+- Boundary tests treat measurements equal to their limits as within targets, an episode exactly at the 30-day window as within and 31 days as aged; future or identity-mismatched episodes are inapplicable but remain visible.
+- Splitting a record into duration-only and gap-only episodes yields IRON_MATERIAL_MISSING in the transported report and cannot combine into a success, and a null measurement or target leaves that difference null.
 
 ## Artifacts
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_AntStackComplexity/full_text.md",
@@ -60,9 +60,7 @@
     },
     "hashtags": [
       "#Entomology",
-      "#AntStack",
-      "#ComplexityScience",
-      "#InformationTheory"
+      "#Ant"
     ],
     "implications": "Implication: In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.",
     "intents": {
@@ -90,16 +88,11 @@
       "The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
     ],
     "keywords": [
-      "AntStack",
-      "complexity science",
-      "information theory",
-      "complex adaptive systems",
-      "ant colonies",
-      "non-equilibrium thermodynamics"
+      "Ant"
     ],
     "methods": [
-      "Closed-form per-module complexity for AntBody, AntBrain, and AntMind loops — Derives time and space complexity for the body (contact dynamics), brain (sparse spiking network), and mind (active inference planning) loops of the Ant Stack.",
-      "Device-coefficient energy model for compute, memory, spikes, and actuation — Converts workload counts to Joules per decision using assumed coefficients such as 1.0 pJ per FLOP, SRAM/DRAM per-byte costs, and 1.0 aJ per spike.",
+      "Closed-form per-module complexity for AntBody, AntBrain, and AntMind — Derives time and space complexity for the body (contact dynamics), brain (sparse spiking network), and mind (active inference planning) loops of the Ant Stack.",
+      "Device-coefficient energy model for compute, memory, spikes, and — Converts workload counts to Joules per decision using assumed coefficients such as 1.0 pJ per FLOP, SRAM/DRAM per-byte costs, and 1.0 aJ per spike.",
       "Manifest-driven experiments with seeding and bootstrap CIs — Runs scaling sweeps from manifests with seed=123, reporting 1000-sample nonparametric bootstrap intervals and log-log regression fits.",
       "Comparison against Landauer limit and biological cost of transport — Benchmarks module energies against kT ln 2 per bit and compares the hexapod's cost of transport with values for biological ants."
     ],

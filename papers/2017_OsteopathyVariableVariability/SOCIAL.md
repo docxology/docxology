@@ -13,7 +13,7 @@ Osteopathy and the Variable Variability of Health
 
 A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
 
-Implication: The museum record identifies the containing issue and lists the article title among its search terms.
+Implication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.
 
 Paper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabi
 | Domain | Genetics & Biomedical |
 | Type | Paper |
 | Keywords | osteopathy; cranial field; health variability; The Cranial Letter; Osteopathic Cranial Academy |
-| Findings | The museum record identifies the containing issue and lists the article title among its search terms.; Daniel A. Friedman appears in the issue-level people index.; No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument. |
-| Methods | — |
+| Findings | The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.; The record lists the article title among its search terms and Daniel A. Friedman in the issue-level people index.; No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument. |
+| Methods | Issue-level museum cataloging — Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 70(4) (November 2017, 23 pages), including cover, dimensions, and condition.; Name and search-term indexing links Daniel A — Name and search-term indexing links Daniel A. Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text. |
 | Related software | — |

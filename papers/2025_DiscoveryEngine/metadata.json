@@ -48,17 +48,17 @@
       "evidence": "These artifacts are then encoded into a high-dimensional Conceptual Tensor. This tensor serves as the primary, compressed representation of the synthesized field"
     },
     {
-      "name": "Case study: intelligent soft matter corpus with expert template refinement",
+      "name": "Case study: intelligent soft matter corpus with expert",
       "description": "A soft-matter publication corpus was distilled, the template refined via researcher feedback cycles, and AI agents analyzed the resulting CNM for themes and gaps.",
       "evidence": "An initial corpus of key publications relevant to intelligent soft matter was processed using the Discovery Engine methodology (Sec. II)."
     },
     {
-      "name": "Case study: DE pipeline meta-applied to HCI and KG interaction literature",
+      "name": "Case study: DE pipeline meta-applied to HCI and",
       "description": "HCI, knowledge-graph visualization and XAI papers were distilled into a CNM used to derive design principles and AI-assisted UI concepts for the DE platform.",
       "evidence": "The principles of structured knowledge synthesis and agent-assisted generation inherent in the DE framework were meta-applied to inform the conceptual design of the DE platform itself"
     },
     {
-      "name": "React/TypeScript frontend building a client-side CNM graph from Markdown",
+      "name": "React/TypeScript frontend building a client-side CNM graph from",
       "description": "The open-source frontend parses Markdown files via a cnmBuilder.ts utility and visualizes the CNM with 3d-force-graph.",
       "evidence": "The Discovery Engine (DE) frontend is implemented as an interactive React/TypeScript application"
     }

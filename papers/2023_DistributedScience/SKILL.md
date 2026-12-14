@@ -23,7 +23,7 @@ Primary methods and techniques applied in this work:
 - **Free energy principle applied as a multi-scale description of science** — Uses the FEP and active inference to describe science as evidence-seeking processes in a nested hierarchy of living and epistemic structures.
 - **Two-scale analysis: individual and collective scientific cognition** — Organizes the account into individual-level scientific cognition (Section 2) and collective, institutional scientific cognition (Section 3), treated as hierarchically integrated.
 - **Review of Thagard's ECHO explanatory-coherence model** — Discusses Thagard's connectionist ECHO model as a prior computational model of individual scientific cognition.
-- **Synthesis of distributed cognition and niche construction under the FEP** — Draws on distributed cognition, Latour's actor-networks and Giere to argue Bayesian mechanics and the FEP can formalize distributed scientific practice.
+- **Synthesis of distributed cognition and niche construction under** — Draws on distributed cognition, Latour's actor-networks and Giere to argue Bayesian mechanics and the FEP can formalize distributed scientific practice.
 
 ## Key Findings
 

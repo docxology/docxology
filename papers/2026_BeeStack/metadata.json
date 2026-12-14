@@ -75,12 +75,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Five typed Python modules (Body, Brain, Mind, Swarm, Niche) with contracts",
+      "name": "Five typed Python modules (Body, Brain, Mind, Swarm",
       "description": "A five-layer honeybee specification is converted into five typed Python modules with explicit contracts, deterministic seeding and a hydrated manuscript.",
       "evidence": "It converts a five-layer biophysical specification — body, brain, mind, swarm, and niche — into 5 typed Python modules with explicit contracts, deterministic seeding, and a continuous evidentiary trail"
     },
     {
-      "name": "BeeBody: FlyBody walking/flight tasks on a generated honeybee MJCF in MuJoCo",
+      "name": "BeeBody: FlyBody walking/flight tasks on a generated honeybee",
       "description": "Body renders use FlyBody walking and wing-beat flight tasks through a generated honeybee MJCF body plan in MuJoCo; strict swarm scenes use scripted poses with real contact detection.",
       "evidence": "BeeBody uses FlyBody [Vaxenburg et al., 2025] walking and wing-beat flight tasks through a generated honeybee MJCF body plan rendered in MuJoCo"
     },

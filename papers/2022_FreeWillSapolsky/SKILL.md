@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "On free will or the lack thereof"
 description: "In this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will. Various topics are covered at the intersection of neuroscience with ..."
-tags: ["free-will", "determinism", "robert-sapolsky", "neuroscience", "behavioral-genetics", "philosophy", "consciousness", "moral-philosophy"]
+tags: ["free-will", "human-behavior", "legal-system", "philosophy", "complexity"]
 domain: "Genetics & Biomedical"
 citation: "Robert Sapolsky, Alexandra Mikhailova, Daniel Friedman (2022). *On free will or the lack thereof*. ALIUS Bulletin."
 doi: "10.5281/zenodo.7394900"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.7394900"
 
 ## Context
 
-This work addresses topics in **Genetics & Biomedical**: free will, determinism, Robert Sapolsky, neuroscience.
+This work addresses topics in **Genetics & Biomedical**: Free Will, Human Behavior, Legal System, Philosophy.
 
 ## Methods
 
@@ -52,7 +52,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with free will, determinism, Robert Sapolsky
+- Familiarity with Free Will, Human Behavior, Legal System
 - Background in Genetics & Biomedical fundamentals
 - Access to source repository: N/A
 

@@ -18,10 +18,10 @@
 
 ## Methods
 
-- **Typed, validated DAG curriculum of skills across 8 Active Inference strata** — Encodes the curriculum as code from mathematics through FEP and active inference to applications, with prerequisite edges validated as a DAG.
+- **Typed, validated DAG curriculum of skills across 8** — Encodes the curriculum as code from mathematics through FEP and active inference to applications, with prerequisite edges validated as a DAG.
 - **Content-provenance binding via tested kernels and typed claim tokens** — Learner-facing numbers come only from tested computational kernels via claim tokens; the build refuses export on unbacked claims.
 - **Export to SkillTree's Project-Subject-Skill model with REST seeding** — Exports the validated graph into SkillTree with learning-path dependencies and quiz-gated completion, plus a scripted REST seeding path.
-- **Deterministic artifact evaluation of structure, provenance, citations, reproducibility** — Evaluates structural validity, quantitative provenance, citation-role coverage and artifact reproducibility, explicitly not learner outcomes.
+- **Deterministic artifact evaluation of structure, provenance, citations** — Evaluates structural validity, quantitative provenance, citation-role coverage and artifact reproducibility, explicitly not learner outcomes.
 - **Kernel-backed VFE/EFE teaching examples on small discrete models** — Supplement derives model-bounded examples such as noisy-sensor posteriors, EFE policy comparison, sum-product inference and Dirichlet learning.
 
 ## Key Findings

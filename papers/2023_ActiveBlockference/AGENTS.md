@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Book chapter applying the cadCAD simulation framework to, Reviews Active Inference in cognitive modeling, including the, Describes a discrete perception-action loop linking external states
 - Identifies findings: The chapter frames cadCAD as a composable substrate for multiagent Active Inference simulations., AEOS is presented as an example of Active Inference applied to decentralized science communities., Initial grid-environment simulations are reported under the name Active Gridference.
 - Maps contributions to Active Inference literature
 

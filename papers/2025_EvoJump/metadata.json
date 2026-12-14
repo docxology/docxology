@@ -46,17 +46,17 @@
       "evidence": "We conceptualize ontogeny as a stochastic process analyzed through cross-sectional views of pheno- typic distributions—a “laser plane” sweeping through developmental time"
     },
     {
-      "name": "Python package unifying OU-jump, fBM, Cox-Ingersoll-Ross and Lévy process models",
+      "name": "Python package unifying OU-jump, fBM, Cox-Ingersoll-Ross and Lévy",
       "description": "EvoJump implements several stochastic process models for developmental trajectories behind consistent interfaces.",
       "evidence": "EvoJump unifies multiple stochastic process models (Ornstein-Uhlenbeck with jumps, fractional Brownian motion, Cox-Ingersoll-Ross, Lévy processes) in a single coherent framework with consistent interfaces"
     },
     {
-      "name": "Wavelet, copula, extreme value and regime-switching analyses of trajectories",
+      "name": "Wavelet, copula, extreme value and regime-switching analyses of",
       "description": "Statistical modules apply wavelets for multi-scale patterns, copulas for dependence, EVT for rare events and regime-switching for phase detection.",
       "evidence": "wavelet analysis for multi-scale patterns, copula methods for complex dependencies, extreme value theory for rare events, and regime-switching for phase detection"
     },
     {
-      "name": "Validation via synthetic data, analytical solutions and integration tests",
+      "name": "Validation via synthetic data, analytical solutions and integration",
       "description": "Each process model and statistical method is checked with synthetic data of known parameters, analytical solutions where available, and end-to-end tests.",
       "evidence": "We validate EvoJump’s implementation through synthetic data experiments, integration tests, and demonstration of key capabilities using the comprehensive test suite."
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T21:53:26Z",
   "links": {
     "codebase": "https://github.com/docxology/template_textbook",
     "full_text": "https://docxology.github.io/media/papers/2026_TemplateTextbook/full_text.md",
@@ -59,7 +59,10 @@
       "papers/2026_TemplateTextbook/images/highlight-4.webp": "Figure from The Template Textbook, page 18"
     },
     "hashtags": [
-      "#Computational"
+      "#Computational",
+      "#TextbookTemplate",
+      "#ReproduciblePublishing",
+      "#Pandoc"
     ],
     "implications": "Implication: The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.",
     "intents": {
@@ -85,7 +88,14 @@
       "Claims building the book reproduces byte-identical figures and numbers, since nothing in the prose is computed by hand.",
       "The worked case study's linear fit gives slope 1.375 and R2 = 0.999, while warning that three averaged points cannot support prediction or extrapolation."
     ],
-    "keywords": [],
+    "keywords": [
+      "textbook template",
+      "reproducible publishing",
+      "Pandoc",
+      "data-driven manuscript",
+      "computational backbone",
+      "book-length technical works"
+    ],
     "methods": [
       "Single config.yaml source of truth for book structure — Parts, chapters, front matter, appendices, labs and question banks are declared in config.yaml, from which TOC, numbering and integrity tests read.",
       "Tested Python backbone (textbook.models) and deterministic figures — Worked equations are implemented as tested Python functions that chapter prose calls, and figures are generated deterministically from code.",

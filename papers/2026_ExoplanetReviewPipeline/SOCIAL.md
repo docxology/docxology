@@ -13,7 +13,7 @@ A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
 
 The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
 
-The paper's stated implications are documented in the linked work.
+Implication: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
 
@@ -41,6 +41,6 @@ Code: https://github.com/docxology/template_advanced_literature_review
 | Domain | Computational |
 | Type | Paper |
 | Keywords | literature review; evidence provenance; exoplanet atmospheres; reproducible research; synthetic data |
-| Findings | — |
-| Methods | — |
+| Findings | The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.; All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage.; The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.; Phase provenance is preserved across search, filtering, and analysis, allowing later phases to validate or extend earlier-phase findings. |
+| Methods | Configurable multi-phase literature-review pipeline with phase-aware — Configurable multi-phase literature-review pipeline with phase-aware retrieval and preserved provenance, demonstrated on a tracked synthetic exoplanet-atmosphere corpus.; Three search phases—broad foundation (2010 onward), JWST-focused (2020 — Three search phases—broad foundation (2010 onward), JWST-focused (2020 onward), and molecular-detection (2015 onward)—with deterministic year, venue, and citation filters plus optional LLM-based abstract filtering and cross-phase validation.; Downstream stages for deduplication, bibliometrics, text analytics — Downstream stages for deduplication, bibliometrics, text analytics, embeddings and topics, knowledge-graph extraction, and reproducibility scoring, followed by manuscript generation.; Offline replay regenerates the analysis, figures, and paper — Offline replay regenerates the analysis, figures, and paper from the committed corpus without retrieval or model providers; a pinned verifier checks retained outputs. |
 | Related software | template_advanced_literature_review |

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Transcript of discussions on: \"Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior\""
 description: "Discussion with an author of the 2021 paper “Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior” by Remi Tison & Pierre Poirier. …"
-tags: ["transcriptdiscussions"]
+tags: ["communication", "socially-extended-active-inference", "ecological-psychology", "affordances", "enactive-cognition", "language"]
 domain: "Active Inference"
 citation: "Rémi Tison, Dean Tickles, Bleu Knight, Daniel Friedman (2022). *Transcript of discussions on: \"Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior\"*. Zenodo."
 doi: "10.5281/zenodo.7401874"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.7401875"
 
 ## Context
 
-This work addresses topics in **Active Inference**: TranscriptDiscussions.
+This work addresses topics in **Active Inference**: communication, socially extended active inference, ecological psychology, affordances.
 
 ## Methods
 
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with TranscriptDiscussions
+- Familiarity with communication, socially extended active inference, ecological psychology
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

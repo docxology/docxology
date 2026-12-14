@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: ZIP container with YAML manifest and tracks/ directory of Markdown files, Seven-type track taxonomy (primary, translation, commentary, code, etc.), Python reference implementation split into core, storage, services, and CLI
+- Extracts methods: ZIP container with YAML manifest and tracks/ directory, Seven-type track taxonomy (primary, translation, commentary, code, etc.), Python reference implementation split into core, storage, services
 - Identifies findings: The paper lists four contributions: a precise model and container format, a modular architecture exposed via CLI and GUI, detailed use cases, and guidance on cryptographic provenance and conformance., Export is designed to be deterministic: order follows the manifest, and identical inputs produce identical outputs., The author lists format limitations, including no built-in encryption or signing and code tracks that are listings rather than runnable notebooks.
 - Maps contributions to Computational literature
 

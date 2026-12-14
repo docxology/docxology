@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Mapping biofirm design to Ostrom's commons governance principles
+- Extracts methods: Mapping biofirm design to Ostrom's commons governance principles, Specification of operational criteria for an open-source
 - Identifies findings: Presents Active Inference 'biofirm' homeostatic agents as an approach to bioregional and regenerative finance., Lists features to avoid in a new economy, including commodification of nature and people and total fungibility of asset classes., Proposes an open-source biofirm kernel built on homeostatic, biomimetic principles such as self-organization, self-healing and self-modeling.
 - Maps contributions to Active Inference literature
 

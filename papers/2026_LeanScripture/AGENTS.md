@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Five-layer Lean 4 library (canon-parametric corpora, grammars and, Kernel-side metaprogram run during lake build that enforces, Content-addressed corpus pipeline
+- Identifies findings: The library compiles with no sorry and no custom axiom outside one registered Layer-4 premise: 90,248 lines of Mathlib-free Lean, 4,204 named theorems and 81 kernel-checked examples across 175 modules., Kernel-counted agreement of five printed editions with the SBL Greek New Testament across all 773 apparatus units of John; 23 corpora were rebuilt into 96,267 content-addressed units., A weak Menger duality proves a shared narrator caps hadith corroboration at one however many chains are counted, and the cut checker was run on a real isnad dataset.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

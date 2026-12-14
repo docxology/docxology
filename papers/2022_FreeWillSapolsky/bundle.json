@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2022_FreeWillSapolsky/full_text.md",
@@ -53,8 +53,8 @@
     "hashtags": [
       "#GeneticsBiomedical",
       "#FreeWill",
-      "#Determinism",
-      "#RobertSapolsky"
+      "#HumanBehavior",
+      "#LegalSystem"
     ],
     "implications": "Implication: Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.",
     "intents": {
@@ -82,14 +82,11 @@
       "Sapolsky says a key lesson to teach researchers is the very limited usefulness of reductionism, given chaos and emergent complexity."
     ],
     "keywords": [
-      "free will",
-      "determinism",
-      "Robert Sapolsky",
-      "neuroscience",
-      "behavioral genetics",
-      "philosophy",
-      "consciousness",
-      "moral philosophy"
+      "Free Will",
+      "Human Behavior",
+      "Legal System",
+      "Philosophy",
+      "Complexity"
     ],
     "methods": [
       "Written Q&A interview of Robert Sapolsky by Mikhailova and Friedman — The interviewers pose questions on free will, consciousness, law, and education; Sapolsky answers in prose, anticipating his book Determined.",

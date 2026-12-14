@@ -19,15 +19,18 @@ This work addresses topics in **Presentations & Media**: remote work, distribute
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Eight-lecture video course in three sections** — A 1h55m course: Introduction (Introduction, Remote Teams Mindset, Terms & Memes), Principles of Communication for Remote Teams (Foundations, Accountability, Delegation, Culture), and Conclusions.
+- **Lecture-based instruction pairing general principles with situational** — Frames the material as general principles and lessons that apply across team types, plus situational specifics, and is designed to be revisited as teams develop.
+- **Audience-targeted curriculum for remote workers and leaders** — Addresses everyone involved in remote work or remote learning, people in leadership and management roles, and those interested in the future of work.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The archived course describes a three-section, eight-lecture program on remote-team communication.
-- It addresses inclusive communication, productivity, alignment, and healthy distributed teams.
-- The catalog links the archived public course page; course media is not redistributed.
+- A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.
+- The course identifies inclusive communication, accountability, delegation, and culture as core principles for remote teams.
+- Improved communication practices are linked to productivity, alignment, and healthy virtual teams.
+- The material is designed as a durable reference rather than a one-off training.
 
 ## Related Works
 
@@ -53,5 +56,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

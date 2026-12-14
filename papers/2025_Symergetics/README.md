@@ -14,14 +14,14 @@
 
 ## Keywords
 
-`Symergetics` · `Synergetics` · `Buckminster Fuller` · `rational arithmetic` · `Quadray coordinates` · `IVM lattice` · `symbolic computation` · `computational geometry`
+`Synergetics`
 
 ## Methods
 
 - **SymergeticsNumber exact-rational wrapper over Python fractions.Fraction** — Arithmetic is done with a Fraction-based class that keeps exact fractional representations and auto-simplifies via GCD.
 - **Quadray (four-axis tetrahedral) coordinates in the IVM lattice** — Points are represented as (a, b, c, d) along four tetrahedral axes, normalized by subtracting the minimum coordinate.
 - **IVM-unit volume calculation for Platonic solids** — The package computes polyhedron volumes in IVM units with the tetrahedron as the unit volume.
-- **Pattern analysis of Scheherazade numbers (1001^n), primorials, palindromes** — Exact-arithmetic routines analyze powers of 1001, primorial sequences, and multi-base palindromes.
+- **Pattern analysis of Scheherazade numbers (1001^n), primorials** — Exact-arithmetic routines analyze powers of 1001, primorial sequences, and multi-base palindromes.
 - **Test suite of 953 test functions across 32 files** — Validation is via a pytest suite covering arithmetic, coordinate transforms, geometry and integration cases.
 
 ## Key Findings

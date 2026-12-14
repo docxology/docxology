@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#FreeEnergyPrinciple",
       "#Livestreams"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20Journal%20%E2%80%94%20500%2B%20videos%20on%20Active%20Inference%20with%20transcripts%0A%0AThe%20Active%20Inference%20Institute%27s%20primary%20educational%20output%2C%20hosted%20and%20produced%20by%20Friedman.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceJournal500002.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceJournal500002.html",
@@ -64,17 +64,22 @@
     },
     "platforms": {
       "bluesky": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
-      "linkedin": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
+      "linkedin": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nImplication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
       "mastodon": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
       "x": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html"
     },
-    "post": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
+    "post": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nImplication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
     "short_post": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
     "summary": "The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings."
   },
   "structured": {
     "domain_name": "Media & Teaching",
-    "findings": [],
+    "findings": [
+      "The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.",
+      "Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.",
+      "Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.",
+      "The collection provides a public, transcript-backed record of the Institute's primary educational output for browsing, search, and citation."
+    ],
     "keywords": [
       "Active Inference",
       "Free Energy Principle",
@@ -83,7 +88,11 @@
       "textbook groups",
       "transcripts"
     ],
-    "methods": [],
+    "methods": [
+      "Curated video catalog — Indexes archived Institute channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.",
+      "Format-based episode taxonomy — Sorts episodes by production format—livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied symposium recordings—rather than treating the series as one uniform lecture feed.",
+      "Generated episode pages with volatile count reporting — Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage."
+    ],
     "related_software": [],
     "type": "Series"
   },

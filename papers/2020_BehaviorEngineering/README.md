@@ -14,14 +14,14 @@
 
 ## Keywords
 
-`behavior engineering` · `systems engineering` · `organizational behavior` · `complex adaptive systems` · `team formation` · `behavioral design`
+`Active Inference` · `Free Energy Principle` · `Remote Teams` · `Communication` · `Technology`
 
 ## Methods
 
-- **Synthesis of FEP/Active Inference narrative work with Systems Engineering** — The authors combine the FEP-ActInf-Narrative literature with Systems Engineering to begin formalizing Remote Team formation and lifecycle management.
+- **Synthesis of FEP/Active Inference narrative work with Systems** — The authors combine the FEP-ActInf-Narrative literature with Systems Engineering to begin formalizing Remote Team formation and lifecycle management.
 - **OMG Essence Alphas (States and Checklists) applied to Remote Teams** — The Essence framework's seven Alphas, and their SE extension to System Definition and System Realization, are summarized in tables and applied to teams.
 - **Markov Blanket definition of a team as a shared informational niche** — A team is defined as the set of human and non-human agents sharing a specific informational niche, bounded by a Markov Blanket.
-- **ONFT (Ontologies, Narratives, Formal documents, Tools) application framework** — The ONFT framework organizes proposed applications of Active Inference to Remote Team communication design.
+- **ONFT (Ontologies, Narratives, Formal documents, Tools) application** — The ONFT framework organizes proposed applications of Active Inference to Remote Team communication design.
 - **Reflexive case: the authors' own all-online team writing this paper** — The authors describe how their Remote Team, formed via a Discord channel and moved to Keybase, used Division of Labor, ONFT and Alphas to produce the paper.
 
 ## Key Findings

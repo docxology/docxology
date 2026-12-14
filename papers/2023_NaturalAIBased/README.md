@@ -18,7 +18,9 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Multi-signatory open policy letter** — The work is issued as an open letter signed by researchers and practitioners across universities, industry and policy organizations, each listed with affiliations as of 12/11/2023.
+- **Cross-disciplinary synthesis of neuroscience, biology and physics** — The letter contrasts corpus-bound LLMs with a body of work in computational neuroscience, biology and physics, and with the emerging field of Diverse Intelligence, to argue for biologically grounded AI.
+- **Policy recommendations for interdisciplinary public engagement** — The signatories call for science-based public voice on AI's biological foundations and for workshops convening legislators, regulators, technologists, investors, scientists, journalists, NGOs, faith communities, the public and business leaders.
 
 ## Key Findings
 

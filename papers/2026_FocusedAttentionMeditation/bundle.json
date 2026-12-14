@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#Thoughtseeds",
       "#FreeEnergyPrinciple"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: Expert-meditator simulations show 49% lower free energy during breath focus.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Dynamic%20Attentional%20Agents%20in%20Focused%20Attention%20Meditation%3A%20Hierarchical%20Computational%20Modeling%20of%20Expert-Novice%20Differences%0A%0AThree-level%20hierarchical%20Active%20Inference%20framework%20for%20focused%20attention%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DynamicAttentionalAgentsFocused111.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DynamicAttentionalAgentsFocused111.html",
@@ -64,17 +64,22 @@
     },
     "platforms": {
       "bluesky": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention…\n\nhttps://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
-      "linkedin": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+      "linkedin": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nImplication: Expert-meditator simulations show 49% lower free energy during breath focus.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
       "mastodon": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
       "x": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for…\n\nhttps://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html"
     },
-    "post": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+    "post": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nImplication: Expert-meditator simulations show 49% lower free energy during breath focus.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
     "short_post": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention…\n\nhttps://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
     "summary": "Three-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators."
   },
   "structured": {
     "domain_name": "Active Inference",
-    "findings": [],
+    "findings": [
+      "Expert-meditator simulations show 49% lower free energy during breath focus.",
+      "Simulated expert meditators show suppressed DMN activity (0.18 vs. 0.31).",
+      "Experts recover from distraction faster in the simulations.",
+      "The authors present the framework as a foundation for advanced Active Inference implementations of meditation."
+    ],
     "keywords": [
       "Active Inference",
       "focused attention meditation",
@@ -87,7 +92,11 @@
       "Neuronal Packet Hypothesis",
       "contemplative neuroscience"
     ],
-    "methods": [],
+    "methods": [
+      "Three-level hierarchical Active Inference model of focused attention — Models FA meditation as a predictive-processing system grounded in the Free Energy Principle and the Neuronal Packet Hypothesis.",
+      "Thoughtseed agents as transient Markov blankets coupled to — Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.",
+      "Simulation sweep over biologically plausible parameters — Runs simulations across biologically plausible parameter ranges to compare expert and novice meditators."
+    ],
     "related_software": [],
     "type": "Paper"
   },

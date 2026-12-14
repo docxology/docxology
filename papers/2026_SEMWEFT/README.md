@@ -16,7 +16,7 @@
 
 ## Keywords
 
-`interpretability` · `language models` · `word senses` · `hidden states` · `kernel density` · `reproducibility` · `research software`
+`interpretability` · `language models` · `word senses` · `hidden states` · `kernel density`
 
 ## Methods
 

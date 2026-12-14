@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#CranialField",
       "#HealthVariability"
     ],
-    "implications": "Implication: The museum record identifies the containing issue and lists the article title among its search terms.",
+    "implications": "Implication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Osteopathy%20and%20the%20Variable%20Variability%20of%20Health%0A%0AA%202017%20article%20listed%20in%20The%20Cranial%20Letter%20Volume%2070%2C%20Number%204%2C%20an%20Osteopathic%20Cranial%20Academy%20journal%20issue%20held%20by%20the%20Museum%20of%20Osteopathic%20Medicine.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2017OsteopathyVariableVariabilityHealth163.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2017OsteopathyVariableVariabilityHealth163.html",
@@ -64,19 +64,19 @@
     },
     "platforms": {
       "bluesky": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
-      "linkedin": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies the containing issue and lists the article title among its search terms.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
+      "linkedin": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
       "mastodon": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
       "x": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of…\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html"
     },
-    "post": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies the containing issue and lists the article title among its search terms.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
+    "post": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
     "short_post": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
     "summary": "A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine."
   },
   "structured": {
     "domain_name": "Genetics & Biomedical",
     "findings": [
-      "The museum record identifies the containing issue and lists the article title among its search terms.",
-      "Daniel A. Friedman appears in the issue-level people index.",
+      "The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.",
+      "The record lists the article title among its search terms and Daniel A. Friedman in the issue-level people index.",
       "No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument."
     ],
     "keywords": [
@@ -86,7 +86,10 @@
       "The Cranial Letter",
       "Osteopathic Cranial Academy"
     ],
-    "methods": [],
+    "methods": [
+      "Issue-level museum cataloging — Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 70(4) (November 2017, 23 pages), including cover, dimensions, and condition.",
+      "Name and search-term indexing links Daniel A — Name and search-term indexing links Daniel A. Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text."
+    ],
     "related_software": [],
     "type": "Paper"
   },

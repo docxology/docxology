@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:31:52Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/cognitive_integrity",
     "full_text": "https://docxology.github.io/media/papers/2026_CognitiveIntegrity/full_text.md",
@@ -52,9 +52,7 @@
     },
     "hashtags": [
       "#CognitiveSecurity",
-      "#CognitiveIntegrity",
-      "#MultiagentSecurity",
-      "#ActiveInference"
+      "#Multiagent"
     ],
     "implications": "Implication: The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.",
     "intents": {
@@ -79,13 +77,8 @@
       "The selected work is the theoretical Part 1; computational validation and deployment are attributed to separate companion works."
     ],
     "keywords": [
-      "cognitive integrity",
-      "multiagent security",
-      "cognitive security",
-      "Active Inference",
-      "category theory",
-      "formal foundations",
-      "threat modeling"
+      "Cognitive Security",
+      "Multiagent"
     ],
     "methods": [
       "Formal multiagent threat and defense framework — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",

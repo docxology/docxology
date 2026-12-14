@@ -49,7 +49,7 @@
       "evidence": "We assume that evolution can be described with two random dynamical systems, describing phylogenetic (evolutionary) and phenotypic (particular) processes, respec- tively."
     },
     {
-      "name": "Variational recipe: Bayesian filtering plus stochastic gradient descent on action",
+      "name": "Variational recipe: Bayesian filtering plus stochastic gradient descent",
       "description": "A four-step protocol samples particles, finds least-action paths by generalised Bayesian filtering, scores the free-energy path integral, and updates parameters.",
       "evidence": "For each particle, find the path of least action using a generalised Bayesian filter (i.e., active inference)."
     },

@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism., It is designed to be completed quickly and to accompany, not replace, fuller project documentation., The document states CC BY-NC-ND 4.0 while the Zenodo record declares CC BY 4.0; the catalog links rather than redistributes it.
+- Extracts methods: Question-and-answer operations brief, Playbook walkthrough, Templates and worked resources
+- Identifies findings: The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams., The brief covers situation, mission, approaches, milestones, implications, and administration, logistics, and communications., It is designed to be completed quickly and to sit alongside, rather than replace, fuller project documentation.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR

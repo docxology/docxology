@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#DistributedTeams",
       "#Communication"
     ],
-    "implications": "Implication: The archived course describes a three-section, eight-lecture program on remote-team communication.",
+    "implications": "Implication: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Communication%20for%20Remote%20Teams%0A%0AA%202020%20Udemy%20course%20for%20remote-team%20members%20and%20leaders%2C%20created%20by%20Remotor%20Consulting%20with%20Daniel%20A%20Friedman%20as%20primary%20lecturer.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020CommunicationRemoteTeams083.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020CommunicationRemoteTeams083.html",
@@ -64,20 +64,21 @@
     },
     "platforms": {
       "bluesky": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nhttps://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
-      "linkedin": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nImplication: The archived course describes a three-section, eight-lecture program on remote-team communication.\n\nPaper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
+      "linkedin": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nImplication: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.\n\nPaper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
       "mastodon": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nPaper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
       "x": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nhttps://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html"
     },
-    "post": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nImplication: The archived course describes a three-section, eight-lecture program on remote-team communication.\n\nPaper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
+    "post": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nImplication: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.\n\nPaper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
     "short_post": "Communication for Remote Teams\n\nA 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.\n\nhttps://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html",
     "summary": "A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer."
   },
   "structured": {
     "domain_name": "Media & Teaching",
     "findings": [
-      "The archived course describes a three-section, eight-lecture program on remote-team communication.",
-      "It addresses inclusive communication, productivity, alignment, and healthy distributed teams.",
-      "The catalog links the archived public course page; course media is not redistributed."
+      "A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.",
+      "The course identifies inclusive communication, accountability, delegation, and culture as core principles for remote teams.",
+      "Improved communication practices are linked to productivity, alignment, and healthy virtual teams.",
+      "The material is designed as a durable reference rather than a one-off training."
     ],
     "keywords": [
       "remote work",
@@ -87,7 +88,11 @@
       "online collaboration",
       "Udemy"
     ],
-    "methods": [],
+    "methods": [
+      "Eight-lecture video course in three sections — A 1h55m course: Introduction (Introduction, Remote Teams Mindset, Terms & Memes), Principles of Communication for Remote Teams (Foundations, Accountability, Delegation, Culture), and Conclusions.",
+      "Lecture-based instruction pairing general principles with situational — Frames the material as general principles and lessons that apply across team types, plus situational specifics, and is designed to be revisited as teams develop.",
+      "Audience-targeted curriculum for remote workers and leaders — Addresses everyone involved in remote work or remote learning, people in leadership and management roles, and those interested in the future of work."
+    ],
     "related_software": [],
     "type": "Course"
   },

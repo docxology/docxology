@@ -14,15 +14,15 @@
 
 ## Keywords
 
-`QuadMath` · `Quadray coordinates` · `4D geometry` · `Synergetics` · `Buckminster Fuller` · `IVM lattice` · `rational arithmetic` · `computational geometry`
+_No keywords recorded for this work._
 
 ## Methods
 
 - **Three-namespace framing of '4D': Coxeter.4D, Einstein.4D, Fuller.4D** — Separated Euclidean E4, Minkowski spacetime, and synergetics/Quadray meanings of 4D with a dot-notation to avoid cross-domain confusion.
-- **Nelder–Mead adapted to the integer Quadray lattice with volume tracking** — Ran Nelder–Mead simplex steps, snapping each proposal to the nearest integer Quadray point and monitoring integer tetravolume as a convergence diagnostic.
+- **Nelder–Mead adapted to the integer Quadray lattice with** — Ran Nelder–Mead simplex steps, snapping each proposal to the nearest integer Quadray point and monitoring integer tetravolume as a convergence diagnostic.
 - **Fisher information and natural gradient in Quadray parameter space** — Defined Fisher information over Quadray parameters and analyzed optimization as geodesic motion on an information manifold.
-- **Tested Python codebase with exact Bareiss determinants and cross-validation** — Accompanied the review with a fully tested Python codebase (100% coverage for src/), cross-validated against Kirby Urner's 4dsolutions reference implementations.
-- **Bridging vs native tetravolume comparison (Cayley–Menger + S3 vs Ace 5x5)** — Compared IVM tetravolumes from edge-length Cayley–Menger determinants converted by S3 against Tom Ace's native 5x5 Quadray determinant on canonical cases.
+- **Tested Python codebase with exact Bareiss determinants and** — Accompanied the review with a fully tested Python codebase (100% coverage for src/), cross-validated against Kirby Urner's 4dsolutions reference implementations.
+- **Bridging vs native tetravolume comparison (Cayley–Menger + S3** — Compared IVM tetravolumes from edge-length Cayley–Menger determinants converted by S3 against Tom Ace's native 5x5 Quadray determinant on canonical cases.
 
 ## Key Findings
 

@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Configurable multi-phase literature-review pipeline with phase-aware, Three search phases—broad foundation (2010 onward), JWST-focused (2020, Downstream stages for deduplication, bibliometrics, text analytics
+- Identifies findings: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader., All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage., The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

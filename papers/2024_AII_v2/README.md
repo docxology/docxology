@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`Active Inference Institute` · `organizational update` · `open science` · `community`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Collaboratively edited living document published as a linear v2 snapshot** — The Institute & Ecosystem living document, edited with a full trace of edits, is concatenated into a linear 2024 v2 snapshot with a Zenodo DOI.
-- **Structure derived from the 2023 paper, extended September-November 2024** — The document's sections come from the 2023 paper and were added to by the contributor team in late 2024.
+- **Collaboratively edited living document published as a linear** — The Institute & Ecosystem living document, edited with a full trace of edits, is concatenated into a linear 2024 v2 snapshot with a Zenodo DOI.
+- **Structure derived from the 2023 paper, extended September-November** — The document's sections come from the 2023 paper and were added to by the contributor team in late 2024.
 - **Prepare and Measure goal-setting and reporting system** — Describes the Institute's 2024 low-stakes reporting system in which members set goals and report back, with updates surfaced in the newsletter.
 
 ## Key Findings

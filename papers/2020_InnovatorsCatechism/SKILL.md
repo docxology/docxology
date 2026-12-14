@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Innovator's Catechism"
 description: "Innovation teams formed in incubators, research accelerators, hackathon weekends, and within organizations need to quickly align on narrative, workflow, and objectives in order to achieve success. Many of these teams disintegrate or fail to perform d..."
-tags: ["operations-orders", "innovation-teams", "innovator's-catechism", "team-alignment", "military-transfer", "organizational-design", "hackathons"]
+tags: ["entrepreneurship", "remote-teams", "opord", "high-reliability-organizations", "small-teams"]
 domain: "Cognitive Security"
 citation: "Richard J. Cordes, Daniel A. Friedman, Steven E. Phelan (2020). *The Innovator's Catechism*. Zenodo."
 doi: "10.5281/zenodo.4383229"
@@ -14,13 +14,13 @@ doi: "10.5281/zenodo.4383229"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: operations orders, innovation teams, Innovator's Catechism, team alignment.
+This work addresses topics in **Cognitive Security**: Entrepreneurship, Remote Teams, OPORD, High Reliability Organizations.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Historical review of military, business and gray-zone operations orders** — Reviews the history, development and organizational impact of military OPORDs and their business counterparts as the basis for the proposed catechism.
+- **Historical review of military, business and gray-zone operations** — Reviews the history, development and organizational impact of military OPORDs and their business counterparts as the basis for the proposed catechism.
 - **Adapting the Facilitator's Catechism with Blank's innovation pipeline** — Combines the authors' earlier catechism-styled OPORD with Steve Blank's innovation pipeline to derive stage-specific question sets.
 - **Six-stage partition from Ideation to Integration** — Partitions a startup's journey into Ideation, Curation, Pitch, Exploration, Incubation and Integration, each with its own mission and information requirements.
 - **Example renderings of the catechism to NABC, canvas and slide formats** — Illustrates reformatting a filled-in catechism into other pitch formats such as canvas variants, the Heilmeier Catechism and NABC.
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with operations orders, innovation teams, Innovator's Catechism
+- Familiarity with Entrepreneurship, Remote Teams, OPORD
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

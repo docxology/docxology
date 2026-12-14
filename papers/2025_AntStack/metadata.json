@@ -87,5 +87,13 @@
     "notes": "Framework/specification paper: describes proposed architecture, interfaces, parameters and evaluation protocols; no simulation or empirical results are reported in the text. Application sections (swarm robotics, cognitive security, biosurveillance, alignment) are prospective.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "record_id": "16782757"
+  "record_id": "16782757",
+  "keywords": [
+    "AntStack",
+    "multilevel modeling",
+    "ant colonies",
+    "social insects",
+    "multiscale biology",
+    "colony organization"
+  ]
 }

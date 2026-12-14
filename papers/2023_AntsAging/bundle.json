@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_AntsAging/full_text.md",
@@ -61,8 +61,7 @@
     "hashtags": [
       "#MediaTeaching",
       "#Ants",
-      "#Aging",
-      "#Senescence"
+      "#Aging"
     ],
     "implications": "Implication: The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.",
     "intents": {
@@ -89,14 +88,8 @@
       "At nestmate scale, the speaker proposes turnover of damaged nestmate bodies may be favorable, favoring aging processes at that scale."
     ],
     "keywords": [
-      "ants",
-      "aging",
-      "senescence",
-      "lifespan",
-      "caste",
-      "queen longevity",
-      "social insects",
-      "evolutionary biology"
+      "Ants",
+      "Aging"
     ],
     "methods": [
       "Tinbergen's four questions applied to ant and human aging — The talk organizes its question of why aging occurs around Tinbergen's 4 Questions, comparing ants (nestmate and colony scales) with humans.",

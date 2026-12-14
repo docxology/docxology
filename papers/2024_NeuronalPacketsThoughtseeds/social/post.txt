@@ -2,6 +2,6 @@ From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognitio
 
 Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.
 
-The paper's stated implications are documented in the linked work.
+Implication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.
 
 Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html

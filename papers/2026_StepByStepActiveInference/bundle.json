@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference",
     "full_text": "https://docxology.github.io/media/papers/2026_StepByStepActiveInference/full_text.md",
@@ -83,7 +83,7 @@
     ],
     "methods": [
       "GNN-validated progressive discrete active-inference modules — Translates the Smith, Friston, and Whyte (2022) tutorial progression into normalized Generalized Notation Notation (GNN) models with JSON Lines step traces and dimension checks.",
-      "Pinned Octave SPM parity crosswalk and controlled parameter/model recovery — Maps every course formula and trace back to the pinned SPM solver, compares fixed vs. free learning-rate evidence, and diagnoses identifiability via parameter and model recovery."
+      "Pinned Octave SPM parity crosswalk and controlled parameter/model — Maps every course formula and trace back to the pinned SPM solver, compares fixed vs. free learning-rate evidence, and diagnoses identifiability via parameter and model recovery."
     ],
     "related_software": [
       "ActiveInferenceInstitute/Step_By_Step_Active_Inference"

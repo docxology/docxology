@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/markdown_decision_process",
     "full_text": "https://docxology.github.io/media/papers/2025_MarkdownDecisionProcess/full_text.md",
@@ -51,10 +51,7 @@
       "papers/2025_MarkdownDecisionProcess/images/highlight-3.webp": "Page 88 of Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization"
     },
     "hashtags": [
-      "#Computational",
-      "#MarkdownDecisionProcess",
-      "#DocumentAnalysis",
-      "#MarkovChains"
+      "#Computational"
     ],
     "implications": "Implication: The paper reports higher structural similarity for MarkChain than baselines, with higher-order chains performing better at the cost of longer generation time.",
     "intents": {
@@ -81,15 +78,7 @@
       "In one controlled example, optimization reduced average paragraph length from 16.0 to 14.4 words and the list-to-paragraph ratio from 1.0 to 0.2.",
       "The paper lists threats to validity, including corpus bias, hyperparameter sensitivity and limited domain diversity in evaluation corpora."
     ],
-    "keywords": [
-      "Markdown Decision Process",
-      "document analysis",
-      "Markov chains",
-      "reinforcement learning",
-      "POMDP",
-      "probabilistic modeling",
-      "document generation"
-    ],
+    "keywords": [],
     "methods": [
       "Markdown elements modeled as states in a stochastic decision process — Treats Markdown documents as stochastic processes drawing on MDP/POMDP theory, with transitions between elements following learned probabilistic patterns.",
       "MarkChain, PolicyOptimizer and BeliefUpdater components — Higher-order Markov chains for generation, reinforcement-learning policy optimization against user reward functions, and Bayesian belief updating over semantic interpretations.",

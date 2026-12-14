@@ -112,7 +112,7 @@
       "evidence": "Its six linguistic levels represent letters, phonemes, words, case roles, sentence types and document position. Conditional probabilities, preferences, habits and policy precision have declared meanings and inspectable parameter sources."
     },
     {
-      "name": "Gate-audit verification with trivial baselines, comparators, and broken controls",
+      "name": "Gate-audit verification with trivial baselines, comparators, and broken",
       "description": "Evaluates thresholds against uniform/unigram rungs, typed comparators, and broken variants, and checks pymdp inference against a closed-form NumPy Markov oracle across a bounded held-out subset.",
       "evidence": "The accompanying gate-audit method compares thresholds with trivial baselines, typed comparators and deliberately broken variants, and binds numerical results to recorded runs through a claims ledger."
     }

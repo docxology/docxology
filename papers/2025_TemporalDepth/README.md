@@ -18,10 +18,10 @@
 
 ## Methods
 
-- **Framework combining FEP, nonlinear dynamics, clinical and neurobiology views** — The authors build a model of dissociation by combining a first-principles (FEP/TAME) perspective with dynamical systems, clinical and neurobiological perspectives.
-- **Self modelled as a hierarchical component of the organism's generative model** — Using TAME and the Free Energy Principle, the Self is defined as part of a generative model with a Core Self and peripheral layers bounded by informational Markov blankets.
+- **Framework combining FEP, nonlinear dynamics, clinical and neurobiology** — The authors build a model of dissociation by combining a first-principles (FEP/TAME) perspective with dynamical systems, clinical and neurobiological perspectives.
+- **Self modelled as a hierarchical component of the** — Using TAME and the Free Energy Principle, the Self is defined as part of a generative model with a Core Self and peripheral layers bounded by informational Markov blankets.
 - **Attractor-landscape and phase-transition description of Self regimes** — Health is cast as a point-attractor regime ('I am me'), with trauma potentially causing a phase transition to unstable or chaotic regimes.
-- **Literature analysis of co-occurring temporal depth collapse and dissociation** — Lacking an experimental design for humans, the authors rely on published literature showing co-occurrence as indirect illustration of the thesis.
+- **Literature analysis of co-occurring temporal depth collapse and** — Lacking an experimental design for humans, the authors rely on published literature showing co-occurrence as indirect illustration of the thesis.
 
 ## Key Findings
 

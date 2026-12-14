@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Compiled presenter-program curation with explicit public-abstract status tracking** — Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.
+- **Compiled presenter-program curation with explicit public-abstract** — Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.
 - **Cross-session thematic organization across workshops, panels, and talks** — Structures 57 scheduled contributions spanning interactive workshops, working-group charter sessions, livestreamed panels, and pre-recorded research talks.
 
 ## Key Findings

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security"
 description: "Requirements engineering frameworks have historically been developed in the context of cybersecurity and have tended to focus almost exclusively on the technical and operational aspects of data security. Now, however, frameworks are being stretched t..."
-tags: ["p3if", "information-risk", "cognitive-security", "interdisciplinary-frameworks", "requirements-management", "dhs", "health-security"]
+tags: ["requirements-engineering", "cybersecurity", "cognitive-security", "health-security", "evidence-based-decisionmaking", "interoperability", "frameworks", "risk-management", "knowledge-management", "information-management"]
 domain: "Cognitive Security"
 citation: "Thomas M. Wilkinson, RJ Cordes, Scott David, Daniel Ari Friedman (2023). *The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security*. Zenodo."
 doi: "10.5281/zenodo.10034511"
@@ -14,13 +14,13 @@ doi: "10.5281/zenodo.10034511"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: P3IF, information risk, cognitive security, interdisciplinary frameworks.
+This work addresses topics in **Cognitive Security**: Requirements Engineering, Cybersecurity, Cognitive Security, Health Security.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Snowball citation-tracking review of combinatorial requirements frameworks** — Starting from well-known frameworks (CIA triad, McCumber Cube, DoDAF), manual citation tracking identified antecedent and derived frameworks; 41 were included as of August 2023.
+- **Snowball citation-tracking review of combinatorial requirements** — Starting from well-known frameworks (CIA triad, McCumber Cube, DoDAF), manual citation tracking identified antecedent and derived frameworks; 41 were included as of August 2023.
 - **Coda.io knowledge base and UI for framework collection** — Built a front-end UI and knowledge management system on the low-code Coda.io platform to store bibliographic, visual and textual aspects of each framework.
 - **Phylo-memetic lineage trees of framework clades** — Parent/child relationships from citation histories and direct references were arranged into phylogenetic-type trees grouping frameworks into seven context clades.
 - **Sorting framework dimensions into Properties, Processes, Perspectives** — Dimensions and attributes of the collected frameworks were categorized into three general categories that form the basis of the proposed P3IF.
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with P3IF, information risk, cognitive security
+- Familiarity with Requirements Engineering, Cybersecurity, Cognitive Security
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

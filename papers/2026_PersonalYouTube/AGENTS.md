@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Curated video catalog, Thematic curation of creative and research streams, Generated episode pages with transcript excerpts and related-work
+- Identifies findings: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software., Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode., The catalog documents process-oriented creative and research practice—pen drawing, Synergetics explorations, paper read-throughs, and collaborative discussions—rather than only finished outputs.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

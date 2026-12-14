@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Four-module reader architecture: fonds_reader, rules_applier, tools_invoker, integration, Typed YAML manifests (fonds.yaml, rules.yaml, tools.yaml) for discovery, Repo-root-relative path resolution and graceful-degradation readers
+- Extracts methods: Four-module reader architecture: fonds_reader, rules_applier, Typed YAML manifests (fonds.yaml, rules.yaml, tools.yaml) for discovery, Repo-root-relative path resolution and graceful-degradation readers
 - Identifies findings: In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries., The paper claims typed manifests shift failure detection from runtime to pipeline startup, which it frames as an improvement for reproducibility., It proposes a three-level resilience design (resource absence, schema malformation, script absence) so the pipeline reports failures informatively instead of crashing.
 - Maps contributions to Active Inference literature
 

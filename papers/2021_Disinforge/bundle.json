@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -86,7 +86,10 @@
       "NextGen Voices",
       "science communication"
     ],
-    "methods": [],
+    "methods": [
+      "Containing-work catalog analysis linking the title Disinforge to — Containing-work catalog analysis linking the title Disinforge to the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904).",
+      "Publisher-page and Crossref verification of the containing feature's — Publisher-page and Crossref verification of the containing feature's authors, date, and citation boundary; no standalone article, byline, abstract, or full text was located."
+    ],
     "related_software": [],
     "type": "Paper"
   },

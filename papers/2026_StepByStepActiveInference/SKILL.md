@@ -22,7 +22,7 @@ This work addresses topics in **Active Inference**: active inference, free energ
 Primary methods and techniques applied in this work:
 
 - **GNN-validated progressive discrete active-inference modules** — Translates the Smith, Friston, and Whyte (2022) tutorial progression into normalized Generalized Notation Notation (GNN) models with JSON Lines step traces and dimension checks.
-- **Pinned Octave SPM parity crosswalk and controlled parameter/model recovery** — Maps every course formula and trace back to the pinned SPM solver, compares fixed vs. free learning-rate evidence, and diagnoses identifiability via parameter and model recovery.
+- **Pinned Octave SPM parity crosswalk and controlled parameter/model** — Maps every course formula and trace back to the pinned SPM solver, compares fixed vs. free learning-rate evidence, and diagnoses identifiability via parameter and model recovery.
 
 ## Key Findings
 

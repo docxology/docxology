@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Synthesis of FEP/Active Inference narrative work with Systems Engineering, OMG Essence Alphas (States and Checklists) applied to Remote Teams, Markov Blanket definition of a team as a shared informational niche
+- Extracts methods: Synthesis of FEP/Active Inference narrative work with Systems, OMG Essence Alphas (States and Checklists) applied to Remote Teams, Markov Blanket definition of a team as a shared informational niche
 - Identifies findings: The authors propose three classes of functional small teams by how members reduce uncertainty about each other: ontological, intimate-trust, and narrative alignment., They argue Remote Teams are especially tractable for formal analysis because most team state transitions are observable., Under their definition, non-communicating entities outside the same informational niche are not part of the same team even if aligned in values or behavior.
 - Maps contributions to Active Inference literature
 

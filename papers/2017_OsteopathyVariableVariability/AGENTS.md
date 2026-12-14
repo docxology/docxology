@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: The museum record identifies the containing issue and lists the article title among its search terms., Daniel A. Friedman appears in the issue-level people index., No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
+- Extracts methods: Issue-level museum cataloging, Name and search-term indexing links Daniel A
+- Identifies findings: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy., The record lists the article title among its search terms and Daniel A. Friedman in the issue-level people index., No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
 - Maps contributions to Genetics & Biomedical literature
 
 ### 🎓 EDUCATOR

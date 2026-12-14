@@ -60,17 +60,17 @@
       "evidence": "The central QRF move is to partition the same six channels in more than one way."
     },
     {
-      "name": "Equation registry mapping source qFEP/QRF equations to software artifacts",
+      "name": "Equation registry mapping source qFEP/QRF equations to software",
       "description": "Equations from Sandved-Smith et al. (2026) are mapped into a fourteen-row registry and instantiated as finite QRF and BMR surrogates.",
       "evidence": "The project maps the paper’s equations into a fourteen-row registry, instantiates finite QRF and BMR surrogates,"
     },
     {
-      "name": "Bayesian model reduction sweep over prior precision and metacognitive access",
+      "name": "Bayesian model reduction sweep over prior precision and",
       "description": "BMR is swept over separation-prior precision and metacognitive access, with an added sensitivity grid over observation noise.",
       "evidence": "Bayesian model reduction is implemented as a sweep over prior precision and metacognitive access, extended with a sensitivity grid over observation noise."
     },
     {
-      "name": "pymdp active-inference simulations with profile-specific A, B, C, D arrays",
+      "name": "pymdp active-inference simulations with profile-specific A, B, C",
       "description": "Uses inferactively-pymdp to run each QRF profile as an explicit generative model, recording posteriors, policies and seeded ensembles with null controls.",
       "evidence": "The active-inference layer uses the inferactively-pymdp library [Heins et al., 2022] with profile-specific likelihood, transition, preference, and prior arrays"
     },

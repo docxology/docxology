@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons"
 description: "In this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci). We consider science as a collective process using Active Inference, an integrative framework that models the cognit..."
-tags: ["active-inference-ontology", "knowledge-graph", "free-energy-principle", "ontology-development", "sumo", "knowledge-representation", "open-science"]
+tags: ["active-inference", "decentralized-science", "desci", "science", "ontology", "sensemaking", "epistemic-commons"]
 domain: "Active Inference"
 citation: "Daniel Friedman, Shaun Applegate-Swanson, Jessica Angeli Balbuena, Arhan Choudhury, RJ Cordes, Shady El Damaty, Avel Guénin-Carlut, V. Bleu Knight, Ivan Metelkin, Siddhant Shrivastava, Amit Kumar Singh, Jakub Smékal, Tuttle. Caleb, Alexander Vyatkin (2022). *An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons*. Zenodo."
 doi: "10.5281/zenodo.6320574"
@@ -15,13 +15,13 @@ artifact_doi: "10.5281/zenodo.7484994"
 
 ## Context
 
-This work addresses topics in **Active Inference**: Active Inference Ontology, knowledge graph, Free Energy Principle, ontology development.
+This work addresses topics in **Active Inference**: Active Inference, Decentralized Science, DeSci, Science.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Active Inference modeling of centralized (CeSci) vs decentralized (DeSci) science** — Used the Active Inference framework to model similarities and differences between Decentralized Science and Centralized Science as collective epistemic processes.
+- **Active Inference modeling of centralized (CeSci) vs decentralized** — Used the Active Inference framework to model similarities and differences between Decentralized Science and Centralized Science as collective epistemic processes.
 - **Construction of the Active Entity Ontology for Science (AEOS)** — Built an entity-oriented, versionable ontology (hosted on Coda) whose entities use the Markov-blanket partition into internal, sense and active states.
 - **Example CeSci/DeSci entity-interaction motifs across areas of concern** — Drafted motifs (funding, communication, cryptographic relationship, scientific review, research, publishing) as natural-language sentences and graphical AEOS diagrams.
 - **Qualitative BOLTS analysis using the Active Inference Conflict Model** — Framed integration of DeSci into CeSci across business, operations, legal, technical and social surfaces, using bar-code adoption as a worked example.
@@ -56,7 +56,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Inference Ontology, knowledge graph, Free Energy Principle
+- Familiarity with Active Inference, Decentralized Science, DeSci
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

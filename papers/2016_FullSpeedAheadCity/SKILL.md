@@ -20,7 +20,9 @@ This work addresses topics in **AII Ecosystem**: urban futures, NextGen Voices, 
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Science Letter in the Ingenuity** — Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, compiling short responses on how science can prepare for a mostly urban future.
+- **Editorial compilation rather than a single research study** — Editorial compilation rather than a single research study; the publisher exposes no individual byline or author list, and the full text is access-controlled.
+- **Public first-page headings group responses under pollution and** — The public first-page heading identifies the issue’s Pollution and Waste Management theme.
 
 ## Key Findings
 
@@ -54,5 +56,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.1126/science.aag1520`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

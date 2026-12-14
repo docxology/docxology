@@ -79,6 +79,11 @@
       "name": "Mapping biofirm design to Ostrom's commons governance principles",
       "description": "The slides use Ostrom's commons design principles and social-ecological system concept as the reference framework for biofirm governance.",
       "evidence": "ALIGNMENT WITH ELINOR OSTROM’S WORK ON GOVERNANCE OF THE COMMONS CLEARLY DEFINED BOUNDARIES"
+    },
+    {
+      "name": "Specification of operational criteria for an open-source",
+      "description": "The slides enumerate concrete design criteria: first-principles Bayesian and Markov-blanket grounding, scale- and domain-free sensing and MRV metrics, an open-source homeostatic biofirm kernel, LLM-enabled automation, secure edge networks, polycentric nested governance, and free-energy-principle and Shapley-value incentives.",
+      "evidence": "Open-source kernel of biofirm – based upon homeostatic –biomimetic principles of self-organization, self-healing, self-modeling, nested alignment around shared goals and outcomes"
     }
   ],
   "key_findings": [
@@ -117,5 +122,13 @@
     "notes": "Catalog overview written directly from the 11 extracted slides in full_text.md."
   },
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record."
+  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2025_BiofirmDevelopmentWith/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

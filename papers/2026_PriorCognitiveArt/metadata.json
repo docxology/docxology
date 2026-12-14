@@ -77,7 +77,7 @@
       "evidence": "The source layer records 4 Tinbergen quadrants, 3 termination modes, 12 argument modules, 21 figure specifications, 12 formal claims, and 35 glossary rows."
     },
     {
-      "name": "One deterministic illustrative simulation trace over authored formal states",
+      "name": "One deterministic illustrative simulation trace over authored formal",
       "description": "Includes a single deterministic trace and explicitly no stochastic simulation, synthetic data, empirical estimates or benchmarks.",
       "evidence": "It includes one deterministic illustrative simulation trace over authored formal states, but it uses no stochastic simulation, no synthetic data, no empirical-effect estimate, and no numerical performance claim."
     }

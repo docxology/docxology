@@ -14,21 +14,23 @@ doi: "10.5281/zenodo.4579413"
 
 ## Context
 
-This work addresses topics in **Presentations & Media**: operations orders, remote teams, project management, catechism.
+This work addresses topics in **Presentations & Media**: operations orders, remote teams, catechism, organizational alignment.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Question-and-answer operations brief** — Adapts the structure of military five-paragraph orders and DARPA’s Heilmeier Catechism into a compact question-and-answer project brief.
+- **Playbook walkthrough** — Explains how to prepare a Facilitator’s Catechism, customize its rendering, and iterate as a project changes.
+- **Templates and worked resources** — Supplies examples, templates and supplemental resources intended to support first-time adoption.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The FC is a six-section team brief built from the five-paragraph order and the Heilmeier Catechism.
-- It is designed to be completed quickly and to accompany, not replace, fuller project documentation.
-- The document states CC BY-NC-ND 4.0 while the Zenodo record declares CC BY 4.0; the catalog links rather than redistributes it.
+- The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams.
+- The brief covers situation, mission, approaches, milestones, implications, and administration, logistics, and communications.
+- It is designed to be completed quickly and to sit alongside, rather than replace, fuller project documentation.
 
 ## Related Works
 
@@ -45,7 +47,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with operations orders, remote teams, project management
+- Familiarity with operations orders, remote teams, catechism
 - Background in Presentations & Media fundamentals
 - Access to source repository: N/A
 
@@ -54,5 +56,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.4579413`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

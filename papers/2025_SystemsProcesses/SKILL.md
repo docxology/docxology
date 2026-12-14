@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Systems Processes, Active Inference, and Beyond"
 description: "Slides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr. Len Troncale\", an online event in September 2025 https://troncale.sched.com/ ."
-tags: ["systems-processes", "active-inference", "systems-science", "metatheory", "process-philosophy", "anticipatory-systems"]
+tags: ["systemsprocesses"]
 domain: "Presentations & Media"
 citation: "Daniel Friedman (2025). *Systems Processes, Active Inference, and Beyond*. Presentation."
 doi: "10.5281/zenodo.17138223"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.17138223"
 
 ## Context
 
-This work addresses topics in **Presentations & Media**: systems processes, Active Inference, systems science, metatheory.
+This work addresses topics in **Presentations & Media**: SystemsProcesses.
 
 ## Methods
 
@@ -50,7 +50,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with systems processes, Active Inference, systems science
+- Familiarity with SystemsProcesses
 - Background in Presentations & Media fundamentals
 - Access to source repository: N/A
 

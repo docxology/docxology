@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/blake_fourfold_synergetics",
     "full_text": "https://docxology.github.io/media/papers/2026_FourfoldVision/full_text.md",
@@ -51,7 +51,10 @@
       "papers/2026_FourfoldVision/images/highlight-3.webp": "Page 45 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing"
     },
     "hashtags": [
-      "#ArtSynergetics"
+      "#ArtSynergetics",
+      "#WilliamBlake",
+      "#FourfoldVision",
+      "#BuckminsterFuller"
     ],
     "implications": "Implication: For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4.",
     "intents": {
@@ -78,13 +81,20 @@
       "The ablation indicates the tetrahedron is useful but not necessary to Blake's language; it is chosen for usefulness rather than historical necessity.",
       "The reproducible project contains 51 ledger entries and a golden-thread path of 10 nodes."
     ],
-    "keywords": [],
+    "keywords": [
+      "William Blake",
+      "fourfold vision",
+      "Buckminster Fuller",
+      "Synergetics",
+      "Quadray coordinates",
+      "tetrahedral geometry"
+    ],
     "methods": [
-      "Comparative reading of Blake's fourfold vision anchored in the 1802 Butts letter — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.",
-      "Exact rational Quadray/tetrahedral geometry with face-visibility classifier — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.",
+      "Comparative reading of Blake's fourfold vision anchored in — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.",
+      "Exact rational Quadray/tetrahedral geometry with face-visibility — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.",
       "Proof of face cardinality via area-weighted face-plane dependence — Proves that an exterior camera sees between 1 and 3 faces of any non-degenerate tetrahedron using the identity that area-weighted outward normals sum to zero.",
       "Argument graph with 'golden thread' path, ledgers and rights gate — Encodes claims in an argument graph traversed by a selected path, with citation/claim ledgers, a rights-aware corpus ledger, and pinned upstream checks.",
-      "Ablation of the tetrahedral model against four-channel and planar alternatives — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses."
+      "Ablation of the tetrahedral model against four-channel and — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses."
     ],
     "related_software": [],
     "type": "Paper"
