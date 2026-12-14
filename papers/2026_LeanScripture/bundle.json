@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-14T08:25:44Z",
+  "links": {
+    "codebase": "https://github.com/docxology/Lean_Scripture",
+    "full_text": "https://docxology.github.io/media/papers/2026_LeanScripture/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_LeanScripture",
+    "pdf": "https://zenodo.org/api/records/25168405/files/Lean_Scripture-v0.3.0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--lean_scripture.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_LeanScripture/images/cover.webp",
+      "papers/2026_LeanScripture/images/highlight-1.webp",
+      "papers/2026_LeanScripture/images/highlight-2.webp",
+      "papers/2026_LeanScripture/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "caption": "Cover page",
+      "path": "papers/2026_LeanScripture/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+        "caption": "Highlight figure",
+        "path": "papers/2026_LeanScripture/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+        "caption": "Highlight figure",
+        "path": "papers/2026_LeanScripture/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+        "caption": "Highlight figure",
+        "path": "papers/2026_LeanScripture/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_LeanScripture/images/cover.webp": "Cover page of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "papers/2026_LeanScripture/images/highlight-1.webp": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "papers/2026_LeanScripture/images/highlight-2.webp": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "papers/2026_LeanScripture/images/highlight-3.webp": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Lean4",
+      "#FormalVerification",
+      "#ComparativePhilosophyOfLogic"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Lean%20Scripture%3A%20A%20Five-Layer%2C%20Axiom-Audited%20Lean%204%20Formalization%20of%20Scriptural%20and%20Philosophical-Logical%20Traditions%0A%0AWe%20describe%20Lean_Scripture%2C%20a%20Lean%204%20library%20that%20formalizes%20load-bearing%20structures%20of%20scriptural%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LeanScriptureFiveLayer262.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LeanScriptureFiveLayer262.html",
+      "x": "https://twitter.com/intent/tweet?text=Lean%20Scripture%3A%20A%20Five-Layer%2C%20Axiom-Audited%20Lean%204%20Formalization%20of%20Scriptural%20and%20Philosophical-Logical%20Traditions%0A%0AWe%20describe%20Lean_Scripture%2C%20a%20Lean%204%20library%20that%20formalizes%20load-bearing%20structures%20of%20scriptural%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LeanScriptureFiveLayer262.html"
+    },
+    "platforms": {
+      "bluesky": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions\n\nWe describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural…\n\nhttps://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html",
+      "linkedin": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions\n\nWe describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiqh and Qurʾānic inheritance), Vedic (Pāṇinian grammar, Mīmāṃsā and the Upaniṣads), Navya-Nyāya, Buddhist (Pāli, Madhyamaka and Dignāga's logic), Jain, Chinese (Mohist, Yijing and the Confucian classics), Stoic logic as inherited by Patristic authors, Sikh (the Japji Sahib) and Latter-day Saint (the Book of Mormon) scripture, together with one oral-combinatorial corpus (Ifá). The library is organized as a strict five-layer dependency graph L0: canon-parametric corpora L1: grammars and recitation L2: transmission and critical-apparatus graphs L3: executable deontic, ritual and legal semantics L4: non-classical logics and doctrinal kernels. The design follows one rule. The kernel certifies derivability (Γ ⊢ φ), never the truth of Γ.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html\n\nCode: https://github.com/docxology/Lean_Scripture",
+      "mastodon": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions\n\nWe describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth…\n\nPaper: https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html\n\nCode: https://github.com/docxology/Lean_Scripture",
+      "x": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions\n\nWe describe Lean_Scripture, a Lean 4 library that formalizes load-bearing…\n\nhttps://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html"
+    },
+    "post": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions\n\nWe describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiqh and Qurʾānic inheritance), Vedic (Pāṇinian grammar, Mīmāṃsā and the Upaniṣads), Navya-Nyāya, Buddhist (Pāli, Madhyamaka and Dignāga's logic), Jain, Chinese (Mohist, Yijing and the Confucian classics), Stoic logic as inherited by Patristic authors, Sikh (the Japji Sahib) and Latter-day Saint (the Book of Mormon) scripture, together with one oral-combinatorial corpus (Ifá).\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html\n\nCode: https://github.com/docxology/Lean_Scripture",
+    "short_post": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions\n\nWe describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural…\n\nhttps://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html",
+    "summary": "We describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiqh and Qurʾānic inheritance), Vedic (Pāṇinian grammar, Mīmāṃsā and the Upaniṣads), Navya-Nyāya, Buddhist (Pāli, Madhyamaka and Dignāga's logic), Jain, Chinese (Mohist, Yijing and the Confucian classics), Stoic logic as inherited by Patristic authors, Sikh (the Japji Sahib) and Latter-day Saint (the Book of Mormon) scripture, together with one oral-combinatorial corpus (Ifá). The library is organized as a strict five-layer dependency graph L0: canon-parametric corpora L1: grammars and recitation L2: transmission and critical-apparatus graphs L3: executable deontic, ritual and legal semantics L4: non-classical logics and doctrinal kernels. The design follows one rule. The kernel certifies derivability (Γ ⊢ φ), never the truth of Γ."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Lean 4",
+      "formal verification",
+      "comparative philosophy of logic",
+      "textual criticism",
+      "hadith authentication",
+      "deontic logic",
+      "paraconsistent logic",
+      "Navya-Nyaya",
+      "cognitive security",
+      "active inference"
+    ],
+    "methods": [],
+    "related_software": [
+      "docxology/Lean_Scripture"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026LeanScriptureFiveLayer262",
+    "doi": "10.5281/zenodo.25168404",
+    "doi_url": "https://doi.org/10.5281/zenodo.25168404",
+    "domain_name": "Computational",
+    "num": 262,
+    "title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

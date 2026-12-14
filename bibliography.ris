@@ -3594,3 +3594,15 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 261; docs: papers/2026_ExoplanetReviewPipeline/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+T2  - Zenodo
+DO  - 10.5281/zenodo.25168404
+UR  - https://doi.org/10.5281/zenodo.25168404
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 262; docs: papers/2026_LeanScripture/
+ER  -

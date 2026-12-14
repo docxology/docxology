@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: software-consulting
-Generated: 2026-12-14T06:22:37Z
+Generated: 2026-12-14T08:00:24Z
 
-Current public metrics: 257 curated works; 234 catalogued software repositories (186 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 196 docxology + 52 AII public repositories (240 primary, 8 forks).
+Current public metrics: 258 curated works; 235 catalogued software repositories (187 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 201 docxology + 65 AII public repositories (256 primary, 10 forks).
 
 SUMMARY
 -------
@@ -54,7 +54,7 @@ EXPERIENCE
 AWARDS AND FELLOWSHIPS
 ----------------------
 
-WORKS AND PUBLICATIONS (248)
+WORKS AND PUBLICATIONS (249)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [003] 2026 | Paper | Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology | Zenodo | 10.5281/zenodo.18807970
@@ -304,9 +304,11 @@ WORKS AND PUBLICATIONS (248)
 [259] 2026 | Paper | An Agentic Energy and Information Ledger | Zenodo | 10.5281/zenodo.25024885
 [260] 2026 | Paper | Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation | arXiv (preprint) | 10.48550/arXiv.2607.14833
 [261] 2026 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | GitHub Releases | https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0
+[262] 2026 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | Zenodo | 10.5281/zenodo.25168404
 
-SOFTWARE (234)
+SOFTWARE (235)
 --------------
+docxology/Lean_Scripture | Lean | https://github.com/docxology/Lean_Scripture | Five-layer, axiom-audited Lean 4 formalization of scriptural and philosophical-logical traditions, with a kernel-checked premise ledger, pinned corpora and a reproducible paper · Citation DOI · Software artifact v0.3.0 · Release v0.3.0 | paper: papers/2026_LeanScripture/ | zenodo: https://doi.org/10.5281/zenodo.25168404
 docxology/SEMWEFT | HTML | https://github.com/docxology/SEMWEFT | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · Citation DOI · Software artifact v0.20.0 · Release v0.20.0 | paper: papers/2026_SEMWEFT/ | zenodo: https://doi.org/10.5281/zenodo.24910333
 docxology/CallSigner | Python | https://github.com/docxology/CallSigner | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · Citation DOI · Software artifact v1.0.1 · Release v1.0.1 | paper: papers/2026_CallSigner/ | zenodo: https://doi.org/10.5281/zenodo.24908939
 docxology/FOLIO | Python | https://github.com/docxology/FOLIO | Frame-Oriented Library of Inquiry Objects, a local-first Python library and command-line workspace for exact citation and evidence-linked review · Citation DOI · Artifact manuscript-v1 · Package source 0.3.0 · Manuscript release | paper: papers/2026_FOLIO/ | zenodo: https://doi.org/10.5281/zenodo.24803914

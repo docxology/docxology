@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-14T05:49:47+00:00`
+Generated: `2026-12-14T08:00:23+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -25,23 +25,23 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
 - public_source_snapshot: `reports/public_source_snapshot_2026-12-13.json`
-- paired_publications: `reports/paired_publications_2026-12-13.json`
+- paired_publications: `reports/paired_publications_2026-12-14.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
 
-- Bibliography works: `257`
-- Paper-folder docs: `256`
-- Full-text extractions: `237`
+- Bibliography works: `258`
+- Paper-folder docs: `257`
+- Full-text extractions: `238`
 - Papers with image galleries: `160`
 - Total extracted images: `9144`
-- Bibliography docs links: `257`
+- Bibliography docs links: `258`
 
 ### Types
 
 - Books: `8`
 - Courses: `4`
-- Papers: `231`
+- Papers: `232`
 - Playbooks: `2`
 - Presentations: `8`
 - Reports: `2`
@@ -53,40 +53,40 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - Active Inference: `55`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
-- Computational: `87`
+- Computational: `88`
 - AII Ecosystem: `7`
 - Presentations & Media: `15`
 - Genetics & Biomedical: `13`
 
 ### Software
 
-- docxology_owned: `186`
+- docxology_owned: `187`
 - active_inference_institute: `48`
-- curated_total: `234`
+- curated_total: `235`
 
 ### Generated Exports
 
-- data_works_json: `257`
-- data_software_json: `234`
-- data_publications_ld_main_entity: `257`
-- data_software_ld_main_entity: `234`
+- data_works_json: `258`
+- data_software_json: `235`
+- data_publications_ld_main_entity: `258`
+- data_software_ld_main_entity: `235`
 
 ### GitHub Inventory
 
-- total: `248`
-- docxology: `196`
-- ActiveInferenceInstitute: `52`
-- curated: `234`
-- uncataloged: `14`
-- forks: `8`
+- total: `266`
+- docxology: `201`
+- ActiveInferenceInstitute: `65`
+- curated: `235`
+- uncataloged: `31`
+- forks: `10`
 - archived: `9`
-- public: `248`
+- public: `266`
 - private: `0`
-- recently_updated: `248`
-- primary_total: `240`
-- primary_docxology: `190`
-- primary_ActiveInferenceInstitute: `50`
-- fork_docxology: `6`
+- recently_updated: `266`
+- primary_total: `256`
+- primary_docxology: `193`
+- primary_ActiveInferenceInstitute: `63`
+- fork_docxology: `8`
 - fork_ActiveInferenceInstitute: `2`
 
 ### Public Source Snapshot
@@ -102,15 +102,15 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Paired Publications
 
-- github_releases: `49`
-- zenodo_records: `236`
-- pairs: `111`
-- strong_pairs: `11`
+- github_releases: `1`
+- zenodo_records: `237`
+- pairs: `1`
+- strong_pairs: `1`
 - software_catalogued: `0`
 - already_reviewed: `0`
-- needs_review: `102`
-- create_new: `0`
-- update_existing: `9`
+- needs_review: `0`
+- create_new: `1`
+- update_existing: `0`
 
 ### Paired Publication Decisions
 
