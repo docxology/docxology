@@ -86,6 +86,7 @@ def is_control_path(path: Path) -> bool:
 # (a generated output) and the ``.github`` docs stay ordinary payload.
 _PAYLOAD_NEUTRAL_FILES = frozenset({Path(".github/dependabot.yml")})
 _WORKFLOW_FILE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*\.ya?ml$")
+_COMMIT_SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 
 
 def is_payload_neutral_path(path: Path) -> bool:
@@ -238,6 +239,36 @@ def _tree(repo_root: Path, commit: str) -> str | None:
         text=True,
     stdin=subprocess.DEVNULL)
     return result.stdout.strip() if result.returncode == 0 else None
+
+
+def is_source_commit_sha(value: object) -> bool:
+    """Return whether a value is a full lowercase Git commit name."""
+    return bool(value and _COMMIT_SHA_RE.fullmatch(str(value)))
+
+
+def payload_trees_match(repo_root: Path, left: str, right: str) -> bool:
+    """Return whether two revisions carry an identical release payload.
+
+    A squash- or rebase-style merge creates a new first-parent commit whose
+    tree is the PR branch's control-tail tree.  The committed manifest names
+    the branch's payload commit, so the two revisions differ only by control
+    metadata even though that payload commit is not an ancestor of the merge.
+    Judge resolvable revisions by their trees: any difference beyond control
+    metadata or payload-neutral CI configuration, a malformed revision, or
+    unreadable history fails closed.
+    """
+    if left == right:
+        return is_source_commit_sha(left)
+    if (
+        not left
+        or not right
+        or not _COMMIT_SHA_RE.fullmatch(left)
+        or not _COMMIT_SHA_RE.fullmatch(right)
+    ):
+        return False
+    if _tree(repo_root, left) is None or _tree(repo_root, right) is None:
+        return False
+    return _carries_no_payload(_diff_paths(repo_root, left, right))
 
 
 def source_payload_commit(repo_root: Path) -> str:

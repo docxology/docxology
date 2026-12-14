@@ -159,7 +159,7 @@ def deployment_pending_reasons(
 def validated_pages_source_commit(pages: dict) -> str:
     """Return the Pages source revision only after the manifest policy accepts it."""
     return build_pages_artifact.validate_source_commit_at_generation(
-        pages.get("source_commit_at_generation")
+        pages.get("source_commit_at_generation"), manifest=pages
     )
 
 

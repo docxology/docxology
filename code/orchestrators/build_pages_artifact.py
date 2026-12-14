@@ -680,17 +680,38 @@ def validate_source_commit_at_generation(
     *,
     expected_source_commit: str | None = None,
     manifest_path: Path | None = None,
+    manifest: dict | None = None,
+    expected_payload: dict | None = None,
 ) -> str:
-    """Fail closed when a manifest's source revision no longer matches HEAD.
+    """Fail closed unless a manifest's source describes the current payload.
 
     The expected revision deliberately permits a trailing control-only commit
-    (see :func:`_source_commit`), but not a later commit that changes published
-    payload content.  Returning the validated value keeps consumers from
-    accidentally reusing an unchecked manifest field.
+    (see :func:`_source_commit`) and a squash/rebase merge whose tree is the PR
+    branch's control-tail tree, but not a later commit that changes published
+    payload content.  When the recorded revision is no longer reachable (GitHub
+    deletes a merged PR branch), the manifest's own payload snapshot is the
+    fallback proof: every comparison field except the source label must still
+    equal the current projection.  Returning the validated value keeps
+    consumers from accidentally reusing an unchecked manifest field.
     """
     actual = str(value or "").strip()
     expected = expected_source_commit or _source_commit()
     path = manifest_path or ARTIFACT_MANIFEST
+    if actual and actual != expected:
+        if release_controls.payload_trees_match(REPO_ROOT, actual, expected):
+            return actual
+        if (
+            isinstance(manifest, dict)
+            and release_controls.is_source_commit_sha(actual)
+            and release_controls.is_source_commit_sha(expected)
+        ):
+            payload = expected_payload
+            if payload is None:
+                payload = _manifest_payload(
+                    manifest, include_pending_growth=GROWTH_REPORT.exists()
+                )
+            if not manifest_payload_drift_without_source(manifest, payload):
+                return actual
     if not actual or actual != expected:
         raise SystemExit(
             "stale Pages artifact manifest: "
@@ -729,6 +750,43 @@ def manifest_drift_fields(existing: dict, expected: dict) -> list[str]:
         for field in MANIFEST_COMPARISON_FIELDS
         if existing.get(field) != expected.get(field)
     ]
+
+
+def manifest_payload_drift_without_source(existing: dict, expected: dict) -> list[str]:
+    """Return payload drift while ignoring the source-provenance label.
+
+    A squash/rebase merge can move the source label without changing any
+    published bytes.  Comparing the rest of the manifest keeps that acceptance
+    narrow: a changed file, omitted receipt, control listing, or budget field
+    still reports drift and rebinds instead of being treated as equivalent.
+    """
+    source_neutral = {"source_commit_at_generation": ""}
+    return manifest_drift_fields(
+        {**existing, **source_neutral}, {**expected, **source_neutral}
+    )
+
+
+def _preserve_equivalent_source_commit(payload: dict, existing: dict | None) -> None:
+    """Keep a recorded source label while the payload snapshot is unchanged.
+
+    GitHub squash/rebase merges collapse the PR payload commit and its control
+    tail into one commit.  The tree still carries exactly the payload that the
+    manifest describes, but the recorded payload commit is no longer an
+    ancestor and may be unreachable after the branch is deleted.  Keep the
+    recorded label only while every payload field still matches; real payload
+    drift leaves ``payload`` bound to the current payload commit.
+    """
+    if not isinstance(existing, dict):
+        return
+    recorded = str(existing.get("source_commit_at_generation") or "").strip()
+    current = str(payload.get("source_commit_at_generation") or "").strip()
+    if (
+        release_controls.is_source_commit_sha(recorded)
+        and release_controls.is_source_commit_sha(current)
+        and recorded != current
+        and not manifest_payload_drift_without_source(existing, payload)
+    ):
+        payload["source_commit_at_generation"] = recorded
 
 
 def _recorded_growth_report(existing: dict | None) -> Path | None:
@@ -934,6 +992,7 @@ def _manifest_payload(
             break
         payload["budget"]["artifact_bytes"] = artifact_bytes
     if existing:
+        _preserve_equivalent_source_commit(payload, existing)
         current_body = {
             key: value for key, value in payload.items() if key != "generated_at"
         }
@@ -1031,7 +1090,11 @@ def check_manifest(*, allow_dirty_prepayload_source_snapshot: bool = False) -> N
         raise SystemExit(
             f"stale Pages artifact manifest: {ARTIFACT_MANIFEST.relative_to(REPO_ROOT)} ({', '.join(stale_fields)})"
         )
-    validate_source_commit_at_generation(existing.get("source_commit_at_generation"))
+    validate_source_commit_at_generation(
+        existing.get("source_commit_at_generation"),
+        manifest=existing,
+        expected_payload=expected,
+    )
     print(f"checked {ARTIFACT_MANIFEST.relative_to(REPO_ROOT)}")
 
 
