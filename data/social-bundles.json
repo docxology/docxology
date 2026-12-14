@@ -19141,7 +19141,7 @@
       }
     },
     "Friedman2026CodomyrmexArtificialEcologyAgentic206": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T16:34:49Z",
       "links": {
         "codebase": "https://github.com/docxology/codomyrmex",
         "full_text": "https://docxology.github.io/media/papers/2026_Codomyrmex/full_text.md",
@@ -19171,16 +19171,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 38 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
-            "caption": "Page screenshot · page 38",
+            "alt": "Page 39 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+            "caption": "Page screenshot · page 39",
             "path": "papers/2026_Codomyrmex/images/highlight-2.webp",
-            "source_page": 38
+            "source_page": 39
           },
           {
-            "alt": "Page 76 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
-            "caption": "Page screenshot · page 76",
+            "alt": "Page 78 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+            "caption": "Page screenshot · page 78",
             "path": "papers/2026_Codomyrmex/images/highlight-3.webp",
-            "source_page": 76
+            "source_page": 78
           }
         ]
       },
@@ -19189,8 +19189,8 @@
         "alt_text": {
           "papers/2026_Codomyrmex/images/cover.webp": "Cover page of Codomyrmex: An Artificial Ecology for Agentic Software Development",
           "papers/2026_Codomyrmex/images/highlight-1.webp": "Page 2 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
-          "papers/2026_Codomyrmex/images/highlight-2.webp": "Page 38 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
-          "papers/2026_Codomyrmex/images/highlight-3.webp": "Page 76 of Codomyrmex: An Artificial Ecology for Agentic Software Development"
+          "papers/2026_Codomyrmex/images/highlight-2.webp": "Page 39 of Codomyrmex: An Artificial Ecology for Agentic Software Development",
+          "papers/2026_Codomyrmex/images/highlight-3.webp": "Page 78 of Codomyrmex: An Artificial Ecology for Agentic Software Development"
         },
         "hashtags": [
           "#Computational",
@@ -24110,7 +24110,7 @@
       }
     },
     "Friedman2026LeanScriptureFiveLayer262": {
-      "generated_at": "2026-12-14T08:25:44Z",
+      "generated_at": "2026-12-14T16:34:49Z",
       "links": {
         "codebase": "https://github.com/docxology/Lean_Scripture",
         "full_text": "https://docxology.github.io/media/papers/2026_LeanScripture/full_text.md",
@@ -24134,22 +24134,22 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
-            "caption": "Highlight figure",
+            "alt": "Page 2 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+            "caption": "Page screenshot · page 2",
             "path": "papers/2026_LeanScripture/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 2
           },
           {
-            "alt": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
-            "caption": "Highlight figure",
+            "alt": "Page 40 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+            "caption": "Page screenshot · page 40",
             "path": "papers/2026_LeanScripture/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 40
           },
           {
-            "alt": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
-            "caption": "Highlight figure",
+            "alt": "Page 79 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+            "caption": "Page screenshot · page 79",
             "path": "papers/2026_LeanScripture/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 79
           }
         ]
       },
@@ -24157,9 +24157,9 @@
       "social": {
         "alt_text": {
           "papers/2026_LeanScripture/images/cover.webp": "Cover page of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
-          "papers/2026_LeanScripture/images/highlight-1.webp": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
-          "papers/2026_LeanScripture/images/highlight-2.webp": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
-          "papers/2026_LeanScripture/images/highlight-3.webp": "Figure from Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions"
+          "papers/2026_LeanScripture/images/highlight-1.webp": "Page 2 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+          "papers/2026_LeanScripture/images/highlight-2.webp": "Page 40 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+          "papers/2026_LeanScripture/images/highlight-3.webp": "Page 79 of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions"
         },
         "hashtags": [
           "#Computational",
@@ -30628,6 +30628,6 @@
     }
   },
   "count": 258,
-  "generated_at": "2026-12-14T08:25:44Z",
+  "generated_at": "2026-12-14T16:34:49Z",
   "schema_version": "SocialBundles.v1"
 }

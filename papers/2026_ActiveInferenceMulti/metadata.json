@@ -45,6 +45,7 @@
   "release_tag": "v0.3.2",
   "release_name": "Active Inference Multi-Track Exemplar (v0.3.2)",
   "pdf_sha256": "f191b48f94394cab17069fd04502c59fc1c287e7893eb078e05ba4be04d4a04c",
+  "primary_pdf": "Friedman_2026_Active_f191b48f.pdf",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",

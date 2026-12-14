@@ -45,6 +45,7 @@
   "release_tag": "v1.0.2",
   "release_name": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine (v1.0.2)",
   "pdf_sha256": "6c693dbd80a4234d30d99f6a890191ff47faf197a0636753fa9785588c550a77",
+  "primary_pdf": "Friedman_2026_Triplicate_6c693dbd.pdf",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",
