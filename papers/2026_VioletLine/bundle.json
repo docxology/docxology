@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/violet_line_public",
+    "full_text": "https://docxology.github.io/media/papers/2026_VioletLine/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_VioletLine",
+    "pdf": "https://docxology.github.io/media/papers/2026_VioletLine/violet_line_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--violet_line_public.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_VioletLine/images/cover.webp",
+      "papers/2026_VioletLine/images/highlight-1.webp",
+      "papers/2026_VioletLine/images/highlight-2.webp",
+      "papers/2026_VioletLine/images/highlight-3.webp",
+      "papers/2026_VioletLine/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Violet Line: Reviewing Records of Affected-Party Consent",
+      "caption": "Cover page",
+      "path": "papers/2026_VioletLine/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Violet Line: Reviewing Records of Affected-Party Consent, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_VioletLine/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Page 2 of Violet Line: Reviewing Records of Affected-Party Consent",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_VioletLine/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 6 of Violet Line: Reviewing Records of Affected-Party Consent",
+        "caption": "Page screenshot · page 6",
+        "path": "papers/2026_VioletLine/images/highlight-3.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Page 12 of Violet Line: Reviewing Records of Affected-Party Consent",
+        "caption": "Page screenshot · page 12",
+        "path": "papers/2026_VioletLine/images/highlight-4.webp",
+        "source_page": 12
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_VioletLine/images/cover.webp": "Cover page of Violet Line: Reviewing Records of Affected-Party Consent",
+      "papers/2026_VioletLine/images/highlight-1.webp": "Figure from Violet Line: Reviewing Records of Affected-Party Consent, page 1",
+      "papers/2026_VioletLine/images/highlight-2.webp": "Page 2 of Violet Line: Reviewing Records of Affected-Party Consent",
+      "papers/2026_VioletLine/images/highlight-3.webp": "Page 6 of Violet Line: Reviewing Records of Affected-Party Consent",
+      "papers/2026_VioletLine/images/highlight-4.webp": "Page 12 of Violet Line: Reviewing Records of Affected-Party Consent"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#Consent",
+      "#AffectedParties",
+      "#ResearchEthics"
+    ],
+    "implications": "Implication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Violet%20Line%3A%20A%20Consent%20Ledger%20of%20Affected%20Parties%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Violet%20Line%3A%20A%20Consent%20Ledger%20of%20Affected%20Parties%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html"
+    },
+    "platforms": {
+      "bluesky": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
+      "linkedin": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+      "mastodon": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+      "x": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under…\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html"
+    },
+    "post": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+    "short_post": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
+    "summary": "Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.",
+      "Empty, fully set-aside, or unscorable inputs return UNACCOUNTED with a note rather than raising an exception or a fabricated value.",
+      "No verdict, including ACCOUNTED, grants or implies permission; it describes ledger coverage only.",
+      "The author notes the instrument cannot verify that a recorded state was given honestly, freely, or recently, and that ACCOUNTED is coverage, not safety."
+    ],
+    "keywords": [
+      "consent",
+      "affected parties",
+      "research ethics",
+      "governance"
+    ],
+    "methods": [
+      "Per-project consent ledger with four recorded states — Defines a ledger of (party, state, scope, date) records where absence of consent is represented only by an explicit UNRECORDED state.",
+      "Staged, fail-closed intake with set-aside codes — Intake dispositions every submitted record as KEPT or one of four set-aside codes with a preserving note, never dropping or inventing states.",
+      "Tag-matched rule registry producing three verdicts — Versioned consent rules are matched to projects by declared tags and scored against the kept ledger to yield ACCOUNTED, UNACCOUNTED, or OUT_OF_SCOPE.",
+      "Formal definitions and propositions bound to tests — States the instrument's behaviour as definitions and propositions (non-permission, fail-closed, declines persist, scope travels) linked to a claim-ledger test.",
+      "Worked example reviews — Illustrates behaviour with a community interview study, a fully set-aside submission, and an out-of-scope project."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026VioletLineConsentLedger222",
+    "doi": "10.5281/zenodo.22833487",
+    "doi_url": "https://doi.org/10.5281/zenodo.22833487",
+    "domain_name": "Active Inference",
+    "num": 222,
+    "title": "The Violet Line: A Consent Ledger of Affected Parties",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

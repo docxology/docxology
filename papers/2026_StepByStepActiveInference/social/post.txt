@@ -1,0 +1,9 @@
+Step-by-Step Active Inference: A modular course in Generalized Notation Notation
+
+Step-by-Step Active Inference is a runnable course that follows Smith, Friston, and Whyte's 2022 tutorial on active inference (Journal of Mathematical Psychology 107, 102632). It starts with two hidden causes and one observation, then works through explore–exploit decisions, learning, hierarchical auditory inference, and behavioral model fitting. Every model is written in Generalized Notation Notation (GNN), and the manuscript links each calculation to its model inputs and inference traces.
+
+Implication: On the reversal-learning demonstration history, freeing the learning-rate parameter improved mode log-likelihood (-13.65 vs -13.75) while lowering approximate log evidence (-17.34 vs -17.29).
+
+Paper: https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html
+
+Code: https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference

@@ -1,0 +1,9 @@
+States Change: Blakean Federalism and composition without capture
+
+How can a federation sustain several nations without claiming the whole persons it governs? This article develops *composition without capture* through Blake's distinction between enduring persons and changing states, his accounts of national life, and the coercion that can accompany creative system-making. Close readings of *Milton*, *Jerusalem* and the Last Judgment prose ask who can create, interpret, contest and revise a common form. The institutional construction distinguishes affiliation, poetic interpretation and competence: shared histories and state readings do not themselves authorize an institution to impose a particular decision.
+
+Implication: Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.
+
+Paper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html
+
+Code: https://github.com/docxology/Blakean_Federalism

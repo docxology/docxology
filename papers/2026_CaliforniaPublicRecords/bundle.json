@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2026_CaliforniaPublicRecords/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CaliforniaPublicRecords",
+    "pdf": "https://docxology.github.io/media/papers/2026_CaliforniaPublicRecords/Friedman_2026_California_8f09eac2.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_CaliforniaPublicRecords/images/cover.webp",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-1.webp",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-2.webp",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-3.webp",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of California Public Records: A Technical and Legal Reference for the Post-AB 473 Era",
+      "caption": "Cover page",
+      "path": "papers/2026_CaliforniaPublicRecords/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_CaliforniaPublicRecords/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_CaliforniaPublicRecords/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_CaliforniaPublicRecords/images/highlight-3.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_CaliforniaPublicRecords/images/highlight-4.webp",
+        "source_page": 8
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_CaliforniaPublicRecords/images/cover.webp": "Cover page of California Public Records: A Technical and Legal Reference for the Post-AB 473 Era",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-1.webp": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 1",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-2.webp": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 6",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-3.webp": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 7",
+      "papers/2026_CaliforniaPublicRecords/images/highlight-4.webp": "Figure from California Public Records: A Technical and Legal Reference for the Post-AB 473 Era, page 8"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#CaliforniaPublicRecordsAct",
+      "#OpenData",
+      "#CKAN"
+    ],
+    "implications": "Implication: The reference compiles California's public-records ecosystem into a machine-readable artifact: 22 CPRA statute sections, 17 portals, 7 exemption clusters and an 8-dataset OpenJustice taxonomy.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=California%20Public%20Records%3A%20A%20Technical%20and%20Legal%20Reference%20for%20the%20Post-AB%20473%20Era%0A%0AA%20technical%20and%20legal%20reference%20to%20California%27s%20public-records%20ecosystem%2C%20anchored%20by%20the%20California%20Public%20Records%20Act%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CaliforniaPublicRecordsTechnical173.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CaliforniaPublicRecordsTechnical173.html",
+      "x": "https://twitter.com/intent/tweet?text=California%20Public%20Records%3A%20A%20Technical%20and%20Legal%20Reference%20for%20the%20Post-AB%20473%20Era%0A%0AA%20technical%20and%20legal%20reference%20to%20California%27s%20public-records%20ecosystem%2C%20anchored%20by%20the%20California%20Public%20Records%20Act%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CaliforniaPublicRecordsTechnical173.html"
+    },
+    "platforms": {
+      "bluesky": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era\n\nA technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act…\n\nhttps://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html",
+      "linkedin": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era\n\nA technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq. and extended in practice through state and local open-data portals, request platforms, API frameworks (CKAN, Socrata, ArcGIS), metadata schemas, intergovernmental data-sharing surfaces, and exemption rules.\n\nImplication: The reference compiles California's public-records ecosystem into a machine-readable artifact: 22 CPRA statute sections, 17 portals, 7 exemption clusters and an 8-dataset OpenJustice taxonomy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html",
+      "mastodon": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era\n\nA technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html",
+      "x": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era\n\nA technical and legal reference to California's public-records ecosystem, anchored by the California…\n\nhttps://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html"
+    },
+    "post": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era\n\nA technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq. and extended in practice through state and local open-data portals, request platforms, API frameworks (CKAN, Socrata, ArcGIS), metadata schemas, intergovernmental data-sharing surfaces, and exemption rules.\n\nImplication: The reference compiles California's public-records ecosystem into a machine-readable artifact: 22 CPRA statute sections, 17 portals, 7 exemption clusters and an 8-dataset OpenJustice taxonomy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html",
+    "short_post": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era\n\nA technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act…\n\nhttps://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html",
+    "summary": "A technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq. and extended in practice through state and local open-data portals, request platforms, API frameworks (CKAN, Socrata, ArcGIS), metadata schemas, intergovernmental data-sharing surfaces, and exemption rules."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The reference compiles California's public-records ecosystem into a machine-readable artifact: 22 CPRA statute sections, 17 portals, 7 exemption clusters and an 8-dataset OpenJustice taxonomy.",
+      "It notes that the AB 473 recodification made no substantive changes to disclosure rights but split the exemption list into independent code sections for readability.",
+      "Top-line verdict is 'CERTIFY-WITH-RESIDUALS': four CPRA sections from the upstream research document were misattributed or unverifiable and deliberately omitted.",
+      "A scaffolded citation-laundering example was rejected: § 7928.200 does not govern peace-officer records, so that mandate is pinned to Penal Code § 832.7.",
+      "The package's generator methods are pure functions of the registries, so re-running them yields byte-identical output apart from a single provenance timestamp."
+    ],
+    "keywords": [
+      "California Public Records Act",
+      "open data",
+      "CKAN",
+      "Socrata",
+      "ArcGIS",
+      "cognitive security",
+      "civic technology"
+    ],
+    "methods": [
+      "Registry-first compilation of CPRA statutes, portals, exemptions and datasets — Held every cited section number, portal URL, schema field and dataset in Python registries under src/, with prose counts resolved from them at build time.",
+      "Standard-library Python clients for California API surfaces — Wrote working clients for CKAN Action API, Socrata SoQL, ArcGIS GeoServices REST, CIMIS REST, OpenJustice CSV and LegiScan endpoints.",
+      "Metadata-schema validators (DCAT, CKAN, Dublin Core, RIPA stop data) — Implemented schema validators that accept a mapping and return a report of missing fields and warnings.",
+      "Offline no-mocks test suite with optional live endpoint checks — Validated registries, clients and schemas against a real local HTTP server, plus optional live checks against California open-data endpoints.",
+      "Cross-vendor citation verification (leginfo, Justia, FindLaw) — Source-verified statute citations against leginfo and re-confirmed selected ones via Justia and FindLaw, removing those that could not be verified."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026CaliforniaPublicRecordsTechnical173",
+    "doi": "10.5281/zenodo.20789899",
+    "doi_url": "https://doi.org/10.5281/zenodo.20789899",
+    "domain_name": "Cognitive Security",
+    "num": 173,
+    "title": "California Public Records: A Technical and Legal Reference for the Post-AB 473 Era",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

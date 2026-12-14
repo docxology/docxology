@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/silver_line",
+    "full_text": "https://docxology.github.io/media/papers/2026_SilverLine/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_SilverLine",
+    "pdf": "https://docxology.github.io/media/papers/2026_SilverLine/silver_line_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--silver_line.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_SilverLine/images/cover.webp",
+      "papers/2026_SilverLine/images/highlight-1.webp",
+      "papers/2026_SilverLine/images/highlight-2.webp",
+      "papers/2026_SilverLine/images/highlight-3.webp",
+      "papers/2026_SilverLine/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Silver Line: A Memory-and-Succession Instrument",
+      "caption": "Cover page",
+      "path": "papers/2026_SilverLine/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Silver Line: A Memory-and-Succession Instrument, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_SilverLine/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Page 2 of The Silver Line: A Memory-and-Succession Instrument",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_SilverLine/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 5 of The Silver Line: A Memory-and-Succession Instrument",
+        "caption": "Page screenshot · page 5",
+        "path": "papers/2026_SilverLine/images/highlight-3.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Page 10 of The Silver Line: A Memory-and-Succession Instrument",
+        "caption": "Page screenshot · page 10",
+        "path": "papers/2026_SilverLine/images/highlight-4.webp",
+        "source_page": 10
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_SilverLine/images/cover.webp": "Cover page of The Silver Line: A Memory-and-Succession Instrument",
+      "papers/2026_SilverLine/images/highlight-1.webp": "Figure from The Silver Line: A Memory-and-Succession Instrument, page 1",
+      "papers/2026_SilverLine/images/highlight-2.webp": "Page 2 of The Silver Line: A Memory-and-Succession Instrument",
+      "papers/2026_SilverLine/images/highlight-3.webp": "Page 5 of The Silver Line: A Memory-and-Succession Instrument",
+      "papers/2026_SilverLine/images/highlight-4.webp": "Page 10 of The Silver Line: A Memory-and-Succession Instrument"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Memory",
+      "#Succession",
+      "#ActiveInference"
+    ],
+    "implications": "Implication: On the worked lab-archive example, the reading returns NEEDS_PROVISION, while the empty-registry control fails closed.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Silver%20Line%3A%20A%20Memory-and-Succession%20Instrument%0A%0AA%20memory-and-succession%20instrument%20in%20the%20docxology%20line%20set.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SilverLineMemorySuccession223.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fsilver_line",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SilverLineMemorySuccession223.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Silver%20Line%3A%20A%20Memory-and-Succession%20Instrument%0A%0AA%20memory-and-succession%20instrument%20in%20the%20docxology%20line%20set.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SilverLineMemorySuccession223.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fsilver_line"
+    },
+    "platforms": {
+      "bluesky": "The Silver Line: A Memory-and-Succession Instrument\n\nA memory-and-succession instrument in the docxology line set.\n\nhttps://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html\n\nhttps://github.com/docxology/silver_line",
+      "linkedin": "The Silver Line: A Memory-and-Succession Instrument\n\nA memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest. A KEPT verdict describes declared custody at a review date; it is never permission and never a promise that anything survives. Subtitle: What is preserved, what is entrusted to whom, what is allowed to lapse Code is MIT licensed; see LICENSE in the repository.\n\nImplication: On the worked lab-archive example, the reading returns NEEDS_PROVISION, while the empty-registry control fails closed.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html\n\nCode: https://github.com/docxology/silver_line",
+      "mastodon": "The Silver Line: A Memory-and-Succession Instrument\n\nA memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html\n\nCode: https://github.com/docxology/silver_line",
+      "x": "The Silver Line: A Memory-and-Succession Instrument\n\nA memory-and-succession instrument in the docxology line set.\n\nhttps://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html\n\nhttps://github.com/docxology/silver_line"
+    },
+    "post": "The Silver Line: A Memory-and-Succession Instrument\n\nA memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest. A KEPT verdict describes declared custody at a review date; it is never permission and never a promise that anything survives. Subtitle: What is preserved, what is entrusted to whom, what is allowed to lapse Code is MIT licensed; see LICENSE in the repository.\n\nImplication: On the worked lab-archive example, the reading returns NEEDS_PROVISION, while the empty-registry control fails closed.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html\n\nCode: https://github.com/docxology/silver_line",
+    "short_post": "The Silver Line: A Memory-and-Succession Instrument\n\nA memory-and-succession instrument in the docxology line set.\n\nhttps://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html\n\nhttps://github.com/docxology/silver_line",
+    "summary": "A memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest. A KEPT verdict describes declared custody at a review date; it is never permission and never a promise that anything survives. Subtitle: What is preserved, what is entrusted to whom, what is allowed to lapse Code is MIT licensed; see LICENSE in the repository."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "On the worked lab-archive example, the reading returns NEEDS_PROVISION, while the empty-registry control fails closed.",
+      "The formalism states that an empty scan set yields OUTSIDE_SCOPE with an intake note, and an unscorable registry yields NEEDS_REWORK with no findings.",
+      "A gap on a lapse-accepted keepsake is treated as a declared release (NEEDS_PROVISION), not a defect.",
+      "The paper limits verdicts to declaration coverage: it does not verify labels are real, judge quality, or guarantee survival."
+    ],
+    "keywords": [
+      "memory",
+      "succession",
+      "active inference",
+      "declared custody",
+      "review gaps"
+    ],
+    "methods": [
+      "Keepsake registry with retention, restraint and lapse families — Declares kept items in a registry that carries restraint and lapse families alongside retention, so lapse is part of the declaration.",
+      "Staged intake that sets aside malformed content with a note — Normalizes each declared succession item at intake; malformed content is noted and set aside rather than crashing or being repaired.",
+      "Tag-intersection matching and present/missing evidence-label split — Matches keepsakes to items by intersecting tags, then splits each keepsake's required evidence labels into present and missing.",
+      "Verdict pinned to ISO review date and SHA-256 registry digest — Each succession reading's verdict is tied to the review date and a SHA-256 digest of the keepsake registry that produced it.",
+      "Worked example envelope: small lab-archive succession — Runs the reading on a worked JSON example with one declared record, a named custodian and a partial evidence set, plus an empty-registry control."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026SilverLineMemorySuccession223",
+    "doi": "10.5281/zenodo.24069438",
+    "doi_url": "https://doi.org/10.5281/zenodo.24069438",
+    "domain_name": "Computational",
+    "num": 223,
+    "title": "The Silver Line: A Memory-and-Succession Instrument",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

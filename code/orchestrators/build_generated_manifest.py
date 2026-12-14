@@ -570,7 +570,12 @@ ARTIFACTS = [
     },
     {
         "name": "Domain pages",
-        "outputs": ["domains.html", "domain-*.html", "synergetics.html", "pages/DOMAINS.md"],
+        "outputs": [
+            "domains.html",
+            "domain-*.html",
+            "synergetics.html",
+            "pages/DOMAINS.md",
+        ],
         "sources": [
             "data/works.json",
             "data/work-enrichment.json",
@@ -663,7 +668,11 @@ ARTIFACTS = [
     },
     {
         "name": "Work cover thumbnails",
-        "outputs": ["assets/work-covers/*.webp", "assets/work-og/*.jpg", "data/work-covers-manifest.json"],
+        "outputs": [
+            "assets/work-covers/*.webp",
+            "assets/work-og/*.jpg",
+            "data/work-covers-manifest.json",
+        ],
         "sources": [
             "data/works.json",
             "data/software-project-media.json",
@@ -689,6 +698,64 @@ ARTIFACTS = [
             "code/orchestrators/build_work_figures.py",
         ],
         "command": "python3 code/orchestrators/build_work_figures.py",
+    },
+    {
+        "name": "Paper media bundles",
+        "outputs": [
+            "papers/*/images/cover.webp",
+            "papers/*/images/highlight-*.webp",
+            "papers/*/social/images/manifest.json",
+        ],
+        "sources": [
+            "data/works.json",
+            "papers/paper_metadata.json",
+            "papers/*/metadata.json",
+            "papers/*/images/*",
+            "papers/*/*.[pP][dD][fF]",
+            "data/work-covers-manifest.json",
+            "data/work-figures-manifest.json",
+            "code/src/paper_media.py",
+            "code/orchestrators/build_paper_media.py",
+        ],
+        "command": "python3 code/orchestrators/build_paper_media.py --apply",
+    },
+    {
+        "name": "Paper social bundles",
+        "outputs": [
+            "papers/*/bundle.json",
+            "papers/*/SOCIAL.md",
+            "papers/*/social/post.txt",
+            "papers/*/social/*.json",
+            "data/social-bundles.json",
+            "social/README.md",
+        ],
+        "sources": [
+            "data/works.json",
+            "data/work-enrichment.json",
+            "data/software.json",
+            "data/publishing-status.json",
+            "papers/paper_metadata.json",
+            "papers/*/metadata.json",
+            "papers/*/social/images/manifest.json",
+            "data/work-covers-manifest.json",
+            "data/work-figures-manifest.json",
+            "code/src/paper_bundles.py",
+            "code/orchestrators/build_paper_bundles.py",
+        ],
+        "command": "python3 code/orchestrators/build_paper_bundles.py --apply",
+    },
+    {
+        "name": "Paper edition audit",
+        "outputs": [
+            "data/paper-editions.json",
+            "reports/paper_editions_2026-12-13.json",
+        ],
+        "sources": [
+            "papers/*/metadata.json",
+            "papers/*/*.[pP][dD][fF]",
+            "code/orchestrators/sync_paper_editions.py",
+        ],
+        "command": "python3 code/orchestrators/sync_paper_editions.py --apply",
     },
     {
         "name": "Scholar prerequisite audit",
@@ -1103,7 +1170,11 @@ ARTIFACTS = [
 # discoverable from the authoritative matrix. MD-only: data/generated-manifest.json
 # keeps its frozen {generated_at, artifacts} schema for downstream consumers.
 UTILITIES = [
-    ("project_public_source_links.py", "Filter newly imported owned-repository links against the observed public inventory without altering literal historical extracts.", "privacy projection"),
+    (
+        "project_public_source_links.py",
+        "Filter newly imported owned-repository links against the observed public inventory without altering literal historical extracts.",
+        "privacy projection",
+    ),
     (
         "audit_content_citations.py",
         "Checks published HTML targets/fragments, catalog-derived citations and explicit joint authorship; optional source-bound inventories and live external probes",
@@ -1153,6 +1224,16 @@ UTILITIES = [
         "audit_publication_skills.py",
         "Validates papers/*/SKILL.md against data/works.json docs_path references; runs in validate_repo.py",
         "audit",
+    ),
+    (
+        "sync_paper_editions.py",
+        "Audits and verifies local paper PDF editions against declared metadata; downloads missing reviewed remote primaries with checksum/size receipts",
+        "audit/network",
+    ),
+    (
+        "post_social.py",
+        "Dry-run-first delivery of an approved social bundle to Bluesky or Mastodon; LinkedIn and X stay manual, and no credentials are committed",
+        "delivery/manual-approval",
     ),
     (
         "build_reconciliation_report.py",

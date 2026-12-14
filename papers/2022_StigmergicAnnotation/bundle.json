@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_StigmergicAnnotation/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_StigmergicAnnotation",
+    "pdf": "https://docxology.github.io/media/papers/2022_StigmergicAnnotation/2022_StigmergicAnnotation.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_StigmergicAnnotation/images/cover.webp",
+      "papers/2022_StigmergicAnnotation/images/highlight-1.webp",
+      "papers/2022_StigmergicAnnotation/images/highlight-2.webp",
+      "papers/2022_StigmergicAnnotation/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+      "caption": "Cover page",
+      "path": "papers/2022_StigmergicAnnotation/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2022_StigmergicAnnotation/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 3 of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+        "caption": "Page screenshot · page 3",
+        "path": "papers/2022_StigmergicAnnotation/images/highlight-2.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Page 5 of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+        "caption": "Page screenshot · page 5",
+        "path": "papers/2022_StigmergicAnnotation/images/highlight-3.webp",
+        "source_page": 5
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_StigmergicAnnotation/images/cover.webp": "Cover page of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+      "papers/2022_StigmergicAnnotation/images/highlight-1.webp": "Page 2 of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+      "papers/2022_StigmergicAnnotation/images/highlight-2.webp": "Page 3 of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+      "papers/2022_StigmergicAnnotation/images/highlight-3.webp": "Page 5 of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#StigmergicAnnotation",
+      "#OpenSourceAttention",
+      "#CollectiveSensemaking"
+    ],
+    "implications": "Implication: The authors argue that centralized platforms are a main source of epistemic pollution and that healthier environments require redesigning how attention is collectively governed.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=From%20Users%20to%20%28Sense%29Makers%3A%20On%20the%20Pivotal%20Role%20of%20Stigmergic%20Social%20Annotation%20in%20the%20Quest%20for%20Collective%20Sensemaking%0A%0AWe%20argue%20that%20centralized%20platforms%20are%20a%20main%20source%20of%20epistemic%20pollution%20online%2C%20and%20propose%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FromUsersSenseMakers068.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FromUsersSenseMakers068.html",
+      "x": "https://twitter.com/intent/tweet?text=From%20Users%20to%20%28Sense%29Makers%3A%20On%20the%20Pivotal%20Role%20of%20Stigmergic%20Social%20Annotation%20in%20the%20Quest%20for%20Collective%20Sensemaking%0A%0AWe%20argue%20that%20centralized%20platforms%20are%20a%20main%20source%20of%20epistemic%20pollution%20online%2C%20and%20propose%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FromUsersSenseMakers068.html"
+    },
+    "platforms": {
+      "bluesky": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking\n\nWe argue that centralized platforms are a main source of epistemic pollution online, and propose…\n\nhttps://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html",
+      "linkedin": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking\n\nWe argue that centralized platforms are a main source of epistemic pollution online, and propose Open Source Attention—a socio-technical framework for freeing human attention from platform control through a decentralized ecosystem for creating, storing, and querying stigmergic markers: the digital traces of human attention. We frame social annotation as a collective sensemaking tool that can restore epistemic health to online environments.\n\nImplication: The authors argue that centralized platforms are a main source of epistemic pollution and that healthier environments require redesigning how attention is collectively governed.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html",
+      "mastodon": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking\n\nWe argue that centralized platforms are a main source of epistemic pollution online, and propose Open Source Attention—a socio-technical framework for freeing human attention from platform control through a decentralized ecosystem for creating, storing, and querying stigmergic markers: the…\n\nPaper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html",
+      "x": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking\n\nWe argue that centralized platforms are a main source of epistemic pollution…\n\nhttps://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html"
+    },
+    "post": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking\n\nWe argue that centralized platforms are a main source of epistemic pollution online, and propose Open Source Attention—a socio-technical framework for freeing human attention from platform control through a decentralized ecosystem for creating, storing, and querying stigmergic markers: the digital traces of human attention. We frame social annotation as a collective sensemaking tool that can restore epistemic health to online environments.\n\nImplication: The authors argue that centralized platforms are a main source of epistemic pollution and that healthier environments require redesigning how attention is collectively governed.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html",
+    "short_post": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking\n\nWe argue that centralized platforms are a main source of epistemic pollution online, and propose…\n\nhttps://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html",
+    "summary": "We argue that centralized platforms are a main source of epistemic pollution online, and propose Open Source Attention—a socio-technical framework for freeing human attention from platform control through a decentralized ecosystem for creating, storing, and querying stigmergic markers: the digital traces of human attention. We frame social annotation as a collective sensemaking tool that can restore epistemic health to online environments."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The authors argue that centralized platforms are a main source of epistemic pollution and that healthier environments require redesigning how attention is collectively governed.",
+      "They propose Open Source Attention, a framework for a decentralized ecosystem for creating, storing and querying stigmergic markers as digital traces of attention.",
+      "OSA aims to 'free' stigmergic markers starting from basic hypertext primitives: likes, bi-directional links, span highlighting, tags/bookmarks, and textual annotation.",
+      "The authors suggest existing personal knowledge management tools could be bootstrapped toward collective knowledge management via interoperable protocols and storage for stigmergic primitives."
+    ],
+    "keywords": [
+      "stigmergic annotation",
+      "open source attention",
+      "collective sensemaking",
+      "epistemic pollution",
+      "decentralized platforms",
+      "social annotation",
+      "digital attention"
+    ],
+    "methods": [
+      "Stigmergic-cognition lens: sematectonic stigmergy vs stigmergic markers — Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signalling stigmergic markers such as likes, annotations and links.",
+      "Three-element architecture for a maker-centered ecology — Specifies the proposed ecosystem as annotation tools, self-sovereign storage, and content discovery services, contrasted with a platform-centric loop (Fig. 1).",
+      "Comparison with the Solid ecosystem and dokieli annotation client — Positions the proposal against Solid and dokieli as the closest existing decentralization efforts and notes their limitations."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Tamari, Ronen",
+      "Friedman, Daniel",
+      "Fischer, William",
+      "Hebert, Lauren",
+      "Shahaf, Dafna"
+    ],
+    "citation_key": "Friedman2022FromUsersSenseMakers068",
+    "doi": "10.48550/arXiv.2205.06345",
+    "doi_url": "https://doi.org/10.48550/arXiv.2205.06345",
+    "domain_name": "Cognitive Security",
+    "num": 68,
+    "title": "From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking",
+    "type": "Paper",
+    "venue": "Hypertext '22",
+    "year": 2022
+  }
+}

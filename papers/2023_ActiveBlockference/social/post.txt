@@ -1,0 +1,7 @@
+Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
+
+A conference chapter introducing Active Blockference, a cadCAD-based approach to multiagent Active Inference simulations for complex cyber-physical systems.
+
+Implication: The chapter frames cadCAD as a composable substrate for multiagent Active Inference simulations.
+
+Paper: https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html

@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_FreeWillSapolsky/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_FreeWillSapolsky",
+    "pdf": "https://docxology.github.io/media/papers/2022_FreeWillSapolsky/2022_FreeWillSapolsky.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_FreeWillSapolsky/images/cover.webp",
+      "papers/2022_FreeWillSapolsky/images/highlight-1.webp",
+      "papers/2022_FreeWillSapolsky/images/highlight-2.webp",
+      "papers/2022_FreeWillSapolsky/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of On free will or the lack thereof",
+      "caption": "Cover page",
+      "path": "papers/2022_FreeWillSapolsky/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of On free will or the lack thereof",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2022_FreeWillSapolsky/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 6 of On free will or the lack thereof",
+        "caption": "Page screenshot · page 6",
+        "path": "papers/2022_FreeWillSapolsky/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Page 11 of On free will or the lack thereof",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2022_FreeWillSapolsky/images/highlight-3.webp",
+        "source_page": 11
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_FreeWillSapolsky/images/cover.webp": "Cover page of On free will or the lack thereof",
+      "papers/2022_FreeWillSapolsky/images/highlight-1.webp": "Page 2 of On free will or the lack thereof",
+      "papers/2022_FreeWillSapolsky/images/highlight-2.webp": "Page 6 of On free will or the lack thereof",
+      "papers/2022_FreeWillSapolsky/images/highlight-3.webp": "Page 11 of On free will or the lack thereof"
+    },
+    "hashtags": [
+      "#GeneticsBiomedical",
+      "#FreeWill",
+      "#Determinism",
+      "#RobertSapolsky"
+    ],
+    "implications": "Implication: Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=On%20free%20will%20or%20the%20lack%20thereof%0A%0AIn%20this%20interview%2C%20Robert%20Sapolsky%20outlines%20his%20view%20on%20Free%20Will%20and%20related%20topics.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FreeWillOrLack069.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FreeWillOrLack069.html",
+      "x": "https://twitter.com/intent/tweet?text=On%20free%20will%20or%20the%20lack%20thereof%0A%0AIn%20this%20interview%2C%20Robert%20Sapolsky%20outlines%20his%20view%20on%20Free%20Will%20and%20related%20topics.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FreeWillOrLack069.html"
+    },
+    "platforms": {
+      "bluesky": "On free will or the lack thereof\n\nIn this interview, Robert Sapolsky outlines his view on Free Will and related topics.\n\nhttps://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html",
+      "linkedin": "On free will or the lack thereof\n\nIn this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will. Various topics are covered at the intersection of neuroscience with philosophy, education, and the criminal justice system.\n\nImplication: Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html",
+      "mastodon": "On free will or the lack thereof\n\nIn this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html",
+      "x": "On free will or the lack thereof\n\nIn this interview, Robert Sapolsky outlines his view on Free Will and related topics.\n\nhttps://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html"
+    },
+    "post": "On free will or the lack thereof\n\nIn this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will. Various topics are covered at the intersection of neuroscience with philosophy, education, and the criminal justice system.\n\nImplication: Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html",
+    "short_post": "On free will or the lack thereof\n\nIn this interview, Robert Sapolsky outlines his view on Free Will and related topics.\n\nhttps://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html",
+    "summary": "In this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will. Various topics are covered at the intersection of neuroscience with philosophy, education, and the criminal justice system."
+  },
+  "structured": {
+    "domain_name": "Genetics & Biomedical",
+    "findings": [
+      "Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.",
+      "Sapolsky argues that our conscious sense of agency is usually a post-hoc attribution.",
+      "Responding to claims that disbelief in free will increases cheating, Sapolsky says those studies have not been replicated and that people already disbelieving are not less ethical.",
+      "Sapolsky cites roughly a 35% rise in likelihood of serious anti-social behavior with each increase in childhood adversity, arguing group-level science bears on legal responsibility.",
+      "Sapolsky says a key lesson to teach researchers is the very limited usefulness of reductionism, given chaos and emergent complexity."
+    ],
+    "keywords": [
+      "free will",
+      "determinism",
+      "Robert Sapolsky",
+      "neuroscience",
+      "behavioral genetics",
+      "philosophy",
+      "consciousness",
+      "moral philosophy"
+    ],
+    "methods": [
+      "Written Q&A interview of Robert Sapolsky by Mikhailova and Friedman — The interviewers pose questions on free will, consciousness, law, and education; Sapolsky answers in prose, anticipating his book Determined.",
+      "Questions seeded from Sapolsky's prior podcast appearances — The opening question picks up statements Sapolsky made on the Huberman, Here We Are, and Freakonomics Radio podcasts."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Sapolsky, Robert",
+      "Mikhailova, Alexandra",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2022FreeWillOrLack069",
+    "doi": "10.5281/zenodo.7394900",
+    "doi_url": "https://doi.org/10.5281/zenodo.7394900",
+    "domain_name": "Genetics & Biomedical",
+    "num": 69,
+    "title": "On free will or the lack thereof",
+    "type": "Paper",
+    "venue": "ALIUS Bulletin",
+    "year": 2022
+  }
+}

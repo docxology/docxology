@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/thanks_for_nothing",
+    "full_text": "https://docxology.github.io/media/papers/2026_ThanksNothing/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ThanksNothing",
+    "pdf": "https://docxology.github.io/media/papers/2026_ThanksNothing/thanks-for-nothing-v0.11.0-manuscript.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--thanks_for_nothing.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ThanksNothing/images/cover.webp",
+      "papers/2026_ThanksNothing/images/highlight-1.webp",
+      "papers/2026_ThanksNothing/images/highlight-2.webp",
+      "papers/2026_ThanksNothing/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+      "caption": "Cover page",
+      "path": "papers/2026_ThanksNothing/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_ThanksNothing/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 53 of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+        "caption": "Page screenshot · page 53",
+        "path": "papers/2026_ThanksNothing/images/highlight-2.webp",
+        "source_page": 53
+      },
+      {
+        "alt": "Page 105 of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+        "caption": "Page screenshot · page 105",
+        "path": "papers/2026_ThanksNothing/images/highlight-3.webp",
+        "source_page": 105
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ThanksNothing/images/cover.webp": "Cover page of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+      "papers/2026_ThanksNothing/images/highlight-1.webp": "Page 2 of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+      "papers/2026_ThanksNothing/images/highlight-2.webp": "Page 53 of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+      "papers/2026_ThanksNothing/images/highlight-3.webp": "Page 105 of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Gratitude",
+      "#Emptiness",
+      "#ActiveInference"
+    ],
+    "implications": "Implication: Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Thanks%20for%20Nothing%3A%20Gratitude%2C%20Model%20Revisability%2C%20and%20the%20Practice%20of%20Realizing%20Emptiness%0A%0AGratitude%20can%20concern%20a%20benefit%20received%2C%20a%20harm%20that%20did%20not%20occur%2C%20or%20the%20conditions%20that%20make%20one%27s%20own%20assumptions%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ThanksNothingGratitudeModel229.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ThanksNothingGratitudeModel229.html",
+      "x": "https://twitter.com/intent/tweet?text=Thanks%20for%20Nothing%3A%20Gratitude%2C%20Model%20Revisability%2C%20and%20the%20Practice%20of%20Realizing%20Emptiness%0A%0AGratitude%20can%20concern%20a%20benefit%20received%2C%20a%20harm%20that%20did%20not%20occur%2C%20or%20the%20conditions%20that%20make%20one%27s%20own%20assumptions%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ThanksNothingGratitudeModel229.html"
+    },
+    "platforms": {
+      "bluesky": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness\n\nGratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions…\n\nhttps://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html",
+      "linkedin": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness\n\nGratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable. We develop the proposal that appreciating these conditions can orient practice toward realizing emptiness: examining how distinctions arise, relinquishing their assumed intrinsic necessity, and retaining their conditional usefulness. The argument distinguishes an observed absence, a missing observation, counterfactual valuation and non-reification, and places their differences in dialogue with explicitly situated philosophical and scriptural sources. We reconstruct Fisher, Sandved Smith and Hohwy's gratitude and gaze notebooks, then separate faithful reconstruction from corrected experiments and new mechanisms.\n\nImplication: Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html\n\nCode: https://github.com/docxology/thanks_for_nothing",
+      "mastodon": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness\n\nGratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html\n\nCode: https://github.com/docxology/thanks_for_nothing",
+      "x": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness\n\nGratitude can concern a benefit received, a harm that did not occur, or the conditions that make…\n\nhttps://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html"
+    },
+    "post": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness\n\nGratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable. We develop the proposal that appreciating these conditions can orient practice toward realizing emptiness: examining how distinctions arise, relinquishing their assumed intrinsic necessity, and retaining their conditional usefulness. The argument distinguishes an observed absence, a missing observation, counterfactual valuation and non-reification, and places their differences in dialogue with explicitly situated philosophical and scriptural sources. We reconstruct Fisher, Sandved Smith and Hohwy's gratitude and gaze notebooks, then separate faithful reconstruction from corrected experiments and new mechanisms.\n\nImplication: Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html\n\nCode: https://github.com/docxology/thanks_for_nothing",
+    "short_post": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness\n\nGratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions…\n\nhttps://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html",
+    "summary": "Gratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable. We develop the proposal that appreciating these conditions can orient practice toward realizing emptiness: examining how distinctions arise, relinquishing their assumed intrinsic necessity, and retaining their conditional usefulness. The argument distinguishes an observed absence, a missing observation, counterfactual valuation and non-reification, and places their differences in dialogue with explicitly situated philosophical and scriptural sources. We reconstruct Fisher, Sandved Smith and Hohwy's gratitude and gaze notebooks, then separate faithful reconstruction from corrected experiments and new mechanisms."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.",
+      "The computational framework formally separates a recorded absence (informative observation likelihood) from a missing-record sentinel (no observation likelihood) and from counterfactual valuation (which alters preference value without altering belief updates).",
+      "In finite enacted-inquiry and scene-sampling tasks, query-conditioned GNN channels show context-dependent access advantages only when paired with effective inquiry access and an explicit reference anchor."
+    ],
+    "keywords": [
+      "gratitude",
+      "emptiness",
+      "active inference",
+      "model revisability",
+      "generalized notation notation",
+      "reproducible research"
+    ],
+    "methods": [
+      "Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models — Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.",
+      "Paired-exposure cohort protocol with stratum-preserving bootstrap intervals — Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ThanksNothingGratitudeModel229",
+    "doi": "10.5281/zenodo.24638641",
+    "doi_url": "https://doi.org/10.5281/zenodo.24638641",
+    "domain_name": "Computational",
+    "num": 229,
+    "title": "Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

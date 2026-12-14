@@ -1,0 +1,7 @@
+A variational synthesis of evolutionary and developmental dynamics
+
+This paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other. We use the Bayesian mechanics of particular partitions to understand how slow phylogenetic processes constrain —and are constrained by —fast, phenotypic processes. The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness. Paths of least action, at the phenotypic and phylogenetic scales, can then be read as inference and learning processes, respectively.
+
+Implication: The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).
+
+Paper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html

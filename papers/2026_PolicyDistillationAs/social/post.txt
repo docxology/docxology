@@ -1,0 +1,9 @@
+On-Policy Distillation as Active Inference in Finite Variational Models
+
+This paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them. In the construction, the intractable teacher policy plays the role of the generative model $p(o,s)$, the tractable student policy is the approximate posterior $q(s)$, and the per-token reverse-KL distillation loss is variational free energy up to the evidence constant, $F = D_{\mathrm{KL}}(q\,\|\,p(s\mid o)) - \log p(o)$, whose KL target is the teacher-induced posterior $p(s\mid o)\propto p(o,s)$. The title's "as" is therefore a scoped mathematical correspondence rather than the slogan OPD = Active Inference.
+
+Implication: The closed-form and independently recomputed mutual-information sweeps agree to machine precision (RMSE 2.1e-16 nats).
+
+Paper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html
+
+Code: https://github.com/ActiveInferenceInstitute/on_policy_distillation

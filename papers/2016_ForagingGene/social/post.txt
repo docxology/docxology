@@ -1,0 +1,7 @@
+Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+
+Previous work has found that workers of similar genotype adopt different behavioural phenotypes.
+
+Implication: Foraging mRNA levels are linked to changes over weeks in worker age, location, and task, and show significant daily oscillations in foragers.
+
+Paper: https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html

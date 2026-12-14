@@ -1,0 +1,7 @@
+The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants
+
+Transcriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology.
+
+Implication: Forager brain transcriptomes differed between colony sets with different foraging responses to dry conditions: 273 of 20,387 reference transcripts were significantly differentially expressed.
+
+Paper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html

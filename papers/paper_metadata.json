@@ -5542,5 +5542,37 @@
       "reproducibility"
     ],
     "doi": "10.5281/zenodo.25071358"
+  },
+  "2026_ActiveInferenceJournal": {
+    "year": "2026",
+    "topic": "ActiveInferenceJournal",
+    "name": "Active Inference Journal — 500+ videos on Active Inference with transcripts",
+    "description": "The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.",
+    "authors": "Active Inference Institute",
+    "abstract": "The Active Inference Institute's primary public video series, hosted and produced at the Institute YouTube channel and indexed on the video portal. Episodes span livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied Active Inference symposium recordings. This local catalog indexes 766 archived video records spanning 2020-07-16 to 2026-10-13 (1 bundled transcript files in this repository).",
+    "keywords": [
+      "Active Inference",
+      "Free Energy Principle",
+      "livestreams",
+      "symposia",
+      "textbook groups",
+      "transcripts"
+    ]
+  },
+  "2026_PersonalYouTube": {
+    "year": "2026",
+    "topic": "PersonalYouTube",
+    "name": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
+    "description": "Long-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.",
+    "authors": "Friedman, Daniel Ari",
+    "abstract": "Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. This local catalog indexes 420 archived video records spanning 2015-05-17 to 2026-08-03 (3 bundled transcript files in this repository).",
+    "keywords": [
+      "livestreams",
+      "Synergetics",
+      "pen drawings",
+      "entomology",
+      "research software",
+      "paper discussions"
+    ]
   }
 }

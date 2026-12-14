@@ -1235,6 +1235,15 @@
       "path": "2026_ActiveInferenceAs/SKILL.md"
     },
     {
+      "path": "2026_ActiveInferenceJournal/AGENTS.md"
+    },
+    {
+      "path": "2026_ActiveInferenceJournal/README.md"
+    },
+    {
+      "path": "2026_ActiveInferenceJournal/SKILL.md"
+    },
+    {
       "path": "2026_ActiveInferenceMulti/AGENTS.md"
     },
     {
@@ -1764,6 +1773,15 @@
     },
     {
       "path": "2026_PersonalRedLines/SKILL.md"
+    },
+    {
+      "path": "2026_PersonalYouTube/AGENTS.md"
+    },
+    {
+      "path": "2026_PersonalYouTube/README.md"
+    },
+    {
+      "path": "2026_PersonalYouTube/SKILL.md"
     },
     {
       "path": "2026_PolicyDistillationAs/AGENTS.md"

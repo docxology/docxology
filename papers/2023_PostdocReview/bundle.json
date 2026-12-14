@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_PostdocReview/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_PostdocReview",
+    "pdf": "https://docxology.github.io/media/papers/2023_PostdocReview/2023_PostdocReview.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_PostdocReview/images/cover.webp",
+      "papers/2023_PostdocReview/images/highlight-1.webp",
+      "papers/2023_PostdocReview/images/highlight-2.webp",
+      "papers/2023_PostdocReview/images/highlight-3.webp",
+      "papers/2023_PostdocReview/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Postdoc review (2020-2023) ~ September 25, 2023",
+      "caption": "Cover page",
+      "path": "papers/2023_PostdocReview/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_PostdocReview/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_PostdocReview/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_PostdocReview/images/highlight-3.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2023_PostdocReview/images/highlight-4.webp",
+        "source_page": 1
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_PostdocReview/images/cover.webp": "Cover page of Postdoc review (2020-2023) ~ September 25, 2023",
+      "papers/2023_PostdocReview/images/highlight-1.webp": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+      "papers/2023_PostdocReview/images/highlight-2.webp": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+      "papers/2023_PostdocReview/images/highlight-3.webp": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1",
+      "papers/2023_PostdocReview/images/highlight-4.webp": "Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#PostdoctoralReview",
+      "#ResearchPortfolio",
+      "#ActiveInference"
+    ],
+    "implications": "Implication: The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Postdoc%20review%20%282020-2023%29%20~%20September%2025%2C%202023%0A%0APostdoc%20review%20%282020-2023%29%20~%20September%2025%2C%202023%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023PostdocReview20202023060.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023PostdocReview20202023060.html",
+      "x": "https://twitter.com/intent/tweet?text=Postdoc%20review%20%282020-2023%29%20~%20September%2025%2C%202023%0A%0APostdoc%20review%20%282020-2023%29%20~%20September%2025%2C%202023%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023PostdocReview20202023060.html"
+    },
+    "platforms": {
+      "bluesky": "Postdoc review (2020-2023) ~ September 25, 2023\n\nPostdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html",
+      "linkedin": "Postdoc review (2020-2023) ~ September 25, 2023\n\nPostdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain. A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.\n\nImplication: The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.\n\nPaper: https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html",
+      "mastodon": "Postdoc review (2020-2023) ~ September 25, 2023\n\nPostdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain. A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.\n\nPaper: https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html",
+      "x": "Postdoc review (2020-2023) ~ September 25, 2023\n\nPostdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html"
+    },
+    "post": "Postdoc review (2020-2023) ~ September 25, 2023\n\nPostdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain. A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.\n\nImplication: The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.\n\nPaper: https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html",
+    "short_post": "Postdoc review (2020-2023) ~ September 25, 2023\n\nPostdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html",
+    "summary": "Postdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain. A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.",
+      "The deck reports 375+ Active Inference livestreams over 2020-2023, with transcripts at the Active Inference Journal, as part of the Active Inference Institute ecosystem work.",
+      "It highlights Active Inferants (2021) as the first Active Inference model of stigmergic collective behavior and an extensible framework for ant behavior.",
+      "Beyond research, it reports 230 total drawing livestreams (about 150 in the last three years), plus Synergetics and PaperStreams on a personal channel."
+    ],
+    "keywords": [
+      "postdoctoral review",
+      "research portfolio",
+      "Active Inference",
+      "entomology",
+      "cognitive security",
+      "meta-science",
+      "philosophy",
+      "biology",
+      "interdisciplinary research"
+    ],
+    "methods": [
+      "Review structured by six working areas — The slide deck organizes 2020-2023 postdoc outputs into Biology, Entomology, Active Inference, Cognitive Security, Meta-Science, and Philosophy & Arts.",
+      "GPT-4 (via Perplexity.ai) per-paper summaries — Each paper was uploaded to GPT-4 via Perplexity.ai with a fixed prompt asking for Context, Contributions, and Implications paragraphs, shown on a Coda website.",
+      "Overview followed by 10 highlighted works — After an overview of all works, the talk presents 10 highlights sorted by working area rather than by relevance."
+    ],
+    "related_software": [],
+    "type": "Presentation"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2023PostdocReview20202023060",
+    "doi": "10.5281/zenodo.8377987",
+    "doi_url": "https://doi.org/10.5281/zenodo.8377987",
+    "domain_name": "Media & Teaching",
+    "num": 60,
+    "title": "Postdoc review (2020-2023) ~ September 25, 2023",
+    "type": "Presentation",
+    "venue": "Presentation",
+    "year": 2023
+  }
+}

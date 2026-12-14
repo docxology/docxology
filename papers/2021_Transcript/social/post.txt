@@ -1,0 +1,7 @@
+Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021
+
+On June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston. The Symposium was structured in three sections, corresponding to the Organizational Units of the Active Inference Lab: Education, Communication, and Tools. This publication reflects an edited and enriched transcript of the proceedings of the Symposium.
+
+Implication: Friston recommends toy simulations as the best way to demystify Active Inference for learners in an academic setting.
+
+Paper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html

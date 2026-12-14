@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/prior_cognitive_art",
+    "full_text": "https://docxology.github.io/media/papers/2026_PriorCognitiveArt/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_PriorCognitiveArt",
+    "pdf": "https://docxology.github.io/media/papers/2026_PriorCognitiveArt/Friedman_2026_Prior_62aa1d8d.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_PriorCognitiveArt/images/cover.webp",
+      "papers/2026_PriorCognitiveArt/images/highlight-1.webp",
+      "papers/2026_PriorCognitiveArt/images/highlight-2.webp",
+      "papers/2026_PriorCognitiveArt/images/highlight-3.webp",
+      "papers/2026_PriorCognitiveArt/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Prior Cognitive Art",
+      "caption": "Cover page",
+      "path": "papers/2026_PriorCognitiveArt/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Prior Cognitive Art, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_PriorCognitiveArt/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Prior Cognitive Art, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_PriorCognitiveArt/images/highlight-2.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from Prior Cognitive Art, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2026_PriorCognitiveArt/images/highlight-3.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Figure from Prior Cognitive Art, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2026_PriorCognitiveArt/images/highlight-4.webp",
+        "source_page": 12
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_PriorCognitiveArt/images/cover.webp": "Cover page of Prior Cognitive Art",
+      "papers/2026_PriorCognitiveArt/images/highlight-1.webp": "Figure from Prior Cognitive Art, page 1",
+      "papers/2026_PriorCognitiveArt/images/highlight-2.webp": "Figure from Prior Cognitive Art, page 10",
+      "papers/2026_PriorCognitiveArt/images/highlight-3.webp": "Figure from Prior Cognitive Art, page 11",
+      "papers/2026_PriorCognitiveArt/images/highlight-4.webp": "Figure from Prior Cognitive Art, page 12"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#Priors",
+      "#TinbergenSFourQuestions",
+      "#HierarchicalBayes"
+    ],
+    "implications": "Implication: The author argues the regress is not forced by Tinbergen's framework but arises when an ontogenetic answer is asked to do the work of every quadrant.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Prior%20Cognitive%20Art%0A%0AA%20prior%20is%20not%20explained%20by%20stacking%20more%20priors%3B%20it%20is%20located%20by%20mechanism%2C%20function%2C%20history%2C%20and%20fixed-point%20organization.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PriorCognitiveArt194.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fprior_cognitive_art",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PriorCognitiveArt194.html",
+      "x": "https://twitter.com/intent/tweet?text=Prior%20Cognitive%20Art%0A%0AA%20prior%20is%20not%20explained%20by%20stacking%20more%20priors%3B%20it%20is%20located%20by%20mechanism%2C%20function%2C%20history%2C%20and%20fixed-point%20organization.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PriorCognitiveArt194.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fprior_cognitive_art"
+    },
+    "platforms": {
+      "bluesky": "Prior Cognitive Art\n\nA prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization.\n\nhttps://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html\n\nhttps://github.com/docxology/prior_cognitive_art",
+      "linkedin": "Prior Cognitive Art\n\nA prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation. This working paper argues that Tinbergen's four questions are not stacked levels in one causal chain. They are crossed axes: proximate versus ultimate, and static versus developmental.\n\nImplication: The author argues the regress is not forced by Tinbergen's framework but arises when an ontogenetic answer is asked to do the work of every quadrant.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html\n\nCode: https://github.com/docxology/prior_cognitive_art",
+      "mastodon": "Prior Cognitive Art\n\nA prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html\n\nCode: https://github.com/docxology/prior_cognitive_art",
+      "x": "Prior Cognitive Art\n\nA prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization.\n\nhttps://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html\n\nhttps://github.com/docxology/prior_cognitive_art"
+    },
+    "post": "Prior Cognitive Art\n\nA prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation. This working paper argues that Tinbergen's four questions are not stacked levels in one causal chain. They are crossed axes: proximate versus ultimate, and static versus developmental.\n\nImplication: The author argues the regress is not forced by Tinbergen's framework but arises when an ontogenetic answer is asked to do the work of every quadrant.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html\n\nCode: https://github.com/docxology/prior_cognitive_art",
+    "short_post": "Prior Cognitive Art\n\nA prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization.\n\nhttps://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html\n\nhttps://github.com/docxology/prior_cognitive_art",
+    "summary": "A prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation. This working paper argues that Tinbergen's four questions are not stacked levels in one causal chain. They are crossed axes: proximate versus ultimate, and static versus developmental."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The author argues the regress is not forced by Tinbergen's framework but arises when an ontogenetic answer is asked to do the work of every quadrant.",
+      "The paper argues that what comes before the first prior is a stack of constraints (viability, regulation, co-homeostasis, development, niche) rather than a hidden meta-prior.",
+      "Niche construction is treated as a constraint on selection termination rather than as a fourth termination type.",
+      "The art claim is bounded: aesthetic practices arrange encounters with predictive priors, without proving art directly rewires priors.",
+      "The author states the formal supplement does not prove the thesis but makes it checkable against its own artifacts."
+    ],
+    "keywords": [
+      "priors",
+      "Tinbergen's four questions",
+      "hierarchical Bayes",
+      "free energy principle",
+      "Markov blankets",
+      "cognitive science",
+      "conceptual visualization"
+    ],
+    "methods": [
+      "Tinbergen's four questions recast as a 2×2 grid of crossed axes — Maps mechanism, function, ontogeny and phylogeny onto proximate/ultimate and static/developmental axes to type explanations of priors.",
+      "Five-step protocol for typing 'why' questions about priors — Applies a protocol per question: type the request, expose deferral, name the stop, state the ceiling, then render and validate.",
+      "Three regress-termination families: pragmatic, selection, fixed-point — Organizes responses to the hyperprior regress into pragmatic closure, selection closure and fixed-point termination, explicitly non-exhaustive.",
+      "Source-owned deterministic diagrams, formal claims and glossary — Renders diagrams, formal claims and a symbol glossary from recorded source inventories (quadrants, termination modes, modules, figure specs).",
+      "One deterministic illustrative simulation trace over authored formal states — Includes a single deterministic trace and explicitly no stochastic simulation, synthetic data, empirical estimates or benchmarks."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026PriorCognitiveArt194",
+    "doi": "10.5281/zenodo.21316510",
+    "doi_url": "https://doi.org/10.5281/zenodo.21316510",
+    "domain_name": "Active Inference",
+    "num": 194,
+    "title": "Prior Cognitive Art",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

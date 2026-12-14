@@ -1,0 +1,7 @@
+Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC
+
+Comments Submitted by University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Active Inference Institute (AII), Pivot for Humanity (PFH), and Cognitive Security and Education Forum (COGSEC) to the National Telecommunications and Information Administration’s Request for Comment on AI Accountability Policy. Docket No NTIA-2023-0005-0001.
+
+Implication: The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.
+
+Paper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html

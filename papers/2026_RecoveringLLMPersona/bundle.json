@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/ntqr_llm",
+    "full_text": "https://docxology.github.io/media/papers/2026_RecoveringLLMPersona/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_RecoveringLLMPersona",
+    "pdf": "https://docxology.github.io/media/papers/2026_RecoveringLLMPersona/Friedman_2026_Recovering_e1196698.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--ntqr_llm.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_RecoveringLLMPersona/images/cover.webp",
+      "papers/2026_RecoveringLLMPersona/images/highlight-1.webp",
+      "papers/2026_RecoveringLLMPersona/images/highlight-2.webp",
+      "papers/2026_RecoveringLLMPersona/images/highlight-3.webp",
+      "papers/2026_RecoveringLLMPersona/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Recovering LLM-Persona Accuracies from Unlabeled Votes",
+      "caption": "Cover page",
+      "path": "papers/2026_RecoveringLLMPersona/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_RecoveringLLMPersona/images/highlight-1.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2026_RecoveringLLMPersona/images/highlight-2.webp",
+        "source_page": 12
+      },
+      {
+        "alt": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 13",
+        "caption": "Highlight figure · page 13",
+        "path": "papers/2026_RecoveringLLMPersona/images/highlight-3.webp",
+        "source_page": 13
+      },
+      {
+        "alt": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2026_RecoveringLLMPersona/images/highlight-4.webp",
+        "source_page": 14
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_RecoveringLLMPersona/images/cover.webp": "Cover page of Recovering LLM-Persona Accuracies from Unlabeled Votes",
+      "papers/2026_RecoveringLLMPersona/images/highlight-1.webp": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 7",
+      "papers/2026_RecoveringLLMPersona/images/highlight-2.webp": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 12",
+      "papers/2026_RecoveringLLMPersona/images/highlight-3.webp": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 13",
+      "papers/2026_RecoveringLLMPersona/images/highlight-4.webp": "Figure from Recovering LLM-Persona Accuracies from Unlabeled Votes, page 14"
+    },
+    "hashtags": [
+      "#Computational",
+      "#AlgebraicEvaluation",
+      "#NTQR",
+      "#UnsupervisedEvaluation"
+    ],
+    "implications": "Implication: For mistral:latest, unsupervised recovery matched authored-truth accuracies to a mean absolute error of 0.012, within the 0.102 sampling-noise floor.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Recovering%20LLM-Persona%20Accuracies%20from%20Unlabeled%20Votes%0A%0AAlgebraic%20%28NTQR%29%20evaluation%20infers%20how%20accurate%20a%20group%20of%20noisy%20classifiers%20was%20on%20a%20finite%20test%20using%20only%20their%20responses%20%E2%80%94%20no%20answer%20key.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecoveringLLMPersonaAccuracies152.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecoveringLLMPersonaAccuracies152.html",
+      "x": "https://twitter.com/intent/tweet?text=Recovering%20LLM-Persona%20Accuracies%20from%20Unlabeled%20Votes%0A%0AAlgebraic%20%28NTQR%29%20evaluation%20infers%20how%20accurate%20a%20group%20of%20noisy%20classifiers%20was%20on%20a%20finite%20test%20using%20only%20their%20responses%20%E2%80%94%20no%20answer%20key.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecoveringLLMPersonaAccuracies152.html"
+    },
+    "platforms": {
+      "bluesky": "Recovering LLM-Persona Accuracies from Unlabeled Votes\n\nAlgebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key.\n\nhttps://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html",
+      "linkedin": "Recovering LLM-Persona Accuracies from Unlabeled Votes\n\nAlgebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key. We test this end to end on real large language models. Three trader \"personas\" (optimistic, neutral, pessimistic), instantiated as system prompts, each make a binary bullish/bearish call on the same 64 market scenarios; we run the identical trio through six locally-hosted models via Ollama. For each model we recover per-persona, per-label accuracy with ErrorIndependentEvaluation (unsupervised) and score it against the authored ground truth (supervised), which is used only as a check.\n\nImplication: For mistral:latest, unsupervised recovery matched authored-truth accuracies to a mean absolute error of 0.012, within the 0.102 sampling-noise floor.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html\n\nCode: https://github.com/docxology/ntqr_llm",
+      "mastodon": "Recovering LLM-Persona Accuracies from Unlabeled Votes\n\nAlgebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key. We test this end to end on real large language models.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html\n\nCode: https://github.com/docxology/ntqr_llm",
+      "x": "Recovering LLM-Persona Accuracies from Unlabeled Votes\n\nAlgebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no…\n\nhttps://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html"
+    },
+    "post": "Recovering LLM-Persona Accuracies from Unlabeled Votes\n\nAlgebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key. We test this end to end on real large language models. Three trader \"personas\" (optimistic, neutral, pessimistic), instantiated as system prompts, each make a binary bullish/bearish call on the same 64 market scenarios; we run the identical trio through six locally-hosted models via Ollama. For each model we recover per-persona, per-label accuracy with ErrorIndependentEvaluation (unsupervised) and score it against the authored ground truth (supervised), which is used only as a check.\n\nImplication: For mistral:latest, unsupervised recovery matched authored-truth accuracies to a mean absolute error of 0.012, within the 0.102 sampling-noise floor.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html\n\nCode: https://github.com/docxology/ntqr_llm",
+    "short_post": "Recovering LLM-Persona Accuracies from Unlabeled Votes\n\nAlgebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key.\n\nhttps://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html",
+    "summary": "Algebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key. We test this end to end on real large language models. Three trader \"personas\" (optimistic, neutral, pessimistic), instantiated as system prompts, each make a binary bullish/bearish call on the same 64 market scenarios; we run the identical trio through six locally-hosted models via Ollama. For each model we recover per-persona, per-label accuracy with ErrorIndependentEvaluation (unsupervised) and score it against the authored ground truth (supervised), which is used only as a check."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "For mistral:latest, unsupervised recovery matched authored-truth accuracies to a mean absolute error of 0.012, within the 0.102 sampling-noise floor.",
+      "The algebra recovered a poor judge's accuracy without labels: the pessimist's true bullish accuracy of 0.57 was recovered as 0.59.",
+      "Inter-judge disagreement did not imply evaluability; what gated evaluation was whether every individual judge varied, not ensemble-level disagreement.",
+      "A label-free per-judge diagnostic (modal-vote fraction reaching 1.0) predicted exactly which models would be evaluable, before any solve.",
+      "Synthetic studies show the failure alarm catches anti-correlated judges but can miss positively-correlated errors, and the tie-break inverts near chance-level judges."
+    ],
+    "keywords": [
+      "algebraic evaluation",
+      "NTQR",
+      "unsupervised evaluation",
+      "evaluation on unlabeled data",
+      "LLM-as-judge",
+      "error-independent evaluation",
+      "ensemble evaluability",
+      "constant classifier",
+      "AI safety warning light",
+      "reproducible research",
+      "answer-key-free recovery",
+      "local large language models"
+    ],
+    "methods": [
+      "Three system-prompted trader personas as binary judges — Optimist, neutral and pessimist personas each make a bullish/bearish call on the same 64 authored market scenarios, run through six local models via Ollama.",
+      "Unsupervised NTQR ErrorIndependentEvaluation on vote counts — Recovers per-persona, per-label accuracy from unlabeled vote patterns only; authored truth is held out and used afterward to score recovery error.",
+      "Deliberately unbalanced 40/24 scenario deck — The answer key is set to prevalence 0.625 to avoid the evaluator's removable singularity at prevalence exactly 1/2.",
+      "Schema-constrained JSON vote collection — Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analysed.",
+      "Scenario bootstrap and deterministic synthetic-ensemble study — Bootstraps over scenarios for a CI on recovery MAE, and runs synthetic ensembles with known truth to test error scaling, correlated errors and tie-break failure."
+    ],
+    "related_software": [
+      "docxology/ntqr_llm"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026RecoveringLLMPersonaAccuracies152",
+    "doi": "10.5281/zenodo.20498699",
+    "doi_url": "https://doi.org/10.5281/zenodo.20498699",
+    "domain_name": "Computational",
+    "num": 152,
+    "title": "Recovering LLM-Persona Accuracies from Unlabeled Votes",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

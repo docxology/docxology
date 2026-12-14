@@ -1,0 +1,7 @@
+Federated inference and belief sharing
+
+This paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.
+
+Implication: With communication, the third agent resolved uncertainty about the subject's location by the third epoch, versus only after seeing it at the fifth epoch without communication.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html

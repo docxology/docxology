@@ -1,0 +1,7 @@
+Slides for Iris
+
+Some initial slides from today.
+
+Implication: The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html

@@ -106,9 +106,48 @@ SOFTWARE_CATALOG_INPUTS = (
 )
 WORK_DATE_INPUTS = ("data/work-publication-history.json", "papers/*/metadata.json")
 
+# Generated per-paper posting media and the social bundle projected from it.
+# The media writer also consumes the work-cover/work-figure manifests for
+# folders with no local PDF, so it runs once before those manifests are
+# refreshed and once after; the second pass is the fixed point.
+PAPER_MEDIA_INPUTS = (
+    "data/works.json",
+    "papers/paper_metadata.json",
+    "papers/*/metadata.json",
+    "papers/*/images/*",
+    "papers/*/*.[pP][dD][fF]",
+    "data/work-covers-manifest.json",
+    "data/work-figures-manifest.json",
+    "code/src/paper_media.py",
+    "code/orchestrators/build_paper_media.py",
+)
+PAPER_MEDIA_INPUTS_EXCLUDE = (
+    "papers/*/images/cover.webp",
+    "papers/*/images/highlight-*.webp",
+)
+PAPER_BUNDLE_INPUTS = (
+    "data/works.json",
+    "data/work-enrichment.json",
+    "data/software.json",
+    "data/publishing-status.json",
+    "papers/paper_metadata.json",
+    "papers/*/metadata.json",
+    "papers/*/social/images/manifest.json",
+    "data/work-covers-manifest.json",
+    "data/work-figures-manifest.json",
+    "code/src/paper_bundles.py",
+    "code/orchestrators/build_paper_bundles.py",
+)
+
 LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
     # In-place source projection: output bytes cannot also be cache inputs.
-    GenerationStep("public-source-links", "project_public_source_links.py", (), ("--check",), "Public inventory boundary for newly imported source links"),
+    GenerationStep(
+        "public-source-links",
+        "project_public_source_links.py",
+        (),
+        ("--check",),
+        "Public inventory boundary for newly imported source links",
+    ),
     # Bibliography table -> citation exports + works.json (pure renderer).
     GenerationStep(
         "export-bibliography",
@@ -124,6 +163,15 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "papers/*/source_evidence.json",
             "code/src/work_identifiers.py",
         ),
+    ),
+    GenerationStep(
+        "paper-media",
+        "build_paper_media.py",
+        ("--apply",),
+        ("--check",),
+        "Per-paper cover and highlight media",
+        PAPER_MEDIA_INPUTS,
+        PAPER_MEDIA_INPUTS_EXCLUDE,
     ),
     GenerationStep(
         "work-covers",
@@ -143,8 +191,19 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/orchestrators/build_work_covers.py",
         ),
     ),
+    GenerationStep(
+        "paper-media-final",
+        "build_paper_media.py",
+        ("--apply",),
+        ("--check",),
+        "Per-paper media fixed point after work covers",
+        PAPER_MEDIA_INPUTS,
+        PAPER_MEDIA_INPUTS_EXCLUDE,
+    ),
     # Bounded local previews of the same three figures each work page selects.
     # Work pages fall back to the exact GitHub raw URLs when a preview is absent.
+    # This runs after the media fixed point so generated cover/highlight assets
+    # are stable before their selection is recorded.
     GenerationStep(
         "work-figures",
         "build_work_figures.py",
@@ -159,6 +218,14 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/paper_gallery.py",
             "code/src/paper_artifacts.py",
         ),
+    ),
+    GenerationStep(
+        "paper-bundles",
+        "build_paper_bundles.py",
+        ("--apply",),
+        ("--check",),
+        "Per-work social posting bundles and aggregate",
+        PAPER_BUNDLE_INPUTS,
     ),
     # Full re-render of publications.html + publications-ld.json from the
     # curated table and template. This first pass may legally read
@@ -958,6 +1025,16 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
 
 EXCLUDED_OPERATIONS: tuple[ExcludedOperation, ...] = (
     ExcludedOperation(
+        "sync_paper_editions.py",
+        "network/source-custody",
+        "Audits local PDF editions and downloads missing reviewed remote primaries; network and source-custody review are not deterministic generation.",
+    ),
+    ExcludedOperation(
+        "post_social.py",
+        "delivery/manual-approval",
+        "Posts an approved social bundle to Bluesky or Mastodon; requires explicit user approval and credentials, and never runs in a generation chain.",
+    ),
+    ExcludedOperation(
         "audit_content_citations.py",
         "audit/network",
         "Read-only public content checks; optional reports and live external-link probes are deliberate audit operations.",
@@ -1382,7 +1459,8 @@ def step_input_fingerprint(
             capture_output=True,
             check=False,
             timeout=15,
-        stdin=subprocess.DEVNULL)
+            stdin=subprocess.DEVNULL,
+        )
     except OSError, subprocess.TimeoutExpired:
         return None
     if result.returncode:

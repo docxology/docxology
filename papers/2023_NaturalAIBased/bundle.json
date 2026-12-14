@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_NaturalAIBased/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_NaturalAIBased",
+    "pdf": "https://docxology.github.io/media/papers/2023_NaturalAIBased/12-11-2023_Natural_AI_Letter_v1.1.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_NaturalAIBased/images/cover.webp",
+      "papers/2023_NaturalAIBased/images/highlight-1.webp",
+      "papers/2023_NaturalAIBased/images/highlight-2.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
+      "caption": "Cover page",
+      "path": "papers/2023_NaturalAIBased/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2023_NaturalAIBased/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 4 of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
+        "caption": "Page screenshot · page 4",
+        "path": "papers/2023_NaturalAIBased/images/highlight-2.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_NaturalAIBased/images/cover.webp": "Cover page of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
+      "papers/2023_NaturalAIBased/images/highlight-1.webp": "Page 2 of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
+      "papers/2023_NaturalAIBased/images/highlight-2.webp": "Page 4 of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#AI",
+      "#Natural"
+    ],
+    "implications": "Implication: The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20Natural%20AI%20Based%20on%20The%20Science%20of%20Computational%20Physics%2C%20Biology%20and%20Neuroscience%3A%20Policy%20and%20Societal%20Significance%0A%0ALetter%20on%3A%20%22A%20Natural%20AI%20Based%20on%20The%20Science%20of%20Computational%20Physics%2C%20Biology%20and%20Neuroscience%3A%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023NaturalAIBasedScience135.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023NaturalAIBasedScience135.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20Natural%20AI%20Based%20on%20The%20Science%20of%20Computational%20Physics%2C%20Biology%20and%20Neuroscience%3A%20Policy%20and%20Societal%20Significance%0A%0ALetter%20on%3A%20%22A%20Natural%20AI%20Based%20on%20The%20Science%20of%20Computational%20Physics%2C%20Biology%20and%20Neuroscience%3A%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023NaturalAIBasedScience135.html"
+    },
+    "platforms": {
+      "bluesky": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\n\nLetter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience:…\n\nhttps://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html",
+      "linkedin": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\n\nLetter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\". v1 released on December 12, 2023.\n\nImplication: The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box.\n\nPaper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html",
+      "mastodon": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\n\nLetter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\". v1 released on December 12, 2023.\n\nPaper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html",
+      "x": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\n\nLetter on: \"A Natural AI Based on The Science of Computational Physics,…\n\nhttps://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html"
+    },
+    "post": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\n\nLetter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\". v1 released on December 12, 2023.\n\nImplication: The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box.\n\nPaper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html",
+    "short_post": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\n\nLetter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience:…\n\nhttps://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html",
+    "summary": "Letter on: \"A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance\". v1 released on December 12, 2023."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box.",
+      "The signatories argue that research in computational neuroscience, biology and physics supports a more nuanced and positive narrative of intelligence than AGI/existential-threat narratives.",
+      "The letter contends AI need not be monolithic or concentrated in Big Tech to be commercialized and regulated, anticipating distributed, biologically grounded intelligences on mobile devices.",
+      "The signatories call for a science-based understanding of AI's biological foundations to be given public voice and for interdisciplinary public workshops among legislators, regulators and other stakeholders."
+    ],
+    "keywords": [
+      "Active Inference",
+      "AI",
+      "Natural",
+      "Policy"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Clippinger, John",
+      "de Vries, Bert",
+      "Noveck, Beth",
+      "Fields, Chris",
+      "Slater, Cory",
+      "Friedman, Daniel Ari",
+      "Silbersweig, David A.",
+      "Lapenta, Francesco",
+      "Grimm, Holly",
+      "Emmett, Jeff",
+      "Shane, Joshua",
+      "Friston, Karl",
+      "Nkemnkia, Martin Nkafu",
+      "Brown, Matthew",
+      "Pirkowski, Matthew",
+      "Levin, Michael",
+      "Zargham, Michael",
+      "Tuan, Nguyen Anh",
+      "Achuthan, Krishnashree",
+      "Patterson, Thomas",
+      "David, Scott L.",
+      "Kehler, Thomas",
+      "Knight, Virginia Bleu",
+      "Nakayama, Yasuhide"
+    ],
+    "citation_key": "Friedman2023NaturalAIBasedScience135",
+    "doi": "10.5281/zenodo.10360056",
+    "doi_url": "https://doi.org/10.5281/zenodo.10360056",
+    "domain_name": "Computational",
+    "num": 135,
+    "title": "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2023
+  }
+}

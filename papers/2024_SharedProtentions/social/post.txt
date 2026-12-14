@@ -1,0 +1,7 @@
+Shared Protentions in Multi-Agent Active Inference
+
+We develop the concept of shared protentions—shared anticipatory states—in multi-agent Active Inference.
+
+Implication: Replacing the trivial interface with a hom over all agents' blankets yields agents that predict their own and companions' actions plus the environment's response, a starting point for formal theory of mind.
+
+Paper: https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAgent040.html

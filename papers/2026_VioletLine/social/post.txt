@@ -1,0 +1,9 @@
+The Violet Line: A Consent Ledger of Affected Parties
+
+Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.
+
+Implication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.
+
+Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
+
+Code: https://github.com/docxology/violet_line_public

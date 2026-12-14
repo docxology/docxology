@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2025_BevCycPositPrimitive/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_BevCycPositPrimitive",
+    "pdf": "https://docxology.github.io/media/papers/2025_BevCycPositPrimitive/bevcyc.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_BevCycPositPrimitive/images/cover.webp",
+      "papers/2025_BevCycPositPrimitive/images/highlight-1.webp",
+      "papers/2025_BevCycPositPrimitive/images/highlight-2.webp",
+      "papers/2025_BevCycPositPrimitive/images/highlight-3.webp",
+      "papers/2025_BevCycPositPrimitive/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of BevCyc - posit on primitive drivers of creatures",
+      "caption": "Cover page",
+      "path": "papers/2025_BevCycPositPrimitive/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from BevCyc - posit on primitive drivers of creatures, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2025_BevCycPositPrimitive/images/highlight-1.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Page 2 of BevCyc - posit on primitive drivers of creatures",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2025_BevCycPositPrimitive/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 5 of BevCyc - posit on primitive drivers of creatures",
+        "caption": "Page screenshot · page 5",
+        "path": "papers/2025_BevCycPositPrimitive/images/highlight-3.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Page 10 of BevCyc - posit on primitive drivers of creatures",
+        "caption": "Page screenshot · page 10",
+        "path": "papers/2025_BevCycPositPrimitive/images/highlight-4.webp",
+        "source_page": 10
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_BevCycPositPrimitive/images/cover.webp": "Cover page of BevCyc - posit on primitive drivers of creatures",
+      "papers/2025_BevCycPositPrimitive/images/highlight-1.webp": "Figure from BevCyc - posit on primitive drivers of creatures, page 5",
+      "papers/2025_BevCycPositPrimitive/images/highlight-2.webp": "Page 2 of BevCyc - posit on primitive drivers of creatures",
+      "papers/2025_BevCycPositPrimitive/images/highlight-3.webp": "Page 5 of BevCyc - posit on primitive drivers of creatures",
+      "papers/2025_BevCycPositPrimitive/images/highlight-4.webp": "Page 10 of BevCyc - posit on primitive drivers of creatures"
+    },
+    "hashtags": [
+      "#GeneticsBiomedical"
+    ],
+    "implications": "Implication: The authors posit that state–action–state triplets can be treated as state–state–state, deliberately blurring the state/action distinction.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=BevCyc%20-%20posit%20on%20primitive%20drivers%20of%20creatures%0A%0ABehavioralCycle%20%2F%20CYC%20%2F%20%E2%80%9C%20from%20epigenetic-sequence%20%2F%20epigenetic-cycle%E2%80%9D%20transcribed%20onto%20ROS-like%20%2F%20gymnasium%20like%20Nodes-of-action-sequence%3B%20but%20in%20actual%20essence%3B%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025BevCycPositPrimitiveDrivers131.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025BevCycPositPrimitiveDrivers131.html",
+      "x": "https://twitter.com/intent/tweet?text=BevCyc%20-%20posit%20on%20primitive%20drivers%20of%20creatures%0A%0ABehavioralCycle%20%2F%20CYC%20%2F%20%E2%80%9C%20from%20epigenetic-sequence%20%2F%20epigenetic-cycle%E2%80%9D%20transcribed%20onto%20ROS-like%20%2F%20gymnasium%20like%20Nodes-of-action-sequence%3B%20but%20in%20actual%20essence%3B%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025BevCycPositPrimitiveDrivers131.html"
+    },
+    "platforms": {
+      "bluesky": "BevCyc - posit on primitive drivers of creatures\n\nBehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence;…\n\nhttps://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html",
+      "linkedin": "BevCyc - posit on primitive drivers of creatures\n\nBehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so that they are decomposable Onto the lowest level (which is muscle tension %) “ BevCYC is a framework that implements a decomposable Chain of Node ( N – N – N ) Representing an Action Sequence / Concept Sequence That is based on the Epigenetic Cycle ideations.\n\nImplication: The authors posit that state–action–state triplets can be treated as state–state–state, deliberately blurring the state/action distinction.\n\nPaper: https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html",
+      "mastodon": "BevCyc - posit on primitive drivers of creatures\n\nBehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so that they are decomposable Onto the lowest level (which is muscle tension %) “ BevCYC is a framework that…\n\nPaper: https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html",
+      "x": "BevCyc - posit on primitive drivers of creatures\n\nBehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence;…\n\nhttps://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html"
+    },
+    "post": "BevCyc - posit on primitive drivers of creatures\n\nBehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so that they are decomposable Onto the lowest level (which is muscle tension %) “ BevCYC is a framework that implements a decomposable Chain of Node ( N – N – N ) Representing an Action Sequence / Concept Sequence That is based on the Epigenetic Cycle ideations.\n\nImplication: The authors posit that state–action–state triplets can be treated as state–state–state, deliberately blurring the state/action distinction.\n\nPaper: https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html",
+    "short_post": "BevCyc - posit on primitive drivers of creatures\n\nBehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence;…\n\nhttps://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html",
+    "summary": "BehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so that they are decomposable Onto the lowest level (which is muscle tension %) “ BevCYC is a framework that implements a decomposable Chain of Node ( N – N – N ) Representing an Action Sequence / Concept Sequence That is based on the Epigenetic Cycle ideations."
+  },
+  "structured": {
+    "domain_name": "Genetics & Biomedical",
+    "findings": [
+      "The authors posit that state–action–state triplets can be treated as state–state–state, deliberately blurring the state/action distinction.",
+      "The authors suggest a minimal 'silly cat' agent demonstrating only social-cortex logging and applying could be built in the near term.",
+      "The authors flag that the work is experimental and hypothesized, with later revision for proper active inference modeling contingent on technical help."
+    ],
+    "keywords": [],
+    "methods": [
+      "Decomposable chain of nodes (N–N–N) for action/concept sequences — Proposes BevCYC as a chain of empty nodes for action-context pairs, modeled on epigenetic-cycle ideas, representing action or concept sequences.",
+      "Hierarchical decomposition down to muscle tension % — Nodes are decomposed hierarchically until they resolve to a muscle tension percentage at the lowest level.",
+      "Shrinking $$$] / $$] / $] scaffold with interruption slots — Experiments with a scaffold whose earlier nodes have more slots (L) for interruption or vision/theme injection than later ones.",
+      "Worked sketch: cat food-seeking cycle (EpiFoodPlau) as ROS-style nodes — Illustrates the idea with a cat morning routine of chained triplets (wake–roam–sleep, roam–hunt–roam) treated as ROS nodes with completion checkpoints.",
+      "Proposed conversion node/table to robotics frameworks (BT, HTN, STRIPS) — Suggests converting BevCycles to behavior trees, HTNs, motor primitives or STRIPS planning by adding a conversion node and table."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "djuwidja, andrew",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2025BevCycPositPrimitiveDrivers131",
+    "doi": "10.5281/zenodo.14737075",
+    "doi_url": "https://doi.org/10.5281/zenodo.14737075",
+    "domain_name": "Genetics & Biomedical",
+    "num": 131,
+    "title": "BevCyc - posit on primitive drivers of creatures",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2025
+  }
+}

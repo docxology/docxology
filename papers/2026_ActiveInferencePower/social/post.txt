@@ -1,0 +1,9 @@
+Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings
+
+Statistical power is an investigator-facing operating characteristic of an adaptive-study design. Before simulation, the investigator fixes an agent-side model, evaluator-side process, testing setting, policy, and replication plan. Each embedded agent acts only on visible history; simulated hidden truth is retained for scoring. active_inference_power makes that conditional estimand inspectable.
+
+Implication: In the configured design, FWER-oriented procedures reached power 0.315–0.321 while FDR-oriented procedures reached 0.430–0.749, framed as the expected trade-off, not dominance.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite199.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_power

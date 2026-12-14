@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_autoresearch_project",
+    "full_text": "https://docxology.github.io/media/papers/2026_BoundedAutoResearchTiny/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_BoundedAutoResearchTiny",
+    "pdf": "https://docxology.github.io/media/papers/2026_BoundedAutoResearchTiny/Friedman_2026_Bounded_e07b6285.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_autoresearch_project.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_BoundedAutoResearchTiny/images/cover.webp",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-1.webp",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-2.webp",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-3.webp",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task",
+      "caption": "Cover page",
+      "path": "papers/2026_BoundedAutoResearchTiny/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_BoundedAutoResearchTiny/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_BoundedAutoResearchTiny/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_BoundedAutoResearchTiny/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_BoundedAutoResearchTiny/images/highlight-4.webp",
+        "source_page": 10
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_BoundedAutoResearchTiny/images/cover.webp": "Cover page of Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-1.webp": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 1",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-2.webp": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 1",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-3.webp": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 8",
+      "papers/2026_BoundedAutoResearchTiny/images/highlight-4.webp": "Figure from Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task, page 10"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Autoresearch",
+      "#ReproducibleResearch",
+      "#MachineLearningBenchmark"
+    ],
+    "implications": "Implication: The loop selected exp-mlp-tanh-64 after evaluating 4 of 5 proposed candidates, raising test accuracy from the 82.6% baseline to 89.4%.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Bounded%20AutoResearch%20for%20a%20Tiny%20Reproducible%20Machine-Learning%20Task%0A%0AThis%20paper%20presents%20Deterministic%20bounded%20AutoResearch%20for%20a%20small%20MNIST%20neural-network%20task%2C%20a%20public%20template%20exemplar%20that%20turns%20an%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BoundedAutoResearchTinyReproducible120.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BoundedAutoResearchTinyReproducible120.html",
+      "x": "https://twitter.com/intent/tweet?text=Bounded%20AutoResearch%20for%20a%20Tiny%20Reproducible%20Machine-Learning%20Task%0A%0AThis%20paper%20presents%20Deterministic%20bounded%20AutoResearch%20for%20a%20small%20MNIST%20neural-network%20task%2C%20a%20public%20template%20exemplar%20that%20turns%20an%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BoundedAutoResearchTinyReproducible120.html"
+    },
+    "platforms": {
+      "bluesky": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task\n\nThis paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template exemplar that turns an…\n\nhttps://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html",
+      "linkedin": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task\n\nThis paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template exemplar that turns an AutoResearch loop into ordinary reproducible research infrastructure. The case study is intentionally small but concrete: 2000 training and 500 test images from MNIST handwritten digit database are evaluated by the bounded small MNIST neural-network classification loop. The run evaluates 4 of 5 proposed candidates including Tiny patch-attention classifier, selects exp-mlp-tanh-64 (MLP 50890 parameters), and improves test_accuracy from (6.8% absolute change). The validated diagnostic layer reports macro F1 89.4%, bootstrap accuracy interval 86.4% to 92.0%, Brier score 0.161 negative log likelihood 0.361, top-2 accuracy 95.6%, and exact McNemar p-value 0.000.\n\nImplication: The loop selected exp-mlp-tanh-64 after evaluating 4 of 5 proposed candidates, raising test accuracy from the 82.6% baseline to 89.4%.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html\n\nCode: https://github.com/docxology/template_autoresearch_project",
+      "mastodon": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task\n\nThis paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template exemplar that turns an AutoResearch loop into ordinary reproducible research infrastructure.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html\n\nCode: https://github.com/docxology/template_autoresearch_project",
+      "x": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task\n\nThis paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template…\n\nhttps://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html"
+    },
+    "post": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task\n\nThis paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template exemplar that turns an AutoResearch loop into ordinary reproducible research infrastructure. The case study is intentionally small but concrete: 2000 training and 500 test images from MNIST handwritten digit database are evaluated by the bounded small MNIST neural-network classification loop. The run evaluates 4 of 5 proposed candidates including Tiny patch-attention classifier, selects exp-mlp-tanh-64 (MLP 50890 parameters), and improves test_accuracy from (6.8% absolute change). The validated diagnostic layer reports macro F1 89.4%, bootstrap accuracy interval 86.4% to 92.0%, Brier score 0.161 negative log likelihood 0.361, top-2 accuracy 95.6%, and exact McNemar p-value 0.000.\n\nImplication: The loop selected exp-mlp-tanh-64 after evaluating 4 of 5 proposed candidates, raising test accuracy from the 82.6% baseline to 89.4%.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html\n\nCode: https://github.com/docxology/template_autoresearch_project",
+    "short_post": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task\n\nThis paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template exemplar that turns an…\n\nhttps://danielarifriedman.com/works/Friedman2026BoundedAutoResearchTinyReproducible120.html",
+    "summary": "This paper presents Deterministic bounded AutoResearch for a small MNIST neural-network task, a public template exemplar that turns an AutoResearch loop into ordinary reproducible research infrastructure. The case study is intentionally small but concrete: 2000 training and 500 test images from MNIST handwritten digit database are evaluated by the bounded small MNIST neural-network classification loop. The run evaluates 4 of 5 proposed candidates including Tiny patch-attention classifier, selects exp-mlp-tanh-64 (MLP 50890 parameters), and improves test_accuracy from (6.8% absolute change). The validated diagnostic layer reports macro F1 89.4%, bootstrap accuracy interval 86.4% to 92.0%, Brier score 0.161 negative log likelihood 0.361, top-2 accuracy 95.6%, and exact McNemar p-value 0.000."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The loop selected exp-mlp-tanh-64 after evaluating 4 of 5 proposed candidates, raising test accuracy from the 82.6% baseline to 89.4%.",
+      "Diagnostics report macro F1 of 89.4%, a bootstrap accuracy interval of 86.4% to 92.0%, and top-2 accuracy of 95.6%.",
+      "The selected candidate was top-ranked in 72.5% of deterministic bootstrap resamples, with exp-mlp-relu-32 as runner-up.",
+      "The local security attestation passed with 0 checksum mismatches, and readiness passed with review gates deferred to a human.",
+      "The paper states its contribution is not a new MNIST classifier but a template showing bounded AutoResearch run through a reproducible-paper lifecycle."
+    ],
+    "keywords": [
+      "autoresearch",
+      "reproducible research",
+      "machine learning benchmark",
+      "artifact readiness",
+      "human review",
+      "local artifact integrity"
+    ],
+    "methods": [
+      "Offline MNIST subset: 2000 train / 500 test images, seed 20260525 — Uses a committed, class-balanced local MNIST subset with recorded provenance hashes; no data are downloaded at runtime.",
+      "Bounded candidate search over MLP, softmax, nearest-centroid, patch-attention — Evaluates at most 4 configured candidates against a nearest-centroid baseline, choosing by test accuracy with deterministic tie-breaks.",
+      "Seven-stage AutoResearch pipeline with file-backed ledgers — Runs 7 configured stages, writing proposal, candidate, run, phase and review ledgers that hydrate manuscript variables.",
+      "Safety controls: proposal-only autonomy, no LLM calls, deferred review — Defaults to proposal_only autonomy, records 0 LLM calls and no cost, never executes generated code, and leaves publication approval to a human.",
+      "Statistical diagnostics: Wilson intervals, bootstrap, McNemar, calibration — Reports Wilson score intervals, deterministic bootstrap intervals, paired discordance tests, Brier score and negative log likelihood."
+    ],
+    "related_software": [
+      "docxology/template_autoresearch_project"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026BoundedAutoResearchTinyReproducible120",
+    "doi": "10.5281/zenodo.20417016",
+    "doi_url": "https://doi.org/10.5281/zenodo.20417016",
+    "domain_name": "Computational",
+    "num": 120,
+    "title": "Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

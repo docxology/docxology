@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/bond",
+    "full_text": "https://docxology.github.io/media/papers/2026_PROJECTBONDSpecial/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_PROJECTBONDSpecial",
+    "pdf": "https://docxology.github.io/media/papers/2026_PROJECTBONDSpecial/bond-manuscript_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--bond.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_PROJECTBONDSpecial/images/cover.webp",
+      "papers/2026_PROJECTBONDSpecial/images/highlight-1.webp",
+      "papers/2026_PROJECTBONDSpecial/images/highlight-2.webp",
+      "papers/2026_PROJECTBONDSpecial/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of PROJECT BOND — The Special-Agent Operations Compendium",
+      "caption": "Cover page",
+      "path": "papers/2026_PROJECTBONDSpecial/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of PROJECT BOND — The Special-Agent Operations Compendium",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_PROJECTBONDSpecial/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 181 of PROJECT BOND — The Special-Agent Operations Compendium",
+        "caption": "Page screenshot · page 181",
+        "path": "papers/2026_PROJECTBONDSpecial/images/highlight-2.webp",
+        "source_page": 181
+      },
+      {
+        "alt": "Page 362 of PROJECT BOND — The Special-Agent Operations Compendium",
+        "caption": "Page screenshot · page 362",
+        "path": "papers/2026_PROJECTBONDSpecial/images/highlight-3.webp",
+        "source_page": 362
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_PROJECTBONDSpecial/images/cover.webp": "Cover page of PROJECT BOND — The Special-Agent Operations Compendium",
+      "papers/2026_PROJECTBONDSpecial/images/highlight-1.webp": "Page 2 of PROJECT BOND — The Special-Agent Operations Compendium",
+      "papers/2026_PROJECTBONDSpecial/images/highlight-2.webp": "Page 181 of PROJECT BOND — The Special-Agent Operations Compendium",
+      "papers/2026_PROJECTBONDSpecial/images/highlight-3.webp": "Page 362 of PROJECT BOND — The Special-Agent Operations Compendium"
+    },
+    "hashtags": [
+      "#Computational",
+      "#SoftwareSuite",
+      "#SpecialAgentOperations",
+      "#JamesBond"
+    ],
+    "implications": "Implication: The aggregate gate ran pytest with a 90% coverage floor over the fleet and the compendium: 33 rows measured, all passing.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=PROJECT%20BOND%20%E2%80%94%20The%20Special-Agent%20Operations%20Compendium%0A%0APROJECT%20BOND%20is%20a%20fleet%20of%2033%20independent%20software%20packages%20%E2%80%94%2027%20film%20packages%2C%20one%20per%20James%20Bond%20motion%20picture%2C%20plus%206%20mission-infrastructure%20packages%20%28a%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PROJECTBONDSpecialAgent208.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PROJECTBONDSpecialAgent208.html",
+      "x": "https://twitter.com/intent/tweet?text=PROJECT%20BOND%20%E2%80%94%20The%20Special-Agent%20Operations%20Compendium%0A%0APROJECT%20BOND%20is%20a%20fleet%20of%2033%20independent%20software%20packages%20%E2%80%94%2027%20film%20packages%2C%20one%20per%20James%20Bond%20motion%20picture%2C%20plus%206%20mission-infrastructure%20packages%20%28a%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PROJECTBONDSpecialAgent208.html"
+    },
+    "platforms": {
+      "bluesky": "PROJECT BOND — The Special-Agent Operations Compendium\n\nPROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a…\n\nhttps://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html",
+      "linkedin": "PROJECT BOND — The Special-Agent Operations Compendium\n\nPROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a Q-branch utilities layer, a frozen mission protocol, mission control, an orchestrator, a front-door CLI, and fleet operations). Each film package implements, as real tested algorithms, the concepts of its film: radiation forensics for Dr No, gold-market cornering for Goldfinger, orbital-EMP modeling for GoldenEye, DNA-targeted bioweapon countermeasure modeling for No Time to Die. The public source repository for the suite and this manuscript is. The repository will carry the source history, reproducibility instructions, generated release artifacts, and the cross-linked Zenodo record for this publication.\n\nImplication: The aggregate gate ran pytest with a 90% coverage floor over the fleet and the compendium: 33 rows measured, all passing.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html\n\nCode: https://github.com/docxology/bond",
+      "mastodon": "PROJECT BOND — The Special-Agent Operations Compendium\n\nPROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a Q-branch utilities layer, a frozen mission protocol, mission control, an orchestrator, a front-door CLI, and fleet operations).\n\nPaper: https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html\n\nCode: https://github.com/docxology/bond",
+      "x": "PROJECT BOND — The Special-Agent Operations Compendium\n\nPROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6…\n\nhttps://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html"
+    },
+    "post": "PROJECT BOND — The Special-Agent Operations Compendium\n\nPROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a Q-branch utilities layer, a frozen mission protocol, mission control, an orchestrator, a front-door CLI, and fleet operations). Each film package implements, as real tested algorithms, the concepts of its film: radiation forensics for Dr No, gold-market cornering for Goldfinger, orbital-EMP modeling for GoldenEye, DNA-targeted bioweapon countermeasure modeling for No Time to Die. The public source repository for the suite and this manuscript is. The repository will carry the source history, reproducibility instructions, generated release artifacts, and the cross-linked Zenodo record for this publication.\n\nImplication: The aggregate gate ran pytest with a 90% coverage floor over the fleet and the compendium: 33 rows measured, all passing.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html\n\nCode: https://github.com/docxology/bond",
+    "short_post": "PROJECT BOND — The Special-Agent Operations Compendium\n\nPROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a…\n\nhttps://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html",
+    "summary": "PROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a Q-branch utilities layer, a frozen mission protocol, mission control, an orchestrator, a front-door CLI, and fleet operations). Each film package implements, as real tested algorithms, the concepts of its film: radiation forensics for Dr No, gold-market cornering for Goldfinger, orbital-EMP modeling for GoldenEye, DNA-targeted bioweapon countermeasure modeling for No Time to Die. The public source repository for the suite and this manuscript is. The repository will carry the source history, reproducibility instructions, generated release artifacts, and the cross-linked Zenodo record for this publication."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The aggregate gate ran pytest with a 90% coverage floor over the fleet and the compendium: 33 rows measured, all passing.",
+      "Run over deterministic reference providers, the cross-film mission OPERATION_OMNIBUS executed 6 plan steps (goldfinger, goldeneye, no_time_to_die) and closed with an all-verdicts PASS.",
+      "Two independent fresh runs of OPERATION_OMNIBUS produced byte-identical reports, manifests, checkpoints, outcomes and provenance files.",
+      "An interrupted run resumed from its last completed step and produced a report byte-identical to a fresh run.",
+      "In the Dr. No (CRAB KEY) package's deterministic scenario, both injected isotopes were recovered among the top identifications."
+    ],
+    "keywords": [
+      "software suite",
+      "special agent operations",
+      "James Bond",
+      "reproducible research",
+      "mission protocol",
+      "compendium"
+    ],
+    "methods": [
+      "33-package software fleet: 27 film packages plus 6 infrastructure packages — Each James Bond film gets a standalone package implementing its concepts as tested algorithms; six packages supply shared utilities, protocol, control, orchestration, CLI and ops.",
+      "Clean-copied template scaffold with a shared quality bar — One template_code_project scaffold was copied into 33 packages, each with deterministic cores, no mocks, and >=90% line+branch coverage.",
+      "Frozen MissionProvider protocol (brief/recon/plan/execute/debrief) — bond-api freezes a five-phase mission contract that every film package implements and the orchestrator discovers.",
+      "Generated compendium importing each package's full manuscript — A script imports and token-hydrates every package manuscript, figures and references into one combined PDF and unified bibliography.",
+      "Example film model (Dr. No): gamma-spectrum ID, Gaussian plume, threat bands — The CRAB KEY chapter couples isotope identification on a 10-isotope line library, Pasquill-Gifford plume dispersion and a 5-band island threat assessor."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026PROJECTBONDSpecialAgent208",
+    "doi": "10.5281/zenodo.21843592",
+    "doi_url": "https://doi.org/10.5281/zenodo.21843592",
+    "domain_name": "Computational",
+    "num": 208,
+    "title": "PROJECT BOND — The Special-Agent Operations Compendium",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

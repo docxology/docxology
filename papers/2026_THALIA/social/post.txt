@@ -1,0 +1,9 @@
+THALIA: Typed Harness with Analytical Lexical-Integrated Architecture
+
+THALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks. The deterministic results are finite diagnostic evidence; model-quality, integrity-advantage, and production-readiness claims remain separately gated.
+
+Implication: On the fixed 6-example diagnostic set the default configuration reaches composite 0.621 (token-F1 0.477, citation-support proxy 0.830, efficiency 0.854).
+
+Paper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html
+
+Code: https://github.com/docxology/thalia

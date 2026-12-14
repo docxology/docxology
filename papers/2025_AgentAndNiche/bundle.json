@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/mhh",
+    "full_text": "https://docxology.github.io/media/papers/2025_AgentAndNiche/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_AgentAndNiche",
+    "pdf": "https://docxology.github.io/media/papers/2025_AgentAndNiche/2025_AgentAndNiche.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--mhh.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_AgentAndNiche/images/cover.webp",
+      "papers/2025_AgentAndNiche/images/highlight-1.webp",
+      "papers/2025_AgentAndNiche/images/highlight-2.webp",
+      "papers/2025_AgentAndNiche/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Synthesis of Agent and Niche",
+      "caption": "Cover page",
+      "path": "papers/2025_AgentAndNiche/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Synthesis of Agent and Niche",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2025_AgentAndNiche/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 23 of Synthesis of Agent and Niche",
+        "caption": "Page screenshot · page 23",
+        "path": "papers/2025_AgentAndNiche/images/highlight-2.webp",
+        "source_page": 23
+      },
+      {
+        "alt": "Page 46 of Synthesis of Agent and Niche",
+        "caption": "Page screenshot · page 46",
+        "path": "papers/2025_AgentAndNiche/images/highlight-3.webp",
+        "source_page": 46
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_AgentAndNiche/images/cover.webp": "Cover page of Synthesis of Agent and Niche",
+      "papers/2025_AgentAndNiche/images/highlight-1.webp": "Page 2 of Synthesis of Agent and Niche",
+      "papers/2025_AgentAndNiche/images/highlight-2.webp": "Page 23 of Synthesis of Agent and Niche",
+      "papers/2025_AgentAndNiche/images/highlight-3.webp": "Page 46 of Synthesis of Agent and Niche"
+    },
+    "hashtags": [
+      "#ArtSynergetics",
+      "#WilliamBlake",
+      "#MarriageOfHeavenAndHell",
+      "#EcologicalPsychology"
+    ],
+    "implications": "Implication: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Synthesis%20of%20Agent%20and%20Niche%0A%0AThis%20paper%20enacts%20a%20computational%20juxtaposition%20between%20William%20Blake%27s%201790%20illuminated%20poem%20%22The%20Marriage%20of%20Heaven%20and%20Hell%22%2C%20and%20a%20personal-poetic%20perspective%20on%20ecological%20psychology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SynthesisAgentNiche021.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SynthesisAgentNiche021.html",
+      "x": "https://twitter.com/intent/tweet?text=Synthesis%20of%20Agent%20and%20Niche%0A%0AThis%20paper%20enacts%20a%20computational%20juxtaposition%20between%20William%20Blake%27s%201790%20illuminated%20poem%20%22The%20Marriage%20of%20Heaven%20and%20Hell%22%2C%20and%20a%20personal-poetic%20perspective%20on%20ecological%20psychology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SynthesisAgentNiche021.html"
+    },
+    "platforms": {
+      "bluesky": "Synthesis of Agent and Niche\n\nThis paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology.\n\nhttps://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html",
+      "linkedin": "Synthesis of Agent and Niche\n\nThis paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake's insight — \"Without contraries is no progression\" — in its very architecture. The left column (\"Synthesis of Agent and Niche\") transposes Blake's prophetic vision into the mathematical language of free energy principle, active inference, biosemiotics, and niche construction, revealing how poetic intuitions about Energy versus Reason, body versus soul, and heaven versus hell prefigure modern understandings of embodied cognition, self-organizing systems, and the thermodynamic imperatives driving bio-cultural evolution. The right column preserves Blake's original text, creating a stereoscopic, or duck-rabbit, minimum-2 effect where the 18th- and 21st-century perspectives textographically illuminate each other, rendering the other newly legible through their juxtaposition.\n\nImplication: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html\n\nCode: https://github.com/docxology/mhh",
+      "mastodon": "Synthesis of Agent and Niche\n\nThis paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake's insight — \"Without contraries is no progression\" — in its very architecture.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html\n\nCode: https://github.com/docxology/mhh",
+      "x": "Synthesis of Agent and Niche\n\nThis paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on…\n\nhttps://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html"
+    },
+    "post": "Synthesis of Agent and Niche\n\nThis paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake's insight — \"Without contraries is no progression\" — in its very architecture. The left column (\"Synthesis of Agent and Niche\") transposes Blake's prophetic vision into the mathematical language of free energy principle, active inference, biosemiotics, and niche construction, revealing how poetic intuitions about Energy versus Reason, body versus soul, and heaven versus hell prefigure modern understandings of embodied cognition, self-organizing systems, and the thermodynamic imperatives driving bio-cultural evolution.\n\nImplication: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html\n\nCode: https://github.com/docxology/mhh",
+    "short_post": "Synthesis of Agent and Niche\n\nThis paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology.\n\nhttps://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html",
+    "summary": "This paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem \"The Marriage of Heaven and Hell\", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake's insight — \"Without contraries is no progression\" — in its very architecture. The left column (\"Synthesis of Agent and Niche\") transposes Blake's prophetic vision into the mathematical language of free energy principle, active inference, biosemiotics, and niche construction, revealing how poetic intuitions about Energy versus Reason, body versus soul, and heaven versus hell prefigure modern understandings of embodied cognition, self-organizing systems, and the thermodynamic imperatives driving bio-cultural evolution. The right column preserves Blake's original text, creating a stereoscopic, or duck-rabbit, minimum-2 effect where the 18th- and 21st-century perspectives textographically illuminate each other, rendering the other newly legible through their juxtaposition."
+  },
+  "structured": {
+    "domain_name": "Art & Synergetics",
+    "findings": [
+      "The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.",
+      "It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate.",
+      "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems."
+    ],
+    "keywords": [
+      "William Blake",
+      "Marriage of Heaven and Hell",
+      "ecological psychology",
+      "Active Inference",
+      "Synergetics",
+      "contraries",
+      "predictive processing",
+      "Markov blankets",
+      "visionary epistemology",
+      "art-science synthesis"
+    ],
+    "methods": [
+      "Section-by-section dialogue between Blake's text and ecological-psychology prose — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.",
+      "Paraphrastic rewriting of Blake's lines in information-theoretic vocabulary — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.",
+      "Self-declared speculative epistemic status — The author labels the work's epistemic status 'Definitely Speculative & Claude 4.5-pilled', framing it as speculative rather than empirical."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2025SynthesisAgentNiche021",
+    "doi": "10.5281/zenodo.17235137",
+    "doi_url": "https://doi.org/10.5281/zenodo.17235137",
+    "domain_name": "Art & Synergetics",
+    "num": 21,
+    "title": "Synthesis of Agent and Niche",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2025
+  }
+}

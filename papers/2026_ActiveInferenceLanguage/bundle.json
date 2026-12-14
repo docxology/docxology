@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/active_inference_language_model",
+    "full_text": "https://docxology.github.io/media/papers/2026_ActiveInferenceLanguage/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceLanguage",
+    "pdf": "https://docxology.github.io/media/papers/2026_ActiveInferenceLanguage/Active_Inference_Language_Model_1.0.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--active_inference_language_model.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ActiveInferenceLanguage/images/cover.webp",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-1.webp",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-2.webp",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-3.webp",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+      "caption": "Cover page",
+      "path": "papers/2026_ActiveInferenceLanguage/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_ActiveInferenceLanguage/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_ActiveInferenceLanguage/images/highlight-2.webp",
+        "source_page": 16
+      },
+      {
+        "alt": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 19",
+        "caption": "Highlight figure · page 19",
+        "path": "papers/2026_ActiveInferenceLanguage/images/highlight-3.webp",
+        "source_page": 19
+      },
+      {
+        "alt": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 20",
+        "caption": "Highlight figure · page 20",
+        "path": "papers/2026_ActiveInferenceLanguage/images/highlight-4.webp",
+        "source_page": 20
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ActiveInferenceLanguage/images/cover.webp": "Cover page of Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-1.webp": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 1",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-2.webp": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 16",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-3.webp": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 19",
+      "papers/2026_ActiveInferenceLanguage/images/highlight-4.webp": "Figure from Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method, page 20"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#GNN"
+    ],
+    "implications": "Implication: On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20Language%20Model%3A%20A%20Fully%20Explicit%20Discrete%20Language%20System%20and%20a%20Gate-Audit%20Method%0A%0ALanguage%20offers%20a%20testbed%20for%20cognitive%20models%20that%20connect%20uncertain%20perception%20structured%20representations%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceLanguageModel231.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceLanguageModel231.html",
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20Language%20Model%3A%20A%20Fully%20Explicit%20Discrete%20Language%20System%20and%20a%20Gate-Audit%20Method%0A%0ALanguage%20offers%20a%20testbed%20for%20cognitive%20models%20that%20connect%20uncertain%20perception%20structured%20representations%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceLanguageModel231.html"
+    },
+    "platforms": {
+      "bluesky": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method\n\nLanguage offers a testbed for cognitive models that connect uncertain perception structured representations and…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html",
+      "linkedin": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method\n\nLanguage offers a testbed for cognitive models that connect uncertain perception structured representations and goal-directed action. AILM (Active Inference Language Model) explores this connection through explicit discrete generative models implemented in pymdp. Its six linguistic levels represent letters, phonemes, words, case roles, sentence types and document position. Conditional probabilities, preferences, habits and policy precision have declared meanings and inspectable parameter sources.\n\nImplication: On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html\n\nCode: https://github.com/ActiveInferenceInstitute/active_inference_language_model",
+      "mastodon": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method\n\nLanguage offers a testbed for cognitive models that connect uncertain perception structured representations and goal-directed action.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html\n\nCode: https://github.com/ActiveInferenceInstitute/active_inference_language_model",
+      "x": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method\n\nLanguage offers a testbed for cognitive models that connect uncertain perception structured…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html"
+    },
+    "post": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method\n\nLanguage offers a testbed for cognitive models that connect uncertain perception structured representations and goal-directed action. AILM (Active Inference Language Model) explores this connection through explicit discrete generative models implemented in pymdp. Its six linguistic levels represent letters, phonemes, words, case roles, sentence types and document position. Conditional probabilities, preferences, habits and policy precision have declared meanings and inspectable parameter sources.\n\nImplication: On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html\n\nCode: https://github.com/ActiveInferenceInstitute/active_inference_language_model",
+    "short_post": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method\n\nLanguage offers a testbed for cognitive models that connect uncertain perception structured representations and…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html",
+    "summary": "Language offers a testbed for cognitive models that connect uncertain perception structured representations and goal-directed action. AILM (Active Inference Language Model) explores this connection through explicit discrete generative models implemented in pymdp. Its six linguistic levels represent letters, phonemes, words, case roles, sentence types and document position. Conditional probabilities, preferences, habits and policy precision have declared meanings and inspectable parameter sources."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.",
+      "Decoder equivalence passes with zero disagreements across the checked 13,224 of 42,820 held-out positions, while full-stream closed-vocabulary word loss stays infinite due to out-of-vocabulary tokens receiving zero probability.",
+      "At the clause level, the case-only ablation fails its bigram-order gate over punctuation-typed sentences, illustrating that named linguistic state labels do not self-validate without controlled ablation."
+    ],
+    "keywords": [
+      "active inference",
+      "Generalized Notation Notation",
+      "GNN",
+      "pymdp",
+      "discrete state space",
+      "language model",
+      "computational linguistics",
+      "hidden Markov model",
+      "gate audit",
+      "reproducibility"
+    ],
+    "methods": [
+      "Six-level discrete Active Inference generative model in GNN and pymdp — Specifies explicit discrete probability, preference, habit, and policy-precision tensors in Generalized Notation Notation (GNN) executed via pymdp across letter, phoneme, word, case-role, clause, and document-position levels without neural embeddings or transformers.",
+      "Gate-audit verification with trivial baselines, comparators, and broken controls — Evaluates thresholds against uniform/unigram rungs, typed comparators, and broken variants, and checks pymdp inference against a closed-form NumPy Markov oracle across a bounded held-out subset."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ActiveInferenceLanguageModel231",
+    "doi": "10.5281/zenodo.22409418",
+    "doi_url": "https://doi.org/10.5281/zenodo.22409418",
+    "domain_name": "Computational",
+    "num": 231,
+    "title": "Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

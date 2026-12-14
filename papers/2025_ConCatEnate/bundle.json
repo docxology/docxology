@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2025_ConCatEnate/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_ConCatEnate",
+    "pdf": "https://docxology.github.io/media/papers/2025_ConCatEnate/0125cat.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_ConCatEnate/images/cover.webp",
+      "papers/2025_ConCatEnate/images/highlight-1.webp",
+      "papers/2025_ConCatEnate/images/highlight-2.webp",
+      "papers/2025_ConCatEnate/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Con-cat-enate: emulation of Cat Hippocampus",
+      "caption": "Cover page",
+      "path": "papers/2025_ConCatEnate/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2025_ConCatEnate/images/highlight-1.webp",
+        "source_page": 12
+      },
+      {
+        "alt": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 60",
+        "caption": "Highlight figure · page 60",
+        "path": "papers/2025_ConCatEnate/images/highlight-2.webp",
+        "source_page": 60
+      },
+      {
+        "alt": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 61",
+        "caption": "Highlight figure · page 61",
+        "path": "papers/2025_ConCatEnate/images/highlight-3.webp",
+        "source_page": 61
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_ConCatEnate/images/cover.webp": "Cover page of Con-cat-enate: emulation of Cat Hippocampus",
+      "papers/2025_ConCatEnate/images/highlight-1.webp": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 12",
+      "papers/2025_ConCatEnate/images/highlight-2.webp": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 60",
+      "papers/2025_ConCatEnate/images/highlight-3.webp": "Figure from Con-cat-enate: emulation of Cat Hippocampus, page 61"
+    },
+    "hashtags": [
+      "#Computational"
+    ],
+    "implications": "Implication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Con-cat-enate%3A%20emulation%20of%20Cat%20Hippocampus%0A%0AUpdated%20added%20a%20number%20of%20pages%20at%20the%20start%20%28from%20page%202%29%20that%20describes%20the%20entire%20system%20and%20whats%20missing%20apologies%20for%20not%20giving%20this%20overview%20of%20what%20would%20happen%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnateEmulation129.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnateEmulation129.html",
+      "x": "https://twitter.com/intent/tweet?text=Con-cat-enate%3A%20emulation%20of%20Cat%20Hippocampus%0A%0AUpdated%20added%20a%20number%20of%20pages%20at%20the%20start%20%28from%20page%202%29%20that%20describes%20the%20entire%20system%20and%20whats%20missing%20apologies%20for%20not%20giving%20this%20overview%20of%20what%20would%20happen%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnateEmulation129.html"
+    },
+    "platforms": {
+      "bluesky": "Con-cat-enate: emulation of Cat Hippocampus\n\nUpdated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen…\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html",
+      "linkedin": "Con-cat-enate: emulation of Cat Hippocampus\n\nUpdated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems as mentioned; and thus imply… Con-cat-enate: emulation of Cat Hippocampus is a Paper in the Computational domain.\n\nImplication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html",
+      "mastodon": "Con-cat-enate: emulation of Cat Hippocampus\n\nUpdated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems…\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html",
+      "x": "Con-cat-enate: emulation of Cat Hippocampus\n\nUpdated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of…\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html"
+    },
+    "post": "Con-cat-enate: emulation of Cat Hippocampus\n\nUpdated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems as mentioned; and thus imply… Con-cat-enate: emulation of Cat Hippocampus is a Paper in the Computational domain.\n\nImplication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html",
+    "short_post": "Con-cat-enate: emulation of Cat Hippocampus\n\nUpdated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen…\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html",
+    "summary": "Updated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems as mentioned; and thus imply… Con-cat-enate: emulation of Cat Hippocampus is a Paper in the Computational domain."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.",
+      "They list missing components, including sim, CYC and chem tables, the CYC modulator (a process reward model), a trigger table and a sim resolver.",
+      "The authors argue a process reward model is critical: without it, it would be impossible to check which route or CYC completion was better.",
+      "The authors flag as untested whether the proposed decreasing-slot protocol for breaking down CYCs is valid or runs smoothly."
+    ],
+    "keywords": [],
+    "methods": [
+      "Independent vision-processing modules (Scanning Trio, Track Trio) — Proposes organ-like modules (modScan/modLoc/modNav for maps, points, routes; modWatch/modLook/modTude for shading, attention, tests) that process vision input and publish triggers.",
+      "Chempool emulation of accumulated chemicals/hormones — Uses chempool nodes attached to modules to tally stacked chemical notations (e.g. STRESS^, #ERROR) that time and combine trigger initiation.",
+      "CYC drivers decomposed into |n| slots by a CYC modulator — Epigenetic-emulation CYC drivers (e.g. WAKE-HAPPY-WAKE) are split into six-slot blocks force-filled from priority tables set by the CYC modulator, then resolved.",
+      "modStream trigger grading into themes, latches and simulations — Triggers from the vision trios (and CYCs) are graded by modStream into themes and latches (simulations), which modLatch resolves into updates.",
+      "Planned DEMO 0.01 with hardcoded CYCs and simulations — Proposes a demo that handwrites 11 CYCs and a simple map simulation, 'cheats' the PRM step, and shows chem accumulation and trigger selection without learning."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Djuwidja, Andrew",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2025ConCatEnateEmulation129",
+    "doi": "10.5281/zenodo.13626536",
+    "doi_url": "https://doi.org/10.5281/zenodo.13626536",
+    "domain_name": "Computational",
+    "num": 129,
+    "title": "Con-cat-enate: emulation of Cat Hippocampus",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2025
+  }
+}

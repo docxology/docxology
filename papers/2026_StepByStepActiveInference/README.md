@@ -42,7 +42,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24664984](https://doi.org/10.5281/zenodo.24664984)
 - Artifact DOI: [10.5281/zenodo.24664985](https://doi.org/10.5281/zenodo.24664985)
 - Zenodo record: [https://zenodo.org/records/24664985](https://zenodo.org/records/24664985)
+- Historical local PDF: [step-by-step-active-inference.pdf](https://docxology.github.io/media/papers/2026_StepByStepActiveInference/step-by-step-active-inference.pdf)
 - Current PDF (Zenodo, version 1.0.0): [step-by-step-active-inference.pdf](https://zenodo.org/api/records/24664985/files/step-by-step-active-inference.pdf/content)
+- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: b3e9aad7417685032a53aade7a50fbe362d5b9b8c291d7b41e2d2e156e708880
 

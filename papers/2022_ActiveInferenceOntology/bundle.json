@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_ActiveInferenceOntology/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_ActiveInferenceOntology",
+    "pdf": "https://docxology.github.io/media/papers/2022_ActiveInferenceOntology/2022_ActiveInferenceOntology.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_ActiveInferenceOntology/images/cover.webp",
+      "papers/2022_ActiveInferenceOntology/images/highlight-1.webp",
+      "papers/2022_ActiveInferenceOntology/images/highlight-2.webp",
+      "papers/2022_ActiveInferenceOntology/images/highlight-3.webp",
+      "papers/2022_ActiveInferenceOntology/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons",
+      "caption": "Cover page",
+      "path": "papers/2022_ActiveInferenceOntology/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 23",
+        "caption": "Highlight figure · page 23",
+        "path": "papers/2022_ActiveInferenceOntology/images/highlight-1.webp",
+        "source_page": 23
+      },
+      {
+        "alt": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 30",
+        "caption": "Highlight figure · page 30",
+        "path": "papers/2022_ActiveInferenceOntology/images/highlight-2.webp",
+        "source_page": 30
+      },
+      {
+        "alt": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 34",
+        "caption": "Highlight figure · page 34",
+        "path": "papers/2022_ActiveInferenceOntology/images/highlight-3.webp",
+        "source_page": 34
+      },
+      {
+        "alt": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 36",
+        "caption": "Highlight figure · page 36",
+        "path": "papers/2022_ActiveInferenceOntology/images/highlight-4.webp",
+        "source_page": 36
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_ActiveInferenceOntology/images/cover.webp": "Cover page of An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons",
+      "papers/2022_ActiveInferenceOntology/images/highlight-1.webp": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 23",
+      "papers/2022_ActiveInferenceOntology/images/highlight-2.webp": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 30",
+      "papers/2022_ActiveInferenceOntology/images/highlight-3.webp": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 34",
+      "papers/2022_ActiveInferenceOntology/images/highlight-4.webp": "Figure from An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons, page 36"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#ActiveInferenceOntology",
+      "#KnowledgeGraph",
+      "#FreeEnergyPrinciple"
+    ],
+    "implications": "Implication: The paper presents AEOS as a composable, versionable system for modeling science systems using Active Inference entity partitioning.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=An%20Active%20Inference%20Ontology%20for%20Decentralized%20Science%3A%20from%20Situated%20Sensemaking%20to%20the%20Epistemic%20Commons%0A%0AIn%20this%20work%2C%20we%20examine%20science%20from%20the%20vantage%20points%20of%20blockchain%20technology%20and%20its%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022ActiveInferenceOntologyDecentralized066.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022ActiveInferenceOntologyDecentralized066.html",
+      "x": "https://twitter.com/intent/tweet?text=An%20Active%20Inference%20Ontology%20for%20Decentralized%20Science%3A%20from%20Situated%20Sensemaking%20to%20the%20Epistemic%20Commons%0A%0AIn%20this%20work%2C%20we%20examine%20science%20from%20the%20vantage%20points%20of%20blockchain%20technology%20and%20its%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022ActiveInferenceOntologyDecentralized066.html"
+    },
+    "platforms": {
+      "bluesky": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons\n\nIn this work, we examine science from the vantage points of blockchain technology and its…\n\nhttps://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html",
+      "linkedin": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons\n\nIn this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci). We consider science as a collective process using Active Inference, an integrative framework that models the cognitive processes of perception, planning, and action selection in terms of Bayesian probabilities and updating. We present the Active Entity Ontology for Science ( AEOS, available at coda.io/@active-inference-institute/active-entity-ontology-for-science-aeos ) as a composable and versionable system for modeling various science systems, using the Active Inference entity partitioning. Such DeSci systems are considered from the perspective of BOLTS (Business, Operations, Legal, Technical, Social).\n\nImplication: The paper presents AEOS as a composable, versionable system for modeling science systems using Active Inference entity partitioning.\n\nPaper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html",
+      "mastodon": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons\n\nIn this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci).\n\nPaper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html",
+      "x": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons\n\nIn this work, we examine science from the vantage points of blockchain…\n\nhttps://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html"
+    },
+    "post": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons\n\nIn this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci). We consider science as a collective process using Active Inference, an integrative framework that models the cognitive processes of perception, planning, and action selection in terms of Bayesian probabilities and updating. We present the Active Entity Ontology for Science ( AEOS, available at coda.io/@active-inference-institute/active-entity-ontology-for-science-aeos ) as a composable and versionable system for modeling various science systems, using the Active Inference entity partitioning. Such DeSci systems are considered from the perspective of BOLTS (Business, Operations, Legal, Technical, Social).\n\nImplication: The paper presents AEOS as a composable, versionable system for modeling science systems using Active Inference entity partitioning.\n\nPaper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html",
+    "short_post": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons\n\nIn this work, we examine science from the vantage points of blockchain technology and its…\n\nhttps://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html",
+    "summary": "In this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci). We consider science as a collective process using Active Inference, an integrative framework that models the cognitive processes of perception, planning, and action selection in terms of Bayesian probabilities and updating. We present the Active Entity Ontology for Science ( AEOS, available at coda.io/@active-inference-institute/active-entity-ontology-for-science-aeos ) as a composable and versionable system for modeling various science systems, using the Active Inference entity partitioning. Such DeSci systems are considered from the perspective of BOLTS (Business, Operations, Legal, Technical, Social)."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The paper presents AEOS as a composable, versionable system for modeling science systems using Active Inference entity partitioning.",
+      "AEOS defines two entity classes: Active epistemic entities that select policies and enact affordances, and Informational entities that hold information and are acted upon.",
+      "The authors argue that a DeSci stance can aid governance of scientific knowledge as an epistemic common good by providing incentive and opportunity to build integrated understanding.",
+      "They identify a major limitation of Web3 tokenization: giving tokens real-world value makes them vulnerable to speculative investment and hoarding.",
+      "Stated next steps include Active Inference models in cadCAD via the Active Blockference package and a DeSciCAD graphical interface for using AEOS in ecosystem design."
+    ],
+    "keywords": [
+      "Active Inference Ontology",
+      "knowledge graph",
+      "Free Energy Principle",
+      "ontology development",
+      "SUMO",
+      "knowledge representation",
+      "open science"
+    ],
+    "methods": [
+      "Active Inference modeling of centralized (CeSci) vs decentralized (DeSci) science — Used the Active Inference framework to model similarities and differences between Decentralized Science and Centralized Science as collective epistemic processes.",
+      "Construction of the Active Entity Ontology for Science (AEOS) — Built an entity-oriented, versionable ontology (hosted on Coda) whose entities use the Markov-blanket partition into internal, sense and active states.",
+      "Example CeSci/DeSci entity-interaction motifs across areas of concern — Drafted motifs (funding, communication, cryptographic relationship, scientific review, research, publishing) as natural-language sentences and graphical AEOS diagrams.",
+      "Qualitative BOLTS analysis using the Active Inference Conflict Model — Framed integration of DeSci into CeSci across business, operations, legal, technical and social surfaces, using bar-code adoption as a worked example."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel",
+      "Applegate-Swanson, Shaun",
+      "Balbuena, Jessica Angeli",
+      "Choudhury, Arhan",
+      "Cordes, RJ",
+      "El Damaty, Shady",
+      "Guénin-Carlut, Avel",
+      "Knight, V. Bleu",
+      "Metelkin, Ivan",
+      "Shrivastava, Siddhant",
+      "Singh, Amit Kumar",
+      "Smékal, Jakub",
+      "Caleb, Tuttle.",
+      "Vyatkin, Alexander"
+    ],
+    "citation_key": "Friedman2022ActiveInferenceOntologyDecentralized066",
+    "doi": "10.5281/zenodo.6320574",
+    "doi_url": "https://doi.org/10.5281/zenodo.6320574",
+    "domain_name": "Active Inference",
+    "num": 66,
+    "title": "An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2022
+  }
+}

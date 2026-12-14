@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_TranscriptPhysicsInformationProcessing/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_TranscriptPhysicsInformationProcessing",
+    "pdf": "https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content",
+    "pdf_source": "remote",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/cover.webp",
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-1.webp",
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-2.webp",
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+      "caption": "Cover page",
+      "path": "papers/2023_TranscriptPhysicsInformationProcessing/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023, page 19",
+        "caption": "Highlight figure · page 19",
+        "path": "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-1.webp",
+        "source_page": 19
+      },
+      {
+        "alt": "Figure from Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023, page 129",
+        "caption": "Highlight figure · page 129",
+        "path": "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-2.webp",
+        "source_page": 129
+      },
+      {
+        "alt": "Figure from Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023, page 131",
+        "caption": "Highlight figure · page 131",
+        "path": "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-3.webp",
+        "source_page": 131
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/cover.webp": "Cover page of Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-1.webp": "Figure from Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023, page 19",
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-2.webp": "Figure from Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023, page 129",
+      "papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-3.webp": "Figure from Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023, page 131"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#Quantum",
+      "#Information",
+      "#Physics"
+    ],
+    "implications": "Implication: The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics? Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Transcript%20of%20Chris%20Fields%2C%20%22Physics%20as%20Information%20Processing%22%20course%20in%202023%0A%0ATranscript%20of%20Chris%20Fields%2C%20%22Physics%20as%20Information%20Processing%22%20course%20in%202023%20is%20a%20Course%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023TranscriptChrisFieldsPhysics064.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023TranscriptChrisFieldsPhysics064.html",
+      "x": "https://twitter.com/intent/tweet?text=Transcript%20of%20Chris%20Fields%2C%20%22Physics%20as%20Information%20Processing%22%20course%20in%202023%0A%0ATranscript%20of%20Chris%20Fields%2C%20%22Physics%20as%20Information%20Processing%22%20course%20in%202023%20is%20a%20Course%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023TranscriptChrisFieldsPhysics064.html"
+    },
+    "platforms": {
+      "bluesky": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023\n\nTranscript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
+      "linkedin": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023\n\nTranscript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media & Teaching domain. Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course \"Physics as Information Processing\" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository.\n\nImplication: The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics? Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.\n\nPaper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
+      "mastodon": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023\n\nTranscript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media & Teaching domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
+      "x": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023\n\nTranscript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media &…\n\nhttps://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html"
+    },
+    "post": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023\n\nTranscript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media & Teaching domain. Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course \"Physics as Information Processing\" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository.\n\nImplication: The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics? Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.\n\nPaper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
+    "short_post": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023\n\nTranscript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html",
+    "summary": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023 is a Course in the Media & Teaching domain. Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course \"Physics as Information Processing\" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics?, Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.",
+      "The exposition frames quantum information exchange between systems as topological rather than geometric, making no background spacetime assumption.",
+      "Pages 165–167 record six named transcription contributors alongside a structured Active Inference and Free Energy Principle terminology appendix."
+    ],
+    "keywords": [
+      "Quantum",
+      "Information",
+      "Physics",
+      "Active Inference",
+      "Free Energy Principle"
+    ],
+    "methods": [
+      "Twelve-session alternating lecture and discussion curriculum — Documents six thematic lectures paired with six follow-up community discussion sessions spanning historical foundations, quantum reference frames, communicating observers, emergent spacetime, and biology.",
+      "Topological two-system boundary formalism for quantum information exchange — Models interacting observers Alice and Bob exchanging discrete energy and information across a shared boundary without assuming a background spacetime geometry."
+    ],
+    "related_software": [],
+    "type": "Course"
+  },
+  "work": {
+    "authors": [
+      "Fields, Chris",
+      "Aguirre, Ander",
+      "Friedman, Daniel Ari",
+      "Balzan, Francesco",
+      "Berger, Ross",
+      "Draguta, David",
+      "Guénin-Carlut, Avel",
+      "Hurtado, Ana Magdelena",
+      "Knight, V. Bleu",
+      "Koles, Kate",
+      "Neophytou, Haris",
+      "Prior, Corby",
+      "Tickles, Dean",
+      "Tennant, Ian",
+      "Tolchinsky, Alexey",
+      "Active Inference Institute"
+    ],
+    "citation_key": "Friedman2023TranscriptChrisFieldsPhysics064",
+    "doi": "10.5281/zenodo.10447642",
+    "doi_url": "https://doi.org/10.5281/zenodo.10447642",
+    "domain_name": "Media & Teaching",
+    "num": 64,
+    "title": "Transcript of Chris Fields, \"Physics as Information Processing\" course in 2023",
+    "type": "Course",
+    "venue": "Zenodo",
+    "year": 2023
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/ActiveInferenceSynthetic",
+    "full_text": "https://docxology.github.io/media/papers/2026_ActiveInferenceSynthetic/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceSynthetic",
+    "pdf": "https://docxology.github.io/media/papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_Revised.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--activeinferencesynthetic.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ActiveInferenceSynthetic/images/cover.webp",
+      "papers/2026_ActiveInferenceSynthetic/images/highlight-1.webp",
+      "papers/2026_ActiveInferenceSynthetic/images/highlight-2.webp",
+      "papers/2026_ActiveInferenceSynthetic/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Active Inference -- A Synthetic Overview",
+      "caption": "Cover page",
+      "path": "papers/2026_ActiveInferenceSynthetic/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Active Inference -- A Synthetic Overview",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_ActiveInferenceSynthetic/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 14 of Active Inference -- A Synthetic Overview",
+        "caption": "Page screenshot · page 14",
+        "path": "papers/2026_ActiveInferenceSynthetic/images/highlight-2.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Page 28 of Active Inference -- A Synthetic Overview",
+        "caption": "Page screenshot · page 28",
+        "path": "papers/2026_ActiveInferenceSynthetic/images/highlight-3.webp",
+        "source_page": 28
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ActiveInferenceSynthetic/images/cover.webp": "Cover page of Active Inference -- A Synthetic Overview",
+      "papers/2026_ActiveInferenceSynthetic/images/highlight-1.webp": "Page 2 of Active Inference -- A Synthetic Overview",
+      "papers/2026_ActiveInferenceSynthetic/images/highlight-2.webp": "Page 14 of Active Inference -- A Synthetic Overview",
+      "papers/2026_ActiveInferenceSynthetic/images/highlight-3.webp": "Page 28 of Active Inference -- A Synthetic Overview"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FreeEnergyPrinciple",
+      "#BayesianMechanics",
+      "#NonEquilibriumSteadyState"
+    ],
+    "implications": "Implication: Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20--%20A%20Synthetic%20Overview%0A%0APublic%20distribution%200.6.1%20of%20Active%20Inference%20--%20A%20Synthetic%20Overview.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSyntheticOverview225.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FActiveInferenceSynthetic",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSyntheticOverview225.html",
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20--%20A%20Synthetic%20Overview%0A%0APublic%20distribution%200.6.1%20of%20Active%20Inference%20--%20A%20Synthetic%20Overview.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSyntheticOverview225.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FActiveInferenceSynthetic"
+    },
+    "platforms": {
+      "bluesky": "Active Inference -- A Synthetic Overview\n\nPublic distribution 0.6.1 of Active Inference -- A Synthetic Overview.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html\n\nhttps://github.com/docxology/ActiveInferenceSynthetic",
+      "linkedin": "Active Inference -- A Synthetic Overview\n\nPublic distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata. Scientific package/manuscript version remains 0.5.0; the paper and lecture preserve the verified edition_v15 teaching-release bytes. Documentation is updated throughout the public repository.\n\nImplication: Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html\n\nCode: https://github.com/docxology/ActiveInferenceSynthetic",
+      "mastodon": "Active Inference -- A Synthetic Overview\n\nPublic distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html\n\nCode: https://github.com/docxology/ActiveInferenceSynthetic",
+      "x": "Active Inference -- A Synthetic Overview\n\nPublic distribution 0.6.1 of Active Inference -- A Synthetic Overview.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html\n\nhttps://github.com/docxology/ActiveInferenceSynthetic"
+    },
+    "post": "Active Inference -- A Synthetic Overview\n\nPublic distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata. Scientific package/manuscript version remains 0.5.0; the paper and lecture preserve the verified edition_v15 teaching-release bytes. Documentation is updated throughout the public repository.\n\nImplication: Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html\n\nCode: https://github.com/docxology/ActiveInferenceSynthetic",
+    "short_post": "Active Inference -- A Synthetic Overview\n\nPublic distribution 0.6.1 of Active Inference -- A Synthetic Overview.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html\n\nhttps://github.com/docxology/ActiveInferenceSynthetic",
+    "summary": "Public distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata. Scientific package/manuscript version remains 0.5.0; the paper and lecture preserve the verified edition_v15 teaching-release bytes. Documentation is updated throughout the public repository."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.",
+      "Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies.",
+      "Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production."
+    ],
+    "keywords": [
+      "active inference",
+      "free energy principle",
+      "Bayesian mechanics",
+      "non-equilibrium steady state",
+      "variational inference",
+      "self-organization",
+      "synthetic intelligence"
+    ],
+    "methods": [
+      "Executable finite categorical and continuous Gaussian dynamical models — Implements compact Python and GNN demonstrations contrasting variational free energy belief descent against exact closed-form Bayes, expected free energy policy scoring, and equilibrium versus non-equilibrium Ornstein-Uhlenbeck drift regimes.",
+      "Pinned Lean 4 formal import verification (FepSketches / fep_formal) — Imports checked real-valued theorems on orthogonal solenoidal flow, detailed balance, entropy production, and finite KL/VFE/EFE bounds from a pinned revision of ActiveInferenceInstitute/fep_formal."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Alexandra Mikhailova"
+    ],
+    "citation_key": "Friedman2026ActiveInferenceSyntheticOverview225",
+    "doi": "10.5281/zenodo.23321280",
+    "doi_url": "https://doi.org/10.5281/zenodo.23321280",
+    "domain_name": "Active Inference",
+    "num": 225,
+    "title": "Active Inference -- A Synthetic Overview",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

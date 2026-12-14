@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/Digi-PPPiP",
+    "full_text": "https://docxology.github.io/media/papers/2026_DigiPPPiP/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_DigiPPPiP",
+    "pdf": "https://docxology.github.io/media/papers/2026_DigiPPPiP/Shrivastava_2026_Digipppip_f5ca95ce.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--digi-pppip.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_DigiPPPiP/images/cover.webp",
+      "papers/2026_DigiPPPiP/images/highlight-1.webp",
+      "papers/2026_DigiPPPiP/images/highlight-2.webp",
+      "papers/2026_DigiPPPiP/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of DigiPPPiP: Digital Partner Pen Play in Parallel",
+      "caption": "Cover page",
+      "path": "papers/2026_DigiPPPiP/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of DigiPPPiP: Digital Partner Pen Play in Parallel",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_DigiPPPiP/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 29 of DigiPPPiP: Digital Partner Pen Play in Parallel",
+        "caption": "Page screenshot · page 29",
+        "path": "papers/2026_DigiPPPiP/images/highlight-2.webp",
+        "source_page": 29
+      },
+      {
+        "alt": "Page 58 of DigiPPPiP: Digital Partner Pen Play in Parallel",
+        "caption": "Page screenshot · page 58",
+        "path": "papers/2026_DigiPPPiP/images/highlight-3.webp",
+        "source_page": 58
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_DigiPPPiP/images/cover.webp": "Cover page of DigiPPPiP: Digital Partner Pen Play in Parallel",
+      "papers/2026_DigiPPPiP/images/highlight-1.webp": "Page 2 of DigiPPPiP: Digital Partner Pen Play in Parallel",
+      "papers/2026_DigiPPPiP/images/highlight-2.webp": "Page 29 of DigiPPPiP: Digital Partner Pen Play in Parallel",
+      "papers/2026_DigiPPPiP/images/highlight-3.webp": "Page 58 of DigiPPPiP: Digital Partner Pen Play in Parallel"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#PartnerPenPlayInParallel",
+      "#ActiveInference",
+      "#InterBrainSynchrony"
+    ],
+    "implications": "Implication: The authors identify a modest irreducible design kernel: two partners, a shared mark field, perceptible agency traces, a temporal relation among contributions, and consentful persistence control.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=DigiPPPiP%3A%20Digital%20Partner%20Pen%20Play%20in%20Parallel%0A%0ADigiPPPiP%20extends%20Partner%20Pen%20Play%20in%20Parallel%20%28PPPiP%29%20from%20a%20co-present%20paper%20practice%20into%20a%20reproducible%20framework%20for%20cyberphysical%2C%20remote%2C%20semisynchronous%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DigiPPPiPDigitalPartnerPen209.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DigiPPPiPDigitalPartnerPen209.html",
+      "x": "https://twitter.com/intent/tweet?text=DigiPPPiP%3A%20Digital%20Partner%20Pen%20Play%20in%20Parallel%0A%0ADigiPPPiP%20extends%20Partner%20Pen%20Play%20in%20Parallel%20%28PPPiP%29%20from%20a%20co-present%20paper%20practice%20into%20a%20reproducible%20framework%20for%20cyberphysical%2C%20remote%2C%20semisynchronous%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DigiPPPiPDigitalPartnerPen209.html"
+    },
+    "platforms": {
+      "bluesky": "DigiPPPiP: Digital Partner Pen Play in Parallel\n\nDigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous,…\n\nhttps://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html",
+      "linkedin": "DigiPPPiP: Digital Partner Pen Play in Parallel\n\nDigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing. The framework is positioned within collaborative-work studies of shared drawing surfaces, cyber-physical-social systems, mediated embodiment and presence, digital intimacy technologies, and cautious hyperscanning methodology. The manuscript translates the project brief into a modular research artifact: 9 temporal-spatial modalities, 13 evidence dimensions, 6 planned outcome measures, and 39 conceptual figures are generated or registered by the project code rather than hand-maintained prose. The computational layer is explicitly illustrative, not empirical: the active-inference, inter-brain-synchrony, Forman-Ricci, narrative-information, source-quality, accessibility, and neuroergonomic outputs are deterministic conceptual models designed to make theoretical commitments inspectable.\n\nImplication: The authors identify a modest irreducible design kernel: two partners, a shared mark field, perceptible agency traces, a temporal relation among contributions, and consentful persistence control.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html\n\nCode: https://github.com/docxology/Digi-PPPiP",
+      "mastodon": "DigiPPPiP: Digital Partner Pen Play in Parallel\n\nDigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html\n\nCode: https://github.com/docxology/Digi-PPPiP",
+      "x": "DigiPPPiP: Digital Partner Pen Play in Parallel\n\nDigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote,…\n\nhttps://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html"
+    },
+    "post": "DigiPPPiP: Digital Partner Pen Play in Parallel\n\nDigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing. The framework is positioned within collaborative-work studies of shared drawing surfaces, cyber-physical-social systems, mediated embodiment and presence, digital intimacy technologies, and cautious hyperscanning methodology. The manuscript translates the project brief into a modular research artifact: 9 temporal-spatial modalities, 13 evidence dimensions, 6 planned outcome measures, and 39 conceptual figures are generated or registered by the project code rather than hand-maintained prose.\n\nImplication: The authors identify a modest irreducible design kernel: two partners, a shared mark field, perceptible agency traces, a temporal relation among contributions, and consentful persistence control.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html\n\nCode: https://github.com/docxology/Digi-PPPiP",
+    "short_post": "DigiPPPiP: Digital Partner Pen Play in Parallel\n\nDigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous,…\n\nhttps://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html",
+    "summary": "DigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing. The framework is positioned within collaborative-work studies of shared drawing surfaces, cyber-physical-social systems, mediated embodiment and presence, digital intimacy technologies, and cautious hyperscanning methodology. The manuscript translates the project brief into a modular research artifact: 9 temporal-spatial modalities, 13 evidence dimensions, 6 planned outcome measures, and 39 conceptual figures are generated or registered by the project code rather than hand-maintained prose. The computational layer is explicitly illustrative, not empirical: the active-inference, inter-brain-synchrony, Forman-Ricci, narrative-information, source-quality, accessibility, and neuroergonomic outputs are deterministic conceptual models designed to make theoretical commitments inspectable."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The authors identify a modest irreducible design kernel: two partners, a shared mark field, perceptible agency traces, a temporal relation among contributions, and consentful persistence control.",
+      "The stated contribution is reframing PPPiP as a reproducible, partner-centered research program, not the existence of digital co-drawing.",
+      "The authors argue active inference does explanatory work for a study only if it maps interface events to observations, defines partner-relevant policies, and distinguishes reciprocal updating from shared-stimulus effects.",
+      "The paper explicitly disclaims that DigiPPPiP is clinically therapeutic, universally accessible, or causally validated by neural synchrony, leaving these to controlled studies."
+    ],
+    "keywords": [
+      "partner pen play in parallel",
+      "active inference",
+      "inter-brain synchrony",
+      "geometric hyperscanning",
+      "narrative information theory",
+      "neuroergonomics",
+      "digital placemaking",
+      "relational technology",
+      "reproducible research"
+    ],
+    "methods": [
+      "Three-by-three temporal-spatial taxonomy of dyadic drawing — Organizes study design by 3 temporal modes and 3 spatial configurations into 9 modality cells, generated by project code (src/taxonomy.py).",
+      "Code-generated research artifact (modalities, dimensions, figures) — The manuscript's 9 modalities, 13 evidence dimensions, 6 outcome measures, and 39 conceptual figures are generated or registered by project code.",
+      "Illustrative deterministic conceptual models (active inference etc.) — Active-inference, inter-brain-synchrony, Forman-Ricci, and other outputs are deterministic toy models meant to make theory inspectable, not empirical.",
+      "Event-logging and governance protocol specification — Specifies timestamped actor/action/channel event rows, separated from the visible canvas, with consent and governance requirements; the example trace is illustrative.",
+      "Dementia-care worked case study as boundary test — A single dementia-care case is used to stress-test the framework's assumptions, explicitly not as evidence of efficacy."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Shrivastava, Siddhant",
+      "Goh, Evelyn C.",
+      "Alexandra Mikhailova",
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026DigiPPPiPDigitalPartnerPen209",
+    "doi": "10.5281/zenodo.21815704",
+    "doi_url": "https://doi.org/10.5281/zenodo.21815704",
+    "domain_name": "Cognitive Security",
+    "num": 209,
+    "title": "DigiPPPiP: Digital Partner Pen Play in Parallel",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

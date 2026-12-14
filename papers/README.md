@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (250)
+## Papers (252)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -265,6 +265,8 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 248 | [2026_ReadingDeclaredResource](2026_ReadingDeclaredResource/) | ✅ | 2026 | ReadingDeclaredResource |
 | 249 | [2026_IronLine](2026_IronLine/) | ✅ | 2026 | IronLine |
 | 250 | [2026_ActiveComputeference](2026_ActiveComputeference/) | ✅ | 2026 | ActiveComputeference |
+| 251 | [2026_ActiveInferenceJournal](2026_ActiveInferenceJournal/) | — | 2026 | ActiveInferenceJournal |
+| 252 | [2026_PersonalYouTube](2026_PersonalYouTube/) | — | 2026 | PersonalYouTube |
 
 ## Scripts
 

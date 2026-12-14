@@ -1,0 +1,7 @@
+Distributed Science - The Scientific Process as Multi-Scale Active Inference
+
+The scientific process plays out in a multi-scale system comprising subsystems, each with their own dynamics.
+
+Implication: The authors claim science can be described as a higher-level ensemble of Markov-blanketed systems that constrains and is constrained by its parts.
+
+Paper: https://danielarifriedman.com/works/Friedman2023DistributedScienceScientificProcess053.html

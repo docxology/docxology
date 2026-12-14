@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2026_SynthOBSFractiSynth/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_SynthOBSFractiSynth",
+    "pdf": "https://docxology.github.io/media/papers/2026_SynthOBSFractiSynth/SynthOBS_v1.618.0.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_SynthOBSFractiSynth/images/cover.webp",
+      "papers/2026_SynthOBSFractiSynth/images/highlight-1.webp",
+      "papers/2026_SynthOBSFractiSynth/images/highlight-2.webp",
+      "papers/2026_SynthOBSFractiSynth/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+      "caption": "Cover page",
+      "path": "papers/2026_SynthOBSFractiSynth/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_SynthOBSFractiSynth/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 17 of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+        "caption": "Page screenshot · page 17",
+        "path": "papers/2026_SynthOBSFractiSynth/images/highlight-2.webp",
+        "source_page": 17
+      },
+      {
+        "alt": "Page 34 of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+        "caption": "Page screenshot · page 34",
+        "path": "papers/2026_SynthOBSFractiSynth/images/highlight-3.webp",
+        "source_page": 34
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_SynthOBSFractiSynth/images/cover.webp": "Cover page of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+      "papers/2026_SynthOBSFractiSynth/images/highlight-1.webp": "Page 2 of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+      "papers/2026_SynthOBSFractiSynth/images/highlight-2.webp": "Page 17 of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+      "papers/2026_SynthOBSFractiSynth/images/highlight-3.webp": "Page 34 of SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer"
+    },
+    "hashtags": [
+      "#Computational",
+      "#OBSStudio",
+      "#Libobs",
+      "#ReproducibleResearchSoftware"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=SynthOBS%20%26%20FractiSynth%3A%20A%20Golden-Ratio%20OBS%20Broadcast%20Console%20and%20Native%20Transducer%0A%0AA%20tested%20Python%20reference%20engine%2C%20native%20libobs%20plugin%2C%20and%20obspython%20bridge%20for%20a%20telemetry-driven%20broadcast%20console.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SynthOBSFractiSynthGoldenRatio198.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SynthOBSFractiSynthGoldenRatio198.html",
+      "x": "https://twitter.com/intent/tweet?text=SynthOBS%20%26%20FractiSynth%3A%20A%20Golden-Ratio%20OBS%20Broadcast%20Console%20and%20Native%20Transducer%0A%0AA%20tested%20Python%20reference%20engine%2C%20native%20libobs%20plugin%2C%20and%20obspython%20bridge%20for%20a%20telemetry-driven%20broadcast%20console.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SynthOBSFractiSynthGoldenRatio198.html"
+    },
+    "platforms": {
+      "bluesky": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer\n\nA tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console.\n\nhttps://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html",
+      "linkedin": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer\n\nA tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript. 1217 tests passing, 96.09% coverage on src/synthobs. This version replaces the PDF with one that carries its own DOI on the cover/citation page (the v1 PDF referenced the DOI only externally).\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html",
+      "mastodon": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer\n\nA tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html",
+      "x": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer\n\nA tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven…\n\nhttps://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html"
+    },
+    "post": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer\n\nA tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript. 1217 tests passing, 96.09% coverage on src/synthobs. This version replaces the PDF with one that carries its own DOI on the cover/citation page (the v1 PDF referenced the DOI only externally).\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html",
+    "short_post": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer\n\nA tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console.\n\nhttps://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html",
+    "summary": "A tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript. 1217 tests passing, 96.09% coverage on src/synthobs. This version replaces the PDF with one that carries its own DOI on the cover/citation page (the v1 PDF referenced the DOI only externally)."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "All six required live-OBS gates passed in the versioned run 20260717T153649Z.",
+      "The materials table reports a test collection of 1217 tests with 96.09% coverage.",
+      "The author states that the golden-ratio choices are engineering decisions and the manuscript does not infer perceptual or broadcast-quality benefits from them.",
+      "The stated design proposition is narrow: a single pinned constant, fail-closed state transitions, and versioned captures make a cross-language OBS instrument easier to reason about and re-run.",
+      "The two telemetry planes are designed to be independent, so a solar-wind dropout does not overwrite the SWO vector and invalid telemetry does not create a new lock."
+    ],
+    "keywords": [
+      "OBS Studio",
+      "libobs",
+      "reproducible research software",
+      "space-weather telemetry",
+      "real-time digital signal processing",
+      "software provenance",
+      "software citation"
+    ],
+    "methods": [
+      "Dependency-free Python reference engine (src/synthobs/) — Geometry, telemetry gates, DSP, console shape, and command grammar are defined in Python with no OBS or third-party runtime imports, serving as the portable source of truth.",
+      "Native libobs C plugin (FractiSynth) with libcurl-backed telemetry — A separate C implementation applies the engine's declared video and audio contracts at the OBS host boundary.",
+      "Golden-ratio constant for viewport splits, video scale, limiter knee, spiral — phi = 1.618 is used as an engineering parameter for layout and DSP contracts; the author explicitly treats it as a design choice.",
+      "Two-plane telemetry model from NOAA space-weather products — An amplitude plane uses F10.7 cm radio flux and active-region counts, while an independent phase plane maps solar-wind speed through the EGS gateway key.",
+      "Live OBS acceptance protocol via obs-websocket with six gates — A real OBS process and websocket connection are used to fit the console to canvas, capture compositor pixels, compare silent vs. tone audio, and inspect HUD provenance."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026SynthOBSFractiSynthGoldenRatio198",
+    "doi": "10.5281/zenodo.21418782",
+    "doi_url": "https://doi.org/10.5281/zenodo.21418782",
+    "domain_name": "Computational",
+    "num": 198,
+    "title": "SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

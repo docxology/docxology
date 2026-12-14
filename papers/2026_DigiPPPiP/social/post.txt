@@ -1,0 +1,9 @@
+DigiPPPiP: Digital Partner Pen Play in Parallel
+
+DigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing. The framework is positioned within collaborative-work studies of shared drawing surfaces, cyber-physical-social systems, mediated embodiment and presence, digital intimacy technologies, and cautious hyperscanning methodology. The manuscript translates the project brief into a modular research artifact: 9 temporal-spatial modalities, 13 evidence dimensions, 6 planned outcome measures, and 39 conceptual figures are generated or registered by the project code rather than hand-maintained prose.
+
+Implication: The authors identify a modest irreducible design kernel: two partners, a shared mark field, perceptible agency traces, a temporal relation among contributions, and consentful persistence control.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html
+
+Code: https://github.com/docxology/Digi-PPPiP

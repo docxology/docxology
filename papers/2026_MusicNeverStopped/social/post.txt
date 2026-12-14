@@ -1,0 +1,9 @@
+The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation
+
+We present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph. The work is grounded in the archival reality that Grateful Dead history is both institutional and participatory: UCSC's Grateful Dead Archive and the Internet Archive collection preserve formal and community records, while taping and trading scholarship shows why setlists and recording metadata are cultural evidence, not merely fan trivia.
+
+Implication: The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html
+
+Code: https://github.com/docxology/grateful_data

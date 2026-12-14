@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T23:57:06Z",
+  "links": {
+    "codebase": null,
+    "full_text": null,
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FocusedAttentionMeditation",
+    "pdf": null,
+    "pdf_source": null,
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_FocusedAttentionMeditation/images/cover.webp",
+      "papers/2026_FocusedAttentionMeditation/images/highlight-1.webp",
+      "papers/2026_FocusedAttentionMeditation/images/highlight-2.webp",
+      "papers/2026_FocusedAttentionMeditation/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+      "caption": "Cover page",
+      "path": "papers/2026_FocusedAttentionMeditation/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+        "caption": "Highlight figure",
+        "path": "papers/2026_FocusedAttentionMeditation/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+        "caption": "Highlight figure",
+        "path": "papers/2026_FocusedAttentionMeditation/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+        "caption": "Highlight figure",
+        "path": "papers/2026_FocusedAttentionMeditation/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_FocusedAttentionMeditation/images/cover.webp": "Cover page of Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+      "papers/2026_FocusedAttentionMeditation/images/highlight-1.webp": "Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+      "papers/2026_FocusedAttentionMeditation/images/highlight-2.webp": "Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+      "papers/2026_FocusedAttentionMeditation/images/highlight-3.webp": "Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FocusedAttentionMeditation",
+      "#Thoughtseeds",
+      "#FreeEnergyPrinciple"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Dynamic%20Attentional%20Agents%20in%20Focused%20Attention%20Meditation%3A%20Hierarchical%20Computational%20Modeling%20of%20Expert-Novice%20Differences%0A%0AThree-level%20hierarchical%20Active%20Inference%20framework%20for%20focused%20attention%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DynamicAttentionalAgentsFocused111.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DynamicAttentionalAgentsFocused111.html",
+      "x": "https://twitter.com/intent/tweet?text=Dynamic%20Attentional%20Agents%20in%20Focused%20Attention%20Meditation%3A%20Hierarchical%20Computational%20Modeling%20of%20Expert-Novice%20Differences%0A%0AThree-level%20hierarchical%20Active%20Inference%20framework%20for%20focused%20attention%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DynamicAttentionalAgentsFocused111.html"
+    },
+    "platforms": {
+      "bluesky": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention…\n\nhttps://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+      "linkedin": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+      "mastodon": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+      "x": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for…\n\nhttps://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html"
+    },
+    "post": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+    "short_post": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences\n\nThree-level hierarchical Active Inference framework for focused attention…\n\nhttps://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html",
+    "summary": "Three-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [],
+    "keywords": [
+      "Active Inference",
+      "focused attention meditation",
+      "thoughtseeds",
+      "Free Energy Principle",
+      "hierarchical modeling",
+      "expert-novice differences",
+      "DMN",
+      "precision weighting",
+      "Neuronal Packet Hypothesis",
+      "contemplative neuroscience"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Kavi, Prakash Chandra",
+      "Friedman, Daniel Ari",
+      "Patow, Gustavo"
+    ],
+    "citation_key": "Friedman2026DynamicAttentionalAgentsFocused111",
+    "doi": "10.1007/978-3-032-16955-6_11",
+    "doi_url": "https://doi.org/10.1007/978-3-032-16955-6_11",
+    "domain_name": "Active Inference",
+    "num": 111,
+    "title": "Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences",
+    "type": "Paper",
+    "venue": "Communications in Computer and Information Science (CCIS), Springer",
+    "year": 2026
+  }
+}

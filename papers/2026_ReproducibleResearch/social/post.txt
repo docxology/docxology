@@ -1,0 +1,9 @@
+A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication
+
+The reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools. template/ applies Infrastructure as Code to the research lifecycle, making the manuscript, test suite, and provenance chain version-controlled, deterministically buildable, and independently verifiable.
+
+Implication: All three exemplar projects (39, 505 and 65 tests) completed the pipeline, a reported 100% success rate with zero mock violations.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html
+
+Code: https://github.com/docxology/template

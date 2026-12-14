@@ -1,0 +1,9 @@
+Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision
+
+Active inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted. We develop active inference as a meta-pragmatic framework for making these conditions of inquiry themselves available to inquiry. Four overlapping roles organize the proposal: inferring states and evaluating actions, contextualizing evidence, monitoring uncertainty and resources, and evaluating or revising model commitments. These roles distinguish responsibilities within inquiry rather than successive stages or separate cognitive faculties.
+
+Implication: Reliable metadata and further sensing improve classification within the specified synthetic sensor task.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html
+
+Code: https://github.com/docxology/active_inference_meta_pragmatic

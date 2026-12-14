@@ -1,0 +1,7 @@
+The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior
+
+Red harvester ant colonies must spend water to obtain water: colonies lose water as workers forage outside the nest, and gain water through seeds collected.
+
+Implication: Pooled across five colonies, hydrated ants made 1.18-fold more foraging trips than unhydrated nestmates (paired Wilcoxon p = 0.0006).
+
+Paper: https://danielarifriedman.com/works/Friedman2019PhysiologyForagerHydrationVariation095.html

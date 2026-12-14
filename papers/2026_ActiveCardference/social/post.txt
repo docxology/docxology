@@ -1,0 +1,9 @@
+Active Inference at the Card Table
+
+A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet.
+
+Implication: Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Cardference

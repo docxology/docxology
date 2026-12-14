@@ -1,0 +1,7 @@
+Disinforge
+
+A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.
+
+Implication: The catalog title links to a containing Science feature, not to a standalone article DOI.
+
+Paper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html

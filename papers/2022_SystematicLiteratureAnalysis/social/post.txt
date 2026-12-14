@@ -1,0 +1,7 @@
+The Free Energy Principle & Active Inference: a Systematic Literature Analysis
+
+Here we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston. For a subset of papers with accessible full texts, we performed manual annotation (related to structural, visual, and mathematical features) and automated analyses (related to the terms in the Active Inference Institute’s Active Inference Ontology).
+
+Implication: From the larger FEP/ActInf citation corpus, the analysis focused on an initial set of 237 open-access papers obtained via PubMed.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html

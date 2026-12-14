@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_prose_project",
+    "full_text": "https://docxology.github.io/media/papers/2026_EditorialQualityAt/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EditorialQualityAt",
+    "pdf": "https://docxology.github.io/media/papers/2026_EditorialQualityAt/Friedman_2026_Editorial_b59313ea.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_prose_project.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_EditorialQualityAt/images/cover.webp",
+      "papers/2026_EditorialQualityAt/images/highlight-1.webp",
+      "papers/2026_EditorialQualityAt/images/highlight-2.webp",
+      "papers/2026_EditorialQualityAt/images/highlight-3.webp",
+      "papers/2026_EditorialQualityAt/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Editorial Quality at Scale: A Reproducible Prose-Review Pipeline",
+      "caption": "Cover page",
+      "path": "papers/2026_EditorialQualityAt/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_EditorialQualityAt/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_EditorialQualityAt/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_EditorialQualityAt/images/highlight-3.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_EditorialQualityAt/images/highlight-4.webp",
+        "source_page": 10
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_EditorialQualityAt/images/cover.webp": "Cover page of Editorial Quality at Scale: A Reproducible Prose-Review Pipeline",
+      "papers/2026_EditorialQualityAt/images/highlight-1.webp": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 1",
+      "papers/2026_EditorialQualityAt/images/highlight-2.webp": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 1",
+      "papers/2026_EditorialQualityAt/images/highlight-3.webp": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 10",
+      "papers/2026_EditorialQualityAt/images/highlight-4.webp": "Figure from Editorial Quality at Scale: A Reproducible Prose-Review Pipeline, page 10"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ProseAnalysis",
+      "#Readability",
+      "#EditorialReview"
+    ],
+    "implications": "Implication: The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Editorial%20Quality%20at%20Scale%3A%20A%20Reproducible%20Prose-Review%20Pipeline%0A%0AThis%20paper%20documents%20template_prose_project%2C%20the%20prose-focused%20exemplar%20of%20the%20Research%20Project%20Template.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EditorialQualityAtScale122.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EditorialQualityAtScale122.html",
+      "x": "https://twitter.com/intent/tweet?text=Editorial%20Quality%20at%20Scale%3A%20A%20Reproducible%20Prose-Review%20Pipeline%0A%0AThis%20paper%20documents%20template_prose_project%2C%20the%20prose-focused%20exemplar%20of%20the%20Research%20Project%20Template.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EditorialQualityAtScale122.html"
+    },
+    "platforms": {
+      "bluesky": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline\n\nThis paper documents template_prose_project, the prose-focused exemplar of the Research Project Template.\n\nhttps://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html",
+      "linkedin": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline\n\nThis paper documents template_prose_project, the prose-focused exemplar of the Research Project Template. It pairs the template's two-layer architecture with the prose analysis infrastructure (readability metrics, structural outline, editorial quality flags) and the reference validation infrastructure (BibTeX validation), demonstrating that rigorous editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own. A single manuscript/config.yaml defines target grade-level bands, citation-density floors, structural rules (every section has an H1, no heading levels skipped), and bibliography-consistency policy. The pipeline reads the manuscript, runs the prose analysers, cross-checks every citation against manuscript/references.bib, evaluates the configured checks, and writes a deterministic markdown review report alongside three figures (per-file word counts, readability metrics, citation density) and a JSON manuscript_report.json suitable for CI artefacts.\n\nImplication: The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html\n\nCode: https://github.com/docxology/template_prose_project",
+      "mastodon": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline\n\nThis paper documents template_prose_project, the prose-focused exemplar of the Research Project Template.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html\n\nCode: https://github.com/docxology/template_prose_project",
+      "x": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline\n\nThis paper documents template_prose_project, the prose-focused exemplar of the Research Project Template.\n\nhttps://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html"
+    },
+    "post": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline\n\nThis paper documents template_prose_project, the prose-focused exemplar of the Research Project Template. It pairs the template's two-layer architecture with the prose analysis infrastructure (readability metrics, structural outline, editorial quality flags) and the reference validation infrastructure (BibTeX validation), demonstrating that rigorous editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own. A single manuscript/config.yaml defines target grade-level bands, citation-density floors, structural rules (every section has an H1, no heading levels skipped), and bibliography-consistency policy.\n\nImplication: The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html\n\nCode: https://github.com/docxology/template_prose_project",
+    "short_post": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline\n\nThis paper documents template_prose_project, the prose-focused exemplar of the Research Project Template.\n\nhttps://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html",
+    "summary": "This paper documents template_prose_project, the prose-focused exemplar of the Research Project Template. It pairs the template's two-layer architecture with the prose analysis infrastructure (readability metrics, structural outline, editorial quality flags) and the reference validation infrastructure (BibTeX validation), demonstrating that rigorous editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own. A single manuscript/config.yaml defines target grade-level bands, citation-density floors, structural rules (every section has an H1, no heading levels skipped), and bibliography-consistency policy. The pipeline reads the manuscript, runs the prose analysers, cross-checks every citation against manuscript/references.bib, evaluates the configured checks, and writes a deterministic markdown review report alongside three figures (per-file word counts, readability metrics, citation density) and a JSON manuscript_report.json suitable for CI artefacts."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.",
+      "On the bundled manuscript, the run analysed 8 files totalling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
+      "Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).",
+      "The stated contribution is architectural: a reusable prose-quality module any template project can opt into, plus a minimal configurable exemplar."
+    ],
+    "keywords": [
+      "prose analysis",
+      "readability",
+      "editorial review",
+      "reproducible research",
+      "manuscript quality"
+    ],
+    "methods": [
+      "Five-stage pure-function pipeline: read, analyse, cross-check, evaluate, render — template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.",
+      "Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning Fog — Per-file metrics are computed with textbook readability formulae over a vowel-group syllable heuristic.",
+      "Heuristic quality flags: passive voice, hedge density, citation density — A quality analyser flags passive-voice candidates, hedge words, Pandoc [@key] citation density, and long sentences.",
+      "Citation-key cross-check against references.bib with configurable policy — Every cited key is matched against the BibTeX file, with fail_on_missing / fail_on_unused settings in config.yaml.",
+      "Run-twice diff test for byte-identical JSON output — Reproducibility is checked locally by running the pipeline twice and diffing manuscript_report.json."
+    ],
+    "related_software": [
+      "docxology/template_prose_project"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026EditorialQualityAtScale122",
+    "doi": "10.5281/zenodo.20417104",
+    "doi_url": "https://doi.org/10.5281/zenodo.20417104",
+    "domain_name": "Computational",
+    "num": 122,
+    "title": "Editorial Quality at Scale: A Reproducible Prose-Review Pipeline",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

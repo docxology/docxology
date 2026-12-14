@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/EntoLaw",
+    "full_text": "https://docxology.github.io/media/papers/2026_EntomologicalLaw/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EntomologicalLaw",
+    "pdf": "https://docxology.github.io/media/papers/2026_EntomologicalLaw/Friedman_2026_Entomological_5a189170.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--entolaw.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_EntomologicalLaw/images/cover.webp",
+      "papers/2026_EntomologicalLaw/images/highlight-1.webp",
+      "papers/2026_EntomologicalLaw/images/highlight-2.webp",
+      "papers/2026_EntomologicalLaw/images/highlight-3.webp",
+      "papers/2026_EntomologicalLaw/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon",
+      "caption": "Cover page",
+      "path": "papers/2026_EntomologicalLaw/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_EntomologicalLaw/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_EntomologicalLaw/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_EntomologicalLaw/images/highlight-3.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_EntomologicalLaw/images/highlight-4.webp",
+        "source_page": 7
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_EntomologicalLaw/images/cover.webp": "Cover page of Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon",
+      "papers/2026_EntomologicalLaw/images/highlight-1.webp": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1",
+      "papers/2026_EntomologicalLaw/images/highlight-2.webp": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1",
+      "papers/2026_EntomologicalLaw/images/highlight-3.webp": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 2",
+      "papers/2026_EntomologicalLaw/images/highlight-4.webp": "Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 7"
+    },
+    "hashtags": [
+      "#Computational",
+      "#EntomologicalLaw",
+      "#LegalEntomology",
+      "#ForensicEntomology"
+    ],
+    "implications": "Implication: Alongside its roles, cases and statutes, the registries encode 24 insect taxa, 13 institutions, 44 historical milestones spanning 3676 years, and 5 cross-domain themes.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Entomological%20Law%3A%20A%20Field%20Map%20of%20Insects%20as%20Evidence%2C%20Threat%2C%20Property%2C%20Product%2C%20Patient%2C%20and%20Weapon%0A%0AThere%20is%20no%20statute%2C%20treatise%2C%20or%20law-school%20casebook%20titled%20%22Entomological%20Law.%22%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologicalLawFieldMap183.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologicalLawFieldMap183.html",
+      "x": "https://twitter.com/intent/tweet?text=Entomological%20Law%3A%20A%20Field%20Map%20of%20Insects%20as%20Evidence%2C%20Threat%2C%20Property%2C%20Product%2C%20Patient%2C%20and%20Weapon%0A%0AThere%20is%20no%20statute%2C%20treatise%2C%20or%20law-school%20casebook%20titled%20%22Entomological%20Law.%22%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologicalLawFieldMap183.html"
+    },
+    "platforms": {
+      "bluesky": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon\n\nThere is no statute, treatise, or law-school casebook titled \"Entomological Law.\"\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html",
+      "linkedin": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon\n\nThere is no statute, treatise, or law-school casebook titled \"Entomological Law.\" The phrase names a synthetic field — the convergence zone where the six-legged world repeatedly forces the legal system to answer questions it was not designed for: Can a fly testify? Who owns a swarm? Is a bumblebee a fish?\n\nImplication: Alongside its roles, cases and statutes, the registries encode 24 insect taxa, 13 institutions, 44 historical milestones spanning 3676 years, and 5 cross-domain themes.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html\n\nCode: https://github.com/docxology/EntoLaw",
+      "mastodon": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon\n\nThere is no statute, treatise, or law-school casebook titled \"Entomological Law.\"\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html\n\nCode: https://github.com/docxology/EntoLaw",
+      "x": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon\n\nThere is no statute, treatise, or law-school casebook titled \"Entomological Law.\"\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html"
+    },
+    "post": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon\n\nThere is no statute, treatise, or law-school casebook titled \"Entomological Law.\" The phrase names a synthetic field — the convergence zone where the six-legged world repeatedly forces the legal system to answer questions it was not designed for: Can a fly testify? Who owns a swarm? Is a bumblebee a fish?\n\nImplication: Alongside its roles, cases and statutes, the registries encode 24 insect taxa, 13 institutions, 44 historical milestones spanning 3676 years, and 5 cross-domain themes.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html\n\nCode: https://github.com/docxology/EntoLaw",
+    "short_post": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon\n\nThere is no statute, treatise, or law-school casebook titled \"Entomological Law.\"\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html",
+    "summary": "There is no statute, treatise, or law-school casebook titled \"Entomological Law.\" The phrase names a synthetic field — the convergence zone where the six-legged world repeatedly forces the legal system to answer questions it was not designed for: Can a fly testify? Who owns a swarm? Is a bumblebee a fish?"
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Alongside its roles, cases and statutes, the registries encode 24 insect taxa, 13 institutions, 44 historical milestones spanning 3676 years, and 5 cross-domain themes.",
+      "The roles are linked by recurring themes; the role-coverage matrix shows some roles are case-driven, some statute-driven, and defendant and weapon roles almost entirely history-driven.",
+      "The author argues the common frontier is institutional translation: insect facts enter law only through admissibility, quarantine, listing, authorization and moral-status filters.",
+      "Identified frontiers include insect sentience in welfare law, thin deployment-specific gene-drive governance, and forensic-entomology standardization.",
+      "The stated contribution is a registry-first, claim-sourced substrate rather than a new doctrine."
+    ],
+    "keywords": [
+      "entomological law",
+      "legal entomology",
+      "forensic entomology",
+      "endangered species",
+      "invasive species",
+      "insect welfare",
+      "gene drive",
+      "biological weapons convention",
+      "reproducible legal scholarship"
+    ],
+    "methods": [
+      "Organizing the field by eight legal roles an insect occupies — Structures the synthesis around the insect's legal status in a dispute: witness, regulated threat, protected subject, property, invention, defendant, moral patient, weapon.",
+      "Seven Python source-of-truth registries under src/ — All domain content (roles, cases, statutes, species, institutions, timeline, interconnections) lives in registries from which prose, figures and reports are regenerated.",
+      "Build-time token closure for every count in the prose — Magnitude-bearing numbers are generated tokens; a closure test fails the build if a hand-typed count drifts from its registry.",
+      "Claim ledger with offline and live verification oracles — External statistics and status claims are logged with source URL, verbatim quote and as-of date; an offline oracle checks attribution and a live oracle re-fetches sources."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026EntomologicalLawFieldMap183",
+    "doi": "10.5281/zenodo.21137276",
+    "doi_url": "https://doi.org/10.5281/zenodo.21137276",
+    "domain_name": "Computational",
+    "num": 183,
+    "title": "Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

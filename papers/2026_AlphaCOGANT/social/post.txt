@@ -1,0 +1,9 @@
+AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference
+
+The AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively improves when realized economic gains finance the next cycle of better prediction and deployment, and the firm's standing is summarized by t-RSI, a standardized gap between alpha-creation and alpha-decay rates. AlphaCOGANT observes that this construction is, term for term, an Active Inference agent — and makes the correspondence executable. We render AlphaFund's Economic World Model (EWM) as a generative model written in Generalized Notation Notation (GNN), produced by the COGANT codebase-to-GNN translation pattern.
+
+Implication: The paper argues AlphaFund's recursive-self-improvement-as-portfolio-optimization has an Active Inference representation that is expressible in GNN and producible by the COGANT pattern.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html
+
+Code: https://github.com/docxology/alphacogant

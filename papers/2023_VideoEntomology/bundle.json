@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_VideoEntomology/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_VideoEntomology",
+    "pdf": "https://docxology.github.io/media/papers/2023_VideoEntomology/2023_VideoEntomology.clean.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_VideoEntomology/images/cover.webp",
+      "papers/2023_VideoEntomology/images/highlight-1.webp",
+      "papers/2023_VideoEntomology/images/highlight-2.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Experimental Entomology in the Age of Video",
+      "caption": "Cover page",
+      "path": "papers/2023_VideoEntomology/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Experimental Entomology in the Age of Video",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2023_VideoEntomology/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 4 of Experimental Entomology in the Age of Video",
+        "caption": "Page screenshot · page 4",
+        "path": "papers/2023_VideoEntomology/images/highlight-2.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_VideoEntomology/images/cover.webp": "Cover page of Experimental Entomology in the Age of Video",
+      "papers/2023_VideoEntomology/images/highlight-1.webp": "Page 2 of Experimental Entomology in the Age of Video",
+      "papers/2023_VideoEntomology/images/highlight-2.webp": "Page 4 of Experimental Entomology in the Age of Video"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#ExperimentalEntomology",
+      "#Protocols",
+      "#LeafCuttingAntRearing"
+    ],
+    "implications": "Implication: The editorial highlights that Topitzhofer et al.'s pollen pipeline relies on passive mesh collection and low-cost visual identification rather than electron microscopy or metabarcoding.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Experimental%20Entomology%20in%20the%20Age%20of%20Video%0A%0AEntomology%2C%20the%20science%20of%20insects%2C%20has%20developed%20over%20thousands%20of%20years%20of%20human%E2%80%93insect%20interactions.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ExperimentalEntomologyAgeVideo055.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ExperimentalEntomologyAgeVideo055.html",
+      "x": "https://twitter.com/intent/tweet?text=Experimental%20Entomology%20in%20the%20Age%20of%20Video%0A%0AEntomology%2C%20the%20science%20of%20insects%2C%20has%20developed%20over%20thousands%20of%20years%20of%20human%E2%80%93insect%20interactions.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ExperimentalEntomologyAgeVideo055.html"
+    },
+    "platforms": {
+      "bluesky": "Experimental Entomology in the Age of Video\n\nEntomology, the science of insects, has developed over thousands of years of human–insect interactions.\n\nhttps://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html",
+      "linkedin": "Experimental Entomology in the Age of Video\n\nEntomology, the science of insects, has developed over thousands of years of human–insect interactions. As insects exist across essentially all terrestrial surfaces and play various critical ecological roles, theoretical and applied entomology are central research domains for the 21st century and beyond. Recent technological developments, including international accessibility to transparent video creation, are transforming social processes of education, research, and governance. This editorial summarizes the protocols associated with modern entomology and aims to communicate recent methodological developments in entomology in order to facilitate their adoption.\n\nImplication: The editorial highlights that Topitzhofer et al.'s pollen pipeline relies on passive mesh collection and low-cost visual identification rather than electron microscopy or metabarcoding.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html",
+      "mastodon": "Experimental Entomology in the Age of Video\n\nEntomology, the science of insects, has developed over thousands of years of human–insect interactions. As insects exist across essentially all terrestrial surfaces and play various critical ecological roles, theoretical and applied entomology are central research domains for the 21st century and beyond.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html",
+      "x": "Experimental Entomology in the Age of Video\n\nEntomology, the science of insects, has developed over thousands of years of human–insect interactions.\n\nhttps://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html"
+    },
+    "post": "Experimental Entomology in the Age of Video\n\nEntomology, the science of insects, has developed over thousands of years of human–insect interactions. As insects exist across essentially all terrestrial surfaces and play various critical ecological roles, theoretical and applied entomology are central research domains for the 21st century and beyond. Recent technological developments, including international accessibility to transparent video creation, are transforming social processes of education, research, and governance. This editorial summarizes the protocols associated with modern entomology and aims to communicate recent methodological developments in entomology in order to facilitate their adoption.\n\nImplication: The editorial highlights that Topitzhofer et al.'s pollen pipeline relies on passive mesh collection and low-cost visual identification rather than electron microscopy or metabarcoding.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html",
+    "short_post": "Experimental Entomology in the Age of Video\n\nEntomology, the science of insects, has developed over thousands of years of human–insect interactions.\n\nhttps://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html",
+    "summary": "Entomology, the science of insects, has developed over thousands of years of human–insect interactions. As insects exist across essentially all terrestrial surfaces and play various critical ecological roles, theoretical and applied entomology are central research domains for the 21st century and beyond. Recent technological developments, including international accessibility to transparent video creation, are transforming social processes of education, research, and governance. This editorial summarizes the protocols associated with modern entomology and aims to communicate recent methodological developments in entomology in order to facilitate their adoption."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "The editorial highlights that Topitzhofer et al.'s pollen pipeline relies on passive mesh collection and low-cost visual identification rather than electron microscopy or metabarcoding.",
+      "It notes that Fine et al. and Nogueira et al. address colony-level scaling challenges for eusocial insect study in different ways: queen fecundity assays and large-scale leaf-cutter rearing.",
+      "The authors suggest video presentation of methods may increase their adoptability, proficiency, and reproducibility globally.",
+      "They propose future directions including expanding beyond ants and bees, using ecological databases, and exploring AR, robotics, and cognitive modeling."
+    ],
+    "keywords": [
+      "experimental entomology",
+      "protocols",
+      "leaf-cutting ant rearing",
+      "pollen identification",
+      "honey bee histology",
+      "agrochemical risk"
+    ],
+    "methods": [
+      "Editorial synthesis of four JoVE entomology protocol articles — Summarizes four video protocols on Atta ant rearing, honey bee pollen collection, bee tissue histology, and agrochemical effects on queens."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel A.",
+      "Wexler, Judith R.",
+      "Alvarado, Sebastian"
+    ],
+    "citation_key": "Friedman2023ExperimentalEntomologyAgeVideo055",
+    "doi": "10.3791/65002",
+    "doi_url": "https://doi.org/10.3791/65002",
+    "domain_name": "Entomology",
+    "num": 55,
+    "title": "Experimental Entomology in the Age of Video",
+    "type": "Paper",
+    "venue": "JoVE",
+    "year": 2023
+  }
+}

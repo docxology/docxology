@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_newspaper",
+    "full_text": "https://docxology.github.io/media/papers/2026_Triplicate/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_Triplicate",
+    "pdf": "https://docxology.github.io/media/papers/2026_Triplicate/Friedman_2026_Triplicate_6c693dbd.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_newspaper.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_Triplicate/images/cover.webp",
+      "papers/2026_Triplicate/images/highlight-1.webp",
+      "papers/2026_Triplicate/images/highlight-2.webp",
+      "papers/2026_Triplicate/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+      "caption": "Cover page",
+      "path": "papers/2026_Triplicate/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_Triplicate/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 5 of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+        "caption": "Page screenshot · page 5",
+        "path": "papers/2026_Triplicate/images/highlight-2.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Page 9 of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+        "caption": "Page screenshot · page 9",
+        "path": "papers/2026_Triplicate/images/highlight-3.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_Triplicate/images/cover.webp": "Cover page of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+      "papers/2026_Triplicate/images/highlight-1.webp": "Page 2 of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+      "papers/2026_Triplicate/images/highlight-2.webp": "Page 5 of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+      "papers/2026_Triplicate/images/highlight-3.webp": "Page 9 of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine"
+    },
+    "hashtags": [
+      "#Computational",
+      "#NewspaperLayout",
+      "#Typography",
+      "#Reportlab"
+    ],
+    "implications": "Implication: The engine keeps content and code strictly separate, so producing a new newspaper title is a data edit rather than a code change.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Triplicate%3A%20A%20Data-Driven%20Large-Format%20Newspaper%20Layout%20Engine%0A%0AWe%20present%20template_newspaper%2C%20a%20pure-Python%20engine%20that%20renders%20a%20complete%20twelve-page%2C%20large-format%20newspaper%20to%20a%20print-ready%20PDF%20from%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TriplicateDataDrivenLarge153.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TriplicateDataDrivenLarge153.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Triplicate%3A%20A%20Data-Driven%20Large-Format%20Newspaper%20Layout%20Engine%0A%0AWe%20present%20template_newspaper%2C%20a%20pure-Python%20engine%20that%20renders%20a%20complete%20twelve-page%2C%20large-format%20newspaper%20to%20a%20print-ready%20PDF%20from%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TriplicateDataDrivenLarge153.html"
+    },
+    "platforms": {
+      "bluesky": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine\n\nWe present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from…\n\nhttps://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html",
+      "linkedin": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine\n\nWe present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from structured YAML content. The exemplar edition is The Triplicate, a homage to the historic newspaper of Crescent City, California (founded 1879). The engine demonstrates designed multi-column page layout — nameplate and ears, spanning headlines flowing column frames with an optional rail, drop caps, pull quotes, ruled modular boxes, data tables, halftone \"engraving\" figures and running folios while keeping a strict separation between content (data) and engine (code) a new title is a data edit, never a code change. The layout strategy is a hybrid in which fixed furniture is drawn directly on the canvas to establish where the column grid begins, after which body copy flows through ReportLab frames that split paragraphs across columns automatically.\n\nImplication: The engine keeps content and code strictly separate, so producing a new newspaper title is a data edit rather than a code change.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html\n\nCode: https://github.com/docxology/template_newspaper",
+      "mastodon": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine\n\nWe present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from structured YAML content. The exemplar edition is The Triplicate, a homage to the historic newspaper of Crescent City, California (founded 1879).\n\nPaper: https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html\n\nCode: https://github.com/docxology/template_newspaper",
+      "x": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine\n\nWe present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a…\n\nhttps://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html"
+    },
+    "post": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine\n\nWe present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from structured YAML content. The exemplar edition is The Triplicate, a homage to the historic newspaper of Crescent City, California (founded 1879). The engine demonstrates designed multi-column page layout — nameplate and ears, spanning headlines flowing column frames with an optional rail, drop caps, pull quotes, ruled modular boxes, data tables, halftone \"engraving\" figures and running folios while keeping a strict separation between content (data) and engine (code) a new title is a data edit, never a code change.\n\nImplication: The engine keeps content and code strictly separate, so producing a new newspaper title is a data edit rather than a code change.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html\n\nCode: https://github.com/docxology/template_newspaper",
+    "short_post": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine\n\nWe present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from…\n\nhttps://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html",
+    "summary": "We present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from structured YAML content. The exemplar edition is The Triplicate, a homage to the historic newspaper of Crescent City, California (founded 1879). The engine demonstrates designed multi-column page layout — nameplate and ears, spanning headlines flowing column frames with an optional rail, drop caps, pull quotes, ruled modular boxes, data tables, halftone \"engraving\" figures and running folios while keeping a strict separation between content (data) and engine (code) a new title is a data edit, never a code change. The layout strategy is a hybrid in which fixed furniture is drawn directly on the canvas to establish where the column grid begins, after which body copy flows through ReportLab frames that split paragraphs across columns automatically."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The engine keeps content and code strictly separate, so producing a new newspaper title is a data edit rather than a code change.",
+      "Drawing furniture first and starting column frames below it lets spanning headlines, standing boxes and automatic text flow coexist on one page.",
+      "Rendering is deterministic: the same edition manifest always yields a byte-identical paper.",
+      "The bold weight in a .ttc font collection sits at a face-specific subfont index; an early render produced italic Didot headlines from assuming the wrong index.",
+      "The test suite reports roughly ninety-five percent line coverage."
+    ],
+    "keywords": [
+      "newspaper layout",
+      "typography",
+      "reportlab",
+      "reproducible publishing",
+      "document engineering"
+    ],
+    "methods": [
+      "Pure-Python engine rendering YAML content to a print-ready PDF — template_newspaper reads a masthead manifest and per-page YAML files and renders a twelve-page large-format newspaper to PDF.",
+      "Hybrid drawn-furniture / ReportLab-flowed-body layout strategy — Fixed furniture is drawn on the canvas first, then body copy flows through ReportLab frames via Frame.addFromList, splitting paragraphs across columns.",
+      "Nine single-responsibility modules with a deterministic four-step pipeline — Editions are produced by Load, Measure, Compose and Emit steps across modules such as geometry, content, typography, figures, layout and engine.",
+      "Procedural Pillow halftone scenes and monochrome Matplotlib charts — Photographic elements are procedural grayscale Pillow scenes with a 45-degree halftone screen; data graphics are black-and-gray Matplotlib charts.",
+      "pytest end-to-end render tests, mypy type checking, ruff linting — A pytest suite tests the pure logic and renders the edition end-to-end, asserting a valid twelve-page PDF at correct trim with no over-set page."
+    ],
+    "related_software": [
+      "docxology/template_newspaper"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026TriplicateDataDrivenLarge153",
+    "doi": "10.5281/zenodo.20533675",
+    "doi_url": "https://doi.org/10.5281/zenodo.20533675",
+    "domain_name": "Computational",
+    "num": 153,
+    "title": "The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}
