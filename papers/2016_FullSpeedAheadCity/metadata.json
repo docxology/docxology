@@ -9,7 +9,7 @@
     "type": "publication",
     "subtype": "letter"
   },
-  "domain": "🌍",
+  "domain": "Other",
   "type": "Paper",
   "venue": "Science",
   "creators": [],
@@ -47,7 +47,7 @@
     "decision": "Link the publisher page and registry record only; do not commit a local PDF, page image, or extracted text."
   },
   "source": "Publisher page and Crossref registry; remote link only",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Science Letter in the Ingenuity",

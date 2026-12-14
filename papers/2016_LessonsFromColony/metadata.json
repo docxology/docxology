@@ -10,7 +10,7 @@
     "type": "publication",
     "subtype": "article"
   },
-  "domain": "🐜",
+  "domain": "Entomology",
   "type": "Paper",
   "venue": "Science",
   "creators": [
@@ -50,7 +50,7 @@
     "decision": "Link the public digital-issue page; do not commit a PDF or extracted text."
   },
   "source": "Science digital issue page; web source only, no local PDF",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Short Science essay/commentary synthesizing ant-colony biology—nest",

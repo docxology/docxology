@@ -65,7 +65,7 @@
     "reviewed_at": "2026-11-06T19:09:15Z",
     "historical_summary": "Complete prior folder metadata and master prose are preserved in source_evidence.json beside the retained historical extraction."
   },
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-14T00:00:00Z",
   "pages": 12,
   "pdf_sha256": "b56db71bf6b31757e45cd3b19217b14f2acbb258d763d4d24ba5ab292074e4ae",
   "abstract": "This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit.",

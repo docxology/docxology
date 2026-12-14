@@ -10,7 +10,7 @@
     "type": "publication",
     "subtype": "article"
   },
-  "domain": "🛡️",
+  "domain": "Other",
   "type": "Paper",
   "venue": "Science",
   "creators": [
@@ -133,7 +133,7 @@
     "decision": "Link the green open-access accepted manuscript; do not commit a local PDF or extracted text."
   },
   "source": "Publisher DOI and UNSW green open-access accepted manuscript; remote link only",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Multi-author Science feature collecting short contributor-written",

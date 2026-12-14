@@ -45,7 +45,9 @@
       "The commentary contends the 'complex mating strategies' hypothesis was not tested against demographic or admixture models, and small uniparental samples cannot support robust conclusions.",
       "The authors propose that admixture in the Bragança Jews and a bottleneck in the Belmonte Jews could be statistically evaluated with existing demographic models.",
       "They conclude the results offer no concrete support for specific claims about the mating habits, beliefs, or praxis of these historical Jewish populations."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2015_EhrlichialInfection": {
     "year": "2015",
@@ -104,7 +106,9 @@
       "The authors describe the three cases as not definitive but as suggestive evidence of a connection between leukemia and EA.",
       "Proposes that leukemia may be an antibiotic-treatable infection rather than a malignancy, under this conceptualization.",
       "Concludes that the data do not prove the hypothesis and that further serology and DNA studies are needed."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2015_HoneyBeeEvolution": {
     "year": "2015",
@@ -160,7 +164,9 @@
       "TRGs are strongly associated with novel functions and tissues, and much less with conserved tissues and functions.",
       "Genes expressed in fewer tissues had a higher probability of being positively selected in 8 of 10 tissues.",
       "The authors conclude that in adults, low-connectedness genes underlie novel phenotypes through rapid coding sequence change, suggesting the evo-devo paradigm is limited postdevelopment."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2016_AntGenetics": {
     "year": "2016",
@@ -205,7 +211,9 @@
       "Reviewed quantitative genetic studies show heritable differences in task performance among matrilines/patrilines.",
       "The authors argue that genetic studies of ant behavior will need to be aware of how variables such as developmental stage, sampled tissue and time of day affect results.",
       "They identify the feedback between individual physiological changes and socially mediated responses to environment as the next step for ant behavioral genetics."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2016_ForagingGene": {
     "year": "2016",
@@ -260,7 +268,9 @@
       "Under a 13 L : 11 D light cycle, oscillations appeared in foragers but not in brood workers.",
       "In constant darkness (DD), foraging expression showed no significant change over time in either task.",
       "In both field and experimentally treated foragers, foraging expression was significantly correlated with expression of the circadian clock gene cycle."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2016_NuclearStructure": {
     "year": "2016",
@@ -304,7 +314,9 @@
       "The authors argue that the contribution of DNA repair programs to radiation lethality may depend on the spatial organization of the breaks, not just rejoining ability.",
       "They propose that, if pre-irradiation chromatin state biases rejoining, transcriptome-modulating tools (e.g. RNAi, microRNA) could be an unexplored route to radiosensitization.",
       "The review concludes that answering its open questions will likely require single-cell Hi-C merged with aberration analysis in irradiated material."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2017_MutAnts": {
     "year": "2017",
@@ -342,7 +354,9 @@
       "Homozygous Orco loss-of-function ants of both species showed similar altered behavior and reduced reproductive performance, supporting Orco's central role in ant olfaction.",
       "Both studies unexpectedly found gross antennal lobe defects in Orco mutants; the commentary argues the reduced glomerular number implies a novel neurodevelopmental role for Orco, perhaps tied to ants' expanded glomerular number.",
       "The commentary frames the two studies together as a watershed moment for eusocial insect genetics, moving beyond purely correlative evidence."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2017_TwoLineages": {
     "year": "2017",
@@ -390,7 +404,9 @@
       "Because a queen must mate with at least one male of each lineage, the authors note (with Romiguier et al.) that such species likely have large, population-wide mating aggregations.",
       "Citing their prior long-term study finding no ecological differences between lineages, the authors suggest the system may be maintained by lineage differences in male production rather than ecological forces.",
       "The authors expect two-lineage systems to be found more widely across ant genera and subfamilies, and say Romiguier et al.'s high-throughput sequencing methods will aid that search."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2018_ArgentineAnt": {
     "year": "2018",
@@ -454,7 +470,9 @@
       "Colonies foraged during all day and night hours in a predictable daily cycle, with incoming and outgoing forager rates correlated.",
       "Foraging was unrelated to the low-abundance native ant P. imparis and stopped only in heavy rain, when ants aggregated in sheltered areas on trees.",
       "Winter walking speed rose about 0.10 cm/s per ˚C, half the rate reported for L. humile at higher summer temperatures."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2018_DopamineForaging": {
     "year": "2018",
@@ -503,7 +521,9 @@
       "In 2017, foragers treated with the dopamine synthesis inhibitor 3-iodotyrosine made on average 19.1% fewer foraging trips than control-treated nestmates; the study did not directly quantify the inhibitor-induced brain dopamine change.",
       "Colonies that reduced foraging more strongly in dry conditions responded more strongly to the stimulatory effect of exogenous dopamine.",
       "Colonies differed in average forager brain dopamine-to-serotonin ratio; the study did not find a significant relationship between that ratio and humidity-sensitive foraging."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2018_MVEE": {
     "year": "2018",
@@ -547,7 +567,9 @@
       "It argues the data, theory and philosophy already exist for a tractable generalized model of evolution, with the challenge being integrating VNE with classical theory using limited data.",
       "It critiques VNE's human-cognition case study as not yet operationalized for actual data and unclear for other evolutionary systems.",
       "It proposes MVEE (Multilevel Variational Evolutionary Ecology) as a framework combining VNE, EcoEvoDevo, collective behavior and machine learning."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2018_PPPiP": {
     "year": "2018",
@@ -601,7 +623,9 @@
       "They propose a model in which PPPiP synergistically activates motor and cortico-limbic circuits, supported by imaging evidence from improvisational and aesthetic contexts.",
       "PPPiP is distinguished from traditional art therapy as less clinically oriented, with fewer external constraints and direct integration of art-making with relationship co-creation.",
       "The authors predict greater neural synchrony between partners than strangers, and in PPPiP versus isolated tandem drawing, as a testable future direction."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2018_WoodliceAndMen": {
     "year": "2018",
@@ -646,7 +670,9 @@
       "Friston argues the Bayesian brain and predictive coding lack the enactive aspect of the FEP because they do not consider entropy reduction.",
       "Friston contends that apparent inverted-U 'sweet spots' are all explained by minimizing expected free energy, not by different laws at different levels.",
       "Friston holds that consciousness is the process of inference, so any free-energy-minimizing system is conscious to some degree; self-awareness requires a self-other model."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2019_AntConsciousness": {
     "year": "2019",
@@ -694,7 +720,9 @@
       "Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modelling might support rudimentary colony self-awareness, though few experiments exist.",
       "Since several frameworks predict colony-level awareness, either colonies are aware or current approaches are individually inadequate and collectively inconsistent.",
       "Unlike brains, social insect colonies can be ethically manipulated, divided, or drugged, which the authors present as making the ant colony a tractable model system for consciousness experiments."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2019_DennettExplained": {
     "year": "2019",
@@ -732,7 +760,9 @@
       "Dennett says dream content is not random and that theories are best confirmed by showing how a model predicts the results of targeted disruptions.",
       "Dennett views psychedelics as risky but potentially enlightening and therapeutic, and says he has avoided them himself.",
       "Dennett proposes that academic ethics policies apply everywhere, possibly enforced by strict liability laws for developers, including for AI, psychedelics and gene-tinkering."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2019_ForagerHydration": {
     "year": "2019",
@@ -786,7 +816,9 @@
       "Foragers from colonies that reduce foraging in dry conditions lost water faster and reached morbidity and death sooner, without differing in total or critical water content.",
       "Surprisingly, colonies with offspring colonies had foragers with lower desiccation tolerance, which the authors suggest may reflect more cautious, water-conserving foraging.",
       "The authors infer that an ant's threshold response to olfactory interactions that trigger foraging is influenced by its current hydration level."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2019_PhDDissertation": {
     "year": "2019",
@@ -840,7 +872,9 @@
       "Foragers from colonies that reduce foraging in dry conditions lose water and motor coordination faster; hydrated foragers made more trips, especially as conditions got drier.",
       "Hundreds of genes had expression patterns correlated with colony traits; loci more central to coexpression networks tended to correlate better with colony traits and showed greater coding-sequence constraint.",
       "The stimulatory effect of hydration and dopamine on foraging trips came from slight increases across many treated ants, not from a small subset."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2020_BehaviorEngineering": {
     "year": "2020",
@@ -891,7 +925,9 @@
       "Under their definition, non-communicating entities outside the same informational niche are not part of the same team even if aligned in values or behavior.",
       "They suggest required ontological fields for team communication (Date, Time, Sender, Role, Alpha) with optional Seals, Symbols, Context and Signposts.",
       "They frame Active Inference as a 'two stroke engine' (Act -> Infer -> Act) for Remote Teams, realized through the team's communicative structure."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2020_DistributedPhysiology": {
     "year": "2020",
@@ -940,7 +976,9 @@
       "They hypothesize that direct hormone transfer via trophallaxis, as found in carpenter ants, will prove commonplace in eusocial clades.",
       "They hypothesize that novel gene regulatory networks will form from the decoupling of otherwise conserved pathways and traits in the colony context.",
       "They caution that Drosophila-derived GO analysis in eusocial insects will ignore taxonomically restricted genes and overstate orthologous genes."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2020_EmergentTeams": {
     "year": "2020",
@@ -994,7 +1032,9 @@
       "They introduce 'Complex Threat Surfaces' in place of 'attack surfaces' to stress integrated management of varied non-linear failure modes, including non-adversarial events.",
       "They argue that destroying central leadership of decentralized groups may cause fracture and increased complexity rather than collapse.",
       "The paper concludes that the ability to rapidly reorganize, propagate information, and reassemble teams differentiated event outcomes, and calls for further work on information-sharing design and OSINT."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2020_FacilitatorsCatechism": {
     "year": "2020",
@@ -1049,7 +1089,9 @@
       "The paper proposes the Facilitator's Catechism, an OPORD for Process Facilitators with six sections: Situation, Mission, Potential Avenues of Approach, Milestones, Implications for Outcome, and Administrative/Logistics/Communications.",
       "The format is designed to circumvent prior OPORD limitations where team composition and members' organizational and narrative alignment are not known before the order is written.",
       "The authors caveat that impact is hard to predict and measure, and recommend Serious Games (e.g. hackathons) to address sample-size and comparability problems in evaluating it."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2020_GeneExpressionForagers": {
     "year": "2020",
@@ -1103,7 +1145,9 @@
       "Neurotransmitter receptors as a category were significantly correlated in expression with colony sensitivity of foraging activity to humidity.",
       "Gene coexpression analysis identified 11 modules of loci with coordinated expression patterns across colonies.",
       "Genes more central to coexpression modules tended to be more correlated with colony traits and to be evolving under increased coding-sequence constraint."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2020_GreatPreset": {
     "year": "2020",
@@ -1155,7 +1199,9 @@
       "Chapter 6 (Cordes, Friedman, Phelan) presents an Innovator's Catechism, a catechism-styled operations order for early-stage innovation teams derived from the Facilitator's Catechism.",
       "Chapter 2 contributes role-based improvisational and cultural dynamics for rapidly assembled online teams and initial \"Infinite Game\" structures for research and citizen science.",
       "The editors note COGSEC came to see knowledge management as fundamentally social and collaborative, beyond computational tools and data standards."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Book"
   },
   "2020_InnovatorsCatechism": {
     "year": "2020",
@@ -1201,7 +1247,9 @@
       "Unlike other OPORDs, the IC's questions depend on the team's pipeline stage, forming a 'family' of catechisms that grows as the team progresses.",
       "The authors identify catechism format, narrative development, versioning and modularity as the IC's distinguishing features.",
       "The authors recommend IC use in hackathons, accelerators and incubators, and describe it as a first attempt at a catechism-styled OPORD for this area."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2020_NeuroscienceDecision": {
     "year": "2020",
@@ -1239,7 +1287,9 @@
       "Hanks suggests simultaneous evaluation of evidence over multiple timescales could be supported by cascade models with progressively longer timescales, noting this is not yet shown.",
       "Hanks proposes that a reduced decision bound could explain both impulsivity and distractibility in ADHD, with corticostriatal circuits implicated.",
       "Hanks takes an inclusive view of decision making, holding that even a single neuron can make a decision, though with less complexity than a network."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2020_NeurotransmitterVariation": {
     "year": "2020",
@@ -1289,7 +1339,9 @@
       "Variation in neurotransmitter content was larger among colonies than within colonies.",
       "Colony dopamine did not correlate with the other amines, while octopamine correlated strongly with serotonin and tyramine.",
       "Colonies with higher brain dopamine showed less foraging increase after exogenous dopamine, though the effect was largely driven by one colony (D24)."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2021_ActiveInferants": {
     "year": "2021",
@@ -1337,7 +1389,9 @@
       "Colony size influenced per-nestmate round trips, apparently non-linearly, though the authors draw no generalization because key parameters were not varied.",
       "Each colony size quickly converged onto a characteristic range of the inter-ant distance metric.",
       "The model recovered basic colony phenomena such as trail formation after food discovery in the T-maze paradigm."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2021_DigitalRhetorical": {
     "year": "2021",
@@ -1384,7 +1438,9 @@
       "They suggest current software can perform many sub-tasks of image-meme rhetorical analysis, with crowd-sourced annotation filling gaps where software is insufficient.",
       "Despite meme polysemy, the authors hold that it is possible and useful to identify the dominant argument encoded in an image meme.",
       "The paper closes with recommendations, such as curating patterns in image-meme rhetorical structure and protecting user identity, privacy, and preferences in cataloging schemes."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2021_ModelingConflict": {
     "year": "2021",
@@ -1429,7 +1485,9 @@
       "They argue prioritizing the neglected unknown-knowns quadrant offers a pathway to multi-scale risk mitigation in online interactions.",
       "They suggest trust-management frameworks could channel information conflicts into generative 'risk commons' structures rather than discord.",
       "They recommend treating de-risking as an ongoing process and mining disagreement for value via shared protocols in information-exchange design."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2021_NarrativeEcosystems": {
     "year": "2021",
@@ -1477,7 +1535,9 @@
       "Chapter III's bibliometric analysis found variable couplings and differential keyword prevalence, describing an 'archipelago' of partially connected areas around knowledge management.",
       "Chapter III reports only ~6% of decision support systems results co-occurred with keywords of the areas studied, though that literature's volume was comparable to knowledge management.",
       "Chapter IV's authors contend existing warfare models lack generalizability and interoperability, and propose the AIC model as tractable to simulate and able to incorporate empirical data."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Book"
   },
   "2021_NarrativeInformationMgmt": {
     "year": "2021",
@@ -1518,7 +1578,9 @@
       "Managing information gaps was central in all fields considered, and the defining element of ancestry research.",
       "The authors recommend developing common interfaces, theory and data structures rather than a single common tool, since each community has unique needs.",
       "They suggest NIM may be most useful as a bridge across disciplines, analogous to complexity theory, rather than as a new separate field."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2022_ActiveDiffusion": {
     "year": "2022",
@@ -1555,7 +1617,9 @@
       "The document states the 2023-AD mission: characterizing mathematical formalisms and computational applications of Active Inference and Diffusion Models.",
       "It identifies shared ground between ActInf and DMs, including that both draw on stochastic thermodynamics for their internal representations.",
       "It proposes that LDMs' compression of high-dimensional input into latent representations is analogous to how ActInf agents encode beliefs about their environment."
-    ]
+    ],
+    "domain": "AII Ecosystem",
+    "type": "Paper"
   },
   "2022_ActiveInferenceOntology": {
     "year": "2022",
@@ -1603,7 +1667,9 @@
       "The authors argue that a DeSci stance can aid governance of scientific knowledge as an epistemic common good by providing incentive and opportunity to build integrated understanding.",
       "They identify a major limitation of Web3 tokenization: giving tokens real-world value makes them vulnerable to speculative investment and hoarding.",
       "Stated next steps include Active Inference models in cadCAD via the Active Blockference package and a DeSciCAD graphical interface for using AEOS in ecosystem design."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_FreeWillSapolsky": {
     "year": "2022",
@@ -1639,7 +1705,9 @@
       "Responding to claims that disbelief in free will increases cheating, Sapolsky says those studies have not been replicated and that people already disbelieving are not less ethical.",
       "Sapolsky cites roughly a 35% rise in likelihood of serious anti-social behavior with each increase in childhood adversity, arguing group-level science bears on legal responsibility.",
       "Sapolsky says a key lesson to teach researchers is the very limited usefulness of reductionism, given chaos and emergent complexity."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2022_HypercertEcosystems": {
     "year": "2022",
@@ -1684,7 +1752,9 @@
       "It argues agent-based methods are needed to move design from bulk or mean-field approaches to the granularity of single actions by particular entities.",
       "It lays out tentative milestones beginning with entity model construction within 4 months of funding, budgeted at $20,000.",
       "The authors acknowledge a risk that the entity ontology may not yield results favoring the Hypercert mechanism."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2022_InformationCommons": {
     "year": "2022",
@@ -1732,7 +1802,9 @@
       "Chapter I (Cordes et al.) proposes Narrative Information Management as a unifying term and framework for the features and challenges of collective sensemaking.",
       "Chapter V applies Active Inference to model conflict as multiscale processes of communication, trust, and relationship management among agents.",
       "Chapter XI presents a design document for TrustFinder, a sociotechnical system for clearinghouses of granular, modular information products."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Book"
   },
   "2022_MirrorTest": {
     "year": "2022",
@@ -1785,7 +1857,9 @@
       "They argue the mirror test measures self-directed behavior rather than mirror self-recognition.",
       "They hypothesize that self-directed behavior reflects whether a species faced selection pressure for active inference in front of reflective surfaces, citing the cleaner wrasse.",
       "They argue a reflection prediction may also support mirror proprioception, imitation and self-awareness, and its errors may relate to atypical forms of these traits; they call the paper largely speculative."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2022_StigmergicAnnotation": {
     "year": "2022",
@@ -1827,7 +1901,9 @@
       "They propose Open Source Attention, a framework for a decentralized ecosystem for creating, storing and querying stigmergic markers as digital traces of attention.",
       "OSA aims to 'free' stigmergic markers starting from basic hypertext primitives: likes, bi-directional links, span highlighting, tags/bookmarks, and textual annotation.",
       "The authors suggest existing personal knowledge management tools could be bootstrapped toward collective knowledge management via interoperable protocols and storage for stigmergic primitives."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2022_SystematicLiteratureAnalysis": {
     "year": "2022",
@@ -1878,7 +1954,9 @@
       "By citations per year, Friston is not in the top five first authors; Sterzer (109.3) and Carhart-Harris (108.5) lead, and top papers by this metric date from 2018–2020.",
       "All core Active Inference Ontology terms increased in use frequency over time.",
       "Term frequencies tracked specific publications, e.g. 'Information Geometry' rose after Parr et al. 2019 and 'Cognitivism' after Friston & Allen 2018."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_TrustFinder": {
     "year": "2022",
@@ -1921,7 +1999,9 @@
       "It recommends platform-level governance features be added only when requested by affected communities rather than imposed on all users.",
       "It recommends TrustFinder take a facilitatory rather than authoritative role in how researchers adjust and access trust signals.",
       "It proposes proximal, actor- and community-centric reputation calculation instead of a universal metric to limit viral spread of context-stripped trust signals."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_AIAccountability": {
     "year": "2023",
@@ -1958,7 +2038,9 @@
       "The comment describes HIPPO, a no-fault mutual self-insurance structure considered in forthcoming proposals by several contributors, with strict liability, pooled reserve and mass contract components.",
       "They call for data 'meta-standards' covering stable external reference to data and abstract entities, verified clearinghouses/data trusts, and annotation affordances.",
       "They recommend NTIA act as facilitating and convening authority for professionalization, data standardization/stable reference, and insurance-like structures."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_AII_v1": {
     "year": "2023",
@@ -2002,7 +2084,9 @@
       "The authors state the Institute has hosted or facilitated hundreds of open-source licensed products serving Awareness, Education, Commons, Support and Governance.",
       "The authors identify key challenges including onboarding, tool usability, scalability of support functions, communications, and administrative and financial support.",
       "The authors describe choosing an 'open' ecosystem approach over a closed, laboratory-centric one that might have siloed Active Inference academically."
-    ]
+    ],
+    "domain": "AII Ecosystem",
+    "type": "Paper"
   },
   "2023_AccountActiveInference": {
     "year": "2023",
@@ -2033,7 +2117,9 @@
       "Building even simple cognitive phenomena (e.g. learning, attention) into the core formulation would, the author argues, restrict the scope of analysis to systems with that character.",
       "Natural-language descriptors of cognitive phenomena are treated as secondary relational attributions about a realized generative model, not intrinsic aspects of the system.",
       "The essay suggests the financial–cognitive accounting connection may run deeper than analogy, via category theory, but leaves this to future work."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_AntsAging": {
     "year": "2023",
@@ -2075,7 +2161,9 @@
       "The slides note that some ant species have colonies that do not age, possibly via asexual or intra-nest sexual reproduction.",
       "On the utility of aging, the talk suggests one shared answer for ants and humans may be that there is no specific utility, only an order-vs-disorder tradeoff.",
       "At nestmate scale, the speaker proposes turnover of damaged nestmate bodies may be favorable, favoring aging processes at that scale."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2023_BlakeFuller": {
     "year": "2023",
@@ -2112,7 +2200,9 @@
       "The author concludes there are complex similarities, divergences and resonances between Blake and Fuller, open to multiple perspectives.",
       "The deck proposes both used logical paradigms distinguishing Negation (not-A) from Contradiction (complement-to-A).",
       "The deck suggests both find resonance with modern trends including 4EA cognitive science and Active Inference."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2023_CognitiveSovereignty": {
     "year": "2023",
@@ -2156,7 +2246,9 @@
       "Proposes that the subject's VFE-bare life connection grounds the sovereign's EFE-agency relationship through the state of exception.",
       "Concludes that, under 'Bayesian State Mechanics', the sovereign's expected free energy causally influences the subject's variational free energy.",
       "Notes that the current model considers only one agent and outlines extensions to multi-agent 'Active GovernAnts', cognitive security and quantum settings."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_DistributedScience": {
     "year": "2023",
@@ -2205,7 +2297,9 @@
       "They propose scientific practice as collective inference on shared generative models, yielding persistent entities: the scientific community and cultural technologies.",
       "They argue framing science as nested active inference implies a shift from falsificationism to evidence-based model comparison.",
       "As future work, they claim an FEP-based computational model of scientific cognition could be used to predict via simulation which interactions and constraints promote higher-level intelligence."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_GNN": {
     "year": "2023",
@@ -2246,7 +2340,9 @@
       "Argues GNN's plain-text basis allows rendering into mathematical notation, figures, natural language, pseudocode and executable simulations, and use with regular expressions and LLMs.",
       "As pseudocode, GNN does not restrict which programming language or package implements a model, which the authors argue aids backward and forward compatibility.",
       "Names future directions: better automatic rendering software, tighter Active Inference Ontology integration, and cadCAD for execution order and parameter sweeps."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_GenerativeResearchTeams": {
     "year": "2023",
@@ -2301,7 +2397,9 @@
       "Proposes that GRT roles be flexible: any role may be non-existent, singular, plural, or autonomous (e.g. DeSci DAOs).",
       "Cognitive security concepts (NIM, VIE) are currently integrated only via meta-prompts, with fuller implementation left to future work.",
       "States the primary contributions as augmented architectures, Active Inference as a cognitive kernel in GRTs, and cognitive models for research processes."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_GuidedTourMinds": {
     "year": "2023",
@@ -2340,7 +2438,9 @@
       "They propose that as particles move from inert to active, conservative, and strange, they can be seen as moving toward higher values on Gray et al.'s 'agency' axis.",
       "They suggest the typology of particular kinds can serve as an exemplar and underlying scheme for building or revising taxonomies of mind more precisely.",
       "From their teaching, the authors report finding the target paper's scope and visual representations almost uniquely relevant in educational settings."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_HoneyBeeGeneExpression": {
     "year": "2023",
@@ -2400,7 +2500,9 @@
       "Optional metadata fields were largely blank (e.g. 99.1% genotype, 67.5% sex, 77.8% age), limiting their use as surrogate variables in harmonization.",
       "Average library size increased over time, but publication date explained only a small fraction of variance in total bases (R2=0.061).",
       "The authors suggest several possible reasons for the heavy winnowing: heterogeneous experiments, asymmetric tissue coverage with single-tissue designs, and incomplete metadata that may have underpowered surrogate variable analysis."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2023_NSFReporting": {
     "year": "2023",
@@ -2446,7 +2548,9 @@
       "Proposes updatable postdoc profiles of structured and unstructured data on deliverables, progress, insights and collaborations as the system's input.",
       "Proposes using prompt engineering to reformat and standardize submissions without distorting factual content.",
       "Proposes a dynamic system generating real-time, evolving reports, which the author expects to reduce administrative demands on postdocs and program managers."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2023_OpenScienceSensemaking": {
     "year": "2023",
@@ -2493,7 +2597,9 @@
       "Proposes that sensemaking data be included in open science, published under FAIR principles, and embedded in stigmergic annotation networks.",
       "Argues that FAIR publishing alone is insufficient for sensemaking, which also needs personalizable algorithmic ranking and distribution.",
       "Observes that sensemaking data are being enclosed, noting that most scientific social bookmarking platforms and reference managers were bought by large publishers."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_P3IF": {
     "year": "2023",
@@ -2544,7 +2650,9 @@
       "The more expansive multi-factor frameworks were the most difficult to document due to inconsistent documentation, variable proliferation and visualization limits.",
       "The paper proposes P3IF, a modular abstraction layer between existing frameworks that extends rather than replaces them.",
       "The authors state the analysis is not an exhaustive or systematic meta-analysis but an initial snapshot of a sample of frameworks."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_PostdocReview": {
     "year": "2023",
@@ -2584,7 +2692,9 @@
       "The deck reports 375+ Active Inference livestreams over 2020-2023, with transcripts at the Active Inference Journal, as part of the Active Inference Institute ecosystem work.",
       "It highlights Active Inferants (2021) as the first Active Inference model of stigmergic collective behavior and an extensible framework for ant behavior.",
       "Beyond research, it reports 230 total drawing livestreams (about 150 in the last three years), plus Synergetics and PaperStreams on a personal channel."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2023_SinglePheromone": {
     "year": "2023",
@@ -2637,7 +2747,9 @@
       "The one-pheromone model also accounts for preference flipping in the dynamic-environment experiment, and one optimized parameter set fits both figures reasonably.",
       "The authors conclude that two pheromones are plausible but unnecessary, so the original study is not dispositive evidence for a two-pheromone model.",
       "The model predicts that with food on both branches traffic equalizes without the oscillation predicted by the two-pheromone model."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2023_ToComment": {
     "year": "2023",
@@ -2696,7 +2808,9 @@
         "description": "The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset.",
         "evidence": "Crossref resource_type journal-article, 3 pages (pp. 85-87)"
       }
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2023_VariationalSynthesis": {
     "year": "2023",
@@ -2745,7 +2859,9 @@
       "Genotype and phenotype fitness are both selected through minimisation of the same free energy functional (Bayesian model evidence).",
       "In the synaptic-selection simulation, free energy progressively decreased at the slow timescale as synapses enabling the cell to predict its inputs were selected.",
       "The authors caution that the account is limited to mathematical apparatus, is not a process theory, and did not examine when the variational fitness lemma holds."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_VideoEntomology": {
     "year": "2023",
@@ -2789,7 +2905,9 @@
       "It notes that Fine et al. and Nogueira et al. address colony-level scaling challenges for eusocial insect study in different ways: queen fecundity assays and large-scale leaf-cutter rearing.",
       "The authors suggest video presentation of methods may increase their adoptability, proficiency, and reproducibility globally.",
       "They propose future directions including expanding beyond ants and bees, using ecological databases, and exploring AR, robotics, and cognitive modeling."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2024_AII_v2": {
     "year": "2024",
@@ -2824,7 +2942,9 @@
       "Reports that the Institute's Discord server, its primary discussion and meeting venue, has over 1000 people.",
       "Reports that the Institute had released over 500 videos to date.",
       "Frames the Institute as recognizing the benefits of an 'open' ecosystem approach rather than taking a closed, laboratory-centric approach alone, which might have siloed Active Inference."
-    ]
+    ],
+    "domain": "AII Ecosystem",
+    "type": "Paper"
   },
   "2024_BlattodeaDiversity": {
     "year": "2024",
@@ -2877,7 +2997,9 @@
       "The chemical dendrogram did not reflect the molecular phylogeny; a Mantel test found no significant correlation between them.",
       "Total CHC biosynthesis gene transcript counts did not correlate with the total number of CHC compounds detected per species.",
       "Counts of CHC biosynthesis gene transcripts did not vary systematically by social complexity level."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2024_CurioCards": {
     "year": "2024",
@@ -2918,7 +3040,9 @@
       "The official set has 30 artworks (plus the misprint 17b) by seven artists, including Daniel Friedman's cards 24-26.",
       "The authors suggest NFTs 24-29 may be the first physical artworks represented on Ethereum, and card 23 may be the first animated GIF on Ethereum.",
       "Curio Cards are referenced in the original ERC-721 standard, and the authors argue the project reflects an advance in art and its social and computational aspects."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2024_DigitalTwins": {
     "year": "2024",
@@ -2960,7 +3084,9 @@
       "They argue the functional surface of a cyber-physical system is essentially indistinguishable from its threat surface.",
       "They recommend treating common data and reference management as critical infrastructure for Digital Twin ecosystems.",
       "They recommend treating cognitive security of Digital Twin interfaces as equally important to cyber- and network-security in the research portfolio."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2024_FarmWorks": {
     "year": "2024",
@@ -3004,7 +3130,9 @@
       "Argues that Active Inference models in RxInfer.jl can be more computationally efficient and interpretable than deep or reinforcement learning for decentralized settings.",
       "Sets as a core design principle a coherent but flexible coupling between users' self-models and FarmWorks, and between users.",
       "Organizes the work into six work packages over a two-year timeline with stated evaluation metrics and risk mitigations."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2024_FederatedInference": {
     "year": "2024",
@@ -3058,7 +3186,9 @@
       "Three language-naive agents exposed to 512 episodes converged on shared mappings in which nearly every hidden state became associated with a unique shared 'word'.",
       "A novice lacking precise visual mappings learned, from hearing supervisors, a visual mapping making her inferences indistinguishable from theirs by about 64 exposures.",
       "The authors state two technical contributions: belief-sharing among agents with different vantage points, and a belief-updating procedure for learning and model selection."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2024_ImageMemeResearch": {
     "year": "2024",
@@ -3105,7 +3235,9 @@
       "DRE3 is presented as filling a gap by adding an intermediate rhetorical-semantic layer between data collection and inference of hidden public narratives.",
       "Under the fuzzy-set approach, conflicting classifications become measurements of polarization, volatility, or analyst differences rather than intercoder-reliability problems.",
       "The authors state that DRE3 elements can be incorporated piecemeal into existing meme knowledge graphs such as IMKG and MemeX."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2024_InfiniteImaginarium": {
     "year": "2024",
@@ -3144,7 +3276,9 @@
       "It argues that responding to a question involves at least two archetypal modes: resolving it toward known answers, or \"canal jumping\" to reframe it.",
       "The second response mode is said to reflect Subject Matter Expertise and also present as Prediction Matter Expertise.",
       "It concludes that language is gap-respecting."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2024_MathArtBlake": {
     "year": "2024",
@@ -3178,7 +3312,9 @@
       "Poses, as an open question, how Blake's tetrahedral four-fold concordances could connect with the four-fold particular partition of the Free Energy Principle.",
       "Links Blake's 'Minute Particulars' to the particular partition, glossed as what makes an agent of every thing within a scale-free framework.",
       "Highlights a quoted line from a featured page of Narrative Unbound that “deep structures” are misnomers of “unstable structures”, and relates it to hierarchical depth in Active Inference generative models."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2024_OntologySUMO": {
     "year": "2024",
@@ -3218,7 +3354,9 @@
     "key_findings": [
       "The document provides a scaffolding: a tentative alignment of Active Inference terms with SUMO entities, intended to support a later rigorous mapping of Active Inference to SUMO.",
       "The alignment table shows, for many core Active Inference terms, SUMO areas likely to hold corresponding topics or where new topics should be created to better match Active Inference concepts."
-    ]
+    ],
+    "domain": "AII Ecosystem",
+    "type": "Paper"
   },
   "2024_PaleolithicRockstars": {
     "year": "2024",
@@ -3259,7 +3397,9 @@
       "The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.",
       "Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.",
       "No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2024_PopulationSearch": {
     "year": "2024",
@@ -3312,7 +3452,9 @@
       "Tour-length improvements were significant by paired t-test and Wilcoxon test, but the Mann-Whitney U test found no significant difference in overall distributions.",
       "The computation-time difference was not statistically significant at the 0.05 level.",
       "The authors note high variability in tour lengths for both algorithms, with performance gains varying considerably across graph types."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2024_QuantumDreams": {
     "year": "2024",
@@ -3350,7 +3492,9 @@
       "They argue a trade-off between stability/rigidity and adjustability affordance exists in frameworks, typically settled by the rack's fabricator.",
       "They propose that a framework does not do the work but provides room for work to be done.",
       "They argue blind spots exist from any vantage point and that moving attention, eyes and body removes them."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2024_SensemakingFederation": {
     "year": "2024",
@@ -3380,7 +3524,9 @@
       "Parent proposes 'forking meaning': concepts found ambiguous get a distinguishing question and branches, producing an update cascade to reduce ambiguity in the federation.",
       "Sonny Bhatia argues trust is easier under a final decision authority with set protocols, but must be built slowly in ad hoc communities.",
       "Park rejects the premise of a single ontology for sensemaking, describing instead a plurality of ontologies, with IBIS used for structured conversation in SenseCraft."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2024_SharedProtentions": {
     "year": "2024",
@@ -3422,7 +3568,9 @@
       "The authors argue that if agents' models can be glued into a sheaf of world models, the agents inhabit a shared universe and may be said to share protentions; failure to glue indicates disagreement.",
       "The paper proposes shared protentions as an emergent, possibly necessary, property of collective self-organization.",
       "The authors state the proposal is broad and does not yet provide a specific testable model, leaving that to future work."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2025_5thSymposium": {
     "year": "2025",
@@ -3452,7 +3600,9 @@
       "Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.",
       "Montañez's abstract claims classical economic models such as Stigler's search and Simon's bounded rationality are special cases of active inference under specific conditions.",
       "Hinrichs's abstract presents a dyadic active inference framework for therapy linked to Forman-Ricci curvature of inter-brain hyperscanning networks."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2025_AII_v3": {
     "year": "2025",
@@ -3487,7 +3637,9 @@
       "Reports that the Institute had released over 500 videos to date.",
       "Reports that RxInfer.jl Learning Group meetings in 2024 included over 20 active contributors.",
       "Frames the Institute's approach as embracing the benefits of an 'open' ecosystem rather than relying on a closed, laboratory-centric approach alone, which might have siloed Active Inference academically."
-    ]
+    ],
+    "domain": "AII Ecosystem",
+    "type": "Paper"
   },
   "2025_AccessibilityActiveInference": {
     "year": "2025",
@@ -3530,7 +3682,9 @@
       "It commits to an open-source Summer School curriculum in Active Inference, supporting an in-person 2025 event and versioned over subsequent years.",
       "The Summer School template is to be published openly so that groups worldwide can run their own courses.",
       "The proposed budget totals $100,000, split between personnel for the two initiatives and computing resources."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2025_AgentAndNiche": {
     "year": "2025",
@@ -3563,7 +3717,9 @@
       "The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.",
       "It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate.",
       "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2025_AntStack": {
     "year": "2025",
@@ -3615,7 +3771,9 @@
       "The work specifies (rather than reports results from) evaluation suites for navigation, trail following, task allocation and robustness under noise/adversaries.",
       "The author states that no high-fidelity ant brain emulation yet closes the loop with a realistic body at interactive rates.",
       "Stated limitations: no ant connectome (fly/bee templates used), simulation-first scope with embedded real-time operation as future work, and field validation still needed."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2025_AntStackComplexity": {
     "year": "2025",
@@ -3657,7 +3815,9 @@
       "AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15.",
       "Modelled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity.",
       "The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2025_AuBI": {
     "year": "2025",
@@ -3718,7 +3878,9 @@
       "They distinguish BOPS as using prediction to maintain static security targets, versus GPI using prediction to dynamically optimize welfare.",
       "For real-world implementation they suggest a staged hybrid approach, starting with BOPS and gradually transitioning toward GPI.",
       "The paper proposes targeted micro-UBI studies as the actionable next step, e.g. an Indonesian pilot encouraging language self-study."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2025_CEREBRUM": {
     "year": "2025",
@@ -3771,7 +3933,9 @@
       "Describes nominative-accusative, ergative-absolutive and tripartite alignment patterns for organizing model relationships.",
       "Proposes speculative novel cases beyond traditional grammar, including conjunctive, recursive and metaphorical cases.",
       "Releases the code that generates the paper as open source on GitHub as a 1.0 milestone."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2025_CognitiveArtScience": {
     "year": "2025",
@@ -3799,7 +3963,9 @@
       "The essay argues that alternating 2→3 analytical and 4→3 generative moves lets systems balance exploitation with exploration and optimization with open-ended creativity.",
       "It concludes that cognitive wholeness emerges when explanation and anticipation co-operate in sustained dialogue across scales.",
       "The author proposes that self-awareness of crossing the intra-activity threshold is when cognitive science becomes cognitive art."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2025_ConsciousnessAnts": {
     "year": "2025",
@@ -3840,7 +4006,9 @@
       "They note that some ant social-complexity measures resemble consciousness properties yet carry little metaphysical baggage in ants, suggesting empirical measurement alone may not resolve philosophical debates.",
       "The authors propose that consciousness studies should proceed recognizing that consciousness shares many properties, and overlapping referents, with social complexity in ants.",
       "They argue against an entrenched 'Scala Conscientia', a singular ascending scale of consciousness within or across species."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2025_DiscoveryEngine": {
     "year": "2025",
@@ -3909,7 +4077,9 @@
       "In the soft matter case study, the synthesized CNM served as the basis for a collaborative expert-AI perspective outlining challenges and a research roadmap.",
       "In the platform design case study, AI-assisted synthesis yielded conceptual designs for modules such as Knowledge Card summaries and a Hypothesis Workbench.",
       "The authors state that effectiveness depends on continued LLM advances and template governance, and that scaling to very large disciplines is an engineering hurdle."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2025_EvoJump": {
     "year": "2025",
@@ -3967,7 +4137,9 @@
       "On synthetic data, copula analysis showed significant positive dependence between early and late developmental phenotypes (Kendall's τ = 0.45).",
       "The Drosophila simulation captured a near-fixation selective sweep, correlated eye-size evolution, hitchhiking, and selection-drift balance.",
       "Stated limitations include time-homogeneous parameters, separate analysis of traits, and treating observations as exact without measurement error."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2025_MDKV": {
     "year": "2025",
@@ -4027,7 +4199,9 @@
       "The author lists format limitations, including no built-in encryption or signing and code tracks that are listings rather than runnable notebooks.",
       "The paper notes that the reference validator currently checks for a track with id 'primary' rather than the type-level requirement.",
       "The paper is itself authored as a Markdown file that renders into a valid MDKV."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2025_MarkdownDecisionProcess": {
     "year": "2025",
@@ -4072,7 +4246,9 @@
       "Reported scalability is approximately linear in document size, with policy optimization the most computationally costly operation.",
       "In one controlled example, optimization reduced average paragraph length from 16.0 to 14.4 words and the list-to-paragraph ratio from 1.0 to 0.2.",
       "The paper lists threats to validity, including corpus bias, hyperparameter sensitivity and limited domain diversity in evaluation corpora."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2025_OnTime": {
     "year": "2025",
@@ -4108,7 +4284,9 @@
       "Offers a counterpose in which knowledge is learning from time (causal consequences, patterns) and wisdom is learning in time, including learning \"to know when\".",
       "Combines both framings into a four-quadrant tetralemma in which knowledge and wisdom can each be in and from time.",
       "Argues this tetralemmal framing enables a perspective swap between unity and plurality (Blake's Innocence and Experience), i.e. between being out of and in time."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2025_QuadMath": {
     "year": "2025",
@@ -4153,7 +4331,9 @@
       "On a simple quadratic objective, the discrete Nelder–Mead converges with simplex volume showing discrete plateaus characteristic of integer-lattice optimization.",
       "In IVM units, common synergetic polyhedra have integer volumes, e.g. cube 3, octahedron 4, rhombic dodecahedron 6, cuboctahedron 20, relative to the unit tetrahedron.",
       "The author notes limitations: embedding choice for distances, possible need for hybrid continuous/lattice strategies, and that empirical benchmarking is still needed to quantify benefits."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2025_ResNei": {
     "year": "2025",
@@ -4197,7 +4377,9 @@
       "It proposes an initial force-directed concept graph, similar to a simplified Obsidian.md structure, deferring clustering and semantic zooming to later work.",
       "To counter misplaced trust, the design frames AI outputs as provisional suggestions and the knowledge graph as a navigational aid rather than a definitive map.",
       "The authors state they are now seeking stakeholders, with special attention to trans- and interdisciplinary spaces, as they move from prototyping to implementation."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2025_Symergetics": {
     "year": "2025",
@@ -4244,7 +4426,9 @@
       "The paper reports that its Platonic-solid volume relationships in IVM units were independently verified, confirming Fuller's original Synergetics calculations.",
       "Quadray-to-Cartesian conversions are reported to round-trip exactly.",
       "Primorials are computed exactly, e.g. 10# = 6,469,693,230."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2025_SystemsProcesses": {
     "year": "2025",
@@ -4276,7 +4460,9 @@
     "key_findings": [
       "The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
       "The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Presentation"
   },
   "2025_TemporalDepth": {
     "year": "2025",
@@ -4324,7 +4510,9 @@
       "Clinically reported emotional flattening is mapped to top-down lowering of precision on affective prediction errors between the Core Self and peripheral Self.",
       "Prolonged inescapable stress is described as disintegrating the Self into components with smaller cognitive light cones, accompanied by temporal depth collapse.",
       "The authors defer empirical data, a computer simulation, and therapeutic implications to planned follow-up papers."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2025_Thoughtseeds": {
     "year": "2025",
@@ -4378,7 +4566,9 @@
       "Learned weights show stronger breath_focus activation during breath_control in experts (0.98) than novices (0.78).",
       "In the interaction network, experts show strong facilitation from breath focus to self-reflection, absent in novices.",
       "The authors note the model is not a comprehensive theory of consciousness and needs validation against real neuroimaging or behavioral datasets."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_BeforePragmatism": {
     "year": "2026",
@@ -4420,7 +4610,9 @@
       "A sixth dimension links Fuller and Applewhite's Synergetics (tetrahedron replacing cube) to Blake's anti-Newtonian stance and Peirce's pragmatic maxim.",
       "The author argues the convergences are structural rather than analogical and formalizes them with Markov blankets, generative models, precision weighting and multi-agent belief alignment.",
       "Proposed implications span computational psychiatry, digital humanities, and AI alignment (Fourfold Vision as corrective to next-token prediction)."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2026_Bimetalism": {
     "year": "2026",
@@ -4459,7 +4651,9 @@
       "The essay argues the 1816 Coinage Act erased the bimetallic tension by tokenizing silver rather than synthesizing the two metals.",
       "It proposes epistemic bimetallism as a general norm for biological or institutional systems, avoiding both rigid 'Single Vision' and unconstrained scepticism.",
       "The conclusion frames epistemic bimetallism as a refusal to let any single abstraction stand in for the full valuation of persons, rather than a policy prescription."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2026_CognitiveIntegrity": {
     "year": "2026",
@@ -4514,7 +4708,9 @@
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
     "doi": "10.5281/zenodo.18364118",
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_DoorsOfPerception": {
     "year": "2026",
@@ -4554,7 +4750,9 @@
       "The author claims to provide specific formal mappings between Blake's prophetic system and Active Inference, beyond thematic analogy.",
       "Three empirical implications are proposed, concerning expert perception, precision modulation in contemplative practice, and psychedelic states.",
       "The paper acknowledges that its predictions remain untested and no experiment has directly tested the Blake–Active Inference correspondence."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2026_EntoLinguistics": {
     "year": "2026",
@@ -4609,7 +4807,9 @@
       "16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.",
       "Economics terms have the highest mean semantic entropy (1.21 bits) of all domains despite having zero bridging terms.",
       "CACE scoring of the \"slave\" to \"host worker\" reform shows aggregate scores rising from 0.38 to 0.81."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2026_ReproducibleResearch": {
     "year": "2026",
@@ -4661,7 +4861,9 @@
       "The infrastructure suite of ~3,083 tests reached 83%+ coverage against a 60% threshold, with zero mock violations.",
       "The comparative feature analysis is reported to show template/ uniquely combining eleven distinctive capabilities in one enforced pipeline.",
       "Among stated limitations, the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActInfMetaAnalysis": {
     "year": "2026",
@@ -4717,7 +4919,9 @@
       "LLM-derived hypothesis scores clustered into tiers, with H1 FEP Universality in a diffuse tier (about +0.48) where a large neutral plurality reflects broad invocation of the principle without explicit empirical test.",
       "The authors caution that all assertions are automatically generated and not manually validated, so hypothesis scores are preliminary.",
       "Preliminary experiments indicated about 15-20% over-extraction, and error rates for the 819-paper run were not quantified."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_FocusedAttentionMeditation": {
     "year": "2026",
@@ -4774,7 +4978,9 @@
       "Simulated expert meditators show suppressed DMN activity (0.18 vs. 0.31).",
       "Experts recover from distraction faster in the simulations.",
       "The authors present the framework as a foundation for advanced Active Inference implementations of meditation."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_CognitiveCaseDiagrams": {
     "year": "2026",
@@ -4846,7 +5052,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_FEPLean": {
     "year": "2026",
@@ -4915,7 +5123,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_BlakeJiang": {
     "year": "2026",
@@ -4977,7 +5187,9 @@
       "Treats the Blake-Active Inference mapping as a functional analogy across incompatible metaphysics, not a translation or identity.",
       "Argues that deployed systems such as LLMs and recommendation engines instantiate this closure as an architectural property, making it a design choice.",
       "Reads the twelve thematic nodes as suggesting, not establishing, that the architectural corrective is multi-agent and precision-balanced."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2026_CrescentCity": {
     "year": "2026",
@@ -5029,7 +5241,9 @@
       "Synthesizes that the 1964 Alaska tsunami killed eleven people in Crescent City, destroyed twenty-nine downtown blocks, and remains the deadliest on the contiguous U.S. Pacific coast.",
       "Describes the shift from a timber-and-fishing economy to one anchored by Pelican Bay State Prison, the hospital, schools, the parks and the Dungeness-crab fishery.",
       "Among four stated policy implications, argues that tribal co-management is an operational framework rather than a courtesy gesture."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_BiologyTextbook": {
     "year": "2026",
@@ -5072,7 +5286,9 @@
       "The author positions active inference and the free energy principle as optional graduate-depth lenses, not part of the introductory canon.",
       "The text includes a master glossary of 225 terms with etymology and chapter cross-references, and is released under CC BY 4.0.",
       "The stated pedagogical philosophy is to understand biology by computing biology."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Book"
   },
   "2026_PolicyEntanglementActive": {
     "year": "2026",
@@ -5130,7 +5346,9 @@
       "Mean-field active inference is recovered as the exact independent case, with other frameworks linked through stated posterior-factorization maps.",
       "A verified Float-to-real error bridge for the numerical layer remains an explicitly open interface rather than an implied proof.",
       "The author states the manuscript does not claim a neural, clinical, biological, or quantum implementation; Markov-blanket and tensor-network language is a scoped analogy."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_BoundedAutoResearchTiny": {
     "year": "2026",
@@ -5183,7 +5401,9 @@
       "The selected candidate was top-ranked in 72.5% of deterministic bootstrap resamples, with exp-mlp-relu-32 as runner-up.",
       "The local security attestation passed with 0 checksum mismatches, and readiness passed with review gates deferred to a human.",
       "The paper states its contribution is not a new MNIST classifier but a template showing bounded AutoResearch run through a reproducible-paper lifecycle."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ConvergenceAnalysisGradient": {
     "year": "2026",
@@ -5237,7 +5457,9 @@
       "The paper reports a stability boundary at α=2: α<2 converges and α≥2 diverges for the unit-Hessian problem.",
       "In the dimensional benchmark, iterations to convergence rose only modestly (219 to 238) across two decades of dimension.",
       "The author states the scientific claims are textbook material and the non-standard contribution is procedural (config-driven figures, CSV and manuscript numbers)."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_EditorialQualityAt": {
     "year": "2026",
@@ -5288,7 +5510,9 @@
       "On the bundled manuscript, the run analysed 8 files totalling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
       "Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).",
       "The stated contribution is architectural: a reusable prose-quality module any template project can opt into, plus a minimal configurable exemplar."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_TemplateApproachReproducible": {
     "year": "2026",
@@ -5347,7 +5571,9 @@
       "The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.",
       "States that the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures.",
       "Acknowledges the pipeline is single-machine, without native distributed execution, where Snakemake, Nextflow and CWL are superior."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActiveInferenceMulti": {
     "year": "2026",
@@ -5399,7 +5625,9 @@
       "The measured state_inference T-maze rollout reports mean belief entropy 0.3251 nats over 2 steps, with goal reached and action diversity 2.",
       "A coverage audit reports 95 present, 95 bound, and 0 missing cells on the IMRAD matrix.",
       "The author states the models are pedagogical and validate consistency and artifact wiring, not empirical claims about biological agents."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_BeeStack": {
     "year": "2026",
@@ -5460,7 +5688,9 @@
       "BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.",
       "Strict swarm scenes are small scripted-pose contact scenes (3 scenes, 15 unique contact pairs); colony dynamics use reduced kernels with 50 agents representing 20,000 workers.",
       "The authors state the results do not show BeeStack can yet predict colony survival, pesticide response, full dance-language use, or field foraging success."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_WhenDoBugs": {
     "year": "2026",
@@ -5515,7 +5745,9 @@
       "Published insect ORN timing is fast enough that any IR stage would need to be experimentally separated from already-rapid molecular responses.",
       "Beetle, kissing-bug, ant, cycad, and mosquito examples establish radiant IR sensing precedents but not direct semiochemical IR olfaction.",
       "On a CHC spectrum fixture, the paper's automated peak detection identifies CHC-associated bands that published ATR-FTIR work links to species discrimination; perceptual use of those bands remains to be tested."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_SelfImprovementAgent": {
     "year": "2026",
@@ -5560,7 +5792,9 @@
       "Accuracy rose from the first to the final generation by a metric delta of 0.3333 in the fixture replay.",
       "template_sia shows the SIA harness contract can be embedded in the Research Project Template without vendoring upstream orchestration code, split into an infrastructure layer and a project layer.",
       "The author states the fixture-replay metrics validate wiring only and are not evidence of state-of-the-art self-improvement."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2025_BiofirmDevelopmentWith": {
     "year": "2025",
@@ -5603,7 +5837,9 @@
       "Proposes an open-source biofirm kernel built on homeostatic, biomimetic principles such as self-organization, self-healing and self-modeling.",
       "Names the Free Energy Principle and Shapley Value as the basis for cooperative incentives and value allocation.",
       "States criteria grounding the biofirm in the scientific method, Bayesian statistics and the Markov blanket, with scale- and domain-free MRV metrics."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Presentation"
   },
   "2025_ConCatEnate": {
     "year": "2025",
@@ -5655,7 +5891,8 @@
       "They list missing components, including sim, CYC and chem tables, the CYC modulator (a process reward model), a trigger table and a sim resolver.",
       "The authors argue a process reward model is critical: without it, it would be impossible to check which route or CYC completion was better.",
       "The authors flag as untested whether the proposed decreasing-slot protocol for breaking down CYCs is valid or runs smoothly."
-    ]
+    ],
+    "type": "Paper"
   },
   "2025_Graphspeak": {
     "year": "2025",
@@ -5700,7 +5937,9 @@
       "Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.",
       "Argues that such a language's success depends not on rigor but on empathy, framed as composing the recipient's capability with their context.",
       "States planned objectives of testing deployment for kids, for cross-language generalizability, and for rigor."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2025_BevCycPositPrimitive": {
     "year": "2025",
@@ -5750,7 +5989,9 @@
       "The authors posit that state–action–state triplets can be treated as state–state–state, deliberately blurring the state/action distinction.",
       "The authors suggest a minimal 'silly cat' agent demonstrating only social-cortex logging and applying could be built in the near term.",
       "The authors flag that the work is experimental and hypothesized, with later revision for proper active inference modeling contingent on technical help."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2025_BeaconsPreEmulation": {
     "year": "2025",
@@ -5797,7 +6038,8 @@
       "Introduces a self-social (OTSSA) label so identities can be represented and swapped into social-social simulations in place of another social creature.",
       "Notes that biologically objects may first be treated as social and then downgraded, but the sketch deliberately starts bottom-up for an optimized working agent.",
       "States the aim of building an agent by attaching any vision model to a labeling regime, which the authors flag as subject to change."
-    ]
+    ],
+    "type": "Paper"
   },
   "2025_ConCatEnate2": {
     "year": "2025",
@@ -5842,7 +6084,9 @@
       "The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
       "The authors state the methods are currently handwritten and optimization is still in progress.",
       "The authors state they lack a consistent automated formula but believe they can produce a full behavior table for any requested video or activity."
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2024_PushPull": {
     "year": "2024",
@@ -5877,7 +6121,9 @@
       "The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.",
       "The author stresses that push is not easier or better than pull, only different and faster.",
       "The document presents itself as only an initial sequence meant to complement future development of 'hand-I' uncouplings."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_NaturalAIBased": {
     "year": "2023",
@@ -5921,7 +6167,9 @@
       "The signatories argue that research in computational neuroscience, biology and physics supports a more nuanced and positive narrative of intelligence than AGI/existential-threat narratives.",
       "The letter contends AI need not be monolithic or concentrated in Big Tech to be commercialized and regulated, anticipating distributed, biologically grounded intelligences on mobile devices.",
       "The signatories call for a science-based understanding of AI's biological foundations to be given public voice and for interdisciplinary public workshops among legislators, regulators and other stakeholders."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2023_ATLAS2": {
     "year": "2023",
@@ -5968,7 +6216,9 @@
       "The prototype integrated several dozen pattern collections into over 1,000 networked patterns.",
       "The design treats questions, missing information, and disagreement over information as information in their own right.",
       "The authors expect knowledge-base growth to follow a sigmoid rather than exponential curve as iQueries increasingly network existing objects."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_TranscriptActiveInference": {
     "year": "2023",
@@ -6002,7 +6252,9 @@
       "Peters argues that such journalism damages the field's legitimacy with peers, funders and publication venues.",
       "Bradford advises readers that press articles making sensational claims, such as finding the root of consciousness, are probably not true.",
       "Bradford recommends researchers be clear about what level of 'consciousness' they mean when presenting work or talking to journalists."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_ModernNostrIndex": {
     "year": "2023",
@@ -6040,7 +6292,9 @@
       "The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).",
       "The notes argue auto-generated flashcards pose less of an information-overload risk than auto-generated papers, since unused cards are simply ignored and useful ones composed.",
       "The notes suggest review papers could follow the most popular paths through the card graph and novelty search the least traversed ones."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2023_SlidesIris": {
     "year": "2023",
@@ -6089,7 +6343,9 @@
       "The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.",
       "Reusing a renormalization-group figure from Friston, Friedman et al. 2023, the slides sketch speaker attention as a portfolio (regime) of nested attentions at all levels.",
       "Listed next steps are adding visualizations/dashboards, specifying the model in GNN toward implementation, and adding an action component."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_CanonicalNeuralNetworks": {
     "year": "2022",
@@ -6130,7 +6386,9 @@
       "Friedman relays the paper's corollary of the complete class theorem: any neural network minimizing a cost function can be viewed as variational Bayesian inference under some priors.",
       "Quoted from the paper: a network of rate coding models with sigmoid activation formally corresponds to a class of POMDP models.",
       "The paper's maze-task simulations are described as supporting the proposition, and the implicit prior was estimated from simulated neural activity as a good approximation to the true value."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_InteroceptionAsModeling": {
     "year": "2022",
@@ -6172,7 +6430,9 @@
       "Sennesh summarizes that the model yields a notion of affordance competition via forward simulations of trajectories evaluated over time.",
       "Sennesh states that normalizing to probability densities gives a common currency, so the model needs no separate reward currency.",
       "Sennesh notes whether interoception is predictively coded below the neck remains an open empirical question."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_Transcript": {
     "year": "2022",
@@ -6214,7 +6474,9 @@
       "Solms argues affect is not the same as interoceptive inference (distinguishing his view from Anil Seth's), because many interoceptive perceptual states are not affective.",
       "Solms claims the mechanism of perceptual and cognitive consciousness is precision modulation of allostatic prediction errors.",
       "Solms reports his group is trying to instantiate these affect mechanisms in an artificial system, with only preliminary findings presented so far."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_WorkedExampleBayesian": {
     "year": "2022",
@@ -6255,7 +6517,9 @@
       "Rahmjoo highlights as new results the derivation of classical physics from constrained maximum entropy and the reintroduction of supersymmetry to explain classical chaos.",
       "Sakthivadivel explains that the path minimizing classical action is the mode (most likely path), so classical mechanics can be structured as a least-surprisal problem leading to equation 15.",
       "Sakthivadivel describes path tracking as handling nonstationary systems by relating the FEP over paths to the principle of maximum caliber."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_TranscriptDiscussions": {
     "year": "2022",
@@ -6297,7 +6561,9 @@
       "Tison reflects that defining a shared field of affordances as the subset common to two individual fields neglects the autonomy of the interaction dynamics.",
       "Tison describes cooperative communication as a way for a group to achieve an optimal grip on the context of their joint action.",
       "Tison says the paper ties the conventional nature of language to conventional affordances generated in communicative interaction."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2022_TrackingPublicSensemaking": {
     "year": "2022",
@@ -6343,7 +6609,9 @@
       "Concludes that current image meme collection by emergent teams falls short of needs even though the needed affordances are within technological reach.",
       "Recommends system requirements such as on-site information, dynamic web annotations, and proximal collection and tagging affordances.",
       "Proposes digital ecosystem and API economy approaches as a viable route to many of the challenges, while noting data standardization and integration remain problems."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2021_Transcript": {
     "year": "2021",
@@ -6388,7 +6656,9 @@
       "Friston distinguishes Active Inference from predictive coding: minimizing variational free energy is only half the game, with expected free energy needed for future-oriented action.",
       "On tools, Friston argues anything can be written as a generative model and hence as a variational free-energy-minimizing message-passing scheme, citing ForneyLab.",
       "Friston describes epidemic modeling with PCR incidence and mobility data, using Bayesian optimal design to judge whether including a data source is worth the complexity."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2021_CollaborativeWritingCatechism": {
     "year": "2021",
@@ -6428,7 +6698,9 @@
       "Advises that changes to approaches, processes and expectations be declared and compared against the catechism to prevent mission creep.",
       "Recommends giving honest, constructive critique first and positive feedback second when asked for feedback after a project.",
       "Calls for a post-project debrief or 'hotwash' to plan next steps, future meetings and publicity."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2020_ReimaginingMaps": {
     "year": "2020",
@@ -6478,7 +6750,9 @@
       "They propose BOLTS: data specifications reasonable for Business, Operational, Legal, Technical, and Social use-cases.",
       "They argue that BOLTS reasonableness needs metadata to guide transformations, rather than fitting all data to universal schemas.",
       "Drawing on OpenStreetMap and Wikipedia practice, the authors suggest future maps may rely on reputation-based 'network-sourcing' rather than crowd-sourcing."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2020_InfiniteGamesInfinite": {
     "year": "2020",
@@ -6524,7 +6798,9 @@
       "Defines 'Infinite Teams' by analogy to Infinite Games as teams with open-ended, evolving composition, and uses 'Gray Zone' for the ambiguous space where they play.",
       "Proposes that Polyplexus could serve as a platform hosting Infinite Games such as culture creation, narrative evolution and R&D.",
       "Argues that AI alone struggles to detect links between memetic material and context, motivating curated knowledge networks with humans in the loop."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_MusicNeverStopped": {
     "year": "2026",
@@ -6576,7 +6852,9 @@
       "Repertoire is highly skewed: the song-performance Gini coefficient is 0.74 and the top decile of songs accounts for 50.61% of non-segment performances.",
       "The most frequent explicit segue in the corpus is the structural \"drums\" -> \"space\" passage, with 1197 occurrences.",
       "Wide pullbacks over a show recover its setlist and over a song recover its performance history, while the active roster is a non-monotone presheaf on the date poset."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_DeterministicTestbedSelf": {
     "year": "2026",
@@ -6629,7 +6907,9 @@
       "The dead-end registry cut redundant re-probes from 36 to 0 and let the search halt at 36 rather than 60 experiments, with the clean answer unchanged.",
       "Effect-size ranking and reorganization did not change any measured quantity on this objective.",
       "The author cautions that these magnitudes are properties of this synthetic objective, budget and deterministic proposer, not general constants."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_RecoveringLLMPersona": {
     "year": "2026",
@@ -6688,7 +6968,9 @@
       "Inter-judge disagreement did not imply evaluability; what gated evaluation was whether every individual judge varied, not ensemble-level disagreement.",
       "A label-free per-judge diagnostic (modal-vote fraction reaching 1.0) predicted exactly which models would be evaluable, before any solve.",
       "Synthetic studies show the failure alarm catches anti-correlated judges but can miss positively-correlated errors, and the tie-break inverts near chance-level judges."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_Triplicate": {
     "year": "2026",
@@ -6740,7 +7022,9 @@
       "Rendering is deterministic: the same edition manifest always yields a byte-identical paper.",
       "The bold weight in a .ttc font collection sits at a face-specific subfont index; an early render produced italic Didot headlines from assuming the wrong index.",
       "The test suite reports roughly ninety-five percent line coverage."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_TemplateTextbook": {
     "year": "2026",
@@ -6792,7 +7076,9 @@
       "It provides twelve chapter shells across four parts, each with a matching lab and question bank.",
       "Claims building the book reproduces byte-identical figures and numbers, since nothing in the prose is computed by hand.",
       "The worked case study's linear fit gives slope 1.375 and R2 = 0.999, while warning that three averaged points cannot support prediction or extrapolation."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Book"
   },
   "2026_ITrace": {
     "year": "2026",
@@ -6836,7 +7122,9 @@
       "The overlap result measures event recovery and does not establish timing accuracy.",
       "Pupil noise-sweep robustness is conditional on the assumed pupil-noise injection model.",
       "These results verify specified algorithms and internal geometry; they do not validate webcams as eye trackers."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_DemoCreate": {
     "year": "2026",
@@ -6896,7 +7184,9 @@
       "DemoCreate produced two content-verified 1080p H.264 videos: a 128.4 s self-explaining package demo and a 188.0 s demo of a 170-page paper.",
       "The author states DemoCreate is narrower than agentic generators and less specialized than asciinema for terminals, but uniquely combines declarative, deterministic, narrated, paper-capable demos.",
       "The steganographic provenance payload survives only in lossless PNG sidecars; H.264 encoding destroys it, so the MP4 carries provenance via container tags and on-screen bars."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ENTO": {
     "year": "2026",
@@ -6948,7 +7238,9 @@
       "Ciphertext expansion on fixture tracks was an exact, zero-variance 1.7113.",
       "Length is not hidden exactly: non-sealed levels disclose byte_length in the manifest, and sealed export still reveals the PADMÉ bucket.",
       "Concludes that a flat ZIP container can carry typed multimodal tracks, authenticated encryption, graded observability and proof export without becoming a repository or hosted service."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_GeneralizedNotationNotationGNN": {
     "year": "2026",
@@ -6999,7 +7291,9 @@
       "The manuscript reports profiled execution gaps for continuous and hierarchical models, and a deliberate render-only scope for structural models; it does not claim that every model executes on every backend.",
       "The manuscript specifies reproducible validation commands and explicitly avoids asserting a fixed passing-check count.",
       "The manuscript describes long-running orchestration contracts that generate, validate, and replay data without mutating live infrastructure."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_COGANT": {
     "year": "2026",
@@ -7055,7 +7349,9 @@
       "The fixpoint ablation shows a single pass suffices on every shipped fixture, with the K=10 cap serving as a safety valve.",
       "Rule-family ablation indicates structural rules drive HIDDEN_STATE while semantic rules drive OBSERVATION/ACTION/POLICY/PREFERENCE roles.",
       "The author states the passing test suite, coverage and type-check gates support reliability and reproducibility but do not by themselves establish semantic adequacy."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_AGEINT": {
     "year": "2026",
@@ -7112,7 +7408,9 @@
       "The source corpus includes 10 source-quality anchors for the standards and assurance spine and 462 curated intelligence research anchors across domain lanes.",
       "The work states that its page, citation, and figure counts and validator passes are artifact telemetry, not empirical outcome evidence.",
       "Exercises are restricted to educational, defensive, synthetic material and give no instructions for unauthorized collection, evasion, exploitation, or manipulation."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_PolicyDistillationAs": {
     "year": "2026",
@@ -7167,7 +7465,9 @@
       "In a four-state/two-action witness, teacher-forced train loss (0.333 nats) underestimated student-induced test loss (0.409 nats); on-policy correction reduced it to 0.096 nats.",
       "All reported numbers are hydrated from generated artifacts, and 16 of 16 invariant checks pass before rendering.",
       "The author states these are toy, generated findings rather than production-LLM measurements; external OPD results are context, not reproduced."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_CogSecSkills": {
     "year": "2026",
@@ -7221,7 +7521,9 @@
       "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
       "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
       "The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_TemplateMadlib": {
     "year": "2026",
@@ -7273,7 +7575,9 @@
       "Re-running generation with seed 431 and the same lexicon produces the same token plan.",
       "The author frames the main result as traceability surviving a complete render path, not any particular word choice.",
       "The paper explicitly does not claim lexical replacement creates scholarship; it shows a conditional text generator can be made accountable to config, tests and validation."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_RealizingEmptiness": {
     "year": "2026",
@@ -7326,7 +7630,9 @@
       "In the surrogate model, the separation prior is useful only through agency.",
       "In the finite surrogate, Bayesian model reduction tracks the separation prior's net value and prunes it at high metacognitive access, at the weakest credible precision.",
       "The author explicitly does not claim that the software proves emptiness, removes a self, or realizes a physical quantum free-energy principle."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_LivingMetaAnalysis": {
     "year": "2026",
@@ -7386,7 +7692,9 @@
       "Clinical Sleep is the largest subfield, at 64.3% of the classified corpus.",
       "The citation network has 2204 nodes, 8,772 edges and 1377 communities, with 22.6% of outgoing references resolving inside the retrieved corpus.",
       "The author notes the corpus is a bounded sample: a 1,000-per-engine cap applied and Semantic Scholar was rate-limited, returning zero records."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_RefinementGold": {
     "year": "2026",
@@ -7447,7 +7755,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_AlphaCOGANT": {
     "year": "2026",
@@ -7502,7 +7812,9 @@
       "At point-estimate level the comparator discriminates: create exceeds decay (admit) at the self-improving point and falls below it (reject) at the coasting point.",
       "Caveat: with bootstrapped uncertainty the reduced two-level model's headline t-RSI is negative (-13.2552) at the self-improving point, so it does not robustly certify net improvement.",
       "The authors state AlphaCOGANT is a modeling and integrity instrument, not a trading system or financial advice, and does not reproduce AlphaFund's proprietary surfaces or track record."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_MappingWilliamBlake": {
     "year": "2026",
@@ -7544,7 +7856,9 @@
       "Recovery preserves 8481 inventoried files and 5975 of 6003 discovered image identifiers, with 28 unresolved.",
       "The text counts include unverified authorship and do not establish a census of Blake-authored language.",
       "Image association counts do not establish an independent-image census or museum-wide completeness."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_SortitionUpstreamNTQR": {
     "year": "2026",
@@ -7601,7 +7915,9 @@
       "Recovery error tracks the panel's Herfindahl concentration over the axis the shared error rides on; re-keying the confound to an unbalanced axis erased the protection (0.147 to 0.229).",
       "Increasing panel size from three to six seats produced at most tiny increases in error (largest +0.015), so size was essentially neutral.",
       "H5 was rejected: with the live gemma3:4b panel, the synthetically best expertise-threshold rule was the worst (0.347), which the author frames as a hypothesis to test beyond one model."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ExploratoryDataAnalysis": {
     "year": "2026",
@@ -7654,7 +7970,9 @@
       "All tests pass with coverage above the 90% project gate and no mocks.",
       "The paper states its contribution is procedural: the same tested functions back the notebook, the headless script and the manuscript.",
       "Stated limitations: a single small synthetic cohort, listwise deletion only, Pearson correlation only, and static outputs only."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_DomainLanguageSpecifying": {
     "year": "2026",
@@ -7707,7 +8025,9 @@
       "The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.",
       "Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.",
       "The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_CaliforniaPublicRecords": {
     "year": "2026",
@@ -7766,7 +8086,9 @@
       "Top-line verdict is 'CERTIFY-WITH-RESIDUALS': four CPRA sections from the upstream research document were misattributed or unverifiable and deliberately omitted.",
       "A scaffolded citation-laundering example was rejected: § 7928.200 does not govern peace-officer records, so that mandate is pinned to Penal Code § 832.7.",
       "The package's generator methods are pure functions of the registries, so re-running them yields byte-identical output apart from a single provenance timestamp."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_EntomologicalLaw": {
     "year": "2026",
@@ -7817,7 +8139,9 @@
       "The author argues the common frontier is institutional translation: insect facts enter law only through admissibility, quarantine, listing, authorization and moral-status filters.",
       "Identified frontiers include insect sentience in welfare law, thin deployment-specific gene-drive governance, and forensic-entomology standardization.",
       "The stated contribution is a registry-first, claim-sourced substrate rather than a new doctrine."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ShapeBetween": {
     "year": "2026",
@@ -7852,7 +8176,9 @@
       "The fourteen-page fable stages belonging without sameness: Tessa, a tetrahedron raised by cubes, and Ciro, a cube raised by tetrahedra, keep their own geometry while each family learns to make room for the other.",
       "Synergetics supplies the structural lessons: lines of strength brace the hollow square room from within (a tetrahedron inside the cube), and a tensegrity lantern holds balance through struts that push and threads that pull.",
       "The shadow school makes perspective explicit, since the same turning body yields triangles, kites and arrows or squares, diamonds and doors as the light moves, and the closing mega-symbol sets square inside triangle and triangle inside square while the space between the families becomes navigable."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_AutopoieticProjectGeneration": {
     "year": "2026",
@@ -7905,7 +8231,9 @@
       "On the example input, iterative gradient descent and the closed-form minimiser agree to within 1e-4.",
       "The reported build has 493 tests at 96.28% coverage, with values injected from a live measurement at render time.",
       "A stated limitation: reserved slots do not yet affect materialization, so distinct seeds can yield different spec hashes but byte-identical children."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_TemplatePitchDeck": {
     "year": "2026",
@@ -7960,7 +8288,9 @@
       "Rendering is deterministic: given the same repository state, two consecutive runs produce byte-identical PDF and PPTX output, with generation time kept only in deck metadata.",
       "No LLM/Ollama stage is required, since deck content is authored and token-resolved rather than model-generated at render time, keeping artifacts deterministic.",
       "The flagship deck pitches template_template to a meta-science and science-integrity audience using problem, solution, proof (currently measured facts) and ask arc."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ReproducibleLiteratureSynthesis": {
     "year": "2026",
@@ -8010,7 +8340,9 @@
       "A second run with identical config produces byte-identical artifacts apart from cache timestamps, which the paper calls the property it exists to demonstrate.",
       "Results from live arXiv and Crossref are not reproducible across weeks; strict reproducibility requires pinning a local corpus, committing the cache, and pinning the LLM seed.",
       "The paper states its contribution is not a new algorithm but a demonstration that a reproducible literature workflow can be built from existing template infrastructure with no mocks and a single YAML config."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_RegisteredReportTemplate": {
     "year": "2026",
@@ -8059,7 +8391,9 @@
       "With both documented deviations, the review packet stays valid, keeps primary_score as the only confirmatory outcome, and reports an integrity score of 0.9.",
       "The author states that the result says nothing about any real-world phenomenon, because the data are synthetic and the effect is injected by construction.",
       "The template turns registered-report discipline into code checks, such as a content hash that makes silent edits to the locked plan detectable."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_RedactedReportTemplate": {
     "year": "2026",
@@ -8109,7 +8443,9 @@
       "Without the FlushContext patch, the second kmyth-seal invocation fails with an out-of-memory-for-object-contexts error on swtpm.",
       "The author reports that visual presentation choices are orthogonal to the release gate: all four redaction treatments yield equivalent source-safe outputs.",
       "Stated limitations: fixture data is invented, swtpm lacks hardware tamper resistance, and batch sealing of 32 sidecars takes about thirty seconds via the proxy."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_PoolsRulesTools": {
     "year": "2026",
@@ -8161,7 +8497,9 @@
       "It proposes a three-level resilience design (resource absence, schema malformation, script absence) so the pipeline reports failures informatively instead of crashing.",
       "The authors argue a manifest-and-reader pattern avoids the packaging overhead of shared libraries, the lost validation of symlinks, and the setup burden of environment variables.",
       "Stated limitations include structural-only validation by default, no concurrency handling against parallel writers, and a small-scale design assumption."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_IllegalStatesMostly": {
     "year": "2026",
@@ -8215,7 +8553,9 @@
       "Convergence versus decay showed a threshold rather than a monotonic slope, with 0/60 trials converging at decay 0.10 and 0.30.",
       "Convergence decreased strictly as preference heterogeneity widened (1.0000 > 0.9333 > 0.2500 > 0.0333).",
       "An audit found a defect the src-only mypy gate missed (a Protocol a frozen dataclass could not satisfy), fixed with read-only properties and a good-fixture regression guard."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2026_DataDescriptorTemplate": {
     "year": "2026",
@@ -8265,7 +8605,8 @@
       "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised.",
       "The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.",
       "The work explicitly makes no scientific claim about the synthetic data; claims are limited to how to describe and release a dataset."
-    ]
+    ],
+    "type": "Paper"
   },
   "2026_PriorCognitiveArt": {
     "year": "2026",
@@ -8319,7 +8660,9 @@
       "Niche construction is treated as a constraint on selection termination rather than as a fourth termination type.",
       "The art claim is bounded: aesthetic practices arrange encounters with predictive priors, without proving art directly rewires priors.",
       "The author states the formal supplement does not prove the thesis but makes it checkable against its own artifacts."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_ActiveFractalRabbit": {
     "year": "2026",
@@ -8372,7 +8715,9 @@
       "No directional comparison in the clustered-bootstrap family survives multiplicity correction.",
       "Withholding location collapses the filter's mean mass on the true cell from 0.995 to 0.069.",
       "The pymdp lane matches the exact Bayes posterior (max abs. difference 3.99e-07) and contributes interpretability rather than predictive leadership on the default surface."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_FourfoldVision": {
     "year": "2026",
@@ -8424,7 +8769,9 @@
       "The author argues the Fuller Conjecture becomes tractable when presentation is a coupled graph, atlas, and golden thread.",
       "The ablation indicates the tetrahedron is useful but not necessary to Blake's language; it is chosen for usefulness rather than historical necessity.",
       "The reproducible project contains 51 ledger entries and a golden-thread path of 10 nodes."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2026_DuckRabbit": {
     "year": "2026",
@@ -8479,7 +8826,9 @@
       "The package is framed around falsifiable engineering hypotheses, including that identical typed requests yield identical canonical arrays and digests.",
       "The author states the validation suite establishes software repeatability, not replicability of an observer effect under new displays, populations or tasks.",
       "No participant data are bundled; the synthetic observer output is explicitly nonhuman and does not estimate human thresholds or effect sizes."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_SynthOBSFractiSynth": {
     "year": "2026",
@@ -8535,7 +8884,9 @@
       "The author states that the golden-ratio choices are engineering decisions and the manuscript does not infer perceptual or broadcast-quality benefits from them.",
       "The stated design proposition is narrow: a single pinned constant, fail-closed state transitions, and versioned captures make a cross-language OBS instrument easier to reason about and re-run.",
       "The two telemetry planes are designed to be independent, so a solar-wind dropout does not overwrite the SWO vector and invalid telemetry does not create a new lock."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActiveInferencePower": {
     "year": "2026",
@@ -8590,7 +8941,9 @@
       "Under weak evidence the posterior-threshold policy had FDR 0.153 and FWER 0.366, while the calibrated BH policy made no rejections, illustrating a calibration gap.",
       "Across the dependence grid, BH estimates stayed within the finite-simulation band and BY stayed more conservative; the paper states this is not a new PRDS proof.",
       "The paper concludes power numbers should not be carried into a new design; adaptive actions change data path, cost and evidence contract together."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_WitnessRegister": {
     "year": "2026",
@@ -8650,7 +9003,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_LineSet": {
     "year": "2026",
@@ -8711,7 +9066,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_WhiteLine": {
     "year": "2026",
@@ -8765,7 +9122,9 @@
       "A positive-control battery shows every intake code can fire, so zero rows in a tally mean untriggered rather than unreachable; it shows reachability only.",
       "The defect battery establishes detection of the planted defects only, not the absence of every possible structural fault.",
       "The author stresses the registry's finiteness: absences outside its eleven categories are not tracked, and extending it requires human judgment."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_PersonalRedLines": {
     "year": "2026",
@@ -8822,7 +9181,9 @@
       "All five classifications were reached by the fixture battery, but the fixtures are not evidence that any real engagement was reviewed, safe or lawful.",
       "The author states decisive limitations: local evidence is not independent truth verification, lexical matching is not semantic understanding, and code is not enforcement.",
       "The evaluator's visible boundary is a 34-word scope vocabulary, so OUTSIDE_SCOPE is a bounded registry statement rather than a safety claim."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_GoldenLine": {
     "year": "2026",
@@ -8903,7 +9264,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_BlackLine": {
     "year": "2026",
@@ -8984,7 +9347,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_Codomyrmex": {
     "year": "2026",
@@ -9043,7 +9408,9 @@
       "The author states these results support reproducible software contracts, not ecological optimality, calibrated risk, production harm reduction, or generalization to external workloads.",
       "The proposed comparative benchmark has not been run, and no raw trial traces are included in this release.",
       "Default state is in memory, so the artifact does not support claims that pressure, trust, or gate state survive process restarts, model swaps, or deployment across machines."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_THALIA": {
     "year": "2026",
@@ -9093,7 +9460,9 @@
       "Replacing the extractive Reasoner with gemma3:4b changed mean token-F1 from 0.587 to 0.540 in the 24-example comparison, with an interval spanning zero.",
       "In the 40-question bottleneck slice, ranking recall is 1.00 but Inspector recall is 0.60; an adaptive context policy raised neural token-F1 from 0.086 to 0.171.",
       "The author reports operational provenance as the clearest advantage, with equality on poisoning and no general answer-quality advantage."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_PROJECTBONDSpecial": {
     "year": "2026",
@@ -9146,7 +9515,9 @@
       "Two independent fresh runs of OPERATION_OMNIBUS produced byte-identical reports, manifests, checkpoints, outcomes and provenance files.",
       "An interrupted run resumed from its last completed step and produced a report byte-identical to a fresh run.",
       "In the Dr. No (CRAB KEY) package's deterministic scenario, both injected isotopes were recovered among the top identifications."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_DigiPPPiP": {
     "year": "2026",
@@ -9201,7 +9572,9 @@
       "The stated contribution is reframing PPPiP as a reproducible, partner-centered research program, not the existence of digital co-drawing.",
       "The authors argue active inference does explanatory work for a study only if it maps interface events to observations, defines partner-relevant policies, and distinguishes reciprocal updating from shared-stimulus effects.",
       "The paper explicitly disclaims that DigiPPPiP is clinically therapeutic, universally accessible, or causally validated by neural synchrony, leaving these to controlled studies."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_RobustBeliefSharing": {
     "year": "2026",
@@ -9260,7 +9633,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_ActiveSkillference": {
     "year": "2026",
@@ -9316,7 +9691,9 @@
       "Reports a bounded engineering result: a contested formal subject can be represented as an inspectable prerequisite graph whose contracts are checked separately.",
       "States these are properties of the build, not evidence that the chosen order is optimal for learners or that the framework is empirically confirmed.",
       "Positions the release as a candidate foundation for a later adaptive study, not an adaptive system, with SkillTree owning progress and scoring."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_DocxplusIntelligentDocument": {
     "year": "2026",
@@ -9369,7 +9746,9 @@
       "The round-trip harness found that packing followed symbolic links, embedding link targets such as an SSH key; symlinks are now refused by default.",
       "The chi-squared detector flags fully embedded sealed (ciphertext) carriers but does not detect unsealed low-entropy payloads at any fill rate.",
       "Fourteen adversarial review cycles closed 88 confirmed findings, and a sample-pair analysis estimator was withdrawn after proving mis-scaled by roughly an order of magnitude."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_CognitiveIntegrityFramework": {
     "year": "2026",
@@ -9421,7 +9800,9 @@
       "The layered defense architecture is only partly borne out: the strongest pairwise synergies were about +0.050, far below the Invariants module's contribution.",
       "Trust decay with bounded delegation prevented trust amplification, with 100% sybil detection at 0% FPR in colony-scale simulation.",
       "Emergent misalignment without explicit adversaries was the hardest colony scenario (74.3% detection, 25.5% FPR)."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_CognitiveIntegrityFramework2": {
     "year": "2026",
@@ -9468,7 +9849,9 @@
       "Four domains contributed proposed new defense patterns: verification channel separation, active perturbation probing, physics-informed invariants, and semiotic decoupling.",
       "Summarizing Part 2, the guide distinguishes a 96–100% parametric detection ceiling from a lower real-pipeline 30-seed mean of 86.3%.",
       "Per Part 2's colony benchmark, emergent misalignment had the lowest detection rate (74.3%) of any evaluated scenario."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2026_MillenniumAudit": {
     "year": "2026",
@@ -9541,7 +9924,9 @@
       "evidence-first",
       "hilbert-polya",
       "proof-assistant-forensics"
-    ]
+    ],
+    "domain": "Other",
+    "type": "Report"
   },
   "2026_Skillarum": {
     "year": "2026",
@@ -9604,7 +9989,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_FractiSkills": {
     "year": "2026",
@@ -9658,7 +10045,9 @@
       "Augmentation succeeded in 169 of 173 attempts, with the 4 failures recorded as receipts rather than dropped.",
       "Augmented skills had a median of 1824 words versus 486 for static pages, a 3.8x ratio.",
       "The modal BFS depth was 4, holding 53% of pages, with the deepest page at depth 5."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_AgenticSecurityOperating": {
     "year": "2026",
@@ -9714,7 +10103,9 @@
       "Qubes is judged to supply the strongest deployable compartmentalization, while NixOS supplies reproducible, auditable operations that are not by themselves confinement.",
       "The author notes that three coding-agent vendors independently converged on OS-primitive sandboxing, proxy-mediated egress, and classifier-gated escalation.",
       "The prospectus recommends capability mediation layers that make every agent tool call a checked decision made outside the agent."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_JevPractice": {
     "year": "2026",
@@ -9767,7 +10158,9 @@
       "End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).",
       "Under a self-consistency proxy, the calibration benchmark reported ECE 0.0730 and Brier 0.0252; the author notes this shows consistency with proxy labels, not correctness about the world.",
       "The unit test suite reached 93.08 measured coverage."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_GreenLine": {
     "year": "2026",
@@ -9814,7 +10207,9 @@
       "Adding a 'certified as expert' observation leaves the read unchanged because certification language is staged aside rather than scored.",
       "The author states the limit that a read describes marker declarations, not verified practice or skill growth.",
       "The author notes counter-signal detection is lexical, so an innocently phrased resume-shaped record passes intake."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_BlueLine": {
     "year": "2026",
@@ -9863,7 +10258,9 @@
       "The stated staleness-monotonicity property holds that the stale set is always a subset of the missing set.",
       "The verdict is a declaration-coverage statement, explicitly not a warranty, SLA, availability guarantee or proof of maintenance.",
       "The author notes the instrument only reads declarations and does not inspect repositories, run checks or contact anyone; the freshness window is a policy constant, not empirical."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_VioletLine": {
     "year": "2026",
@@ -9913,7 +10310,9 @@
       "Empty, fully set-aside, or unscorable inputs return UNACCOUNTED with a note rather than raising an exception or a fabricated value.",
       "No verdict, including ACCOUNTED, grants or implies permission; it describes ledger coverage only.",
       "The author notes the instrument cannot verify that a recorded state was given honestly, freely, or recently, and that ACCOUNTED is coverage, not safety."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_SilverLine": {
     "year": "2026",
@@ -9963,7 +10362,9 @@
       "The formalism states that an empty scan set yields OUTSIDE_SCOPE with an intake note, and an unscorable registry yields NEEDS_REWORK with no findings.",
       "A gap on a lapse-accepted keepsake is treated as a declared release (NEEDS_PROVISION), not a defect.",
       "The paper limits verdicts to declaration coverage: it does not verify labels are real, judge quality, or guarantee survival."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_CoordinatingField": {
     "year": "2026",
@@ -10004,7 +10405,9 @@
       "Across the reviewed historical record, independent convening, named objects of work, and public outputs are associated with durable coordination, whereas their absence is associated with fragmentation and expectation-reality gaps.",
       "Establishing a shared comparison protocol across independently authored Active Inference implementations (with shared problems, tolerances, and version pins) is identified as a bounded year-one deliverable.",
       "Domain working groups require at least five committed members including at least one active-inference expert and one domain practitioner, with defense and national security deferred pending ethics review procedures."
-    ]
+    ],
+    "domain": "AII Ecosystem",
+    "type": "Paper"
   },
   "2026_ActiveInferenceSynthetic": {
     "year": "2026",
@@ -10041,7 +10444,9 @@
       "Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.",
       "Decision-value demonstrations separate epistemic information gain (in nats) from expected utility and observation cost, distinguishing pragmatic from exploratory policies.",
       "Matched-noise Ornstein-Uhlenbeck examples show that zero and nonzero solenoidal drives share the same stationary Gaussian density while producing zero versus positive probability current and entropy production."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_Antropy": {
     "year": "2026",
@@ -10075,7 +10480,9 @@
       "Native spatial HDSE and row-major flattened sample entropy differ systematically because their template feature counts and extension geometries differ rather than merely reflecting flattening.",
       "Retaining distinct undefined and infinite outcome denominators prevents silent bias when extended template matches vanish on finite 3D arrays (such as 6x7x8 fields at p=1, r=1.5).",
       "A prospective simulation across 18,432 whole-field estimator records and 6,912 decisions quantifies estimator availability separately from Holm-adjusted rejection power."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActiveInferenceAs": {
     "year": "2026",
@@ -10117,7 +10524,9 @@
       "Misleading metadata and world-model mismatch can leave exact inference confidently mistaken.",
       "Mathematical coherence and optimization under preferences do not establish representation adequacy or justify those preferences.",
       "The demonstrations establish conditional computational consequences and do not validate broader biological or social interpretations."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_ActiveAssemblyTheory": {
     "year": "2026",
@@ -10153,7 +10562,9 @@
       "In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation.",
       "For the normalized categorical tree model, the native Julia/RxInfer Bethe free energy matches the exact scaled-forward negative log evidence, and stepwise register/flag checks agree across 4 of 4 steps and 12 of 12 modeled flag comparisons.",
       "Under the fixed informative likelihood over the 10-fixture corpus, the memoryless per-step decoder outperforms the temporal filter, whereas temporal filtering shows advantages only under synthetic observation ambiguity; the quotient benchmark spans 64 transformation families and 4,096 rows."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ThanksNothing": {
     "year": "2026",
@@ -10189,7 +10600,9 @@
       "Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.",
       "The computational framework formally separates a recorded absence (informative observation likelihood) from a missing-record sentinel (no observation likelihood) and from counterfactual valuation (which alters preference value without altering belief updates).",
       "In finite enacted-inquiry and scene-sampling tasks, query-conditioned GNN channels show context-dependent access advantages only when paired with effective inquiry access and an explicit reference anchor."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ObserversReadUniverse": {
     "year": "2026",
@@ -10237,7 +10650,8 @@
       "2026_ActiveInferenceSynthetic",
       "2024_QuantumDreams"
     ],
-    "venue": "PhilPapers (preprint)"
+    "venue": "PhilPapers (preprint)",
+    "type": "Paper"
   },
   "2026_ActiveInferenceLanguage": {
     "year": "2026",
@@ -10277,7 +10691,9 @@
       "On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.",
       "Decoder equivalence passes with zero disagreements across the checked 13,224 of 42,820 held-out positions, while full-stream closed-vocabulary word loss stays infinite due to out-of-vocabulary tokens receiving zero probability.",
       "At the clause level, the case-only ablation fails its bigram-order gate over punctuation-typed sentences, illustrating that named linguistic state labels do not self-validate without controlled ablation."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_GNNBasedActive": {
     "year": "2026",
@@ -10337,7 +10753,9 @@
       "reviewed_by": "Codex AI-assisted public-source curator",
       "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
     },
-    "venue": "Zenodo"
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_BlakeanEntomology": {
     "year": "2026",
@@ -10370,7 +10788,9 @@
     "key_findings": [
       "The contextual ledger contains 47 authored decisions; 35,992 candidates remain unreviewed.",
       "The numerical retrieval scope does not establish animal prevalence or complete-oeuvre coverage."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2026_StatesChange": {
     "year": "2026",
@@ -10403,7 +10823,9 @@
     "key_findings": [
       "Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.",
       "The constructed analyses do not describe functioning institutions or establish a political program attributed to Blake."
-    ]
+    ],
+    "domain": "Art & Synergetics",
+    "type": "Paper"
   },
   "2026_ObserversAllYouNeed": {
     "year": "2026",
@@ -10478,7 +10900,9 @@
       "Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
       "On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.",
       "Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_Rikishi": {
     "year": "2026",
@@ -10526,7 +10950,9 @@
       "Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.",
       "Permutation and rescaling invariance tests keep absolute posterior errors within declared 1e-12 ordinary and 1e-10 extreme tolerances without equating numerical checks with FOL axiomatization.",
       "The workbench explicitly separates active logical axioms from explanatory documentation strings and does not claim full SUMO consistency or an automated SUMO-to-Lean preservation theorem."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_SymposiumPresenterProgram": {
     "year": "2026",
@@ -10567,7 +10993,9 @@
       "The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).",
       "Session 7 schedules two dedicated Working Groups sessions (Opening & Charter on November 12; Outcomes & Next Steps on November 13) aligned with the Coordinating the Field working-group proposal.",
       "Contributions span computational psychiatry, continuous-state cpomdp workshops, embodied language modeling, formal consciousness comparison, and Active Inference governance."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Book"
   },
   "2026_OPHFEP_Synergetics": {
     "year": "2026",
@@ -10621,7 +11049,8 @@
       "The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there.",
       "Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.",
       "A post-release control shows a bridge flux visible locally while a distant face-driven receiver returns the same trace for both preparations."
-    ]
+    ],
+    "type": "Paper"
   },
   "2026_CrossTalk_on_the_Page": {
     "year": "2026",
@@ -10662,7 +11091,9 @@
       "Of 9,660 physical pages across 281 retained issues, 9,641 pages (99.80%) are searchable via native text (7,102) or admitted OCR/transcription (2,539), with 19 blank or scan-noise interleaves.",
       "Exact article counts cover 270 of 281 retained issue identities (96.09%), and the register reconciles 2,719 appearances into 2,708 distinct complete AI-assisted article appraisals covering 8,160 physical pages.",
       "Four pooled page-appearance clusters reproduce on held-out issue refits with 0.99-1.00 adjusted Rand agreement, while cross-edition checks recover complete article texts surviving on publisher web routes outside issue PDFs."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_PyCIPro": {
     "year": "2026",
@@ -10702,7 +11133,9 @@
       "Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5).",
       "Exhaustive integration reproduces the Euler characteristics and 51,606 second Chern pairings across all 7,890 pinned presentations; equal Hodge-pair weighting shifts median Euler characteristic from -40 to -62.",
       "Rational multiplication-map ranks on a specified smooth bicubic detect cohomology jumps away from the generic benchmark at 48 of 289 charges despite agreement on the index."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_CascadianSynergetics": {
     "year": "2026",
@@ -10742,7 +11175,9 @@
       "Any four nodes of the isotropic vector matrix span an integer tetravolume (verified across 245 tetrahedra against QuadMath), whereas 73 of 120 tetrahedra with arbitrary integer quadray coordinates yield fractional volumes.",
       "Under the games' jitterbug parametrization, volume passes from 20 (vector equilibrium) through 5*sqrt(2)*phi^2 (~18.512, icosahedron) to 4 (octahedron), while the convex hull of its vertices initially swells to 20.44 upon leaving the vector equilibrium.",
       "Fuller's A modules partition the regular tetrahedron into 24 equal-volume pieces of exact tetravolume 1/24 (12 of each handedness)."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_FrontierStudio": {
     "year": "2026",
@@ -10783,7 +11218,9 @@
       "Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.",
       "Stored verification covers deterministic state-digest replays, 60 golden scenes, a >=1,000-state parity test, and byte-exact comparison against a slow reference renderer.",
       "Frame-budget measurements show all three views meet budget on fully explored scenes while exceeding budget on partly explored scenes."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_FrontierHandbook": {
     "year": "2026",
@@ -10825,7 +11262,9 @@
       "Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).",
       "Players can switch at any moment via V, keys 1–3, or gamepad without altering world state, while browser local storage persists session progress.",
       "The Studio workshop exposes modular tabs for Creatures, Moves, Dialogue and events, Encounters, Art, Sound, and Rules and Look."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Book"
   },
   "2026_H3Dymaxion": {
     "year": "2026",
@@ -10866,7 +11305,9 @@
       "Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.",
       "At the antimeridian at resolution 4, 101 of 121 endpoint-grid probes had centers inside the window against 3,497 reference centers (83.5% center precision, 2.89% recall; 3.46% with midpoint probes).",
       "Distortion stencils filter step-size sensitivity (>0.001 relative Frobenius difference between h=0.05° and h=0.025°) to separate local Jacobian stretch from globe-scale cell area."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_FOLIO": {
     "year": "2026",
@@ -10911,7 +11352,9 @@
       "FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.",
       "Its replay checks cover both present quotations and verified-absent records.",
       "The preprint supplies synthetic workload benchmarks and reproducibility supplements for the local-first implementation."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2021_KnowledgeManagementArchipelago": {
     "year": "2021",
@@ -10956,7 +11399,9 @@
       "Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).",
       "Three-domain intersections were led by Knowledge Management–Information Management–Library Science (11,800 results).",
       "No co-occurrence was observed between Intellectual Capital Management and SCADA Systems (IC-SC), identifying the widest terminology separation in the sampled literature."
-    ]
+    ],
+    "domain": "Cognitive Security",
+    "type": "Paper"
   },
   "2023_TranscriptPhysicsInformationProcessing": {
     "year": "2023",
@@ -10997,7 +11442,9 @@
       "The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics?, Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.",
       "The exposition frames quantum information exchange between systems as topological rather than geometric, making no background spacetime assumption.",
       "Pages 165–167 record six named transcription contributors alongside a structured Active Inference and Free Energy Principle terminology appendix."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Course"
   },
   "2026_EvolutionaryEcology": {
     "year": "2026",
@@ -11043,7 +11490,9 @@
       "Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.",
       "Coarse-graining a cyclic Moran process across a full cycle recovers the forecast, whereas per-census state reconstruction and thresholded models lose accuracy.",
       "In empirical mouse patch-foraging comparisons, the belief-state reward rate rule achieved the lowest held-out loss both within animal and on held-out animals."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Book"
   },
   "2026_StepByStepActiveInference": {
     "year": "2026",
@@ -11087,7 +11536,9 @@
       "On the reversal-learning demonstration history, freeing the learning-rate parameter improved mode log-likelihood (-13.65 vs. -13.75) while lowering approximate log evidence (-17.34 vs. -17.29).",
       "Scaling initial context prior concentrations 4x from (0.25, 0.25) to (1, 1) slowed trial-2 prior adaptation from 0.75 to 0.60 and changed hint counts from 24 to 26 under replayed RNG variates.",
       "Course modules cover static Bayesian inversion, two-step policy selection, Dirichlet learning, hierarchical auditory inference, and parametric empirical Bayes group averaging."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Course"
   },
   "2026_CallSigner": {
     "year": "2026",
@@ -11128,7 +11579,9 @@
       "Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.",
       "Compiled fast schema admission confirms clearly valid snapshots in 76.3 ms at capacity vs. 1.43 s for the full validator while preserving exact validator rejection behavior.",
       "Piecewise-linear, recursive, and spline rank models plus Bloom and learned filters failed to beat the exact integer-keyed dictionary across tested registry sizes."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActiveChessference": {
     "year": "2026",
@@ -11170,7 +11623,9 @@
       "Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).",
       "In restricted Kriegspiel KRK endgames, adding epistemic information gain yielded 19 vs. 2 mates out of 30 against a seeded uniform defender.",
       "In the closed pool, search depth spanned 382 internal Elo (99% of between-cell variance), with selective metareasoning reaching 1,052 Elo vs. 932 at fixed horizon two."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_ActiveCardference": {
     "year": "2026",
@@ -11212,7 +11667,9 @@
       "Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.",
       "In Five-card Draw, fixed GNN earned 64.1% of available score directly against the neural policy even though the roster-wide fitted rating assigned that pairing 44.0%.",
       "Across 11,520 training and 50,816 held-out episodes, joint likelihood/transition learning had positive mean contrasts in 7 configurations (pointwise intervals included zero in 14 of 15)."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_SEMWEFT": {
     "year": "2026",
@@ -11253,7 +11710,9 @@
       "On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.",
       "Across 8 nouns, 5 retained sense-matched projected density peaks in both checkpoints under every held-out format and clue omission; the intended token won 1,574 of 2,048 comparisons in Qwen and 1,331 in SmolLM2.",
       "In decoders trained from 10 fresh seeds at fixed loss weight, field-label training outperformed shuffled labels by +5.50 percentage points (+2.72 to +8.39 exact interval) on new grammar frames."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_FieldShifter": {
     "year": "2026",
@@ -11300,7 +11759,9 @@
       "The completed corpus contains 961 field shifts, 961 outlines, 961 dissertation drafts and 961 grant proposals.",
       "Source and target averages left 73.4% of squared word-count dispersion in the remainder for dissertation drafts and 88.8% for grant proposals.",
       "The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2024_NeuronalPacketsThoughtseeds": {
     "year": "2024",
@@ -11345,7 +11806,9 @@
       "Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.",
       "Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.",
       "Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_PersistenceLinkageModel": {
     "year": "2026",
@@ -11398,7 +11861,9 @@
       "At the same kappa with placement=none, persistence-linked preferences reached a mean lifetime of 85.704 steps (76.8% full runs), versus 57.654 for specified preferences.",
       "The learned_int and learned_ext preference variants reached 92.942 and 87.620 mean steps in the boundary/full cell, between persistence-linked and specified performance.",
       "Version 1.1 makes integrity zero absorbing and uninformative to both senses, counts only agents alive at the block, and resolves blocked-site ties with a dedicated seeded stream; expected free energy is cross-checked against pymdp 1.0.5."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2021_FacilitatorsCatechismPlaybook": {
     "year": "2021",
@@ -11460,7 +11925,9 @@
         "description": "Supplies examples, templates and supplemental resources intended to support first-time adoption.",
         "evidence": "Examples, templates, and supplemental resources support first-time adoption."
       }
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Playbook"
   },
   "2021_DefiningEvents": {
     "year": "2021",
@@ -11524,7 +11991,9 @@
         "description": "Catalog verification against the publisher DOI and the green open-access accepted manuscript, which contains one contribution rather than the complete feature.",
         "evidence": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/146cee92-e7f6-4112-8994-1efd48a49b94/content"
       }
-    ]
+    ],
+    "domain": "Other",
+    "type": "Paper"
   },
   "2016_LessonsFromColony": {
     "year": "2016",
@@ -11583,7 +12052,9 @@
         "description": "Argues by example from colony biology rather than presenting new experiments, measurements, or a formal model.",
         "evidence": "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24"
       }
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Paper"
   },
   "2023_ActiveBlockference": {
     "year": "2023",
@@ -11650,7 +12121,9 @@
         "description": "Closes with proposed preferences and expectations for composable, tractable cognitive modeling frameworks.",
         "evidence": "https://doi.org/10.1007/978-3-031-28719-0_10"
       }
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2021_InnovatorsDigitalPlaybook": {
     "year": "2021",
@@ -11712,7 +12185,9 @@
         "description": "Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context.",
         "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
       }
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Playbook"
   },
   "2020_CommunicationRemoteTeams": {
     "year": "2020",
@@ -11773,7 +12248,9 @@
         "description": "Addresses everyone involved in remote work or remote learning, people in leadership and management roles, and those interested in the future of work.",
         "evidence": "Everyone involved in remote work and remote learning. People with leadership and management roles in organizations."
       }
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Course"
   },
   "2020_KeybaseRemoteTeams": {
     "year": "2020",
@@ -11834,7 +12311,9 @@
         "description": "Invites students to submit real-world use cases for inclusion in future versions of the course.",
         "evidence": "we welcome all students to submit \"Real World Use Cases\" for Keybase, which we will provide video walkthroughs for in future versions of the course."
       }
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Course"
   },
   "2017_OsteopathyVariableVariability": {
     "year": "2017",
@@ -11887,7 +12366,9 @@
         "description": "Name and search-term indexing links Daniel A. Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.",
         "evidence": "https://momicoh.pastperfectonline.com/library/109156A6-63A6-4806-A21C-436136549197"
       }
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2016_CellsMechanobiologyOsteopathy": {
     "year": "2016",
@@ -11942,7 +12423,9 @@
         "description": "Name and search-term indexing links Daniel Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.",
         "evidence": "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308"
       }
-    ]
+    ],
+    "domain": "Genetics & Biomedical",
+    "type": "Paper"
   },
   "2016_FullSpeedAheadCity": {
     "year": "2016",
@@ -12002,7 +12485,9 @@
         "description": "The public first-page heading identifies the issue’s Pollution and Waste Management theme.",
         "evidence": "https://doi.org/10.1126/science.aag1520"
       }
-    ]
+    ],
+    "domain": "Other",
+    "type": "Paper"
   },
   "2021_Disinforge": {
     "year": "2021",
@@ -12058,7 +12543,9 @@
         "description": "Publisher-page and Crossref verification of the containing feature's authors, date, and citation boundary; no standalone article, byline, abstract, or full text was located.",
         "evidence": "https://doi.org/10.1126/science.abg0904"
       }
-    ]
+    ],
+    "domain": "Other",
+    "type": "Paper"
   },
   "2026_LocalFirstVisual": {
     "year": "2026",
@@ -12110,7 +12597,9 @@
       "Rendition quality follows what Flickr served: 867 works (91.9%) at X-Large 4K, 920 (97.6%) at least 2048 pixels on the long edge and 940 (99.7%) at least 1024 pixels, with only three 640-pixel fallbacks.",
       "The 943 works form 12 k-means clusters of 53 to 141 works; nine labels begin with a dominant curated collection, and cluster overlap is expected because the partition lives in a 64-dimensional PCA space while the displayed map is a nonlinear 2D view.",
       "The average-hash duplicate audit isolates one near-duplicate pair (49465092626 and 55349041831) at Hamming distance 0 and cosine similarity 0.9998, retained as review evidence rather than deleted."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ReadingDeclaredResource": {
     "year": "2026",
@@ -12157,7 +12646,9 @@
       "Adding a separate three-hour commitment raises complete exposure to [10, 10] with headroom [-2, -2] (exceeded); widening the remaining band to [5, 7] gives exposure [7, 9] and headroom [-1, 1] (uncertain).",
       "A known subtotal [9, 9] plus an unknown commitment already proves exceedance of capacity 8 while headroom stays null; an unknown proposal leaves exposure [7, 7] and headroom [1, 1] and marks only proposal completeness false.",
       "Separate pools never combine even with the same unit: an added November cash pool reads [1,500, 1,500] exposure against 4,000 cents, and a December time pool reads [1, 1] against eight hours, while dimension-mismatched rows are retained but block the reading."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_IronLine": {
     "year": "2026",
@@ -12204,7 +12695,9 @@
       "Precedence retains contrary evidence: an old episode with a failed manifest and a missing reference stays target-missed while carrying both aged and missing-material flags.",
       "Boundary tests treat measurements equal to their limits as within targets, an episode exactly at the 30-day window as within and 31 days as aged; future or identity-mismatched episodes are inapplicable but remain visible.",
       "Splitting a record into duration-only and gap-only episodes yields IRON_MATERIAL_MISSING in the transported report and cannot combine into a success, and a null measurement or target leaves that difference null."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActiveComputeference": {
     "year": "2026",
@@ -12249,7 +12742,9 @@
       "The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.",
       "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
       "In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_EntoTech": {
     "year": "2026",
@@ -12295,7 +12790,9 @@
       "Sericulture & Silk Biomaterials is the largest 2024 sector at $6.0B, but insect-based animal feed is the fastest grower at 25% CAGR, so the 2024 ranking inverts by 2035.",
       "The tech tree contains 36 capabilities and 49 dependencies with a longest critical chain of seven; computed leverage, downstream reach and betweenness replace hand-picked bottleneck claims.",
       "The feed-protein Fermi estimate is $22.4B point (P10 $13.9B-P90 $45.2B), a different quantity from the sum of 2024 markets; the frontier acoustic/EMF termite-abatement estimate is $360M point (P10 $0.3B-P90 $1.9B), speculative."
-    ]
+    ],
+    "domain": "Entomology",
+    "type": "Report"
   },
   "2026_AgenticEnergyInformation": {
     "year": "2026",
@@ -12342,7 +12839,9 @@
       "The energy-decade belief falls from 2.00 to 0.86 bits (1.14 bits gained), giving 1,035,057 J per bit (116,804-10,017,954), about 3.61e26 times the 300 K Landauer floor.",
       "The session took 136.2 minutes wall-clock with 43.7 active minutes (32%) for a model-implied 448 W; manuscript-tagged steps took 106.3 minutes and 500 kJ (43% of energy), or 370 kJ and 42.9 minutes per thousand words project-wide.",
       "Four scored questions total a nominal 7.1 bits (4.0 measured, 3.1 assumption-conditional), an upper bound; learning the cache-read coefficient exactly adds 0.26 bits about the energy decade, output adds 0.14, and all others together 0.01."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_RecognizingMindWandering": {
     "year": "2026",
@@ -12381,7 +12880,9 @@
       "Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.",
       "Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.",
       "Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse."
-    ]
+    ],
+    "domain": "Active Inference",
+    "type": "Paper"
   },
   "2026_ExoplanetReviewPipeline": {
     "year": "2026",
@@ -12426,7 +12927,9 @@
       "All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage.",
       "The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.",
       "Phase provenance is preserved across search, filtering, and analysis, allowing later phases to validate or extend earlier-phase findings."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   },
   "2026_ActiveInferenceJournal": {
     "year": "2026",
@@ -12466,7 +12969,9 @@
       "Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.",
       "Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.",
       "The collection provides a public, transcript-backed record of the Institute's primary educational output for browsing, search, and citation."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Series"
   },
   "2026_PersonalYouTube": {
     "year": "2026",
@@ -12506,7 +13011,9 @@
       "Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.",
       "The catalog documents process-oriented creative and research practice—pen drawing, Synergetics explorations, paper read-throughs, and collaborative discussions—rather than only finished outputs.",
       "Volatile totals are regenerated from catalog data, keeping the descriptive record stable."
-    ]
+    ],
+    "domain": "Presentations & Media",
+    "type": "Series"
   },
   "2026_LeanScripture": {
     "year": "2026",
@@ -12553,6 +13060,8 @@
       "Kernel-counted agreement of five printed editions with the SBL Greek New Testament across all 773 apparatus units of John; 23 corpora were rebuilt into 96,267 content-addressed units.",
       "A weak Menger duality proves a shared narrator caps hadith corroboration at one however many chains are counted, and the cut checker was run on a real isnad dataset.",
       "Six of a published cubical treatment's fifteen theorems are false as stated; Godel's original ontological axioms are inconsistent, proved without ontological axioms; Anselm's Proslogion II needs only one premise."
-    ]
+    ],
+    "domain": "Computational",
+    "type": "Paper"
   }
 }

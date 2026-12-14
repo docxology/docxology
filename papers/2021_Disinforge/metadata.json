@@ -10,7 +10,7 @@
     "type": "other",
     "subtype": "contribution"
   },
-  "domain": "🛡️",
+  "domain": "Other",
   "type": "Paper",
   "venue": "Science",
   "creators": [],
@@ -51,7 +51,7 @@
     "decision": "Link the containing feature and registry record only; do not commit a local PDF, page image, or extracted text."
   },
   "source": "Containing Science feature and Crossref registry; no standalone record",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Containing-work catalog analysis linking the title Disinforge to",

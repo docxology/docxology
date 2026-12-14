@@ -45,7 +45,7 @@ Verification points for this work:
 - Canonical DOI: 10.48550/arXiv.2607.14833
 - PDF SHA-256: Not recorded
 - Pairing confidence: unknown
-- Last checked: 2026-12-12
+- Last checked: 2026-12-12T00:00:00Z
 
 ## Prerequisites
 
