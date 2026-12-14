@@ -241,5 +241,6 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Template/scaffold textbook: most chapters are stubs and the bibliography consists of placeholder references; the case-study data are explicitly synthetic. Findings describe the scaffold's design, not research results. full_text.md is extracted from one of three PDFs in the folder (Friedman_2026_Template_c6c97f24.pdf).",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-  }
+  },
+  "keywords_status": "not_extracted"
 }

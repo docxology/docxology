@@ -91,7 +91,7 @@
   "pairing_evidence": [
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-11-05T01:42:21Z",
+  "checked_at": "2026-12-14",
   "domain": "Computational",
   "type": "Paper",
   "methods": [
@@ -183,5 +183,16 @@
     "commit": "ce1622d623129a4f7bc2fc90a36206276d8c666f",
     "document": "docs/run-membership.md",
     "summary": "The current retained analytical epoch has an explicit membership audit with exact cross-artifact member, modality and byte bindings. Historical analytical, diagnostic and current exporter identities are reported separately. The older coverage/embedding discrepancy remains unrecovered; matching the retained run does not establish new inference, whole-oeuvre coverage or a revised deposited edition."
-  }
+  },
+  "primary_pdf": "Blake.pdf",
+  "edition_version": "0.5.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_MappingWilliamBlake/blake_working_paper.pdf",
+      "sha256": "b5a20713e45ad739e759648ea96442d86d3fddb9f886111d9c5675c21392161f",
+      "bytes": 11255591,
+      "reason": "Checksum did not match the declared current remote edition 0.5.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

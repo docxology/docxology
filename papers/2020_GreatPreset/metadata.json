@@ -73,5 +73,11 @@
     "notes": "Multi-author edited book (COGSEC, ISBN 978-1-7364269-0-6); bibliography lists no authors, but the volume is edited by Daniel A. Friedman & Richard J. Cordes. Findings are largely the editors' foreword summaries of each chapter's contribution and are attributed to chapters; no empirical studies.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "venue": "COGSEC.org"
+  "venue": "COGSEC.org",
+  "citation_formats": [
+    "bibtex",
+    "csl-json",
+    "ris"
+  ],
+  "citation_note": "Editor-only book: repository-level BibTeX, CSL JSON, and RIS exports carry editor roles; CFF 1.2 cannot represent editor-only books."
 }

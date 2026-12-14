@@ -43,5 +43,9 @@
     "bytes": 8304242,
     "sha256": "78a107e7bd90ddc1296577546331fe014abbeb4aa4f576becb18bfccb1756586"
   },
-  "license": "mit-license"
+  "license": "mit-license",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "key_findings": [],
+  "key_findings_status": "not_extracted"
 }

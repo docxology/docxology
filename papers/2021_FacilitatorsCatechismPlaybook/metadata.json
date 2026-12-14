@@ -62,5 +62,7 @@
     "decision": "Record the conflict and link the unmodified Zenodo PDF only; do not redistribute a local copy or extracted text."
   },
   "source": "Zenodo record 4579414; remote link only, no local PDF or extracted text",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T19:31:52Z",
   "links": {
     "codebase": "https://github.com/docxology/cognitive_integrity",
     "full_text": "https://docxology.github.io/media/papers/2026_CognitiveIntegrity/full_text.md",
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-        "caption": "Page screenshot · page 51",
+        "alt": "Page 67 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+        "caption": "Page screenshot · page 67",
         "path": "papers/2026_CognitiveIntegrity/images/highlight-2.webp",
-        "source_page": 51
+        "source_page": 67
       },
       {
-        "alt": "Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-        "caption": "Page screenshot · page 101",
+        "alt": "Page 133 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+        "caption": "Page screenshot · page 133",
         "path": "papers/2026_CognitiveIntegrity/images/highlight-3.webp",
-        "source_page": 101
+        "source_page": 133
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_CognitiveIntegrity/images/cover.webp": "Cover page of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
       "papers/2026_CognitiveIntegrity/images/highlight-1.webp": "Page 2 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-      "papers/2026_CognitiveIntegrity/images/highlight-2.webp": "Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-      "papers/2026_CognitiveIntegrity/images/highlight-3.webp": "Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
+      "papers/2026_CognitiveIntegrity/images/highlight-2.webp": "Page 67 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+      "papers/2026_CognitiveIntegrity/images/highlight-3.webp": "Page 133 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
     },
     "hashtags": [
       "#CognitiveSecurity",

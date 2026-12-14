@@ -50,7 +50,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.24069423
 - PDF SHA-256: be801cc282ada39af586c46b32e978231b922a4f95000c0c53866bbb8c1afab7
 - Pairing confidence: unknown
-- Last checked: 2026-11-06T18:28:07.712051+00:00
+- Last checked: 2026-12-14
 - Artifact DOI: 10.5281/zenodo.22833506
 
 ## Prerequisites

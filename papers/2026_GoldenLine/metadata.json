@@ -39,7 +39,7 @@
   "related_resources": [],
   "github_repo": "",
   "source": "zenodo-only",
-  "checked_at": "2026-11-06T18:28:07.712051+00:00",
+  "checked_at": "2026-12-14",
   "methods": [
     {
       "name": "Python package with a versioned nine-entry aspiration registry",
@@ -165,5 +165,16 @@
     "scope": "Repository ZIP archive; retained manuscript PDF, extracted text and scientific summary are earlier independent editions."
   },
   "domain": "Computational",
-  "type": "Paper"
+  "type": "Paper",
+  "primary_pdf": "golden_line_combined.pdf",
+  "edition_version": "0.4.1",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_GoldenLine/editions/golden_line_combined.pdf",
+      "sha256": "c1ea0f098c597d32e24facd66fc90dad1e89077d8712c7536904669da142a2b9",
+      "bytes": 6628468,
+      "reason": "Checksum did not match the declared current remote edition 0.4.1; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

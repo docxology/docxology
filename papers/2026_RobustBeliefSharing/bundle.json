@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T19:31:52Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
     "full_text": "https://docxology.github.io/media/papers/2026_RobustBeliefSharing/full_text.md",
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-        "caption": "Page screenshot · page 38",
+        "alt": "Page 45 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+        "caption": "Page screenshot · page 45",
         "path": "papers/2026_RobustBeliefSharing/images/highlight-2.webp",
-        "source_page": 38
+        "source_page": 45
       },
       {
-        "alt": "Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-        "caption": "Page screenshot · page 75",
+        "alt": "Page 90 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+        "caption": "Page screenshot · page 90",
         "path": "papers/2026_RobustBeliefSharing/images/highlight-3.webp",
-        "source_page": 75
+        "source_page": 90
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_RobustBeliefSharing/images/cover.webp": "Cover page of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
       "papers/2026_RobustBeliefSharing/images/highlight-1.webp": "Page 2 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-      "papers/2026_RobustBeliefSharing/images/highlight-2.webp": "Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-      "papers/2026_RobustBeliefSharing/images/highlight-3.webp": "Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
+      "papers/2026_RobustBeliefSharing/images/highlight-2.webp": "Page 45 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+      "papers/2026_RobustBeliefSharing/images/highlight-3.webp": "Page 90 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
     },
     "hashtags": [
       "#ActiveInference",

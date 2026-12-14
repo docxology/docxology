@@ -24,15 +24,15 @@ Code: https://github.com/docxology/witness_register
 
 - `papers/2026_WitnessRegister/images/cover.webp` — Cover page of The Witness Register: Co-Registration Without Aggregation
 - `papers/2026_WitnessRegister/images/highlight-1.webp` — Page 2 of The Witness Register: Co-Registration Without Aggregation
-- `papers/2026_WitnessRegister/images/highlight-2.webp` — Page 10 of The Witness Register: Co-Registration Without Aggregation
-- `papers/2026_WitnessRegister/images/highlight-3.webp` — Page 20 of The Witness Register: Co-Registration Without Aggregation
+- `papers/2026_WitnessRegister/images/highlight-2.webp` — Page 11 of The Witness Register: Co-Registration Without Aggregation
+- `papers/2026_WitnessRegister/images/highlight-3.webp` — Page 21 of The Witness Register: Co-Registration Without Aggregation
 
 ## Images
 
 - `papers/2026_WitnessRegister/images/cover.webp` — Cover page
 - `papers/2026_WitnessRegister/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_WitnessRegister/images/highlight-2.webp` — Page screenshot · page 10
-- `papers/2026_WitnessRegister/images/highlight-3.webp` — Page screenshot · page 20
+- `papers/2026_WitnessRegister/images/highlight-2.webp` — Page screenshot · page 11
+- `papers/2026_WitnessRegister/images/highlight-3.webp` — Page screenshot · page 21
 
 ## Structured
 

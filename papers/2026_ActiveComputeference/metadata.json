@@ -63,5 +63,9 @@
   "license": "CC BY 4.0 for the author's original manuscript and figures; per-file notices apply.",
   "primary_pdf": "main.pdf",
   "pdf_sha256": "08b569b65d7711a9066d8d68167cf6d1d3dadb903283878e3d7251723b3f4a05",
-  "checked_at": "2026-12-11T03:30:00Z"
+  "checked_at": "2026-12-11T03:30:00Z",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "key_findings": [],
+  "key_findings_status": "not_extracted"
 }

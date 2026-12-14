@@ -51,5 +51,9 @@
     "decision": "Link the containing feature and registry record only; do not commit a local PDF, page image, or extracted text."
   },
   "source": "Containing Science feature and Crossref registry; no standalone record",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

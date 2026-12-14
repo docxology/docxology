@@ -99,5 +99,6 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Short two-page exercise guide; the findings are the author's stated preliminary impressions, not tested results.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-  }
+  },
+  "keywords_status": "not_extracted"
 }

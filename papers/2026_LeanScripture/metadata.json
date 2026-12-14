@@ -78,5 +78,9 @@
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
   "related_software": [
     "docxology/Lean_Scripture"
-  ]
+  ],
+  "methods": [],
+  "methods_status": "not_extracted",
+  "key_findings": [],
+  "key_findings_status": "not_extracted"
 }
