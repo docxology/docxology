@@ -2,7 +2,6 @@ cff-version: 1.2.0
 message: Cite this work using the canonical DOI.
 type: article
 title: "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework"
-  Business-Diligence Framework'
 authors:
   - family-names: "Friedman"
     given-names: "Daniel Ari"
@@ -11,14 +10,7 @@ authors:
     given-names: "Tucker"
   - family-names: "Dietz"
     given-names: "Joel"
-- family-names: Friedman
-  given-names: Daniel Ari
-  orcid: https://orcid.org/0000-0001-6232-9096
-- family-names: Chambers
-  given-names: Tucker
-- family-names: Dietz
-  given-names: Joel
-  orcid: https://orcid.org/0009-0007-4948-9192
+    orcid: "https://orcid.org/0009-0007-4948-9192"
 date-released: '2026-12-09'
 doi: 10.5281/zenodo.25130682
 url: "https://doi.org/10.5281/zenodo.25130682"
