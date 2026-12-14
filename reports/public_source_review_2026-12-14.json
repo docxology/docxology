@@ -4748,8 +4748,21 @@
   "schema_version": "1.0",
   "source_commit": "8786aa33fccdc3941af994de289aae5503df9544",
   "source_tree_sha": "e7d2cd9f5a84a99024b78cd8483830767bda01f1",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "code/AGENTS.md",
+    "code/orchestrators/build_work_pages.py",
+    "code/src/docxology_tools/__init__.py",
+    "code/src/generation_plan.py",
+    "code/tests/test_work_enrichment.py",
+    "data/scholar-readiness.json",
+    "data/work-authors.json",
+    "data/work-enrichment.json",
+    "papers/2026_ActiveInferenceJournal/index.html",
+    "papers/2026_PersonalYouTube/index.html",
+    "works/Friedman2026ActiveInferenceJournal500002.html",
+    "works/Friedman2026PersonalYouTube200Livestreams006.html"
+  ],
   "summary": {
     "applied": 88,
     "categories": {
