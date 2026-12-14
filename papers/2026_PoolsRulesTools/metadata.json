@@ -89,5 +89,6 @@
     "evidence_source": "full_text.md"
   },
   "domain": "Active Inference",
-  "type": "Paper"
+  "type": "Paper",
+  "keywords_status": "not_extracted"
 }

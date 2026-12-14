@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T19:31:52Z",
   "links": {
     "codebase": "https://github.com/docxology/witness_register",
     "full_text": "https://docxology.github.io/media/papers/2026_WitnessRegister/full_text.md",
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 10 of The Witness Register: Co-Registration Without Aggregation",
-        "caption": "Page screenshot · page 10",
+        "alt": "Page 11 of The Witness Register: Co-Registration Without Aggregation",
+        "caption": "Page screenshot · page 11",
         "path": "papers/2026_WitnessRegister/images/highlight-2.webp",
-        "source_page": 10
+        "source_page": 11
       },
       {
-        "alt": "Page 20 of The Witness Register: Co-Registration Without Aggregation",
-        "caption": "Page screenshot · page 20",
+        "alt": "Page 21 of The Witness Register: Co-Registration Without Aggregation",
+        "caption": "Page screenshot · page 21",
         "path": "papers/2026_WitnessRegister/images/highlight-3.webp",
-        "source_page": 20
+        "source_page": 21
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_WitnessRegister/images/cover.webp": "Cover page of The Witness Register: Co-Registration Without Aggregation",
       "papers/2026_WitnessRegister/images/highlight-1.webp": "Page 2 of The Witness Register: Co-Registration Without Aggregation",
-      "papers/2026_WitnessRegister/images/highlight-2.webp": "Page 10 of The Witness Register: Co-Registration Without Aggregation",
-      "papers/2026_WitnessRegister/images/highlight-3.webp": "Page 20 of The Witness Register: Co-Registration Without Aggregation"
+      "papers/2026_WitnessRegister/images/highlight-2.webp": "Page 11 of The Witness Register: Co-Registration Without Aggregation",
+      "papers/2026_WitnessRegister/images/highlight-3.webp": "Page 21 of The Witness Register: Co-Registration Without Aggregation"
     },
     "hashtags": [
       "#Computational",

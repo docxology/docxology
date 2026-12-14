@@ -35,7 +35,7 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - Current PDF (Zenodo, version 0.2.0): [OPH-FEP-Synergetics_combined.pdf](https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content)
 - Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25072948)
+- PDF SHA-256: a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a
 
 ## Citation
 

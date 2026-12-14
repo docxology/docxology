@@ -13,7 +13,9 @@
   "type": "Course",
   "venue": "Udemy",
   "creators": [
-    {"name": "Remotor Consulting"}
+    {
+      "name": "Remotor Consulting"
+    }
   ],
   "description": "A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A. Friedman as primary lecturer.",
   "abstract": "The archived course page describes a 1h55m, eight-lecture program in three sections: a remote-team mindset, principles of communication for distributed teams, and conclusions. It covers inclusive communication, productivity and alignment, and practices for healthy remote teams. The catalog links the archived public course page; the current Udemy page is bot-protected and the lecture videos are not redistributed.",
@@ -44,5 +46,9 @@
     "decision": "Link the current and archived public course pages; do not copy or redistribute course videos, slides, or page text."
   },
   "source": "Udemy course page archived 2021-12-05; current page is bot-protected",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

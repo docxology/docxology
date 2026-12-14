@@ -103,5 +103,11 @@
     "date": "2026-10-01",
     "basis": "Retained source-grounded summary"
   },
-  "venue": "COGSEC.org"
+  "venue": "COGSEC.org",
+  "citation_formats": [
+    "bibtex",
+    "csl-json",
+    "ris"
+  ],
+  "citation_note": "Editor-only book: repository-level BibTeX, CSL JSON, and RIS exports carry editor roles; CFF 1.2 cannot represent editor-only books."
 }

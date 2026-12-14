@@ -14,9 +14,15 @@
   "type": "Playbook",
   "venue": "Web",
   "creators": [
-    {"name": "Monica H. Kang"},
-    {"name": "RJ Cordes"},
-    {"name": "Daniel Ari Friedman"}
+    {
+      "name": "Monica H. Kang"
+    },
+    {
+      "name": "RJ Cordes"
+    },
+    {
+      "name": "Daniel Ari Friedman"
+    }
   ],
   "description": "A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.",
   "abstract": "The Innovator's Digital Playbook is a web-based team playbook for online collaboration. It walks through concepts and questions for building trust, assigning roles, and combining synchronous meetings with asynchronous workflows, and introduces the Innovator's Catechism, a customizable interactive project document. The catalog links the public site and records no local copy or abstract beyond this description.",
@@ -48,5 +54,9 @@
     "decision": "Link the public site and development notes; do not copy page text or media."
   },
   "source": "Public web playbook; no local copy",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

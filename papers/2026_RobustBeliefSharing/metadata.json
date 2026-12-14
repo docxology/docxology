@@ -37,7 +37,7 @@
   "related_resources": [],
   "github_repo": "",
   "source": "manual-reviewed-paired-version",
-  "checked_at": "2026-11-06T18:28:45.395544+00:00",
+  "checked_at": "2026-12-14",
   "artifact_doi": "10.5281/zenodo.22149133",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.22149133",
   "methods": [
@@ -106,5 +106,16 @@
   },
   "document_title": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
   "domain": "Active Inference",
-  "type": "Paper"
+  "type": "Paper",
+  "primary_pdf": "active_fedference_combined.pdf",
+  "edition_version": "1.1.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_RobustBeliefSharing/editions/active_fedference_combined.pdf",
+      "sha256": "78aef444aa56b584977e8ace939bd99c6b048b615f72fd042ffdf0a9d393be15",
+      "bytes": 9433827,
+      "reason": "Checksum did not match the declared current remote edition 1.1.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

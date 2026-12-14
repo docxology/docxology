@@ -44,5 +44,9 @@
     "decision": "Link the public digital-issue page; do not commit a PDF or extracted text."
   },
   "source": "Science digital issue page; web source only, no local PDF",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

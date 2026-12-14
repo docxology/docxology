@@ -24,15 +24,15 @@ Code: https://github.com/docxology/line_set
 
 - `papers/2026_LineSet/images/cover.webp` — Cover page of The Line Set: Holding Instruments Apart
 - `papers/2026_LineSet/images/highlight-1.webp` — Page 2 of The Line Set: Holding Instruments Apart
-- `papers/2026_LineSet/images/highlight-2.webp` — Page 100 of The Line Set: Holding Instruments Apart
-- `papers/2026_LineSet/images/highlight-3.webp` — Page 200 of The Line Set: Holding Instruments Apart
+- `papers/2026_LineSet/images/highlight-2.webp` — Page 124 of The Line Set: Holding Instruments Apart
+- `papers/2026_LineSet/images/highlight-3.webp` — Page 248 of The Line Set: Holding Instruments Apart
 
 ## Images
 
 - `papers/2026_LineSet/images/cover.webp` — Cover page
 - `papers/2026_LineSet/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_LineSet/images/highlight-2.webp` — Page screenshot · page 100
-- `papers/2026_LineSet/images/highlight-3.webp` — Page screenshot · page 200
+- `papers/2026_LineSet/images/highlight-2.webp` — Page screenshot · page 124
+- `papers/2026_LineSet/images/highlight-3.webp` — Page screenshot · page 248
 
 ## Structured
 

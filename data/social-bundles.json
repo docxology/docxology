@@ -19622,7 +19622,7 @@
       }
     },
     "Friedman2026CognitiveIntegrityFrameworkFormal005": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/docxology/cognitive_integrity",
         "full_text": "https://docxology.github.io/media/papers/2026_CognitiveIntegrity/full_text.md",
@@ -19652,16 +19652,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-            "caption": "Page screenshot · page 51",
+            "alt": "Page 67 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+            "caption": "Page screenshot · page 67",
             "path": "papers/2026_CognitiveIntegrity/images/highlight-2.webp",
-            "source_page": 51
+            "source_page": 67
           },
           {
-            "alt": "Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-            "caption": "Page screenshot · page 101",
+            "alt": "Page 133 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+            "caption": "Page screenshot · page 133",
             "path": "papers/2026_CognitiveIntegrity/images/highlight-3.webp",
-            "source_page": 101
+            "source_page": 133
           }
         ]
       },
@@ -19670,8 +19670,8 @@
         "alt_text": {
           "papers/2026_CognitiveIntegrity/images/cover.webp": "Cover page of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
           "papers/2026_CognitiveIntegrity/images/highlight-1.webp": "Page 2 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-          "papers/2026_CognitiveIntegrity/images/highlight-2.webp": "Page 51 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
-          "papers/2026_CognitiveIntegrity/images/highlight-3.webp": "Page 101 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
+          "papers/2026_CognitiveIntegrity/images/highlight-2.webp": "Page 67 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+          "papers/2026_CognitiveIntegrity/images/highlight-3.webp": "Page 133 of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
         },
         "hashtags": [
           "#CognitiveSecurity",
@@ -22937,7 +22937,7 @@
       }
     },
     "Friedman2026GNNBasedActiveInference232": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/active_inference_battleship",
         "full_text": "https://docxology.github.io/media/papers/2026_GNNBasedActive/full_text.md",
@@ -22967,16 +22967,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 20 of GNN-based active inference for Battleship",
-            "caption": "Page screenshot · page 20",
+            "alt": "Page 12 of GNN-based active inference for Battleship",
+            "caption": "Page screenshot · page 12",
             "path": "papers/2026_GNNBasedActive/images/highlight-2.webp",
-            "source_page": 20
+            "source_page": 12
           },
           {
-            "alt": "Page 40 of GNN-based active inference for Battleship",
-            "caption": "Page screenshot · page 40",
+            "alt": "Page 24 of GNN-based active inference for Battleship",
+            "caption": "Page screenshot · page 24",
             "path": "papers/2026_GNNBasedActive/images/highlight-3.webp",
-            "source_page": 40
+            "source_page": 24
           }
         ]
       },
@@ -22985,8 +22985,8 @@
         "alt_text": {
           "papers/2026_GNNBasedActive/images/cover.webp": "Cover page of GNN-based active inference for Battleship",
           "papers/2026_GNNBasedActive/images/highlight-1.webp": "Page 2 of GNN-based active inference for Battleship",
-          "papers/2026_GNNBasedActive/images/highlight-2.webp": "Page 20 of GNN-based active inference for Battleship",
-          "papers/2026_GNNBasedActive/images/highlight-3.webp": "Page 40 of GNN-based active inference for Battleship"
+          "papers/2026_GNNBasedActive/images/highlight-2.webp": "Page 12 of GNN-based active inference for Battleship",
+          "papers/2026_GNNBasedActive/images/highlight-3.webp": "Page 24 of GNN-based active inference for Battleship"
         },
         "hashtags": [
           "#Computational",
@@ -24220,7 +24220,7 @@
       }
     },
     "Friedman2026LineSetHoldingInstruments201": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/docxology/line_set",
         "full_text": "https://docxology.github.io/media/papers/2026_LineSet/full_text.md",
@@ -24250,16 +24250,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 100 of The Line Set: Holding Instruments Apart",
-            "caption": "Page screenshot · page 100",
+            "alt": "Page 124 of The Line Set: Holding Instruments Apart",
+            "caption": "Page screenshot · page 124",
             "path": "papers/2026_LineSet/images/highlight-2.webp",
-            "source_page": 100
+            "source_page": 124
           },
           {
-            "alt": "Page 200 of The Line Set: Holding Instruments Apart",
-            "caption": "Page screenshot · page 200",
+            "alt": "Page 248 of The Line Set: Holding Instruments Apart",
+            "caption": "Page screenshot · page 248",
             "path": "papers/2026_LineSet/images/highlight-3.webp",
-            "source_page": 200
+            "source_page": 248
           }
         ]
       },
@@ -24268,8 +24268,8 @@
         "alt_text": {
           "papers/2026_LineSet/images/cover.webp": "Cover page of The Line Set: Holding Instruments Apart",
           "papers/2026_LineSet/images/highlight-1.webp": "Page 2 of The Line Set: Holding Instruments Apart",
-          "papers/2026_LineSet/images/highlight-2.webp": "Page 100 of The Line Set: Holding Instruments Apart",
-          "papers/2026_LineSet/images/highlight-3.webp": "Page 200 of The Line Set: Holding Instruments Apart"
+          "papers/2026_LineSet/images/highlight-2.webp": "Page 124 of The Line Set: Holding Instruments Apart",
+          "papers/2026_LineSet/images/highlight-3.webp": "Page 248 of The Line Set: Holding Instruments Apart"
         },
         "hashtags": [
           "#Computational",
@@ -24825,12 +24825,12 @@
       }
     },
     "Friedman2026MusicNeverStoppedGrateful150": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/docxology/grateful_data",
         "full_text": "https://docxology.github.io/media/papers/2026_MusicNeverStopped/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_MusicNeverStopped",
-        "pdf": "https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_2d42bfd0.pdf",
+        "pdf": "https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_296b3b5c.pdf",
         "pdf_source": "local",
         "software_page": "software/docxology--grateful_data.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html"
@@ -24950,7 +24950,7 @@
       }
     },
     "Friedman2026OPHFEPSynergeticsExecutable238": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/docxology/OPH-FEP-Synergetics",
         "full_text": "https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/full_text.md",
@@ -24980,16 +24980,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 25 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-            "caption": "Page screenshot · page 25",
+            "alt": "Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+            "caption": "Page screenshot · page 52",
             "path": "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp",
-            "source_page": 25
+            "source_page": 52
           },
           {
-            "alt": "Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-            "caption": "Page screenshot · page 50",
+            "alt": "Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+            "caption": "Page screenshot · page 103",
             "path": "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp",
-            "source_page": 50
+            "source_page": 103
           }
         ]
       },
@@ -24998,8 +24998,8 @@
         "alt_text": {
           "papers/2026_OPHFEP_Synergetics/images/cover.webp": "Cover page of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
           "papers/2026_OPHFEP_Synergetics/images/highlight-1.webp": "Page 2 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-          "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp": "Page 25 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-          "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp": "Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
+          "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp": "Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+          "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp": "Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
         },
         "hashtags": [
           "#ActiveInference",
@@ -27897,7 +27897,7 @@
       }
     },
     "Friedman2026RobustBeliefSharingFederated210": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
         "full_text": "https://docxology.github.io/media/papers/2026_RobustBeliefSharing/full_text.md",
@@ -27927,16 +27927,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-            "caption": "Page screenshot · page 38",
+            "alt": "Page 45 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+            "caption": "Page screenshot · page 45",
             "path": "papers/2026_RobustBeliefSharing/images/highlight-2.webp",
-            "source_page": 38
+            "source_page": 45
           },
           {
-            "alt": "Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-            "caption": "Page screenshot · page 75",
+            "alt": "Page 90 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+            "caption": "Page screenshot · page 90",
             "path": "papers/2026_RobustBeliefSharing/images/highlight-3.webp",
-            "source_page": 75
+            "source_page": 90
           }
         ]
       },
@@ -27945,8 +27945,8 @@
         "alt_text": {
           "papers/2026_RobustBeliefSharing/images/cover.webp": "Cover page of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
           "papers/2026_RobustBeliefSharing/images/highlight-1.webp": "Page 2 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-          "papers/2026_RobustBeliefSharing/images/highlight-2.webp": "Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-          "papers/2026_RobustBeliefSharing/images/highlight-3.webp": "Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
+          "papers/2026_RobustBeliefSharing/images/highlight-2.webp": "Page 45 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
+          "papers/2026_RobustBeliefSharing/images/highlight-3.webp": "Page 90 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
         },
         "hashtags": [
           "#ActiveInference",
@@ -30516,7 +30516,7 @@
       }
     },
     "Friedman2026WitnessRegisterCoRegistration200": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T19:31:52Z",
       "links": {
         "codebase": "https://github.com/docxology/witness_register",
         "full_text": "https://docxology.github.io/media/papers/2026_WitnessRegister/full_text.md",
@@ -30546,16 +30546,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 10 of The Witness Register: Co-Registration Without Aggregation",
-            "caption": "Page screenshot · page 10",
+            "alt": "Page 11 of The Witness Register: Co-Registration Without Aggregation",
+            "caption": "Page screenshot · page 11",
             "path": "papers/2026_WitnessRegister/images/highlight-2.webp",
-            "source_page": 10
+            "source_page": 11
           },
           {
-            "alt": "Page 20 of The Witness Register: Co-Registration Without Aggregation",
-            "caption": "Page screenshot · page 20",
+            "alt": "Page 21 of The Witness Register: Co-Registration Without Aggregation",
+            "caption": "Page screenshot · page 21",
             "path": "papers/2026_WitnessRegister/images/highlight-3.webp",
-            "source_page": 20
+            "source_page": 21
           }
         ]
       },
@@ -30564,8 +30564,8 @@
         "alt_text": {
           "papers/2026_WitnessRegister/images/cover.webp": "Cover page of The Witness Register: Co-Registration Without Aggregation",
           "papers/2026_WitnessRegister/images/highlight-1.webp": "Page 2 of The Witness Register: Co-Registration Without Aggregation",
-          "papers/2026_WitnessRegister/images/highlight-2.webp": "Page 10 of The Witness Register: Co-Registration Without Aggregation",
-          "papers/2026_WitnessRegister/images/highlight-3.webp": "Page 20 of The Witness Register: Co-Registration Without Aggregation"
+          "papers/2026_WitnessRegister/images/highlight-2.webp": "Page 11 of The Witness Register: Co-Registration Without Aggregation",
+          "papers/2026_WitnessRegister/images/highlight-3.webp": "Page 21 of The Witness Register: Co-Registration Without Aggregation"
         },
         "hashtags": [
           "#Computational",
@@ -30628,6 +30628,6 @@
     }
   },
   "count": 258,
-  "generated_at": "2026-12-14T16:34:49Z",
+  "generated_at": "2026-12-14T19:31:52Z",
   "schema_version": "SocialBundles.v1"
 }

@@ -54,7 +54,7 @@
     "github_repo_self_linked",
     "title_overlap"
   ],
-  "checked_at": "2026-11-06T18:27:06.534923+00:00",
+  "checked_at": "2026-12-14",
   "domain": "Computational",
   "type": "Paper",
   "methods": [
@@ -130,5 +130,16 @@
     "scientific_or_runtime_reproduction": false,
     "historical_text_file": "full_text_before_2026-11-06.md"
   },
-  "document_title": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition"
+  "document_title": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition",
+  "primary_pdf": "Friedman_2026_Refinement_946c484b.pdf",
+  "edition_version": "0.1.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_RefinementGold/Friedman_2026_Refinement_36431789.pdf",
+      "sha256": "3643178951b267632e607606b6daaba21ea75d8f7590899948b5999d1854198b",
+      "bytes": 1019881,
+      "reason": "Checksum did not match the declared current remote edition 0.1.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

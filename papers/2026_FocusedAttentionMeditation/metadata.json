@@ -54,5 +54,9 @@
     "source_url": "https://api.crossref.org/works/10.1007%2F978-3-032-16955-6_11",
     "checked_at": "2026-10-12T21:03:05Z",
     "resource_type": "book-chapter"
-  }
+  },
+  "methods_status": "not_extracted",
+  "key_findings_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
 }

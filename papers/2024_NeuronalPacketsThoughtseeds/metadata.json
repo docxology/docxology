@@ -56,5 +56,9 @@
     "date": "2026-12-08",
     "notes": "Link-only catalog record; full text is hosted at arXiv under non-exclusive distribution terms."
   },
-  "checked_at": "2026-12-08T16:45:00Z"
+  "checked_at": "2026-12-08T16:45:00Z",
+  "methods_status": "not_extracted",
+  "key_findings_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
 }

@@ -38,5 +38,9 @@
   "github_repo": "docxology/agentic-energy-ledger",
   "github_release_url": "https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0",
   "release_tag": "v0.1.0",
-  "license": "apache2.0"
+  "license": "apache2.0",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "key_findings": [],
+  "key_findings_status": "not_extracted"
 }

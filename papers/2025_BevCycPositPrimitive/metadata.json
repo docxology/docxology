@@ -97,5 +97,6 @@
     "date": "2026-10-01",
     "basis": "Passage recovered from the document",
     "evidence_source": "full_text.md"
-  }
+  },
+  "keywords_status": "not_extracted"
 }

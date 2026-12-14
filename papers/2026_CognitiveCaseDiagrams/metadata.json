@@ -54,7 +54,7 @@
   ],
   "github_repo": "docxology/cognitive_case_diagrams",
   "source": "zenodo-only",
-  "checked_at": "2026-11-06T18:26:53.054038+00:00",
+  "checked_at": "2026-12-14",
   "domain": "Active Inference",
   "type": "Paper",
   "methods": [
@@ -135,5 +135,17 @@
     "scientific_or_runtime_reproduction": false,
     "historical_text_file": "full_text_before_2026-11-06.md"
   },
-  "document_title": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case"
+  "document_title": "Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case",
+  "primary_pdf": "cognitive_case_diagrams-2.7.0.pdf",
+  "edition_version": "2.7.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_CognitiveCaseDiagrams/cognitive_case_diagrams-2.6.0.pdf",
+      "sha256": "c9aa300dfd55604dd868f5df2df762b7ad5620db52431e6116e708c3e9d39e62",
+      "bytes": 15237745,
+      "reason": "Checksum did not match the declared current remote edition 2.7.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ],
+  "keywords_status": "not_extracted"
 }

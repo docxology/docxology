@@ -24,15 +24,15 @@ Code: https://github.com/ActiveInferenceInstitute/Active_Fedference
 
 - `papers/2026_RobustBeliefSharing/images/cover.webp` — Cover page of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
 - `papers/2026_RobustBeliefSharing/images/highlight-1.webp` — Page 2 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
-- `papers/2026_RobustBeliefSharing/images/highlight-2.webp` — Page 38 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
-- `papers/2026_RobustBeliefSharing/images/highlight-3.webp` — Page 75 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
+- `papers/2026_RobustBeliefSharing/images/highlight-2.webp` — Page 45 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
+- `papers/2026_RobustBeliefSharing/images/highlight-3.webp` — Page 90 of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
 
 ## Images
 
 - `papers/2026_RobustBeliefSharing/images/cover.webp` — Cover page
 - `papers/2026_RobustBeliefSharing/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_RobustBeliefSharing/images/highlight-2.webp` — Page screenshot · page 38
-- `papers/2026_RobustBeliefSharing/images/highlight-3.webp` — Page screenshot · page 75
+- `papers/2026_RobustBeliefSharing/images/highlight-2.webp` — Page screenshot · page 45
+- `papers/2026_RobustBeliefSharing/images/highlight-3.webp` — Page screenshot · page 90
 
 ## Structured
 

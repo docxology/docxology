@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T19:31:52Z",
   "links": {
     "codebase": "https://github.com/docxology/OPH-FEP-Synergetics",
     "full_text": "https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/full_text.md",
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 25 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "caption": "Page screenshot · page 25",
+        "alt": "Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+        "caption": "Page screenshot · page 52",
         "path": "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp",
-        "source_page": 25
+        "source_page": 52
       },
       {
-        "alt": "Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "caption": "Page screenshot · page 50",
+        "alt": "Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+        "caption": "Page screenshot · page 103",
         "path": "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp",
-        "source_page": 50
+        "source_page": 103
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_OPHFEP_Synergetics/images/cover.webp": "Cover page of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
       "papers/2026_OPHFEP_Synergetics/images/highlight-1.webp": "Page 2 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-      "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp": "Page 25 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-      "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp": "Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
+      "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp": "Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+      "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp": "Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
     },
     "hashtags": [
       "#ActiveInference",

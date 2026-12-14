@@ -93,5 +93,6 @@
     "source": "papers/paper_metadata.json",
     "date": "2026-10-01",
     "basis": "Retained source-grounded summary"
-  }
+  },
+  "keywords_status": "not_extracted"
 }

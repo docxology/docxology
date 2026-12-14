@@ -82,5 +82,6 @@
     "source": "papers/paper_metadata.json",
     "date": "2026-10-01",
     "basis": "Zenodo description checked against the document"
-  }
+  },
+  "methods_status": "not_extracted"
 }

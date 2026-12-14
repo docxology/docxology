@@ -115,5 +115,7 @@
     "source": "full_text.md",
     "date": "2026-12-08",
     "notes": "Catalog overview written directly from the 11 extracted slides in full_text.md."
-  }
+  },
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record."
 }

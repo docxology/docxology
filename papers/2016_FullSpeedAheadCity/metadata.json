@@ -47,5 +47,9 @@
     "decision": "Link the publisher page and registry record only; do not commit a local PDF, page image, or extracted text."
   },
   "source": "Publisher page and Crossref registry; remote link only",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
 }

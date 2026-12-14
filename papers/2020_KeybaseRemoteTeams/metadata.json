@@ -13,7 +13,9 @@
   "type": "Course",
   "venue": "Udemy",
   "creators": [
-    {"name": "Remotor Consulting"}
+    {
+      "name": "Remotor Consulting"
+    }
   ],
   "description": "A 2020 Udemy course created by Remotor Consulting with Daniel A. Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.",
   "abstract": "The archived course page describes a five-lecture introduction to Keybase for remote teams, using simultaneous mobile and desktop video walkthroughs. It covers encrypted chat, file sharing, cryptocurrency transactions, and other platform features, and invites students to submit real-world use cases for future versions. The catalog links the archived public course page; the current Udemy page is bot-protected and the videos are not redistributed.",
@@ -44,5 +46,9 @@
     "decision": "Link the current and archived public course pages; do not copy or redistribute course videos, slides, or page text."
   },
   "source": "Udemy course page archived 2022-01-25; current page is bot-protected",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }
