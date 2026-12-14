@@ -8,7 +8,7 @@
 
 ## Abstract
 
-> The Active Inference Institute's primary public video series, hosted and produced at the Institute YouTube channel and indexed on the video portal. Episodes span livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied Active Inference symposium recordings. This local catalog indexes 766 archived video records spanning 2020-07-16 to 2026-10-13 (1 bundled transcript files in this repository).
+> The Active Inference Institute's primary public video series, hosted and produced at the Institute YouTube channel and indexed on the video portal. Episodes span livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied Active Inference symposium recordings. The local catalog indexes the archived video records and bundled transcripts in this repository; counts are generated in reports/current_counts.md and data/current-counts.json.
 
 ## Keywords
 

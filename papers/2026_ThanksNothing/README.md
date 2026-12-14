@@ -4,7 +4,7 @@
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24638641-blue)](https://doi.org/10.5281/zenodo.24638641)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23402516-blue)](https://doi.org/10.5281/zenodo.23402516)
 
 ---
 
@@ -35,14 +35,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - GitHub repository: [docxology/thanks_for_nothing](https://github.com/docxology/thanks_for_nothing)
 - GitHub release: [v0.11.0](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0)
-- DOI: [10.5281/zenodo.24638641](https://doi.org/10.5281/zenodo.24638641)
-- Zenodo record: [https://zenodo.org/records/24638641](https://zenodo.org/records/24638641)
+- DOI: [10.5281/zenodo.23402516](https://doi.org/10.5281/zenodo.23402516)
+- Artifact DOI: [10.5281/zenodo.23402517](https://doi.org/10.5281/zenodo.23402517)
+- Zenodo record: [https://zenodo.org/records/23402517](https://zenodo.org/records/23402517)
 - PDF: [thanks-for-nothing-v0.11.0-manuscript.pdf](https://docxology.github.io/media/papers/2026_ThanksNothing/thanks-for-nothing-v0.11.0-manuscript.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/24638641)
+- PDF SHA-256: f0b749cae68cce7ce0917aca4243097dba81ef6f6972e57140de96b207a075a2
 
 ## Citation
 
-> Daniel Ari Friedman (2026). *Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness*. Zenodo. DOI: 10.5281/zenodo.24638641. URL: https://doi.org/10.5281/zenodo.24638641.
+> Daniel Ari Friedman (2026). *Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness*. Zenodo. DOI: 10.5281/zenodo.23402516. URL: https://doi.org/10.5281/zenodo.23402516.
 
 ## Related
 

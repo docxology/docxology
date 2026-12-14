@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html) | [PDF](https://docxology.github.io/media/papers/2026_ThanksNothing/thanks-for-nothing-v0.11.0-manuscript.pdf) | [Code](https://github.com/docxology/thanks_for_nothing) | [DOI](https://doi.org/10.5281/zenodo.24638641) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html) | [PDF](https://docxology.github.io/media/papers/2026_ThanksNothing/thanks-for-nothing-v0.11.0-manuscript.pdf) | [Code](https://github.com/docxology/thanks_for_nothing) | [DOI](https://doi.org/10.5281/zenodo.23402516) |
 
 ## Post
 

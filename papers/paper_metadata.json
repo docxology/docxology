@@ -5543,13 +5543,73 @@
     ],
     "doi": "10.5281/zenodo.25071358"
   },
+  "2026_EntoTech": {
+    "year": "2026",
+    "topic": "EntoTech",
+    "name": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
+    "description": "A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.",
+    "authors": "Friedman, Daniel Ari; Chambers, Tucker; Dietz, Joel",
+    "abstract": "A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.",
+    "keywords": [
+      "entomology",
+      "technology",
+      "market-scenarios"
+    ],
+    "doi": "10.5281/zenodo.25130682"
+  },
+  "2026_AgenticEnergyInformation": {
+    "year": "2026",
+    "topic": "AgenticEnergyInformation",
+    "name": "An Agentic Energy and Information Ledger",
+    "description": "A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.",
+    "authors": "Friedman, Daniel",
+    "abstract": "A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.",
+    "keywords": [
+      "agentic-research",
+      "energy-accounting",
+      "provenance"
+    ],
+    "doi": "10.5281/zenodo.25024885",
+    "github_release_url": "https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0"
+  },
+  "2026_RecognizingMindWandering": {
+    "year": "2026",
+    "topic": "RecognizingMindWandering",
+    "name": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+    "description": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.",
+    "authors": "Kavi, Prakash Chandra; Friedman, Daniel Ari; Patow, Gustavo",
+    "abstract": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.",
+    "keywords": [
+      "Active Inference",
+      "focused-attention meditation",
+      "mind wandering",
+      "meta-awareness"
+    ],
+    "doi": "10.48550/arXiv.2607.14833"
+  },
+  "2026_ExoplanetReviewPipeline": {
+    "year": "2026",
+    "topic": "ExoplanetReviewPipeline",
+    "name": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
+    "description": "The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.",
+    "authors": "Friedman, Daniel Ari",
+    "abstract": "The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.",
+    "keywords": [
+      "literature review",
+      "evidence provenance",
+      "exoplanet atmospheres",
+      "reproducible research",
+      "synthetic data"
+    ],
+    "github_release_url": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+  },
   "2026_ActiveInferenceJournal": {
     "year": "2026",
     "topic": "ActiveInferenceJournal",
     "name": "Active Inference Journal — 500+ videos on Active Inference with transcripts",
     "description": "The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.",
     "authors": "Active Inference Institute",
-    "abstract": "The Active Inference Institute's primary public video series, hosted and produced at the Institute YouTube channel and indexed on the video portal. Episodes span livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied Active Inference symposium recordings. This local catalog indexes 766 archived video records spanning 2020-07-16 to 2026-10-13 (1 bundled transcript files in this repository).",
+    "abstract": "The Active Inference Institute's primary public video series, hosted and produced at the Institute YouTube channel and indexed on the video portal. Episodes span livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied Active Inference symposium recordings. The local catalog indexes the archived video records and bundled transcripts in this repository; counts are generated in reports/current_counts.md and data/current-counts.json.",
     "keywords": [
       "Active Inference",
       "Free Energy Principle",
@@ -5565,7 +5625,7 @@
     "name": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
     "description": "Long-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.",
     "authors": "Friedman, Daniel Ari",
-    "abstract": "Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. This local catalog indexes 420 archived video records spanning 2015-05-17 to 2026-08-03 (3 bundled transcript files in this repository).",
+    "abstract": "Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. The local catalog indexes the archived video records and bundled transcripts in this repository; counts are generated in reports/current_counts.md and data/current-counts.json.",
     "keywords": [
       "livestreams",
       "Synergetics",

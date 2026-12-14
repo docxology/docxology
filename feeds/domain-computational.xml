@@ -36,6 +36,13 @@
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
     </item>
     <item>
+      <title>An Agentic Energy and Information Ledger</title>
+      <link>https://doi.org/10.5281/zenodo.25024885</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25024885</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel</description>
+    </item>
+    <item>
       <title>A Domain Language for Specifying Controlled Methods</title>
       <link>https://doi.org/10.5281/zenodo.21086548</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.21086548</guid>
@@ -90,6 +97,13 @@
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24690127</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Book — Zenodo — Friedman, Daniel Ari, Mendez, Pru</description>
+    </item>
+    <item>
+      <title>A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres</title>
+      <link>https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0</link>
+      <guid isPermaLink="true">https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Paper — GitHub Releases — Friedman, Daniel Ari</description>
     </item>
     <item>
       <title>Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games</title>
@@ -149,8 +163,8 @@
     </item>
     <item>
       <title>Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness</title>
-      <link>https://doi.org/10.5281/zenodo.24638641</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24638641</guid>
+      <link>https://doi.org/10.5281/zenodo.23402516</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.23402516</guid>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
     </item>
@@ -200,20 +214,6 @@
       <title>Golden Line: Toward What Matters</title>
       <link>https://doi.org/10.5281/zenodo.24069423</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24069423</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Green Line: a capacity-under-development instrument</title>
-      <link>https://doi.org/10.5281/zenodo.24069456</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24069456</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>The Line Set: Holding Instruments Apart</title>
-      <link>https://doi.org/10.5281/zenodo.24069474</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24069474</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
     </item>

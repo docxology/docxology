@@ -1307,6 +1307,15 @@
       "path": "2026_ActiveSkillference/SKILL.md"
     },
     {
+      "path": "2026_AgenticEnergyInformation/AGENTS.md"
+    },
+    {
+      "path": "2026_AgenticEnergyInformation/README.md"
+    },
+    {
+      "path": "2026_AgenticEnergyInformation/SKILL.md"
+    },
+    {
       "path": "2026_AgenticSecurityOperating/AGENTS.md"
     },
     {
@@ -1649,6 +1658,15 @@
       "path": "2026_EntoLinguistics/SKILL.md"
     },
     {
+      "path": "2026_EntoTech/AGENTS.md"
+    },
+    {
+      "path": "2026_EntoTech/README.md"
+    },
+    {
+      "path": "2026_EntoTech/SKILL.md"
+    },
+    {
       "path": "2026_EntomologicalLaw/AGENTS.md"
     },
     {
@@ -1665,6 +1683,15 @@
     },
     {
       "path": "2026_EvolutionaryEcology/SKILL.md"
+    },
+    {
+      "path": "2026_ExoplanetReviewPipeline/AGENTS.md"
+    },
+    {
+      "path": "2026_ExoplanetReviewPipeline/README.md"
+    },
+    {
+      "path": "2026_ExoplanetReviewPipeline/SKILL.md"
     },
     {
       "path": "2026_ExploratoryDataAnalysis/AGENTS.md"
@@ -2007,6 +2034,15 @@
     },
     {
       "path": "2026_RealizingEmptiness/SKILL.md"
+    },
+    {
+      "path": "2026_RecognizingMindWandering/AGENTS.md"
+    },
+    {
+      "path": "2026_RecognizingMindWandering/README.md"
+    },
+    {
+      "path": "2026_RecognizingMindWandering/SKILL.md"
     },
     {
       "path": "2026_RecoveringLLMPersona/AGENTS.md"

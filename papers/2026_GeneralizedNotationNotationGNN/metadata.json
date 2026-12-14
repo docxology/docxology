@@ -145,18 +145,14 @@
   },
   "pdf_sha256": "acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784",
   "latest_software_release": {
-    "version": "v4.3.0",
-    "publication_date": "2026-10-22",
-    "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.3.0",
-    "zenodo_record_url": "https://zenodo.org/records/23551166",
-    "artifact_doi": "10.5281/zenodo.23551166",
+    "version": "v2026.12.12",
+    "publication_date": "2026-12-12",
+    "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
+    "zenodo_record_url": "https://zenodo.org/records/25136395",
+    "artifact_doi": "10.5281/zenodo.25136395",
     "citation_doi": "10.5281/zenodo.7803313",
-    "source_report": "reports/public_projection_paired_publications_2026-10-23.json",
+    "source_report": "reports/paired_publications_2026-12-13.json",
     "scope": "Current software pointer only; the archived v3.6.0 manuscript, extraction, summaries, and provenance remain that earlier source snapshot.",
-    "source_report_sha256": "344b348b1b41bfa86f97e28f43234c737aeddeb33b6069ea7e20ebc63887993d",
-    "source_report_projection": {
-      "policy": "public-owned-repositories-v1",
-      "original_report_sha256": "cdd139d4fed28440faf83b52cdc65128a1195fc102558ab14332903914f4b89c"
-    }
+    "source_report_sha256": "63e9551a2b265460c039b5a339716d32177ae482d2e6ae847906cec3d35f05a9"
   }
 }

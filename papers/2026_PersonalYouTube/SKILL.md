@@ -1,7 +1,7 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions"
-description: "Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. This local catalog indexes 420 archived..."
+description: "Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. The local catalog indexes the archived ..."
 tags: ["livestreams", "synergetics", "pen-drawings", "entomology", "research-software", "paper-discussions"]
 domain: "Presentations & Media"
 citation: "Daniel Ari Friedman (2026). *Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions*. YouTube."
