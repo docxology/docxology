@@ -6,7 +6,14 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:37:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:56:11 +0000</lastBuildDate>
+    <item>
+      <title>Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions</title>
+      <link>https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html</link>
+      <guid isPermaLink="false">work-Friedman2026LeanScriptureFiveLayer262</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
     <item>
       <title>Reading Declared Resource Use and Commitments with Copper Line</title>
       <link>https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html</link>
@@ -167,13 +174,6 @@
       <guid isPermaLink="false">work-Friedman2026CrossTalkPage239</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>2026 Active Inference Symposium — Presenter Program</title>
-      <link>https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html</link>
-      <guid isPermaLink="false">work-Friedman20262026ActiveInferenceSymposium237</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Book · Zenodo (presenter program) · Media &amp; Teaching · 2026</description>
     </item>
     <item>
       <title>Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation</title>

@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *186 owned repositories · 48 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *187 owned repositories · 48 catalogued Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -36,6 +36,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|:---:|---|
+| [Lean_Scripture](https://github.com/docxology/Lean_Scripture) | Five-layer, axiom-audited Lean 4 formalization of scriptural and philosophical-logical traditions, with a kernel-checked premise ledger, pinned corpora and a reproducible paper · [Citation DOI](https://doi.org/10.5281/zenodo.25168404) · [Software artifact v0.3.0](https://doi.org/10.5281/zenodo.25168405) · [Release v0.3.0](https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0) · [📄](../papers/2026_LeanScripture/) | Lean | 0 | 2026-12 |
 | [SEMWEFT](https://github.com/docxology/SEMWEFT) | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · [Citation DOI](https://doi.org/10.5281/zenodo.24910333) · [Software artifact v0.20.0](https://doi.org/10.5281/zenodo.24910334) · [Release v0.20.0](https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0) · [📄](../papers/2026_SEMWEFT/) | HTML | 0 | 2026-12 |
 | [CallSigner](https://github.com/docxology/CallSigner) | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · [Citation DOI](https://doi.org/10.5281/zenodo.24908939) · [Software artifact v1.0.1](https://doi.org/10.5281/zenodo.24955337) · [Release v1.0.1](https://github.com/docxology/CallSigner/releases/tag/v1.0.1) · [📄](../papers/2026_CallSigner/) | Python | 0 | 2026-12 |
 | [FOLIO](https://github.com/docxology/FOLIO) | Frame-Oriented Library of Inquiry Objects, a local-first Python library and command-line workspace for exact citation and evidence-linked review · [Citation DOI](https://doi.org/10.5281/zenodo.24803914) · [Artifact manuscript-v1](https://doi.org/10.5281/zenodo.24803915) · [Package source 0.3.0](https://github.com/docxology/FOLIO/blob/c484355574c6d224f0760af858ed09d50bf9f49b/pyproject.toml) · [Manuscript release](https://github.com/docxology/FOLIO/releases/tag/manuscript-v1) · [📄](../papers/2026_FOLIO/) | Python | 0 | 2026-12 |
@@ -308,10 +309,10 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | Education | 7 | `literature`, `curriculum`, `course`, `lean_niche`, `template_textbook`, `AGEINT`, `OmniLatticeTextbook` |
 | Other | 5 | `cascadia`, `service`, `flick`, `Digi-PPPiP`, `math4wisdom-superhuman-docs-archive` |
 | Research Practice | 9 | `line_set`, `black_line`, `white_line`, `golden_line`, `red_line`, `witness_register`, `blue_line`, `green_line`, `silver_line` |
-| Computational Research | 10 | `thanks_for_nothing`, `active_assembly_theory_and_practice`, `Blakean_Entomology`, `Blakean_Federalism`, `blake_bimetalism`, `blake_fourfold_synergetics`, `pragmatism_blake`, `mhh`, `SEMWEFT`, `AI-ConductorBlindSpot` |
+| Computational Research | 11 | `thanks_for_nothing`, `active_assembly_theory_and_practice`, `Blakean_Entomology`, `Blakean_Federalism`, `blake_bimetalism`, `blake_fourfold_synergetics`, `pragmatism_blake`, `mhh`, `SEMWEFT`, `AI-ConductorBlindSpot`, `Lean_Scripture` |
 | PROJECT BOND packages | 33 | [Infrastructure and film-analysis catalog](#project-bond-software-family) |
-| **docxology subtotal** | **186** | |
-| **Grand Total** | **234** | |
+| **docxology subtotal** | **187** | |
+| **Grand Total** | **235** | |
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 
 ### Historical repository references
