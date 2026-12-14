@@ -10,6 +10,7 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
 
@@ -64,7 +65,12 @@ from docxology_tools.work_visuals import (  # noqa: E402
     software_media_for_work,
 )
 from docxology_tools.software_project_pages import software_project_path_from_fragment  # noqa: E402
-from docxology_tools.software_table import MARKDOWN_LINK_RE, iter_software_rows, paper_path, software_catalog_fragment  # noqa: E402
+from docxology_tools.software_table import (  # noqa: E402
+    MARKDOWN_LINK_RE,
+    iter_software_rows,
+    paper_path,
+    software_catalog_fragment,
+)  # noqa: E402
 from docxology_tools.citation_metadata import (  # noqa: E402
     citation_evidence_gap,
     citation_role,
@@ -100,7 +106,6 @@ PLATFORMS: list[tuple[str, str]] = [
 ]
 
 
-
 def _cover_entry_for(work: dict) -> dict | None:
     """Return verified work cover metadata for canonical work pages when available."""
     if "_cover" in work:
@@ -109,9 +114,7 @@ def _cover_entry_for(work: dict) -> dict | None:
     return load_work_covers_manifest(REPO_ROOT).get(key)
 
 
-def _cover_image_meta(
-    work: dict, cover: dict | None = None
-) -> tuple[str, int, int]:
+def _cover_image_meta(work: dict, cover: dict | None = None) -> tuple[str, int, int]:
     """Return absolute 1200x630 social preview URL and dimensions for a work page."""
     if cover is None:
         cover = _cover_entry_for(work)
@@ -133,7 +136,9 @@ def _cover_image_meta(
     return "https://danielarifriedman.com/og-publications.jpg", OG_WIDTH, OG_HEIGHT
 
 
-def _software_figures_for(work: dict, resources: PaperResources, source_repo: str) -> list[dict]:
+def _software_figures_for(
+    work: dict, resources: PaperResources, source_repo: str
+) -> list[dict]:
     """Return curated software figures associated with this work."""
     if "_software_figures" in work:
         return work["_software_figures"]
@@ -144,6 +149,7 @@ def _software_figures_for(work: dict, resources: PaperResources, source_repo: st
         if software_catalog_fragment(row.url)
     }
     return software_media_for_work(work, resources, media, rows, source_repo)
+
 
 def load_publishing_status() -> dict[str, dict]:
     """Map canonical_page (== each work's docs_path) -> its publishing-status entry."""
@@ -650,10 +656,10 @@ def enrichment_for(
             if candidate:
                 concepts, concept_source = candidate, origin
                 break
-    if not abstract and not folder:
-        series = series_hub_summary(REPO_ROOT, work["citation_key"])
-        if series is not None:
-            spec = series["spec"]
+    series = series_hub_summary(REPO_ROOT, work["citation_key"])
+    if series is not None:
+        spec = series["spec"]
+        if not abstract:
             span = (
                 f" spanning {series['span_start']} to {series['span_end']}"
                 if series["span_start"] and series["span_end"]
@@ -664,10 +670,10 @@ def enrichment_for(
                 f"archived video records{span} ({series['transcript_count']} "
                 f"bundled transcript files in this repository)."
             )
-            sources["abstract"] = series["payload_rel"]
-            if not keywords:
-                keywords = list(spec.keywords)
-                sources["keywords"] = series["payload_rel"]
+        sources["abstract"] = series["payload_rel"]
+        if not keywords:
+            keywords = list(spec.keywords)
+            sources["keywords"] = series["payload_rel"]
     if concepts:
         sources["concepts"] = concept_source
     return {
@@ -926,7 +932,7 @@ def related_works_html(work: dict) -> str:
         rows.append(
             f'<li><a href="{h(key)}.html">{h(item["title"])}</a>'
             f'<span class="muted"> · {h(item["year"])}</span>'
-            f'<p>{h(" · ".join(item.get("reasons", ["Same catalog domain"])))}</p></li>'
+            f"<p>{h(' · '.join(item.get('reasons', ['Same catalog domain'])))}</p></li>"
         )
     items = "".join(rows)
     domain_href = domain_page_href(work.get("domain", ""), depth=1)
@@ -944,26 +950,28 @@ def related_works_html(work: dict) -> str:
         </section>"""
 
 
-
 def series_sessions_html(work: dict) -> str:
     """Render bounded, payload-verified session links for a catalogued video Series."""
-    if work.get("docs_path"):
-        return ""
     series = series_hub_summary(REPO_ROOT, work["citation_key"])
     if series is None or not series["recent"]:
         return ""
     items = "".join(
         f'<li><a href="{h(item["page_href"])}">{h(item["title"])}</a>'
-        + (f'<span class="muted"> · <time datetime="{h(item["date"])}">{h(item["date"])}</time></span>' if item["date"] else "")
+        + (
+            f'<span class="muted"> · <time datetime="{h(item["date"])}">{h(item["date"])}</time></span>'
+            if item["date"]
+            else ""
+        )
         + "</li>"
         for item in series["recent"]
     )
     spec = series["spec"]
     return f"""
         <section class="section">
-            <div class="section-header"><h2>Recent archived sessions</h2><p>{series["count"]} cataloged episodes ({h(series["span_start"])} to {h(series["span_end"])}). Browse the <a href="../videos.html">full video timeline</a> or <a href="{h(spec.platform_url)}">{h(spec.platform_label)}</a>.</p><div class="section-divider"></div></div>
+            <div class="section-header"><h2>Recent archived sessions</h2><p>{series["count"]} archived video records ({h(series["span_start"])} to {h(series["span_end"])}). Browse the <a href="../videos.html">full video timeline</a> or <a href="{h(spec.platform_url)}">{h(spec.platform_label)}</a>.</p><div class="section-divider"></div></div>
             <ul class="related-list">{items}</ul>
         </section>"""
+
 
 def initial_publication_date(work: dict, resources: PaperResources) -> str | None:
     """Use the projected first-publication date before older citation-only data."""
@@ -976,11 +984,17 @@ def work_dates_html(work: dict, resources: PaperResources) -> str:
     """Expose precision-preserving dates and the first-publication year route."""
     items = []
     if initial := initial_publication_date(work, resources):
-        items.append(f'First published <time datetime="{h(initial)}">{h(initial)}</time>')
+        items.append(
+            f'First published <time datetime="{h(initial)}">{h(initial)}</time>'
+        )
     if latest := work.get("latest_update_date"):
-        items.append(f'Latest documented update <time datetime="{h(latest)}">{h(latest)}</time>')
+        items.append(
+            f'Latest documented update <time datetime="{h(latest)}">{h(latest)}</time>'
+        )
     if year := archive_year_for(work):
-        items.append(f'<a href="years/{h(year)}.html">{h(year)} publication archive</a>')
+        items.append(
+            f'<a href="years/{h(year)}.html">{h(year)} publication archive</a>'
+        )
     return '<p class="muted work-dates">' + " · ".join(items) + "</p>" if items else ""
 
 
@@ -1146,7 +1160,9 @@ def json_ld(work: dict) -> str:
         data["encoding"] = encodings
     if attachments:
         data["associatedMedia"] = attachments
-    return json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
+    return json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace(
+        "<", "\\u003c"
+    )
 
 
 def work_page_title(work: dict, max_len: int = 100) -> str:
@@ -1199,12 +1215,16 @@ def page_head(work: dict) -> str:
         if work.get("authors"):
             citation_meta.extend(
                 f'<meta name="citation_{name}" content="{h(value)}">'
-                for name, value in journal_fields(work, resources.metadata or {}).items()
+                for name, value in journal_fields(
+                    work, resources.metadata or {}
+                ).items()
             )
         # DOI and PDF identify the work even when the source publishes no
         # byline, so they stay outside the author gate.
         if work.get("doi"):
-            citation_meta.append(f'<meta name="citation_doi" content="{h(work["doi"])}">')
+            citation_meta.append(
+                f'<meta name="citation_doi" content="{h(work["doi"])}">'
+            )
         if resources.primary_pdf_url:
             citation_meta.append(
                 f'<meta name="citation_pdf_url" content="{h(resources.primary_pdf_url)}">'
@@ -1284,9 +1304,9 @@ def pdf_downloads_html(resources: PaperResources) -> str:
         rows.append(
             f'<li><a href="{h(remote.url)}" type="application/pdf">{h(remote.name)}</a>'
             f'<span class="muted"> PDF · <a href="https://zenodo.org/records/{h(remote.record_id)}">'
-            f'Zenodo version {h(remote.version)}</a> · {remote.bytes / (1024 * 1024):.2f} MiB</span>'
+            f"Zenodo version {h(remote.version)}</a> · {remote.bytes / (1024 * 1024):.2f} MiB</span>"
             f'<details><summary>PDF checksum</summary><p class="muted">SHA-256 '
-            f'<code>{h(remote.sha256)}</code></p></details></li>'
+            f"<code>{h(remote.sha256)}</code></p></details></li>"
         )
     for pdf in resources.pdfs:
         size = pdf.stat().st_size / (1024 * 1024)
@@ -1313,11 +1333,15 @@ def pdf_downloads_html(resources: PaperResources) -> str:
         )
     note_html = f'<p class="muted">{h(note)}</p>' if note else ""
     if release_pdfs:
-        description = "PDF editions are identified by their publication source and release."
+        description = (
+            "PDF editions are identified by their publication source and release."
+        )
     elif resources.remote_primary_pdf:
         description = "The selected PDF is hosted at Zenodo; local files remain preserved archives."
     else:
-        description = "PDFs are hosted here; supporting sources may use pinned archives."
+        description = (
+            "PDFs are hosted here; supporting sources may use pinned archives."
+        )
     return f"""<section class="section" id="downloads" aria-labelledby="downloads-title">
             <div class="section-header"><h2 id="downloads-title">Document downloads</h2><p>{description}</p><div class="section-divider"></div></div>
             <div class="work-detail"><ul class="download-list">{"".join(rows)}</ul>{note_html}</div>
@@ -1407,7 +1431,9 @@ def render_work_page(work: dict) -> str:
             f'<a class="btn btn-outline" href="{h(primary)}">Publication source</a>'
         )
     if leanpub := work.get("_leanpub_url"):
-        actions.append(f'<a class="btn btn-outline" href="{h(leanpub)}">View on Leanpub</a>')
+        actions.append(
+            f'<a class="btn btn-outline" href="{h(leanpub)}">View on Leanpub</a>'
+        )
     if resources.github_url:
         actions.append(
             f'<a class="btn btn-outline" href="{h(resources.github_url)}">Paper folder on GitHub</a>'
@@ -1446,14 +1472,20 @@ def render_work_page(work: dict) -> str:
             <div class="work-detail">{paper_gallery}{soft_gallery}</div>
         </section>"""
         extras.append('<a class="btn btn-outline" href="#figures">Figure previews</a>')
-    extras.append('<a class="btn btn-outline" href="#graphical-abstract">Graphical abstract</a>')
+    extras.append(
+        '<a class="btn btn-outline" href="#graphical-abstract">Graphical abstract</a>'
+    )
     if source_repo:
         extras.append(
             f'<a class="btn btn-outline" href="{h(source_repo)}">Associated software repository</a>'
         )
     for name, fragment in work.get("_catalog_software", ()):
-        path = software_project_path_from_fragment(fragment) or f"software.html#{fragment}"
-        extras.append(f'<a class="btn btn-outline" href="../{h(path)}">{h(name)} software page</a>')
+        path = (
+            software_project_path_from_fragment(fragment) or f"software.html#{fragment}"
+        )
+        extras.append(
+            f'<a class="btn btn-outline" href="../{h(path)}">{h(name)} software page</a>'
+        )
     extras_html = (
         '<div class="work-actions" role="group" aria-label="Documentation and related resources">'
         + "\n".join(extras)
@@ -1776,9 +1808,13 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
             if path:
                 software_by_paper.setdefault(path, []).append(project)
             for _lbl, link_url in MARKDOWN_LINK_RE.findall(row.description_raw):
-                doi_match = re.fullmatch(r"https://doi\.org/(10\.\d{4,9}/[^\s]+)", link_url, re.I)
+                doi_match = re.fullmatch(
+                    r"https://doi\.org/(10\.\d{4,9}/[^\s]+)", link_url, re.I
+                )
                 if doi_match:
-                    software_by_doi.setdefault(doi_match[1].casefold(), []).append(project)
+                    software_by_doi.setdefault(doi_match[1].casefold(), []).append(
+                        project
+                    )
     works = []
     for work in load_works():
         linked: list[tuple[str, str]] = list(
@@ -1845,7 +1881,11 @@ def _enrichment_payload(
 def _render_from_context(
     works: list[dict], enrichments: dict[str, dict], generated_at: str | None = None
 ) -> dict[Path, str]:
-    outputs = {WORKS_DIR / "index.html": _compact_html_whitespace(mark_generated_page(render_index(works)))}
+    outputs = {
+        WORKS_DIR / "index.html": _compact_html_whitespace(
+            mark_generated_page(render_index(works))
+        )
+    }
     html_outputs: list[Path] = [WORKS_DIR / "index.html"]
     seen_keys: dict[str, dict] = {}
     for work in works:
@@ -1857,7 +1897,9 @@ def _render_from_context(
             )
         seen_keys[key] = work
         page_path = WORKS_DIR / f"{key}.html"
-        outputs[page_path] = _compact_html_whitespace(mark_generated_page(render_work_page(work)))
+        outputs[page_path] = _compact_html_whitespace(
+            mark_generated_page(render_work_page(work))
+        )
         html_outputs.append(page_path)
     # on-disk page only by the footer build stamp, keep the on-disk stamp so
     # non-rendering commits do not churn (or stale-flag) every work page.
