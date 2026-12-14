@@ -22,10 +22,10 @@ Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 
 ## Alt text
 
-- `papers/2026_GeneralizedNotationNotationGNN/images/cover.webp` — Cover page of GeneralizedNotationNotation (GNN)
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp` — Page 2 of GeneralizedNotationNotation (GNN)
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page 15 of GeneralizedNotationNotation (GNN)
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page 30 of GeneralizedNotationNotation (GNN)
+- `papers/2026_GeneralizedNotationNotationGNN/images/cover.webp` — Cover page of Generalized_Notation_Notation (GNN)
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp` — Page 2 of Generalized_Notation_Notation (GNN)
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page 15 of Generalized_Notation_Notation (GNN)
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page 30 of Generalized_Notation_Notation (GNN)
 
 ## Images
 

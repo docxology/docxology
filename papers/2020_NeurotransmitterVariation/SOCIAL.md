@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariati
 
 ## Alt text
 
-- `papers/2020_NeurotransmitterVariation/images/cover.webp` — Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains
-- `papers/2020_NeurotransmitterVariation/images/highlight-1.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 3
-- `papers/2020_NeurotransmitterVariation/images/highlight-2.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 4
-- `papers/2020_NeurotransmitterVariation/images/highlight-3.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 5
-- `papers/2020_NeurotransmitterVariation/images/highlight-4.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 6
+- `papers/2020_NeurotransmitterVariation/images/cover.webp` — Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
+- `papers/2020_NeurotransmitterVariation/images/highlight-1.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 3
+- `papers/2020_NeurotransmitterVariation/images/highlight-2.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 4
+- `papers/2020_NeurotransmitterVariation/images/highlight-3.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 5
+- `papers/2020_NeurotransmitterVariation/images/highlight-4.webp` — Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 6
 
 ## Images
 

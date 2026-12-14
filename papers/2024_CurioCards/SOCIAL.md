@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024WritingCurioCardsNFT044.h
 
 ## Alt text
 
-- `papers/2024_CurioCards/images/cover.webp` — Cover page of CurioCards
-- `papers/2024_CurioCards/images/highlight-1.webp` — Figure from CurioCards, page 1
-- `papers/2024_CurioCards/images/highlight-2.webp` — Figure from CurioCards, page 1
-- `papers/2024_CurioCards/images/highlight-3.webp` — Figure from CurioCards, page 1
-- `papers/2024_CurioCards/images/highlight-4.webp` — Figure from CurioCards, page 1
+- `papers/2024_CurioCards/images/cover.webp` — Cover page of Writing on Curio Cards for the "On NFT" book
+- `papers/2024_CurioCards/images/highlight-1.webp` — Figure from Writing on Curio Cards for the "On NFT" book, page 1
+- `papers/2024_CurioCards/images/highlight-2.webp` — Figure from Writing on Curio Cards for the "On NFT" book, page 1
+- `papers/2024_CurioCards/images/highlight-3.webp` — Figure from Writing on Curio Cards for the "On NFT" book, page 1
+- `papers/2024_CurioCards/images/highlight-4.webp` — Figure from Writing on Curio Cards for the "On NFT" book, page 1
 
 ## Images
 

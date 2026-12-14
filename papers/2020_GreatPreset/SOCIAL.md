@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089
 
 ## Alt text
 
-- `papers/2020_GreatPreset/images/cover.webp` — Cover page of GreatPreset
-- `papers/2020_GreatPreset/images/highlight-1.webp` — Figure from GreatPreset, page 1
-- `papers/2020_GreatPreset/images/highlight-2.webp` — Figure from GreatPreset, page 2
-- `papers/2020_GreatPreset/images/highlight-3.webp` — Figure from GreatPreset, page 49
-- `papers/2020_GreatPreset/images/highlight-4.webp` — Figure from GreatPreset, page 50
+- `papers/2020_GreatPreset/images/cover.webp` — Cover page of The Great Preset: Remote Teams and Operational Art
+- `papers/2020_GreatPreset/images/highlight-1.webp` — Figure from The Great Preset: Remote Teams and Operational Art, page 1
+- `papers/2020_GreatPreset/images/highlight-2.webp` — Figure from The Great Preset: Remote Teams and Operational Art, page 2
+- `papers/2020_GreatPreset/images/highlight-3.webp` — Figure from The Great Preset: Remote Teams and Operational Art, page 49
+- `papers/2020_GreatPreset/images/highlight-4.webp` — Figure from The Great Preset: Remote Teams and Operational Art, page 50
 
 ## Images
 

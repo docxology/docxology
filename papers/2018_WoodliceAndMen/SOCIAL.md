@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccoun
 
 ## Alt text
 
-- `papers/2018_WoodliceAndMen/images/cover.webp` — Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)
-- `papers/2018_WoodliceAndMen/images/highlight-1.webp` — Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston), page 2
-- `papers/2018_WoodliceAndMen/images/highlight-2.webp` — Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)
-- `papers/2018_WoodliceAndMen/images/highlight-3.webp` — Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)
-- `papers/2018_WoodliceAndMen/images/highlight-4.webp` — Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)
+- `papers/2018_WoodliceAndMen/images/cover.webp` — Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+- `papers/2018_WoodliceAndMen/images/highlight-1.webp` — Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston., page 2
+- `papers/2018_WoodliceAndMen/images/highlight-2.webp` — Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+- `papers/2018_WoodliceAndMen/images/highlight-3.webp` — Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+- `papers/2018_WoodliceAndMen/images/highlight-4.webp` — Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
 
 ## Images
 
