@@ -66,7 +66,7 @@ def _cached_work_figures_manifest(
     del modified_ns, size  # cache key only; the file content is authoritative
     try:
         payload = json.loads(Path(path).read_text(encoding="utf-8"))
-    except (OSError, ValueError):
+    except OSError, ValueError:
         return {}
     if (
         not isinstance(payload, dict)
@@ -157,8 +157,12 @@ def figure_gallery_html(
             alt = f"Figure from {title}"
         alt += f", {page.group(1)} {page.group(2)}" if page else f" ({image.stem})"
         caption_txt = f"{page.group(1).title()} {page.group(2)}" if page else image.stem
-        raw_url = RAW_ARCHIVE + encoded_path(image.relative_to(resources.repo_root).as_posix())
-        local = work_figure_preview(resources, image, asset_prefix) if work_page else None
+        raw_url = RAW_ARCHIVE + encoded_path(
+            image.relative_to(resources.repo_root).as_posix()
+        )
+        local = (
+            work_figure_preview(resources, image, asset_prefix) if work_page else None
+        )
         if local is None:
             src_url, size_attrs = raw_url, ""
         else:
@@ -176,9 +180,13 @@ def figure_gallery_html(
             f"{caption_html}</a>"
         )
     grid_class = "image-thumbs figure-gallery-grid" if work_page else "image-thumbs"
-    thumb_html = f'<div class="{grid_class}">' + "".join(thumbnails) + "</div>" if thumbs else ""
+    thumb_html = (
+        f'<div class="{grid_class}">' + "".join(thumbnails) + "</div>" if thumbs else ""
+    )
     remaining = len(images) - len(thumbs)
-    more = f' <span class="muted">+{remaining} more</span>' if remaining and thumbs else ""
+    more = (
+        f' <span class="muted">+{remaining} more</span>' if remaining and thumbs else ""
+    )
     label = "Extracted Images"
     source_note = ""
     if historical:
@@ -199,7 +207,7 @@ def figure_gallery_html(
             source_note = (
                 f'<span class="muted"> Source PDF: {html.escape(historical["source_pdf"])}; '
                 f'extraction: <a href="{html.escape(extraction_url)}">'
-                f'{html.escape(historical["file"])}</a>.</span>'
+                f"{html.escape(historical['file'])}</a>.</span>"
             )
     if work_page:
         archive_label = f"{label} on GitHub" if historical else "Figures on GitHub"
@@ -207,7 +215,7 @@ def figure_gallery_html(
         archive_label = f"{label} ({len(images)}) — GitHub"
     return (
         f'<a class="btn btn-outline" href="{html.escape(tree_url)}">'
-        f'{html.escape(archive_label)}</a>{more}{source_note}{thumb_html}'
+        f"{html.escape(archive_label)}</a>{more}{source_note}{thumb_html}"
     )
 
 
@@ -221,7 +229,7 @@ def software_gallery_html(figures: list[dict], *, prefix: str = "../") -> str:
         if "path" not in figure:
             links.append(
                 f'<li><a href="{html.escape(figure["source"])}">'
-                f'{html.escape(figure["caption"])}</a></li>'
+                f"{html.escape(figure['caption'])}</a></li>"
             )
             continue
         cards.append(
@@ -230,7 +238,7 @@ def software_gallery_html(figures: list[dict], *, prefix: str = "../") -> str:
             f'<img src="{html.escape(prefix + figure["path"])}" alt="{html.escape(figure["alt"])}" '
             f'width="{html.escape(str(figure["width"]))}" height="{html.escape(str(figure["height"]))}" '
             f'loading="lazy" decoding="async"></a>'
-            f'<figcaption>{html.escape(figure["caption"])} {html.escape(figure["attribution"])}. '
+            f"<figcaption>{html.escape(figure['caption'])} {html.escape(figure['attribution'])}. "
             f'<a href="{html.escape(figure["source"])}">Original figure</a> · '
             f'<a href="{html.escape(prefix + figure["license_path"])}">{html.escape(figure["license"])} copy</a> · '
             f'<a href="{html.escape(figure["license_source"])}">Upstream license</a>'

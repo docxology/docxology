@@ -1,0 +1,9 @@
+Portable Record References with CallSigner
+
+CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements.
+
+Implication: Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html
+
+Code: https://github.com/docxology/CallSigner

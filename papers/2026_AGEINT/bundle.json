@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/AGEINT",
+    "full_text": "https://docxology.github.io/media/papers/2026_AGEINT/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_AGEINT",
+    "pdf": "https://docxology.github.io/media/papers/2026_AGEINT/AGEINT-Agentic-Intelligence-Edition-0.1.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--ageint.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_AGEINT/images/cover.webp",
+      "papers/2026_AGEINT/images/highlight-1.webp",
+      "papers/2026_AGEINT/images/highlight-2.webp",
+      "papers/2026_AGEINT/images/highlight-3.webp",
+      "papers/2026_AGEINT/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of AGEINT: Agentic Intelligence",
+      "caption": "Cover page",
+      "path": "papers/2026_AGEINT/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from AGEINT: Agentic Intelligence, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_AGEINT/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from AGEINT: Agentic Intelligence, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_AGEINT/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from AGEINT: Agentic Intelligence, page 10",
+        "caption": "Highlight figure · page 10",
+        "path": "papers/2026_AGEINT/images/highlight-3.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Figure from AGEINT: Agentic Intelligence, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2026_AGEINT/images/highlight-4.webp",
+        "source_page": 12
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_AGEINT/images/cover.webp": "Cover page of AGEINT: Agentic Intelligence",
+      "papers/2026_AGEINT/images/highlight-1.webp": "Figure from AGEINT: Agentic Intelligence, page 1",
+      "papers/2026_AGEINT/images/highlight-2.webp": "Figure from AGEINT: Agentic Intelligence, page 2",
+      "papers/2026_AGEINT/images/highlight-3.webp": "Figure from AGEINT: Agentic Intelligence, page 10",
+      "papers/2026_AGEINT/images/highlight-4.webp": "Figure from AGEINT: Agentic Intelligence, page 12"
+    },
+    "hashtags": [
+      "#Computational",
+      "#AgenticIntelligence",
+      "#AGEINT",
+      "#AIAgents"
+    ],
+    "implications": "Implication: AGEINT presents itself as a versioned curriculum-and-assurance framework, explicitly not a new agent architecture, cognitive theory, attack benchmark, or measured learning outcome.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=AGEINT%3A%20Agentic%20Intelligence%0A%0ASynthetic%20Analytic%20Tradecraft%20%28AGEINT%2C%20or%20Agentic%20Intelligence%29%2C%20is%20a%20local%20curriculum-and-assurance%20atlas%20for%20teaching%20bounded%20AI-agent%20support%20inside%20intelligence%20education%20by%20making%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AGEINTAgenticIntelligence170.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AGEINTAgenticIntelligence170.html",
+      "x": "https://twitter.com/intent/tweet?text=AGEINT%3A%20Agentic%20Intelligence%0A%0ASynthetic%20Analytic%20Tradecraft%20%28AGEINT%2C%20or%20Agentic%20Intelligence%29%2C%20is%20a%20local%20curriculum-and-assurance%20atlas%20for%20teaching%20bounded%20AI-agent%20support%20inside%20intelligence%20education%20by%20making%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AGEINTAgenticIntelligence170.html"
+    },
+    "platforms": {
+      "bluesky": "AGEINT: Agentic Intelligence\n\nSynthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making…\n\nhttps://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html",
+      "linkedin": "AGEINT: Agentic Intelligence\n\nSynthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making the machinery of Synthetic Analytic Tradecraft visible on the page. It converts SIST Guide TOC and Bibliography into 16 parts, 51 modules, 9 methods appendices, 20 named AGEINT patterns, and 312 parsed source-guide references without renumbering inherited source identities, then asks the reader to inspect the same things an instructor or assurance reviewer would inspect: the part map that frames the domain, the module overview that names the learner task, the source spine that separates official, standards, scholarly, public-domain, practitioner, vendor, and provenance-only support while separating source quality from narrative fluency, the evidence packet that a student would retain, the reviewer challenge that should break a weak claim, and the validators that prevent a polished artifact from masquerading as a verified one. A learner does not enter through a slogan.\n\nImplication: AGEINT presents itself as a versioned curriculum-and-assurance framework, explicitly not a new agent architecture, cognitive theory, attack benchmark, or measured learning outcome.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html\n\nCode: https://github.com/docxology/AGEINT",
+      "mastodon": "AGEINT: Agentic Intelligence\n\nSynthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making the machinery of Synthetic Analytic Tradecraft visible on the page.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html\n\nCode: https://github.com/docxology/AGEINT",
+      "x": "AGEINT: Agentic Intelligence\n\nSynthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence…\n\nhttps://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html"
+    },
+    "post": "AGEINT: Agentic Intelligence\n\nSynthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making the machinery of Synthetic Analytic Tradecraft visible on the page.\n\nImplication: AGEINT presents itself as a versioned curriculum-and-assurance framework, explicitly not a new agent architecture, cognitive theory, attack benchmark, or measured learning outcome.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html\n\nCode: https://github.com/docxology/AGEINT",
+    "short_post": "AGEINT: Agentic Intelligence\n\nSynthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making…\n\nhttps://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html",
+    "summary": "Synthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making the machinery of Synthetic Analytic Tradecraft visible on the page. It converts SIST Guide TOC and Bibliography into 16 parts, 51 modules, 9 methods appendices, 20 named AGEINT patterns, and 312 parsed source-guide references without renumbering inherited source identities, then asks the reader to inspect the same things an instructor or assurance reviewer would inspect: the part map that frames the domain, the module overview that names the learner task, the source spine that separates official, standards, scholarly, public-domain, practitioner, vendor, and provenance-only support while separating source quality from narrative fluency, the evidence packet that a student would retain, the reviewer challenge that should break a weak claim, and the validators that prevent a polished artifact from masquerading as a verified one. A learner does not enter through a slogan."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "AGEINT presents itself as a versioned curriculum-and-assurance framework, explicitly not a new agent architecture, cognitive theory, attack benchmark, or measured learning outcome.",
+      "Its strongest stated claim is methodological: agentic assistance can be taught in intelligence education when reuse is forced through authority, source support, safe substitution, review, rollback, and refresh triggers.",
+      "The source corpus includes 10 source-quality anchors for the standards and assurance spine and 462 curated intelligence research anchors across domain lanes.",
+      "The work states that its page, citation, and figure counts and validator passes are artifact telemetry, not empirical outcome evidence.",
+      "Exercises are restricted to educational, defensive, synthetic material and give no instructions for unauthorized collection, evasion, exploitation, or manipulation."
+    ],
+    "keywords": [
+      "agentic intelligence",
+      "AGEINT",
+      "AI agents",
+      "intelligence tradecraft",
+      "cognitive security",
+      "structured analytic techniques",
+      "active inference",
+      "model context protocol",
+      "multi-agent systems",
+      "operational governance"
+    ],
+    "methods": [
+      "Conversion of the SIST Guide TOC and bibliography into a modular curriculum — Restructures an inherited source guide into parts, modules, methods appendices, named patterns, and parsed references while preserving source identities.",
+      "Synthetic practice studios using safe fixtures instead of live targets — Exercises use classroom records, declassified examples, owned-lab logs, toy datasets, and tabletop incidents, ending in a bounded evidence-packet artifact.",
+      "Source-lane and tier system separating official, standards, scholarly, and vendor sources — Each claim class is matched to a required evidence type; discovery tools may suggest sources but citations must resolve to checked anchors.",
+      "Automated claim-calibration audit of generated manuscript language — A verifier scans high-risk empirical, statistical, governance, and safety language and fails unsupported proof-language, p-values, or measured-performance claims.",
+      "Generated manuscript from version-controlled Markdown, tested Python, and registry figures — The textbook is built reproducibly from curriculum shards, Pandoc citation keys, and registry-backed figures with captions, alt text, and provenance."
+    ],
+    "related_software": [
+      "docxology/AGEINT"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026AGEINTAgenticIntelligence170",
+    "doi": "10.5281/zenodo.20732274",
+    "doi_url": "https://doi.org/10.5281/zenodo.20732274",
+    "domain_name": "Computational",
+    "num": 170,
+    "title": "AGEINT: Agentic Intelligence",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

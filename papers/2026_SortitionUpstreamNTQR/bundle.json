@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/ntqr_allotment",
+    "full_text": "https://docxology.github.io/media/papers/2026_SortitionUpstreamNTQR/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_SortitionUpstreamNTQR",
+    "pdf": "https://docxology.github.io/media/papers/2026_SortitionUpstreamNTQR/Friedman_2026_Sortition_73289489.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--ntqr_allotment.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_SortitionUpstreamNTQR/images/cover.webp",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-1.webp",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-2.webp",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-3.webp",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation",
+      "caption": "Cover page",
+      "path": "papers/2026_SortitionUpstreamNTQR/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_SortitionUpstreamNTQR/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_SortitionUpstreamNTQR/images/highlight-2.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 15",
+        "caption": "Highlight figure · page 15",
+        "path": "papers/2026_SortitionUpstreamNTQR/images/highlight-3.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 16",
+        "caption": "Highlight figure · page 16",
+        "path": "papers/2026_SortitionUpstreamNTQR/images/highlight-4.webp",
+        "source_page": 16
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_SortitionUpstreamNTQR/images/cover.webp": "Cover page of Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-1.webp": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 1",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-2.webp": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 7",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-3.webp": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 15",
+      "papers/2026_SortitionUpstreamNTQR/images/highlight-4.webp": "Figure from Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation, page 16"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Sortition",
+      "#NTQR",
+      "#UnlabeledEvaluation"
+    ],
+    "implications": "Implication: Formation rule, not panel size, was the dominant lever: competence-first selection had the lowest recovery error (0.037), while the other three strategies clustered around 0.147-0.148.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Sortition%20Upstream%20of%20NTQR%3A%20How%20Panel%20Formation%20and%20Size%20Shape%20Ground-Truth-Free%20Evaluation%0A%0AHow%20should%20you%20choose%20the%20judges%2C%20jurors%2C%20or%20reviewers%20who%20form%20a%20panel%20%E2%80%94%20and%20does%20that%20upstream%20choice%20change%20how%20well%20you%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SortitionUpstreamNTQR180.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SortitionUpstreamNTQR180.html",
+      "x": "https://twitter.com/intent/tweet?text=Sortition%20Upstream%20of%20NTQR%3A%20How%20Panel%20Formation%20and%20Size%20Shape%20Ground-Truth-Free%20Evaluation%0A%0AHow%20should%20you%20choose%20the%20judges%2C%20jurors%2C%20or%20reviewers%20who%20form%20a%20panel%20%E2%80%94%20and%20does%20that%20upstream%20choice%20change%20how%20well%20you%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SortitionUpstreamNTQR180.html"
+    },
+    "platforms": {
+      "bluesky": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation\n\nHow should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you…\n\nhttps://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html",
+      "linkedin": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation\n\nHow should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key? A panel can be selected many ways — by competence, by a representative lottery (sortition), by ideological bloc, or at random — and, separately, its noisy judgments can be evaluated blind: given the agreement/disagreement pattern among three binary judges, the ntqr package's error-independent (EIE) evaluator returns logically consistent estimates of item prevalence and per-judge accuracy with no labels at all. But that evaluator takes the panel as given. We join the two questions and ask whether the rule that forms the panel changes the oracle-referenced error of the no-answer-key evaluation — how far the blind estimate lands from the answer-key result, lower being better.\n\nImplication: Formation rule, not panel size, was the dominant lever: competence-first selection had the lowest recovery error (0.037), while the other three strategies clustered around 0.147-0.148.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html\n\nCode: https://github.com/docxology/ntqr_allotment",
+      "mastodon": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation\n\nHow should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key?\n\nPaper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html\n\nCode: https://github.com/docxology/ntqr_allotment",
+      "x": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation\n\nHow should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice…\n\nhttps://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html"
+    },
+    "post": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation\n\nHow should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key? A panel can be selected many ways — by competence, by a representative lottery (sortition), by ideological bloc, or at random — and, separately, its noisy judgments can be evaluated blind: given the agreement/disagreement pattern among three binary judges, the ntqr package's error-independent (EIE) evaluator returns logically consistent estimates of item prevalence and per-judge accuracy with no labels at all. But that evaluator takes the panel as given.\n\nImplication: Formation rule, not panel size, was the dominant lever: competence-first selection had the lowest recovery error (0.037), while the other three strategies clustered around 0.147-0.148.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html\n\nCode: https://github.com/docxology/ntqr_allotment",
+    "short_post": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation\n\nHow should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you…\n\nhttps://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html",
+    "summary": "How should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key? A panel can be selected many ways — by competence, by a representative lottery (sortition), by ideological bloc, or at random — and, separately, its noisy judgments can be evaluated blind: given the agreement/disagreement pattern among three binary judges, the ntqr package's error-independent (EIE) evaluator returns logically consistent estimates of item prevalence and per-judge accuracy with no labels at all. But that evaluator takes the panel as given. We join the two questions and ask whether the rule that forms the panel changes the oracle-referenced error of the no-answer-key evaluation — how far the blind estimate lands from the answer-key result, lower being better."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Formation rule, not panel size, was the dominant lever: competence-first selection had the lowest recovery error (0.037), while the other three strategies clustered around 0.147-0.148.",
+      "With a composition-coupled error confound, single-bloc error exceeded representative error in 180/205 matched regimes, the gap widening from 0.000 to 0.112 as coupling rose.",
+      "Recovery error tracks the panel's Herfindahl concentration over the axis the shared error rides on; re-keying the confound to an unbalanced axis erased the protection (0.147 to 0.229).",
+      "Increasing panel size from three to six seats produced at most tiny increases in error (largest +0.015), so size was essentially neutral.",
+      "H5 was rejected: with the live gemma3:4b panel, the synthetically best expertise-threshold rule was the worst (0.347), which the author frames as a hypothesis to test beyond one model."
+    ],
+    "keywords": [
+      "sortition",
+      "NTQR",
+      "unlabeled evaluation",
+      "expert panels",
+      "peer review",
+      "error independence",
+      "statistical power",
+      "panel formation",
+      "synthetic evaluation",
+      "LLM reviewers"
+    ],
+    "methods": [
+      "Seeded synthetic panel instrument scored against a known oracle — Generates synthetic expert populations and corpora, forms panels, runs the ntqr evaluator without labels, and scores its estimate against the supervised oracle.",
+      "Four panel-formation strategies compared — Compares representative sortition, uniform random selection, single-bloc ideological selection, and competence-first expertise thresholding.",
+      "ntqr error-independent (EIE) evaluator over judge trios — Uses the ntqr package's exact three-judge EIE solver for no-answer-key evaluation, treating larger panels as ensembles of trios; recovery error is an L1-style distance to the oracle.",
+      "Gaussian-copula composition-coupled error confound — Injects shared latent shocks among same-group judges via a Gaussian copula on probit-thresholded competence, preserving marginal accuracy while tuning cross-judge error correlation.",
+      "Live gemma3:4b reviewer-panel companion and five pre-stated hypotheses — Tests transfer (H5) with one local Ollama gemma3:4b model prompted as postdoctoral reviewers on fictitious applications; H1-H4 tested on the synthetic track."
+    ],
+    "related_software": [
+      "docxology/ntqr_allotment"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026SortitionUpstreamNTQR180",
+    "doi": "10.5281/zenodo.21083779",
+    "doi_url": "https://doi.org/10.5281/zenodo.21083779",
+    "domain_name": "Computational",
+    "num": 180,
+    "title": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

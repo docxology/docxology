@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_NSFReporting/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_NSFReporting",
+    "pdf": "https://docxology.github.io/media/papers/2023_NSFReporting/2023_NSFReporting.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_NSFReporting/images/cover.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing",
+      "caption": "Cover page",
+      "path": "papers/2023_NSFReporting/images/cover.webp"
+    },
+    "highlights": []
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_NSFReporting/images/cover.webp": "Cover page of Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing"
+    },
+    "hashtags": [
+      "#Computational",
+      "#NSFReporting",
+      "#PostdoctoralResearch",
+      "#SyntheticIntelligence"
+    ],
+    "implications": "Implication: Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Enhanced%20NSF%20Postdoctoral%20Reporting%20via%20Synthetic%20Intelligence%20Language%20Processing%0A%0AThis%20report%20presents%20an%20approach%20for%20enhancing%20postdoctoral%20reporting%20at%20the%20National%20Science%20Foundation%20%28NSF%29%20using%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023EnhancedNSFPostdoctoralReporting054.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023EnhancedNSFPostdoctoralReporting054.html",
+      "x": "https://twitter.com/intent/tweet?text=Enhanced%20NSF%20Postdoctoral%20Reporting%20via%20Synthetic%20Intelligence%20Language%20Processing%0A%0AThis%20report%20presents%20an%20approach%20for%20enhancing%20postdoctoral%20reporting%20at%20the%20National%20Science%20Foundation%20%28NSF%29%20using%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023EnhancedNSFPostdoctoralReporting054.html"
+    },
+    "platforms": {
+      "bluesky": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing\n\nThis report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using…\n\nhttps://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html",
+      "linkedin": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing\n\nThis report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems. The proposed system integrates updatable profiles, intelligent processing prompts, and a dynamic reporting system to transform how postdocs report their research progress and collaborations. The system's design focuses on operational efficiency, real-time evaluation, and a consistent reporting framework. Implementation strategies include a user-centric interface, robust cyber/cognitive security measures, and adaptive evolution.\n\nImplication: Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination.\n\nPaper: https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html",
+      "mastodon": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing\n\nThis report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems.\n\nPaper: https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html",
+      "x": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing\n\nThis report presents an approach for enhancing postdoctoral reporting at the National Science…\n\nhttps://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html"
+    },
+    "post": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing\n\nThis report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems. The proposed system integrates updatable profiles, intelligent processing prompts, and a dynamic reporting system to transform how postdocs report their research progress and collaborations. The system's design focuses on operational efficiency, real-time evaluation, and a consistent reporting framework. Implementation strategies include a user-centric interface, robust cyber/cognitive security measures, and adaptive evolution.\n\nImplication: Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination.\n\nPaper: https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html",
+    "short_post": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing\n\nThis report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using…\n\nhttps://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html",
+    "summary": "This report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems. The proposed system integrates updatable profiles, intelligent processing prompts, and a dynamic reporting system to transform how postdocs report their research progress and collaborations. The system's design focuses on operational efficiency, real-time evaluation, and a consistent reporting framework. Implementation strategies include a user-centric interface, robust cyber/cognitive security measures, and adaptive evolution."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination.",
+      "Proposes updatable postdoc profiles of structured and unstructured data on deliverables, progress, insights and collaborations as the system's input.",
+      "Proposes using prompt engineering to reformat and standardize submissions without distorting factual content.",
+      "Proposes a dynamic system generating real-time, evolving reports, which the author expects to reduce administrative demands on postdocs and program managers."
+    ],
+    "keywords": [
+      "NSF reporting",
+      "postdoctoral research",
+      "synthetic intelligence",
+      "automated reporting",
+      "research dissemination",
+      "prompt engineering"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2023EnhancedNSFPostdoctoralReporting054",
+    "doi": "10.5281/zenodo.10160656",
+    "doi_url": "https://doi.org/10.5281/zenodo.10160656",
+    "domain_name": "Computational",
+    "num": 54,
+    "title": "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2023
+  }
+}

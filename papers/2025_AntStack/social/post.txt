@@ -1,0 +1,9 @@
+The Ant Stack
+
+AntStack presents a multilevel framework for modeling ant colony organization, from molecular and neural processes at the individual scale through interaction networks to colony-level behavioral patterns. The framework provides a structured approach to integrating diverse biological data across scales in social insect research.
+
+Implication: The paper presents the Ant Stack, a compact modular framework (AntBody, AntBrain, AntMind) intended to emulate an ant from physics to cognition.
+
+Paper: https://danielarifriedman.com/works/Friedman2025AntStack025.html
+
+Code: https://github.com/docxology/ant_stack

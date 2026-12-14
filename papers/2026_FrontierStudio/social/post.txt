@@ -1,0 +1,9 @@
+Frontier Studio
+
+The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.
+
+Implication: Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html
+
+Code: https://github.com/docxology/Frontier_Studio

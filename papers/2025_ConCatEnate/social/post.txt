@@ -1,0 +1,7 @@
+Con-cat-enate: emulation of Cat Hippocampus
+
+Updated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems as mentioned; and thus imply… Con-cat-enate: emulation of Cat Hippocampus is a Paper in the Computational domain.
+
+Implication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html

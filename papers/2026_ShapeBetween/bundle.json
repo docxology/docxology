@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_storybook",
+    "full_text": "https://docxology.github.io/media/papers/2026_ShapeBetween/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ShapeBetween",
+    "pdf": "https://docxology.github.io/media/papers/2026_ShapeBetween/the-shape-between.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_storybook.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ShapeBetween/images/cover.webp",
+      "papers/2026_ShapeBetween/images/highlight-1.webp",
+      "papers/2026_ShapeBetween/images/highlight-2.webp",
+      "papers/2026_ShapeBetween/images/highlight-3.webp",
+      "papers/2026_ShapeBetween/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Shape Between: A Full-Page Illustrated Storybook Template",
+      "caption": "Cover page",
+      "path": "papers/2026_ShapeBetween/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_ShapeBetween/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_ShapeBetween/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2026_ShapeBetween/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2026_ShapeBetween/images/highlight-4.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ShapeBetween/images/cover.webp": "Cover page of The Shape Between: A Full-Page Illustrated Storybook Template",
+      "papers/2026_ShapeBetween/images/highlight-1.webp": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 1",
+      "papers/2026_ShapeBetween/images/highlight-2.webp": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 2",
+      "papers/2026_ShapeBetween/images/highlight-3.webp": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 3",
+      "papers/2026_ShapeBetween/images/highlight-4.webp": "Figure from The Shape Between: A Full-Page Illustrated Storybook Template, page 4"
+    },
+    "hashtags": [
+      "#Computational",
+      "#Storybook",
+      "#Illustration",
+      "#ProceduralGraphics"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Shape%20Between%3A%20A%20Full-Page%20Illustrated%20Storybook%20Template%0A%0Atemplate_storybook%20demonstrates%20a%20public%2C%20standalone%20picture-book%20workflow%20in%20the%20research%20template%20repository.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ShapeBetweenFullPage184.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ShapeBetweenFullPage184.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Shape%20Between%3A%20A%20Full-Page%20Illustrated%20Storybook%20Template%0A%0Atemplate_storybook%20demonstrates%20a%20public%2C%20standalone%20picture-book%20workflow%20in%20the%20research%20template%20repository.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ShapeBetweenFullPage184.html"
+    },
+    "platforms": {
+      "bluesky": "The Shape Between: A Full-Page Illustrated Storybook Template\n\ntemplate_storybook demonstrates a public, standalone picture-book workflow in the research template repository.\n\nhttps://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html",
+      "linkedin": "The Shape Between: A Full-Page Illustrated Storybook Template\n\ntemplate_storybook demonstrates a public, standalone picture-book workflow in the research template repository. The bundled project renders a deterministic fourteen-page storybook subtitled A geometric fable of belonging, bracing, and reciprocal form: a clear cover, a publication-and-acknowledgements page, and twelve story pages in which a child tetrahedron raised by cubes meets a child cube raised by tetrahedra. The story uses a large reciprocal symbol, a tetrahedron-inside-cube stability spread, a shadow-projection lesson, a tensegrity lantern, and a vector garden to frame belonging without sameness square and triangle families remain distinct while the space between them becomes navigable. The project separates story data, rendering logic, and orchestration.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html\n\nCode: https://github.com/docxology/template_storybook",
+      "mastodon": "The Shape Between: A Full-Page Illustrated Storybook Template\n\ntemplate_storybook demonstrates a public, standalone picture-book workflow in the research template repository.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html\n\nCode: https://github.com/docxology/template_storybook",
+      "x": "The Shape Between: A Full-Page Illustrated Storybook Template\n\ntemplate_storybook demonstrates a public, standalone picture-book workflow in the research template repository.\n\nhttps://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html"
+    },
+    "post": "The Shape Between: A Full-Page Illustrated Storybook Template\n\ntemplate_storybook demonstrates a public, standalone picture-book workflow in the research template repository. The bundled project renders a deterministic fourteen-page storybook subtitled A geometric fable of belonging, bracing, and reciprocal form: a clear cover, a publication-and-acknowledgements page, and twelve story pages in which a child tetrahedron raised by cubes meets a child cube raised by tetrahedra. The story uses a large reciprocal symbol, a tetrahedron-inside-cube stability spread, a shadow-projection lesson, a tensegrity lantern, and a vector garden to frame belonging without sameness square and triangle families remain distinct while the space between them becomes navigable. The project separates story data, rendering logic, and orchestration.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html\n\nCode: https://github.com/docxology/template_storybook",
+    "short_post": "The Shape Between: A Full-Page Illustrated Storybook Template\n\ntemplate_storybook demonstrates a public, standalone picture-book workflow in the research template repository.\n\nhttps://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html",
+    "summary": "template_storybook demonstrates a public, standalone picture-book workflow in the research template repository. The bundled project renders a deterministic fourteen-page storybook subtitled A geometric fable of belonging, bracing, and reciprocal form: a clear cover, a publication-and-acknowledgements page, and twelve story pages in which a child tetrahedron raised by cubes meets a child cube raised by tetrahedra. The story uses a large reciprocal symbol, a tetrahedron-inside-cube stability spread, a shadow-projection lesson, a tensegrity lantern, and a vector garden to frame belonging without sameness square and triangle families remain distinct while the space between them becomes navigable. The project separates story data, rendering logic, and orchestration."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "storybook",
+      "illustration",
+      "procedural graphics",
+      "reportlab",
+      "reproducible publishing"
+    ],
+    "methods": [
+      "Storybook PDF generated from a public research-template repository — The illustrated storybook is presented as a template exemplar produced by a research-template repository, with story and images labeled as illustrative fiction.",
+      "Geometric fable drawing on Fuller's Synergetics (tetrahedron in cube) — The narrative uses geometric motifs (a tetrahedron bracing a cube, tensegrity lantern, vector garden) acknowledged as drawn from Fuller's Synergetics."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ShapeBetweenFullPage184",
+    "doi": "10.5281/zenodo.21176000",
+    "doi_url": "https://doi.org/10.5281/zenodo.21176000",
+    "domain_name": "Computational",
+    "num": 184,
+    "title": "The Shape Between: A Full-Page Illustrated Storybook Template",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

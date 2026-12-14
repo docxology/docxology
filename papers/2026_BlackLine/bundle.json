@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/black_line",
+    "full_text": "https://docxology.github.io/media/papers/2026_BlackLine/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_BlackLine",
+    "pdf": "https://zenodo.org/api/records/22833503/files/black_line_combined.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--black_line.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_BlackLine/images/cover.webp",
+      "papers/2026_BlackLine/images/highlight-1.webp",
+      "papers/2026_BlackLine/images/highlight-2.webp",
+      "papers/2026_BlackLine/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Black Line: Strong Work in Public",
+      "caption": "Cover page",
+      "path": "papers/2026_BlackLine/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Black Line: Strong Work in Public",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_BlackLine/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 21 of Black Line: Strong Work in Public",
+        "caption": "Page screenshot · page 21",
+        "path": "papers/2026_BlackLine/images/highlight-2.webp",
+        "source_page": 21
+      },
+      {
+        "alt": "Page 42 of Black Line: Strong Work in Public",
+        "caption": "Page screenshot · page 42",
+        "path": "papers/2026_BlackLine/images/highlight-3.webp",
+        "source_page": 42
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_BlackLine/images/cover.webp": "Cover page of Black Line: Strong Work in Public",
+      "papers/2026_BlackLine/images/highlight-1.webp": "Page 2 of Black Line: Strong Work in Public",
+      "papers/2026_BlackLine/images/highlight-2.webp": "Page 21 of Black Line: Strong Work in Public",
+      "papers/2026_BlackLine/images/highlight-3.webp": "Page 42 of Black Line: Strong Work in Public"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#ResearchPractice",
+      "#DeclarationCoverage",
+      "#EvidenceDiscipline"
+    ],
+    "implications": "Implication: An ALIGNED status only means every required label for each applicable practice was declared fresh, never that a source is real or a claim true.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Black%20Line%3A%20Strong%20Work%20in%20Public%0A%0ABlack%20Line%20describes%20an%20operating%20discipline%20implemented%20through%20eleven%20practices%20in%20six%20families%20and%20a%20staged%20evaluator%20of%20declared%20evidence%20labels.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BlackLineStrongWork205.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BlackLineStrongWork205.html",
+      "x": "https://twitter.com/intent/tweet?text=Black%20Line%3A%20Strong%20Work%20in%20Public%0A%0ABlack%20Line%20describes%20an%20operating%20discipline%20implemented%20through%20eleven%20practices%20in%20six%20families%20and%20a%20staged%20evaluator%20of%20declared%20evidence%20labels.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BlackLineStrongWork205.html"
+    },
+    "platforms": {
+      "bluesky": "Black Line: Strong Work in Public\n\nBlack Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels.\n\nhttps://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html",
+      "linkedin": "Black Line: Strong Work in Public\n\nBlack Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission. It includes structural checks and adversarial self-declaration examples while explicitly reporting no user-study or outcome comparison. This catalog refresh checks source quotations without rerunning those software experiments.\n\nImplication: An ALIGNED status only means every required label for each applicable practice was declared fresh, never that a source is real or a claim true.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html\n\nCode: https://github.com/docxology/black_line",
+      "mastodon": "Black Line: Strong Work in Public\n\nBlack Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html\n\nCode: https://github.com/docxology/black_line",
+      "x": "Black Line: Strong Work in Public\n\nBlack Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels.\n\nhttps://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html"
+    },
+    "post": "Black Line: Strong Work in Public\n\nBlack Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission. It includes structural checks and adversarial self-declaration examples while explicitly reporting no user-study or outcome comparison. This catalog refresh checks source quotations without rerunning those software experiments.\n\nImplication: An ALIGNED status only means every required label for each applicable practice was declared fresh, never that a source is real or a claim true.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html\n\nCode: https://github.com/docxology/black_line",
+    "short_post": "Black Line: Strong Work in Public\n\nBlack Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels.\n\nhttps://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html",
+    "summary": "Black Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission. It includes structural checks and adversarial self-declaration examples while explicitly reporting no user-study or outcome comparison. This catalog refresh checks source quotations without rerunning those software experiments."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "An ALIGNED status only means every required label for each applicable practice was declared fresh, never that a source is real or a claim true.",
+      "Label-stuffing works: a research-tagged attempt declaring all 22 vocabulary labels with no artifacts returns ALIGNED.",
+      "Coverage is asymmetric: 27 of the 55 tag-practice cells are applicable, computed directly from the registry.",
+      "Seeded permutation sweeps confirm that once a declaration is non-empty the status never regresses, with the empty declaration as the intentional exception.",
+      "The author makes a design and implementation claim only; no user study or outcome comparison was run."
+    ],
+    "keywords": [
+      "research practice",
+      "declaration coverage",
+      "evidence discipline",
+      "scientific integrity",
+      "reproducibility",
+      "open science",
+      "engineering practice"
+    ],
+    "methods": [
+      "Versioned registry of eleven practices with coarse evidence labels — Encodes practices such as question-first framing, source traceability, and clean reruns as 'wires', each with reviewed tags and required evidence labels.",
+      "Staged evaluate_work evaluator returning four statuses — Validates configuration and registry, then runs intake normalization, freshness partition, tag matching, and scoring to return ALIGNED, NEEDS_EVIDENCE, NEEDS_REWORK, or OUTSIDE_SCOPE.",
+      "Structural invariants tested against planted-bad registries — Seven invariants check the registry's own shape, each demonstrated firing on a deliberately broken registry rather than only passing on the real one.",
+      "Executed adversarial declarations against the real evaluator — Runs label-stuffing, tag-minimization, and refresh-date laundering attacks to show how self-declared inputs can game the status.",
+      "Three claim classes with distinct evidentiary burdens — Separates implementation, methodological, and world/authority claims so that tests or citations do not silently change the type of claim made."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026BlackLineStrongWork205",
+    "doi": "10.5281/zenodo.24069414",
+    "doi_url": "https://doi.org/10.5281/zenodo.24069414",
+    "domain_name": "Cognitive Security",
+    "num": 205,
+    "title": "Black Line: Strong Work in Public",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

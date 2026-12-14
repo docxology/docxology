@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2019_DennettExplained/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2019_DennettExplained",
+    "pdf": "https://docxology.github.io/media/papers/2019_DennettExplained/2019_DennettExplained.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2019_DennettExplained/images/cover.webp",
+      "papers/2019_DennettExplained/images/highlight-1.webp",
+      "papers/2019_DennettExplained/images/highlight-2.webp",
+      "papers/2019_DennettExplained/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Dennett Explained (interview with Daniel Dennett)",
+      "caption": "Cover page",
+      "path": "papers/2019_DennettExplained/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Dennett Explained (interview with Daniel Dennett)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2019_DennettExplained/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 8 of Dennett Explained (interview with Daniel Dennett)",
+        "caption": "Page screenshot · page 8",
+        "path": "papers/2019_DennettExplained/images/highlight-2.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Page 15 of Dennett Explained (interview with Daniel Dennett)",
+        "caption": "Page screenshot · page 15",
+        "path": "papers/2019_DennettExplained/images/highlight-3.webp",
+        "source_page": 15
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2019_DennettExplained/images/cover.webp": "Cover page of Dennett Explained (interview with Daniel Dennett)",
+      "papers/2019_DennettExplained/images/highlight-1.webp": "Page 2 of Dennett Explained (interview with Daniel Dennett)",
+      "papers/2019_DennettExplained/images/highlight-2.webp": "Page 8 of Dennett Explained (interview with Daniel Dennett)",
+      "papers/2019_DennettExplained/images/highlight-3.webp": "Page 15 of Dennett Explained (interview with Daniel Dennett)"
+    },
+    "hashtags": [
+      "#GeneticsBiomedical",
+      "#Consciousness",
+      "#PhilosophyOfMind",
+      "#DanielDennett"
+    ],
+    "implications": "Implication: Dennett argues that anybody can, in principle, tell scientists how to do better science, since scientists are as vulnerable to illusion and sloppy thinking as anyone.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Dennett%20Explained.%20An%20interview%20with%20Daniel%20Dennett.%0A%0AIn%20this%20interview%2C%20Professor%20Daniel%20Dennett%20discusses%20his%20philosophical%20roots%2C%20his%20thoughts%20on%20Freud%2C%20predictive%20processing%2C%20psychedelics%2C%20consciousness%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2019DennettExplainedInterviewDaniel092.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2019DennettExplainedInterviewDaniel092.html",
+      "x": "https://twitter.com/intent/tweet?text=Dennett%20Explained.%20An%20interview%20with%20Daniel%20Dennett.%0A%0AIn%20this%20interview%2C%20Professor%20Daniel%20Dennett%20discusses%20his%20philosophical%20roots%2C%20his%20thoughts%20on%20Freud%2C%20predictive%20processing%2C%20psychedelics%2C%20consciousness%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2019DennettExplainedInterviewDaniel092.html"
+    },
+    "platforms": {
+      "bluesky": "Dennett Explained. An interview with Daniel Dennett.\n\nIn this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness,…\n\nhttps://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html",
+      "linkedin": "Dennett Explained. An interview with Daniel Dennett.\n\nIn this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens.\n\nImplication: Dennett argues that anybody can, in principle, tell scientists how to do better science, since scientists are as vulnerable to illusion and sloppy thinking as anyone.\n\nPaper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html",
+      "mastodon": "Dennett Explained. An interview with Daniel Dennett.\n\nIn this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens.\n\nPaper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html",
+      "x": "Dennett Explained. An interview with Daniel Dennett.\n\nIn this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing,…\n\nhttps://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html"
+    },
+    "post": "Dennett Explained. An interview with Daniel Dennett.\n\nIn this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens.\n\nImplication: Dennett argues that anybody can, in principle, tell scientists how to do better science, since scientists are as vulnerable to illusion and sloppy thinking as anyone.\n\nPaper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html",
+    "short_post": "Dennett Explained. An interview with Daniel Dennett.\n\nIn this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness,…\n\nhttps://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html",
+    "summary": "In this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens."
+  },
+  "structured": {
+    "domain_name": "Genetics & Biomedical",
+    "findings": [
+      "Dennett argues that anybody can, in principle, tell scientists how to do better science, since scientists are as vulnerable to illusion and sloppy thinking as anyone.",
+      "Dennett recalls arguing, with Hurley and Adams, that all control in nervous systems is accomplished by 'emotional' signals with no highest-level executive.",
+      "Dennett says dream content is not random and that theories are best confirmed by showing how a model predicts the results of targeted disruptions.",
+      "Dennett views psychedelics as risky but potentially enlightening and therapeutic, and says he has avoided them himself.",
+      "Dennett proposes that academic ethics policies apply everywhere, possibly enforced by strict liability laws for developers, including for AI, psychedelics and gene-tinkering."
+    ],
+    "keywords": [
+      "consciousness",
+      "philosophy of mind",
+      "Daniel Dennett",
+      "cognitive science",
+      "psychedelics",
+      "predictive processing",
+      "altered states"
+    ],
+    "methods": [
+      "Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and Friedman — The interviewers pose long contextualized questions on Quine, Freud, predictive processing, psychedelics and Plato, and Dennett answers each in turn."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Dennett, Daniel",
+      "Fleig-Goldstein, Brendan",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2019DennettExplainedInterviewDaniel092",
+    "doi": "10.34700/7gkw-zh08",
+    "doi_url": "https://doi.org/10.34700/7gkw-zh08",
+    "domain_name": "Genetics & Biomedical",
+    "num": 92,
+    "title": "Dennett Explained. An interview with Daniel Dennett.",
+    "type": "Paper",
+    "venue": "ALIUS Bulletin",
+    "year": 2019
+  }
+}

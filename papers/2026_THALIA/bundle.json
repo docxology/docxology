@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/thalia",
+    "full_text": "https://docxology.github.io/media/papers/2026_THALIA/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_THALIA",
+    "pdf": "https://docxology.github.io/media/papers/2026_THALIA/thalia-0.1.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--thalia.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_THALIA/images/cover.webp",
+      "papers/2026_THALIA/images/highlight-1.webp",
+      "papers/2026_THALIA/images/highlight-2.webp",
+      "papers/2026_THALIA/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+      "caption": "Cover page",
+      "path": "papers/2026_THALIA/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_THALIA/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 36 of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+        "caption": "Page screenshot · page 36",
+        "path": "papers/2026_THALIA/images/highlight-2.webp",
+        "source_page": 36
+      },
+      {
+        "alt": "Page 72 of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+        "caption": "Page screenshot · page 72",
+        "path": "papers/2026_THALIA/images/highlight-3.webp",
+        "source_page": 72
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_THALIA/images/cover.webp": "Cover page of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+      "papers/2026_THALIA/images/highlight-1.webp": "Page 2 of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+      "papers/2026_THALIA/images/highlight-2.webp": "Page 36 of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+      "papers/2026_THALIA/images/highlight-3.webp": "Page 72 of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture"
+    },
+    "hashtags": [
+      "#Computational",
+      "#AgenticSystems",
+      "#LongContextMemory",
+      "#RetrievalAugmentedGeneration"
+    ],
+    "implications": "Implication: On the fixed 6-example diagnostic set the default configuration reaches composite 0.621 (token-F1 0.477, citation-support proxy 0.830, efficiency 0.854).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=THALIA%3A%20Typed%20Harness%20with%20Analytical%20Lexical-Integrated%20Architecture%0A%0ATHALIA%20is%20an%20executable%20research%20harness%20for%20long-context%20memory%20systems.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026THALIATypedHarnessAnalytical207.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fthalia",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026THALIATypedHarnessAnalytical207.html",
+      "x": "https://twitter.com/intent/tweet?text=THALIA%3A%20Typed%20Harness%20with%20Analytical%20Lexical-Integrated%20Architecture%0A%0ATHALIA%20is%20an%20executable%20research%20harness%20for%20long-context%20memory%20systems.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026THALIATypedHarnessAnalytical207.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fthalia"
+    },
+    "platforms": {
+      "bluesky": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture\n\nTHALIA is an executable research harness for long-context memory systems.\n\nhttps://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html\n\nhttps://github.com/docxology/thalia",
+      "linkedin": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture\n\nTHALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks. The deterministic results are finite diagnostic evidence; model-quality, integrity-advantage, and production-readiness claims remain separately gated.\n\nImplication: On the fixed 6-example diagnostic set the default configuration reaches composite 0.621 (token-F1 0.477, citation-support proxy 0.830, efficiency 0.854).\n\nPaper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html\n\nCode: https://github.com/docxology/thalia",
+      "mastodon": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture\n\nTHALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks.\n\nPaper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html\n\nCode: https://github.com/docxology/thalia",
+      "x": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture\n\nTHALIA is an executable research harness for long-context memory systems.\n\nhttps://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html\n\nhttps://github.com/docxology/thalia"
+    },
+    "post": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture\n\nTHALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks. The deterministic results are finite diagnostic evidence; model-quality, integrity-advantage, and production-readiness claims remain separately gated.\n\nImplication: On the fixed 6-example diagnostic set the default configuration reaches composite 0.621 (token-F1 0.477, citation-support proxy 0.830, efficiency 0.854).\n\nPaper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html\n\nCode: https://github.com/docxology/thalia",
+    "short_post": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture\n\nTHALIA is an executable research harness for long-context memory systems.\n\nhttps://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html\n\nhttps://github.com/docxology/thalia",
+    "summary": "THALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks. The deterministic results are finite diagnostic evidence; model-quality, integrity-advantage, and production-readiness claims remain separately gated."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "On the fixed 6-example diagnostic set the default configuration reaches composite 0.621 (token-F1 0.477, citation-support proxy 0.830, efficiency 0.854).",
+      "The 8-candidate compiler search ties on this easy set, so configuration improvement is unobserved; its main output is an auditable trace with a tie rule.",
+      "Replacing the extractive Reasoner with gemma3:4b changed mean token-F1 from 0.587 to 0.540 in the 24-example comparison, with an interval spanning zero.",
+      "In the 40-question bottleneck slice, ranking recall is 1.00 but Inspector recall is 0.60; an adaptive context policy raised neural token-F1 from 0.086 to 0.171.",
+      "The author reports operational provenance as the clearest advantage, with equality on poisoning and no general answer-quality advantage."
+    ],
+    "keywords": [
+      "agentic systems",
+      "long-context memory",
+      "retrieval-augmented generation",
+      "reproducible research"
+    ],
+    "methods": [
+      "Five-stage typed pipeline: Inspector, Retriever, Reasoner, Memory Gate, Compiler — Implements a long-context memory harness where each stage has a typed input/output contract, runnable implementation, evidence trace and declared scope.",
+      "Offline lexical/hashing retrieval fused by weighted reciprocal-rank fusion — The deterministic core uses BM25/grep, hashing-based retrieval, weighted RRF, real SQLite state and bounded MIPRO/GEPA-style configuration search without network calls.",
+      "Episodic-first memory: raw episodes appended before gated consolidation — The Memory Gate appends each raw turn to state before evaluating a derived memory delta, preserving source material for auditing.",
+      "Tiered evaluation on LongMemEval-style, local, and LongMemEval_S slices — Evaluates a fixed 6-example diagnostic set, a 24-example local comparison with gemma3:4b, an external LongMemEval_S transfer slice, and a 40-question bottleneck slice.",
+      "Injection and poisoning probes of cited excerpts — Recorded injection probes test whether cited excerpts contain a supplied gold value and measure a poisoning effect, as negative controls."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026THALIATypedHarnessAnalytical207",
+    "doi": "10.5281/zenodo.21763244",
+    "doi_url": "https://doi.org/10.5281/zenodo.21763244",
+    "domain_name": "Computational",
+    "num": 207,
+    "title": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

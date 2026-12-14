@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_FederatedInference/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_FederatedInference",
+    "pdf": "https://docxology.github.io/media/papers/2024_FederatedInference/2024_FederatedInference.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2024_FederatedInference/images/cover.webp",
+      "papers/2024_FederatedInference/images/highlight-1.webp",
+      "papers/2024_FederatedInference/images/highlight-2.webp",
+      "papers/2024_FederatedInference/images/highlight-3.webp",
+      "papers/2024_FederatedInference/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Federated inference and belief sharing",
+      "caption": "Cover page",
+      "path": "papers/2024_FederatedInference/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Federated inference and belief sharing, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2024_FederatedInference/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Federated inference and belief sharing, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2024_FederatedInference/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Federated inference and belief sharing, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2024_FederatedInference/images/highlight-3.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Figure from Federated inference and belief sharing, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2024_FederatedInference/images/highlight-4.webp",
+        "source_page": 5
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2024_FederatedInference/images/cover.webp": "Cover page of Federated inference and belief sharing",
+      "papers/2024_FederatedInference/images/highlight-1.webp": "Figure from Federated inference and belief sharing, page 1",
+      "papers/2024_FederatedInference/images/highlight-2.webp": "Figure from Federated inference and belief sharing, page 1",
+      "papers/2024_FederatedInference/images/highlight-3.webp": "Figure from Federated inference and belief sharing, page 4",
+      "papers/2024_FederatedInference/images/highlight-4.webp": "Figure from Federated inference and belief sharing, page 5"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#FederatedInference",
+      "#BeliefSharing",
+      "#DistributedIntelligence"
+    ],
+    "implications": "Implication: With communication, the third agent resolved uncertainty about the subject's location by the third epoch, versus only after seeing it at the fifth epoch without communication.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Federated%20inference%20and%20belief%20sharing%0A%0AThis%20paper%20formulates%20federated%20inference%20and%20belief%20sharing%20as%20a%20principled%20approach%20to%20distributed%20intelligence.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FederatedInferenceBeliefSharing036.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FederatedInferenceBeliefSharing036.html",
+      "x": "https://twitter.com/intent/tweet?text=Federated%20inference%20and%20belief%20sharing%0A%0AThis%20paper%20formulates%20federated%20inference%20and%20belief%20sharing%20as%20a%20principled%20approach%20to%20distributed%20intelligence.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FederatedInferenceBeliefSharing036.html"
+    },
+    "platforms": {
+      "bluesky": "Federated inference and belief sharing\n\nThis paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.\n\nhttps://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html",
+      "linkedin": "Federated inference and belief sharing\n\nThis paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.\n\nImplication: With communication, the third agent resolved uncertainty about the subject's location by the third epoch, versus only after seeing it at the fifth epoch without communication.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html",
+      "mastodon": "Federated inference and belief sharing\n\nThis paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html",
+      "x": "Federated inference and belief sharing\n\nThis paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.\n\nhttps://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html"
+    },
+    "post": "Federated inference and belief sharing\n\nThis paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.\n\nImplication: With communication, the third agent resolved uncertainty about the subject's location by the third epoch, versus only after seeing it at the fifth epoch without communication.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html",
+    "short_post": "Federated inference and belief sharing\n\nThis paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.\n\nhttps://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html",
+    "summary": "This paper formulates federated inference and belief sharing as a principled approach to distributed intelligence."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "With communication, the third agent resolved uncertainty about the subject's location by the third epoch, versus only after seeing it at the fifth epoch without communication.",
+      "In the generational simulation, children's learned auditory mappings were almost identical to their parents' after four generations, acquired solely through active learning.",
+      "Three language-naive agents exposed to 512 episodes converged on shared mappings in which nearly every hidden state became associated with a unique shared 'word'.",
+      "A novice lacking precise visual mappings learned, from hearing supervisors, a visual mapping making her inferences indistinguishable from theirs by about 64 exposures.",
+      "The authors state two technical contributions: belief-sharing among agents with different vantage points, and a belief-updating procedure for learning and model selection."
+    ],
+    "keywords": [
+      "federated inference",
+      "belief sharing",
+      "Active Inference",
+      "distributed intelligence",
+      "multi-agent systems",
+      "message passing",
+      "collective cognition",
+      "privacy-preserving inference"
+    ],
+    "methods": [
+      "Numerical simulations of language generation, acquisition and emergence — Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimising variational free energy over states, parameters and structure.",
+      "Discrete-state generative model of three sentinels observing a subject — Three agents with complementary views share a model with location, proximity, pose and gaze factors, four visual, one proprioceptive and three auditory modalities.",
+      "With/without-communication comparison via zero-precision auditory mappings — Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognise auditory cues.",
+      "Active learning of Dirichlet counts and structure learning via Bayesian model reduction — Language acquisition uses accumulation of Dirichlet counts; emergence uses structure learning updating priors over Dirichlet counts with Bayesian model reduction.",
+      "SPM Matlab routines (spm_MDP_VB_XXX.m) for belief updating — Generic belief updates were implemented with standard SPM academic software routines."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friston, Karl J.",
+      "Parr, Thomas",
+      "Heins, Conor",
+      "Constant, Axel",
+      "Friedman, Daniel",
+      "Isomura, Takuya",
+      "Fields, Chris",
+      "Verbelen, Tim",
+      "Ramstead, Maxwell",
+      "Clippinger, John",
+      "Frith, Christopher D."
+    ],
+    "citation_key": "Friedman2024FederatedInferenceBeliefSharing036",
+    "doi": "10.1016/j.neubiorev.2023.105500",
+    "doi_url": "https://doi.org/10.1016/j.neubiorev.2023.105500",
+    "domain_name": "Active Inference",
+    "num": 36,
+    "title": "Federated inference and belief sharing",
+    "type": "Paper",
+    "venue": "Neuroscience & Biobehavioral Reviews",
+    "year": 2024
+  }
+}

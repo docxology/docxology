@@ -1,0 +1,9 @@
+Golden Line: Toward What Matters
+
+Golden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete. The retained methods and findings are statements in the selected manuscript and source-bound synthetic examples; this catalog refresh checks their quoted text but does not rerun the evaluator or verify observers' declarations.
+
+Implication: Counter-signal precedence: any recorded declared counter-signal yields DRIFTING regardless of how many markers were observed or staleness.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html
+
+Code: https://github.com/docxology/golden_line

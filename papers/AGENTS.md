@@ -44,6 +44,9 @@
 | [regenerate_docs.py](../code/orchestrators/regenerate_docs.py) | Check or rebuild manifest-owned README.md, AGENTS.md, and SKILL.md from metadata |
 | [sync_publications_html.py](../code/orchestrators/sync_publications_html.py) | Rebuild `publications.html` head meta and `data/publications-ld.json` JSON-LD **mainEntity** from the unified bibliography table (`pages/BIBLIOGRAPHY.md`); run after adds/reorders in that table |
 | [../code/orchestrators/sync_paired_publications.py](../code/orchestrators/sync_paired_publications.py) | Dry-run or apply strong GitHub release + Zenodo record pairs using the runbook in [`docs/operations/publication-sync.md`](../docs/operations/publication-sync.md) |
+| [build_paper_media.py](../code/orchestrators/build_paper_media.py) | Generate `images/cover.webp`, up to four `images/highlight-N.webp`, and `social/images/manifest.json` per folder |
+| [build_paper_bundles.py](../code/orchestrators/build_paper_bundles.py) | Generate `bundle.json`, `SOCIAL.md`, `social/post.txt`, `data/social-bundles.json`, and `social/README.md` |
+| [sync_paper_editions.py](../code/orchestrators/sync_paper_editions.py) | Audit local PDF editions and download missing reviewed remote primaries into the folder |
 
 ### Quality Checks (spot-check after adds)
 
@@ -59,6 +62,12 @@ For every indexed paper folder, verify README.md, AGENTS.md, and SKILL.md. Run
 [`audit_publication_skills.py --check`](../code/orchestrators/audit_publication_skills.py)
 from the repository root to check coverage, the `name`, `description`, and
 `tags` frontmatter fields, and the Instructions section.
+
+Every folder also carries a generated `bundle.json`, `SOCIAL.md`, and
+`social/images/manifest.json`; the [paper bundle guide](../docs/operations/paper-bundles.md)
+owns the contract, the media/bundle rebuild commands, PDF edition statuses, and
+the dry-run-first posting workflow. Use `build_paper_media.py --check` and
+`build_paper_bundles.py --check` from the repository root to detect drift.
 
 The [paper documentation manifest](generated-documents.json)
 determines which guides the renderer owns. Managed guides use the template’s
@@ -104,3 +113,5 @@ Counts follow the **Domain** column in [`pages/BIBLIOGRAPHY.md`](../pages/BIBLIO
 | 2026-05-15 | ARCHIVIST | Updated AII v2/v3 rows to version-specific Zenodo DOIs and ActInfMetaAnalysis to current v2 DOI/title; retained concept/v1 DOIs only as version-chain context | ✅ |
 | 2026-05-19 | ARCHIVIST | Added `2026_CrescentCity` (DOI 10.5281/zenodo.20286171); Cognitive Security domain 20→21; bibliography 115→116 (row 116); Papers 97→98; paper folders and metadata 108→109; README/AGENTS/SKILL/CITATION.cff/metadata.json; publications.html resynced | ✅ |
 | 2026-05-26 | ARCHIVIST | Added `2026_BiologyTextbook` (DOI 10.5281/zenodo.20286478); Computational 7→8; Books 3→4; bibliography 116→117 (row 117); paper folders and metadata 109→110; README/AGENTS/SKILL/CITATION.cff/metadata.json; publications + works.json resynced | ✅ |
+| 2026-12-13 | INTEGRATOR | Added folders for the two Series rows; generated cover/highlight media and PaperBundle/SocialBundles for all 253 works; added paper edition audit and dry-run-first paper-social skill | ✅ |
+

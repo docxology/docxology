@@ -1,0 +1,7 @@
+Innovator's Digital Playbook
+
+A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
+
+Implication: The playbook organizes online teamwork around trust, role assignment, and synchronous/asynchronous integration.
+
+Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html

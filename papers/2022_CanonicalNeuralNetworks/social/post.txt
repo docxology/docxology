@@ -1,0 +1,7 @@
+Canonical neural networks perform active inference
+
+Canonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper "Canonical neural networks perform active inference" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.
+
+Implication: As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.
+
+Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html

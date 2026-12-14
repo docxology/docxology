@@ -1,0 +1,7 @@
+Aligning Active Inference Ontology to SUMO
+
+This document aims to act as a scaffolding, displaying a tentative alignment of Active Inference terms with SUMO entities, in order to facilitate the anticipated process of rigorously mapping Active Inference to the SUMO formal ontology.
+
+Implication: The document provides a scaffolding: a tentative alignment of Active Inference terms with SUMO entities, intended to support a later rigorous mapping of Active Inference to SUMO.
+
+Paper: https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOntology029.html

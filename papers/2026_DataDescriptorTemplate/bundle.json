@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/template_data_descriptor",
+    "full_text": "https://docxology.github.io/media/papers/2026_DataDescriptorTemplate/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_DataDescriptorTemplate",
+    "pdf": "https://docxology.github.io/media/papers/2026_DataDescriptorTemplate/Friedman_2026_Data_a542f49d.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--template_data_descriptor.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_DataDescriptorTemplate/images/cover.webp",
+      "papers/2026_DataDescriptorTemplate/images/highlight-1.webp",
+      "papers/2026_DataDescriptorTemplate/images/highlight-2.webp",
+      "papers/2026_DataDescriptorTemplate/images/highlight-3.webp",
+      "papers/2026_DataDescriptorTemplate/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Data Descriptor Template: Schema, Provenance, and Release Readiness",
+      "caption": "Cover page",
+      "path": "papers/2026_DataDescriptorTemplate/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2026_DataDescriptorTemplate/images/highlight-1.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_DataDescriptorTemplate/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2026_DataDescriptorTemplate/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_DataDescriptorTemplate/images/highlight-4.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_DataDescriptorTemplate/images/cover.webp": "Cover page of Data Descriptor Template: Schema, Provenance, and Release Readiness",
+      "papers/2026_DataDescriptorTemplate/images/highlight-1.webp": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 5",
+      "papers/2026_DataDescriptorTemplate/images/highlight-2.webp": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 6",
+      "papers/2026_DataDescriptorTemplate/images/highlight-3.webp": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 8",
+      "papers/2026_DataDescriptorTemplate/images/highlight-4.webp": "Figure from Data Descriptor Template: Schema, Provenance, and Release Readiness, page 9"
+    },
+    "hashtags": [
+      "#Computational",
+      "#DataDescriptor",
+      "#FAIRData",
+      "#Provenance"
+    ],
+    "implications": "Implication: The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Data%20Descriptor%20Template%3A%20Schema%2C%20Provenance%2C%20and%20Release%20Readiness%0A%0AThis%20exemplar%20demonstrates%20a%20data%20descriptor%20workflow%20in%20which%20the%20schema%2C%20file%20inventory%2C%20provenance%20chain%2C%20license%20boundary%2C%20and%20validation%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DataDescriptorTemplateSchema192.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DataDescriptorTemplateSchema192.html",
+      "x": "https://twitter.com/intent/tweet?text=Data%20Descriptor%20Template%3A%20Schema%2C%20Provenance%2C%20and%20Release%20Readiness%0A%0AThis%20exemplar%20demonstrates%20a%20data%20descriptor%20workflow%20in%20which%20the%20schema%2C%20file%20inventory%2C%20provenance%20chain%2C%20license%20boundary%2C%20and%20validation%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DataDescriptorTemplateSchema192.html"
+    },
+    "platforms": {
+      "bluesky": "Data Descriptor Template: Schema, Provenance, and Release Readiness\n\nThis exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation…\n\nhttps://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html",
+      "linkedin": "Data Descriptor Template: Schema, Provenance, and Release Readiness\n\nThis exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation gate are treated as first-class research artifacts rather than afterthoughts. It ships a small, public, synthetic demonstration dataset (two CSV files under data/fixtures/) and a machine-readable descriptor (data/example_descriptor.json) that declares each file's media type, sha256 checksum, and row count alongside a six-field data dictionary with typed constraints. A tested validation library (src/data_descriptor/) checks the descriptor's shape, safety, and completeness; recomputes each declared checksum and row count against the bytes on disk; and emits a deterministic, metadata-only release manifest suitable for pre-publication review. Every figure and quantitative claim in this manuscript is produced by that library and regenerated on demand, so the prose describes structure and provenance rather than transcribing values that would drift.\n\nImplication: The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html\n\nCode: https://github.com/docxology/template_data_descriptor",
+      "mastodon": "Data Descriptor Template: Schema, Provenance, and Release Readiness\n\nThis exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation gate are treated as first-class research artifacts rather than afterthoughts.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html\n\nCode: https://github.com/docxology/template_data_descriptor",
+      "x": "Data Descriptor Template: Schema, Provenance, and Release Readiness\n\nThis exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license…\n\nhttps://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html"
+    },
+    "post": "Data Descriptor Template: Schema, Provenance, and Release Readiness\n\nThis exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation gate are treated as first-class research artifacts rather than afterthoughts. It ships a small, public, synthetic demonstration dataset (two CSV files under data/fixtures/) and a machine-readable descriptor (data/example_descriptor.json) that declares each file's media type, sha256 checksum, and row count alongside a six-field data dictionary with typed constraints. A tested validation library (src/data_descriptor/) checks the descriptor's shape, safety, and completeness; recomputes each declared checksum and row count against the bytes on disk; and emits a deterministic, metadata-only release manifest suitable for pre-publication review.\n\nImplication: The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html\n\nCode: https://github.com/docxology/template_data_descriptor",
+    "short_post": "Data Descriptor Template: Schema, Provenance, and Release Readiness\n\nThis exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation…\n\nhttps://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html",
+    "summary": "This exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation gate are treated as first-class research artifacts rather than afterthoughts. It ships a small, public, synthetic demonstration dataset (two CSV files under data/fixtures/) and a machine-readable descriptor (data/example_descriptor.json) that declares each file's media type, sha256 checksum, and row count alongside a six-field data dictionary with typed constraints. A tested validation library (src/data_descriptor/) checks the descriptor's shape, safety, and completeness; recomputes each declared checksum and row count against the bytes on disk; and emits a deterministic, metadata-only release manifest suitable for pre-publication review. Every figure and quantitative claim in this manuscript is produced by that library and regenerated on demand, so the prose describes structure and provenance rather than transcribing values that would drift."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.",
+      "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised.",
+      "The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.",
+      "The work explicitly makes no scientific claim about the synthetic data; claims are limited to how to describe and release a dataset."
+    ],
+    "keywords": [
+      "data descriptor",
+      "FAIR data",
+      "provenance",
+      "schema validation"
+    ],
+    "methods": [
+      "Synthetic demo dataset: two CSV fixtures plus JSON descriptor — Ships two small deterministic synthetic CSV files (measurements, subjects) described by a machine-readable descriptor with checksums and row counts.",
+      "Six-field data dictionary with typed constraints — Declares six fields with types, nullability, units, regex patterns, closed enumerations and numeric bounds for the measurement table.",
+      "Order-independent sha256 schema fingerprint — descriptor_fingerprint() hashes (name, type, nullable) triples so reordering fields does not change the schema fingerprint.",
+      "Validation gate with readiness score and perturbed negative control — validate_descriptor() emits severity-tagged findings folded into a readiness score; a deliberately broken copy tests that the gate reacts.",
+      "Byte-level descriptor-to-file verification — verify_descriptor_files() recomputes sha256 and row counts of present files and reports verified, mismatch, or absent status."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026DataDescriptorTemplateSchema192",
+    "doi": "10.5281/zenodo.21298883",
+    "doi_url": "https://doi.org/10.5281/zenodo.21298883",
+    "domain_name": "Computational",
+    "num": 192,
+    "title": "Data Descriptor Template: Schema, Provenance, and Release Readiness",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_PushPull/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_PushPull",
+    "pdf": "https://docxology.github.io/media/papers/2024_PushPull/PushPull_v1_DAF_2-14-2024.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2024_PushPull/images/cover.webp",
+      "papers/2024_PushPull/images/highlight-1.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Push and Pull: A priming sequence",
+      "caption": "Cover page",
+      "path": "papers/2024_PushPull/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Push and Pull: A priming sequence, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2024_PushPull/images/highlight-1.webp",
+        "source_page": 2
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2024_PushPull/images/cover.webp": "Cover page of Push and Pull: A priming sequence",
+      "papers/2024_PushPull/images/highlight-1.webp": "Figure from Push and Pull: A priming sequence, page 2"
+    },
+    "hashtags": [
+      "#ActiveInference"
+    ],
+    "implications": "Implication: The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Push%20and%20Pull%3A%20A%20priming%20sequence%0A%0AThe%20primary%20objectives%20of%20this%20Push%20and%20Pull%20document%20are%20to%20explore%20the%20decoupling%20of%20cognitive%20%28%20covert%2C%20attentional%29%20and%20bodily%20%28%20overt%20%29%20behaviors%2C%20and%20to%20provide%20a%20sequence%20of%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024PushPullPrimingSequence134.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024PushPullPrimingSequence134.html",
+      "x": "https://twitter.com/intent/tweet?text=Push%20and%20Pull%3A%20A%20priming%20sequence%0A%0AThe%20primary%20objectives%20of%20this%20Push%20and%20Pull%20document%20are%20to%20explore%20the%20decoupling%20of%20cognitive%20%28%20covert%2C%20attentional%29%20and%20bodily%20%28%20overt%20%29%20behaviors%2C%20and%20to%20provide%20a%20sequence%20of%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024PushPullPrimingSequence134.html"
+    },
+    "platforms": {
+      "bluesky": "Push and Pull: A priming sequence\n\nThe primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of…\n\nhttps://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html",
+      "linkedin": "Push and Pull: A priming sequence\n\nThe primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of hands-on computer exercises for further exploration. The priming sequence of exercises is presented to inform an individual’s understanding of how their attention interacts with computer use movements, such as controlling the on-screen cursor with mouse, touchpad, or eye movements. What is presented here is only an initial sequence to complement other and future development of “hand-I” uncouplings, in principle and in practice.\n\nImplication: The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.\n\nPaper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html",
+      "mastodon": "Push and Pull: A priming sequence\n\nThe primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of hands-on computer exercises for further exploration.\n\nPaper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html",
+      "x": "Push and Pull: A priming sequence\n\nThe primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to…\n\nhttps://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html"
+    },
+    "post": "Push and Pull: A priming sequence\n\nThe primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of hands-on computer exercises for further exploration. The priming sequence of exercises is presented to inform an individual’s understanding of how their attention interacts with computer use movements, such as controlling the on-screen cursor with mouse, touchpad, or eye movements. What is presented here is only an initial sequence to complement other and future development of “hand-I” uncouplings, in principle and in practice.\n\nImplication: The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.\n\nPaper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html",
+    "short_post": "Push and Pull: A priming sequence\n\nThe primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of…\n\nhttps://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html",
+    "summary": "The primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of hands-on computer exercises for further exploration. The priming sequence of exercises is presented to inform an individual’s understanding of how their attention interacts with computer use movements, such as controlling the on-screen cursor with mouse, touchpad, or eye movements. What is presented here is only an initial sequence to complement other and future development of “hand-I” uncouplings, in principle and in practice."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.",
+      "The author stresses that push is not easier or better than pull, only different and faster.",
+      "The document presents itself as only an initial sequence meant to complement future development of 'hand-I' uncouplings."
+    ],
+    "keywords": [],
+    "methods": [
+      "Eight-step self-guided computer exercise sequence (A-to-B cursor/eye movement) — Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.",
+      "Layering push/pull movement with lip pursing, vocalization, and language generation — Later steps add bodily constraints (pursed lips), repeated syllables, memorized text, and freeform speech while alternating push and pull movements."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2024PushPullPrimingSequence134",
+    "doi": "10.5281/zenodo.10659374",
+    "doi_url": "https://doi.org/10.5281/zenodo.10659374",
+    "domain_name": "Active Inference",
+    "num": 134,
+    "title": "Push and Pull: A priming sequence",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2024
+  }
+}

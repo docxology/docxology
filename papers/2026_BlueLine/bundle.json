@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/blue_line",
+    "full_text": "https://docxology.github.io/media/papers/2026_BlueLine/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_BlueLine",
+    "pdf": "https://docxology.github.io/media/papers/2026_BlueLine/blue_line_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--blue_line.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_BlueLine/images/cover.webp",
+      "papers/2026_BlueLine/images/highlight-1.webp",
+      "papers/2026_BlueLine/images/highlight-2.webp",
+      "papers/2026_BlueLine/images/highlight-3.webp",
+      "papers/2026_BlueLine/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+      "caption": "Cover page",
+      "path": "papers/2026_BlueLine/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Blue Line: A Stewardship Instrument for Maintained Commitments, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_BlueLine/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Page 2 of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_BlueLine/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 6 of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+        "caption": "Page screenshot · page 6",
+        "path": "papers/2026_BlueLine/images/highlight-3.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Page 11 of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2026_BlueLine/images/highlight-4.webp",
+        "source_page": 11
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_BlueLine/images/cover.webp": "Cover page of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+      "papers/2026_BlueLine/images/highlight-1.webp": "Figure from The Blue Line: A Stewardship Instrument for Maintained Commitments, page 1",
+      "papers/2026_BlueLine/images/highlight-2.webp": "Page 2 of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+      "papers/2026_BlueLine/images/highlight-3.webp": "Page 6 of The Blue Line: A Stewardship Instrument for Maintained Commitments",
+      "papers/2026_BlueLine/images/highlight-4.webp": "Page 11 of The Blue Line: A Stewardship Instrument for Maintained Commitments"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#Stewardship",
+      "#Maintenance",
+      "#LineSet"
+    ],
+    "implications": "Implication: An empty scan set (no matching commitment or unreadable file) returns OUTSIDE_SCOPE with notes and never yields MAINTAINED.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Blue%20Line%3A%20A%20Stewardship%20Instrument%20for%20Maintained%20Commitments%0A%0AA%20stewardship%20instrument%20for%20maintained%20commitments%3A%20systems%2C%20obligations%2C%20and%20relationships%20to%20past%20work.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BlueLineStewardshipInstrument221.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BlueLineStewardshipInstrument221.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Blue%20Line%3A%20A%20Stewardship%20Instrument%20for%20Maintained%20Commitments%0A%0AA%20stewardship%20instrument%20for%20maintained%20commitments%3A%20systems%2C%20obligations%2C%20and%20relationships%20to%20past%20work.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026BlueLineStewardshipInstrument221.html"
+    },
+    "platforms": {
+      "bluesky": "The Blue Line: A Stewardship Instrument for Maintained Commitments\n\nA stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.\n\nhttps://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html",
+      "linkedin": "The Blue Line: A Stewardship Instrument for Maintained Commitments\n\nA stewardship instrument for maintained commitments: systems, obligations, and relationships to past work. It reads a declared file of commitments against a versioned registry and returns a fail-closed declaration-coverage verdict (MAINTAINED, NEEDS_ATTENTION, STALE, OUTSIDE_SCOPE) over the care signals each commitment requires. It measures whether the care a steward declared was fresh at the review date — never whether the care happened; a MAINTAINED verdict is not a warranty, SLA, availability guarantee, or proof of maintenance, and it never authorizes an action. See LICENSE in the repository.\n\nImplication: An empty scan set (no matching commitment or unreadable file) returns OUTSIDE_SCOPE with notes and never yields MAINTAINED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html\n\nCode: https://github.com/docxology/blue_line",
+      "mastodon": "The Blue Line: A Stewardship Instrument for Maintained Commitments\n\nA stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html\n\nCode: https://github.com/docxology/blue_line",
+      "x": "The Blue Line: A Stewardship Instrument for Maintained Commitments\n\nA stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.\n\nhttps://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html"
+    },
+    "post": "The Blue Line: A Stewardship Instrument for Maintained Commitments\n\nA stewardship instrument for maintained commitments: systems, obligations, and relationships to past work. It reads a declared file of commitments against a versioned registry and returns a fail-closed declaration-coverage verdict (MAINTAINED, NEEDS_ATTENTION, STALE, OUTSIDE_SCOPE) over the care signals each commitment requires. It measures whether the care a steward declared was fresh at the review date — never whether the care happened; a MAINTAINED verdict is not a warranty, SLA, availability guarantee, or proof of maintenance, and it never authorizes an action. See LICENSE in the repository.\n\nImplication: An empty scan set (no matching commitment or unreadable file) returns OUTSIDE_SCOPE with notes and never yields MAINTAINED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html\n\nCode: https://github.com/docxology/blue_line",
+    "short_post": "The Blue Line: A Stewardship Instrument for Maintained Commitments\n\nA stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.\n\nhttps://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html",
+    "summary": "A stewardship instrument for maintained commitments: systems, obligations, and relationships to past work. It reads a declared file of commitments against a versioned registry and returns a fail-closed declaration-coverage verdict (MAINTAINED, NEEDS_ATTENTION, STALE, OUTSIDE_SCOPE) over the care signals each commitment requires. It measures whether the care a steward declared was fresh at the review date — never whether the care happened; a MAINTAINED verdict is not a warranty, SLA, availability guarantee, or proof of maintenance, and it never authorizes an action. See LICENSE in the repository."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "An empty scan set (no matching commitment or unreadable file) returns OUTSIDE_SCOPE with notes and never yields MAINTAINED.",
+      "The stated staleness-monotonicity property holds that the stale set is always a subset of the missing set.",
+      "The verdict is a declaration-coverage statement, explicitly not a warranty, SLA, availability guarantee or proof of maintenance.",
+      "The author notes the instrument only reads declarations and does not inspect repositories, run checks or contact anyone; the freshness window is a policy constant, not empirical."
+    ],
+    "keywords": [
+      "stewardship",
+      "maintenance",
+      "line set",
+      "accountability"
+    ],
+    "methods": [
+      "Versioned registry of twelve commitments with SHA-256 digest pinning — Commitments are frozen records (id, title, wire, tags, required care signals, kind) whose sorted canonical form is hashed and pinned in every reading.",
+      "Staged, fail-closed intake normalization of declared files — Declared files are normalized; malformed tags or undated signals are set aside as intake notes rather than causing crashes or invented values.",
+      "Freshness-window evaluation into MAINTAINED / NEEDS_ATTENTION / STALE — Required signals of tag-matched commitments are compared with signals declared within a freshness window (180 days by default) to assign a verdict.",
+      "Formal definition of readings, commitments and fresh sets — A reading is formalised as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
+      "Worked examples: maintained quarter, stale repository, unmatched scan — Three illustrative declared files show the verdicts the instrument returns; these are examples, not an empirical evaluation."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026BlueLineStewardshipInstrument221",
+    "doi": "10.5281/zenodo.24069450",
+    "doi_url": "https://doi.org/10.5281/zenodo.24069450",
+    "domain_name": "Active Inference",
+    "num": 221,
+    "title": "The Blue Line: A Stewardship Instrument for Maintained Commitments",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

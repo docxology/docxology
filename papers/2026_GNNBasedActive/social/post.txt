@@ -1,0 +1,9 @@
+GNN-based active inference for Battleship
+
+The selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective. It reports a prospectively specified 1280-search follow-up across 256 paired units and five strategies, with strategy comparisons limited to the declared generator and objectives. The text explicitly disclaims an unrestricted Battleship solver, a new inference principle or a validated educational intervention. This catalog refresh does not reproduce its seeded analyses or statistical results.
+
+Implication: The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_battleship

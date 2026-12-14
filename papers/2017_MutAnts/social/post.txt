@@ -1,0 +1,7 @@
+The MutAnts are here
+
+The development of CRISPR/Cas9-mediated gene knockout in two ant species opens a new window into exploring how social insects use olfactory cues to organize their collective behavior.
+
+Implication: Homozygous Orco loss-of-function ants of both species showed similar altered behavior and reduced reproductive performance, supporting Orco's central role in ant olfaction.
+
+Paper: https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html

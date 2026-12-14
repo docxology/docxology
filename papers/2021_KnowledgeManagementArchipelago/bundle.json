@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2021_KnowledgeManagementArchipelago/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_KnowledgeManagementArchipelago",
+    "pdf": "https://zenodo.org/api/records/5034809/files/KnowledgeManagementArchipelago_1_0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2021_KnowledgeManagementArchipelago/images/cover.webp",
+      "papers/2021_KnowledgeManagementArchipelago/images/highlight-1.webp",
+      "papers/2021_KnowledgeManagementArchipelago/images/highlight-2.webp",
+      "papers/2021_KnowledgeManagementArchipelago/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Knowledge Management Archipelago",
+      "caption": "Cover page",
+      "path": "papers/2021_KnowledgeManagementArchipelago/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Knowledge Management Archipelago, page 11",
+        "caption": "Highlight figure · page 11",
+        "path": "papers/2021_KnowledgeManagementArchipelago/images/highlight-1.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Figure from Knowledge Management Archipelago, page 12",
+        "caption": "Highlight figure · page 12",
+        "path": "papers/2021_KnowledgeManagementArchipelago/images/highlight-2.webp",
+        "source_page": 12
+      },
+      {
+        "alt": "Figure from Knowledge Management Archipelago, page 14",
+        "caption": "Highlight figure · page 14",
+        "path": "papers/2021_KnowledgeManagementArchipelago/images/highlight-3.webp",
+        "source_page": 14
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2021_KnowledgeManagementArchipelago/images/cover.webp": "Cover page of Knowledge Management Archipelago",
+      "papers/2021_KnowledgeManagementArchipelago/images/highlight-1.webp": "Figure from Knowledge Management Archipelago, page 11",
+      "papers/2021_KnowledgeManagementArchipelago/images/highlight-2.webp": "Figure from Knowledge Management Archipelago, page 12",
+      "papers/2021_KnowledgeManagementArchipelago/images/highlight-3.webp": "Figure from Knowledge Management Archipelago, page 14"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#KnowledgeManagement",
+      "#InformationManagement",
+      "#Bibliometrics"
+    ],
+    "implications": "Implication: Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Knowledge%20Management%20Archipelago%0A%0AThe%20theory%20and%20practice%20of%20knowledge%20management%20shares%20concerns%20and%20approaches%20with%20a%20number%20of%20other%20areas%20of%20research%2C%20some%20of%20which%20preceded%20its%20formalization%20as%20a%20field.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021KnowledgeManagementArchipelago161.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021KnowledgeManagementArchipelago161.html",
+      "x": "https://twitter.com/intent/tweet?text=Knowledge%20Management%20Archipelago%0A%0AThe%20theory%20and%20practice%20of%20knowledge%20management%20shares%20concerns%20and%20approaches%20with%20a%20number%20of%20other%20areas%20of%20research%2C%20some%20of%20which%20preceded%20its%20formalization%20as%20a%20field.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021KnowledgeManagementArchipelago161.html"
+    },
+    "platforms": {
+      "bluesky": "Knowledge Management Archipelago\n\nThe theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field.\n\nhttps://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html",
+      "linkedin": "Knowledge Management Archipelago\n\nThe theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management.\n\nImplication: Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).\n\nPaper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html",
+      "mastodon": "Knowledge Management Archipelago\n\nThe theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field.\n\nPaper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html",
+      "x": "Knowledge Management Archipelago\n\nThe theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its…\n\nhttps://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html"
+    },
+    "post": "Knowledge Management Archipelago\n\nThe theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base.\n\nImplication: Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).\n\nPaper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html",
+    "short_post": "Knowledge Management Archipelago\n\nThe theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field.\n\nhttps://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html",
+    "summary": "The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).",
+      "Three-domain intersections were led by Knowledge Management–Information Management–Library Science (11,800 results).",
+      "No co-occurrence was observed between Intellectual Capital Management and SCADA Systems (IC-SC), identifying the widest terminology separation in the sampled literature."
+    ],
+    "keywords": [
+      "Knowledge Management",
+      "Information Management",
+      "Bibliometrics",
+      "Library Science",
+      "Intellectual Capital Management",
+      "Command and Control Systems",
+      "SCADA",
+      "Data Fusion",
+      "Information Fusion"
+    ],
+    "methods": [
+      "Three-part domain-selection and bibliometric workflow — Structures the analysis into collection preparation, Google Scholar keyword co-occurrence collection across seven information-management domains, and directed-graph visualization.",
+      "Three-graph bibliometric co-occurrence modeling — Constructs raw co-occurrence, percentage co-occurrence (7 nodes, 40 edges), and search-strings-as-nodes (65 nodes, 180 edges) directed graphs in Gephi."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Cordes, Richard J."
+    ],
+    "citation_key": "Friedman2021KnowledgeManagementArchipelago161",
+    "doi": "10.5281/zenodo.5034808",
+    "doi_url": "https://doi.org/10.5281/zenodo.5034808",
+    "domain_name": "Cognitive Security",
+    "num": 161,
+    "title": "Knowledge Management Archipelago",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2021
+  }
+}

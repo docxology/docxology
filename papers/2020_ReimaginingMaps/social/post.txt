@@ -1,0 +1,7 @@
+Reimagining Maps
+
+Reimagining Maps was written after participation in a National Geospatial-Intelligence Agency Incubator hosted on Polyplexus. The field of cartography sits at the intersection of applied mathematics, engineering, geology, geography, user experience, and graphic design. Methodologies and concepts from cartography have been creatively applied in a variety of fields, such as the application of spatial mapping techniques to information in knowledge management, or the use of itinerary visualization methods in non-spatial journeys such as learning maps in learning management systems. These fields have been subjected to their own forms of development and evolution leading to new methodologies and concepts somewhat removed from their origins.
+
+Implication: The authors conclude that across fields and history, mappers face similar challenges: integrating multimodal data, representing uncertainty, user customization, and designing for action rather than archiving.
+
+Paper: https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html

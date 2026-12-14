@@ -1,0 +1,9 @@
+Active Assembly Theory and Practice
+
+Assembly traces can support explicit probabilistic inference without being treated as recovered program meaning. Active Assembly Theory and Practice makes that distinction executable: transparent x86-64 fixtures are decoded with Capstone, traced under bounded Unicorn emulation, and mapped to typed observations that distinguish missing, unseen, and unsupported evidence. Two Generalized Notation Notation (GNN) specifications define passive-phase and prospective sensor models whose tensors drive real pymdp execution. A native categorical Julia/RxInfer companion consumes the passive model's same parameters (Friedman 2026; Heins et al 2022; Bagaev et al 2023).
+
+Implication: In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html
+
+Code: https://github.com/docxology/active_assembly_theory_and_practice

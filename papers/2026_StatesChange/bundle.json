@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/Blakean_Federalism",
+    "full_text": "https://docxology.github.io/media/papers/2026_StatesChange/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_StatesChange",
+    "pdf": "https://zenodo.org/api/records/23900617/files/Blakean_Federalism.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--blakean_federalism.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_StatesChange/images/cover.webp",
+      "papers/2026_StatesChange/images/highlight-1.webp",
+      "papers/2026_StatesChange/images/highlight-2.webp",
+      "papers/2026_StatesChange/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of States Change: Blakean Federalism and composition without capture",
+      "caption": "Cover page",
+      "path": "papers/2026_StatesChange/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of States Change: Blakean Federalism and composition without capture",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_StatesChange/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 38 of States Change: Blakean Federalism and composition without capture",
+        "caption": "Page screenshot · page 38",
+        "path": "papers/2026_StatesChange/images/highlight-2.webp",
+        "source_page": 38
+      },
+      {
+        "alt": "Page 76 of States Change: Blakean Federalism and composition without capture",
+        "caption": "Page screenshot · page 76",
+        "path": "papers/2026_StatesChange/images/highlight-3.webp",
+        "source_page": 76
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_StatesChange/images/cover.webp": "Cover page of States Change: Blakean Federalism and composition without capture",
+      "papers/2026_StatesChange/images/highlight-1.webp": "Page 2 of States Change: Blakean Federalism and composition without capture",
+      "papers/2026_StatesChange/images/highlight-2.webp": "Page 38 of States Change: Blakean Federalism and composition without capture",
+      "papers/2026_StatesChange/images/highlight-3.webp": "Page 76 of States Change: Blakean Federalism and composition without capture"
+    },
+    "hashtags": [
+      "#ArtSynergetics",
+      "#WilliamBlake",
+      "#DigitalHumanities",
+      "#Federalism"
+    ],
+    "implications": "Implication: Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=States%20Change%3A%20Blakean%20Federalism%20and%20composition%20without%20capture%0A%0AHow%20can%20a%20federation%20sustain%20several%20nations%20without%20claiming%20the%20whole%20persons%20it%20governs%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026StatesChangeBlakeanFederalism234.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FBlakean_Federalism",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026StatesChangeBlakeanFederalism234.html",
+      "x": "https://twitter.com/intent/tweet?text=States%20Change%3A%20Blakean%20Federalism%20and%20composition%20without%20capture%0A%0AHow%20can%20a%20federation%20sustain%20several%20nations%20without%20claiming%20the%20whole%20persons%20it%20governs%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026StatesChangeBlakeanFederalism234.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FBlakean_Federalism"
+    },
+    "platforms": {
+      "bluesky": "States Change: Blakean Federalism and composition without capture\n\nHow can a federation sustain several nations without claiming the whole persons it governs?\n\nhttps://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html\n\nhttps://github.com/docxology/Blakean_Federalism",
+      "linkedin": "States Change: Blakean Federalism and composition without capture\n\nHow can a federation sustain several nations without claiming the whole persons it governs? This article develops *composition without capture* through Blake's distinction between enduring persons and changing states, his accounts of national life, and the coercion that can accompany creative system-making. Close readings of *Milton*, *Jerusalem* and the Last Judgment prose ask who can create, interpret, contest and revise a common form. The institutional construction distinguishes affiliation, poetic interpretation and competence: shared histories and state readings do not themselves authorize an institution to impose a particular decision.\n\nImplication: Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.\n\nPaper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html\n\nCode: https://github.com/docxology/Blakean_Federalism",
+      "mastodon": "States Change: Blakean Federalism and composition without capture\n\nHow can a federation sustain several nations without claiming the whole persons it governs?\n\nPaper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html\n\nCode: https://github.com/docxology/Blakean_Federalism",
+      "x": "States Change: Blakean Federalism and composition without capture\n\nHow can a federation sustain several nations without claiming the whole persons it governs?\n\nhttps://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html"
+    },
+    "post": "States Change: Blakean Federalism and composition without capture\n\nHow can a federation sustain several nations without claiming the whole persons it governs? This article develops *composition without capture* through Blake's distinction between enduring persons and changing states, his accounts of national life, and the coercion that can accompany creative system-making. Close readings of *Milton*, *Jerusalem* and the Last Judgment prose ask who can create, interpret, contest and revise a common form. The institutional construction distinguishes affiliation, poetic interpretation and competence: shared histories and state readings do not themselves authorize an institution to impose a particular decision.\n\nImplication: Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.\n\nPaper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html\n\nCode: https://github.com/docxology/Blakean_Federalism",
+    "short_post": "States Change: Blakean Federalism and composition without capture\n\nHow can a federation sustain several nations without claiming the whole persons it governs?\n\nhttps://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html\n\nhttps://github.com/docxology/Blakean_Federalism",
+    "summary": "How can a federation sustain several nations without claiming the whole persons it governs? This article develops *composition without capture* through Blake's distinction between enduring persons and changing states, his accounts of national life, and the coercion that can accompany creative system-making. Close readings of *Milton*, *Jerusalem* and the Last Judgment prose ask who can create, interpret, contest and revise a common form. The institutional construction distinguishes affiliation, poetic interpretation and competence: shared histories and state readings do not themselves authorize an institution to impose a particular decision."
+  },
+  "structured": {
+    "domain_name": "Art & Synergetics",
+    "findings": [
+      "Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.",
+      "The constructed analyses do not describe functioning institutions or establish a political program attributed to Blake."
+    ],
+    "keywords": [
+      "William Blake",
+      "digital humanities",
+      "federalism",
+      "source provenance"
+    ],
+    "methods": [
+      "Close reading and institutional distinctions — Separate affiliation, poetic interpretation and institutional competence; retain powers to contest and revise common forms.",
+      "Constructed institutional stress cases — Study stipulated safeguards and timing constraints in hypothetical conflicts; do not treat these as field observations."
+    ],
+    "related_software": [
+      "docxology/Blakean_Federalism"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026StatesChangeBlakeanFederalism234",
+    "doi": "10.5281/zenodo.23900616",
+    "doi_url": "https://doi.org/10.5281/zenodo.23900616",
+    "domain_name": "Art & Synergetics",
+    "num": 234,
+    "title": "States Change: Blakean Federalism and composition without capture",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

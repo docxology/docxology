@@ -1,0 +1,7 @@
+MVEE: A Framework for Evolutionary Studies
+
+MVEE reflects where I was at in January 2018 ( solo presentation ) in thinking about Biology, Evolution, Active Inference, Free Energy Principle, and more. Uploaded to Zenodo in 2024.
+
+Implication: The talk claims EcoEvoDevo is stuck in a locally-optimizing regime because of an incoherent genotype-phenotype-environment and fitness framing.
+
+Paper: https://danielarifriedman.com/works/Friedman2018MVEEFrameworkEvolutionaryStudies097.html

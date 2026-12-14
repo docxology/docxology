@@ -1,0 +1,9 @@
+The Frontier Handbook
+
+An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.
+
+Implication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).
+
+Paper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html
+
+Code: https://github.com/docxology/Frontier_Studio

@@ -119,6 +119,12 @@ DOMAIN_STYLE: dict[str, dict[str, Any]] = {
 
 _NUMBER_TOKEN_RE = re.compile(r"(\d+)")
 _PAGE_TOKEN_RE = re.compile(r"(?:page|slide|fig(?:ure)?)(\d+)", re.I)
+_GENERATED_WORK_MEDIA_RE = re.compile(r"(?:cover|highlight-\d+)\.webp", re.I)
+
+
+def is_generated_work_media(path: Path) -> bool:
+    """True for downstream cover/highlight assets, never source figures."""
+    return _GENERATED_WORK_MEDIA_RE.fullmatch(path.name) is not None
 
 
 def h(value: object) -> str:
@@ -155,7 +161,7 @@ def load_software_media(repo_root: Path) -> dict[str, list[dict]]:
         return {}
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
+    except OSError, json.JSONDecodeError:
         return {}
     projects = payload.get("projects")
     return projects if isinstance(projects, dict) else {}
@@ -168,7 +174,7 @@ def load_work_covers_manifest(repo_root: Path) -> dict[str, dict]:
         return {}
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
+    except OSError, json.JSONDecodeError:
         return {}
     covers = payload.get("covers") or payload.get("works")
     return covers if isinstance(covers, dict) else {}
@@ -208,7 +214,9 @@ def _bundled_font_paths() -> tuple[str | None, str | None]:
     return None, None
 
 
-def _load_font(size: int, *, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
+def _load_font(
+    size: int, *, bold: bool = False
+) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     bold_path, reg_path = _bundled_font_paths()
     candidates = [bold_path if bold else reg_path]
     for candidate in candidates:
@@ -344,7 +352,7 @@ def _safe_repo_image(repo_root: Path, relative: str) -> Path | None:
         return None
     try:
         cursor.resolve(strict=True).relative_to(root)
-    except (OSError, ValueError):
+    except OSError, ValueError:
         return None
     return cursor
 
@@ -398,7 +406,13 @@ def _looks_like_qr_or_badge(
     nlums = [0.299 * r + 0.587 * g + 0.114 * b for r, g, b in npx]
     ndark = sum(1 for v in nlums if v <= 45) / len(npx)
     nmid = sum(1 for v in nlums if 45 < v < 210) / len(npx)
-    if ratio <= 1.25 and st["chr"] < 8.0 and nmid < 0.05 and ndark >= 0.08 and (raw_bytes is None or raw_bytes < 45_000):
+    if (
+        ratio <= 1.25
+        and st["chr"] < 8.0
+        and nmid < 0.05
+        and ndark >= 0.08
+        and (raw_bytes is None or raw_bytes < 45_000)
+    ):
         return True
     # Monochrome high-contrast UI icons, round seals (CrossMark/AOE/NSF), or emblem plaques.
     if st["chr"] < 4.5 and st["bins"] <= 16 and st["dark"] >= 0.22 and st["mid"] < 0.45:
@@ -416,7 +430,14 @@ def _looks_like_qr_or_badge(
         and st["edge"] >= 20.0
     ):
         return True
-    if ratio <= 1.35 and st["chr"] < 4.5 and st["bins"] <= 12 and st["dark"] >= 0.14 and st["bright"] >= 0.25 and st["edge"] >= 28.0:
+    if (
+        ratio <= 1.35
+        and st["chr"] < 4.5
+        and st["bins"] <= 12
+        and st["dark"] >= 0.14
+        and st["bright"] >= 0.25
+        and st["edge"] >= 28.0
+    ):
         return True
     # Solid dark plaques or flat single-shape masks with minimal internal detail.
     if st["lum"] < 48.0 and st["chr"] < 4.0 and st["top1"] > 0.72:
@@ -435,6 +456,8 @@ def _looks_like_qr_or_badge(
     if st["bins"] <= 3 and st["top1"] >= 0.975 and st["edge"] < 3.5:
         return True
     return False
+
+
 def _trim_figure_margin(image: Image.Image) -> Image.Image:
     """Crop uniform outer paper/slide margins so selected diagrams fill cover frames cleanly."""
     from PIL import ImageChops
@@ -443,11 +466,18 @@ def _trim_figure_margin(image: Image.Image) -> Image.Image:
     w0, h0 = rgb.size
     if w0 < 120 or h0 < 80:
         return image
-    corners = [rgb.getpixel((x, y)) for x, y in ((2, 2), (w0 - 3, 2), (2, h0 - 3), (w0 - 3, h0 - 3))]
+    corners = [
+        rgb.getpixel((x, y))
+        for x, y in ((2, 2), (w0 - 3, 2), (2, h0 - 3), (w0 - 3, h0 - 3))
+    ]
     if max(abs(c[i] - corners[0][i]) for c in corners for i in range(3)) > 22:
         return image
     bg = Image.new("RGB", (w0, h0), corners[0])
-    diff = ImageChops.difference(rgb, bg).convert("L").point(lambda p: 255 if p > 18 else 0)
+    diff = (
+        ImageChops.difference(rgb, bg)
+        .convert("L")
+        .point(lambda p: 255 if p > 18 else 0)
+    )
     bbox = diff.getbbox()
     if bbox is None:
         return image
@@ -459,7 +489,14 @@ def _trim_figure_margin(image: Image.Image) -> Image.Image:
         return image
     pad_x = max(6, int(cw * 0.03))
     pad_y = max(6, int(ch * 0.03))
-    return image.crop((max(0, x0 - pad_x), max(0, y0 - pad_y), min(w0, x1 + pad_x), min(h0, y1 + pad_y)))
+    return image.crop(
+        (
+            max(0, x0 - pad_x),
+            max(0, y0 - pad_y),
+            min(w0, x1 + pad_x),
+            min(h0, y1 + pad_y),
+        )
+    )
 
 
 def _pdf_vector_diagram_score(page: Any) -> int:
@@ -488,6 +525,7 @@ def _pdf_vector_diagram_score(page: Any) -> int:
     if diags == 0 and len(page.get_text().strip()) > 5500:
         return 0
     return diags * 10 + curves + min(boxes, 40)
+
 
 def _crop_pdf_vector_cluster(page: Any) -> Image.Image | None:
     """Tightly crop the densest scientific vector-drawing cluster on a PDF page."""
@@ -623,9 +661,7 @@ def _scan_pdf_embedded_figures(
     return best
 
 
-def _best_pdf_vector_page(
-    doc: Any, start: int, stop: int
-) -> tuple[int, int] | None:
+def _best_pdf_vector_page(doc: Any, start: int, stop: int) -> tuple[int, int] | None:
     """Return the highest-scoring vector diagram page in a zero-based window."""
     page_count = int(getattr(doc, "page_count", 0) or 0)
     if page_count:
@@ -681,9 +717,12 @@ def select_cover_figure(
             continue
 
     ordered = [
-        p for p in sorted(resources.images, key=natural_image_sort_key)[:64]
-        if PDF_FIGURE_MIN_BYTES <= p.stat().st_size <= PDF_FIGURE_MAX_BYTES
+        p
+        for p in sorted(resources.images, key=natural_image_sort_key)[:64]
+        if not is_generated_work_media(p)
+        and PDF_FIGURE_MIN_BYTES <= p.stat().st_size <= PDF_FIGURE_MAX_BYTES
     ]
+
     # Reject repeated watermarks/banners/logos appearing 3+ times inside multi-figure decks.
     size_counts: dict[int, int] = {}
     for p in ordered:
@@ -733,7 +772,9 @@ def select_cover_figure(
             + (6.0 if is_clean_diagram else 3.0 if is_rich_art else 0.0)
         )
         if page_num == 1 and w0 >= 500 and h0 >= 380 and aspect < 2.2 and sz >= 22_000:
-            if (is_clean_diagram and st["top1"] < 0.92 and st["edge"] >= 6.0) or is_rich_art:
+            if (
+                is_clean_diagram and st["top1"] < 0.92 and st["edge"] >= 6.0
+            ) or is_rich_art:
                 score += 12.0
         candidates.append((score, image_path))
         if (
@@ -822,6 +863,8 @@ def select_cover_figure(
                 doc.close()
 
     return None, "STRUCTURAL SUMMARY", ""
+
+
 def _draw_domain_motif_pil(
     draw: ImageDraw.ImageDraw,
     motif: str,
@@ -841,18 +884,32 @@ def _draw_domain_motif_pil(
             draw.ellipse((px - 4, py - 4, px + 4, py + 4), fill=accent1)
     elif motif == "shield":
         draw.polygon(
-            [(cx, cy - 40), (cx + 34, cy - 22), (cx + 26, cy + 20), (cx, cy + 42), (cx - 26, cy + 20), (cx - 34, cy - 22)],
+            [
+                (cx, cy - 40),
+                (cx + 34, cy - 22),
+                (cx + 26, cy + 20),
+                (cx, cy + 42),
+                (cx - 26, cy + 20),
+                (cx - 34, cy - 22),
+            ],
             outline=accent1,
             width=2,
         )
-        draw.polygon([(cx, cy - 22), (cx + 18, cy), (cx, cy + 22), (cx - 18, cy)], outline=accent2, width=1)
+        draw.polygon(
+            [(cx, cy - 22), (cx + 18, cy), (cx, cy + 22), (cx - 18, cy)],
+            outline=accent2,
+            width=1,
+        )
         draw.ellipse((cx - 4, cy - 4, cx + 4, cy + 4), fill=accent1)
     elif motif == "colony":
         import math
 
         for rad, col in ((34, accent2), (18, accent1)):
             pts = [
-                (cx + rad * math.cos(math.radians(60 * k + 30)), cy + rad * math.sin(math.radians(60 * k + 30)))
+                (
+                    cx + rad * math.cos(math.radians(60 * k + 30)),
+                    cy + rad * math.sin(math.radians(60 * k + 30)),
+                )
                 for k in range(6)
             ]
             draw.polygon(pts, outline=col, width=2 if rad == 34 else 1)
@@ -864,12 +921,24 @@ def _draw_domain_motif_pil(
     elif motif == "stack":
         for i, off in enumerate((-26, -4, 18)):
             col = accent1 if i == 1 else accent2 if i == 0 else dim
-            draw.rectangle((cx - 38, cy + off, cx + 38, cy + off + 14), outline=col, width=2 if i < 2 else 1)
+            draw.rectangle(
+                (cx - 38, cy + off, cx + 38, cy + off + 14),
+                outline=col,
+                width=2 if i < 2 else 1,
+            )
         draw.line([(cx, cy - 36), (cx, cy + 38)], fill=accent1, width=1)
     elif motif == "tetra":
         draw.ellipse((cx - 42, cy - 42, cx + 42, cy + 42), outline=dim, width=1)
-        draw.polygon([(cx, cy - 38), (cx + 33, cy + 19), (cx - 33, cy + 19)], outline=accent2, width=2)
-        draw.polygon([(cx, cy + 38), (cx + 33, cy - 19), (cx - 33, cy - 19)], outline=accent1, width=1)
+        draw.polygon(
+            [(cx, cy - 38), (cx + 33, cy + 19), (cx - 33, cy + 19)],
+            outline=accent2,
+            width=2,
+        )
+        draw.polygon(
+            [(cx, cy + 38), (cx + 33, cy - 19), (cx - 33, cy - 19)],
+            outline=accent1,
+            width=1,
+        )
         draw.ellipse((cx - 3, cy - 3, cx + 3, cy + 3), fill=accent1)
     elif motif == "helix":
         import math
@@ -890,7 +959,9 @@ def _draw_domain_motif_pil(
         heights = (14, 28, 36, 22, 32, 16)
         for bx, bh in zip(bars, heights):
             col = accent1 if bh >= 28 else accent2
-            draw.rectangle((cx + bx - 3, cy - bh // 2, cx + bx + 3, cy + bh // 2), fill=col)
+            draw.rectangle(
+                (cx + bx - 3, cy - bh // 2, cx + bx + 3, cy + bh // 2), fill=col
+            )
         draw.line([(cx - 36, cy + 28), (cx + 36, cy + 28)], fill=dim, width=1)
     elif motif == "ring":
         import math
@@ -909,7 +980,9 @@ def _draw_domain_motif_pil(
         draw.ellipse((cx - 5, cy - 5, cx + 5, cy + 5), fill=accent1)
 
 
-def _verified_anchor_count(work: dict, resources: PaperResources, source_repo: str) -> int:
+def _verified_anchor_count(
+    work: dict, resources: PaperResources, source_repo: str
+) -> int:
     count = 1  # canonical work page
     if work.get("doi"):
         count += 1
@@ -919,7 +992,10 @@ def _verified_anchor_count(work: dict, resources: PaperResources, source_repo: s
         count += 1
     if resources.full_text:
         count += 1
-    if "arxiv" in str(work.get("doi") or "").lower() or "arxiv.org" in str(work.get("url") or "").lower():
+    if (
+        "arxiv" in str(work.get("doi") or "").lower()
+        or "arxiv.org" in str(work.get("url") or "").lower()
+    ):
         count += 1
     return count
 
@@ -1045,7 +1121,9 @@ def render_work_cover_webp(
         my0 = zy0 + (zh - 18 - mh) // 2
         mx1, my1 = mx0 + mw, my0 + mh
         bg_fill = (246, 244, 238) if _is_light_image(src) else (18, 17, 15)
-        draw.rectangle((mx0, my0, mx1, my1), fill=bg_fill, outline=(72, 67, 60), width=1)
+        draw.rectangle(
+            (mx0, my0, mx1, my1), fill=bg_fill, outline=(72, 67, 60), width=1
+        )
         ox, oy = mx0 + pad, my0 + pad
         if src.mode == "RGBA":
             bg_rgba = Image.new("RGBA", src.size, (*bg_fill, 255))
@@ -1063,7 +1141,9 @@ def render_work_cover_webp(
         draw.text((mx0 + 5, my1 + 5), source_kind, font=f_chip, fill=(244, 241, 234))
     else:
         rx0, ry0, rx1, ry1 = 294, 20, W - 14, H - 20
-        draw.rectangle((rx0, ry0, rx1, ry1), fill=(18, 16, 15), outline=(56, 51, 45), width=1)
+        draw.rectangle(
+            (rx0, ry0, rx1, ry1), fill=(18, 16, 15), outline=(56, 51, 45), width=1
+        )
         draw.rectangle((rx0, ry0, rx1, ry0 + 3), fill=accent1)
         cx = (rx0 + rx1) // 2
 
@@ -1077,7 +1157,9 @@ def render_work_cover_webp(
             draw.text((cx - hw // 2, ry0 + 12), hdr, font=f_chip, fill=accent1)
             chart_x0, chart_x1 = rx0 + 14, rx1 - 14
             base_y, max_h = ry0 + 132, 86
-            draw.line([(chart_x0, base_y), (chart_x1, base_y)], fill=(64, 59, 53), width=1)
+            draw.line(
+                [(chart_x0, base_y), (chart_x1, base_y)], fill=(64, 59, 53), width=1
+            )
             step = (chart_x1 - chart_x0) / max(1, len(yr_items))
             bar_w = max(8, int(step * 0.62))
             for idx_y, (yr_s, cnt) in enumerate(yr_items):
@@ -1087,10 +1169,20 @@ def render_work_cover_webp(
                 draw.rectangle((bx, base_y - bh, bx + bar_w, base_y), fill=col)
                 clbl = str(cnt)
                 cw_b = draw.textbbox((0, 0), clbl, font=f_chip)[2]
-                draw.text((bx + (bar_w - cw_b) // 2, base_y - bh - 12), clbl, font=f_chip, fill=(212, 206, 194))
+                draw.text(
+                    (bx + (bar_w - cw_b) // 2, base_y - bh - 12),
+                    clbl,
+                    font=f_chip,
+                    fill=(212, 206, 194),
+                )
                 ylbl = yr_s[-2:]
                 yw_b = draw.textbbox((0, 0), ylbl, font=f_chip)[2]
-                draw.text((bx + (bar_w - yw_b) // 2, base_y + 4), ylbl, font=f_chip, fill=(148, 143, 132))
+                draw.text(
+                    (bx + (bar_w - yw_b) // 2, base_y + 4),
+                    ylbl,
+                    font=f_chip,
+                    fill=(148, 143, 132),
+                )
             stats_rows = [
                 f"{series_summary['span_start'][:4]}–{series_summary['span_end'][:4]} · {tr_count} {'TRANSCRIPT' if tr_count == 1 else 'TRANSCRIPTS'}",
                 "VERIFIED VIDEO SERIES",
@@ -1103,10 +1195,16 @@ def render_work_cover_webp(
             n_f = len(enrichment.get("findings", []))
             n_rel = len(work.get("related", []))
             anchors = _verified_anchor_count(work, resources, source_repo_url)
-            abs_words = len(abstract_display_text(enrichment.get("abstract", "")).split())
+            abs_words = len(
+                abstract_display_text(enrichment.get("abstract", "")).split()
+            )
             # Compact quantitative completeness meters inside structural panel
             bars = [
-                ("ABS", min(1.0, abs_words / 180.0), accent1 if abs_words else (64, 59, 53)),
+                (
+                    "ABS",
+                    min(1.0, abs_words / 180.0),
+                    accent1 if abs_words else (64, 59, 53),
+                ),
                 ("ANC", min(1.0, anchors / 5.0), accent2),
                 ("REL", min(1.0, n_rel / 6.0), accent2 if n_rel else (64, 59, 53)),
                 ("TXT", 1.0 if work.get("has_full_text") else 0.0, accent1),
@@ -1115,9 +1213,13 @@ def render_work_cover_webp(
             bar_track_x0, bar_track_x1 = rx0 + 44, rx1 - 14
             for lbl_b, frac_b, col_b in bars:
                 draw.text((rx0 + 12, by - 1), lbl_b, font=f_chip, fill=(158, 152, 142))
-                draw.rectangle((bar_track_x0, by + 2, bar_track_x1, by + 7), fill=(32, 29, 26))
+                draw.rectangle(
+                    (bar_track_x0, by + 2, bar_track_x1, by + 7), fill=(32, 29, 26)
+                )
                 if frac_b > 0:
-                    fill_x = bar_track_x0 + max(4, int((bar_track_x1 - bar_track_x0) * frac_b))
+                    fill_x = bar_track_x0 + max(
+                        4, int((bar_track_x1 - bar_track_x0) * frac_b)
+                    )
                     draw.rectangle((bar_track_x0, by + 2, fill_x, by + 7), fill=col_b)
                 by += 13
             if n_m or n_f:
@@ -1127,15 +1229,22 @@ def render_work_cover_webp(
                     "FULL TEXT" if work.get("has_full_text") else "METADATA CURATED",
                 ]
             else:
-                row1 = f"ABSTRACT {abs_words}W" if abs_words else str(work.get("type", "WORK")).upper()
+                row1 = (
+                    f"ABSTRACT {abs_words}W"
+                    if abs_words
+                    else str(work.get("type", "WORK")).upper()
+                )
                 stats_rows = [
                     row1,
                     f"ANCHORS {anchors} · RELATED {n_rel}",
-                    work.get("license") or ("OPEN TEXT" if work.get("has_full_text") else "CATALOG ENTRY"),
+                    work.get("license")
+                    or ("OPEN TEXT" if work.get("has_full_text") else "CATALOG ENTRY"),
                 ]
             sy = ry0 + 154
         for row_txt in stats_rows:
-            clipped = _wrap_pil_lines(draw, str(row_txt)[:26], f_chip, rx1 - rx0 - 16, 1)[0]
+            clipped = _wrap_pil_lines(
+                draw, str(row_txt)[:26], f_chip, rx1 - rx0 - 16, 1
+            )[0]
             tw = draw.textbbox((0, 0), clipped, font=f_chip)[2]
             draw.text((cx - tw // 2, sy), clipped, font=f_chip, fill=(207, 201, 189))
             sy += 16
@@ -1215,7 +1324,9 @@ def render_work_og_jpeg(
     )
 
     y = 88
-    for line in _wrap_pil_lines(draw, str(work.get("title") or "Work"), f_title, text_w, 4):
+    for line in _wrap_pil_lines(
+        draw, str(work.get("title") or "Work"), f_title, text_w, 4
+    ):
         draw.text((text_x, y), line, font=f_title, fill=(244, 241, 234))
         y += 54
     y = max(y + 16, 330)
@@ -1246,7 +1357,9 @@ def render_work_og_jpeg(
         draw.text((text_x, py), line, font=f_small, fill=(212, 206, 194))
         py += 24
     footer = f"danielarifriedman.com · #{work.get('num', '-')} · {work.get('year', '')}"
-    draw.text((text_x, H - 44), _clip_chars(footer, 62), font=f_small, fill=(134, 129, 120))
+    draw.text(
+        (text_x, H - 44), _clip_chars(footer, 62), font=f_small, fill=(134, 129, 120)
+    )
 
     panel_x0, panel_y0 = 720, 48
     panel_x1, panel_y1 = W - 40, H - 48
@@ -1274,7 +1387,9 @@ def render_work_og_jpeg(
         fy0 = panel_y0 + (panel_h - frame_h) // 2
         fx1, fy1 = fx0 + frame_w, fy0 + frame_h
         bg_fill = (246, 244, 238) if _is_light_image(src) else (18, 17, 15)
-        draw.rectangle((fx0, fy0, fx1, fy1), fill=bg_fill, outline=(72, 67, 60), width=2)
+        draw.rectangle(
+            (fx0, fy0, fx1, fy1), fill=bg_fill, outline=(72, 67, 60), width=2
+        )
         ox, oy = fx0 + pad, fy0 + pad
         if src.mode == "RGBA":
             bg_rgba = Image.new("RGBA", src.size, (*bg_fill, 255))
@@ -1289,7 +1404,9 @@ def render_work_og_jpeg(
             outline=accent1,
             width=1,
         )
-        draw.text((panel_x0 + 19, panel_y1 - 34), badge, font=f_label, fill=(244, 241, 234))
+        draw.text(
+            (panel_x0 + 19, panel_y1 - 34), badge, font=f_label, fill=(244, 241, 234)
+        )
     else:
         cx = (panel_x0 + panel_x1) // 2
         if series_summary is not None and series_summary.get("yearly_counts"):
@@ -1304,7 +1421,9 @@ def render_work_og_jpeg(
             max_bar_h = 260
             step = (chart_x1 - chart_x0) / max(1, len(items))
             bar_w = max(16, int(step * 0.58))
-            draw.line([(chart_x0, base_y), (chart_x1, base_y)], fill=(64, 59, 53), width=2)
+            draw.line(
+                [(chart_x0, base_y), (chart_x1, base_y)], fill=(64, 59, 53), width=2
+            )
             for index, (year_label, count) in enumerate(items):
                 bx = int(chart_x0 + index * step + (step - bar_w) / 2)
                 bh = max(6, int((count / max_count) * max_bar_h))
@@ -1338,9 +1457,9 @@ def render_work_og_jpeg(
                 abstract_display_text(enrichment.get("abstract", "")).split()
             )
             rows = [
-                f"ABSTRACT {abstract_words} WORDS" if abstract_words else str(
-                    work.get("type") or "WORK"
-                ).upper(),
+                f"ABSTRACT {abstract_words} WORDS"
+                if abstract_words
+                else str(work.get("type") or "WORK").upper(),
                 f"METHODS {methods} · FINDINGS {findings}",
                 f"ANCHORS {anchors} · RELATED {related}",
                 "FULL TEXT" if work.get("has_full_text") else "CATALOG ENTRY",
@@ -1482,7 +1601,9 @@ def _split_sentences(text: str, limit: int = 3) -> list[str]:
     clean = " ".join(str(text or "").split()).strip()
     if not clean:
         return []
-    raw_parts = re.split(r"(?<![A-Z]\.)(?<!\b[A-Z]\.[A-Z]\.)(?<=[.!?])\s+(?![A-Z]\.)", clean)
+    raw_parts = re.split(
+        r"(?<![A-Z]\.)(?<!\b[A-Z]\.[A-Z]\.)(?<=[.!?])\s+(?![A-Z]\.)", clean
+    )
     merged: list[str] = []
     for part in raw_parts:
         frag = part.strip()
@@ -1533,12 +1654,20 @@ def render_graphical_abstract_svg(
     )
     col1_rows: list[tuple[str, list[str]]] = [
         ("CONTRIBUTORS", _wrap_svg_lines(author_str, 34, 2)),
-        ("VENUE & YEAR", [_clip_chars(f"{work.get('venue') or 'Archive'} ({work['year']})", 34)]),
+        (
+            "VENUE & YEAR",
+            [_clip_chars(f"{work.get('venue') or 'Archive'} ({work['year']})", 34)],
+        ),
     ]
     if work.get("doi"):
         col1_rows.append(("IDENTIFIER", [_clip_chars(work["doi"], 34)]))
     elif source_repo_url:
-        col1_rows.append(("REPOSITORY", [_clip_chars(source_repo_url.removeprefix("https://github.com/"), 34)]))
+        col1_rows.append(
+            (
+                "REPOSITORY",
+                [_clip_chars(source_repo_url.removeprefix("https://github.com/"), 34)],
+            )
+        )
     else:
         col1_rows.append(("KEY", [_clip_chars(key, 34)]))
 
@@ -1556,17 +1685,28 @@ def render_graphical_abstract_svg(
         tr_n = int(series_summary["transcript_count"])
         tr_word = "transcript" if tr_n == 1 else "transcripts"
         col2_cards = [
-            [f"{series_summary['count']} episodes · {series_summary['span_start']} to {series_summary['span_end']}"],
+            [
+                f"{series_summary['count']} episodes · {series_summary['span_start']} to {series_summary['span_end']}"
+            ],
             [f"{tr_n} bundled {tr_word} · {len(series_bars)} active years"],
         ]
     else:
         col2_head = "02 / ARCHIVE SCOPE"
         col2_cards = [
-            [_clip_chars(f"{work.get('type', 'Work')} in {work.get('domain_name', 'Catalog')}", 38)],
+            [
+                _clip_chars(
+                    f"{work.get('type', 'Work')} in {work.get('domain_name', 'Catalog')}",
+                    38,
+                )
+            ],
             [
                 "Source text extracted locally"
                 if resources.full_text
-                else ("Remote PDF archive linked" if resources.remote_primary_pdf else "Metadata catalog projection")
+                else (
+                    "Remote PDF archive linked"
+                    if resources.remote_primary_pdf
+                    else "Metadata catalog projection"
+                )
             ],
             [
                 _clip_chars(f"Software: {work['_catalog_software'][0][0]}", 38)
@@ -1597,7 +1737,9 @@ def render_graphical_abstract_svg(
         ]
 
     # Bottom verified ecosystem strip
-    has_pdf = bool(resources.primary_pdf_url or resources.pdfs or resources.release_pdfs)
+    has_pdf = bool(
+        resources.primary_pdf_url or resources.pdfs or resources.release_pdfs
+    )
     has_figs = bool(resources.images or software_figures)
     has_sw = bool(source_repo_url or work.get("_catalog_software"))
     doi_str = str(work.get("doi") or "")
@@ -1644,7 +1786,11 @@ def render_graphical_abstract_svg(
         '<rect x="704" y="15" width="198" height="22" class="gbb"/>',
         f'<text x="803" y="30" class="gbt">{h(prov_badge)}</text>',
         f'<text x="58" y="51" class="gt">{h(title_lines[0])}</text>',
-        (f'<text x="58" y="69" class="gt">{h(title_lines[1])}</text>' if has_two_titles else ""),
+        (
+            f'<text x="58" y="69" class="gt">{h(title_lines[1])}</text>'
+            if has_two_titles
+            else ""
+        ),
         f'<line x1="18" y1="{hdr_rule_y}" x2="902" y2="{hdr_rule_y}" class="gr"/>',
         f'<rect x="18" y="{panel_y}" width="248" height="{panel_h}" class="gpn"/>',
         f'<text x="30" y="{panel_y + 19}" class="gch">01 / CONTEXT &amp; FRAMING</text>',
@@ -1680,7 +1826,9 @@ def render_graphical_abstract_svg(
                 kx = 30
                 ky += 22
             parts.append(f'<rect x="{kx}" y="{ky}" width="{w_chip}" height="18"/>')
-            parts.append(f'<text x="{kx + w_chip // 2}" y="{ky + 12}">{h(label)}</text>')
+            parts.append(
+                f'<text x="{kx + w_chip // 2}" y="{ky + 12}">{h(label)}</text>'
+            )
             kx += w_chip + 6
         parts.append("</g>")
 
@@ -1695,7 +1843,9 @@ def render_graphical_abstract_svg(
         # Yearly episode bar chart inside Column 2
         chart_x0, chart_w, chart_y_base, chart_h = 308, 262, panel_y + panel_h - 24, 94
         max_val = max((cnt for _, cnt in series_bars), default=1)
-        parts.append(f'<line x1="{chart_x0}" y1="{chart_y_base}" x2="{chart_x0 + chart_w}" y2="{chart_y_base}" class="gr"/>')
+        parts.append(
+            f'<line x1="{chart_x0}" y1="{chart_y_base}" x2="{chart_x0 + chart_w}" y2="{chart_y_base}" class="gr"/>'
+        )
         step = chart_w / max(1, len(series_bars))
         bw_svg = max(14, int(step * 0.56))
         for idx_b, (yr_str, cnt_val) in enumerate(series_bars):
@@ -1703,10 +1853,16 @@ def render_graphical_abstract_svg(
             bh = max(4, int((cnt_val / max_val) * chart_h))
             by = chart_y_base - bh
             if idx_b == len(series_bars) - 1:
-                parts.append(f'<rect x="{bx}" y="{by}" width="{bw_svg}" height="{bh}" class="gab"/>')
+                parts.append(
+                    f'<rect x="{bx}" y="{by}" width="{bw_svg}" height="{bh}" class="gab"/>'
+                )
             else:
-                parts.append(f'<rect x="{bx}" y="{by}" width="{bw_svg}" height="{bh}" class="gbb"/>')
-            parts.append(f'<text x="{bx + bw_svg // 2}" y="{chart_y_base + 13}" class="l" text-anchor="middle">{h(yr_str)}</text>')
+                parts.append(
+                    f'<rect x="{bx}" y="{by}" width="{bw_svg}" height="{bh}" class="gbb"/>'
+                )
+            parts.append(
+                f'<text x="{bx + bw_svg // 2}" y="{chart_y_base + 13}" class="l" text-anchor="middle">{h(yr_str)}</text>'
+            )
         col_specs = ((624, 266, col3_cards),)
     else:
         col_specs = ((302, 274, col2_cards), (624, 266, col3_cards))
@@ -1724,7 +1880,9 @@ def render_graphical_abstract_svg(
             ry += card_h + 6
     parts.append("</g>")
 
-    parts.append(f'<line x1="18" y1="{bot_rule_y}" x2="902" y2="{bot_rule_y}" class="gr"/>')
+    parts.append(
+        f'<line x1="18" y1="{bot_rule_y}" x2="902" y2="{bot_rule_y}" class="gr"/>'
+    )
     parts.append('<g class="gp">')
     px = 18
     for label, active in pills:
@@ -1732,8 +1890,12 @@ def render_graphical_abstract_svg(
         if px + pw > 904:
             break
         st = "on" if active else "off"
-        parts.append(f'<rect x="{px}" y="{pill_y}" width="{pw}" height="22" class="{st}"/>')
-        parts.append(f'<text x="{px + pw // 2}" y="{pill_y + 15}" class="{st}">{h(label)}</text>')
+        parts.append(
+            f'<rect x="{px}" y="{pill_y}" width="{pw}" height="22" class="{st}"/>'
+        )
+        parts.append(
+            f'<text x="{px + pw // 2}" y="{pill_y + 15}" class="{st}">{h(label)}</text>'
+        )
         px += pw + 8
     parts.append("</g>")
 

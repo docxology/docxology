@@ -1,0 +1,7 @@
+Structuring the Information Commons: Open Standards and Cognitive Security
+
+An edited volume examining open standards and cognitive security for structuring the information commons.
+
+Implication: The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing.
+
+Paper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html

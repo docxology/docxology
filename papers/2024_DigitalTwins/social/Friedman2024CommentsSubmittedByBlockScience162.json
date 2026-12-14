@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-13T23:57:06Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_DigitalTwins/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_DigitalTwins",
+    "pdf": "https://docxology.github.io/media/papers/2024_DigitalTwins/2024_DigitalTwins.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html"
+  },
+  "media": {
+    "attachments": [
+      "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-1.webp",
+      "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-2.webp",
+      "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-3.webp"
+    ],
+    "cover": null,
+    "highlights": [
+      {
+        "alt": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 — figure 1",
+        "caption": "Figure 1",
+        "path": "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 — figure 2",
+        "caption": "Figure 2",
+        "path": "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 — figure 3",
+        "caption": "Figure 3",
+        "path": "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-1.webp": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 — figure 1",
+      "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-2.webp": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 — figure 2",
+      "assets/work-figures/Friedman2024CommentsNationalDigitalTwins033-3.webp": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379 — figure 3"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#DigitalTwins",
+      "#ActiveInference",
+      "#GenerativeModels"
+    ],
+    "implications": "Implication: The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Comments%20Submitted%20by%20BlockScience%2C%20University%20of%20Washington%20APL%20Information%20Risk%20and%20Synthetic%20Intelligence%20Research%20Initiative%20%28IRSIRI%29%2C%20Cognitive%20Security%20and%20Education%20Forum%20%28COGSEC%29%2C%20and%20the%20Active%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024CommentsSubmittedByBlockScience162.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024CommentsSubmittedByBlockScience162.html",
+      "x": "https://twitter.com/intent/tweet?text=Comments%20Submitted%20by%20BlockScience%2C%20University%20of%20Washington%20APL%20Information%20Risk%20and%20Synthetic%20Intelligence%20Research%20Initiative%20%28IRSIRI%29%2C%20Cognitive%20Security%20and%20Education%20Forum%20%28COGSEC%29%2C%20and%20the%20Active%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024CommentsSubmittedByBlockScience162.html"
+    },
+    "platforms": {
+      "bluesky": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active…\n\nhttps://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html",
+      "linkedin": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379\n\nDigital Twins are useful enough to be dangerous. US Government Agency interest in funding and facilitating research, development, engineering, and implementation of Digital Twins (alongside factors related to their safe implementation) is therefore both reassuring and urgently necessary. Factors such as trustworthiness, reliability, interoperability, stability, sustainability, and responsible use must be addressed now, as there may not be another opportunity to do so before mass proliferation. If these factors can be adequately addressed, Digital Twins hold the potential to integrate physical and digital space – sparking a renaissance of capability exploration that will expand the horizons of research and commerce.\n\nImplication: The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused.\n\nPaper: https://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html",
+      "mastodon": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D…\n\nPaper: https://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html",
+      "x": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC),…\n\nhttps://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html"
+    },
+    "post": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379\n\nDigital Twins are useful enough to be dangerous. US Government Agency interest in funding and facilitating research, development, engineering, and implementation of Digital Twins (alongside factors related to their safe implementation) is therefore both reassuring and urgently necessary.\n\nImplication: The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused.\n\nPaper: https://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html",
+    "short_post": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active…\n\nhttps://danielarifriedman.com/works/Friedman2024CommentsSubmittedByBlockScience162.html",
+    "summary": "Digital Twins are useful enough to be dangerous. US Government Agency interest in funding and facilitating research, development, engineering, and implementation of Digital Twins (alongside factors related to their safe implementation) is therefore both reassuring and urgently necessary. Factors such as trustworthiness, reliability, interoperability, stability, sustainability, and responsible use must be addressed now, as there may not be another opportunity to do so before mass proliferation. If these factors can be adequately addressed, Digital Twins hold the potential to integrate physical and digital space – sparking a renaissance of capability exploration that will expand the horizons of research and commerce."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused.",
+      "They argue a Digital Twin can never perfectly map its physical counterpart and that the cyber-physical gap inevitably grows over time.",
+      "They argue the functional surface of a cyber-physical system is essentially indistinguishable from its threat surface.",
+      "They recommend treating common data and reference management as critical infrastructure for Digital Twin ecosystems.",
+      "They recommend treating cognitive security of Digital Twin interfaces as equally important to cyber- and network-security in the research portfolio."
+    ],
+    "keywords": [
+      "digital twins",
+      "Active Inference",
+      "generative models",
+      "predictive processing",
+      "cyber-physical systems",
+      "simulation"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Cordes, RJ"
+    ],
+    "citation_key": "Friedman2024CommentsSubmittedByBlockScience162",
+    "doi": "10.5281/zenodo.13273682",
+    "doi_url": "https://doi.org/10.5281/zenodo.13273682",
+    "domain_name": "Cognitive Security",
+    "num": 162,
+    "title": "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2024
+  }
+}

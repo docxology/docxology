@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/policy_entanglement",
+    "full_text": "https://docxology.github.io/media/papers/2026_PolicyEntanglementActive/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_PolicyEntanglementActive",
+    "pdf": "https://docxology.github.io/media/papers/2026_PolicyEntanglementActive/Friedman_2026_Policy_ae7cdd62.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--policy_entanglement.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_PolicyEntanglementActive/images/cover.webp",
+      "papers/2026_PolicyEntanglementActive/images/highlight-1.webp",
+      "papers/2026_PolicyEntanglementActive/images/highlight-2.webp",
+      "papers/2026_PolicyEntanglementActive/images/highlight-3.webp",
+      "papers/2026_PolicyEntanglementActive/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary",
+      "caption": "Cover page",
+      "path": "papers/2026_PolicyEntanglementActive/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 26",
+        "caption": "Highlight figure · page 26",
+        "path": "papers/2026_PolicyEntanglementActive/images/highlight-1.webp",
+        "source_page": 26
+      },
+      {
+        "alt": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 27",
+        "caption": "Highlight figure · page 27",
+        "path": "papers/2026_PolicyEntanglementActive/images/highlight-2.webp",
+        "source_page": 27
+      },
+      {
+        "alt": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 28",
+        "caption": "Highlight figure · page 28",
+        "path": "papers/2026_PolicyEntanglementActive/images/highlight-3.webp",
+        "source_page": 28
+      },
+      {
+        "alt": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 29",
+        "caption": "Highlight figure · page 29",
+        "path": "papers/2026_PolicyEntanglementActive/images/highlight-4.webp",
+        "source_page": 29
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_PolicyEntanglementActive/images/cover.webp": "Cover page of Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary",
+      "papers/2026_PolicyEntanglementActive/images/highlight-1.webp": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 26",
+      "papers/2026_PolicyEntanglementActive/images/highlight-2.webp": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 27",
+      "papers/2026_PolicyEntanglementActive/images/highlight-3.webp": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 28",
+      "papers/2026_PolicyEntanglementActive/images/highlight-4.webp": "Figure from Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary, page 29"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#FreeEnergyPrinciple",
+      "#PolicyInference"
+    ],
+    "implications": "Implication: The central result is a free-energy decomposition into per-stream free energy, coupling preference terms, the coupling normalizer, and the information cost of leaving independence.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Policy%20Entanglement%20in%20Active%20Inference%3A%20A%20Coupling-Parameter%20Deformation%20Framework%20for%20Multi-Stream%20Policy%20Posterior%20Distributions%2C%20Machine-Checked%20and%20Simulated%20with%20a%20Typed%20Float%20Boundary%0A%0AActive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PolicyEntanglementActiveInference119.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PolicyEntanglementActiveInference119.html",
+      "x": "https://twitter.com/intent/tweet?text=Policy%20Entanglement%20in%20Active%20Inference%3A%20A%20Coupling-Parameter%20Deformation%20Framework%20for%20Multi-Stream%20Policy%20Posterior%20Distributions%2C%20Machine-Checked%20and%20Simulated%20with%20a%20Typed%20Float%20Boundary%0A%0AActive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PolicyEntanglementActiveInference119.html"
+    },
+    "platforms": {
+      "bluesky": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary\n\nActive…\n\nhttps://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html",
+      "linkedin": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary\n\nActive inference models often need to choose among several policy streams at once, for example streams tied to different effectors, sensory channels, agents, agents within a group, or planning horizons. Standard discrete active-inference implementations keep this manageable by treating those streams as independent, but that simplification removes the dependencies that make coordinated action possible. This manuscript introduces policy entanglement: a controlled deformation of the usual independent policy posterior by a scalar coupling strength and explicit compatibility and preference potentials. The construction preserves the finite active inference setting while making cross-stream dependence a first-class modeling object rather than an implicit artifact of the chosen factorization.\n\nImplication: The central result is a free-energy decomposition into per-stream free energy, coupling preference terms, the coupling normalizer, and the information cost of leaving independence.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html\n\nCode: https://github.com/ActiveInferenceInstitute/policy_entanglement",
+      "mastodon": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary\n\nActive inference models often need to choose among several policy streams at once, for example streams tied to different effectors,…\n\nPaper: https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html\n\nCode: https://github.com/ActiveInferenceInstitute/policy_entanglement",
+      "x": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float…\n\nhttps://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html"
+    },
+    "post": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary\n\nActive inference models often need to choose among several policy streams at once, for example streams tied to different effectors, sensory channels, agents, agents within a group, or planning horizons. Standard discrete active-inference implementations keep this manageable by treating those streams as independent, but that simplification removes the dependencies that make coordinated action possible. This manuscript introduces policy entanglement: a controlled deformation of the usual independent policy posterior by a scalar coupling strength and explicit compatibility and preference potentials.\n\nImplication: The central result is a free-energy decomposition into per-stream free energy, coupling preference terms, the coupling normalizer, and the information cost of leaving independence.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html\n\nCode: https://github.com/ActiveInferenceInstitute/policy_entanglement",
+    "short_post": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary\n\nActive…\n\nhttps://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html",
+    "summary": "Active inference models often need to choose among several policy streams at once, for example streams tied to different effectors, sensory channels, agents, agents within a group, or planning horizons. Standard discrete active-inference implementations keep this manageable by treating those streams as independent, but that simplification removes the dependencies that make coordinated action possible. This manuscript introduces policy entanglement: a controlled deformation of the usual independent policy posterior by a scalar coupling strength and explicit compatibility and preference potentials. The construction preserves the finite active inference setting while making cross-stream dependence a first-class modeling object rather than an implicit artifact of the chosen factorization."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The central result is a free-energy decomposition into per-stream free energy, coupling preference terms, the coupling normalizer, and the information cost of leaving independence.",
+      "The decomposition makes multi-information the explicit surcharge paid by a non-factorized policy posterior.",
+      "Mean-field active inference is recovered as the exact independent case, with other frameworks linked through stated posterior-factorization maps.",
+      "A verified Float-to-real error bridge for the numerical layer remains an explicitly open interface rather than an implied proof.",
+      "The author states the manuscript does not claim a neural, clinical, biological, or quantum implementation; Markov-blanket and tensor-network language is a scoped analogy."
+    ],
+    "keywords": [
+      "active inference",
+      "free energy principle",
+      "policy inference",
+      "mean-field",
+      "total correlation",
+      "information geometry",
+      "Schmidt rank",
+      "tensor networks",
+      "sophisticated inference",
+      "Lean theorem proving",
+      "machine-checked free-energy identity"
+    ],
+    "methods": [
+      "Coupling-parameter deformation of the independent policy posterior — Multi-stream policy posteriors are deformed away from the mean-field product by a scalar coupling strength plus compatibility and preference potentials.",
+      "Lean 4 formalization: Mathlib proof of the central identity plus stock-Lean boundary — MathlibProofs machine-checks the S01 free-energy identity with an axiom audit and negative controls; a stock-Lean fragment exposes a 21-row theorem surface as typed contracts.",
+      "pymdp/NumPy POMDP simulations of coupled policy ensembles — Simulations sweep coupled ensembles, run short and long rollouts, check the projection identity, and produce free-energy, entropy, total-correlation, robustness, and adversarial sidecars.",
+      "Interval brackets on Float residuals for the K=2 decomposition sweep — Conservative interval brackets check that Float-pipeline residuals fall within a widened high-precision envelope, without counting this as a proof.",
+      "Claim-strength ledger separating exact, parametric, numerical, and analogical claims — Connections to prior frameworks are tagged as exact recoveries, parameterized embeddings, numerical witnesses, or structural analogies."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/policy_entanglement"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026PolicyEntanglementActiveInference119",
+    "doi": "10.5281/zenodo.20418904",
+    "doi_url": "https://doi.org/10.5281/zenodo.20418904",
+    "domain_name": "Computational",
+    "num": 119,
+    "title": "Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

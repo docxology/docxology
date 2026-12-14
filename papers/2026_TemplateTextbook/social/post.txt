@@ -1,0 +1,9 @@
+The Template Textbook
+
+A modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.
+
+Implication: The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html
+
+Code: https://github.com/docxology/template_textbook

@@ -1,0 +1,9 @@
+antropy: native multidimensional entropy and configurable complexity analysis
+
+antropy v0.3.1 provides typed, configurable entropy and complexity methods for native multidimensional data, including high-dimensional sample entropy (HDSE), related local-template estimators, probability and dependence measures, ordinal measures, FFT/SVD entropy, resource planning and whole-observation inference. This software archive includes reproducible synthetic experiments, prospective power and null-calibration studies, tests, documentation, configuration plans, provenance and the methods manuscript rendered through the pinned docxology/template pipeline. Synthetic demonstrations do not establish biological sample sizes or reproduce the original HDSE paper’s empirical results.
+
+Implication: Native spatial HDSE and row-major flattened sample entropy differ systematically because their template feature counts and extension geometries differ rather than merely reflecting flattening.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html
+
+Code: https://github.com/docxology/antropy

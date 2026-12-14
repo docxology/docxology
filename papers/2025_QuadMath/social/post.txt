@@ -1,0 +1,9 @@
+QuadMath: An Analytical Review of 4D and Quadray Coordinates
+
+We review a unified analytical framework for four dimensional (4D) modeling and Quadray coordinates, synthesizing geometric foundations, optimization on tetrahedral lattices, and information geometry. Building on R Buckminster Fuller’s Synergetics and the Quadray coordinate system, with extensive reference to Kirby Urner’s computational implementations across multiple programming languages (see the comprehensive 4dsolutions ecosystem including Python, Rust, Clojure, and POV-Ray implementations), we review how integer lattice constraints yield integer volume quantization of tetrahedral simplexes, creating discrete “energy levels” that regularize optimization and enable integer-based optimization.
+
+Implication: The review describes how integer lattice constraints quantize tetrahedral simplex volumes into discrete 'energy levels' that regularize optimization.
+
+Paper: https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html
+
+Code: https://github.com/docxology/QuadMath

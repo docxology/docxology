@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2022_SystematicLiteratureAnalysis/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_SystematicLiteratureAnalysis",
+    "pdf": "https://docxology.github.io/media/papers/2022_SystematicLiteratureAnalysis/2022_SystematicLiteratureAnalysis.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2022_SystematicLiteratureAnalysis/images/cover.webp",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-1.webp",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-2.webp",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-3.webp",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The Free Energy Principle & Active Inference: a Systematic Literature Analysis",
+      "caption": "Cover page",
+      "path": "papers/2022_SystematicLiteratureAnalysis/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2022_SystematicLiteratureAnalysis/images/highlight-1.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2022_SystematicLiteratureAnalysis/images/highlight-2.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 8",
+        "caption": "Highlight figure · page 8",
+        "path": "papers/2022_SystematicLiteratureAnalysis/images/highlight-3.webp",
+        "source_page": 8
+      },
+      {
+        "alt": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2022_SystematicLiteratureAnalysis/images/highlight-4.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2022_SystematicLiteratureAnalysis/images/cover.webp": "Cover page of The Free Energy Principle & Active Inference: a Systematic Literature Analysis",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-1.webp": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 4",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-2.webp": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 6",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-3.webp": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 8",
+      "papers/2022_SystematicLiteratureAnalysis/images/highlight-4.webp": "Figure from The Free Energy Principle & Active Inference: a Systematic Literature Analysis, page 9"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#SystematicLiteratureAnalysis",
+      "#FreeEnergyPrinciple",
+      "#KarlFriston"
+    ],
+    "implications": "Implication: From the larger FEP/ActInf citation corpus, the analysis focused on an initial set of 237 open-access papers obtained via PubMed.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Free%20Energy%20Principle%20%26%20Active%20Inference%3A%20a%20Systematic%20Literature%20Analysis%0A%0AHere%20we%20perform%20a%20literature%20analysis%20of%20publications%20in%20scientific%20literature%20using%20the%20term%20%E2%80%9CFree%20Energy%20Principle%E2%80%9D%20or%20%E2%80%9CActive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FreeEnergyPrincipleActive073.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FreeEnergyPrincipleActive073.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20Free%20Energy%20Principle%20%26%20Active%20Inference%3A%20a%20Systematic%20Literature%20Analysis%0A%0AHere%20we%20perform%20a%20literature%20analysis%20of%20publications%20in%20scientific%20literature%20using%20the%20term%20%E2%80%9CFree%20Energy%20Principle%E2%80%9D%20or%20%E2%80%9CActive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022FreeEnergyPrincipleActive073.html"
+    },
+    "platforms": {
+      "bluesky": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis\n\nHere we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active…\n\nhttps://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html",
+      "linkedin": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis\n\nHere we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston. For a subset of papers with accessible full texts, we performed manual annotation (related to structural, visual, and mathematical features) and automated analyses (related to the terms in the Active Inference Institute’s Active Inference Ontology). The initial analysis here, at the scale of thousands of citations and hundreds of annotated papers, is presented as a first step towards the development of systems which could: Encompass increased scope of relevant works, including non-textual Integrate multiple forms of annotation and participation Facilitate integration of manual and artificial contributions Feature richer interfaces for use in learning & research Address field-specific local questions and provide transferable approaches Speak to broader questions in the history and philosophy of science This project is maintained by the Active Inference Institute. This project has an interactive Coda site and a Github repository.\n\nImplication: From the larger FEP/ActInf citation corpus, the analysis focused on an initial set of 237 open-access papers obtained via PubMed.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html",
+      "mastodon": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis\n\nHere we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html",
+      "x": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis\n\nHere we perform a literature analysis of publications in scientific literature using the term “Free Energy…\n\nhttps://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html"
+    },
+    "post": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis\n\nHere we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston. For a subset of papers with accessible full texts, we performed manual annotation (related to structural, visual, and mathematical features) and automated analyses (related to the terms in the Active Inference Institute’s Active Inference Ontology).\n\nImplication: From the larger FEP/ActInf citation corpus, the analysis focused on an initial set of 237 open-access papers obtained via PubMed.\n\nPaper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html",
+    "short_post": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis\n\nHere we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active…\n\nhttps://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html",
+    "summary": "Here we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston. For a subset of papers with accessible full texts, we performed manual annotation (related to structural, visual, and mathematical features) and automated analyses (related to the terms in the Active Inference Institute’s Active Inference Ontology). The initial analysis here, at the scale of thousands of citations and hundreds of annotated papers, is presented as a first step towards the development of systems which could: Encompass increased scope of relevant works, including non-textual Integrate multiple forms of annotation and participation Facilitate integration of manual and artificial contributions Feature richer interfaces for use in learning & research Address field-specific local questions and provide transferable approaches Speak to broader questions in the history and philosophy of science This project is maintained by the Active Inference Institute. This project has an interactive Coda site and a Github repository."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "From the larger FEP/ActInf citation corpus, the analysis focused on an initial set of 237 open-access papers obtained via PubMed.",
+      "The most highly cited papers in the open-source dataset were from 2013 and all included Karl J. Friston as an author.",
+      "By citations per year, Friston is not in the top five first authors; Sterzer (109.3) and Carhart-Harris (108.5) lead, and top papers by this metric date from 2018–2020.",
+      "All core Active Inference Ontology terms increased in use frequency over time.",
+      "Term frequencies tracked specific publications, e.g. 'Information Geometry' rose after Parr et al. 2019 and 'Cognitivism' after Friston & Allen 2018."
+    ],
+    "keywords": [
+      "systematic literature analysis",
+      "Free Energy Principle",
+      "Active Inference",
+      "Karl Friston",
+      "history of science",
+      "bibliometrics",
+      "ontology"
+    ],
+    "methods": [
+      "Publish or Perish / Google Scholar search for FEP, ActInf and Friston papers — Citations from 1990–2021 matching the two terms or authored by Karl Friston were collected and de-duplicated manually by title.",
+      "BioPython query of open-access PubMed papers for full-text subset — The BioPython API was used to restrict analysis to open-source PubMed papers with the terms in title/abstract.",
+      "PyPDF2 term-frequency extraction using Active Inference Ontology terms — A custom PyPDF2 script counted 74 core, 250 supplement and 74 entailed ontology terms in each abstract and PDF.",
+      "Manual annotation of figures, equations, tables, boxes, supplements — Each analyzed paper was hand-annotated for structural/mathematical features and estimated citations per year.",
+      "ResearchRabbit citation network; Coda tables; Orange clustering — ResearchRabbit built a citation network of the focal papers; Coda merged data into reflexive tables; Orange clustered term usage."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Knight, Virginia Bleu",
+      "Cordes, RJ",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2022FreeEnergyPrincipleActive073",
+    "doi": "10.5281/zenodo.7449367",
+    "doi_url": "https://doi.org/10.5281/zenodo.7449367",
+    "domain_name": "Active Inference",
+    "num": 73,
+    "title": "The Free Energy Principle & Active Inference: a Systematic Literature Analysis",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2022
+  }
+}

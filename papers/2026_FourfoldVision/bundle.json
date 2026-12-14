@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/blake_fourfold_synergetics",
+    "full_text": "https://docxology.github.io/media/papers/2026_FourfoldVision/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FourfoldVision",
+    "pdf": "https://docxology.github.io/media/papers/2026_FourfoldVision/blake_fourfold_synergetics_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--blake_fourfold_synergetics.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_FourfoldVision/images/cover.webp",
+      "papers/2026_FourfoldVision/images/highlight-1.webp",
+      "papers/2026_FourfoldVision/images/highlight-2.webp",
+      "papers/2026_FourfoldVision/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+      "caption": "Cover page",
+      "path": "papers/2026_FourfoldVision/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_FourfoldVision/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 23 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+        "caption": "Page screenshot · page 23",
+        "path": "papers/2026_FourfoldVision/images/highlight-2.webp",
+        "source_page": 23
+      },
+      {
+        "alt": "Page 45 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+        "caption": "Page screenshot · page 45",
+        "path": "papers/2026_FourfoldVision/images/highlight-3.webp",
+        "source_page": 45
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_FourfoldVision/images/cover.webp": "Cover page of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+      "papers/2026_FourfoldVision/images/highlight-1.webp": "Page 2 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+      "papers/2026_FourfoldVision/images/highlight-2.webp": "Page 23 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+      "papers/2026_FourfoldVision/images/highlight-3.webp": "Page 45 of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing"
+    },
+    "hashtags": [
+      "#ArtSynergetics"
+    ],
+    "implications": "Implication: For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Fourfold%20Vision%3A%20William%20Blake%2C%20Buckminster%20Fuller%2C%20and%20the%20Geometry%20of%20Omnirational%20Seeing%0A%0APublished%20by%20Synergetics%20University%20on%2014%20July%202026%2C%20The%20Fuller%20Conjecture%20asks%20whether%20%22there%20exists%20a%20line%20of%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourfoldVisionWilliamBlake196.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourfoldVisionWilliamBlake196.html",
+      "x": "https://twitter.com/intent/tweet?text=Fourfold%20Vision%3A%20William%20Blake%2C%20Buckminster%20Fuller%2C%20and%20the%20Geometry%20of%20Omnirational%20Seeing%0A%0APublished%20by%20Synergetics%20University%20on%2014%20July%202026%2C%20The%20Fuller%20Conjecture%20asks%20whether%20%22there%20exists%20a%20line%20of%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourfoldVisionWilliamBlake196.html"
+    },
+    "platforms": {
+      "bluesky": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing\n\nPublished by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of…\n\nhttps://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html",
+      "linkedin": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing\n\nPublished by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system.\" This paper tests one qualified route through that problem. It places William Blake's fourfold vision beside Buckminster Fuller's Synergetics without claiming shared vocabulary, historical influence, or Blakean anticipation of Quadray: Blake supplies a historically situated problem of plural seeing, while Quadray and tetrahedral geometry supply a reproducible model of relational aspects, partial views, and reconstruction. The formal result is exact: for any non-degenerate convex tetrahedron observed by a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4; an atlas can preserve all 4 across successive views.\n\nImplication: For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html\n\nCode: https://github.com/docxology/blake_fourfold_synergetics",
+      "mastodon": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing\n\nPublished by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system.\" This paper tests one qualified route through that problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html\n\nCode: https://github.com/docxology/blake_fourfold_synergetics",
+      "x": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing\n\nPublished by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there…\n\nhttps://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html"
+    },
+    "post": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing\n\nPublished by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system.\" This paper tests one qualified route through that problem. It places William Blake's fourfold vision beside Buckminster Fuller's Synergetics without claiming shared vocabulary, historical influence, or Blakean anticipation of Quadray: Blake supplies a historically situated problem of plural seeing, while Quadray and tetrahedral geometry supply a reproducible model of relational aspects, partial views, and reconstruction.\n\nImplication: For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html\n\nCode: https://github.com/docxology/blake_fourfold_synergetics",
+    "short_post": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing\n\nPublished by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of…\n\nhttps://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html",
+    "summary": "Published by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether \"there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system.\" This paper tests one qualified route through that problem. It places William Blake's fourfold vision beside Buckminster Fuller's Synergetics without claiming shared vocabulary, historical influence, or Blakean anticipation of Quadray: Blake supplies a historically situated problem of plural seeing, while Quadray and tetrahedral geometry supply a reproducible model of relational aspects, partial views, and reconstruction. The formal result is exact: for any non-degenerate convex tetrahedron observed by a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4; an atlas can preserve all 4 across successive views."
+  },
+  "structured": {
+    "domain_name": "Art & Synergetics",
+    "findings": [
+      "For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4.",
+      "The author's central claim is a qualified structural analogy: Blake's fourfold vision is analogous to a tetrahedral totality, not a historical identity between Blake and Fuller.",
+      "The author argues the Fuller Conjecture becomes tractable when presentation is a coupled graph, atlas, and golden thread.",
+      "The ablation indicates the tetrahedron is useful but not necessary to Blake's language; it is chosen for usefulness rather than historical necessity.",
+      "The reproducible project contains 51 ledger entries and a golden-thread path of 10 nodes."
+    ],
+    "keywords": [],
+    "methods": [
+      "Comparative reading of Blake's fourfold vision anchored in the 1802 Butts letter — Uses Blake's November 1802 letter-poem to Thomas Butts and Blake scholarship (Calè, Groves) as historical evidence for the problem of plural seeing.",
+      "Exact rational Quadray/tetrahedral geometry with face-visibility classifier — Models a tetrahedron in Quadray coordinates with exact rational arithmetic and classifies faces visible from strictly exterior cameras by outward-normal dot products.",
+      "Proof of face cardinality via area-weighted face-plane dependence — Proves that an exterior camera sees between 1 and 3 faces of any non-degenerate tetrahedron using the identity that area-weighted outward normals sum to zero.",
+      "Argument graph with 'golden thread' path, ledgers and rights gate — Encodes claims in an argument graph traversed by a selected path, with citation/claim ledgers, a rights-aware corpus ledger, and pinned upstream checks.",
+      "Ablation of the tetrahedral model against four-channel and planar alternatives — Compares the tetrahedral atlas with an abstract four-channel state and a four-sided planar model to show what each retains or loses."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026FourfoldVisionWilliamBlake196",
+    "doi": "10.5281/zenodo.21388456",
+    "doi_url": "https://doi.org/10.5281/zenodo.21388456",
+    "domain_name": "Art & Synergetics",
+    "num": 196,
+    "title": "Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

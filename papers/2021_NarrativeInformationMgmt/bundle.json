@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2021_NarrativeInformationMgmt/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_NarrativeInformationMgmt",
+    "pdf": "https://docxology.github.io/media/papers/2021_NarrativeInformationMgmt/2021_NarrativeInformationMgmt.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2021_NarrativeInformationMgmt/images/cover.webp",
+      "papers/2021_NarrativeInformationMgmt/images/highlight-1.webp",
+      "papers/2021_NarrativeInformationMgmt/images/highlight-2.webp",
+      "papers/2021_NarrativeInformationMgmt/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Narrative Information Management",
+      "caption": "Cover page",
+      "path": "papers/2021_NarrativeInformationMgmt/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Narrative Information Management",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2021_NarrativeInformationMgmt/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 36 of Narrative Information Management",
+        "caption": "Page screenshot · page 36",
+        "path": "papers/2021_NarrativeInformationMgmt/images/highlight-2.webp",
+        "source_page": 36
+      },
+      {
+        "alt": "Page 71 of Narrative Information Management",
+        "caption": "Page screenshot · page 71",
+        "path": "papers/2021_NarrativeInformationMgmt/images/highlight-3.webp",
+        "source_page": 71
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2021_NarrativeInformationMgmt/images/cover.webp": "Cover page of Narrative Information Management",
+      "papers/2021_NarrativeInformationMgmt/images/highlight-1.webp": "Page 2 of Narrative Information Management",
+      "papers/2021_NarrativeInformationMgmt/images/highlight-2.webp": "Page 36 of Narrative Information Management",
+      "papers/2021_NarrativeInformationMgmt/images/highlight-3.webp": "Page 71 of Narrative Information Management"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#NarrativeInformationManagement",
+      "#NIM",
+      "#CollectiveSensemaking"
+    ],
+    "implications": "Implication: The paper defines Narrative Information Management as the design, use, implementation and study of systems that manage information to facilitate narrative sensemaking.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Narrative%20Information%20Management%0A%0AThere%20are%20many%20areas%20of%20research%20defined%20by%20their%20interest%20in%20information%20dynamics%20related%20to%20facilitating%20organizational%20sensemaking%2C%20such%20as%20knowledge%20management%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021NarrativeInformationManagement080.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021NarrativeInformationManagement080.html",
+      "x": "https://twitter.com/intent/tweet?text=Narrative%20Information%20Management%0A%0AThere%20are%20many%20areas%20of%20research%20defined%20by%20their%20interest%20in%20information%20dynamics%20related%20to%20facilitating%20organizational%20sensemaking%2C%20such%20as%20knowledge%20management%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021NarrativeInformationManagement080.html"
+    },
+    "platforms": {
+      "bluesky": "Narrative Information Management\n\nThere are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management,…\n\nhttps://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html",
+      "linkedin": "Narrative Information Management\n\nThere are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, disciplines, and even hobbies which are facing information-related challenges. While all may be concerned with very similar challenges, lack of information exchange and common ontology between these areas may be causing silos, missed opportunities, and potentially even friction among areas. In this paper, we address the need for synthesis and exchange of knowledge, tools, and approaches among various fields by proposing Narrative Information Management (NIM) as a unifying term and framework for the fundamental features and challenges of facilitating collective sensemaking.\n\nImplication: The paper defines Narrative Information Management as the design, use, implementation and study of systems that manage information to facilitate narrative sensemaking.\n\nPaper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html",
+      "mastodon": "Narrative Information Management\n\nThere are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, disciplines, and even hobbies which are facing information-related challenges.\n\nPaper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html",
+      "x": "Narrative Information Management\n\nThere are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge…\n\nhttps://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html"
+    },
+    "post": "Narrative Information Management\n\nThere are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, disciplines, and even hobbies which are facing information-related challenges. While all may be concerned with very similar challenges, lack of information exchange and common ontology between these areas may be causing silos, missed opportunities, and potentially even friction among areas. In this paper, we address the need for synthesis and exchange of knowledge, tools, and approaches among various fields by proposing Narrative Information Management (NIM) as a unifying term and framework for the fundamental features and challenges of facilitating collective sensemaking.\n\nImplication: The paper defines Narrative Information Management as the design, use, implementation and study of systems that manage information to facilitate narrative sensemaking.\n\nPaper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html",
+    "short_post": "Narrative Information Management\n\nThere are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management,…\n\nhttps://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html",
+    "summary": "There are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, disciplines, and even hobbies which are facing information-related challenges. While all may be concerned with very similar challenges, lack of information exchange and common ontology between these areas may be causing silos, missed opportunities, and potentially even friction among areas. In this paper, we address the need for synthesis and exchange of knowledge, tools, and approaches among various fields by proposing Narrative Information Management (NIM) as a unifying term and framework for the fundamental features and challenges of facilitating collective sensemaking."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The paper defines Narrative Information Management as the design, use, implementation and study of systems that manage information to facilitate narrative sensemaking.",
+      "Domain exploration surfaced four additional NIM features: communication, handling errors and inconsistency, managing trust signals, and social systems engineering and education.",
+      "Managing information gaps was central in all fields considered, and the defining element of ancestry research.",
+      "The authors recommend developing common interfaces, theory and data structures rather than a single common tool, since each community has unique needs.",
+      "They suggest NIM may be most useful as a bridge across disciplines, analogous to complexity theory, rather than as a new separate field."
+    ],
+    "keywords": [
+      "Narrative Information Management",
+      "NIM",
+      "collective sensemaking",
+      "knowledge management",
+      "information systems",
+      "cognitive load",
+      "interdisciplinary synthesis"
+    ],
+    "methods": [
+      "Synthesis of common features of information systems from KM-type literature — The authors draw on literature from information-focused disciplines such as knowledge management to compile an initial common set of NIM system features.",
+      "Exploratory domain studies in five fields sampled from coauthor experience — Challenges and ad hoc solutions are examined in personal finance, ancestry research, hybrid cloud security, translational neuroscience and genomics.",
+      "Cross-domain comparison of NIM features in the Discussion — Each common feature (e.g. managing information gaps, situational awareness) is compared across the five domains to identify overlaps and new features."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Cordes, Richard J.",
+      "Applegate-Swanson, Shaun",
+      "Friedman, Daniel Ari",
+      "Knight, Virginia Bleu",
+      "Mikhailova, Alexandra"
+    ],
+    "citation_key": "Friedman2021NarrativeInformationManagement080",
+    "doi": "10.5281/zenodo.5565577",
+    "doi_url": "https://doi.org/10.5281/zenodo.5565577",
+    "domain_name": "Cognitive Security",
+    "num": 80,
+    "title": "Narrative Information Management",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2021
+  }
+}

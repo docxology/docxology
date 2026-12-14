@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/alphacogant",
+    "full_text": "https://docxology.github.io/media/papers/2026_AlphaCOGANT/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_AlphaCOGANT",
+    "pdf": "https://docxology.github.io/media/papers/2026_AlphaCOGANT/Friedman_2026_Alphacogant_41efa7a8.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--alphacogant.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_AlphaCOGANT/images/cover.webp",
+      "papers/2026_AlphaCOGANT/images/highlight-1.webp",
+      "papers/2026_AlphaCOGANT/images/highlight-2.webp",
+      "papers/2026_AlphaCOGANT/images/highlight-3.webp",
+      "papers/2026_AlphaCOGANT/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference",
+      "caption": "Cover page",
+      "path": "papers/2026_AlphaCOGANT/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_AlphaCOGANT/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2026_AlphaCOGANT/images/highlight-2.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_AlphaCOGANT/images/highlight-3.webp",
+        "source_page": 7
+      },
+      {
+        "alt": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 9",
+        "caption": "Highlight figure · page 9",
+        "path": "papers/2026_AlphaCOGANT/images/highlight-4.webp",
+        "source_page": 9
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_AlphaCOGANT/images/cover.webp": "Cover page of AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference",
+      "papers/2026_AlphaCOGANT/images/highlight-1.webp": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 1",
+      "papers/2026_AlphaCOGANT/images/highlight-2.webp": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 5",
+      "papers/2026_AlphaCOGANT/images/highlight-3.webp": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 7",
+      "papers/2026_AlphaCOGANT/images/highlight-4.webp": "Figure from AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference, page 9"
+    },
+    "hashtags": [
+      "#Computational",
+      "#ActiveInference",
+      "#ExpectedFreeEnergy",
+      "#RecursiveSelfImprovement"
+    ],
+    "implications": "Implication: The paper argues AlphaFund's recursive-self-improvement-as-portfolio-optimization has an Active Inference representation that is expressible in GNN and producible by the COGANT pattern.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=AlphaCOGANT%3A%20Recursive%20Corporate%20Self-Improvement%20as%20Active%20Inference%0A%0AThe%20AlphaFund%20whitepaper%20reframes%20recursive%20self-improvement%20%28RSI%29%20as%20a%20portfolio%20optimization%20problem%3A%20a%20corporation%20recursively%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AlphaCOGANTRecursiveCorporateSelf178.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AlphaCOGANTRecursiveCorporateSelf178.html",
+      "x": "https://twitter.com/intent/tweet?text=AlphaCOGANT%3A%20Recursive%20Corporate%20Self-Improvement%20as%20Active%20Inference%0A%0AThe%20AlphaFund%20whitepaper%20reframes%20recursive%20self-improvement%20%28RSI%29%20as%20a%20portfolio%20optimization%20problem%3A%20a%20corporation%20recursively%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AlphaCOGANTRecursiveCorporateSelf178.html"
+    },
+    "platforms": {
+      "bluesky": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference\n\nThe AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively…\n\nhttps://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html",
+      "linkedin": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference\n\nThe AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively improves when realized economic gains finance the next cycle of better prediction and deployment, and the firm's standing is summarized by t-RSI, a standardized gap between alpha-creation and alpha-decay rates. AlphaCOGANT observes that this construction is, term for term, an Active Inference agent — and makes the correspondence executable. We render AlphaFund's Economic World Model (EWM) as a generative model written in Generalized Notation Notation (GNN), produced by the COGANT codebase-to-GNN translation pattern. The firm's five capital channels Investments, Sensors, Actuators, Parameters, and R&D — become the hidden-state factors of a partially-observed model; capital allocation becomes the control vector; and the portfolio optimizer's marginal-return objective becomes Expected Free Energy (EFE) minimization.\n\nImplication: The paper argues AlphaFund's recursive-self-improvement-as-portfolio-optimization has an Active Inference representation that is expressible in GNN and producible by the COGANT pattern.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html\n\nCode: https://github.com/docxology/alphacogant",
+      "mastodon": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference\n\nThe AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively improves when realized economic gains finance the next cycle of better prediction and deployment, and the firm's standing is summarized by t-RSI, a…\n\nPaper: https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html\n\nCode: https://github.com/docxology/alphacogant",
+      "x": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference\n\nThe AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a…\n\nhttps://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html"
+    },
+    "post": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference\n\nThe AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively improves when realized economic gains finance the next cycle of better prediction and deployment, and the firm's standing is summarized by t-RSI, a standardized gap between alpha-creation and alpha-decay rates. AlphaCOGANT observes that this construction is, term for term, an Active Inference agent — and makes the correspondence executable. We render AlphaFund's Economic World Model (EWM) as a generative model written in Generalized Notation Notation (GNN), produced by the COGANT codebase-to-GNN translation pattern.\n\nImplication: The paper argues AlphaFund's recursive-self-improvement-as-portfolio-optimization has an Active Inference representation that is expressible in GNN and producible by the COGANT pattern.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html\n\nCode: https://github.com/docxology/alphacogant",
+    "short_post": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference\n\nThe AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively…\n\nhttps://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html",
+    "summary": "The AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively improves when realized economic gains finance the next cycle of better prediction and deployment, and the firm's standing is summarized by t-RSI, a standardized gap between alpha-creation and alpha-decay rates. AlphaCOGANT observes that this construction is, term for term, an Active Inference agent — and makes the correspondence executable. We render AlphaFund's Economic World Model (EWM) as a generative model written in Generalized Notation Notation (GNN), produced by the COGANT codebase-to-GNN translation pattern. The firm's five capital channels Investments, Sensors, Actuators, Parameters, and R&D — become the hidden-state factors of a partially-observed model; capital allocation becomes the control vector; and the portfolio optimizer's marginal-return objective becomes Expected Free Energy (EFE) minimization."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The paper argues AlphaFund's recursive-self-improvement-as-portfolio-optimization has an Active Inference representation that is expressible in GNN and producible by the COGANT pattern.",
+      "t-RSI is recovered as the standardized distance between create-rate and decay-rate posteriors, i.e. a thresholded EFE-improvement certificate gating self-improvement commits.",
+      "At point-estimate level the comparator discriminates: create exceeds decay (admit) at the self-improving point and falls below it (reject) at the coasting point.",
+      "Caveat: with bootstrapped uncertainty the reduced two-level model's headline t-RSI is negative (-13.2552) at the self-improving point, so it does not robustly certify net improvement.",
+      "The authors state AlphaCOGANT is a modeling and integrity instrument, not a trading system or financial advice, and does not reproduce AlphaFund's proprietary surfaces or track record."
+    ],
+    "keywords": [
+      "active inference",
+      "expected free energy",
+      "recursive self-improvement",
+      "Generalized Notation Notation",
+      "economic world model",
+      "portfolio optimization",
+      "epistemic value",
+      "reproducible research"
+    ],
+    "methods": [
+      "Construct-by-construct AlphaFund-to-Active Inference dictionary — Mapped each AlphaFund whitepaper construct (corporation tuple, EWM, filtration, action vector, t-RSI, etc.) to an Active Inference object.",
+      "GNN model file of the five-channel firm produced via the COGANT pattern — Wrote AlphaFund's Economic World Model as a Generalized Notation Notation file with channel factors, A/B matrices, log-preferences and an EFE objective, using COGANT's codebase-to-GNN step.",
+      "Deterministic tested NumPy Active Inference engine (src/alphacogant/) — Implemented state inference over channels, the epistemic/pragmatic EFE split, the marginal-return vector, and t-RSI certificate evaluation.",
+      "Engine-gated manuscript numbers and figure-provenance registry — Generated every cited numeric from one function and cross-checked it by test, and registered each figure with its producer script and hashed manifest.",
+      "Bootstrap of create/decay posteriors with Dirichlet concentration sensitivity — Bootstrapped belief uncertainty to compute standardized t-RSI and reported its sensitivity to the Dirichlet concentration parameter alpha."
+    ],
+    "related_software": [
+      "docxology/alphacogant",
+      "ActiveInferenceInstitute/COGANT",
+      "docxology/GeneralizedNotationNotationGNN"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari",
+      "Tucker Cahill Chambers"
+    ],
+    "citation_key": "Friedman2026AlphaCOGANTRecursiveCorporateSelf178",
+    "doi": "10.5281/zenodo.20976824",
+    "doi_url": "https://doi.org/10.5281/zenodo.20976824",
+    "domain_name": "Computational",
+    "num": 178,
+    "title": "AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

@@ -1,0 +1,9 @@
+Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention
+
+How do Blake's small lives make another being's needs matter? This article argues that provision, feeding and aggregation give different forms to that question: help can enable another life, appetite can use it, and a collective body can redistribute its powers. Copy-specific readings of four short poems, nine selected historical scans and bounded prophetic and prose passages test this account against symbolic, spiritual and human-centered alternatives. The emmet's offered route, the fly's reciprocal likeness and the Worm/infant comparison become visual arguments in which the complete impression remains beside the exact words, a rival reading and a limit on biological identification.
+
+Implication: The contextual ledger contains 47 authored decisions; 35,992 candidates remain unreviewed.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html
+
+Code: https://github.com/docxology/Blakean_Entomology

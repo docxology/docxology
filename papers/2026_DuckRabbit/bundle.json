@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/docxology/DuckRabbit",
+    "full_text": "https://docxology.github.io/media/papers/2026_DuckRabbit/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_DuckRabbit",
+    "pdf": "https://docxology.github.io/media/papers/2026_DuckRabbit/Friedman_2026_Duckrabbit_3afefaee.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--duckrabbit.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_DuckRabbit/images/cover.webp",
+      "papers/2026_DuckRabbit/images/highlight-1.webp",
+      "papers/2026_DuckRabbit/images/highlight-2.webp",
+      "papers/2026_DuckRabbit/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of DuckRabbit: Typed Multimodal Illusion Generator",
+      "caption": "Cover page",
+      "path": "papers/2026_DuckRabbit/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of DuckRabbit: Typed Multimodal Illusion Generator",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_DuckRabbit/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 27 of DuckRabbit: Typed Multimodal Illusion Generator",
+        "caption": "Page screenshot · page 27",
+        "path": "papers/2026_DuckRabbit/images/highlight-2.webp",
+        "source_page": 27
+      },
+      {
+        "alt": "Page 54 of DuckRabbit: Typed Multimodal Illusion Generator",
+        "caption": "Page screenshot · page 54",
+        "path": "papers/2026_DuckRabbit/images/highlight-3.webp",
+        "source_page": 54
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_DuckRabbit/images/cover.webp": "Cover page of DuckRabbit: Typed Multimodal Illusion Generator",
+      "papers/2026_DuckRabbit/images/highlight-1.webp": "Page 2 of DuckRabbit: Typed Multimodal Illusion Generator",
+      "papers/2026_DuckRabbit/images/highlight-2.webp": "Page 27 of DuckRabbit: Typed Multimodal Illusion Generator",
+      "papers/2026_DuckRabbit/images/highlight-3.webp": "Page 54 of DuckRabbit: Typed Multimodal Illusion Generator"
+    },
+    "hashtags": [
+      "#Computational",
+      "#PerceptualIllusions",
+      "#CognitiveTaxonomy",
+      "#AudioVisualStimuli"
+    ],
+    "implications": "Implication: Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=DuckRabbit%3A%20Typed%20Multimodal%20Illusion%20Generator%0A%0ADuckRabbit%20is%20typed%2C%20deterministic%20research%20software%20by%20Daniel%20Ari%20Friedman%20%28Active%20Inference%20Institute%29%20for%20constructing%20reproducible%20visual%2C%20auditory%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DuckRabbitTypedMultimodalIllusion197.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DuckRabbitTypedMultimodalIllusion197.html",
+      "x": "https://twitter.com/intent/tweet?text=DuckRabbit%3A%20Typed%20Multimodal%20Illusion%20Generator%0A%0ADuckRabbit%20is%20typed%2C%20deterministic%20research%20software%20by%20Daniel%20Ari%20Friedman%20%28Active%20Inference%20Institute%29%20for%20constructing%20reproducible%20visual%2C%20auditory%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DuckRabbitTypedMultimodalIllusion197.html"
+    },
+    "platforms": {
+      "bluesky": "DuckRabbit: Typed Multimodal Illusion Generator\n\nDuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory…\n\nhttps://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html",
+      "linkedin": "DuckRabbit: Typed Multimodal Illusion Generator\n\nDuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families. The intended public release will be available at the following repository DuckRabbit is released under the MIT License. Its basic unit is an immutable request containing an illusion identifier validated parameters, a seed, and an encoding specification. The request yields a canonical artifact, objective media measurements, and a versioned provenance manifest before any delivery codec is selected.\n\nImplication: Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html\n\nCode: https://github.com/docxology/DuckRabbit",
+      "mastodon": "DuckRabbit: Typed Multimodal Illusion Generator\n\nDuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html\n\nCode: https://github.com/docxology/DuckRabbit",
+      "x": "DuckRabbit: Typed Multimodal Illusion Generator\n\nDuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible…\n\nhttps://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html"
+    },
+    "post": "DuckRabbit: Typed Multimodal Illusion Generator\n\nDuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families. The intended public release will be available at the following repository DuckRabbit is released under the MIT License. Its basic unit is an immutable request containing an illusion identifier validated parameters, a seed, and an encoding specification. The request yields a canonical artifact, objective media measurements, and a versioned provenance manifest before any delivery codec is selected.\n\nImplication: Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html\n\nCode: https://github.com/docxology/DuckRabbit",
+    "short_post": "DuckRabbit: Typed Multimodal Illusion Generator\n\nDuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory…\n\nhttps://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html",
+    "summary": "DuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families. The intended public release will be available at the following repository DuckRabbit is released under the MIT License. Its basic unit is an immutable request containing an illusion identifier validated parameters, a seed, and an encoding specification. The request yields a canonical artifact, objective media measurements, and a versioned provenance manifest before any delivery codec is selected."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records.",
+      "The publication workflow generates 15 publication figures and 10 machine-derived tables from the live registry.",
+      "The package is framed around falsifiable engineering hypotheses, including that identical typed requests yield identical canonical arrays and digests.",
+      "The author states the validation suite establishes software repeatability, not replicability of an observer effect under new displays, populations or tasks.",
+      "No participant data are bundled; the synthetic observer output is explicitly nonhuman and does not estimate human thresholds or effect sizes."
+    ],
+    "keywords": [
+      "perceptual illusions",
+      "cognitive taxonomy",
+      "audio-visual stimuli",
+      "deterministic generation",
+      "typed parameters",
+      "research software",
+      "reproducible research",
+      "psychophysics"
+    ],
+    "methods": [
+      "Typed immutable stimulus request (identifier, parameters, seed, encoding) — Each stimulus is generated from an immutable request whose value objects validate finite parameter ranges, yielding a canonical image, audio, video or audiovisual artifact.",
+      "Canonical little-endian float32 serialization with SHA digests and v2 manifests — Canonical arrays plus shape, clock and units are hashed independently of PNG/WAV/GIF/MP4/NPZ delivery, and a v2 manifest records parameters, metrics and verification status.",
+      "Encode-decode verification with format-specific tolerances — Delivered files are decoded and checked against canonical facts; PNG, GIF, WAV and NPZ use local adapters while MP4 uses an optional ffmpeg backend.",
+      "Objective media metrics (luminance, RMS, spectral centroid, frame deltas, sync offsets) — Computes physical or decoded-media metrics with units and computation versions, explicitly kept separate from observer responses.",
+      "Hand-specified synthetic feature observer (logistic, human_data=false) — A serialized feature observer with fixed weights and temperature exercises analysis orchestration across parameter sweeps; it is not trained or calibrated on humans."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026DuckRabbitTypedMultimodalIllusion197",
+    "doi": "10.5281/zenodo.21419693",
+    "doi_url": "https://doi.org/10.5281/zenodo.21419693",
+    "domain_name": "Computational",
+    "num": 197,
+    "title": "DuckRabbit: Typed Multimodal Illusion Generator",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

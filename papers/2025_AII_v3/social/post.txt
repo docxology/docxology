@@ -1,0 +1,7 @@
+The Active Inference Institute & Active Inference Ecosystem
+
+This document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members. As Heraclitus once said “No one ever steps in the same river twice. For it’s never the same river and it’s never the same person”.
+
+Implication: Describes the Institute as a registered Delaware non-profit supporting education, research and ecosystem services, and a 501(c)(3) as of 2024.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html

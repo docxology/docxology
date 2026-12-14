@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/ActiveInferAnts",
+    "full_text": "https://docxology.github.io/media/papers/2023_TranscriptActiveInference/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_TranscriptActiveInference",
+    "pdf": "https://docxology.github.io/media/papers/2023_TranscriptActiveInference/GuestStream_049-1_transcript.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_TranscriptActiveInference/images/cover.webp",
+      "papers/2023_TranscriptActiveInference/images/highlight-1.webp",
+      "papers/2023_TranscriptActiveInference/images/highlight-2.webp",
+      "papers/2023_TranscriptActiveInference/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+      "caption": "Cover page",
+      "path": "papers/2023_TranscriptActiveInference/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2023_TranscriptActiveInference/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2023_TranscriptActiveInference/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 21 of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+        "caption": "Page screenshot · page 21",
+        "path": "papers/2023_TranscriptActiveInference/images/highlight-3.webp",
+        "source_page": 21
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_TranscriptActiveInference/images/cover.webp": "Cover page of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+      "papers/2023_TranscriptActiveInference/images/highlight-1.webp": "Page 2 of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+      "papers/2023_TranscriptActiveInference/images/highlight-2.webp": "Page 11 of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+      "papers/2023_TranscriptActiveInference/images/highlight-3.webp": "Page 21 of Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\""
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#Consciousness",
+      "#Science",
+      "#Communication"
+    ],
+    "implications": "Implication: Peters states that the results unveiled at the 2023 public event challenged both Global Neuronal Workspace and Integrated Information Theory, contrary to how the press framed them.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Transcript%20of%20Active%20Inference%20GuestStream%20049.1%3A%20%22Clickbait%2C%20consciousness%20science%2C%20and%20responsible%20journalism%22%0A%0ATranscript%20of%20Active%20Inference%20GuestStream%20049.1%3A%20%22Clickbait%2C%20consciousness%20science%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023TranscriptActiveInferenceGuestStream137.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023TranscriptActiveInferenceGuestStream137.html",
+      "x": "https://twitter.com/intent/tweet?text=Transcript%20of%20Active%20Inference%20GuestStream%20049.1%3A%20%22Clickbait%2C%20consciousness%20science%2C%20and%20responsible%20journalism%22%0A%0ATranscript%20of%20Active%20Inference%20GuestStream%20049.1%3A%20%22Clickbait%2C%20consciousness%20science%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023TranscriptActiveInferenceGuestStream137.html"
+    },
+    "platforms": {
+      "bluesky": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"\n\nTranscript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and…\n\nhttps://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html",
+      "linkedin": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"\n\nTranscript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\" is a Paper in the Active Inference domain. Transcript from livestream on July 25, 2023 at the Active Inference Institute.\n\nImplication: Peters states that the results unveiled at the 2023 public event challenged both Global Neuronal Workspace and Integrated Information Theory, contrary to how the press framed them.\n\nPaper: https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html\n\nCode: https://github.com/ActiveInferenceInstitute/ActiveInferAnts",
+      "mastodon": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"\n\nTranscript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\" is a Paper in the Active Inference domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html\n\nCode: https://github.com/ActiveInferenceInstitute/ActiveInferAnts",
+      "x": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"\n\nTranscript of Active Inference GuestStream 049.1: \"Clickbait,…\n\nhttps://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html"
+    },
+    "post": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"\n\nTranscript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\" is a Paper in the Active Inference domain. Transcript from livestream on July 25, 2023 at the Active Inference Institute.\n\nImplication: Peters states that the results unveiled at the 2023 public event challenged both Global Neuronal Workspace and Integrated Information Theory, contrary to how the press framed them.\n\nPaper: https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html\n\nCode: https://github.com/ActiveInferenceInstitute/ActiveInferAnts",
+    "short_post": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"\n\nTranscript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and…\n\nhttps://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html",
+    "summary": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\" is a Paper in the Active Inference domain. Transcript from livestream on July 25, 2023 at the Active Inference Institute."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Peters states that the results unveiled at the 2023 public event challenged both Global Neuronal Workspace and Integrated Information Theory, contrary to how the press framed them.",
+      "Peters argues that missing nuance in news coverage changed the meaning of what was presented.",
+      "Peters argues that such journalism damages the field's legitimacy with peers, funders and publication venues.",
+      "Bradford advises readers that press articles making sensational claims, such as finding the root of consciousness, are probably not true.",
+      "Bradford recommends researchers be clear about what level of 'consciousness' they mean when presenting work or talking to journalists."
+    ],
+    "keywords": [
+      "Consciousness",
+      "Science",
+      "Communication"
+    ],
+    "methods": [
+      "Timestamped transcript of a July 26, 2023 Active Inference Institute livestream — Records a ~10-minute talk by Megan Peters followed by a three-way discussion with Nora Bradford and Daniel Friedman.",
+      "Peters' case examples of media coverage of consciousness science — Peters walks through quoted headlines and passages from news coverage (e.g. Nature, Science, The Economist) and critiques each."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Peters, Megan A. K.",
+      "Bradford, Nora",
+      "Friedman, Daniel"
+    ],
+    "citation_key": "Friedman2023TranscriptActiveInferenceGuestStream137",
+    "doi": "10.5281/zenodo.8228934",
+    "doi_url": "https://doi.org/10.5281/zenodo.8228934",
+    "domain_name": "Active Inference",
+    "num": 137,
+    "title": "Transcript of Active Inference GuestStream 049.1: \"Clickbait, consciousness science, and responsible journalism\"",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2023
+  }
+}

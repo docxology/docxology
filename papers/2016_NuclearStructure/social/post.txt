@@ -1,0 +1,7 @@
+Influence of nuclear structure on the formation of radiation-induced lethal lesions
+
+Ionizing radiation causes DNA double-strand breaks and disrupts chromatin architecture, potentially leading to chromosomal aberrations and genomic instability.
+
+Implication: The review describes the linear DNA strand over several Mbp as a fractal globule whose multiple contact sites may facilitate deletions or inversions if damaged.
+
+Paper: https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html

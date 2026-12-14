@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2025_5thSymposium/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2025_5thSymposium",
+    "pdf": "https://docxology.github.io/media/papers/2025_5thSymposium/2025_5thSymposium.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2025_5thSymposium/images/cover.webp",
+      "papers/2025_5thSymposium/images/highlight-1.webp",
+      "papers/2025_5thSymposium/images/highlight-2.webp",
+      "papers/2025_5thSymposium/images/highlight-3.webp",
+      "papers/2025_5thSymposium/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Abstract book for: 5th Applied Active Inference Symposium",
+      "caption": "Cover page",
+      "path": "papers/2025_5thSymposium/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2025_5thSymposium/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2025_5thSymposium/images/highlight-2.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2025_5thSymposium/images/highlight-3.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 54",
+        "caption": "Highlight figure · page 54",
+        "path": "papers/2025_5thSymposium/images/highlight-4.webp",
+        "source_page": 54
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2025_5thSymposium/images/cover.webp": "Cover page of Abstract book for: 5th Applied Active Inference Symposium",
+      "papers/2025_5thSymposium/images/highlight-1.webp": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1",
+      "papers/2025_5thSymposium/images/highlight-2.webp": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1",
+      "papers/2025_5thSymposium/images/highlight-3.webp": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 4",
+      "papers/2025_5thSymposium/images/highlight-4.webp": "Figure from Abstract book for: 5th Applied Active Inference Symposium, page 54"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#ActiveInferenceSymposium",
+      "#ConferenceProceedings",
+      "#InternationalSymposium"
+    ],
+    "implications": "Implication: Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Abstract%20book%20for%3A%205th%20Applied%20Active%20Inference%20Symposium%0A%0AAbstract%20book%20for%3A%205th%20Applied%20Active%20Inference%20Symposium%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman20255thAppliedActiveInference008.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman20255thAppliedActiveInference008.html",
+      "x": "https://twitter.com/intent/tweet?text=Abstract%20book%20for%3A%205th%20Applied%20Active%20Inference%20Symposium%0A%0AAbstract%20book%20for%3A%205th%20Applied%20Active%20Inference%20Symposium%20is%20a%20Presentation%20in%20the%20Media%20%26%20Teaching%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman20255thAppliedActiveInference008.html"
+    },
+    "platforms": {
+      "bluesky": "Abstract book for: 5th Applied Active Inference Symposium\n\nAbstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html",
+      "linkedin": "Abstract book for: 5th Applied Active Inference Symposium\n\nAbstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain. This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).\n\nImplication: Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.\n\nPaper: https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html",
+      "mastodon": "Abstract book for: 5th Applied Active Inference Symposium\n\nAbstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain. This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).\n\nPaper: https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html",
+      "x": "Abstract book for: 5th Applied Active Inference Symposium\n\nAbstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html"
+    },
+    "post": "Abstract book for: 5th Applied Active Inference Symposium\n\nAbstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain. This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).\n\nImplication: Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.\n\nPaper: https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html",
+    "short_post": "Abstract book for: 5th Applied Active Inference Symposium\n\nAbstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain.\n\nhttps://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html",
+    "summary": "Abstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain. This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025)."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.",
+      "Montañez's abstract claims classical economic models such as Stigler's search and Simon's bounded rationality are special cases of active inference under specific conditions.",
+      "Hinrichs's abstract presents a dyadic active inference framework for therapy linked to Forman-Ricci curvature of inter-brain hyperscanning networks."
+    ],
+    "keywords": [
+      "Active Inference symposium",
+      "conference proceedings",
+      "international symposium",
+      "research presentations"
+    ],
+    "methods": [
+      "Edited compilation of abstracts for the Nov 12-14, 2025 symposium — Collects presenter abstracts into a DOI-registered abstract book edited by Maria Luiza Iennaco and Daniel Friedman.",
+      "Organization by session format: keynotes, pre-recorded, panels, workshops — Abstracts are grouped by presentation format, from Karl Friston's keynote to live-streamed panels and interactive workshops."
+    ],
+    "related_software": [],
+    "type": "Presentation"
+  },
+  "work": {
+    "authors": [
+      "Active Inference Institute",
+      "Safron, Adam",
+      "Kiefer, Alex",
+      "Sabine, Alexander",
+      "Hiott, Andrea",
+      "Pashea, Andrew",
+      "Alicea, Bradly",
+      "Fields, Chris",
+      "Holt, Denise",
+      "Shah, Harshil",
+      "Maitra, Satyaki",
+      "Pae, Hongju",
+      "Tennant, Ian",
+      "Cloutier, Jean-François",
+      "Freda, Jim",
+      "Dietz, Joel",
+      "Boik, John",
+      "Friston, Karl",
+      "Iennaco, Maria Luiza",
+      "Brown, Matthew",
+      "Garfield, Michael",
+      "Hinrichs, Nicolás",
+      "Octopus",
+      "PabloFM",
+      "Waade, Peter Thestrup",
+      "Worden, Robert",
+      "Senchal, Sam A",
+      "Montañez, Samuel",
+      "Namjoshi, Sanjeev",
+      "Shrivastava, Siddhant",
+      "de Jager, Sonia",
+      "Macurdy, Steph",
+      "Weiniger, Steven",
+      "Hasty, Susan",
+      "Nguyen, Viet Dung",
+      "Gebhardt, William",
+      "Lennon, Michael",
+      "Newell, Dave",
+      "Huembeli, Patrick",
+      "Ramstead, Maxwell"
+    ],
+    "citation_key": "Friedman20255thAppliedActiveInference008",
+    "doi": "10.5281/zenodo.17555266",
+    "doi_url": "https://doi.org/10.5281/zenodo.17555266",
+    "domain_name": "Media & Teaching",
+    "num": 8,
+    "title": "Abstract book for: 5th Applied Active Inference Symposium",
+    "type": "Presentation",
+    "venue": "Presentation",
+    "year": 2025
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": null,
+    "full_text": "https://docxology.github.io/media/papers/2023_GNN/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_GNN",
+    "pdf": "https://docxology.github.io/media/papers/2023_GNN/2023_GNN.pdf",
+    "pdf_source": "local",
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2023_GNN/images/cover.webp",
+      "papers/2023_GNN/images/highlight-1.webp",
+      "papers/2023_GNN/images/highlight-2.webp",
+      "papers/2023_GNN/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Generalized Notation Notation for Active Inference Models",
+      "caption": "Cover page",
+      "path": "papers/2023_GNN/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Generalized Notation Notation for Active Inference Models, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2023_GNN/images/highlight-1.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from Generalized Notation Notation for Active Inference Models, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2023_GNN/images/highlight-2.webp",
+        "source_page": 4
+      },
+      {
+        "alt": "Figure from Generalized Notation Notation for Active Inference Models, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2023_GNN/images/highlight-3.webp",
+        "source_page": 5
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2023_GNN/images/cover.webp": "Cover page of Generalized Notation Notation for Active Inference Models",
+      "papers/2023_GNN/images/highlight-1.webp": "Figure from Generalized Notation Notation for Active Inference Models, page 3",
+      "papers/2023_GNN/images/highlight-2.webp": "Figure from Generalized Notation Notation for Active Inference Models, page 4",
+      "papers/2023_GNN/images/highlight-3.webp": "Figure from Generalized Notation Notation for Active Inference Models, page 5"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GNN",
+      "#GeneralizedNotationNotation",
+      "#MetaNotation"
+    ],
+    "implications": "Implication: Introduces GNN as a standardized method for describing cognitive models that complements the Active Inference Ontology for education and modeling.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Generalized%20Notation%20Notation%20for%20Active%20Inference%20Models%0A%0AThis%20paper%20introduces%20Generalized%20Notation%20Notation%20%28GNN%29%2C%20a%20novel%20approach%20to%20generative%20model%20representation%20that%20facilitates%20communication%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023GeneralizedNotationNotationActive056.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023GeneralizedNotationNotationActive056.html",
+      "x": "https://twitter.com/intent/tweet?text=Generalized%20Notation%20Notation%20for%20Active%20Inference%20Models%0A%0AThis%20paper%20introduces%20Generalized%20Notation%20Notation%20%28GNN%29%2C%20a%20novel%20approach%20to%20generative%20model%20representation%20that%20facilitates%20communication%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023GeneralizedNotationNotationActive056.html"
+    },
+    "platforms": {
+      "bluesky": "Generalized Notation Notation for Active Inference Models\n\nThis paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication,…\n\nhttps://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html",
+      "linkedin": "Generalized Notation Notation for Active Inference Models\n\nThis paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains. GNN complements the Active Inference Ontology as a flexible and expressive language for education and modeling, by providing a standardized method for describing cognitive models. In this paper we introduce GNN, and provide a Step-by-Step example of what GNN looks like in practice. We then explore \"the Triple Play\", a pragmatic approach to expressing GNN in linguistic, visual, and executable cognitive models.\n\nImplication: Introduces GNN as a standardized method for describing cognitive models that complements the Active Inference Ontology for education and modeling.\n\nPaper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html",
+      "mastodon": "Generalized Notation Notation for Active Inference Models\n\nThis paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains.\n\nPaper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html",
+      "x": "Generalized Notation Notation for Active Inference Models\n\nThis paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates…\n\nhttps://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html"
+    },
+    "post": "Generalized Notation Notation for Active Inference Models\n\nThis paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains. GNN complements the Active Inference Ontology as a flexible and expressive language for education and modeling, by providing a standardized method for describing cognitive models. In this paper we introduce GNN, and provide a Step-by-Step example of what GNN looks like in practice. We then explore \"the Triple Play\", a pragmatic approach to expressing GNN in linguistic, visual, and executable cognitive models.\n\nImplication: Introduces GNN as a standardized method for describing cognitive models that complements the Active Inference Ontology for education and modeling.\n\nPaper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html",
+    "short_post": "Generalized Notation Notation for Active Inference Models\n\nThis paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication,…\n\nhttps://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html",
+    "summary": "This paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains. GNN complements the Active Inference Ontology as a flexible and expressive language for education and modeling, by providing a standardized method for describing cognitive models. In this paper we introduce GNN, and provide a Step-by-Step example of what GNN looks like in practice. We then explore \"the Triple Play\", a pragmatic approach to expressing GNN in linguistic, visual, and executable cognitive models."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Introduces GNN as a standardized method for describing cognitive models that complements the Active Inference Ontology for education and modeling.",
+      "Argues GNN's plain-text basis allows rendering into mathematical notation, figures, natural language, pseudocode and executable simulations, and use with regular expressions and LLMs.",
+      "As pseudocode, GNN does not restrict which programming language or package implements a model, which the authors argue aids backward and forward compatibility.",
+      "Names future directions: better automatic rendering software, tighter Active Inference Ontology integration, and cadCAD for execution order and parameter sweeps."
+    ],
+    "keywords": [
+      "GNN",
+      "Generalized Notation Notation",
+      "meta-notation",
+      "symbolic systems",
+      "notation translation",
+      "formal representation",
+      "interoperability"
+    ],
+    "methods": [
+      "GNN specification: ASCII model description in Markdown-structured source files — Defines Generalized Notation Notation, which writes Active Inference generative models with ASCII letters and punctuation in a Markdown-style source file.",
+      "Worked example re-expressing the Smith, Friston & Whyte 2022 step-by-step tutorial — Demonstrates GNN by following the same progressive model-building sequence as the 2022 step-by-step Active Inference tutorial.",
+      "'Triple Play' framing: text, graphical, and executable model renderings — Proposes expressing a GNN model across three modalities: text-based models, statistical graphical models, and executable cognitive models."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Smékal, Jakub",
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2023GeneralizedNotationNotationActive056",
+    "doi": "10.5281/zenodo.7803327",
+    "doi_url": "https://doi.org/10.5281/zenodo.7803327",
+    "domain_name": "Active Inference",
+    "num": 56,
+    "title": "Generalized Notation Notation for Active Inference Models",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2023
+  }
+}

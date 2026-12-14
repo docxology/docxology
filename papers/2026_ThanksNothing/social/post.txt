@@ -1,0 +1,9 @@
+Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
+
+Gratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable. We develop the proposal that appreciating these conditions can orient practice toward realizing emptiness: examining how distinctions arise, relinquishing their assumed intrinsic necessity, and retaining their conditional usefulness. The argument distinguishes an observed absence, a missing observation, counterfactual valuation and non-reification, and places their differences in dialogue with explicitly situated philosophical and scriptural sources. We reconstruct Fisher, Sandved Smith and Hohwy's gratitude and gaze notebooks, then separate faithful reconstruction from corrected experiments and new mechanisms.
+
+Implication: Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html
+
+Code: https://github.com/docxology/thanks_for_nothing

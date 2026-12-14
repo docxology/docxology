@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
+    "full_text": "https://docxology.github.io/media/papers/2026_GeneralizedNotationNotationGNN/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GeneralizedNotationNotationGNN",
+    "pdf": "https://docxology.github.io/media/papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v3.6.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--generalized_notation_notation.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GeneralizedNotationNotationGNN/images/cover.webp",
+      "papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp",
+      "papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp",
+      "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of GeneralizedNotationNotation (GNN)",
+      "caption": "Cover page",
+      "path": "papers/2026_GeneralizedNotationNotationGNN/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of GeneralizedNotationNotation (GNN)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 15 of GeneralizedNotationNotation (GNN)",
+        "caption": "Page screenshot · page 15",
+        "path": "papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Page 30 of GeneralizedNotationNotation (GNN)",
+        "caption": "Page screenshot · page 30",
+        "path": "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp",
+        "source_page": 30
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GeneralizedNotationNotationGNN/images/cover.webp": "Cover page of GeneralizedNotationNotation (GNN)",
+      "papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp": "Page 2 of GeneralizedNotationNotation (GNN)",
+      "papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp": "Page 15 of GeneralizedNotationNotation (GNN)",
+      "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp": "Page 30 of GeneralizedNotationNotation (GNN)"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GenerativeModels",
+      "#CognitiveModeling",
+      "#NotationSystem"
+    ],
+    "implications": "Implication: The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Generalized_Notation_Notation%20%28GNN%29%0A%0AActive%20Inference%20offers%20a%20unifying%20account%20of%20perception%2C%20learning%2C%20and%20action%20under%20the%20free%20energy%20principle%2C%20yet%20the%20generative%20models%20at%20its%20core%20are%20still%20communicated%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GeneralizedNotationNotationGNN168.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GeneralizedNotationNotationGNN168.html",
+      "x": "https://twitter.com/intent/tweet?text=Generalized_Notation_Notation%20%28GNN%29%0A%0AActive%20Inference%20offers%20a%20unifying%20account%20of%20perception%2C%20learning%2C%20and%20action%20under%20the%20free%20energy%20principle%2C%20yet%20the%20generative%20models%20at%20its%20core%20are%20still%20communicated%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GeneralizedNotationNotationGNN168.html"
+    },
+    "platforms": {
+      "bluesky": "Generalized_Notation_Notation (GNN)\n\nActive Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated…\n\nhttps://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html",
+      "linkedin": "Generalized_Notation_Notation (GNN)\n\nActive Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree. This fragmentation makes published models hard to reproduce, compare, or port between tools, and it raises the barrier for newcomers learning the formalism. GeneralizedNotationNotation (GNN) addresses this gap with a standardized, human- and machine-readable text language for specifying Active Inference generative models, paired with a 25-step processing pipeline that transforms a single specification into validation, visualization, simulation, and analysis artifacts.\n\nImplication: The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html\n\nCode: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "mastodon": "Generalized_Notation_Notation (GNN)\n\nActive Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html\n\nCode: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "x": "Generalized_Notation_Notation (GNN)\n\nActive Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core…\n\nhttps://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html"
+    },
+    "post": "Generalized_Notation_Notation (GNN)\n\nActive Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree. This fragmentation makes published models hard to reproduce, compare, or port between tools, and it raises the barrier for newcomers learning the formalism. GeneralizedNotationNotation (GNN) addresses this gap with a standardized, human- and machine-readable text language for specifying Active Inference generative models, paired with a 25-step processing pipeline that transforms a single specification into validation, visualization, simulation, and analysis artifacts.\n\nImplication: The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html\n\nCode: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
+    "short_post": "Generalized_Notation_Notation (GNN)\n\nActive Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated…\n\nhttps://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html",
+    "summary": "Active Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree. This fragmentation makes published models hard to reproduce, compare, or port between tools, and it raises the barrier for newcomers learning the formalism. GeneralizedNotationNotation (GNN) addresses this gap with a standardized, human- and machine-readable text language for specifying Active Inference generative models, paired with a 25-step processing pipeline that transforms a single specification into validation, visualization, simulation, and analysis artifacts."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.",
+      "At the manuscript snapshot, the framework covers 32 exemplar specifications across nine model families and ten registered rendering backends.",
+      "The manuscript reports profiled execution gaps for continuous and hierarchical models, and a deliberate render-only scope for structural models; it does not claim that every model executes on every backend.",
+      "The manuscript specifies reproducible validation commands and explicitly avoids asserting a fixed passing-check count.",
+      "The manuscript describes long-running orchestration contracts that generate, validate, and replay data without mutating live infrastructure."
+    ],
+    "keywords": [
+      "active inference",
+      "generative models",
+      "cognitive modeling",
+      "notation system",
+      "reproducibility",
+      "computational neuroscience",
+      "bayesian inference",
+      "standards",
+      "gnn",
+      "python"
+    ],
+    "methods": [
+      "Parsing and structured export — Parses plain-text model specifications into an internal representation and structured export formats, retaining declared model vocabulary.",
+      "Model-kind type checking and validation — Checks state spaces, observation modalities, control factors, matrix dimensions, and kind-specific shape contracts before code generation.",
+      "Kind-aware model rendering — Carries structurally determined model kinds into rendering and execution, recording which backends can handle each kind and which report it unsupported.",
+      "Semantic fidelity and cross-framework gates — Provides reproducible commands for testing semantic preservation in round trips and comparing generated model structure across backend implementations."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GeneralizedNotationNotationGNN168",
+    "doi": "10.5281/zenodo.7803313",
+    "doi_url": "https://doi.org/10.5281/zenodo.7803313",
+    "domain_name": "Active Inference",
+    "num": 168,
+    "title": "Generalized_Notation_Notation (GNN)",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

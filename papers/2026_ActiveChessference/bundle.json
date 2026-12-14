@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/Active_Chessference",
+    "full_text": "https://docxology.github.io/media/papers/2026_ActiveChessference/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveChessference",
+    "pdf": "https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--active_chessference.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_ActiveChessference/images/cover.webp",
+      "papers/2026_ActiveChessference/images/highlight-1.webp",
+      "papers/2026_ActiveChessference/images/highlight-2.webp",
+      "papers/2026_ActiveChessference/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Chess as Generative Models",
+      "caption": "Cover page",
+      "path": "papers/2026_ActiveChessference/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Chess as Generative Models",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_ActiveChessference/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 34 of Chess as Generative Models",
+        "caption": "Page screenshot · page 34",
+        "path": "papers/2026_ActiveChessference/images/highlight-2.webp",
+        "source_page": 34
+      },
+      {
+        "alt": "Page 68 of Chess as Generative Models",
+        "caption": "Page screenshot · page 68",
+        "path": "papers/2026_ActiveChessference/images/highlight-3.webp",
+        "source_page": 68
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_ActiveChessference/images/cover.webp": "Cover page of Chess as Generative Models",
+      "papers/2026_ActiveChessference/images/highlight-1.webp": "Page 2 of Chess as Generative Models",
+      "papers/2026_ActiveChessference/images/highlight-2.webp": "Page 34 of Chess as Generative Models",
+      "papers/2026_ActiveChessference/images/highlight-3.webp": "Page 68 of Chess as Generative Models"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#Chess",
+      "#GeneralizedNotationNotation",
+      "#Kriegspiel"
+    ],
+    "implications": "Implication: Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Chess%20as%20Generative%20Models%0A%0AOrthodox%20chess%20is%20a%20deterministic%2C%20perfect-information%20game.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ChessAsGenerativeModels249.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FActive_Chessference",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ChessAsGenerativeModels249.html",
+      "x": "https://twitter.com/intent/tweet?text=Chess%20as%20Generative%20Models%0A%0AOrthodox%20chess%20is%20a%20deterministic%2C%20perfect-information%20game.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ChessAsGenerativeModels249.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FActive_Chessference"
+    },
+    "platforms": {
+      "bluesky": "Chess as Generative Models\n\nOrthodox chess is a deterministic, perfect-information game.\n\nhttps://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html\n\nhttps://github.com/ActiveInferenceInstitute/Active_Chessference",
+      "linkedin": "Chess as Generative Models\n\nOrthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations.\n\nImplication: Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).\n\nPaper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Chessference",
+      "mastodon": "Chess as Generative Models\n\nOrthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Chessference",
+      "x": "Chess as Generative Models\n\nOrthodox chess is a deterministic, perfect-information game.\n\nhttps://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html\n\nhttps://github.com/ActiveInferenceInstitute/Active_Chessference"
+    },
+    "post": "Chess as Generative Models\n\nOrthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations.\n\nImplication: Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).\n\nPaper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html\n\nCode: https://github.com/ActiveInferenceInstitute/Active_Chessference",
+    "short_post": "Chess as Generative Models\n\nOrthodox chess is a deterministic, perfect-information game.\n\nhttps://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html\n\nhttps://github.com/ActiveInferenceInstitute/Active_Chessference",
+    "summary": "Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).",
+      "In restricted Kriegspiel KRK endgames, adding epistemic information gain yielded 19 vs. 2 mates out of 30 against a seeded uniform defender.",
+      "In the closed pool, search depth spanned 382 internal Elo (99% of between-cell variance), with selective metareasoning reaching 1,052 Elo vs. 932 at fixed horizon two."
+    ],
+    "keywords": [
+      "active inference",
+      "chess",
+      "Generalized Notation Notation",
+      "Kriegspiel",
+      "epistemic foraging",
+      "Markov decision process"
+    ],
+    "methods": [
+      "Twelve-family GNN chess hierarchy with digest-pinned rules oracle — Specifies Hexapawn, tablebase endgames (KPK/KRK/KQK), noisy perception, Kriegspiel, and full-board opponent-type models in Generalized Notation Notation backed by a digest-pinned rules oracle.",
+      "Differential rule verification, objective ablations, and closed-pool ratings — Audits 74,843 plies against the rules oracle, ablates KL risk vs. expected cost, and evaluates epistemic probing, metareasoning, and search cost in closed-pool matches."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/Active_Chessference"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026ChessAsGenerativeModels249",
+    "doi": "10.5281/zenodo.24837995",
+    "doi_url": "https://doi.org/10.5281/zenodo.24837995",
+    "domain_name": "Active Inference",
+    "num": 249,
+    "title": "Chess as Generative Models",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

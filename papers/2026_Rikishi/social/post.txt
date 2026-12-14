@@ -1,0 +1,9 @@
+Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology
+
+The Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation. Its source language, Standard Upper Ontology Knowledge Interchange Format (SUO-KIF), and its reasoning environment, Sigma Knowledge Engineering Environment (KEE), have different roles. Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence. This paper asks how that infrastructure can make a scientific modeling connection inspectable.
+
+Implication: Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html
+
+Code: https://github.com/docxology/rikishi

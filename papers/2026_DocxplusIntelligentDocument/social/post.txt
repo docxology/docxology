@@ -1,0 +1,9 @@
+docxplus — the Intelligent Document Container
+
+A standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend.
+
+Implication: In the reference dossier, all 5 modules across all 4 sealing lineages extracted and verified, and the container passed OPC conformance.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html
+
+Code: https://github.com/docxology/docxplus

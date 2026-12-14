@@ -1,0 +1,7 @@
+A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
+
+We present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.
+
+Implication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html

@@ -1,0 +1,9 @@
+DuckRabbit: Typed Multimodal Illusion Generator
+
+DuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families. The intended public release will be available at the following repository DuckRabbit is released under the MIT License. Its basic unit is an immutable request containing an illusion identifier validated parameters, a seed, and an encoding specification. The request yields a canonical artifact, objective media measurements, and a versioned provenance manifest before any delivery codec is selected.
+
+Implication: Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html
+
+Code: https://github.com/docxology/DuckRabbit

@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-13T23:22:39Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/Symposium",
+    "full_text": "https://docxology.github.io/media/papers/2026_SymposiumPresenterProgram/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_SymposiumPresenterProgram",
+    "pdf": "https://zenodo.org/api/records/23986505/files/Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--symposium.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_SymposiumPresenterProgram/images/cover.webp",
+      "papers/2026_SymposiumPresenterProgram/images/highlight-1.webp",
+      "papers/2026_SymposiumPresenterProgram/images/highlight-2.webp",
+      "papers/2026_SymposiumPresenterProgram/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of 2026 Active Inference Symposium — Presenter Program",
+      "caption": "Cover page",
+      "path": "papers/2026_SymposiumPresenterProgram/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of 2026 Active Inference Symposium — Presenter Program",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_SymposiumPresenterProgram/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 31 of 2026 Active Inference Symposium — Presenter Program",
+        "caption": "Page screenshot · page 31",
+        "path": "papers/2026_SymposiumPresenterProgram/images/highlight-2.webp",
+        "source_page": 31
+      },
+      {
+        "alt": "Page 62 of 2026 Active Inference Symposium — Presenter Program",
+        "caption": "Page screenshot · page 62",
+        "path": "papers/2026_SymposiumPresenterProgram/images/highlight-3.webp",
+        "source_page": 62
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_SymposiumPresenterProgram/images/cover.webp": "Cover page of 2026 Active Inference Symposium — Presenter Program",
+      "papers/2026_SymposiumPresenterProgram/images/highlight-1.webp": "Page 2 of 2026 Active Inference Symposium — Presenter Program",
+      "papers/2026_SymposiumPresenterProgram/images/highlight-2.webp": "Page 31 of 2026 Active Inference Symposium — Presenter Program",
+      "papers/2026_SymposiumPresenterProgram/images/highlight-3.webp": "Page 62 of 2026 Active Inference Symposium — Presenter Program"
+    },
+    "hashtags": [
+      "#MediaTeaching",
+      "#ActiveInference",
+      "#Symposium",
+      "#BookOfAbstracts"
+    ],
+    "implications": "Implication: The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=2026%20Active%20Inference%20Symposium%20%E2%80%94%20Presenter%20Program%0A%0APresenter%20program%20and%20book%20of%20abstracts%20for%20the%206th%20Applied%20Active%20Inference%20Symposium%2C%20November%2012%E2%80%9313%2C%202026%20%28UTC%29%2C%20prepared%20by%20the%20Active%20Inference%20Institute.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman20262026ActiveInferenceSymposium237.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman20262026ActiveInferenceSymposium237.html",
+      "x": "https://twitter.com/intent/tweet?text=2026%20Active%20Inference%20Symposium%20%E2%80%94%20Presenter%20Program%0A%0APresenter%20program%20and%20book%20of%20abstracts%20for%20the%206th%20Applied%20Active%20Inference%20Symposium%2C%20November%2012%E2%80%9313%2C%202026%20%28UTC%29%2C%20prepared%20by%20the%20Active%20Inference%20Institute.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman20262026ActiveInferenceSymposium237.html"
+    },
+    "platforms": {
+      "bluesky": "2026 Active Inference Symposium — Presenter Program\n\nPresenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute.\n\nhttps://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html",
+      "linkedin": "2026 Active Inference Symposium — Presenter Program\n\nPresenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts. Presenter affiliations, ORCIDs and backgrounds are included only where supplied in the approved 2026 public sources; missing values and composite presenter credits are preserved without inferred identities. Participant information is limited to the designated public 2026 view, rechecked on November 5, 2026.\n\nImplication: The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).\n\nPaper: https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html\n\nCode: https://github.com/ActiveInferenceInstitute/Symposium",
+      "mastodon": "2026 Active Inference Symposium — Presenter Program\n\nPresenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts.\n\nPaper: https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html\n\nCode: https://github.com/ActiveInferenceInstitute/Symposium",
+      "x": "2026 Active Inference Symposium — Presenter Program\n\nPresenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active…\n\nhttps://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html"
+    },
+    "post": "2026 Active Inference Symposium — Presenter Program\n\nPresenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts. Presenter affiliations, ORCIDs and backgrounds are included only where supplied in the approved 2026 public sources; missing values and composite presenter credits are preserved without inferred identities. Participant information is limited to the designated public 2026 view, rechecked on November 5, 2026.\n\nImplication: The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).\n\nPaper: https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html\n\nCode: https://github.com/ActiveInferenceInstitute/Symposium",
+    "short_post": "2026 Active Inference Symposium — Presenter Program\n\nPresenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute.\n\nhttps://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html",
+    "summary": "Presenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts. Presenter affiliations, ORCIDs and backgrounds are included only where supplied in the approved 2026 public sources; missing values and composite presenter credits are preserved without inferred identities. Participant information is limited to the designated public 2026 view, rechecked on November 5, 2026."
+  },
+  "structured": {
+    "domain_name": "Media & Teaching",
+    "findings": [
+      "The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).",
+      "Session 7 schedules two dedicated Working Groups sessions (Opening & Charter on November 12; Outcomes & Next Steps on November 13) aligned with the Coordinating the Field working-group proposal.",
+      "Contributions span computational psychiatry, continuous-state cpomdp workshops, embodied language modeling, formal consciousness comparison, and Active Inference governance."
+    ],
+    "keywords": [
+      "active inference",
+      "symposium",
+      "book of abstracts",
+      "presenter program",
+      "2026"
+    ],
+    "methods": [
+      "Compiled presenter-program curation with explicit public-abstract status tracking — Assembles the approved working schedule and book of abstracts for the November 12-13, 2026 Applied Active Inference Symposium from presenter self-reports while marking entries awaiting abstracts.",
+      "Cross-session thematic organization across workshops, panels, and talks — Structures 57 scheduled contributions spanning interactive workshops, working-group charter sessions, livestreamed panels, and pre-recorded research talks."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/Symposium"
+    ],
+    "type": "Book"
+  },
+  "work": {
+    "authors": [
+      "Active Inference Institute",
+      "Bradly Alicea",
+      "Dan Corva, Kevin Backhouse",
+      "Hongju Pae",
+      "Karl Friston",
+      "Alison Gopnik",
+      "Bianca Avanzo",
+      "Ed Ober",
+      "John Boik, Glen EP Ropella",
+      "Luca Possati",
+      "Majid D. Beni",
+      "Mike Levin",
+      "Montijn van Loo",
+      "Ryan Smith",
+      "Sergio Rubin",
+      "Takuya Isomura",
+      "Ted J. Vrioni",
+      "Ahmad Nazzal",
+      "Alexander Sabine",
+      "Andrew Pashea",
+      "Anna Pereira",
+      "Avel Guénin—Carlut",
+      "Bo Lee",
+      "Bruce Tisler",
+      "Cleber Gomes",
+      "Colin Turfus",
+      "Daniel Dragolich",
+      "Daniel Friedman",
+      "Diaconescu Adrian-Stelian",
+      "Harshil Shah, Andrew Pashea",
+      "Harshil Shah, Satyaki Maitra",
+      "Holly Grimm, John H. Clippinger, Daniel Ari Friedman",
+      "Hyojun Choi",
+      "Jean-François Cloutier",
+      "Lancelot Da Costa",
+      "Matthew Brown",
+      "Michael Lennon",
+      "Michael Walker",
+      "Nick Hay, Adam Safron",
+      "Patricia Craja",
+      "Paulo Santiago",
+      "Rajkaushik Borgohain",
+      "Robert Worden",
+      "Sheena Yap Chan",
+      "Stell",
+      "Steph Macurdy",
+      "Tao Gong",
+      "Tiga Kailimai",
+      "Tran Hoang Linh",
+      "Viraj Deshwal",
+      "Vitalii Shapovalov",
+      "Vitória de Souza",
+      "Xin Sun"
+    ],
+    "citation_key": "Friedman20262026ActiveInferenceSymposium237",
+    "doi": "10.5281/zenodo.23986504",
+    "doi_url": "https://doi.org/10.5281/zenodo.23986504",
+    "domain_name": "Media & Teaching",
+    "num": 237,
+    "title": "2026 Active Inference Symposium — Presenter Program",
+    "type": "Book",
+    "venue": "Zenodo (presenter program)",
+    "year": 2026
+  }
+}

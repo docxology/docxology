@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-13T23:13:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/daf-jev",
+    "full_text": "https://docxology.github.io/media/papers/2026_JevPractice/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_JevPractice",
+    "pdf": "https://docxology.github.io/media/papers/2026_JevPractice/daf-jev_combined.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--daf-jev.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_JevPractice/images/cover.webp",
+      "papers/2026_JevPractice/images/highlight-1.webp",
+      "papers/2026_JevPractice/images/highlight-2.webp",
+      "papers/2026_JevPractice/images/highlight-3.webp",
+      "papers/2026_JevPractice/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation",
+      "caption": "Cover page",
+      "path": "papers/2026_JevPractice/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_JevPractice/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2026_JevPractice/images/highlight-2.webp",
+        "source_page": 5
+      },
+      {
+        "alt": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 6",
+        "caption": "Highlight figure · page 6",
+        "path": "papers/2026_JevPractice/images/highlight-3.webp",
+        "source_page": 6
+      },
+      {
+        "alt": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 7",
+        "caption": "Highlight figure · page 7",
+        "path": "papers/2026_JevPractice/images/highlight-4.webp",
+        "source_page": 7
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_JevPractice/images/cover.webp": "Cover page of daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation",
+      "papers/2026_JevPractice/images/highlight-1.webp": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 1",
+      "papers/2026_JevPractice/images/highlight-2.webp": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 5",
+      "papers/2026_JevPractice/images/highlight-3.webp": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 6",
+      "papers/2026_JevPractice/images/highlight-4.webp": "Figure from daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation, page 7"
+    },
+    "hashtags": [
+      "#Computational",
+      "#DecisionModels",
+      "#Benchmarking",
+      "#TypedInterfaces"
+    ],
+    "implications": "Implication: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=daf-jev%3A%20Modular%20Decision%20Models%2C%20Orchestration%2C%20and%20Reproducible%20Evaluation%0A%0Adaf-jev%200.7.2%20provides%20typed%20native%20decision%20clients%2C%20provider-neutral%20backends%2C%20pure%20composition%2C%20exact%20discrete%20graphical%20inference%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026JevPracticeComposablePython219.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026JevPracticeComposablePython219.html",
+      "x": "https://twitter.com/intent/tweet?text=daf-jev%3A%20Modular%20Decision%20Models%2C%20Orchestration%2C%20and%20Reproducible%20Evaluation%0A%0Adaf-jev%200.7.2%20provides%20typed%20native%20decision%20clients%2C%20provider-neutral%20backends%2C%20pure%20composition%2C%20exact%20discrete%20graphical%20inference%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026JevPracticeComposablePython219.html"
+    },
+    "platforms": {
+      "bluesky": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation\n\ndaf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference,…\n\nhttps://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html",
+      "linkedin": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation\n\ndaf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence. This release adds an explicitly bounded native OpenRouter execution contract for TypeSafe Jev, a separately defined Perplexity Decisions contract, and prospective interleaved native-model comparison protocols. The selected native hosted evidence contains 12 successful capability calls, including complete 77-way BANKING77 and 151-way CLINC option vocabularies, with reported billing of USD 0.000556920. These capability checks establish endpoint and task support; they do not establish dataset accuracy or calibrated probability meaning.\n\nImplication: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.\n\nPaper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html\n\nCode: https://github.com/docxology/daf-jev",
+      "mastodon": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation\n\ndaf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence.\n\nPaper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html\n\nCode: https://github.com/docxology/daf-jev",
+      "x": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation\n\ndaf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete…\n\nhttps://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html"
+    },
+    "post": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation\n\ndaf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence. This release adds an explicitly bounded native OpenRouter execution contract for TypeSafe Jev, a separately defined Perplexity Decisions contract, and prospective interleaved native-model comparison protocols. The selected native hosted evidence contains 12 successful capability calls, including complete 77-way BANKING77 and 151-way CLINC option vocabularies, with reported billing of USD 0.000556920. These capability checks establish endpoint and task support; they do not establish dataset accuracy or calibrated probability meaning.\n\nImplication: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.\n\nPaper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html\n\nCode: https://github.com/docxology/daf-jev",
+    "short_post": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation\n\ndaf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference,…\n\nhttps://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html",
+    "summary": "daf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence. This release adds an explicitly bounded native OpenRouter execution contract for TypeSafe Jev, a separately defined Perplexity Decisions contract, and prospective interleaved native-model comparison protocols. The selected native hosted evidence contains 12 successful capability calls, including complete 77-way BANKING77 and 151-way CLINC option vocabularies, with reported billing of USD 0.000556920. These capability checks establish endpoint and task support; they do not establish dataset accuracy or calibrated probability meaning."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.",
+      "At the widest batch width the sequential strategy used 4.22 times the tokens of the batched call, so batching was both faster and cheaper.",
+      "End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).",
+      "Under a self-consistency proxy, the calibration benchmark reported ECE 0.0730 and Brier 0.0252; the author notes this shows consistency with proxy labels, not correctness about the world.",
+      "The unit test suite reached 93.08 measured coverage."
+    ],
+    "keywords": [
+      "decision-models",
+      "benchmarking",
+      "typed-interfaces",
+      "reproducibility",
+      "bayesian-inference",
+      "selective-prediction"
+    ],
+    "methods": [
+      "daf-jev layered Python client for the System One endpoint — Implements typed builders (noul, choice, score), sync/async clients with a pure retry policy, and a typed exception hierarchy over one HTTP endpoint.",
+      "Pure-function decision patterns and a concurrent batch Evaluator — composite_score, confidence_gate, and route/pick turn typed answers into decisions locally; the Evaluator runs a fixed question set over many states without aborting on failures.",
+      "Live-API batching benchmark at batch widths 5, 10, and 20 — Compares one batched call against sequential single-question calls on the jev-latest model, recording wall time and token totals.",
+      "Self-consistency calibration benchmark (6 states × 5 repeats) — Scores choice answers against the modal choice across repeats and noul answers by pairwise stability, computing ECE and Brier score without external ground truth.",
+      "No-mock test suite and hash-manifested documentation snapshot — Unit tests drive the real transport against a local HTTP server; model claims are grounded in a 108-page hashed snapshot of the vendor documentation."
+    ],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026JevPracticeComposablePython219",
+    "doi": "10.5281/zenodo.22816187",
+    "doi_url": "https://doi.org/10.5281/zenodo.22816187",
+    "domain_name": "Computational",
+    "num": 219,
+    "title": "daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

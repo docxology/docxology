@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-13T23:57:06Z",
+  "links": {
+    "codebase": null,
+    "full_text": null,
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_DefiningEvents",
+    "pdf": null,
+    "pdf_source": null,
+    "software_page": null,
+    "work_page": "https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2021_DefiningEvents/images/cover.webp",
+      "papers/2021_DefiningEvents/images/highlight-1.webp",
+      "papers/2021_DefiningEvents/images/highlight-2.webp",
+      "papers/2021_DefiningEvents/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Defining events: 2020 in hindsight",
+      "caption": "Cover page",
+      "path": "papers/2021_DefiningEvents/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Defining events: 2020 in hindsight",
+        "caption": "Highlight figure",
+        "path": "papers/2021_DefiningEvents/images/highlight-1.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Defining events: 2020 in hindsight",
+        "caption": "Highlight figure",
+        "path": "papers/2021_DefiningEvents/images/highlight-2.webp",
+        "source_page": null
+      },
+      {
+        "alt": "Figure from Defining events: 2020 in hindsight",
+        "caption": "Highlight figure",
+        "path": "papers/2021_DefiningEvents/images/highlight-3.webp",
+        "source_page": null
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2021_DefiningEvents/images/cover.webp": "Cover page of Defining events: 2020 in hindsight",
+      "papers/2021_DefiningEvents/images/highlight-1.webp": "Figure from Defining events: 2020 in hindsight",
+      "papers/2021_DefiningEvents/images/highlight-2.webp": "Figure from Defining events: 2020 in hindsight",
+      "papers/2021_DefiningEvents/images/highlight-3.webp": "Figure from Defining events: 2020 in hindsight"
+    },
+    "hashtags": [
+      "#CognitiveSecurity",
+      "#COVID19",
+      "#Neologisms",
+      "#Tourism"
+    ],
+    "implications": "Implication: The article collects contributor-defined terms for shared experiences of 2020.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Defining%20events%3A%202020%20in%20hindsight%0A%0AA%20multi-author%20Science%20feature%20collecting%20short%20definitions%20of%20terms%20that%20captured%20distinctive%20experiences%20of%202020.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html",
+      "x": "https://twitter.com/intent/tweet?text=Defining%20events%3A%202020%20in%20hindsight%0A%0AA%20multi-author%20Science%20feature%20collecting%20short%20definitions%20of%20terms%20that%20captured%20distinctive%20experiences%20of%202020.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html"
+    },
+    "platforms": {
+      "bluesky": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+      "linkedin": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nImplication: The article collects contributor-defined terms for shared experiences of 2020.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+      "mastodon": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+      "x": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html"
+    },
+    "post": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nImplication: The article collects contributor-defined terms for shared experiences of 2020.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+    "short_post": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+    "summary": "A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article."
+  },
+  "structured": {
+    "domain_name": "Cognitive Security",
+    "findings": [
+      "The article collects contributor-defined terms for shared experiences of 2020.",
+      "The linked UNSW accepted version is a two-page partial contribution, not the complete Science feature.",
+      "The accepted version is CC BY-NC-ND 4.0 and remains remote-only; no local copy is committed."
+    ],
+    "keywords": [
+      "COVID-19",
+      "2020",
+      "neologisms",
+      "tourism",
+      "pandemic",
+      "collective memory",
+      "science communication"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Protzko, John",
+      "Tanner, Isaac Z.",
+      "Dedyo, Morgan Daly",
+      "Fu, JiaJia",
+      "Perma, Bhavya",
+      "Friedman, Daniel Ari",
+      "Blidner, Ada Gabriela",
+      "Johnston, Juliet Tegan",
+      "Srivastava, Anant Kumar",
+      "Ruscher, Roland",
+      "Kupz, Andreas",
+      "Tarselli, Michael A.",
+      "Beardsley, Felicia",
+      "Jensen, Mark Martin",
+      "Konstantinides, Nikos",
+      "Agarwal, Divyansh",
+      "Yuen, Julia",
+      "Gopinath, Suchitra D.",
+      "Duong, Michael Tran",
+      "Strong, Michael",
+      "Soták, Matúš",
+      "Burnette, Katie",
+      "Kirshner, Samuel Nathan",
+      "Nikolaou, Athanasia",
+      "Ali, Basant A.",
+      "de Oliveira, Benedito Alves",
+      "Sojli, Elvira"
+    ],
+    "citation_key": "Friedman2021DefiningEvents2020Hindsight158",
+    "doi": "10.1126/science.abg0904",
+    "doi_url": "https://doi.org/10.1126/science.abg0904",
+    "domain_name": "Cognitive Security",
+    "num": 158,
+    "title": "Defining events: 2020 in hindsight",
+    "type": "Paper",
+    "venue": "Science",
+    "year": 2021
+  }
+}
