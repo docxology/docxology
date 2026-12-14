@@ -69,5 +69,7 @@
   "rights_note": "Zenodo record 24803915 declares other-closed and the repository LICENSE reserves rights; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
   "methods": [],
   "key_findings": [],
-  "key_findings_evidence": []
+  "key_findings_evidence": [],
+  "methods_status": "not_extracted",
+  "key_findings_status": "not_extracted"
 }

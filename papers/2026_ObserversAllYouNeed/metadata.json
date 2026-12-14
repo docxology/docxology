@@ -104,14 +104,6 @@
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-11-16T02:46:19Z",
-  "remote_primary_pdf": {
-    "name": "observers_are_all_you_need.pdf",
-    "url": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
-    "bytes": 449348,
-    "sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
-    "record_id": "24151588",
-    "version": "r2065"
-  },
   "artifact_doi": "10.5281/zenodo.24151588",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24151588",
   "pages": 71,
@@ -214,5 +206,20 @@
     "On one finite regulator stage, a registered repair law, a declared clock-and-energy calibration and a refinement-uniform gap family give the four laws of thermodynamics, fluctuation relations and the Landauer bound as one machine- checked conditional theorem, and the mean entropy production of one repair step equals the relative entropy from its input state to the repaired image.",
     "Under complete reversible port response and endogenous observer transport, the response has the local Standard Model gauge Lie type, and under a specified matrix-current and fermionic matter contract anomaly balance and tensor descent determine the charges and maximal faith- ful matter image (SU(3) × SU(2) × U(1))/Z6.",
     "Declared screen-cell maps for the fine-structure constant have interval-certified fixed points at inverse couplings 136.994835... and 137.035660... ; an executed closure with mea- sured hadronic spectral data gives 136.3827548 on an interval that excludes the measured value; these endpoint comparisons are diagnostics."
-  ]
+  ],
+  "retired_remote_pdfs": [
+    {
+      "name": "observers_are_all_you_need.pdf",
+      "url": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
+      "bytes": 449348,
+      "sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
+      "record_id": "24151588",
+      "version": "r2065",
+      "status": "http_410",
+      "retired_at": "2026-12-14",
+      "note": "Upstream record 24151588 returns HTTP 410."
+    }
+  ],
+  "pdf_status": "upstream_gone",
+  "pdf_access_note": "Zenodo record 24151588 returns HTTP 410; the upstream file is no longer available."
 }

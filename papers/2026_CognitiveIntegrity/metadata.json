@@ -46,7 +46,7 @@
   "related_resources": [],
   "github_repo": "",
   "source": "zenodo-only",
-  "checked_at": "2026-11-06T18:26:48.756018+00:00",
+  "checked_at": "2026-12-14",
   "domain": "Cognitive Security",
   "type": "Paper",
   "methods": [
@@ -120,5 +120,16 @@
     "scientific_or_runtime_reproduction": false,
     "historical_text_file": "full_text_before_2026-11-06.md"
   },
-  "document_title": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)"
+  "document_title": "Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)",
+  "primary_pdf": "cogsec_multiagent_1_theory_combined.pdf",
+  "edition_version": "2.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_CognitiveIntegrity/2026_CognitiveIntegrity.pdf",
+      "sha256": "fc85eb88cd534afd39aaa3e962f2e04b8fc4d47a0c8508d65dd0ee069876cd28",
+      "bytes": 931657,
+      "reason": "Checksum did not match the declared current remote edition 2.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

@@ -53,7 +53,7 @@
     "github_repo_self_linked",
     "title_overlap"
   ],
-  "checked_at": "2026-09-24T18:29:55Z",
+  "checked_at": "2026-12-14",
   "domain": "Computational",
   "type": "Paper",
   "methods": [
@@ -112,5 +112,16 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Data-compendium plus software/pipeline paper. The Gini quote preserves an 'ff' ligature (U+FB00) from extraction. Exploratory analyses are explicitly labelled as pattern discovery, not causal inference; segue/transition structures are described as descriptive, not causal or exhaustive. No lyrics or audio bundled.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-  }
+  },
+  "primary_pdf": "Friedman_2026_Music_296b3b5c.pdf",
+  "edition_version": "1.0.0",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_MusicNeverStopped/Friedman_2026_Music_2d42bfd0.pdf",
+      "sha256": "2d42bfd04e0b32e4871d5bcbe2c65bcce58cca336da240af7c6fd03a6563a709",
+      "bytes": 4142162,
+      "reason": "Checksum did not match the declared current remote edition 1.0.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

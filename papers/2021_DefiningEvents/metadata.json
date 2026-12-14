@@ -14,33 +14,87 @@
   "type": "Paper",
   "venue": "Science",
   "creators": [
-    {"name": "John Protzko"},
-    {"name": "Isaac Z. Tanner"},
-    {"name": "Morgan Daly Dedyo"},
-    {"name": "JiaJia Fu"},
-    {"name": "Bhavya Perma"},
-    {"name": "Daniel Ari Friedman"},
-    {"name": "Ada Gabriela Blidner"},
-    {"name": "Juliet Tegan Johnston"},
-    {"name": "Anant Kumar Srivastava"},
-    {"name": "Roland Ruscher"},
-    {"name": "Andreas Kupz"},
-    {"name": "Michael A. Tarselli"},
-    {"name": "Felicia Beardsley"},
-    {"name": "Mark Martin Jensen"},
-    {"name": "Nikos Konstantinides"},
-    {"name": "Divyansh Agarwal"},
-    {"name": "Julia Yuen"},
-    {"name": "Suchitra D. Gopinath"},
-    {"name": "Michael Tran Duong"},
-    {"name": "Michael Strong"},
-    {"name": "Matúš Soták"},
-    {"name": "Katie Burnette"},
-    {"name": "Samuel Nathan Kirshner"},
-    {"name": "Athanasia Nikolaou"},
-    {"name": "Basant A. Ali"},
-    {"name": "Benedito Alves de Oliveira"},
-    {"name": "Elvira Sojli"}
+    {
+      "name": "John Protzko"
+    },
+    {
+      "name": "Isaac Z. Tanner"
+    },
+    {
+      "name": "Morgan Daly Dedyo"
+    },
+    {
+      "name": "JiaJia Fu"
+    },
+    {
+      "name": "Bhavya Perma"
+    },
+    {
+      "name": "Daniel Ari Friedman"
+    },
+    {
+      "name": "Ada Gabriela Blidner"
+    },
+    {
+      "name": "Juliet Tegan Johnston"
+    },
+    {
+      "name": "Anant Kumar Srivastava"
+    },
+    {
+      "name": "Roland Ruscher"
+    },
+    {
+      "name": "Andreas Kupz"
+    },
+    {
+      "name": "Michael A. Tarselli"
+    },
+    {
+      "name": "Felicia Beardsley"
+    },
+    {
+      "name": "Mark Martin Jensen"
+    },
+    {
+      "name": "Nikos Konstantinides"
+    },
+    {
+      "name": "Divyansh Agarwal"
+    },
+    {
+      "name": "Julia Yuen"
+    },
+    {
+      "name": "Suchitra D. Gopinath"
+    },
+    {
+      "name": "Michael Tran Duong"
+    },
+    {
+      "name": "Michael Strong"
+    },
+    {
+      "name": "Matúš Soták"
+    },
+    {
+      "name": "Katie Burnette"
+    },
+    {
+      "name": "Samuel Nathan Kirshner"
+    },
+    {
+      "name": "Athanasia Nikolaou"
+    },
+    {
+      "name": "Basant A. Ali"
+    },
+    {
+      "name": "Benedito Alves de Oliveira"
+    },
+    {
+      "name": "Elvira Sojli"
+    }
   ],
   "description": "A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.",
   "abstract": "'Defining events: 2020 in hindsight' is a multi-author Science feature that collects short, newly coined terms for experiences that became distinctive during the first year of the COVID-19 pandemic. The UNSW accepted manuscript preserves one contribution: Samuel Nathan Kirshner's 'tourbivalence,' defined as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by debates in Venice between residents earning reduced wages and those enjoying quieter streets. The catalog records the publisher DOI and the green open-access accepted version, which is a partial contribution rather than the complete article, and does not redistribute the PDF locally.",
@@ -73,5 +127,9 @@
     "decision": "Link the green open-access accepted manuscript; do not commit a local PDF or extracted text."
   },
   "source": "Publisher DOI and UNSW green open-access accepted manuscript; remote link only",
-  "checked_at": "2026-12-10"
+  "checked_at": "2026-12-10",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
 }

@@ -110,5 +110,9 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-11T21:11:00Z"
+  "checked_at": "2026-12-11T21:11:00Z",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "key_findings": [],
+  "key_findings_status": "not_extracted"
 }

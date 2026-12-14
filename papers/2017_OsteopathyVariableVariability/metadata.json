@@ -37,5 +37,9 @@
   },
   "source": "Museum of Osteopathic Medicine catalog record 2017.73.01; issue-level metadata only",
   "checked_at": "2026-12-10",
-  "authors": "No individual byline"
+  "authors": "No individual byline",
+  "methods": [],
+  "methods_status": "not_extracted",
+  "pdf_status": "no_open_pdf",
+  "pdf_access_note": "No public PDF identified for this work."
 }

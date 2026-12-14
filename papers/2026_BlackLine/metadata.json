@@ -39,7 +39,7 @@
   "related_resources": [],
   "github_repo": "",
   "source": "zenodo-only",
-  "checked_at": "2026-11-06T18:28:38.106041+00:00",
+  "checked_at": "2026-12-14",
   "methods": [
     {
       "name": "Versioned registry of eleven practices with coarse evidence labels",
@@ -165,5 +165,16 @@
     "scope": "Repository ZIP archive; retained manuscript PDF, extracted text and scientific summary are earlier independent editions."
   },
   "domain": "Cognitive Security",
-  "type": "Paper"
+  "type": "Paper",
+  "primary_pdf": "black_line_combined.pdf",
+  "edition_version": "0.4.1",
+  "preserved_editions": [
+    {
+      "path": "papers/2026_BlackLine/editions/black_line_combined.pdf",
+      "sha256": "56c7c49bb1d52a7b76725288b50b315765ecbb8c5faac0eba01505acbc25497c",
+      "bytes": 3582188,
+      "reason": "Checksum did not match the declared current remote edition 0.4.1; preserved during the 2026-12-14 refresh so no prior edition was lost.",
+      "preserved_at": "2026-12-14"
+    }
+  ]
 }

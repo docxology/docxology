@@ -87,5 +87,6 @@
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
   "domain": "Art & Synergetics",
-  "type": "Paper"
+  "type": "Paper",
+  "keywords_status": "not_extracted"
 }

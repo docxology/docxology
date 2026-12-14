@@ -117,5 +117,6 @@
     "basis": "Retained source-grounded summary"
   },
   "domain": "Computational",
-  "type": "Paper"
+  "type": "Paper",
+  "key_findings_status": "not_extracted"
 }
