@@ -2,6 +2,6 @@ Communication for Remote Teams
 
 A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.
 
-Implication: The archived course describes a three-section, eight-lecture program on remote-team communication.
+Implication: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.
 
 Paper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html

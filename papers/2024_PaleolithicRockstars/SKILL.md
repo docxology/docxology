@@ -14,19 +14,23 @@ doi: "10.1016/j.plrev.2024.04.010"
 
 ## Context
 
-This work addresses topics in **Genetics & Biomedical**: PaleolithicRockstars.
+This work addresses topics in **Genetics & Biomedical**: paleoanthropology, Paleolithic archaeology, cognitive surprise, skillfulness.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Short-form peer commentary in Physics of Life Reviews** — A three-page comment (vol. 50, pp. 4-6, 2024) responding to Manrique, Friston, and Walker's 'Snakes and Ladders in paleoanthropology: From cognitive surprise to skillfulness a million years ago'.
+- **Argument-level engagement with a free-energy account of Paleolithic** — Takes up the target article's explanatory frame: cognitive surprise, the principle of stationary action, and a snakes-and-ladders pattern of appearances and disappearances of Paleolithic skills in the Early and Middle Pleistocene record.
+- **Interpretive comment rather than a data paper** — The work argues at the level of interpretation of the archaeological record; its contribution is the argument, not a new measurement program.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.
+- Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.
+- No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results.
 
 ## Related Works
 
@@ -45,7 +49,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with PaleolithicRockstars
+- Familiarity with paleoanthropology, Paleolithic archaeology, cognitive surprise
 - Background in Genetics & Biomedical fundamentals
 - Access to source repository: N/A
 
@@ -54,5 +58,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.1016/j.plrev.2024.04.010`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

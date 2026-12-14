@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Rendering H3 Cells on Mercator and Dymaxion Maps"
 description: "The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of ..."
-tags: ["h3", "cartography", "mercator", "dymaxion", "map-distortion", "geospatial-sampling", "buckminster-fuller", "reproducibility", "research-software"]
+tags: ["h3", "cartography", "mercator", "dymaxion", "map-distortion", "geospatial-sampling"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Rendering H3 Cells on Mercator and Dymaxion Maps*. Zenodo (preprint)."
 doi: "10.5281/zenodo.24796566"
@@ -22,7 +22,7 @@ This work addresses topics in **Computational**: H3, cartography, Mercator, Dyma
 Primary methods and techniques applied in this work:
 
 - **Coordinate-order interface specification and round-trip grid testing** — Separates Leaflet/H3 latitude-first boundaries from D3/GeoJSON longitude-first coordinates and tests point projection round-trip residuals across a 2,376-point grid and six cities.
-- **Bounded viewport sampling comparison and spherical tangent distortion probes** — Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.
+- **Bounded viewport sampling comparison and spherical tangent distortion** — Compares the 121-probe-per-resolution sampler against exhaustive H3 cell-center references through resolution 4 and estimates local Jacobian stretch via calibrated coarse/fine spherical stencils.
 
 ## Key Findings
 

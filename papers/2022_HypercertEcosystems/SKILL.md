@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Systems Modeling and Cognitive Audits for Hypercert Ecosystems"
 description: "On August 24th 2022, Holke Brammer of Protocol Labs released a blog “Hypercerts: A new primitive for public goods funding” describing how “Hypercerts” could be used for Decentralized Science (DeSci). With collaborators at the Active Inference Institu..."
-tags: ["hypercerts", "desci", "decentralized-science", "active-blockference", "aeos", "cognitive-audits", "public-goods-funding", "systems-modeling"]
+tags: ["active-inference", "hypercerts", "active-blockference", "cadcad", "systems-engineering"]
 domain: "Cognitive Security"
 citation: "Jakub Smékal, Daniel Ari Friedman (2022). *Systems Modeling and Cognitive Audits for Hypercert Ecosystems*. Zenodo."
 doi: "10.5281/zenodo.7626768"
@@ -14,13 +14,13 @@ doi: "10.5281/zenodo.7626768"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: Hypercerts, DeSci, decentralized science, Active Blockference.
+This work addresses topics in **Cognitive Security**: Active Inference, Hypercerts, Active Blockference, cadCAD.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Proposed AEOS specification and Active Blockference models for Hypercerts** — The proposal plans to build an Active Entity Ontology for Science (AEOS) specification and Active Blockference implementation for Hypercert ecosystems.
+- **Proposed AEOS specification and Active Blockference models for** — The proposal plans to build an Active Entity Ontology for Science (AEOS) specification and Active Blockference implementation for Hypercert ecosystems.
 - **Planned extension of Active Blockference to multi-agent simulation** — Plans to expand the currently single-agent Active Blockference simulation into a multi-agent model of Hypercert ecosystems.
 - **Planned informative stakeholder interviews** — The research strategy begins with interviews with Protocol Labs, Hypercert developers and stakeholders before milestone development.
 - **Planned comparative simulations of funding models** — A milestone deliverable is comparable simulations of traditional, DeSci and Hypercert funding models.
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Hypercerts, DeSci, decentralized science
+- Familiarity with Active Inference, Hypercerts, Active Blockference
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

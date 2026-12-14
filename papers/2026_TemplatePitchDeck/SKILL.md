@@ -20,8 +20,8 @@ This work addresses topics in **Computational**: pitch deck, slide generation, r
 
 Primary methods and techniques applied in this work:
 
-- **Shared format-agnostic DeckContent/Slide content model with slide budgets** — Defines Slide, DeckContent and SlideBudget (short <=10, medium <=22, long <=45 slides) consumed by both renderers, with a pure function truncating decks to a budget.
-- **Dual PDF (ReportLab) and PPTX (python-pptx) renderers with a parity test** — Renders the same resolved content via ReportLab canvas onto 16:9 pages and via python-pptx, with a test asserting PDF page count equals PPTX slide count.
+- **Shared format-agnostic DeckContent/Slide content model with slide** — Defines Slide, DeckContent and SlideBudget (short <=10, medium <=22, long <=45 slides) consumed by both renderers, with a pure function truncating decks to a budget.
+- **Dual PDF (ReportLab) and PPTX (python-pptx) renderers with** — Renders the same resolved content via ReportLab canvas onto 16:9 pages and via python-pptx, with a test asserting PDF page count equals PPTX slide count.
 - **{{TOKEN}} resolution against deck_tokens.yaml with fail-loud checks** — Resolves {{TOKEN}} placeholders from a token file of facts read live from the pitched project, raising on any unresolved token and checking output for leftover braces.
 - **Word-boundary cliché denylist lint over every resolved slide** — Runs a denylist of pitch-deck stock phrases (e.g. synergy, disrupt, 10x) across all slides at all three lengths before rendering, as part of an audit script.
 - **Negative-control fixtures proving validation gates fire** — Uses deliberately broken token and cliché-laden fixtures to show each audit failure mode triggers before trusting that the real content passes.

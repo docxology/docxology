@@ -48,8 +48,31 @@
   },
   "source": "Publisher page and Crossref registry; remote link only",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Science Letter in the Ingenuity",
+      "description": "Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, compiling short responses on how science can prepare for a mostly urban future.",
+      "evidence": "https://doi.org/10.1126/science.aag1520"
+    },
+    {
+      "name": "Editorial compilation rather than a single research study",
+      "description": "Editorial compilation rather than a single research study; the publisher exposes no individual byline or author list, and the full text is access-controlled.",
+      "evidence": "https://doi.org/10.1126/science.aag1520"
+    },
+    {
+      "name": "Public first-page headings group responses under pollution and",
+      "description": "The public first-page heading identifies the issue’s Pollution and Waste Management theme.",
+      "evidence": "https://doi.org/10.1126/science.aag1520"
+    }
+  ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "https://doi.org/10.1126/science.aag1520"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

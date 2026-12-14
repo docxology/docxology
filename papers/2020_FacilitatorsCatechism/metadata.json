@@ -53,17 +53,17 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Historical analysis of Operations Orders from Roman origins to the present",
+      "name": "Historical analysis of Operations Orders from Roman origins",
       "description": "Traced the origins and evolution of military Operations Orders (OPORDs), beginning with the Roman Army, and their civilian counterparts.",
       "evidence": "Given that the Roman Army has so often served as the source of ideals for modern militaries to replicate and given its clear status as the common root from which modern military theory springs, it is an obvious first -candidate for an analysis of the origin of OPORDs"
     },
     {
-      "name": "Multidisciplinary synthesis (complexity, HROs, memetics, Active Inference, etc.)",
+      "name": "Multidisciplinary synthesis (complexity, HROs, memetics, Active",
       "description": "Drew on complexity science, organizational psychology, high reliability organizations, memetics, logistics, knowledge management and Active Inference to frame OPORD requirements.",
       "evidence": "Perspectives from research on Complexity Science, Organizational Psychology, High Reliability Organizations, Memetics, Logistics, Knowledge Management Systems, and Active Inference are used to consider the historical, contemporary, and future requirements and constraints of Operations Orders."
     },
     {
-      "name": "Design of a sectioned OPORD template with guiding questions (Heilmeier-style)",
+      "name": "Design of a sectioned OPORD template with guiding",
       "description": "Designed a new OPORD format with a header, footer and six sections, each paired with questions modeled on the Heilmeier Catechism.",
       "evidence": "Building from the success of the Heilmeier Catechism, each section is paired with questions which, if answered with rigor and in good faith, will ensure a format-valid order without the need for supplementary materials."
     }

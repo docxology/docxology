@@ -40,7 +40,7 @@
       "evidence": "In this synthetic review, we distinguish three internal meanings of “4D,” following a dot-notation that avoids cross-domain confusion."
     },
     {
-      "name": "Nelder–Mead adapted to the integer Quadray lattice with volume tracking",
+      "name": "Nelder–Mead adapted to the integer Quadray lattice with",
       "description": "Ran Nelder–Mead simplex steps, snapping each proposal to the nearest integer Quadray point and monitoring integer tetravolume as a convergence diagnostic.",
       "evidence": "Projection: after each reflection/expansion/contraction, snap to nearest integer lattice point via projective normalization."
     },
@@ -50,12 +50,12 @@
       "evidence": "define Fisher information in Quadray parameter space, and analyze optimization as geodesic motion on an information manifold via the natural gradient."
     },
     {
-      "name": "Tested Python codebase with exact Bareiss determinants and cross-validation",
+      "name": "Tested Python codebase with exact Bareiss determinants and",
       "description": "Accompanied the review with a fully tested Python codebase (100% coverage for src/), cross-validated against Kirby Urner's 4dsolutions reference implementations.",
       "evidence": "The manuscript is accompanied by a fully-tested Python codebase under src/ with unit tests under tests/, complemented by extensive cross-validation against Kirby Urner’s reference implementations"
     },
     {
-      "name": "Bridging vs native tetravolume comparison (Cayley–Menger + S3 vs Ace 5x5)",
+      "name": "Bridging vs native tetravolume comparison (Cayley–Menger + S3",
       "description": "Compared IVM tetravolumes from edge-length Cayley–Menger determinants converted by S3 against Tom Ace's native 5x5 Quadray determinant on canonical cases.",
       "evidence": "This bar chart compares IVM tetravolumes computed via two independent methods: the “bridg- ing” approach using Cayley–Menger determinants on Euclidean edge lengths converted to IVM units"
     }

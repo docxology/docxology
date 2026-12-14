@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Cognitive Sovereignty & Active Inference in the State of Exception"
 description: "This paper provides an analysis of Giorgio Agamben's book Homo Sacer in the tradition of Active Inference. Homo Sacer articulates the relationship between bare life and political existence in Western politics and metaphysics. Agamben argues that poli..."
-tags: ["cognitive-sovereignty", "agamben", "homo-sacer", "active-inference", "state-of-exception", "thomas-kuhn", "paradigm-shifts", "epistemic-agency", "biopolitics", "bare-life"]
+tags: ["active-inference", "homo-sacer", "biopolitics"]
 domain: "Cognitive Security"
 citation: "Daniel Ari Friedman (2023). *Cognitive Sovereignty & Active Inference in the State of Exception*. Zenodo."
 doi: "10.5281/zenodo.10038231"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.10038231"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: cognitive sovereignty, Agamben, Homo Sacer, Active Inference.
+This work addresses topics in **Cognitive Security**: Active Inference, Homo Sacer, Biopolitics.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with cognitive sovereignty, Agamben, Homo Sacer
+- Familiarity with Active Inference, Homo Sacer, Biopolitics
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

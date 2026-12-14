@@ -14,11 +14,11 @@
 
 ## Keywords
 
-`P3IF` · `information risk` · `cognitive security` · `interdisciplinary frameworks` · `requirements management` · `DHS` · `health security`
+`Requirements Engineering` · `Cybersecurity` · `Cognitive Security` · `Health Security` · `Evidence-Based Decisionmaking` · `Interoperability` · `Frameworks` · `Risk Management` · `Knowledge Management` · `Information Management`
 
 ## Methods
 
-- **Snowball citation-tracking review of combinatorial requirements frameworks** — Starting from well-known frameworks (CIA triad, McCumber Cube, DoDAF), manual citation tracking identified antecedent and derived frameworks; 41 were included as of August 2023.
+- **Snowball citation-tracking review of combinatorial requirements** — Starting from well-known frameworks (CIA triad, McCumber Cube, DoDAF), manual citation tracking identified antecedent and derived frameworks; 41 were included as of August 2023.
 - **Coda.io knowledge base and UI for framework collection** — Built a front-end UI and knowledge management system on the low-code Coda.io platform to store bibliographic, visual and textual aspects of each framework.
 - **Phylo-memetic lineage trees of framework clades** — Parent/child relationships from citation histories and direct references were arranged into phylogenetic-type trees grouping frameworks into seven context clades.
 - **Sorting framework dimensions into Properties, Processes, Perspectives** — Dimensions and attributes of the collected frameworks were categorized into three general categories that form the basis of the proposed P3IF.

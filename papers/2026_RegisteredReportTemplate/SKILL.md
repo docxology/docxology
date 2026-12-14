@@ -22,8 +22,8 @@ Primary methods and techniques applied in this work:
 
 - **Content-hashed registration freeze plus completeness validation** — The registration is deep-copied and stamped with a SHA-256 hash over sorted-key JSON, then checked for required sections such as hypotheses, outcomes, exclusion rules, and analysis plan.
 - **Seeded synthetic two-group dataset (n = 24 per group)** — Instead of real data, a seeded generator draws control values from Normal(0, 1) and treatment values from Normal(0.8, 1) to demonstrate the workflow.
-- **Two-sided label-permutation test with 2000 shuffles and add-one correction** — The registered primary model tests the group mean difference at alpha = 0.05 using 2000 seeded label shuffles.
-- **Deviation ledger classifying executed elements as ok, warning, or error** — build_deviation_ledger records each executed outcome and model and grades unregistered elements by whether a documented rationale exists.
+- **Two-sided label-permutation test with 2000 shuffles and add-one** — The registered primary model tests the group mean difference at alpha = 0.05 using 2000 seeded label shuffles.
+- **Deviation ledger classifying executed elements as ok, warning** — build_deviation_ledger records each executed outcome and model and grades unregistered elements by whether a documented rationale exists.
 - **Deliberately plan-divergent demo analysis to exercise the ledger** — The demo adds a secondary_score endpoint and swaps the permutation test for a linear model, each with a rationale, to show how deviations are recorded.
 
 ## Key Findings

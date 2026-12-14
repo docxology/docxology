@@ -18,15 +18,17 @@
 
 ## Keywords
 
-`domain shifting` · `research software` · `research ideation` · `reproducibility`
+`domain shifting` · `research software` · `research ideation` · `reproducibility` · `directed research transfer` · `dissertation and grant drafts`
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Ordered field-pair proposal workflow** — For every ordered pair of 31 fields, including self-pairs, an OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant-proposal draft.
+- **Artifact verification** — Checks generated artifacts against recorded content digests, word counts and stage prerequisites.
+- **Corpus and dispersion analysis** — Compares reciprocal directions and the length distributions of cross-field and within-field drafts, including squared word-count dispersion.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.
 
 ## Artifacts
 

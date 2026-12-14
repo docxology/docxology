@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Flat ZIP layout: manifest.json, one encrypted member per track, optional proof, Per-track AES-256-GCM envelopes with HKDF-derived keys, Four graded observability levels for export-time manifest redaction
+- Extracts methods: Flat ZIP layout: manifest.json, one encrypted member per, Per-track AES-256-GCM envelopes with HKDF-derived keys, Four graded observability levels for export-time manifest redaction
 - Identifies findings: Tamper detection succeeded on all 2400 benchmark rows (rate 1.0)., Mean pack throughput was 78.9296 MiB/s on the medium-track condition at observability level 3 (n = 150, CV 15.3%); the paper makes no superiority claim., Ciphertext expansion on fixture tracks was an exact, zero-variance 1.7113.
 - Maps contributions to Computational literature
 

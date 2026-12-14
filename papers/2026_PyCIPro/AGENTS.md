@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Finite-difference fixed divisor audit of the Riemann–Roch index, Exact Euler, second Chern, and rational multiplication-map cohomology checks
+- Extracts methods: Finite-difference fixed divisor audit of the Riemann–Roch index, Exact Euler, second Chern, and rational multiplication-map cohomology
 - Identifies findings: Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5)., Exhaustive integration reproduces the Euler characteristics and 51,606 second Chern pairings across all 7,890 pinned presentations; equal Hodge-pair weighting shifts median Euler characteristic from -40 to -62., Rational multiplication-map ranks on a specified smooth bicubic detect cohomology jumps away from the generic benchmark at 48 of 289 charges despite agreement on the index.
 - Maps contributions to Computational literature
 

@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`textbook template` · `reproducible publishing` · `Pandoc` · `data-driven manuscript` · `computational backbone` · `book-length technical works`
 
 ## Methods
 

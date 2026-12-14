@@ -19,7 +19,7 @@
 ## Methods
 
 - **Literature review organized by phenotypic trait** — Structures the review of ant genetics by trait: species comparisons, sex, reproductive status, queen number, worker body size, then behavior.
-- **Coverage of quantitative-genetic, phylogenetic, omic and physiological studies** — Within each section, discusses studies using heritability, DNA sequence homology, RNA abundance, chromatin regulation and enzyme-activity approaches.
+- **Coverage of quantitative-genetic, phylogenetic, omic and physiological** — Within each section, discusses studies using heritability, DNA sequence homology, RNA abundance, chromatin regulation and enzyme-activity approaches.
 - **Comparative survey of published ant genomes** — Draws on the first seven published ant genomes and later public genomes/transcriptomes for cross-species comparisons.
 
 ## Key Findings

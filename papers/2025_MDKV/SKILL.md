@@ -20,9 +20,9 @@ This work addresses topics in **Computational**: MDKV, Markdown, multitrack docu
 
 Primary methods and techniques applied in this work:
 
-- **ZIP container with YAML manifest and tracks/ directory of Markdown files** — MDKV defines an .mdkv file as a ZIP archive holding a manifest.yaml index plus one UTF-8 Markdown file per track.
+- **ZIP container with YAML manifest and tracks/ directory** — MDKV defines an .mdkv file as a ZIP archive holding a manifest.yaml index plus one UTF-8 Markdown file per track.
 - **Seven-type track taxonomy (primary, translation, commentary, code, etc.)** — Document layers are separated into typed tracks that are composed into views only at export time.
-- **Python reference implementation split into core, storage, services, and CLI** — The software follows a thin-orchestrator design with separate modules for data model and validation, persistence, search/export, and command-line entry points.
+- **Python reference implementation split into core, storage, services** — The software follows a thin-orchestrator design with separate modules for data model and validation, persistence, search/export, and command-line entry points.
 - **Round-trip export via HTML-comment track headers** — Combined Markdown exports prefix each track with a comment encoding its id, type, and language so attribution can be reconstructed.
 - **Normative MUST/SHOULD conformance requirements and minimal validator** — The paper specifies conformance rules and a base validator checking title, authors, a primary track, track paths, types, and unique ids.
 

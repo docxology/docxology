@@ -13,7 +13,7 @@ To comment or not to comment, that is the question!
 
 A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article "To copy or not to copy?…".
 
-The paper's stated implications are documented in the linked work.
+Implication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.
 
 Paper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.ht
 | Domain | Genetics & Biomedical |
 | Type | Paper |
 | Keywords | commentary; copying; peer commentary; Physics of Life Reviews; bibliographic record |
-| Findings | — |
-| Methods | — |
+| Findings | The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.; Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.; No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results. |
+| Methods | Short-form peer commentary in Physics of Life Reviews — A three-page comment (vol. 46, pp. 85-87, September 2023) on Héctor M. Manrique and Michael J. Walker's article 'To copy or not to copy?...'.; Title-level framing of the act of commenting — The title restages the decision to write a comment as the question itself—'To comment or not to comment, that is the question!'—rather than announcing a summary of the target article.; Brief argumentative response rather than an empirical study — The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset. |
 | Related software | — |

@@ -14,17 +14,21 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`linguistic case` · `category theory` · `compositional distributional semantics` · `case-role diagrams` · `synthetic validation` · `active inference`
 
 ## Methods
 
 - **Executable categorical and distributional examples** — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.
 - **Explicit comparison of constructions and assumptions** — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.
+- **Coverage-enforced test suite with source-fingerprinted quality receipt** — Runs lint and type checks plus 1883 tests across 94 files in 12 subpackages; a passing run counts only when the quality receipt matches the source fingerprint, which records 6976 of 7450 statements covered (92.13%).
+- **Seeded synthetic studies and negative controls** — Section 17 exercises filtering and transition ablation, quantile coverage, projection identities, sensitivity sweeps, and aggregation and localization diagnostics on synthetic inputs, alongside deliberately invalid negative controls.
 
 ## Key Findings
 
 - A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.
 - The reported numerical illustrations are synthetic; cognitive, topos-transfer and authorization claims retain explicit validation requirements.
+- The executable suite separates generated derivations from illustrative drawings, finite score distributions from Bellman return distributions, and model-unit prediction errors from physiological measurements.
+- Topos-theoretic transfer, cognitive advantages of case diagrams, and case-based authorization remain research proposals with explicit validation requirements.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 

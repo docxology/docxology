@@ -22,7 +22,7 @@
 
 ## Methods
 
-- **Four-stage discover-render-publish-research pipeline built on Skillarum v0.2.0** — Normalizes every reachable page of a website into one SKILL.md-style skill, with each stage a separately testable module.
+- **Four-stage discover-render-publish-research pipeline built on Skillarum** — Normalizes every reachable page of a website into one SKILL.md-style skill, with each stage a separately testable module.
 - **Sitemap-union-crawl discovery with canonical alias resolution** — Unions the declared sitemap with a bounded, robots-respecting BFS crawl, deduplicating URLs by canonical or final post-redirect identity.
 - **Declared same-origin JSON augmentation for client-rendered pages** — An AugmentedGenerator retrieves documents behind client-rendered shells from reviewed endpoints and stamps per-fetch receipts.
 - **Case study: crawl of the SS Vibelandia Omniversal Canvas website** — Applies the pipeline to the SS Vibelandia site, which mixes static pages, client-rendered readers, JSON catalogs and redirect stubs.

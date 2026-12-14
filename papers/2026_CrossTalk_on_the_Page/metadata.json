@@ -69,12 +69,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Source-linked archival inventory with native/OCR text and layout measurement",
+      "name": "Source-linked archival inventory with native/OCR text and layout",
       "description": "Indexes 281 retained CrossTalk issue PDFs (9,660 physical pages), tracks native versus OCR text availability per page, and pools normalized page raster darkness and native bounding-box layout descriptors.",
       "evidence": "Native text and admitted optical extraction make 9641 positions searchable, and page appearance is measured throughout the retained frame."
     },
     {
-      "name": "Corpus-wide AI-assisted article appraisal and cross-edition reconciliation",
+      "name": "Corpus-wide AI-assisted article appraisal and cross-edition",
       "description": "Records article counts against attested issue scopes and compares print folios against archived publisher web pages and proceedings deposits.",
       "evidence": "The current article and reading ledgers report the distinct denominators for the retained corpus. The archival map, text measures, and visual measurements remain separately indexed so the availability of one layer cannot fill a gap in another."
     }

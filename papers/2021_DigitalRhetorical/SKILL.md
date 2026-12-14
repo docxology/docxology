@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse"
 description: "This paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes p..."
-tags: ["digital-rhetoric", "image-memes", "dre3-model", "narrative-ecosystems", "rhetorical-ecology", "sensemaking", "computational-discourse-analysis"]
+tags: ["rhetoric", "ecology", "memes", "sensemaking", "scada", "nim"]
 domain: "Cognitive Security"
 citation: "Mridula Mascarenhas, Richard J. Cordes, Daniel A. Friedman (2021). *Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse*. Zenodo."
 doi: "10.5281/zenodo.5573946"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.5573946"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: digital rhetoric, image memes, DRE3 model, narrative ecosystems.
+This work addresses topics in **Cognitive Security**: Rhetoric, Ecology, Memes, Sensemaking.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
 - **Mapping concepts between rhetorical studies and ecology** — The authors extend existing links between rhetoric and ecology, proposing ecological-rhetorical mappings (e.g., predator-prey style relations between communities) for digital discourse.
-- **Three-phase DRE3 analysis: entity, rhetorical, hidden-state identification** — Image memes are analysed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.
+- **Three-phase DRE3 analysis: entity, rhetorical, hidden-state** — Image memes are analysed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.
 - **Qualitative 'boutique' case analyses of two image memes** — The DRE3 model is applied to one meme without text (Bob Ross / G.W. Bush) and one with text (Bill Murray) to show the three tiers.
 - **Blueprint of a meme-analysis pipeline styled as a SCADA system** — The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analysing, and disseminating image memes at scale.
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with digital rhetoric, image memes, DRE3 model
+- Familiarity with Rhetoric, Ecology, Memes
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

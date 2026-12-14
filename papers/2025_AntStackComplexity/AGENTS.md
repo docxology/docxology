@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Closed-form per-module complexity for AntBody, AntBrain, and AntMind loops, Device-coefficient energy model for compute, memory, spikes, and actuation, Manifest-driven experiments with seeding and bootstrap CIs
+- Extracts methods: Closed-form per-module complexity for AntBody, AntBrain, and AntMind, Device-coefficient energy model for compute, memory, spikes, and, Manifest-driven experiments with seeding and bootstrap CIs
 - Identifies findings: In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count., In the energy model, biological sparsity allowed 16× sensory scaling (64 to 1024 channels) with constant energy consumption., AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15.
 - Maps contributions to Entomology literature
 

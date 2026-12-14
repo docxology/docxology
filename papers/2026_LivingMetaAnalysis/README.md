@@ -49,11 +49,11 @@
 
 ## Methods
 
-- **Multi-engine literature retrieval across 7 engines with graceful degradation** — Dispatches the 'modafinil' query to arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv and ChinaRxiv; unavailable engines report skipped without aborting.
+- **Multi-engine literature retrieval across 7 engines with graceful** — Dispatches the 'modafinil' query to arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv and ChinaRxiv; unavailable engines report skipped without aborting.
 - **Canonical-identifier de-duplication and keyword relevance filtering** — Merges records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > title digest, keeping the most complete version, then filters by relevance keywords and start year 2000.
 - **Keyword-based 6-bucket subfield classification and growth metrics** — Classifies records into Clinical Sleep, Cognition, Pharmacology, Psychiatry, Safety and Neuroscience and computes year counts, CAGR and doubling time.
 - **TF-IDF (500 features) + NMF topic model and TF-IDF/SVD embeddings** — Builds a 500-feature TF-IDF representation of titles/abstracts, extracts 5 NMF topics, and embeds texts with offline deterministic TF-IDF/SVD.
-- **Intra-corpus citation network and config-driven token-injected manuscript** — Builds a citation graph with community detection; all manuscript numbers are injected from a single config file and pipeline outputs with fixed seeds.
+- **Intra-corpus citation network and config-driven token-injected** — Builds a citation graph with community detection; all manuscript numbers are injected from a single config file and pipeline outputs with fixed seeds.
 
 ## Key Findings
 

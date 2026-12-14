@@ -47,7 +47,7 @@
   "type": "Presentation",
   "methods": [
     {
-      "name": "Extension of Variational Neuroethology (Ramstead et al. 2017) to evolution",
+      "name": "Extension of Variational Neuroethology (Ramstead et al. 2017)",
       "description": "Builds the proposed MVEE framework by extending VNE toward a general framework for evolutionary studies.",
       "evidence": "Extend Variational Neuroethology (Ramstead et al. 2017) to specify a tractable general framework for all Evolutionary studies, Biological and Otherwise."
     },
@@ -67,7 +67,7 @@
       "evidence": "By using a single integrated machine learning framework on pre-existing biological data (TensorFlow/compute-graph), MVEE jointly and optimally considers coarse-grained state and process models across scales."
     },
     {
-      "name": "Worked example: 'Pogo Foraging' state/process models across three scales",
+      "name": "Worked example: 'Pogo Foraging' state/process models across three",
       "description": "Sketches state and process models for one ant colony over a day, a population of colonies over a summer, and populations over intergenerational time.",
       "evidence": "Example state/process + coarse-graining for “Pogo Foraging”"
     }

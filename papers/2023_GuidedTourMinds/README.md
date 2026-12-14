@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Comparing Friston et al.'s particular kinds with existing taxonomies of minds** — The comment sets the target paper's typology of particular kinds against mindspace proposals by Sloman, Gray et al., Deacon, and Yudkowsky as signposts for future research.
+- **Comparing Friston et al.'s particular kinds with existing** — The comment sets the target paper's typology of particular kinds against mindspace proposals by Sloman, Gray et al., Deacon, and Yudkowsky as signposts for future research.
 - **Reflection from teaching 5 cohorts of Active Inference textbook groups** — The authors draw on their experience learning and teaching the 2022 Active Inference textbook at the Active Inference Institute to judge the target paper's educational value.
 
 ## Key Findings

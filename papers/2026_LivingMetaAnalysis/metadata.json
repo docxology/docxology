@@ -64,7 +64,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Multi-engine literature retrieval across 7 engines with graceful degradation",
+      "name": "Multi-engine literature retrieval across 7 engines with graceful",
       "description": "Dispatches the 'modafinil' query to arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv and ChinaRxiv; unavailable engines report skipped without aborting.",
       "evidence": "Retrieval (01_literature_search.py) — dispatch the configured query across 7 engines (arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv, and ChinaRxiv), merge, and de-duplicate into corpus.jsonl."
     },
@@ -84,7 +84,7 @@
       "evidence": "TF-IDF over a 500-feature vocabulary feeds non-negative matrix factorization, which extracts 5 latent topics."
     },
     {
-      "name": "Intra-corpus citation network and config-driven token-injected manuscript",
+      "name": "Intra-corpus citation network and config-driven token-injected",
       "description": "Builds a citation graph with community detection; all manuscript numbers are injected from a single config file and pipeline outputs with fixed seeds.",
       "evidence": "Every domain-specific value in this manuscript — the search term, keyword set, engine roster, subfield taxonomy, and hypotheses — is injected from a single configuration file and the pipeline’s own outputs"
     }

@@ -22,7 +22,28 @@
     "colony organization",
     "social evolution"
   ],
-  "methods": [],
+  "methods": [
+    {
+      "name": "News and Views commentary on Romiguier et al.'s",
+      "description": "News and Views commentary on Romiguier et al.'s RNA-sequencing demonstration of a dependent-lineage system in Messor harvester ants, read against earlier microsatellite and population-genetic work in Pogonomyrmex.",
+      "evidence": " dependent-lineage system in "
+    },
+    {
+      "name": "Comparative evaluation of hybridization and hybridogenesis hypotheses",
+      "description": "Comparative evaluation of hybridization and hybridogenesis hypotheses against the cited phylogenetic evidence (Anderson et al. 2008; Sirvio et al. 2011; Mott et al. 2015).",
+      "evidence": "and has not been supported by phylogenetic evidence"
+    },
+    {
+      "name": "Synthesis of the authors' long-term Pogonomyrmex population data",
+      "description": "Synthesis of the authors' long-term Pogonomyrmex population data (survival, mortality, nest mound size, foraging behaviour) to weigh ecological explanations against lineage differences in male production for asymmetric lineage ratios.",
+      "evidence": "survival, mortality, nest mound size"
+    },
+    {
+      "name": "Argument by analogy to sex-ratio theory, plus identification",
+      "description": "Argument by analogy to sex-ratio theory, plus identification of open questions about gene flow across lineages and broader sampling with high-throughput sequencing.",
+      "evidence": " high-throughput sequencing"
+    }
+  ],
   "key_findings": [
     "The authors argue that workers in dependent-lineage systems are not hybrids in the usual sense, because both lineages contribute to colonies of a single species that cannot persist without both.",
     "Because a queen must mate with at least one male of each lineage, the authors note (with Romiguier et al.) that such species likely have large, population-wide mating aggregations.",
@@ -69,5 +90,12 @@
     "pages": "975-976",
     "issn": "0962-1083"
   },
-  "methods_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2017_TwoLineages/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

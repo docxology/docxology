@@ -40,7 +40,7 @@ Code: https://github.com/docxology/CallSigner
 | --- | --- |
 | Domain | Computational |
 | Type | Paper |
-| Keywords | identity codes; HMAC; registry integrity; canonical encoding; reference implementation; provenance; reproducibility; research software |
+| Keywords | identity codes; HMAC; registry integrity; canonical encoding; reference implementation |
 | Findings | Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.; Compiled fast schema admission confirms clearly valid snapshots in 76.3 ms at capacity vs. 1.43 s for the full validator while preserving exact validator rejection behavior.; Piecewise-linear, recursive, and spline rank models plus Bloom and learned filters failed to beat the exact integer-keyed dictionary across tested registry sizes. |
-| Methods | HMAC-SHA-256 scoped code derivation and reversible public surfaces — Derives 128-bit scoped values from a 32-byte seed, namespace, epoch, and UUIDv7, encoding them into Proquints, z-base-32, and Emoji16 with transcription checksums.; SHA-256-pinned offline registry, typed graph lookup, and portfolio comparison — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence. |
+| Methods | HMAC-SHA-256 scoped code derivation and reversible public surfaces — Derives 128-bit scoped values from a 32-byte seed, namespace, epoch, and UUIDv7, encoding them into Proquints, z-base-32, and Emoji16 with transcription checksums.; SHA-256-pinned offline registry, typed graph lookup, and portfolio — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence. |
 | Related software | docxology/CallSigner |

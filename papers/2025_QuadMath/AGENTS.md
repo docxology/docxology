@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Three-namespace framing of '4D': Coxeter.4D, Einstein.4D, Fuller.4D, Nelder–Mead adapted to the integer Quadray lattice with volume tracking, Fisher information and natural gradient in Quadray parameter space
+- Extracts methods: Three-namespace framing of '4D': Coxeter.4D, Einstein.4D, Fuller.4D, Nelder–Mead adapted to the integer Quadray lattice with, Fisher information and natural gradient in Quadray parameter space
 - Identifies findings: The review describes how integer lattice constraints quantize tetrahedral simplex volumes into discrete 'energy levels' that regularize optimization., Bridging (Cayley–Menger + S3) and native (Ace 5x5) tetravolume computations agree at machine precision on the tested integer-Quadray examples., On a simple quadratic objective, the discrete Nelder–Mead converges with simplex volume showing discrete plateaus characteristic of integer-lattice optimization.
 - Maps contributions to Art & Synergetics literature
 

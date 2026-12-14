@@ -18,7 +18,14 @@
     }
   ],
   "description": "The primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert , attentional) and bodily ( overt ) behaviors , and to provide a sequence of hands-on computer exercises for further exploration . The priming sequence of exercises is presented to inform an individual&rsquo;s understanding of how their attention interacts with computer use movements, such as controlling the on-screen cursor with mouse, touchpad, or eye movements. What is presented here is only an initial sequence to complement other and future development of &ldquo;hand-I&rdquo; uncouplings, in principle and in practice.",
-  "keywords": [],
+  "keywords": [
+    "Attention",
+    "Push-pull",
+    "Embodied cognition",
+    "Computer use",
+    "Motor behavior",
+    "Hand-I uncoupling"
+  ],
   "files": [
     {
       "name": "PushPull_v1_DAF_2-14-2024.rtf",
@@ -65,12 +72,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Eight-step self-guided computer exercise sequence (A-to-B cursor/eye movement)",
+      "name": "Eight-step self-guided computer exercise sequence (A-to-B cursor/eye",
       "description": "Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.",
       "evidence": "In a relaxed position, begin by moving your computer mouse (or eyes, joystick, touchpad, scroll ball, or just your attention) normally between two fixation or resting points, designated as A and B."
     },
     {
-      "name": "Layering push/pull movement with lip pursing, vocalization, and language generation",
+      "name": "Layering push/pull movement with lip pursing, vocalization, and",
       "description": "Later steps add bodily constraints (pursed lips), repeated syllables, memorized text, and freeform speech while alternating push and pull movements.",
       "evidence": "While repeating a simple verbal syllable like \"ba ba ba ba\", or onomatopoetic sound, alternate your cognitive strategy between pushing and pulling in moving back and forth."
     }
@@ -100,5 +107,12 @@
     "notes": "Short two-page exercise guide; the findings are the author's stated preliminary impressions, not tested results.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2024_PushPull/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

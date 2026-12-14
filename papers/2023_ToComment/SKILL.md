@@ -20,13 +20,17 @@ This work addresses topics in **Genetics & Biomedical**: commentary, copying, pe
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Short-form peer commentary in Physics of Life Reviews** — A three-page comment (vol. 46, pp. 85-87, September 2023) on Héctor M. Manrique and Michael J. Walker's article 'To copy or not to copy?...'.
+- **Title-level framing of the act of commenting** — The title restages the decision to write a comment as the question itself—'To comment or not to comment, that is the question!'—rather than announcing a summary of the target article.
+- **Brief argumentative response rather than an empirical study** — The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.
+- Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.
+- No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results.
 
 ## Related Works
 
@@ -54,5 +58,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.1016/j.plrev.2023.06.002`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

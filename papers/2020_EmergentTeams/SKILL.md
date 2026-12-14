@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Emergent Teams for Complex Threats"
 description: "While the underlying, fundamental principles of warfare have long remained unchanged, recent social and technological developments have necessitated new approaches to conflict management. Specifically, the introduction of nuclear weapons and the main..."
-tags: ["emergent-teams", "operations-orders", "team-formation", "innovation", "facilitation", "collective-intelligence", "hackathons", "research-accelerators"]
+tags: ["gray-zone-warfare", "osint", "remote-teams", "small-teams", "organizational-sensemaking", "high-reliability-organizations", "complex-threat-surfaces", "counterterrorism", "complexity", "insurgency"]
 domain: "Cognitive Security"
 citation: "Richard J. Cordes, Daniel Ari Friedman (2020). *Emergent Teams for Complex Threats*. Zenodo."
 doi: "10.5281/zenodo.3986084"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.3986084"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: emergent teams, operations orders, team formation, innovation.
+This work addresses topics in **Cognitive Security**: Gray Zone Warfare, OSINT, Remote Teams, Small Teams.
 
 ## Methods
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with emergent teams, operations orders, team formation
+- Familiarity with Gray Zone Warfare, OSINT, Remote Teams
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 

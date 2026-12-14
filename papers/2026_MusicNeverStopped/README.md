@@ -20,9 +20,9 @@
 
 - **Integration of nine primary Grateful Dead data sources into one schema** — Setlist.fm, SetList Program, CMU archive, GDsets, gdshowsdb, Internet Archive, whitegum, dead.net and Wikipedia are parsed by testable modules and merged.
 - **Deterministic canonical-slug merge with frozen-dataclass schema** — Entities validate inputs and use canonical-slug primary keys so cross-source joins reduce to dictionary lookups; integration is a sort-keyed merge.
-- **Completeness audit, figure-validation gate, and first-principles claim ledger** — Runtime checks certify referential integrity and non-degenerate figures; a ledger classifies each major result by inputs, assumptions, and limits.
-- **First-order Markov model of within-show song order with permutation-null FDR screen** — Fits song-to-song transition probabilities, audits support thresholds, and screens transitions against a permutation null under FDR control.
-- **Category-theoretic constructions: date poset, show category, functors, spans** — Builds setlist and lineup functors from dates into sets, an active-roster presheaf, and performances as spans between show and song.
+- **Completeness audit, figure-validation gate, and first-principles claim** — Runtime checks certify referential integrity and non-degenerate figures; a ledger classifies each major result by inputs, assumptions, and limits.
+- **First-order Markov model of within-show song order with** — Fits song-to-song transition probabilities, audits support thresholds, and screens transitions against a permutation null under FDR control.
+- **Category-theoretic constructions: date poset, show category, functors** — Builds setlist and lineup functors from dates into sets, an active-roster presheaf, and performances as spans between show and song.
 
 ## Key Findings
 

@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Dual browser-game implementation over shared quadray and tetravolume code, Code-computed manuscript token injection and jitterbug parameter sweep
+- Extracts methods: Dual browser-game implementation over shared quadray and tetravolume, Code-computed manuscript token injection and jitterbug parameter sweep
 - Identifies findings: Any four nodes of the isotropic vector matrix span an integer tetravolume (verified across 245 tetrahedra against QuadMath), whereas 73 of 120 tetrahedra with arbitrary integer quadray coordinates yield fractional volumes., Under the games' jitterbug parametrization, volume passes from 20 (vector equilibrium) through 5*sqrt(2)*phi^2 (~18.512, icosahedron) to 4 (octahedron), while the convex hull of its vertices initially swells to 20.44 upon leaving the vector equilibrium., Fuller's A modules partition the regular tetrahedron into 24 equal-volume pieces of exact tetravolume 1/24 (12 of each handedness).
 - Maps contributions to Computational literature
 

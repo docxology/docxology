@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Storybook PDF generated from a public research-template repository, Geometric fable drawing on Fuller's Synergetics (tetrahedron in cube)
-- Identifies findings: See paper
+- Identifies findings: The fourteen-page fable stages belonging without sameness: Tessa, a tetrahedron raised by cubes, and Ciro, a cube raised by tetrahedra, keep their own geometry while each family learns to make room for the other., Synergetics supplies the structural lessons: lines of strength brace the hollow square room from within (a tetrahedron inside the cube), and a tensegrity lantern holds balance through struts that push and threads that pull., The shadow school makes perspective explicit, since the same turning body yields triangles, kites and arrows or squares, diamonds and doors as the light moves, and the closing mega-symbol sets square inside triangle and triangle inside square while the space between the families becomes navigable.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

@@ -13,7 +13,7 @@ Active Inference Journal — 500+ videos on Active Inference with transcripts
 
 The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.
 
-The paper's stated implications are documented in the linked work.
+Implication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500
 | Domain | Media & Teaching |
 | Type | Series |
 | Keywords | Active Inference; Free Energy Principle; livestreams; symposia; textbook groups; transcripts |
-| Findings | — |
-| Methods | — |
+| Findings | The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.; Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.; Durable catalog metadata is kept separate from volatile totals, which are regenerated from the catalog.; The collection provides a public, transcript-backed record of the Institute's primary educational output for browsing, search, and citation. |
+| Methods | Curated video catalog — Indexes archived Institute channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.; Format-based episode taxonomy — Sorts episodes by production format—livestreams, guest streams, model streams, textbook cohorts, math/art streams, and applied symposium recordings—rather than treating the series as one uniform lecture feed.; Generated episode pages with volatile count reporting — Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage. |
 | Related software | — |

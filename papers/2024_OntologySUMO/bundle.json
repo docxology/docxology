@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2024_OntologySUMO/full_text.md",
@@ -52,9 +52,8 @@
     },
     "hashtags": [
       "#AIIEcosystem",
-      "#OntologyAlignment",
-      "#SUMO",
-      "#ActiveInferenceOntology"
+      "#ActiveInferenceOntology",
+      "#SUMOOntology"
     ],
     "implications": "Implication: The document provides a scaffolding: a tentative alignment of Active Inference terms with SUMO entities, intended to support a later rigorous mapping of Active Inference to SUMO.",
     "intents": {
@@ -79,17 +78,13 @@
       "The alignment table shows, for many core Active Inference terms, SUMO areas likely to hold corresponding topics or where new topics should be created to better match Active Inference concepts."
     ],
     "keywords": [
-      "ontology alignment",
-      "SUMO",
       "Active Inference Ontology",
-      "knowledge representation",
-      "formal ontology",
-      "semantic mapping"
+      "SUMO Ontology"
     ],
     "methods": [
-      "Tentative term-by-term alignment of Active Inference topics to SUMO entities — Built an alignment table proposing, for a subset of Active Inference Ontology terms, the SUMO files, supersets, subsets and relations likely to correspond to each topic.",
-      "Grouping Active Inference topics into modules and core/entailed/supplemental lists — Organized topics into informal modules (e.g. Action, Bayesian Statistics, Markov Partitioning) and assigned each to one of three exposition lists.",
-      "Structured SUMO columns: superclass/instanceOf, subclasses, domains, other relations — Situated each aligned term in SUMO via columns for more-general relations, less-general subclasses/subrelations, argument domains, and other SUMO relations.",
+      "Tentative term-by-term alignment of Active Inference topics to — Built an alignment table proposing, for a subset of Active Inference Ontology terms, the SUMO files, supersets, subsets and relations likely to correspond to each topic.",
+      "Grouping Active Inference topics into modules — Organized topics into informal modules (e.g. Action, Bayesian Statistics, Markov Partitioning) and assigned each to one of three exposition lists.",
+      "Structured SUMO columns: superclass/instanceOf, subclasses, domains — Situated each aligned term in SUMO via columns for more-general relations, less-general subclasses/subrelations, argument domains, and other SUMO relations.",
       "Flagging proposed terms absent from SUMO with an asterisk — Marked candidate terms not yet present in SUMO with an asterisk prefix (e.g. *ActiveState), indicating where new SUMO topics would be needed."
     ],
     "related_software": [],

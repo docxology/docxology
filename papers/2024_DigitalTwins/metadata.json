@@ -33,7 +33,28 @@
   "checked_at": "2026-06-30T23:25:26Z",
   "domain": "Cognitive Security",
   "type": "Paper",
-  "methods": [],
+  "methods": [
+    {
+      "name": "Structured policy comment",
+      "description": "Structured policy comment: submittal letter and contributing organizations, three background sections (information twins as time-tested prior art; the model-reality-specification gap; Digital Twins as a threat surface), and summary recommendations mapped to the RFI's data-management, trustworthiness, standardization, responsible-use, workforce, commercial and sustainability topics.",
+      "evidence": " model-reality-specification gap"
+    },
+    {
+      "name": "Cross-disciplinary synthesis across business, operations, legal",
+      "description": "Cross-disciplinary synthesis across business, operations, legal, technical and social (BOLTS) domains, drawing on control theory, cybernetics, model-based systems engineering, library and reference management, cognitive security, standards, and mechanism, market and institution design.",
+      "evidence": "s across business, operations, legal, technical"
+    },
+    {
+      "name": "Argument by analogy from decades of information-twin practice",
+      "description": "Argument by analogy from decades of information-twin practice in aeronautics, robotics, finance, governance, military command and control, library science and logistics to identify transferable vulnerabilities, exploits and remedies.",
+      "evidence": " vulnerabilities, exploits"
+    },
+    {
+      "name": "Recommendation development rather than empirical testing",
+      "description": "Recommendation development rather than empirical testing: numbered recommendations (CVE-style pattern databases, common data and reference management as critical infrastructure, initial and assured provisioning, cognitive-security parity) derived from the background analysis.",
+      "evidence": "Common data and reference management schemes should"
+    }
+  ],
   "key_findings": [
     "The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused.",
     "They argue a Digital Twin can never perfectly map its physical counterpart and that the cyber-physical gap inevitably grows over time.",
@@ -67,5 +88,12 @@
     "date": "2026-10-01",
     "basis": "Zenodo description checked against the document"
   },
-  "methods_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2024_DigitalTwins/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

@@ -21,7 +21,7 @@ This work addresses topics in **Computational**: active inference, Generalized N
 Primary methods and techniques applied in this work:
 
 - **Six-level discrete Active Inference generative model in GNN and pymdp** — Specifies explicit discrete probability, preference, habit, and policy-precision tensors in Generalized Notation Notation (GNN) executed via pymdp across letter, phoneme, word, case-role, clause, and document-position levels without neural embeddings or transformers.
-- **Gate-audit verification with trivial baselines, comparators, and broken controls** — Evaluates thresholds against uniform/unigram rungs, typed comparators, and broken variants, and checks pymdp inference against a closed-form NumPy Markov oracle across a bounded held-out subset.
+- **Gate-audit verification with trivial baselines, comparators, and broken** — Evaluates thresholds against uniform/unigram rungs, typed comparators, and broken variants, and checks pymdp inference against a closed-form NumPy Markov oracle across a bounded held-out subset.
 
 ## Key Findings
 

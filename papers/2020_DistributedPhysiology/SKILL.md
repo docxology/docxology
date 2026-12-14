@@ -21,9 +21,9 @@ This work addresses topics in **Entomology**: distributed physiology, superorgan
 Primary methods and techniques applied in this work:
 
 - **Social anatomy / social physiology analogy to metazoan bodies** — Frames the colony via the social anatomy vs social physiology distinction, comparing specialized nestmates to organs and signaling to physiology.
-- **Two-kind trait classification: nestmate-measurable vs collective colony traits** — Distinguishes traits measurable in one nestmate (e.g. head width) from collective outcomes (e.g. nest architecture) to organize case studies.
+- **Two-kind trait classification: nestmate-measurable vs collective colony** — Distinguishes traits measurable in one nestmate (e.g. head width) from collective outcomes (e.g. nest architecture) to organize case studies.
 - **Review of functional genomic case studies of colony-level regulation** — Surveys case studies where physiological and functional genomic work clarified colony-level regulation of worker and queen traits.
-- **Formulation of testable hypotheses (glands, signaling, regulatory networks)** — Proposes hypotheses for glands, signaling pathways, and gene regulatory networks, to be tested with phylogenetic comparative methods.
+- **Formulation of testable hypotheses (glands, signaling, regulatory** — Proposes hypotheses for glands, signaling pathways, and gene regulatory networks, to be tested with phylogenetic comparative methods.
 
 ## Key Findings
 

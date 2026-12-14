@@ -14,13 +14,13 @@
 
 ## Keywords
 
-`ontology alignment` · `SUMO` · `Active Inference Ontology` · `knowledge representation` · `formal ontology` · `semantic mapping`
+`Active Inference Ontology` · `SUMO Ontology`
 
 ## Methods
 
-- **Tentative term-by-term alignment of Active Inference topics to SUMO entities** — Built an alignment table proposing, for a subset of Active Inference Ontology terms, the SUMO files, supersets, subsets and relations likely to correspond to each topic.
-- **Grouping Active Inference topics into modules and core/entailed/supplemental lists** — Organized topics into informal modules (e.g. Action, Bayesian Statistics, Markov Partitioning) and assigned each to one of three exposition lists.
-- **Structured SUMO columns: superclass/instanceOf, subclasses, domains, other relations** — Situated each aligned term in SUMO via columns for more-general relations, less-general subclasses/subrelations, argument domains, and other SUMO relations.
+- **Tentative term-by-term alignment of Active Inference topics to** — Built an alignment table proposing, for a subset of Active Inference Ontology terms, the SUMO files, supersets, subsets and relations likely to correspond to each topic.
+- **Grouping Active Inference topics into modules** — Organized topics into informal modules (e.g. Action, Bayesian Statistics, Markov Partitioning) and assigned each to one of three exposition lists.
+- **Structured SUMO columns: superclass/instanceOf, subclasses, domains** — Situated each aligned term in SUMO via columns for more-general relations, less-general subclasses/subrelations, argument domains, and other SUMO relations.
 - **Flagging proposed terms absent from SUMO with an asterisk** — Marked candidate terms not yet present in SUMO with an asterisk prefix (e.g. *ActiveState), indicating where new SUMO topics would be needed.
 
 ## Key Findings

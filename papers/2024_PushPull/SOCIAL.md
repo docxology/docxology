@@ -34,7 +34,7 @@ Paper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence13
 | --- | --- |
 | Domain | Active Inference |
 | Type | Paper |
-| Keywords | — |
+| Keywords | Attention; Push-pull; Embodied cognition; Computer use; Motor behavior; Hand-I uncoupling |
 | Findings | The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.; The author stresses that push is not easier or better than pull, only different and faster.; The document presents itself as only an initial sequence meant to complement future development of 'hand-I' uncouplings. |
-| Methods | Eight-step self-guided computer exercise sequence (A-to-B cursor/eye movement) — Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.; Layering push/pull movement with lip pursing, vocalization, and language generation — Later steps add bodily constraints (pursed lips), repeated syllables, memorized text, and freeform speech while alternating push and pull movements. |
+| Methods | Eight-step self-guided computer exercise sequence (A-to-B cursor/eye — Readers move a mouse, touchpad, eyes, or attention between two points A and B, alternating 'push' and 'pull' cognitive strategies across eight progressively layered exercises.; Layering push/pull movement with lip pursing, vocalization, and — Later steps add bodily constraints (pursed lips), repeated syllables, memorized text, and freeform speech while alternating push and pull movements. |
 | Related software | — |

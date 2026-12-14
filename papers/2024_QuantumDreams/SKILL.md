@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Four-fold Fields of Quantum Dreams"
 description: "A very human consideration about taking perspectives on frameworks, told through an adventure playing out in a moment at a Quantum Baseball Spring Training gym."
-tags: ["quantum-mechanics", "art", "phenomenology", "active-inference", "visual-analysis", "symbolism", "morse-code"]
+tags: ["active-inference", "free-energy-principle", "baseball"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman, Dean Tickles (2024). *Four-fold Fields of Quantum Dreams*. Zenodo."
 doi: "10.5281/zenodo.10798144"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.10798144"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: quantum mechanics, art, phenomenology, Active Inference.
+This work addresses topics in **Art & Synergetics**: Active Inference, Free Energy Principle, Baseball.
 
 ## Methods
 
@@ -52,7 +52,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with quantum mechanics, art, phenomenology
+- Familiarity with Active Inference, Free Energy Principle, Baseball
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

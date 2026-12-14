@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`mirror test` · `predictive processing` · `self-recognition` · `reflection prediction` · `Active Inference` · `self-awareness` · `prediction error`
+`Mirror self-recognition` · `Mirror test` · `Self-directed behavior` · `Active inference` · `Predictive processing` · `Sensory attenuation` · `Mirror neuron` · `Body Image` · `Psycopathology` · `Autism` · `Depersonalization Disorder` · `Schizophrenia`
 
 ## Methods
 

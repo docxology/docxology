@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development"
 description: "A Letter of Intent submitted to Dana Frontiers proposing to increase the accessibility and applicability of Active Inference through Generative Playbooks and Open-Source Summer School Curriculum Development. The proposal identifies technical, academi..."
-tags: ["accessibility", "active-inference", "pedagogy", "summer-school-curriculum", "generative-playbooks", "open-source-education", "neurotechnology", "neurodiversity", "cognitive-security"]
+tags: ["active-inference", "education", "application"]
 domain: "Active Inference"
 citation: "Alexandra Mikhailova, Daniel Friedman (2025). *Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development*. Zenodo."
 doi: "10.5281/zenodo.15061666"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.15061666"
 
 ## Context
 
-This work addresses topics in **Active Inference**: accessibility, Active Inference, pedagogy, summer school curriculum.
+This work addresses topics in **Active Inference**: Active Inference, Education, Application.
 
 ## Methods
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with accessibility, Active Inference, pedagogy
+- Familiarity with Active Inference, Education, Application
 - Background in Active Inference fundamentals
 - Access to source repository: N/A
 

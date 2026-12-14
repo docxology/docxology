@@ -40,7 +40,7 @@ Paper: https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.
 | --- | --- |
 | Domain | Art & Synergetics |
 | Type | Paper |
-| Keywords | quantum mechanics; art; phenomenology; Active Inference; visual analysis; symbolism; Morse code |
+| Keywords | Active Inference; Free Energy Principle; Baseball |
 | Findings | The authors argue that a gap in a framework can either be retained as-is (barrier-like) or filled, enabling different functions.; They argue a trade-off between stability/rigidity and adjustability affordance exists in frameworks, typically settled by the rack's fabricator.; They propose that a framework does not do the work but provides room for work to be done.; They argue blind spots exist from any vantage point and that moving attention, eyes and body removes them. |
 | Methods | First-person visual-phenomenological reflection on a gym squat rack — The essay restricts itself to visually triggered experiences and thoughts while looking at a squat-rack framework during 'Spring Training' in a gym.; Successively zoomed photographs of the rack used as the case — Photographs of the rack are shown and zoomed in twice on a blurry region to isolate the gap between two vertical structures.; Extended baseball metaphor and staged dialog interlude — The piece is framed as a Quantum Baseball spring training, with a mock radio ad and an ExecutI'VE/ExecutOR dialog as a '7th inning stretch'. |
 | Related software | — |

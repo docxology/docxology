@@ -13,7 +13,7 @@ FieldShifter: Directed research transfer across 31 fields
 
 Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.
 
-The paper's stated implications are documented in the linked work.
+Implication: The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.
 
 Paper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html
 
@@ -42,7 +42,7 @@ Code: https://github.com/ActiveInferenceInstitute/FieldShifter
 | --- | --- |
 | Domain | Computational |
 | Type | Paper |
-| Keywords | domain shifting; research software; research ideation; reproducibility |
-| Findings | — |
-| Methods | — |
+| Keywords | domain shifting; research software; research ideation; reproducibility; directed research transfer; dissertation and grant drafts |
+| Findings | The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability. |
+| Methods | Ordered field-pair proposal workflow — For every ordered pair of 31 fields, including self-pairs, an OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant-proposal draft.; Artifact verification — Checks generated artifacts against recorded content digests, word counts and stage prerequisites.; Corpus and dispersion analysis — Compares reciprocal directions and the length distributions of cross-field and within-field drafts, including squared word-count dispersion. |
 | Related software | ActiveInferenceInstitute/FieldShifter |

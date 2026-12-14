@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds"
 description: "py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The arc..."
-tags: ["calabi\u2013yau-threefolds", "complete-intersections", "line-bundle-cohomology", "exact-computation", "reproducibility", "research-software"]
+tags: ["calabi\u2013yau-threefolds", "complete-intersections", "line-bundle-cohomology", "exact-computation"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds*. Zenodo."
 doi: "10.5281/zenodo.24352379"
@@ -22,7 +22,7 @@ This work addresses topics in **Computational**: Calabi–Yau threefolds, comple
 Primary methods and techniques applied in this work:
 
 - **Finite-difference fixed divisor audit of the Riemann–Roch index** — Evaluates the greatest common divisor of the Riemann–Roch polynomial across the full ambient divisor lattice using finite differences to distinguish configurations with identical Hodge numbers and cubic/Chern signatures.
-- **Exact Euler, second Chern, and rational multiplication-map cohomology checks** — Recomputes Euler characteristics and second Chern pairings for all 7,890 archived CICY3 presentations and computes exact line-bundle cohomology dimensions on a specified smooth bicubic.
+- **Exact Euler, second Chern, and rational multiplication-map cohomology** — Recomputes Euler characteristics and second Chern pairings for all 7,890 archived CICY3 presentations and computes exact line-bundle cohomology dimensions on a specified smooth bicubic.
 
 ## Key Findings
 

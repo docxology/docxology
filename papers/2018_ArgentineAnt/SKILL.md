@@ -20,7 +20,7 @@ This work addresses topics in **Entomology**: Argentine ant, Linepithema humile,
 
 Primary methods and techniques applied in this work:
 
-- **Field observation of three L. humile winter aggregations on Stanford campus** — Three winter aggregations nesting at the base of Coast live oak trees were monitored simultaneously in three 17–27 h observation sets in winter 2016.
+- **Field observation of three L. humile winter aggregations** — Three winter aggregations nesting at the base of Coast live oak trees were monitored simultaneously in three 17–27 h observation sets in winter 2016.
 - **Hourly trail counts of foraging rate and timed walking speed** — Ants crossing a rate line 1 m up the trunk were counted in sixteen 30 s intervals, and 1–10 foragers were timed over a 10 cm speed line.
 - **Arduino-based logger for temperature, humidity, and light** — A DHT22 sensor, CdS photoresistor, and Arduino UNO logged ambient conditions every 5 s; P. imparis abundance was also counted on trunks.
 - **Linear vs quadratic mixed effects models of foraging and speed** — Log-transformed foraging rate and walking speed were modelled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.

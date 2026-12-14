@@ -18,11 +18,15 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Local-first inquiry-object library** — Stores quotations as anchors on versioned documents and records the inquiry, assessment and review that used each one in a local-first workspace.
+- **Exact-quotation replay and verified-absence checks** — Replays anchored quotations against retained source representations and distinguishes present quotations from verified-absent records.
+- **Synthetic workload benchmarks and reproducibility supplements** — Exercises the local-first workspace with synthetic workloads and ships reproducibility supplements for the reported checks.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.
+- Its replay checks cover both present quotations and verified-absent records.
+- The preprint supplies synthetic workload benchmarks and reproducibility supplements for the local-first implementation.
 
 ## Artifacts
 

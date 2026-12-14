@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: HMAC-SHA-256 scoped code derivation and reversible public surfaces, SHA-256-pinned offline registry, typed graph lookup, and portfolio comparison
+- Extracts methods: HMAC-SHA-256 scoped code derivation and reversible public surfaces, SHA-256-pinned offline registry, typed graph lookup, and portfolio
 - Identifies findings: Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior., Compiled fast schema admission confirms clearly valid snapshots in 76.3 ms at capacity vs. 1.43 s for the full validator while preserving exact validator rejection behavior., Piecewise-linear, recursive, and spline rank models plus Bloom and learned filters failed to beat the exact integer-keyed dictionary across tested registry sizes.
 - Maps contributions to Computational literature
 

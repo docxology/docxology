@@ -225,7 +225,7 @@
       "evidence": "The subset contains 2000 training images and 500 test images, with 10 classes present in both splits and image shape 28 by 28."
     },
     {
-      "name": "Bounded candidate search over MLP, softmax, nearest-centroid, patch-attention",
+      "name": "Bounded candidate search over MLP, softmax, nearest-centroid",
       "description": "Evaluates at most 4 configured candidates against a nearest-centroid baseline, choosing by test accuracy with deterministic tie-breaks.",
       "evidence": "The loop evaluates at most 4 configured iterations, selects the highest test_accuracy, and breaks ties by lower parameter count and identifier."
     },
@@ -240,7 +240,7 @@
       "evidence": "The default autonomy level is proposal_only. The run ledger records 0 LLM calls and USD 0.00 cost."
     },
     {
-      "name": "Statistical diagnostics: Wilson intervals, bootstrap, McNemar, calibration",
+      "name": "Statistical diagnostics: Wilson intervals, bootstrap, McNemar",
       "description": "Reports Wilson score intervals, deterministic bootstrap intervals, paired discordance tests, Brier score and negative log likelihood.",
       "evidence": "binomial accuracy intervals use Wilson-style score intervals [Wilson, 1927], matched classifier comparison is summarized through paired discordance [Dietterich, 1998],"
     }

@@ -16,12 +16,13 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Issue-level museum cataloging** — Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 70(4) (November 2017, 23 pages), including cover, dimensions, and condition.
+- **Name and search-term indexing links Daniel A** — Name and search-term indexing links Daniel A. Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.
 
 ## Key Findings
 
-- The museum record identifies the containing issue and lists the article title among its search terms.
-- Daniel A. Friedman appears in the issue-level people index.
+- The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.
+- The record lists the article title among its search terms and Daniel A. Friedman in the issue-level people index.
 - No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument.
 
 ## Artifacts

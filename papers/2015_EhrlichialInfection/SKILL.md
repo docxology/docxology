@@ -23,7 +23,7 @@ Primary methods and techniques applied in this work:
 - **Clinical description of three illustrative patient cases** — Presents three cases (ALL, AML, and polycythemia vera progressing to AML) as direct or indirect evidence for the hypothesis, citing an earlier report.
 - **Therapeutic-dose Rifampin given to two moribund leukemia patients** — Two patients received Rifampin after other treatments were exhausted; their subsequent blood counts and condition are reported.
 - **Peripheral blood film and PCR analysis in one patient** — In the third case, blood-film inclusions resembling EA prompted PCR analysis, which indicated a previously unreported Ehrlichia.
-- **Appendix synthesizing EA transcriptomic and molecular-interaction studies** — Appendix A reviews published THP1 transcriptomic, ChIP-chip and yeast-two-hybrid studies of E. chaffeensis to compare with leukemia biology.
+- **Appendix synthesizing EA transcriptomic and molecular-interaction** — Appendix A reviews published THP1 transcriptomic, ChIP-chip and yeast-two-hybrid studies of E. chaffeensis to compare with leukemia biology.
 
 ## Key Findings
 

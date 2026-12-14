@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2022_MirrorTest/full_text.md",
@@ -52,9 +52,9 @@
     },
     "hashtags": [
       "#ArtSynergetics",
+      "#MirrorSelfRecognition",
       "#MirrorTest",
-      "#PredictiveProcessing",
-      "#SelfRecognition"
+      "#SelfDirectedBehavior"
     ],
     "implications": "Implication: The authors propose mirror self-recognition results from sensory attenuation when a reflection is predicted, and mark-directed behavior is active inference to correct reflection prediction errors.",
     "intents": {
@@ -82,13 +82,23 @@
       "They argue a reflection prediction may also support mirror proprioception, imitation and self-awareness, and its errors may relate to atypical forms of these traits; they call the paper largely speculative."
     ],
     "keywords": [
-      "mirror test",
-      "predictive processing",
-      "self-recognition",
-      "reflection prediction",
-      "Active Inference",
-      "self-awareness",
-      "prediction error"
+      "Mirror self-recognition",
+      "Mirror test",
+      "Self-directed behavior",
+      "Active inference",
+      "Predictive processing",
+      "Sensory attenuation",
+      "Mirror neuron",
+      "Body Image",
+      "Psycopathology",
+      "Autism",
+      "Depersonalization Disorder",
+      "Schizophrenia",
+      "Body integrity identity disorder",
+      "Imitation",
+      "Self-Awareness",
+      "Theory of mind",
+      "George Herbert Mead"
     ],
     "methods": [
       "Predictive processing reinterpretation of published mirror-test results — Applies the predictive processing framework (perceptual inference, active inference, sensory attenuation) to interpret prior mirror-test findings across species.",

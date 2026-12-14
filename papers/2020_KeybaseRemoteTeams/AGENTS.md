@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs., The catalog links the archived public course page; course media is not redistributed.
+- Extracts methods: Five-lecture introductory course, Simultaneous mobile and desktop video walkthroughs, Student use-case solicitation for future course versions
+- Identifies findings: Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features., The dual-device walkthrough shows the platform's core operations on mobile and desktop in parallel., Lecture 1 positions Keybase historically and by comparison with other platforms.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR

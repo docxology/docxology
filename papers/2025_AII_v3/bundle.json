@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_AII_v3/full_text.md",
@@ -59,10 +59,7 @@
       "papers/2025_AII_v3/images/highlight-4.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12"
     },
     "hashtags": [
-      "#AIIEcosystem",
-      "#ActiveInferenceInstitute",
-      "#OrganizationalOverview",
-      "#ResearchPrograms"
+      "#AIIEcosystem"
     ],
     "implications": "Implication: Describes the Institute as a registered Delaware non-profit supporting education, research and ecosystem services, and a 501(c)(3) as of 2024.",
     "intents": {
@@ -89,15 +86,9 @@
       "Reports that RxInfer.jl Learning Group meetings in 2024 included over 20 active contributors.",
       "Frames the Institute's approach as embracing the benefits of an 'open' ecosystem rather than relying on a closed, laboratory-centric approach alone, which might have siloed Active Inference academically."
     ],
-    "keywords": [
-      "Active Inference Institute",
-      "organizational overview",
-      "research programs",
-      "educational initiatives",
-      "community"
-    ],
+    "keywords": [],
     "methods": [
-      "Collaboratively edited living Coda document (v3 snapshot) by a named author team — Snapshot of the Institute & Ecosystem living document, which authors edited with a full trace of edits; earlier versions date from 2023 and 2024.",
+      "Collaboratively edited living Coda document (v3 snapshot) by — Snapshot of the Institute & Ecosystem living document, which authors edited with a full trace of edits; earlier versions date from 2023 and 2024.",
       "Structure inherited from the 2023 paper and extended Sept-Nov 2024 — The document's sections derive from the 2023 paper and were expanded by contributors in late 2024.",
       "Preparation and Measurement stages for project proposals and reporting — Describes how Institute projects are proposed and reported, with Measurement form updates feeding the monthly newsletter."
     ],

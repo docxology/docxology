@@ -40,5 +40,5 @@ Paper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.htm
 | Type | Paper |
 | Keywords | urban futures; NextGen Voices; science policy; sustainability; science education |
 | Findings | The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.; Crossref records Science volume 352, issue 6288, pages 886-889, dated 20 May 2016.; No author list or abstract is exposed, and the publisher full text is access-controlled; the catalog does not attribute individual responses. |
-| Methods | — |
+| Methods | Science Letter in the Ingenuity — Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, compiling short responses on how science can prepare for a mostly urban future.; Editorial compilation rather than a single research study — Editorial compilation rather than a single research study; the publisher exposes no individual byline or author list, and the full text is access-controlled.; Public first-page headings group responses under pollution and — The public first-page heading identifies the issue’s Pollution and Waste Management theme. |
 | Related software | — |

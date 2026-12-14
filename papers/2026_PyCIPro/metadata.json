@@ -85,7 +85,7 @@
       "evidence": "We obtain the gcd over the entire ambient lattice by finite differences of the Riemann–Roch polynomial."
     },
     {
-      "name": "Exact Euler, second Chern, and rational multiplication-map cohomology checks",
+      "name": "Exact Euler, second Chern, and rational multiplication-map cohomology",
       "description": "Recomputes Euler characteristics and second Chern pairings for all 7,890 archived CICY3 presentations and computes exact line-bundle cohomology dimensions on a specified smooth bicubic.",
       "evidence": "We reproduce the Euler characteristics and 51,606 second Chern pairings for the pinned catalogue of 7,890 presentations."
     }

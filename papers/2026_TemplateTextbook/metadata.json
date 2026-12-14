@@ -19,7 +19,14 @@
     }
   ],
   "description": "A modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.\n\n---\nAssociated artifacts\nGitHub release: v0.1.2 (https://github.com/docxology/template_textbook/releases/tag/v0.1.2)\nDOI: https://doi.org/10.5281/zenodo.20533125\nZenodo: https://zenodo.org/records/20533125\nPDF SHA-256: 7b67cb2d9118f0a72001395f0a94c529313804d7e5cdf7f6ca2dc9f7ab57d168",
-  "keywords": [],
+  "keywords": [
+    "textbook template",
+    "reproducible publishing",
+    "Pandoc",
+    "data-driven manuscript",
+    "computational backbone",
+    "book-length technical works"
+  ],
   "files": [
     {
       "name": "Friedman_2026_Template_7b67cb2d.pdf",
@@ -242,5 +249,12 @@
     "notes": "Template/scaffold textbook: most chapters are stubs and the bibliography consists of placeholder references; the case-study data are explicitly synthetic. Findings describe the scaffold's design, not research results. full_text.md is extracted from one of three PDFs in the folder (Friedman_2026_Template_c6c97f24.pdf).",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
   },
-  "keywords_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_TemplateTextbook/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

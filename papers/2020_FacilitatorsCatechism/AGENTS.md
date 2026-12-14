@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Historical analysis of Operations Orders from Roman origins to the present, Multidisciplinary synthesis (complexity, HROs, memetics, Active Inference, etc.), Design of a sectioned OPORD template with guiding questions (Heilmeier-style)
+- Extracts methods: Historical analysis of Operations Orders from Roman origins, Multidisciplinary synthesis (complexity, HROs, memetics, Active, Design of a sectioned OPORD template with guiding
 - Identifies findings: The authors conclude that ongoing feedback-driven recalibration, clear alignment on values/narrative/goals/identity, and high-quality distributed sensemaking are critical to HRO success and enhanced by a well-formatted OPORD., From historical adaptations, they identify that structural changes in warfare or unprecedented uncertainty create the need for a new OPORD., The paper proposes the Facilitator's Catechism, an OPORD for Process Facilitators with six sections: Situation, Mission, Potential Avenues of Approach, Milestones, Implications for Outcome, and Administrative/Logistics/Communications.
 - Maps contributions to Cognitive Security literature
 

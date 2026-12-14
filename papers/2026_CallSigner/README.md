@@ -18,12 +18,12 @@
 
 ## Keywords
 
-`identity codes` · `HMAC` · `registry integrity` · `canonical encoding` · `reference implementation` · `provenance` · `reproducibility` · `research software`
+`identity codes` · `HMAC` · `registry integrity` · `canonical encoding` · `reference implementation`
 
 ## Methods
 
 - **HMAC-SHA-256 scoped code derivation and reversible public surfaces** — Derives 128-bit scoped values from a 32-byte seed, namespace, epoch, and UUIDv7, encoding them into Proquints, z-base-32, and Emoji16 with transcription checksums.
-- **SHA-256-pinned offline registry, typed graph lookup, and portfolio comparison** — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence.
+- **SHA-256-pinned offline registry, typed graph lookup, and portfolio** — Resolves decoded envelopes offline against digest-pinned registries and closed record graphs, testing fast schema admission alongside full-validator equivalence.
 
 ## Key Findings
 

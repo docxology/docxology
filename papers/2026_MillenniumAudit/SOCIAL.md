@@ -40,7 +40,7 @@ Code: https://github.com/docxology/millennium_audit
 | --- | --- |
 | Domain | Other |
 | Type | Report |
-| Keywords | lean-4; formal-verification; millennium-prize-problems; claim-audit; adversarial-review; evidence-first |
+| Keywords | lean-4; formal-verification; millennium-prize-problems; claim-audit; adversarial-review; evidence-first; hilbert-polya; proof-assistant-forensics |
 | Findings | The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems.; The author's stated verdict is that the package resolves none of the six problems; this remains an attributed audit conclusion. |
 | Methods | Pinned-package source and theorem-statement audit — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.; Itemized source quotes and probe reports — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method. |
 | Related software | — |

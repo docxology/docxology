@@ -61,12 +61,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Synthesis of common features of information systems from KM-type literature",
+      "name": "Synthesis of common features of information systems from",
       "description": "The authors draw on literature from information-focused disciplines such as knowledge management to compile an initial common set of NIM system features.",
       "evidence": "we offer an initial common set of features of impactful information systems found in literature on information-focused disciplines, such as knowledge management"
     },
     {
-      "name": "Exploratory domain studies in five fields sampled from coauthor experience",
+      "name": "Exploratory domain studies in five fields sampled from",
       "description": "Challenges and ad hoc solutions are examined in personal finance, ancestry research, hybrid cloud security, translational neuroscience and genomics.",
       "evidence": "we explored an eclectic selection of fields sampled from the experience of the coauthors."
     },

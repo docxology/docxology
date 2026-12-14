@@ -18,8 +18,8 @@
 
 ## Methods
 
-- **Five typed Python modules (Body, Brain, Mind, Swarm, Niche) with contracts** — A five-layer honeybee specification is converted into five typed Python modules with explicit contracts, deterministic seeding and a hydrated manuscript.
-- **BeeBody: FlyBody walking/flight tasks on a generated honeybee MJCF in MuJoCo** — Body renders use FlyBody walking and wing-beat flight tasks through a generated honeybee MJCF body plan in MuJoCo; strict swarm scenes use scripted poses with real contact detection.
+- **Five typed Python modules (Body, Brain, Mind, Swarm** — A five-layer honeybee specification is converted into five typed Python modules with explicit contracts, deterministic seeding and a hydrated manuscript.
+- **BeeBody: FlyBody walking/flight tasks on a generated honeybee** — Body renders use FlyBody walking and wing-beat flight tasks through a generated honeybee MJCF body plan in MuJoCo; strict swarm scenes use scripted poses with real contact detection.
 - **BeeBrain ingestion of curated public Apis mellifera datasets** — Public anatomy and activity datasets (Honey-Bee Standard Brain, glomerular odor codes, calcium imaging, etc.) are parsed into anatomy inventories, response panels and dance templates.
 - **Reduced deterministic kernels for BeeMind, BeeSwarm and BeeNiche** — Active-inference-style policy scoring, dance recruitment and comb/thermal stepping are implemented as reduced, hand-calibrated deterministic kernels with diagnostics.
 - **Claim ledger and manuscript hydration from run-time JSON** — A claim ledger maps each claim class to evidence and what it does not prove; manuscript numbers are read from pipeline-generated JSON, and tests use no mocks.

@@ -2,6 +2,6 @@ Active Inference Journal — 500+ videos on Active Inference with transcripts
 
 The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.
 
-The paper's stated implications are documented in the linked work.
+Implication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html

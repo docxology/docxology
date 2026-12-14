@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_ATLAS2/full_text.md",
@@ -59,7 +59,10 @@
       "papers/2023_ATLAS2/images/highlight-4.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 8"
     },
     "hashtags": [
-      "#CognitiveSecurity"
+      "#CognitiveSecurity",
+      "#ATLAS",
+      "#PatternLanguages",
+      "#KnowledgeManagement"
     ],
     "implications": "Implication: The prototype work revealed that numerous communities maintain pattern languages with limited interoperability.",
     "intents": {
@@ -86,10 +89,17 @@
       "The design treats questions, missing information, and disagreement over information as information in their own right.",
       "The authors expect knowledge-base growth to follow a sigmoid rather than exponential curve as iQueries increasingly network existing objects."
     ],
-    "keywords": [],
+    "keywords": [
+      "ATLAS",
+      "pattern languages",
+      "knowledge management",
+      "question-oriented design",
+      "dynamic type system",
+      "information interoperability"
+    ],
     "methods": [
       "Alpha COGSEC ATLAS prototype built on Coda.io (2023) — A first digital ATLAS prototype applied to cognitive-security vulnerabilities and exploits, built on a low-code platform, informed the specification.",
-      "Object-class specification: Entity, Pattern, iQuery, Attribute, Prompt Interface — Defines core ATLAS components with properties and methods, sufficient for digital or paper-and-pencil implementation.",
+      "Object-class specification: Entity, Pattern, iQuery, Attribute, Prompt — Defines core ATLAS components with properties and methods, sufficient for digital or paper-and-pencil implementation.",
       "Question Oriented Design via iQuery routers and pattern QKits — Structured queries route answers to attributes and assign implied Patterns, which in turn attach new question kits (dynamic typing).",
       "IXE and VIE designations for interoperating ATLAS instances — Defines Information Exchange Environments and Verified Information Exchange Environments with quality assurance and enforcement criteria."
     ],

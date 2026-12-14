@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Updatable postdoc profiles as the system's data layer, Prompt-engineered normalization of report content, Dynamic, multi-format real-time reporting system
 - Identifies findings: Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination., Proposes updatable postdoc profiles of structured and unstructured data on deliverables, progress, insights and collaborations as the system's input., Proposes using prompt engineering to reformat and standardize submissions without distorting factual content.
 - Maps contributions to Computational literature
 

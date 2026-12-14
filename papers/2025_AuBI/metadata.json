@@ -57,7 +57,7 @@
       "evidence": "Here we describe a version 0.1 specification for an Adaptive (Universal) Basic Income system called AuBI, describing a systems engineering-grade toolkit/sandbox/design suite for specifying, modeling, and designing economic systems."
     },
     {
-      "name": "Layered architecture: UX, services, AI/LLM + Active Inference, decentralized, data",
+      "name": "Layered architecture: UX, services, AI/LLM + Active Inference",
       "description": "Lays out five architectural layers, including an Active Inference engine using generative models and expected free energy for policy selection.",
       "evidence": "Policy Selection: Expected free energy minimization for optimal actions."
     },

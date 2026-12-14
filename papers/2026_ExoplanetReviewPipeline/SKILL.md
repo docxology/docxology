@@ -19,13 +19,19 @@ This work addresses topics in **Computational**: literature review, evidence pro
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Configurable multi-phase literature-review pipeline with phase-aware** — Configurable multi-phase literature-review pipeline with phase-aware retrieval and preserved provenance, demonstrated on a tracked synthetic exoplanet-atmosphere corpus.
+- **Three search phases—broad foundation (2010 onward), JWST-focused (2020** — Three search phases—broad foundation (2010 onward), JWST-focused (2020 onward), and molecular-detection (2015 onward)—with deterministic year, venue, and citation filters plus optional LLM-based abstract filtering and cross-phase validation.
+- **Downstream stages for deduplication, bibliometrics, text analytics** — Downstream stages for deduplication, bibliometrics, text analytics, embeddings and topics, knowledge-graph extraction, and reproducibility scoring, followed by manuscript generation.
+- **Offline replay regenerates the analysis, figures, and paper** — Offline replay regenerates the analysis, figures, and paper from the committed corpus without retrieval or model providers; a pinned verifier checks retained outputs.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.
+- All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage.
+- The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.
+- Phase provenance is preserved across search, filtering, and analysis, allowing later phases to validate or extend earlier-phase findings.
 
 ## Related Works
 
@@ -51,5 +57,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

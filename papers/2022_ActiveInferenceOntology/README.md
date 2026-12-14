@@ -14,11 +14,11 @@
 
 ## Keywords
 
-`Active Inference Ontology` · `knowledge graph` · `Free Energy Principle` · `ontology development` · `SUMO` · `knowledge representation` · `open science`
+`Active Inference` · `Decentralized Science` · `DeSci` · `Science` · `Ontology` · `Sensemaking` · `Epistemic Commons`
 
 ## Methods
 
-- **Active Inference modeling of centralized (CeSci) vs decentralized (DeSci) science** — Used the Active Inference framework to model similarities and differences between Decentralized Science and Centralized Science as collective epistemic processes.
+- **Active Inference modeling of centralized (CeSci) vs decentralized** — Used the Active Inference framework to model similarities and differences between Decentralized Science and Centralized Science as collective epistemic processes.
 - **Construction of the Active Entity Ontology for Science (AEOS)** — Built an entity-oriented, versionable ontology (hosted on Coda) whose entities use the Markov-blanket partition into internal, sense and active states.
 - **Example CeSci/DeSci entity-interaction motifs across areas of concern** — Drafted motifs (funding, communication, cryptographic relationship, scientific review, research, publishing) as natural-language sentences and graphical AEOS diagrams.
 - **Qualitative BOLTS analysis using the Active Inference Conflict Model** — Framed integration of DeSci into CeSci across business, operations, legal, technical and social surfaces, using bar-code adoption as a worked example.

@@ -52,7 +52,7 @@
       "evidence": "exact volume calculations for Platonic solids using IVM units (tetrahedron = 1, octahedron = 4, cube = 3, cuboctahedron = 20)"
     },
     {
-      "name": "Pattern analysis of Scheherazade numbers (1001^n), primorials, palindromes",
+      "name": "Pattern analysis of Scheherazade numbers (1001^n), primorials",
       "description": "Exact-arithmetic routines analyze powers of 1001, primorial sequences, and multi-base palindromes.",
       "evidence": "pattern analysis algorithms for Scheherazade numbers (1001^n) and primorial sequences using exact arithmetic."
     },

@@ -45,7 +45,7 @@
   "checked_at": "2026-08-10T17:11:39Z",
   "methods": [
     {
-      "name": "Typed, validated DAG curriculum of skills across 8 Active Inference strata",
+      "name": "Typed, validated DAG curriculum of skills across 8",
       "description": "Encodes the curriculum as code from mathematics through FEP and active inference to applications, with prerequisite edges validated as a DAG.",
       "evidence": "The curriculum is expressed as code: a typed, validated directed acyclic graph of 630 skills across 111 subjects spanning all 8 strata"
     },
@@ -60,7 +60,7 @@
       "evidence": "The validated graph exports directly into SkillTree’s data model (Project -> Subjects -> Skills with learning-path dependencies and quiz-gated completion), includes a scripted REST seeding path for a configured instance"
     },
     {
-      "name": "Deterministic artifact evaluation of structure, provenance, citations, reproducibility",
+      "name": "Deterministic artifact evaluation of structure, provenance, citations",
       "description": "Evaluates structural validity, quantitative provenance, citation-role coverage and artifact reproducibility, explicitly not learner outcomes.",
       "evidence": "The paper evaluates structural validity, quantitative provenance, citation-role coverage, and artifact reproducibility; it does not evaluate learner outcomes"
     },

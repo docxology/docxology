@@ -19,7 +19,7 @@
 ## Methods
 
 - **Twelve-family GNN chess hierarchy with digest-pinned rules oracle** — Specifies Hexapawn, tablebase endgames (KPK/KRK/KQK), noisy perception, Kriegspiel, and full-board opponent-type models in Generalized Notation Notation backed by a digest-pinned rules oracle.
-- **Differential rule verification, objective ablations, and closed-pool ratings** — Audits 74,843 plies against the rules oracle, ablates KL risk vs. expected cost, and evaluates epistemic probing, metareasoning, and search cost in closed-pool matches.
+- **Differential rule verification, objective ablations, and closed-pool** — Audits 74,843 plies against the rules oracle, ablates KL risk vs. expected cost, and evaluates epistemic probing, metareasoning, and search cost in closed-pool matches.
 
 ## Key Findings
 

@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`Active Diffusion` · `diffusion models` · `Active Inference` · `generative AI` · `probabilistic modeling` · `free energy minimization`
+`Active Inference` · `Diffusion Model` · `Catechism`
 
 ## Methods
 
-- **Proposed theoretical analysis of formal relations between ActInf and diffusion models** — The catechism plans (for 2023) an analytical paper and literature review comparing Latent Diffusion Models with belief propagation in Active Inference.
-- **Proposed integration of diffusion models into the Active Inference formalism** — Planned applied work: build on existing implementations and design experiments testing DMs as learned representations within the action-perception loop.
+- **Proposed theoretical analysis of formal relations between ActInf** — The catechism plans (for 2023) an analytical paper and literature review comparing Latent Diffusion Models with belief propagation in Active Inference.
+- **Proposed integration of diffusion models into the Active** — Planned applied work: build on existing implementations and design experiments testing DMs as learned representations within the action-perception loop.
 - **Proposed cadCAD-based multi-agent work extending Active Blockference** — Plans to use the cadCAD complex adaptive dynamics package for cognitive ecosystem design and to extend the Active Blockference package.
 
 ## Key Findings

@@ -66,7 +66,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "ZIP container with YAML manifest and tracks/ directory of Markdown files",
+      "name": "ZIP container with YAML manifest and tracks/ directory",
       "description": "MDKV defines an .mdkv file as a ZIP archive holding a manifest.yaml index plus one UTF-8 Markdown file per track.",
       "evidence": "An .mdkv  is a ZIP archive with a YAML manifest.yaml  and a tracks/  directory of UTF‑8 Markdown files."
     },
@@ -76,7 +76,7 @@
       "evidence": "MDKV separates concerns into tracks— primary  (canonical), translation , commentary , code , reference , media_ref , and revision —and composes views at export time."
     },
     {
-      "name": "Python reference implementation split into core, storage, services, and CLI",
+      "name": "Python reference implementation split into core, storage, services",
       "description": "The software follows a thin-orchestrator design with separate modules for data model and validation, persistence, search/export, and command-line entry points.",
       "evidence": "mdkv.core : data model and validation mdkv.storage : persistence (read/write .mdkv ) mdkv.services : search and export utilities mdkv.cli : CLI entry points and subcommands"
     },

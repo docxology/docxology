@@ -20,7 +20,8 @@ This work addresses topics in **Genetics & Biomedical**: consciousness, philosop
 
 Primary methods and techniques applied in this work:
 
-- **Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and Friedman** — The interviewers pose long contextualized questions on Quine, Freud, predictive processing, psychedelics and Plato, and Dennett answers each in turn.
+- **Question-and-answer interview of Daniel Dennett by Fleig-Goldstein and** — The interviewers pose long contextualized questions on Quine, Freud, predictive processing, psychedelics and Plato, and Dennett answers each in turn.
+- **Theory testing by predicted effects of targeted disruptions** — Dennett proposes that models of consciousness be confirmed by predicting how well-aimed interventions, such as optogenetic biasing of dream content, change the system, rather than by passive observation alone.
 
 ## Key Findings
 

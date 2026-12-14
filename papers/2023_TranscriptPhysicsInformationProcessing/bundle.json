@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_TranscriptPhysicsInformationProcessing/full_text.md",
@@ -88,7 +88,7 @@
     ],
     "methods": [
       "Twelve-session alternating lecture and discussion curriculum — Documents six thematic lectures paired with six follow-up community discussion sessions spanning historical foundations, quantum reference frames, communicating observers, emergent spacetime, and biology.",
-      "Topological two-system boundary formalism for quantum information exchange — Models interacting observers Alice and Bob exchanging discrete energy and information across a shared boundary without assuming a background spacetime geometry."
+      "Topological two-system boundary formalism for quantum information — Models interacting observers Alice and Bob exchanging discrete energy and information across a shared boundary without assuming a background spacetime geometry."
     ],
     "related_software": [],
     "type": "Course"

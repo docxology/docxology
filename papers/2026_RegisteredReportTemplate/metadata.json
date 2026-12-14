@@ -49,12 +49,12 @@
       "evidence": "It draws n = 24 control observations from Normal(0, 1) and n = 24 treatment observations from Normal(0.8, 1) using a single seeded generator, so the entire dataset is a pure function of the plan seed."
     },
     {
-      "name": "Two-sided label-permutation test with 2000 shuffles and add-one correction",
+      "name": "Two-sided label-permutation test with 2000 shuffles and add-one",
       "description": "The registered primary model tests the group mean difference at alpha = 0.05 using 2000 seeded label shuffles.",
       "evidence": "Primary model — a two-sided label-permutation test on the group mean difference."
     },
     {
-      "name": "Deviation ledger classifying executed elements as ok, warning, or error",
+      "name": "Deviation ledger classifying executed elements as ok, warning",
       "description": "build_deviation_ledger records each executed outcome and model and grades unregistered elements by whether a documented rationale exists.",
       "evidence": "build_deviation_ledger produces one row per executed outcome and model, classifying each as ok (registered), warning (an unregistered element carried with a documented rationale), or error (an unregistered element with no rationale)."
     },

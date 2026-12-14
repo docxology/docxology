@@ -49,6 +49,11 @@
       "url": "https://link.springer.com/chapter/10.1007/978-3-031-28719-0_10"
     }
   ],
+  "key_findings": [
+    "The chapter frames cadCAD as a composable substrate for multiagent Active Inference simulations.",
+    "AEOS is presented as an example of Active Inference applied to decentralized science communities.",
+    "Initial grid-environment simulations are reported under the name Active Gridference."
+  ],
   "license_spdx": null,
   "license_evidence": {
     "status": "publisher_copyright",
@@ -56,8 +61,36 @@
   },
   "source": "Springer publisher record; closed access, no local PDF",
   "checked_at": "2026-12-10",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Book chapter applying the cadCAD simulation framework to",
+      "description": "Book chapter applying the cadCAD simulation framework to multiagent Active Inference models for complex cyber-physical systems.",
+      "evidence": "https://doi.org/10.1007/978-3-031-28719-0_10"
+    },
+    {
+      "name": "Reviews Active Inference in cognitive modeling, including the",
+      "description": "Reviews Active Inference in cognitive modeling, including the Active Entity Ontology for Science (AEOS) for decentralized science communities.",
+      "evidence": "https://doi.org/10.1007/978-3-031-28719-0_10"
+    },
+    {
+      "name": "Describes a discrete perception-action loop linking external states",
+      "description": "Frames cognitive systems as active inference agents whose generative models support perception, action and policy selection in a cadCAD simulation setting.",
+      "evidence": "The chapter presents active inference as a framework for cognitive systems and a cadCAD implementation for simulation."
+    },
+    {
+      "name": "Closes with proposed preferences and expectations for composable",
+      "description": "Closes with proposed preferences and expectations for composable, tractable cognitive modeling frameworks.",
+      "evidence": "https://doi.org/10.1007/978-3-031-28719-0_10"
+    }
+  ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "abstract",
+    "evidence": [
+      "https://doi.org/10.1007/978-3-031-28719-0_10"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

@@ -83,7 +83,7 @@
   ],
   "methods": [
     {
-      "name": "Power estimated as an operating characteristic of an investigator-declared design",
+      "name": "Power estimated as an operating characteristic of an",
       "description": "Defines power over replications of a declared model/process/setting/policy design, scoring traces against evaluator-only hidden truth.",
       "evidence": "Thus the agent faces uncertainty within a specified process, whereas power is estimated across replications of an investigator-declared design"
     },
@@ -98,7 +98,7 @@
       "evidence": "Across the configured dependence grid, including the negative-equicorrelation stress point and the positive-factor range ending at 𝜌 = 0.75"
     },
     {
-      "name": "Discrete-state active-inference agent: posterior threshold vs BH on calibrated p-values",
+      "name": "Discrete-state active-inference agent: posterior threshold vs BH on",
       "description": "Runs identical streams through a posterior-threshold decision and a BH-calibrated evidence rule under strong and weak evidence regimes.",
       "evidence": "The active-inference comparison uses 1000 replications per evidence regime and identical streams for the posterior-threshold decision and the BH-calibrated evidence rule."
     },

@@ -20,10 +20,10 @@ This work addresses topics in **Computational**: perceptual illusions, cognitive
 
 Primary methods and techniques applied in this work:
 
-- **Typed immutable stimulus request (identifier, parameters, seed, encoding)** — Each stimulus is generated from an immutable request whose value objects validate finite parameter ranges, yielding a canonical image, audio, video or audiovisual artifact.
-- **Canonical little-endian float32 serialization with SHA digests and v2 manifests** — Canonical arrays plus shape, clock and units are hashed independently of PNG/WAV/GIF/MP4/NPZ delivery, and a v2 manifest records parameters, metrics and verification status.
+- **Typed immutable stimulus request (identifier, parameters, seed** — Each stimulus is generated from an immutable request whose value objects validate finite parameter ranges, yielding a canonical image, audio, video or audiovisual artifact.
+- **Canonical little-endian float32 serialization with SHA digests and** — Canonical arrays plus shape, clock and units are hashed independently of PNG/WAV/GIF/MP4/NPZ delivery, and a v2 manifest records parameters, metrics and verification status.
 - **Encode-decode verification with format-specific tolerances** — Delivered files are decoded and checked against canonical facts; PNG, GIF, WAV and NPZ use local adapters while MP4 uses an optional ffmpeg backend.
-- **Objective media metrics (luminance, RMS, spectral centroid, frame deltas, sync offsets)** — Computes physical or decoded-media metrics with units and computation versions, explicitly kept separate from observer responses.
+- **Objective media metrics (luminance, RMS, spectral centroid, frame** — Computes physical or decoded-media metrics with units and computation versions, explicitly kept separate from observer responses.
 - **Hand-specified synthetic feature observer (logistic, human_data=false)** — A serialized feature observer with fixed weights and temperature exercises analysis orchestration across parameter sweeps; it is not trained or calibrated on humans.
 
 ## Key Findings

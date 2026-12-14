@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Theoretical framework integrating evolutionary theory, neuronal, Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains, Formalizes thoughtseed dynamics with a mathematical framework grounded
+- Identifies findings: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition., Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity., Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

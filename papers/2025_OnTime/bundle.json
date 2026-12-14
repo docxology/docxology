@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_OnTime/full_text.md",
@@ -27,9 +27,9 @@
     },
     "hashtags": [
       "#ArtSynergetics",
-      "#TemporalDynamics",
-      "#ActiveInference",
-      "#Synchronization"
+      "#Knowledge",
+      "#Wisdom",
+      "#Time"
     ],
     "implications": "Implication: Proposes that knowledge is learning in time from sequences of observations, while wisdom is learning from time, from sequences of observed sequences as time passes.",
     "intents": {
@@ -56,13 +56,17 @@
       "Argues this tetralemmal framing enables a perspective swap between unity and plurality (Blake's Innocence and Experience), i.e. between being out of and in time."
     ],
     "keywords": [
-      "temporal dynamics",
-      "Active Inference",
-      "synchronization",
-      "collective behavior",
-      "temporal coordination"
+      "Knowledge",
+      "Wisdom",
+      "Time",
+      "Tetralemma",
+      "Metacognition",
+      "Perspective"
     ],
-    "methods": [],
+    "methods": [
+      "Definitional contrast of knowledge and wisdom across two — The essay first defines knowledge and wisdom as learning in time and learning from time, then inverts the pairing in a counterpose that treats them as learning from time and learning in time.",
+      "Tetralemma construction and perspective-swap analysis — The two framings are combined into a four-quadrant tetralemma in which knowledge and wisdom are each both in and from time, then used to swap between unity and plurality, or being out of and in time."
+    ],
     "related_software": [],
     "type": "Paper"
   },

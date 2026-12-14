@@ -18,11 +18,15 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Short-form peer commentary in Physics of Life Reviews** — A three-page comment (vol. 46, pp. 85-87, September 2023) on Héctor M. Manrique and Michael J. Walker's article 'To copy or not to copy?...'.
+- **Title-level framing of the act of commenting** — The title restages the decision to write a comment as the question itself—'To comment or not to comment, that is the question!'—rather than announcing a summary of the target article.
+- **Brief argumentative response rather than an empirical study** — The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset.
 
 ## Key Findings
 
-_No paper-specific findings have been summarized yet; see the abstract and the full text._
+- The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.
+- Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.
+- No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results.
 
 ## Artifacts
 

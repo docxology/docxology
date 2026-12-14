@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "BevCyc - posit on primitive drivers of creatures"
 description: "BehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so th..."
-tags: ["bevcycpositprimitive"]
+tags: ["behavioral-cycle", "epigenetic-cycle", "action-sequence", "hierarchical-decomposition", "muscle-tension", "homeostasis"]
 domain: "Genetics & Biomedical"
 citation: "andrew djuwidja, Daniel Friedman (2025). *BevCyc - posit on primitive drivers of creatures*. Zenodo."
 doi: "10.5281/zenodo.14737075"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.14737076"
 
 ## Context
 
-This work addresses topics in **Genetics & Biomedical**: BevCycPositPrimitive.
+This work addresses topics in **Genetics & Biomedical**: Behavioral cycle, Epigenetic cycle, Action sequence, Hierarchical decomposition.
 
 ## Methods
 
@@ -25,7 +25,7 @@ Primary methods and techniques applied in this work:
 - **Hierarchical decomposition down to muscle tension %** — Nodes are decomposed hierarchically until they resolve to a muscle tension percentage at the lowest level.
 - **Shrinking $$$] / $$] / $] scaffold with interruption slots** — Experiments with a scaffold whose earlier nodes have more slots (L) for interruption or vision/theme injection than later ones.
 - **Worked sketch: cat food-seeking cycle (EpiFoodPlau) as ROS-style nodes** — Illustrates the idea with a cat morning routine of chained triplets (wake–roam–sleep, roam–hunt–roam) treated as ROS nodes with completion checkpoints.
-- **Proposed conversion node/table to robotics frameworks (BT, HTN, STRIPS)** — Suggests converting BevCycles to behavior trees, HTNs, motor primitives or STRIPS planning by adding a conversion node and table.
+- **Proposed conversion node/table to robotics frameworks (BT, HTN** — Suggests converting BevCycles to behavior trees, HTNs, motor primitives or STRIPS planning by adding a conversion node and table.
 
 ## Key Findings
 
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with BevCycPositPrimitive
+- Familiarity with Behavioral cycle, Epigenetic cycle, Action sequence
 - Background in Genetics & Biomedical fundamentals
 - Access to source repository: N/A
 

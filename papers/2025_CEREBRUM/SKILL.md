@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling"
 description: "This paper introduces Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling (CEREBRUM). CEREBRUM is a synthetic intelligence framework that integrates linguistic case systems with cognitive scientific principles to describe..."
-tags: ["cerebrum"]
+tags: ["cerebrum", "linguistic-case-systems", "model-declension", "active-inference", "category-theory", "intelligence-production"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2025). *CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling*. Zenodo."
 doi: "10.5281/zenodo.15170907"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.15170907"
 
 ## Context
 
-This work addresses topics in **Active Inference**: CEREBRUM.
+This work addresses topics in **Active Inference**: CEREBRUM, linguistic case systems, model declension, active inference.
 
 ## Methods
 
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with CEREBRUM
+- Familiarity with CEREBRUM, linguistic case systems, model declension
 - Background in Active Inference fundamentals
 - Access to source repository: ActiveInferenceInstitute/CEREBRUM
 

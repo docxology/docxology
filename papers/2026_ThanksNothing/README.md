@@ -20,8 +20,8 @@
 
 ## Methods
 
-- **Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models** — Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.
-- **Paired-exposure cohort protocol with stratum-preserving bootstrap intervals** — Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction.
+- **Source-notebook reconstruction paired with GNN/pymdp and Realizing** — Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.
+- **Paired-exposure cohort protocol with stratum-preserving bootstrap** — Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction.
 
 ## Key Findings
 

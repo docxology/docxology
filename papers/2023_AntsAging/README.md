@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`ants` · `aging` · `senescence` · `lifespan` · `caste` · `queen longevity` · `social insects` · `evolutionary biology`
+`Ants` · `Aging`
 
 ## Methods
 

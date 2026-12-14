@@ -196,7 +196,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Deterministic re-implementation of AutoScientists coordination mechanisms",
+      "name": "Deterministic re-implementation of AutoScientists coordination",
       "description": "Re-implements AutoScientists' mechanisms (confirmation, dead-end registry, effect-size ranking, reorganization, team partitioning) as individually switchable modules.",
       "evidence": "A deterministic, ablatable reference for the five AutoScientists coordination mechanisms, with every mechanism switchable via a single configuration object so its contribution can be isolated."
     },

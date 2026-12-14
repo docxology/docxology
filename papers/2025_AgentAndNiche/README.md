@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`William Blake` · `Marriage of Heaven and Hell` · `ecological psychology` · `Active Inference` · `Synergetics` · `contraries` · `predictive processing` · `Markov blankets` · `visionary epistemology` · `art-science synthesis`
+_No keywords recorded for this work._
 
 ## Methods
 
-- **Section-by-section dialogue between Blake's text and ecological-psychology prose** — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.
-- **Paraphrastic rewriting of Blake's lines in information-theoretic vocabulary** — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.
+- **Section-by-section dialogue between Blake's text** — The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.
+- **Paraphrastic rewriting of Blake's lines in information-theoretic** — Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.
 - **Self-declared speculative epistemic status** — The author labels the work's epistemic status 'Definitely Speculative & Claude 4.5-pilled', framing it as speculative rather than empirical.
 
 ## Key Findings

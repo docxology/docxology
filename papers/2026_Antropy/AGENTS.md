@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Decoupled spatial template extraction and typed outcome semantics, Replicated multidimensional synthetic benchmark and prospective inference protocol
+- Extracts methods: Decoupled spatial template extraction and typed outcome semantics, Replicated multidimensional synthetic benchmark and prospective
 - Identifies findings: Native spatial HDSE and row-major flattened sample entropy differ systematically because their template feature counts and extension geometries differ rather than merely reflecting flattening., Retaining distinct undefined and infinite outcome denominators prevents silent bias when extended template matches vanish on finite 3D arrays (such as 6x7x8 fields at p=1, r=1.5)., A prospective simulation across 18,432 whole-field estimator records and 6,912 decisions quantifies estimator availability separately from Holm-adjusted rejection power.
 - Maps contributions to Computational literature
 

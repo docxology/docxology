@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#ArtificialLife",
       "#Agency"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Persistence-linkage%20model%3A%20code%20and%20results%0A%0ACode%20and%20results%20for%20a%20minimal%20discrete%20Active%20Inference%20model%20comparing%20specified%2C%20learned%2C%20and%20persistence-linked%20preferences.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersistenceLinkageModel253.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersistenceLinkageModel253.html",
@@ -64,17 +64,22 @@
     },
     "platforms": {
       "bluesky": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences.\n\nhttps://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
-      "linkedin": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
+      "linkedin": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code.\n\nImplication: In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
       "mastodon": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
       "x": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences.\n\nhttps://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html"
     },
-    "post": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
+    "post": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code.\n\nImplication: In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
     "short_post": "Persistence-linkage model: code and results\n\nCode and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences.\n\nhttps://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html",
     "summary": "Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code."
   },
   "structured": {
     "domain_name": "Active Inference",
-    "findings": [],
+    "findings": [
+      "In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences.",
+      "At the same kappa with placement=none, persistence-linked preferences reached a mean lifetime of 85.704 steps (76.8% full runs), versus 57.654 for specified preferences.",
+      "The learned_int and learned_ext preference variants reached 92.942 and 87.620 mean steps in the boundary/full cell, between persistence-linked and specified performance.",
+      "Version 1.1 makes integrity zero absorbing and uninformative to both senses, counts only agents alive at the block, and resolves blocked-site ties with a dedicated seeded stream; expected free energy is cross-checked against pymdp 1.0.5."
+    ],
     "keywords": [
       "Active Inference",
       "Free Energy",
@@ -84,7 +89,12 @@
       "Simulation",
       "persistence linkage"
     ],
-    "methods": [],
+    "methods": [
+      "Minimal discrete Active Inference model implemented in NumPy — Minimal discrete Active Inference model implemented in NumPy, with expected free energy independently cross-checked against inferactively-pymdp 1.0.5.",
+      "Three-site world (nest, neutral site, and repair site) — Three-site world (nest, neutral site, and repair site) in which agents select policies over a fixed horizon; preferences are specified, computed from a six-step integrity forecast, learned from observations, or flat.",
+      "Controlled simulation grids — Controlled simulation grids: a 99-cell main grid, a 63-cell relink grid, and a 140-cell robustness grid, with 500 lifetimes per base cell and 300 per robustness or extension cell; block and relink interventions occur at step 21.",
+      "Validation and reproducibility — Validation and reproducibility: 12 regression tests, paired matched-control experiments, seeded tie-breaking, and a manifest recording environment, package versions, and SHA-256 digests."
+    ],
     "related_software": [],
     "type": "Paper"
   },

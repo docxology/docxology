@@ -40,5 +40,5 @@ Paper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html
 | Type | Paper |
 | Keywords | cognitive security; neologisms; 2020; NextGen Voices; science communication |
 | Findings | The catalog title links to a containing Science feature, not to a standalone article DOI.; Crossref identifies the linked DOI as 'Defining events: 2020 in hindsight'.; No standalone 'Disinforge' byline, abstract, or full text was located; the catalog does not invent them. |
-| Methods | — |
+| Methods | Containing-work catalog analysis linking the title Disinforge to — Containing-work catalog analysis linking the title Disinforge to the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904).; Publisher-page and Crossref verification of the containing feature's — Publisher-page and Crossref verification of the containing feature's authors, date, and citation boundary; no standalone article, byline, abstract, or full text was located. |
 | Related software | — |

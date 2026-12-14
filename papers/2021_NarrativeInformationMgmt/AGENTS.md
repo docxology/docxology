@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Synthesis of common features of information systems from KM-type literature, Exploratory domain studies in five fields sampled from coauthor experience, Cross-domain comparison of NIM features in the Discussion
+- Extracts methods: Synthesis of common features of information systems from, Exploratory domain studies in five fields sampled from, Cross-domain comparison of NIM features in the Discussion
 - Identifies findings: The paper defines Narrative Information Management as the design, use, implementation and study of systems that manage information to facilitate narrative sensemaking., Domain exploration surfaced four additional NIM features: communication, handling errors and inconsistency, managing trust signals, and social systems engineering and education., Managing information gaps was central in all fields considered, and the defining element of ancestry research.
 - Maps contributions to Cognitive Security literature
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:49:37Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -51,9 +51,12 @@
       "papers/2024_PaleolithicRockstars/images/highlight-3.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago"
     },
     "hashtags": [
-      "#GeneticsBiomedical"
+      "#GeneticsBiomedical",
+      "#Paleoanthropology",
+      "#PaleolithicArchaeology",
+      "#CognitiveSurprise"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Why%20Paleolithic%20Rockstars%20were%20both%20enigmatic%20and%20sporadic%3A%20A%20comment%20on%3A%20%E2%80%98Snakes%20and%20Ladders%E2%80%99%20in%20paleoanthropology%3A%20From%20cognitive%20surprise%20to%20skillfulness%20a%20million%20years%20ago%0A%0AWhy%20Paleolithic%20Rockstars%20were%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024WhyPaleolithicRockstarsWere043.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024WhyPaleolithicRockstarsWere043.html",
@@ -61,19 +64,34 @@
     },
     "platforms": {
       "bluesky": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were…\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
-      "linkedin": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
+      "linkedin": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain.\n\nImplication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
       "mastodon": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
       "x": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy…\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html"
     },
-    "post": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
+    "post": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain.\n\nImplication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
     "short_post": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nWhy Paleolithic Rockstars were…\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
     "summary": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain."
   },
   "structured": {
     "domain_name": "Genetics & Biomedical",
-    "findings": [],
-    "keywords": [],
-    "methods": [],
+    "findings": [
+      "The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.",
+      "Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.",
+      "No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results."
+    ],
+    "keywords": [
+      "paleoanthropology",
+      "Paleolithic archaeology",
+      "cognitive surprise",
+      "skillfulness",
+      "peer commentary",
+      "Physics of Life Reviews"
+    ],
+    "methods": [
+      "Short-form peer commentary in Physics of Life Reviews — A three-page comment (vol. 50, pp. 4-6, 2024) responding to Manrique, Friston, and Walker's 'Snakes and Ladders in paleoanthropology: From cognitive surprise to skillfulness a million years ago'.",
+      "Argument-level engagement with a free-energy account of Paleolithic — Takes up the target article's explanatory frame: cognitive surprise, the principle of stationary action, and a snakes-and-ladders pattern of appearances and disappearances of Paleolithic skills in the Early and Middle Pleistocene record.",
+      "Interpretive comment rather than a data paper — The work argues at the level of interpretation of the archaeological record; its contribution is the argument, not a new measurement program."
+    ],
     "related_software": [],
     "type": "Paper"
   },

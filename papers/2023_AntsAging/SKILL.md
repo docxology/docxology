@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Of Ants & Aging"
 description: "A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging.' The work examines the paradox of lifespan variation across castes in social insects, where queens can live decades while worker..."
-tags: ["ants", "aging", "senescence", "lifespan", "caste", "queen-longevity", "social-insects", "evolutionary-biology"]
+tags: ["ants", "aging"]
 domain: "Presentations & Media"
 citation: "Daniel Ari Friedman (2023). *Of Ants & Aging*. Presentation."
 doi: "10.5281/zenodo.7855581"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.7855581"
 
 ## Context
 
-This work addresses topics in **Presentations & Media**: ants, aging, senescence, lifespan.
+This work addresses topics in **Presentations & Media**: Ants, Aging.
 
 ## Methods
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with ants, aging, senescence
+- Familiarity with Ants, Aging
 - Background in Presentations & Media fundamentals
 - Access to source repository: N/A
 

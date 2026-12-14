@@ -20,11 +20,11 @@
 
 ## Methods
 
-- **Two-Layer Architecture separating shared infrastructure from project workspaces** — Describes a repository design where N independent research projects share infrastructure packages without coupling to each other.
-- **YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX rendering** — Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.
-- **Zero-Mock testing policy with 90% project and 60% infrastructure coverage gates** — Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.
+- **Two-Layer Architecture separating shared infrastructure from project** — Describes a repository design where N independent research projects share infrastructure packages without coupling to each other.
+- **YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX** — Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.
+- **Zero-Mock testing policy with 90% project and 60%** — Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.
 - **Feature comparison against nine peer tools across fourteen dimensions** — Compares template/ with workflow managers, literate-programming systems, DVC, Overleaf and OpenAI Prism on enforcement features.
-- **Multi-project pipeline runs measuring coverage, timing, integrity and watermarking** — Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings.
+- **Multi-project pipeline runs measuring coverage, timing, integrity and** — Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings.
 
 ## Key Findings
 

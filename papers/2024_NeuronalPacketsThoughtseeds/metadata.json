@@ -34,11 +34,31 @@
     "thoughtseeds",
     "Active Inference",
     "neuronal packets",
-    "Global Workspace",
-    "meditation"
+    "Global Workspace"
   ],
-  "methods": [],
-  "key_findings": [],
+  "methods": [
+    {
+      "name": "Theoretical framework integrating evolutionary theory, neuronal",
+      "description": "Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.",
+      "evidence": "https://arxiv.org/abs/2408.15982"
+    },
+    {
+      "name": "Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains",
+      "description": "Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.",
+      "evidence": "https://arxiv.org/abs/2408.15982"
+    },
+    {
+      "name": "Formalizes thoughtseed dynamics with a mathematical framework grounded",
+      "description": "Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,.",
+      "evidence": "https://arxiv.org/abs/2408.15982"
+    }
+  ],
+  "key_findings": [
+    "Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.",
+    "Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.",
+    "Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.",
+    "Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms."
+  ],
   "related_papers": [
     "2025_Thoughtseeds",
     "2026_FocusedAttentionMeditation"
@@ -57,8 +77,14 @@
     "notes": "Link-only catalog record; full text is hosted at arXiv under non-exclusive distribution terms."
   },
   "checked_at": "2026-12-08T16:45:00Z",
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted",
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "abstract",
+    "evidence": [
+      "https://arxiv.org/abs/2408.15982"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

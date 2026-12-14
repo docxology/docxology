@@ -62,7 +62,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Snowball citation-tracking review of combinatorial requirements frameworks",
+      "name": "Snowball citation-tracking review of combinatorial requirements",
       "description": "Starting from well-known frameworks (CIA triad, McCumber Cube, DoDAF), manual citation tracking identified antecedent and derived frameworks; 41 were included as of August 2023.",
       "evidence": "An exploratory, literature-based “snowballing” method was employed to capture the most relevant combinatorial frameworks for information systems, based upon citations and in-text mentions."
     },

@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Capstone static decode and bounded Unicorn emulation to typed observations, Dual-backend GNN specification in pymdp and native Julia/RxInfer
+- Extracts methods: Capstone static decode and bounded Unicorn emulation to, Dual-backend GNN specification in pymdp and native Julia/RxInfer
 - Identifies findings: In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation., For the normalized categorical tree model, the native Julia/RxInfer Bethe free energy matches the exact scaled-forward negative log evidence, and stepwise register/flag checks agree across 4 of 4 steps and 12 of 12 modeled flag comparisons., Under the fixed informative likelihood over the 10-fixture corpus, the memoryless per-step decoder outperforms the temporal filter, whereas temporal filtering shows advantages only under synthetic observation ambiguity; the quotient benchmark spans 64 transformation families and 4,096 rows.
 - Maps contributions to Computational literature
 

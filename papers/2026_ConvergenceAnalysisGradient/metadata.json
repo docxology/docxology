@@ -327,12 +327,12 @@
       "evidence": "so the distance to the minimizer contracts by 𝜌(𝛼) = |1 −𝛼| per iteration whenever 𝜌< 1."
     },
     {
-      "name": "Stability grid (8 starts × 6 step sizes) and dimensional scaling benchmark",
+      "name": "Stability grid (8 starts × 6 step sizes)",
       "description": "Evaluates accuracy over 48 start/step-size combinations and separately times gradient_descent() on identity-Hessian quadratics of increasing dimension.",
       "evidence": "To validate robustness, the optimizer is exercised across a grid of 8 starting points and 6 step sizes, producing 48 total evaluations."
     },
     {
-      "name": "Zero-mock test suite with ≥90% coverage gate and variable-injected manuscript",
+      "name": "Zero-mock test suite with ≥90% coverage gate and",
       "description": "Tests src/ without mocks under a CI coverage gate; results are injected into the manuscript from the analysis CSV via placeholders.",
       "evidence": "The GitHub Actions CI workflow enforces a mandatory >=90% statement coverage gate on projects/temp lates/template_code_project/src/ prior to treating the project as build-green."
     }

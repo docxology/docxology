@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`William Blake` · `Buckminster Fuller` · `comprehensivity` · `design science` · `prophetic vision` · `art-science synthesis` · `52 Living Ideas` · `juxtaposition`
+`William Blake` · `Buckminster Fuller` · `Comprehensivity`
 
 ## Methods
 
 - **Slide-by-slide juxtaposition of Blake and Fuller images and texts** — Each slide places images and texts related to Blake alongside those related to Fuller to surface concordances, points of contact and provocative connections.
-- **Thematic comparison across topics (symmetry, fourfold vision, faith, etc.)** — The deck is organized into themed pages such as Life & Times, Symmetries, Four-fold Vision, Negations & Contradictions, World-View and Faith.
+- **Thematic comparison across topics (symmetry, fourfold vision, faith** — The deck is organized into themed pages such as Life & Times, Symmetries, Four-fold Vision, Negations & Contradictions, World-View and Faith.
 - **Quotation of primary sources (Blake's plates; Fuller's Synergetics)** — Quotes primary texts such as Jerusalem and The Marriage of Heaven and Hell for Blake and numbered Synergetics passages for Fuller.
 
 ## Key Findings

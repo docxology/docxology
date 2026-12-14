@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379"
 description: "Digital Twins are useful enough to be dangerous. US Government Agency interest in funding and facilitating research, development, engineering, and implementation of Digital Twins (alongside factors related to their safe implementation) is therefore b..."
-tags: ["digital-twins", "active-inference", "generative-models", "predictive-processing", "cyber-physical-systems", "simulation"]
+tags: ["digitaltwins"]
 domain: "Cognitive Security"
 citation: "RJ Cordes (2024). *Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379*. Zenodo."
 doi: "10.5281/zenodo.13273681"
@@ -14,13 +14,16 @@ doi: "10.5281/zenodo.13273681"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: digital twins, Active Inference, generative models, predictive processing.
+This work addresses topics in **Cognitive Security**: DigitalTwins.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Structured policy comment** — Structured policy comment: submittal letter and contributing organizations, three background sections (information twins as time-tested prior art; the model-reality-specification gap; Digital Twins as a threat surface), and summary recommendations mapped to the RFI's data-management, trustworthiness, standardization, responsible-use, workforce, commercial and sustainability topics.
+- **Cross-disciplinary synthesis across business, operations, legal** — Cross-disciplinary synthesis across business, operations, legal, technical and social (BOLTS) domains, drawing on control theory, cybernetics, model-based systems engineering, library and reference management, cognitive security, standards, and mechanism, market and institution design.
+- **Argument by analogy from decades of information-twin practice** — Argument by analogy from decades of information-twin practice in aeronautics, robotics, finance, governance, military command and control, library science and logistics to identify transferable vulnerabilities, exploits and remedies.
+- **Recommendation development rather than empirical testing** — Recommendation development rather than empirical testing: numbered recommendations (CVE-style pattern databases, common data and reference management as critical infrastructure, initial and assured provisioning, cognitive-security parity) derived from the background analysis.
 
 ## Key Findings
 
@@ -51,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with digital twins, Active Inference, generative models
+- Familiarity with DigitalTwins
 - Background in Cognitive Security fundamentals
 - Access to source repository: N/A
 
@@ -60,5 +63,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.13273681`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

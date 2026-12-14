@@ -2,6 +2,6 @@ Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computa
 
 Three-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.
 
-The paper's stated implications are documented in the linked work.
+Implication: Expert-meditator simulations show 49% lower free energy during breath focus.
 
 Paper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html

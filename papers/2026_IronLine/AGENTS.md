@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Deterministic Python evaluator (iron-line CLI) over strict typed, Canonical sorted-key JSON SHA-256 identity binds the full, Per-episode comparison of measured restoration time and recovery-point
+- Identifies findings: In the synthetic teaching declaration, an earlier episode restoring in 2,400 s against a 1,800 s limit (+600 s) is a target miss, while a later 1,200 s restoration (-600 s) with a 600 s recovery-point gap (-300 s) is within declared targets., Precedence retains contrary evidence: an old episode with a failed manifest and a missing reference stays target-missed while carrying both aged and missing-material flags., Boundary tests treat measurements equal to their limits as within targets, an episode exactly at the 30-day window as within and 31 days as aged; future or identity-mismatched episodes are inapplicable but remain visible.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

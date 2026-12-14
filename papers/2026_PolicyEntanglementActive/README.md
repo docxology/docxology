@@ -19,10 +19,10 @@
 ## Methods
 
 - **Coupling-parameter deformation of the independent policy posterior** — Multi-stream policy posteriors are deformed away from the mean-field product by a scalar coupling strength plus compatibility and preference potentials.
-- **Lean 4 formalization: Mathlib proof of the central identity plus stock-Lean boundary** — MathlibProofs machine-checks the S01 free-energy identity with an axiom audit and negative controls; a stock-Lean fragment exposes a 21-row theorem surface as typed contracts.
+- **Lean 4 formalization: Mathlib proof of the central** — MathlibProofs machine-checks the S01 free-energy identity with an axiom audit and negative controls; a stock-Lean fragment exposes a 21-row theorem surface as typed contracts.
 - **pymdp/NumPy POMDP simulations of coupled policy ensembles** — Simulations sweep coupled ensembles, run short and long rollouts, check the projection identity, and produce free-energy, entropy, total-correlation, robustness, and adversarial sidecars.
 - **Interval brackets on Float residuals for the K=2 decomposition sweep** — Conservative interval brackets check that Float-pipeline residuals fall within a widened high-precision envelope, without counting this as a proof.
-- **Claim-strength ledger separating exact, parametric, numerical, and analogical claims** — Connections to prior frameworks are tagged as exact recoveries, parameterized embeddings, numerical witnesses, or structural analogies.
+- **Claim-strength ledger separating exact, parametric, numerical,** — Connections to prior frameworks are tagged as exact recoveries, parameterized embeddings, numerical witnesses, or structural analogies.
 
 ## Key Findings
 

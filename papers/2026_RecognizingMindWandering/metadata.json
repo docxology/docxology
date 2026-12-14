@@ -36,8 +36,29 @@
     "mind wandering",
     "meta-awareness"
   ],
-  "methods": [],
-  "key_findings": [],
+  "methods": [
+    {
+      "name": "Computational phenomenology combining Buddhist analyses of mind and",
+      "description": "Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.",
+      "evidence": "https://arxiv.org/abs/2607.14833v2"
+    },
+    {
+      "name": "Three-layer architecture in which thoughtseeds are inferred from",
+      "description": "Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.",
+      "evidence": "https://arxiv.org/abs/2607.14833v2"
+    },
+    {
+      "name": "A separate graded monitor supports discrete recognition of",
+      "description": "A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks.",
+      "evidence": "https://arxiv.org/abs/2607.14833v2"
+    }
+  ],
+  "key_findings": [
+    "Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.",
+    "Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.",
+    "Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.",
+    "Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse."
+  ],
   "related_papers": [
     "2026_FocusedAttentionMeditation",
     "2025_Thoughtseeds"
@@ -60,8 +81,14 @@
     "notes": "The catalog synopsis describes a simulation. Methods and findings require review of the full preprint."
   },
   "checked_at": "2026-12-12",
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted",
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "content_completion": {
+    "status": "verified",
+    "source": "abstract",
+    "evidence": [
+      "https://arxiv.org/abs/2607.14833v2"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

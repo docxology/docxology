@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Slide-by-slide juxtaposition of Blake and Fuller images and texts, Thematic comparison across topics (symmetry, fourfold vision, faith, etc.), Quotation of primary sources (Blake's plates; Fuller's Synergetics)
+- Extracts methods: Slide-by-slide juxtaposition of Blake and Fuller images and texts, Thematic comparison across topics (symmetry, fourfold vision, faith, Quotation of primary sources (Blake's plates; Fuller's Synergetics)
 - Identifies findings: The author concludes there are complex similarities, divergences and resonances between Blake and Fuller, open to multiple perspectives., The deck proposes both used logical paradigms distinguishing Negation (not-A) from Contradiction (complement-to-A)., The deck suggests both find resonance with modern trends including 4EA cognitive science and Active Inference.
 - Maps contributions to Art & Synergetics literature
 

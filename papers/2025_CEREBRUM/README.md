@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`CEREBRUM` · `linguistic case systems` · `model declension` · `active inference` · `category theory` · `intelligence production`
 
 ## Methods
 

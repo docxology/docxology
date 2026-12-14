@@ -37,7 +37,7 @@
   ],
   "methods": [
     {
-      "name": "Field collection of Pogonomyrmex barbatus workers in five task/age groups",
+      "name": "Field collection of Pogonomyrmex barbatus workers in five",
       "description": "Workers from mature colonies near Rodeo, New Mexico were sorted into callows, brood workers, nest maintenance workers, patrollers, and foragers.",
       "evidence": "Workers were designated as belonging to one of five groups: callows, brood workers, nest maintenance, patrollers or foragers, defined as in previous work [58,60]."
     },
@@ -57,7 +57,7 @@
       "evidence": "To standardize foraging expression, elongation factor 1a (64 bp) was used as a con- trol for each cDNA replicate."
     },
     {
-      "name": "Mixed-model ANOVAs and sinusoidal contrast analysis of forager expression",
+      "name": "Mixed-model ANOVAs and sinusoidal contrast analysis of forager",
       "description": "Expression over time was tested with mixed-model ANOVAs, and forager patterns were compared to a sinusoid approximating daily foraging activity.",
       "evidence": "The expression pattern of foragers was compared with a generalized sinusoidal curve that approximates the daily foraging activity rhythms of harvester ant foragers in the field"
     }

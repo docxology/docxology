@@ -21,9 +21,9 @@ This work addresses topics in **Computational**: active inference, governance, a
 Primary methods and techniques applied in this work:
 
 - **Three-stage read: intake, tag-intersection matching, status projection** — Self-declared observations are normalized fail-closed, matched to growth records whose tags intersect the attempt's tags, then projected into present/missing/stale marker surfaces.
-- **Formal definitions of growth records, freshness windows and aggregation** — Defines growth records, cultivation attempts, freshness relative to a review date and window, a finding rule, and an aggregation rule over four statuses.
+- **Formal definitions of growth records, freshness windows and** — Defines growth records, cultivation attempts, freshness relative to a review date and window, a finding rule, and an aggregation rule over four statuses.
 - **Lexical counter-signal staging of certification/credential language** — Observations labeled with certification, credential or resume language are set aside with a note and not counted toward any marker surface.
-- **Canonical serialization pinned by SHA-256 digests (pure stdlib package)** — Each read is a pure function of attempt, registry and review config, serialized canonically and pinned by a SHA-256 digest of reading and registry.
+- **Canonical serialization pinned by SHA-256 digests (pure stdlib** — Each read is a pure function of attempt, registry and review config, serialized canonically and pinned by a SHA-256 digest of reading and registry.
 
 ## Key Findings
 

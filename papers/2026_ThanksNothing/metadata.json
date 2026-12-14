@@ -102,12 +102,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Source-notebook reconstruction paired with GNN/pymdp and Realizing Emptiness models",
+      "name": "Source-notebook reconstruction paired with GNN/pymdp and Realizing",
       "description": "Reconstructs prior gratitude and Yarbus gaze notebooks alongside pinned GNN (v4.1.0) and Realizing Emptiness (v3.0.0) finite categorical experiments with controlled counterfactual and missing-observation protocols.",
       "evidence": "Every new categorical model and experimental design is admitted through packaged Generalized Notation Notation (GNN) declarations. The imported GNN version is 4.1.0"
     },
     {
-      "name": "Paired-exposure cohort protocol with stratum-preserving bootstrap intervals",
+      "name": "Paired-exposure cohort protocol with stratum-preserving bootstrap",
       "description": "Evaluates 5,120 independent agent-world units (1,024 per stratum across 5 world strata) across four paired replay/valuation arms and separates training, optimism readout, and independent Brier/log-loss prediction.",
       "evidence": "The corrected recall study contains 5120 independent agent-world units: 1024 replicates in each of 5 fixed world strata. Each unit receives the same environmental exposures under 4 paired conditions."
     }

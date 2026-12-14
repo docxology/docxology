@@ -40,7 +40,7 @@
       "evidence": "we unpack the notion of shared goals in a social group by appealing to the construct of protention (or real-time, implicit anticipation) in Husserlian phenomenology."
     },
     {
-      "name": "Polynomial-functor formalization of agent boundaries and generative models",
+      "name": "Polynomial-functor formalization of agent boundaries and generative",
       "description": "Represents agents' Markov blankets as polynomial functors with stochastic feedback, using tensors and hom polynomials to model multi-agent prediction.",
       "evidence": "By using tools from category theory, namely, polynomial morphisms and hom polynomials, we are able to design agent architectures that implement a form of recursive cognition and prediction of other agents’ actions and environmental responses."
     },

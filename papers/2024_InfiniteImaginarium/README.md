@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`epistemic tempos` · `knowledge production` · `creative exploration` · `way finding` · `imagination` · `operational frameworks`
+`Active Inference` · `Dark Imaginarium` · `Epistemic value` · `Pragmatic value`
 
 ## Methods
 

@@ -101,12 +101,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Source-bound SUO-KIF ontology inspection and FOL theorem prover integration",
+      "name": "Source-bound SUO-KIF ontology inspection and FOL theorem prover",
       "description": "Connects SUMO SUO-KIF axioms and Sigma KEE / E and Vampire first-order logic runs to explicit provenance records distinguishing documentation assertions from active logical formulas.",
       "evidence": "Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence."
     },
     {
-      "name": "Shared finite witness bridging ontology, Lean formalization, and numerical simulation",
+      "name": "Shared finite witness bridging ontology, Lean formalization, and",
       "description": "Binds one explicitly specified probability model across SUO-KIF expressions, pinned FEP_Formal Lean statements, exact finite arithmetic checks, and permutation/rescaling controls.",
       "evidence": "One shared finite witness connects selected ontology expressions to probability models, numerical evaluation, pinned FEP_Formal Lean statements and synthetic observation histories."
     }

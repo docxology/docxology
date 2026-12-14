@@ -13,7 +13,7 @@ Active Computeference: Bayesian Generative Models of the Computer Stack
 
 Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.
 
-The paper's stated implications are documented in the linked work.
+Implication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
 ```
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.h
 | Domain | Computational |
 | Type | Paper |
 | Keywords | active inference; Generalized Notation Notation; computer systems; Bayesian modeling; reproducibility |
-| Findings | — |
-| Methods | — |
+| Findings | The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.; The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.; In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.; In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748. |
+| Methods | Source admission and audit of a declared GNN portfolio — Source admission and audit of a declared GNN portfolio: 30 ComputingStackComponentModel bundles, each pairing a GNN document, exact sidecar, supported family adapter, observation contract and parameter axes, with five evidence classes (native semantics, source notation, projection/composition, retained assessment, execution custody) kept separate.; Executable analytic evaluation of the admitted laws — Executable analytic evaluation of the admitted laws - scalar and contextual Beta-Bernoulli rates, Gaussian mean, categorical HMM, scalar linear-Gaussian state space, and controlled categorical policy scoring - against independent references (exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning, bounded policy sums).; Joint composition through a versioned frontend — Joint composition through a versioned frontend: a 60-rate independent product at two observation indices, a finite shared-regime selector with posterior weights, canonical max-centred log-weight probabilities, and separate Float64 projection-availability checks.; Witnessed validation and qualification — Witnessed validation and qualification: 496 calls with 393 completed results and 103 expected refusals against 5,071 scalar entries, a dedicated-VM assessment of 30 profiles and 5 cross-layer compositions, and a TCP-retransmission replication with fixed forecast, Brier score and per-topology error limits. |
 | Related software | — |

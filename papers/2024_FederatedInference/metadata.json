@@ -61,12 +61,12 @@
       "evidence": "In this generative model, there are four factors corresponding to the allocentric position (location) of the subject, whether the subject is close or near (proximity), whether the subject is friendly or not (pose) and where the agent is currently looking (gaze)."
     },
     {
-      "name": "With/without-communication comparison via zero-precision auditory mappings",
+      "name": "With/without-communication comparison via zero-precision auditory",
       "description": "Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognise auditory cues.",
       "evidence": "we compare belief updating with and without communication, where communication is suppressed by reducing the precision of the auditory likelihood mappings to zero."
     },
     {
-      "name": "Active learning of Dirichlet counts and structure learning via Bayesian model reduction",
+      "name": "Active learning of Dirichlet counts and structure learning",
       "description": "Language acquisition uses accumulation of Dirichlet counts; emergence uses structure learning updating priors over Dirichlet counts with Bayesian model reduction.",
       "evidence": "This emergence rests upon structure learning, in which priors over the Dirichlet counts of likelihood tensors are updated to minimise expected free energy. The ensuing active (Bayesian) model selection uses Bayesian model reduction"
     },

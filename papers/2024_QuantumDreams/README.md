@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`quantum mechanics` · `art` · `phenomenology` · `Active Inference` · `visual analysis` · `symbolism` · `Morse code`
+`Active Inference` · `Free Energy Principle` · `Baseball`
 
 ## Methods
 

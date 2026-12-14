@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/agentic_os_security",
     "full_text": "https://docxology.github.io/media/papers/2026_AgenticSecurityOperating/full_text.md",
@@ -103,8 +103,8 @@
     ],
     "methods": [
       "Evaluation of 24 OS candidates against 9 security properties — Qubes, NixOS, hardened desktops, server platforms, privacy systems, non-Linux comparators and offensive distros are each judged on nine properties.",
-      "Document-based analysis with no penetration testing and no numeric scores — Judgments draw on documented designs, advisories, and primary incident reports; the review explicitly avoids testing and composite scores.",
-      "Deterministic candidate-property and defensive-stack matrices from pinned data — A companion codebase encodes the 24x9 stance matrix (strong/partial/weak/n_a) and a 24-candidate x 8-mitigation-class matrix, regenerated reproducibly.",
+      "Document-based analysis with no penetration testing and no — Judgments draw on documented designs, advisories, and primary incident reports; the review explicitly avoids testing and composite scores.",
+      "Deterministic candidate-property and defensive-stack matrices — A companion codebase encodes the 24x9 stance matrix (strong/partial/weak/n_a) and a 24-candidate x 8-mitigation-class matrix, regenerated reproducibly.",
       "Two-path threat model: exploitation versus authorized misuse — Frames threats by the authority a component already holds, grounded in a 2024-2026 incident record (NCSC, Anthropic, AISI, OpenAI, DARPA AIxCC).",
       "Harness-neutral skill library with conformance tests — Review concepts (stance evaluation, authority ladder, delegation bound, invariants, incident taxonomy) ship as SKILL.md files indexed by a registry."
     ],

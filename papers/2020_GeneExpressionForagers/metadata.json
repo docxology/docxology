@@ -45,7 +45,7 @@
       "evidence": "Thirty principal component dimensions were retained for the LDA, with colony used as a stratifying factor."
     },
     {
-      "name": "WGCNA signed coexpression network with iterative module-density filtering",
+      "name": "WGCNA signed coexpression network with iterative module-density",
       "description": "Coexpression modules were built in the R WGCNA library and iteratively filtered to retain densely interconnected modules, leaving 7085 genes.",
       "evidence": "WGCNA was performed as described, in the R WGCNA library43,65–67. Signed Pearson correlations were computed for all gene–gene pairs to generate a symmetric correlation matrix"
     },

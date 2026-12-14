@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Editorial synthesis of four JoVE entomology protocol articles
+- Extracts methods: Editorial synthesis of four JoVE entomology protocol articles, Comparative analysis of laboratory and field constraints across
 - Identifies findings: The editorial highlights that Topitzhofer et al.'s pollen pipeline relies on passive mesh collection and low-cost visual identification rather than electron microscopy or metabarcoding., It notes that Fine et al. and Nogueira et al. address colony-level scaling challenges for eusocial insect study in different ways: queen fecundity assays and large-scale leaf-cutter rearing., The authors suggest video presentation of methods may increase their adoptability, proficiency, and reproducibility globally.
 - Maps contributions to Entomology literature
 

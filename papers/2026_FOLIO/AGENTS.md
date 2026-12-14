@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Local-first inquiry-object library, Exact-quotation replay and verified-absence checks, Synthetic workload benchmarks and reproducibility supplements
+- Identifies findings: FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review., Its replay checks cover both present quotations and verified-absent records., The preprint supplies synthetic workload benchmarks and reproducibility supplements for the local-first implementation.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

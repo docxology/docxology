@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
+- Extracts methods: Structured policy comment, Cross-disciplinary synthesis across business, operations, legal, Argument by analogy from decades of information-twin practice
 - Identifies findings: The submitters argue Digital Twins are not conceptually new, so lessons on vulnerabilities, exploits and remedies from control theory and cybernetics can be reused., They argue a Digital Twin can never perfectly map its physical counterpart and that the cyber-physical gap inevitably grows over time., They argue the functional surface of a cyber-physical system is essentially indistinguishable from its threat surface.
 - Maps contributions to Cognitive Security literature
 

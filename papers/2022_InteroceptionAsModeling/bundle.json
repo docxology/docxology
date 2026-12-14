@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T21:53:26Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2022_InteroceptionAsModeling/full_text.md",
@@ -51,7 +51,10 @@
       "papers/2022_InteroceptionAsModeling/images/highlight-3.webp": "Figure from Interoception as modeling, allostasis as control"
     },
     "hashtags": [
-      "#ActiveInference"
+      "#ActiveInference",
+      "#Interoception",
+      "#Allostasis",
+      "#StochasticOptimalControl"
     ],
     "implications": "Implication: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.",
     "intents": {
@@ -78,7 +81,14 @@
       "Sennesh states that normalizing to probability densities gives a common currency, so the model needs no separate reward currency.",
       "Sennesh notes whether interoception is predictively coded below the neck remains an open empirical question."
     ],
-    "keywords": [],
+    "keywords": [
+      "interoception",
+      "allostasis",
+      "stochastic optimal control",
+      "active inference",
+      "affordance competition",
+      "predictive coding"
+    ],
     "methods": [
       "Transcripts of ActInf Livestream #050 sessions (50.0, 50.1, 50.2) — Records three Active Inference Institute livestream discussions (Oct-Nov 2022) of the Biological Psychology paper 'Interoception as modeling, allostasis as control'.",
       "Background walkthrough by Friedman and Tickles (50.0) — In 50.0 the hosts reviewed the paper's big questions, aims, abstract and roadmap before later sessions with authors.",

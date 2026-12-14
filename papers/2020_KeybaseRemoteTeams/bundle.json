@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:10:09Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -56,7 +56,7 @@
       "#RemoteWork",
       "#EncryptedChat"
     ],
-    "implications": "Implication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.",
+    "implications": "Implication: Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=How%20to%20use%20Keybase%20for%20remote%20teams%0A%0AA%202020%20Udemy%20course%20created%20by%20Remotor%20Consulting%20with%20Daniel%20A%20Friedman%20as%20primary%20lecturer%2C%20introducing%20Keybase%20through%20mobile%20and%20desktop%20walkthroughs.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020HowUseKeybaseRemote087.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020HowUseKeybaseRemote087.html",
@@ -64,19 +64,21 @@
     },
     "platforms": {
       "bluesky": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nhttps://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
-      "linkedin": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nImplication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+      "linkedin": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nImplication: Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
       "mastodon": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
       "x": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nhttps://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html"
     },
-    "post": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nImplication: The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
+    "post": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nImplication: Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.\n\nPaper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
     "short_post": "How to use Keybase for remote teams\n\nA 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.\n\nhttps://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html",
     "summary": "A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs."
   },
   "structured": {
     "domain_name": "Media & Teaching",
     "findings": [
-      "The archived course introduces Keybase through five lectures and simultaneous mobile/desktop walkthroughs.",
-      "The catalog links the archived public course page; course media is not redistributed."
+      "Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.",
+      "The dual-device walkthrough shows the platform's core operations on mobile and desktop in parallel.",
+      "Lecture 1 positions Keybase historically and by comparison with other platforms.",
+      "The course is introductory and demonstration-based rather than an evaluation of the platform."
     ],
     "keywords": [
       "Keybase",
@@ -86,7 +88,11 @@
       "cryptocurrency",
       "Udemy"
     ],
-    "methods": [],
+    "methods": [
+      "Five-lecture introductory course — Lecture 1 introduces the Keybase platform and its history; lectures 2-5 are video walkthroughs of the software.",
+      "Simultaneous mobile and desktop video walkthroughs — Each walkthrough runs the mobile and desktop versions of Keybase side by side, so the same operations are demonstrated on both.",
+      "Student use-case solicitation for future course versions — Invites students to submit real-world use cases for inclusion in future versions of the course."
+    ],
     "related_software": [],
     "type": "Course"
   },

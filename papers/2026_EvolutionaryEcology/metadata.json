@@ -88,12 +88,12 @@
   "checked_at": "2026-12-07T22:00:00Z",
   "methods": [
     {
-      "name": "Finite GNN active-inference agents paired with separate reproductive laws",
+      "name": "Finite GNN active-inference agents paired with separate reproductive",
       "description": "Authors agent inference models in Generalized Notation Notation (GNN) while evaluating reproductive output, transmission, and environmental updates separately across nine classical evolutionary ecology settings.",
       "evidence": "Each model whose inference is reported is authored as a Generalized Notation Notation (GNN) file. Each classical law is then studied in a setting where it can be computed exactly"
     },
     {
-      "name": "Multi-method verification across exact laws, Lean 4 proofs, and held-out mouse foraging",
+      "name": "Multi-method verification across exact laws, Lean 4 proofs",
       "description": "Combines exact enumeration, analytical identities, machine-checked Lean proofs, controlled simulations, and leaving-rule evaluation on public mouse patch-foraging sessions.",
       "evidence": "The evidence across these 9 settings comes from analytical identities, machine-checked Lean proofs of selected results, exact enumeration and controlled simulation."
     }

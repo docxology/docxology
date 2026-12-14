@@ -62,7 +62,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Synthesis of FEP/Active Inference narrative work with Systems Engineering",
+      "name": "Synthesis of FEP/Active Inference narrative work with Systems",
       "description": "The authors combine the FEP-ActInf-Narrative literature with Systems Engineering to begin formalizing Remote Team formation and lifecycle management.",
       "evidence": "Here we bring the FEP-ActInf-Narrative nexus together with the applied approach of Systems Engineering (SE), to begin the work of formalizing the processes of RT formation and lifecycle management."
     },
@@ -77,7 +77,7 @@
       "evidence": "We use the concept of a Markov Blanket (MB, see Definitions) and communicating systems to define a team as the set of human and non-human agents that share a specific informational niche (Figure 4)."
     },
     {
-      "name": "ONFT (Ontologies, Narratives, Formal documents, Tools) application framework",
+      "name": "ONFT (Ontologies, Narratives, Formal documents, Tools) application",
       "description": "The ONFT framework organizes proposed applications of Active Inference to Remote Team communication design.",
       "evidence": "Here we use the framework of ONFT to highlight specific areas where ActInf could be applied:"
     },

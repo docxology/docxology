@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: See paper
+- Extracts methods: Three-level hierarchical Active Inference model of focused attention, Thoughtseed agents as transient Markov blankets coupled to, Simulation sweep over biologically plausible parameters
+- Identifies findings: Expert-meditator simulations show 49% lower free energy during breath focus., Simulated expert meditators show suppressed DMN activity (0.18 vs. 0.31)., Experts recover from distraction faster in the simulations.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
@@ -37,7 +37,7 @@
 | Source | Agent | Action | Status |
 |--------|-------|--------|--------|
 | Metadata | ARCHIVIST | Cataloged metadata | ✅ |
-| Metadata | RESEARCHER | Extracted methods/findings | ⏳ not yet summarized |
+| Metadata | RESEARCHER | Extracted methods/findings | ✅ |
 | Metadata | EDUCATOR | Generated documentation | ✅ |
 
 ## Cross-References

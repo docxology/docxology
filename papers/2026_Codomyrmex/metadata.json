@@ -130,7 +130,7 @@
       "evidence": "Budget, effective local hazard, trust credit, and proposal completeness form a bounded weighted score, subject to explicit hard overrides and EXECUTE/HOLD/REFUSE routing."
     },
     {
-      "name": "Stigmergic signal field with FAILURE and RISK pressure at target locations",
+      "name": "Stigmergic signal field with FAILURE and RISK pressure",
       "description": "Reported failures and prospective risks are stored separately in a process-local field, and the gate uses their maximum as the local hazard.",
       "evidence": "Reported FAILURE and prospective RISK remain separately inspectable but jointly constrain the gate through their maximum"
     },
@@ -140,7 +140,7 @@
       "evidence": "Tests use real subsystem instances to establish same-target inhibition, cross-target isolation, linear decay recovery, score bounds, trust updates, and interface behavior."
     },
     {
-      "name": "Paired deterministic replay of same-target vs. unrelated-target proposals",
+      "name": "Paired deterministic replay of same-target vs. unrelated-target",
       "description": "Identical proposals are evaluated with and without a reported failure at the target location to test failure-to-gate coupling.",
       "evidence": "The checked-in paired test submits identical proposals under identical agent, budget, completeness, and falsification state, varying only whether the target location has a reported failed outcome."
     }

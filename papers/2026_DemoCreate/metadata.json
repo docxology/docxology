@@ -75,7 +75,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Declarative Demo schema of typed Actions and narration Chunks (JSON/YAML)",
+      "name": "Declarative Demo schema of typed Actions and narration",
       "description": "Represents a demo as a validated value of scenes, narration chunks and typed actions that round-trips losslessly through JSON and YAML; rendering is a pure function of it.",
       "evidence": "A Demo owns an ordered list of Scene objects. Each Scene declares a SceneKind — one of codebase, website, terminal, or slide — which selects the capture and render strategy for that chapter"
     },

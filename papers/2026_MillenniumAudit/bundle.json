@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/millennium_audit",
     "full_text": "https://docxology.github.io/media/papers/2026_MillenniumAudit/full_text.md",
@@ -84,7 +84,9 @@
       "millennium-prize-problems",
       "claim-audit",
       "adversarial-review",
-      "evidence-first"
+      "evidence-first",
+      "hilbert-polya",
+      "proof-assistant-forensics"
     ],
     "methods": [
       "Pinned-package source and theorem-statement audit — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing"
 description: "This report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems. The proposed system integrates updatable profiles, intelligent processing prompts, and a dynamic rep..."
-tags: ["nsf-reporting", "postdoctoral-research", "synthetic-intelligence", "automated-reporting", "research-dissemination", "prompt-engineering"]
+tags: ["postdoctoral-reporting", "national-science-foundation", "generative-intelligence", "prompt-engineering", "synthetic-intelligence", "dynamic-reporting"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2023). *Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing*. Zenodo."
 doi: "10.5281/zenodo.10160656"
@@ -14,13 +14,16 @@ doi: "10.5281/zenodo.10160656"
 
 ## Context
 
-This work addresses topics in **Computational**: NSF reporting, postdoctoral research, synthetic intelligence, automated reporting.
+This work addresses topics in **Computational**: Postdoctoral reporting, National Science Foundation, Generative intelligence, Prompt engineering.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Updatable postdoc profiles as the system's data layer** — The proposed system has postdocs supply structured and unstructured data on deliverables, research progress, insights and collaborations, optionally including social media and websites for a comprehensive digital footprint.
+- **Prompt-engineered normalization of report content** — Prompt engineering and synthetic intelligence approaches reformat and standardize submissions without distorting factual content, for example converting publication details into bullet points.
+- **Dynamic, multi-format real-time reporting system** — A dynamic reporting component generates real-time, evolving reports that can be adapted in length, language, genre and media form, including imagery, video and augmented/virtual reality.
+- **Implementation strategy spanning architecture, interface, security** — The proposal outlines implementation through system composition, a user-centric interface, robust cyber and cognitive security, and ongoing adaptive refinement based on feedback and technological progress.
 
 ## Key Findings
 
@@ -50,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with NSF reporting, postdoctoral research, synthetic intelligence
+- Familiarity with Postdoctoral reporting, National Science Foundation, Generative intelligence
 - Background in Computational fundamentals
 - Access to source repository: N/A
 
@@ -59,5 +62,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.5281/zenodo.10160656`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

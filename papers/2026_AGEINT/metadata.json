@@ -66,7 +66,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Conversion of the SIST Guide TOC and bibliography into a modular curriculum",
+      "name": "Conversion of the SIST Guide TOC and bibliography",
       "description": "Restructures an inherited source guide into parts, modules, methods appendices, named patterns, and parsed references while preserving source identities.",
       "evidence": "It converts SIST Guide TOC and Bibliography into 16 parts, 51 modules, 9 methods appendices, 20 named AGEINT patterns, and 312 parsed source-guide references without renumbering inherited source identities"
     },
@@ -76,7 +76,7 @@
       "evidence": "works through a synthetic practice studio using classroom records, public declassified examples, owned-lab logs, toy datasets, rendered figures, or tabletop incidents"
     },
     {
-      "name": "Source-lane and tier system separating official, standards, scholarly, and vendor sources",
+      "name": "Source-lane and tier system separating official, standards, scholarly",
       "description": "Each claim class is matched to a required evidence type; discovery tools may suggest sources but citations must resolve to checked anchors.",
       "evidence": "Governance claims require oﬀicial or standards anchors; technical and theoretical claims require direct domain sources; empirical capability claims require evaluation or study evidence with context and subgroup caveats."
     },
@@ -86,7 +86,7 @@
       "evidence": "The claim-calibration audit enforces that separation after manuscript generation."
     },
     {
-      "name": "Generated manuscript from version-controlled Markdown, tested Python, and registry figures",
+      "name": "Generated manuscript from version-controlled Markdown, tested Python",
       "description": "The textbook is built reproducibly from curriculum shards, Pandoc citation keys, and registry-backed figures with captions, alt text, and provenance.",
       "evidence": "This open textbook is generated from version-controlled Markdown, tested Python modules, programmatic figures, and rendered Mermaid diagrams."
     }

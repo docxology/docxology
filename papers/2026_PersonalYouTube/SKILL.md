@@ -19,13 +19,18 @@ This work addresses topics in **Presentations & Media**: livestreams, Synergetic
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Curated video catalog** — Indexes archived personal-channel records and their metadata in a local catalog; transcript pairing is recorded only where a bundled transcript exists.
+- **Thematic curation of creative and research streams** — Groups the archive by recurring stream topics: pen-and-ink art, Synergetics and geometric explorations, independent-researcher guides, myrmecology footage, and software demonstrations.
+- **Generated episode pages with transcript excerpts and related-work** — Builds per-video pages from cached channel payloads and records transcript availability without claiming complete transcript coverage.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.
+- Each archived record has a generated episode page, while transcript coverage is partial and recorded per episode.
+- The catalog documents process-oriented creative and research practice—pen drawing, Synergetics explorations, paper read-throughs, and collaborative discussions—rather than only finished outputs.
+- Volatile totals are regenerated from catalog data, keeping the descriptive record stable.
 
 ## Related Works
 
@@ -51,5 +56,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Use the canonical citation above.
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

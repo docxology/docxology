@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`lean-4` · `formal-verification` · `millennium-prize-problems` · `claim-audit` · `adversarial-review` · `evidence-first`
+`lean-4` · `formal-verification` · `millennium-prize-problems` · `claim-audit` · `adversarial-review` · `evidence-first` · `hilbert-polya` · `proof-assistant-forensics`
 
 ## Methods
 

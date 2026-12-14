@@ -18,11 +18,14 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Multi-author Science feature collecting short contributor-written** — Multi-author Science feature collecting short contributor-written entries that coin and define terms for distinctive experiences of 2020.
+- **The preserved tourbivalence entry supplies a term, definition** — The preserved tourbivalence entry supplies a term, definition, illustrative example, and etymology; the UNSW accepted manuscript records Samuel Nathan Kirshner's contribution in this format.
+- **Catalog verification against the publisher DOI and the** — Catalog verification against the publisher DOI and the green open-access accepted manuscript, which contains one contribution rather than the complete feature.
 
 ## Key Findings
 
 - The article collects contributor-defined terms for shared experiences of 2020.
+- The preserved entry defines tourbivalence as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by Venice debates between residents earning reduced wages and those enjoying quieter streets.
 - The linked UNSW accepted version is a two-page partial contribution, not the complete Science feature.
 - The accepted version is CC BY-NC-ND 4.0 and remains remote-only; no local copy is committed.
 

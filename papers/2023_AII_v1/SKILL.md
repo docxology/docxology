@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Active Inference Institute and Active Inference Ecosystem"
 description: "This document briefly surveys the current state of the Active Inference Institute and Active Inference Ecosystem, and outlines our future directions. It will be versioned as a living representation (both cyclic and updating) of ecosystems both genera..."
-tags: ["active-inference-institute", "open-science", "research-organization", "free-energy-principle", "community-building"]
+tags: ["active-inference", "active-inference-ecosystem", "active-inference-institute"]
 domain: "AII Ecosystem"
 citation: "Active Inference Institute, Ander Aguirre, John Boik, Libor Burian, Matthew Brown, RJ Cordes, Scott David, David S Douglass, Pablo Fernandez-Maquieira, Daniel A Friedman, Holly Grimm, Avel Guénin–Carlut, Maria Luiza Iennaco, V Bleu Knight, Alexandra Mikhailova, Ali Rahmjoo, Adeel Razi, Jakub Smékal, Ronen Tamari, Dean Tickles, Alex Vyatkin (2023). *The Active Inference Institute and Active Inference Ecosystem*. Zenodo."
 doi: "10.5281/zenodo.8266280"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.8266281"
 
 ## Context
 
-This work addresses topics in **AII Ecosystem**: Active Inference Institute, open science, research organization, Free Energy Principle.
+This work addresses topics in **AII Ecosystem**: Active Inference, Active Inference Ecosystem, Active Inference Institute.
 
 ## Methods
 
@@ -56,7 +56,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Inference Institute, open science, research organization
+- Familiarity with Active Inference, Active Inference Ecosystem, Active Inference Institute
 - Background in AII Ecosystem fundamentals
 - Access to source repository: N/A
 

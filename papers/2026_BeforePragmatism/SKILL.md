@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology"
 description: "Before Pragmatism Had a Name examines how William Blake's America: A Prophecy anticipates American anticipatory epistemology. The paper identifies six structural convergences between Blake's prophetic vision and pragmatist philosophy, arguing that Bl..."
-tags: ["william-blake", "pragmatism", "anticipatory-epistemology", "america-a-prophecy", "peirce", "dewey", "james", "prophetic-vision"]
+tags: ["william-blake"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman (2026). *Before Pragmatism Had a Name: Blake's \"America A Prophecy\" Anticipates American Anticipatory Epistemology*. Zenodo."
 doi: "10.5281/zenodo.18807970"
@@ -15,14 +15,14 @@ artifact_doi: "10.5281/zenodo.18984939"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: William Blake, pragmatism, anticipatory epistemology, America a Prophecy.
+This work addresses topics in **Art & Synergetics**: William Blake.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Primary textual analysis of Blake's America a Prophecy (Erdman edition)** — Each convergence dimension is grounded in verified quotations from America a Prophecy, using Erdman's edition as the source.
-- **Structural-correspondence method rather than causal or genealogical claims** — The manuscript identifies shared topological features across Blake, Pragmatism and Active Inference without claiming historical influence.
+- **Primary textual analysis of Blake's America a Prophecy** — Each convergence dimension is grounded in verified quotations from America a Prophecy, using Erdman's edition as the source.
+- **Structural-correspondence method rather than causal or genealogical** — The manuscript identifies shared topological features across Blake, Pragmatism and Active Inference without claiming historical influence.
 - **Synthesis of pragmatist scholarship from Peirce to Brandom** — Six convergence dimensions are developed against an account of American Pragmatism informed by Menand, Misak and Bernstein.
 - **Active Inference formalization in a nine-row triadic synthesis atlas** — Uses Parr, Pezzulo and Friston (2022) as technical reference to map nine Blake–Pragmatism–Active Inference correspondences (Table 6).
 
@@ -56,7 +56,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with William Blake, pragmatism, anticipatory epistemology
+- Familiarity with William Blake
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

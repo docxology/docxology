@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Edited volume of eleven chapters from the VIE program's first year, Catechism-based project management across participating teams, Framing the information environment as a proto-market needing exchange protocols
+- Extracts methods: Edited volume of eleven chapters from the VIE program's first year, Catechism-based project management across participating teams, Framing the information environment as a proto-market needing
 - Identifies findings: The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing., The editors argue that declining trust online, viewed as a market with growing pains, is a new instance of an old problem traditionally solved by shared exchange protocols and local rule-setting., Chapter I (Cordes et al.) proposes Narrative Information Management as a unifying term and framework for the features and challenges of collective sensemaking.
 - Maps contributions to Cognitive Security literature
 

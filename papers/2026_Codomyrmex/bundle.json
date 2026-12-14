@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:34:49Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/codomyrmex",
     "full_text": "https://docxology.github.io/media/papers/2026_Codomyrmex/full_text.md",
@@ -98,9 +98,9 @@
     "methods": [
       "Colony Control Plane with 8 named subsystems — The implementation separates signal storage, resource accounting, actuation gating, consequence records, role inference, pruning, deterministic falsification, and integration.",
       "Ternary EXECUTE/HOLD/REFUSE gate with weighted bounded score — Budget, effective local hazard, trust credit, and proposal completeness are combined into a weighted score with hard overrides that route each proposal.",
-      "Stigmergic signal field with FAILURE and RISK pressure at target locations — Reported failures and prospective risks are stored separately in a process-local field, and the gate uses their maximum as the local hazard.",
+      "Stigmergic signal field with FAILURE and RISK pressure — Reported failures and prospective risks are stored separately in a process-local field, and the gate uses their maximum as the local hazard.",
       "Contract test suite using real subsystem instances — Tests check same-target inhibition, cross-target isolation, linear decay recovery, score bounds, trust updates, and interface behavior.",
-      "Paired deterministic replay of same-target vs. unrelated-target proposals — Identical proposals are evaluated with and without a reported failure at the target location to test failure-to-gate coupling."
+      "Paired deterministic replay of same-target vs. unrelated-target — Identical proposals are evaluated with and without a reported failure at the target location to test failure-to-gate coupling."
     ],
     "related_software": [],
     "type": "Paper"

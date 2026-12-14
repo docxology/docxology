@@ -20,6 +20,7 @@ This work addresses topics in **Art & Synergetics**: Curio Cards, Ethereum, NFT 
 Primary methods and techniques applied in this work:
 
 - **Catalogue table of all 30 Curio Cards with on-chain metadata** — Lists each card's artist, title, timestamp, medium, chain, contract address, token ID and edition size.
+- **Provenance analysis of Curio Cards' technical firsts on Ethereum** — Traces the project's place in NFT history, including its launch as the first art NFT project on Ethereum on 9 May 2017, its mixed-media physical and animated works, and its citation in the original ERC-721 standard.
 
 ## Key Findings
 

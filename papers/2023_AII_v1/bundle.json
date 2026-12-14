@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:51:13Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_AII_v1/full_text.md",
@@ -60,9 +60,9 @@
     },
     "hashtags": [
       "#AIIEcosystem",
-      "#ActiveInferenceInstitute",
-      "#OpenScience",
-      "#ResearchOrganization"
+      "#ActiveInference",
+      "#ActiveInferenceEcosystem",
+      "#ActiveInferenceInstitute"
     ],
     "implications": "Implication: The Institute traces its origin to a 2020 co-founder collaboration, the ActInfLab formed in 2021, and its 2022 transition into a Delaware non-profit.",
     "intents": {
@@ -90,11 +90,9 @@
       "The authors describe choosing an 'open' ecosystem approach over a closed, laboratory-centric one that might have siloed Active Inference academically."
     ],
     "keywords": [
-      "Active Inference Institute",
-      "open science",
-      "research organization",
-      "Free Energy Principle",
-      "community building"
+      "Active Inference",
+      "Active Inference Ecosystem",
+      "Active Inference Institute"
     ],
     "methods": [
       "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's state as reported in the 2023 v001.1 document and sets out future directions; the document is designed to be versioned and updated.",

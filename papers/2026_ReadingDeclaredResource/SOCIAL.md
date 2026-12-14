@@ -13,7 +13,7 @@ Reading Declared Resource Use and Commitments with Copper Line
 
 Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.
 
-The paper's stated implications are documented in the linked work.
+Implication: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html
 
@@ -38,7 +38,7 @@ Code: https://github.com/docxology/copper_line
 | --- | --- |
 | Domain | Computational |
 | Type | Paper |
-| Keywords | finite resources; interval arithmetic; burden attribution; line set |
-| Findings | — |
-| Methods | — |
+| Keywords | finite resources; interval arithmetic; burden attribution; line set; exposure completeness; declared commitments |
+| Findings | Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.; Adding a separate three-hour commitment raises complete exposure to [10, 10] with headroom [-2, -2] (exceeded); widening the remaining band to [5, 7] gives exposure [7, 9] and headroom [-1, 1] (uncertain).; A known subtotal [9, 9] plus an unknown commitment already proves exceedance of capacity 8 while headroom stays null; an unknown proposal leaves exposure [7, 7] and headroom [1, 1] and marks only proposal completeness false.; Separate pools never combine even with the same unit: an added November cash pool reads [1,500, 1,500] exposure against 4,000 cents, and a December time pool reads [1, 1] against eight hours, while dimension-mismatched rows are retained but block the reading. |
+| Methods | Deterministic Python evaluator (copper-line CLI) with staged strict-JSON — Deterministic Python evaluator (copper-line CLI) with staged strict-JSON intake: exact object shapes, duplicate-field and non-finite rejection, and typed rejection of booleans, floats, negative values, reversed bounds and unequal measured bands.; Per-pool interval arithmetic over nonnegative integer bounds — Per-pool interval arithmetic over nonnegative integer bounds: recorded use and remaining commitments enter exposure, proposals stay separate, and completeness requires no blocking intake and no unknown exposure entries for that pool.; Pool-state precedence COPPER_LIMIT_EXCEEDED — Pool-state precedence COPPER_LIMIT_EXCEEDED, COPPER_EXPOSURE_INCOMPLETE, COPPER_NO_ENTRIES, COPPER_LIMIT_UNCERTAIN and COPPER_WITHIN_DECLARED_LIMIT, with signed headroom [capacity - U, capacity - L] only for complete nonempty exposure.; Canonical sorted-key JSON SHA-256 identities bind the declaration — Canonical sorted-key JSON SHA-256 identities bind the declaration, complete report and archive; the CLI archive, explicit replay and canonical report projection all consume the same native reading, exercised by worked cases C1-C7. |
 | Related software | — |

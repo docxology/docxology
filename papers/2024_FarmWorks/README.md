@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`FarmWorks` · `decentralized AI` · `precision agriculture` · `Active Inference` · `sensor networks` · `edge computing` · `farmer autonomy` · `sustainable agriculture` · `IoT` · `community-driven innovation`
+_No keywords recorded for this work._
 
 ## Methods
 

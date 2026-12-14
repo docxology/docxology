@@ -20,8 +20,8 @@ This work addresses topics in **Computational**: agentic systems, long-context m
 
 Primary methods and techniques applied in this work:
 
-- **Five-stage typed pipeline: Inspector, Retriever, Reasoner, Memory Gate, Compiler** — Implements a long-context memory harness where each stage has a typed input/output contract, runnable implementation, evidence trace and declared scope.
-- **Offline lexical/hashing retrieval fused by weighted reciprocal-rank fusion** — The deterministic core uses BM25/grep, hashing-based retrieval, weighted RRF, real SQLite state and bounded MIPRO/GEPA-style configuration search without network calls.
+- **Five-stage typed pipeline: Inspector, Retriever, Reasoner, Memory Gate** — Implements a long-context memory harness where each stage has a typed input/output contract, runnable implementation, evidence trace and declared scope.
+- **Offline lexical/hashing retrieval fused by weighted reciprocal-rank** — The deterministic core uses BM25/grep, hashing-based retrieval, weighted RRF, real SQLite state and bounded MIPRO/GEPA-style configuration search without network calls.
 - **Episodic-first memory: raw episodes appended before gated consolidation** — The Memory Gate appends each raw turn to state before evaluating a derived memory delta, preserving source material for auditing.
 - **Tiered evaluation on LongMemEval-style, local, and LongMemEval_S slices** — Evaluates a fixed 6-example diagnostic set, a 24-example local comparison with gemma3:4b, an external LongMemEval_S transfer slice, and a 40-question bottleneck slice.
 - **Injection and poisoning probes of cited excerpts** — Recorded injection probes test whether cited excerpts contain a supplied gold value and measure a poisoning effect, as negative controls.

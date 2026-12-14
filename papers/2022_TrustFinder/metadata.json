@@ -54,7 +54,7 @@
       "evidence": "This document builds on the feedback of dozens of experts across myriad fields submitted to the University of Washington Applied Physics Lab’s Verified Information Exchange Environments Program"
     },
     {
-      "name": "Object model of 10 informational classes (Claims, Claim Combinators, etc.)",
+      "name": "Object model of 10 informational classes (Claims, Claim",
       "description": "Specifies workspace contents such as Content, References, Claims, Questions, Claim/Question Instances, Claim Clusters, Claim Combinators, User Assertions and Stigmergic Tags.",
       "evidence": "Claim Combinators are categorized as (i) supports, (ii) refutes, (iii) generalizes, (iv) modifies, and (v) relates to."
     },
@@ -64,7 +64,7 @@
       "evidence": "Nearly all are defined exclusively through set construction and calculation of cardinality, with the only exception being Network Impact Score, which uses set construction in combination with a standard decay function."
     },
     {
-      "name": "Toulmin argument framework and crowdsourcing principles as design basis",
+      "name": "Toulmin argument framework and crowdsourcing principles as design",
       "description": "The Background section synthesizes frameworks such as Toulmin's six-component argument structure to inform the design.",
       "evidence": "The Toulmin rhetorical framework formalizes the structure of an argument through the relationships among 6 individual components"
     }

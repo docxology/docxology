@@ -14,12 +14,12 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`canonical neural networks` · `variational Bayesian inference` · `active inference` · `complete class theorem` · `partially observable Markov decision process` · `free energy principle`
 
 ## Methods
 
-- **Three-session Active Inference livestream (#051) on Isomura et al. 2022** — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.
-- **Solo slide walkthrough by Daniel Friedman with colour-coded paper quotes** — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.
+- **Three-session Active Inference livestream (#051) on Isomura et** — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.
+- **Solo slide walkthrough by Daniel Friedman with colour-coded** — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.
 - **Discussion of the complete class theorem via external online resources** — Friedman introduces the complete class theorem using external blog/LessWrong posts, inviting others with more expertise to contribute.
 
 ## Key Findings

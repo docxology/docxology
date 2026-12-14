@@ -20,13 +20,18 @@ This work addresses topics in **Active Inference**: Active Inference, focused-at
 
 Primary methods and techniques applied in this work:
 
-No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+- **Computational phenomenology combining Buddhist analyses of mind and** — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.
+- **Three-layer architecture in which thoughtseeds are inferred from** — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.
+- **A separate graded monitor supports discrete recognition of** — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks.
 
 ## Key Findings
 
 Core contributions and results:
 
-No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+- Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.
+- Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.
+- Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.
+- Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse.
 
 ## Related Works
 
@@ -53,5 +58,5 @@ Verification points for this work:
 When working with this paper:
 
 1. Reference the DOI for citation: `10.48550/arXiv.2607.14833`
-2. Consult the published source for the methods before reusing this work.
+2. Apply methods listed in the Methods section for related analysis.
 3. Check reported findings against the published source and metadata.

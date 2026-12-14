@@ -21,7 +21,7 @@ This work addresses topics in **Computational**: AuBI, Adaptive Basic Income, Un
 Primary methods and techniques applied in this work:
 
 - **Version 0.1 system specification for an Adaptive Basic Income toolkit** — Specifies AuBI as a systems-engineering toolkit/sandbox for specifying, modeling, and designing basic-income economic systems.
-- **Layered architecture: UX, services, AI/LLM + Active Inference, decentralized, data** — Lays out five architectural layers, including an Active Inference engine using generative models and expected free energy for policy selection.
+- **Layered architecture: UX, services, AI/LLM + Active Inference** — Lays out five architectural layers, including an Active Inference engine using generative models and expected free energy for policy selection.
 - **Comparison of BOPS and GPI deployment archetypes** — Contrasts a Baseline-Oriented Predictive System with Generative Predictive Integration across operational, implementation, efficiency, and context criteria.
 - **Indonesian micro-UBI thought experiments with projected metrics** — Sketches four hypothetical Indonesian micro-studies (e.g. Dana Bahasa language fund) with budgets, data to collect, and expected benefits.
 - **Active Inference interpretation of UBI effects** — Frames UBI as reducing environmental uncertainty and prediction errors, enabling exploratory behavior, and supporting collective predictive processing.

@@ -90,7 +90,7 @@
       "evidence": "The pinned GNN extractor reads the model declarations and checks that every likelihood, transition, and prior is a normalized distribution."
     },
     {
-      "name": "Pinned Octave SPM parity crosswalk and controlled parameter/model recovery",
+      "name": "Pinned Octave SPM parity crosswalk and controlled parameter/model",
       "description": "Maps every course formula and trace back to the pinned SPM solver, compares fixed vs. free learning-rate evidence, and diagnoses identifiability via parameter and model recovery.",
       "evidence": "The parity appendix identifies the quanti- ties, matching inputs, and tolerances used in comparisons with the pinned SPM solver in Octave [Smith et al., 2021]."
     }

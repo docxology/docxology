@@ -14,12 +14,12 @@
 
 ## Keywords
 
-`Calabi–Yau threefolds` · `complete intersections` · `line-bundle cohomology` · `exact computation` · `reproducibility` · `research software`
+`Calabi–Yau threefolds` · `complete intersections` · `line-bundle cohomology` · `exact computation`
 
 ## Methods
 
 - **Finite-difference fixed divisor audit of the Riemann–Roch index** — Evaluates the greatest common divisor of the Riemann–Roch polynomial across the full ambient divisor lattice using finite differences to distinguish configurations with identical Hodge numbers and cubic/Chern signatures.
-- **Exact Euler, second Chern, and rational multiplication-map cohomology checks** — Recomputes Euler characteristics and second Chern pairings for all 7,890 archived CICY3 presentations and computes exact line-bundle cohomology dimensions on a specified smooth bicubic.
+- **Exact Euler, second Chern, and rational multiplication-map cohomology** — Recomputes Euler characteristics and second Chern pairings for all 7,890 archived CICY3 presentations and computes exact line-bundle cohomology dimensions on a specified smooth bicubic.
 
 ## Key Findings
 

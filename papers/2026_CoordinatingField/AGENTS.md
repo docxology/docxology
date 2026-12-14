@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Comparative historical review of roadmapping and working-group cases, Chartered working-group pilot design with stop rules and conflict-of-interest controls, Terminology correspondence and implementation comparison protocol
+- Extracts methods: Comparative historical review of roadmapping and working-group cases, Chartered working-group pilot design with stop rules and, Terminology correspondence and implementation comparison protocol
 - Identifies findings: Across the reviewed historical record, independent convening, named objects of work, and public outputs are associated with durable coordination, whereas their absence is associated with fragmentation and expectation-reality gaps., Establishing a shared comparison protocol across independently authored Active Inference implementations (with shared problems, tolerances, and version pins) is identified as a bounded year-one deliverable., Domain working groups require at least five committed members including at least one active-inference expert and one domain practitioner, with defense and national security deferred pending ethics review procedures.
 - Maps contributions to AII Ecosystem literature
 

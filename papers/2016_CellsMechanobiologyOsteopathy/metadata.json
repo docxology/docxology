@@ -31,6 +31,11 @@
       "url": "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308"
     }
   ],
+  "key_findings": [
+    "The museum record identifies The Cranial Letter 69(1), dated February 2016, 16 pages, and published by the Osteopathic Cranial Academy.",
+    "The issue's cover advertises the 2016 annual conference, and the record lists Daniel Friedman in the people index and the article title among its search terms.",
+    "No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument."
+  ],
   "license_spdx": null,
   "license_evidence": {
     "status": "museum_catalog_record_only",
@@ -39,8 +44,26 @@
   "source": "Museum of Osteopathic Medicine catalog record 2016.10.02; issue-level metadata only",
   "checked_at": "2026-12-10",
   "authors": "No individual byline",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Issue-level museum cataloging",
+      "description": "Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 69(1) (February 2016, 16 pages), including cover text for the 2016 annual conference.",
+      "evidence": "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308"
+    },
+    {
+      "name": "Name and search-term indexing links Daniel Friedman and",
+      "description": "Name and search-term indexing links Daniel Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.",
+      "evidence": "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308"
+    }
+  ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_access_note": "No public PDF identified for this work.",
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

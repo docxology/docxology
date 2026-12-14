@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: See paper
-- Identifies findings: The article collects contributor-defined terms for shared experiences of 2020., The linked UNSW accepted version is a two-page partial contribution, not the complete Science feature., The accepted version is CC BY-NC-ND 4.0 and remains remote-only; no local copy is committed.
+- Extracts methods: Multi-author Science feature collecting short contributor-written, The preserved tourbivalence entry supplies a term, definition, Catalog verification against the publisher DOI and the
+- Identifies findings: The article collects contributor-defined terms for shared experiences of 2020., The preserved entry defines tourbivalence as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by Venice debates between residents earning reduced wages and those enjoying quieter streets., The linked UNSW accepted version is a two-page partial contribution, not the complete Science feature.
 - Maps contributions to Cognitive Security literature
 
 ### 🎓 EDUCATOR

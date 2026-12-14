@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Beacons - pre emulation of social cortex"
 description: "primitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response, which might include a sim of their own sensitive to cues such as mood or tran..."
-tags: ["beaconspreemulation"]
+tags: ["social-cortex", "beacons", "object-labeling", "signal-pulses", "epigenetic-table", "agent-simulation"]
 domain: "Computational"
 citation: "andrew djuwidja, Daniel Friedman (2025). *Beacons - pre emulation of social cortex*. Zenodo."
 doi: "10.5281/zenodo.14737059"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.14737060"
 
 ## Context
 
-This work addresses topics in **Computational**: BeaconsPreEmulation.
+This work addresses topics in **Computational**: Social cortex, Beacons, Object labeling, Signal pulses.
 
 ## Methods
 
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with BeaconsPreEmulation
+- Familiarity with Social cortex, Beacons, Object labeling
 - Background in Computational fundamentals
 - Access to source repository: N/A
 

@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`cognitive integrity` · `multiagent security` · `cognitive security` · `Active Inference` · `category theory` · `formal foundations` · `threat modeling`
+`Cognitive Security` · `Multiagent`
 
 ## Methods
 

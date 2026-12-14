@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:29:21Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/FieldShifter",
     "full_text": "https://docxology.github.io/media/papers/2026_FieldShifter/full_text.md",
@@ -64,7 +64,7 @@
       "#ResearchSoftware",
       "#ResearchIdeation"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=FieldShifter%3A%20Directed%20research%20transfer%20across%2031%20fields%0A%0ACan%20a%20research%20method%20from%20one%20field%20be%20formulated%20as%20a%20testable%20proposal%20in%20another%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FieldShifterDirectedResearchTransfer252.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FFieldShifter",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FieldShifterDirectedResearchTransfer252.html",
@@ -72,24 +72,32 @@
     },
     "platforms": {
       "bluesky": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another?\n\nhttps://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nhttps://github.com/ActiveInferenceInstitute/FieldShifter",
-      "linkedin": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nCode: https://github.com/ActiveInferenceInstitute/FieldShifter",
+      "linkedin": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.\n\nImplication: The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nCode: https://github.com/ActiveInferenceInstitute/FieldShifter",
       "mastodon": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nCode: https://github.com/ActiveInferenceInstitute/FieldShifter",
       "x": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another?\n\nhttps://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html"
     },
-    "post": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nCode: https://github.com/ActiveInferenceInstitute/FieldShifter",
+    "post": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.\n\nImplication: The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nCode: https://github.com/ActiveInferenceInstitute/FieldShifter",
     "short_post": "FieldShifter: Directed research transfer across 31 fields\n\nCan a research method from one field be formulated as a testable proposal in another?\n\nhttps://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html\n\nhttps://github.com/ActiveInferenceInstitute/FieldShifter",
     "summary": "Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites."
   },
   "structured": {
     "domain_name": "Computational",
-    "findings": [],
+    "findings": [
+      "The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability."
+    ],
     "keywords": [
       "domain shifting",
       "research software",
       "research ideation",
-      "reproducibility"
+      "reproducibility",
+      "directed research transfer",
+      "dissertation and grant drafts"
     ],
-    "methods": [],
+    "methods": [
+      "Ordered field-pair proposal workflow — For every ordered pair of 31 fields, including self-pairs, an OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant-proposal draft.",
+      "Artifact verification — Checks generated artifacts against recorded content digests, word counts and stage prerequisites.",
+      "Corpus and dispersion analysis — Compares reciprocal directions and the length distributions of cross-field and within-field drafts, including squared word-count dispersion."
+    ],
     "related_software": [
       "ActiveInferenceInstitute/FieldShifter"
     ],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_AIAccountability/full_text.md",
@@ -52,9 +52,9 @@
     },
     "hashtags": [
       "#CognitiveSecurity",
-      "#AIAccountability",
-      "#NTIA",
-      "#PolicyComment"
+      "#ArtificialIntelligence",
+      "#Cyberinsurance",
+      "#Professionalization"
     ],
     "implications": "Implication: The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.",
     "intents": {
@@ -82,14 +82,12 @@
       "They recommend NTIA act as facilitating and convening authority for professionalization, data standardization/stable reference, and insurance-like structures."
     ],
     "keywords": [
-      "AI accountability",
-      "NTIA",
-      "policy comment",
-      "cognitive security",
-      "P3IF",
-      "information risk",
-      "AI governance",
-      "synthetic intelligence"
+      "Artificial Intelligence",
+      "Cyberinsurance",
+      "Professionalization",
+      "Regulation",
+      "Self-Regulation",
+      "Policy"
     ],
     "methods": [
       "Joint public comment to NTIA docket NTIA-2023-0005-0001 — Four organizations (IRSIRI, AII, PFH, COGSEC) submitted a policy comment organized as background/basis followed by recommendations.",

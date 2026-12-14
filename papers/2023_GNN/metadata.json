@@ -48,17 +48,17 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "GNN specification: ASCII model description in Markdown-structured source files",
+      "name": "GNN specification: ASCII model description in Markdown-structured source",
       "description": "Defines Generalized Notation Notation, which writes Active Inference generative models with ASCII letters and punctuation in a Markdown-style source file.",
       "evidence": "GNN describes Active Inference models with ASCII letters and punctuation, structured in a source file that accords with the principles of Markdown."
     },
     {
-      "name": "Worked example re-expressing the Smith, Friston & Whyte 2022 step-by-step tutorial",
+      "name": "Worked example re-expressing the Smith, Friston & Whyte",
       "description": "Demonstrates GNN by following the same progressive model-building sequence as the 2022 step-by-step Active Inference tutorial.",
       "evidence": "Just as the goal of the initial step-by-step paper was to start simple and progressively add model features till one has arrived at a full Active Inference generative model, here we use that exact same progression"
     },
     {
-      "name": "'Triple Play' framing: text, graphical, and executable model renderings",
+      "name": "'Triple Play' framing: text, graphical, and executable model",
       "description": "Proposes expressing a GNN model across three modalities: text-based models, statistical graphical models, and executable cognitive models.",
       "evidence": "”the Triple Play” – a pragmatic approach to expressing GNN in three distinct modalities: text-based models, statistical graphical models, and executable cog- nitive models (Section 4)."
     }

@@ -70,7 +70,7 @@
       "evidence": "Below, each AlphaFund construct is matched to its Active Inference counterpart. The match is structural, not metaphorical: the equations coincide."
     },
     {
-      "name": "GNN model file of the five-channel firm produced via the COGANT pattern",
+      "name": "GNN model file of the five-channel firm produced",
       "description": "Wrote AlphaFund's Economic World Model as a Generalized Notation Notation file with channel factors, A/B matrices, log-preferences and an EFE objective, using COGANT's codebase-to-GNN step.",
       "evidence": "We write AlphaFund’s five-channel EWM as a GNN model file (models/alphafund_ewm.m d): channel factors, likelihood and transition matrices, log-preferences, and an Expected-Free-Energy objective"
     },
@@ -85,7 +85,7 @@
       "evidence": "every numeric the manuscript cites is a AlphaCOGANT emitted by one function (ma nuscript_variables.generate_variables) and cross-checked by one test"
     },
     {
-      "name": "Bootstrap of create/decay posteriors with Dirichlet concentration sensitivity",
+      "name": "Bootstrap of create/decay posteriors with Dirichlet concentration",
       "description": "Bootstrapped belief uncertainty to compute standardized t-RSI and reported its sensitivity to the Dirichlet concentration parameter alpha.",
       "evidence": "fig. 11 shows that the headline t-RSI is sensitive to the Dirichlet concentration parameter that controls how tightly bootstrap perturbations hug the operating belief."
     }

@@ -34,7 +34,9 @@
     "domain shifting",
     "research software",
     "research ideation",
-    "reproducibility"
+    "reproducibility",
+    "directed research transfer",
+    "dissertation and grant drafts"
   ],
   "files": [
     {
@@ -80,18 +82,44 @@
     "github_release_verified"
   ],
   "checked_at": "2026-12-07T22:00:00Z",
-  "methods": [],
-  "key_findings": [],
+  "methods": [
+    {
+      "name": "Ordered field-pair proposal workflow",
+      "description": "For every ordered pair of 31 fields, including self-pairs, an OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant-proposal draft.",
+      "evidence": "FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs."
+    },
+    {
+      "name": "Artifact verification",
+      "description": "Checks generated artifacts against recorded content digests, word counts and stage prerequisites.",
+      "evidence": "It verifies artifacts against recorded content digests, word counts and stage prerequisites."
+    },
+    {
+      "name": "Corpus and dispersion analysis",
+      "description": "Compares reciprocal directions and the length distributions of cross-field and within-field drafts, including squared word-count dispersion.",
+      "evidence": "The analysis also compares reciprocal directions and the length distributions of cross-field and within-field drafts."
+    }
+  ],
+  "key_findings": [
+    "The completed corpus contains 961 field shifts, 961 outlines, 961 dissertation drafts and 961 grant proposals.",
+    "Source and target averages left 73.4% of squared word-count dispersion in the remainder for dissertation drafts and 88.8% for grant proposals.",
+    "The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability."
+  ],
   "key_findings_evidence": [],
   "summary_provenance": {
-    "source": "none",
-    "date": "2026-12-07",
-    "notes": "ActiveInferenceInstitute/FieldShifter RIGHTS.md reserves all rights in the manuscript, figures, and study material; full_text.md is omitted while versioned Zenodo and GitHub release links remain active."
+    "source": "abstract",
+    "date": "2026-12-14",
+    "method": "Curated from the public abstract; restricted full text was not used."
   },
   "related_software": [
     "ActiveInferenceInstitute/FieldShifter"
   ],
   "rights_note": "ActiveInferenceInstitute/FieldShifter RIGHTS.md reserves all rights in the manuscript, figures, and study material; full_text.md is omitted while versioned Zenodo and GitHub release links remain active.",
-  "methods_status": "not_extracted",
-  "key_findings_status": "not_extracted"
+  "content_completion": {
+    "status": "verified",
+    "source": "abstract",
+    "evidence": [
+      "papers/2026_FieldShifter/metadata.json"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

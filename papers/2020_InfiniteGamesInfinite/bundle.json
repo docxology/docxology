@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2020_InfiniteGamesInfinite/full_text.md",
@@ -43,7 +43,10 @@
       "papers/2020_InfiniteGamesInfinite/images/highlight-2.webp": "Figure from Infinite Games for Infinite Teams, page 14"
     },
     "hashtags": [
-      "#CognitiveSecurity"
+      "#CognitiveSecurity",
+      "#InfiniteGames",
+      "#InstantaneousRemoteTeams",
+      "#ComplexAdaptiveSystems"
     ],
     "implications": "Implication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly formed online-native teams, described as essential for institutional function and resilience.",
     "intents": {
@@ -69,11 +72,18 @@
       "Proposes that Polyplexus could serve as a platform hosting Infinite Games such as culture creation, narrative evolution and R&D.",
       "Argues that AI alone struggles to detect links between memetic material and context, motivating curated knowledge networks with humans in the loop."
     ],
-    "keywords": [],
+    "keywords": [
+      "Infinite Games",
+      "Instantaneous Remote Teams",
+      "Complex Adaptive Systems",
+      "memetics",
+      "narrative design",
+      "cognitive security"
+    ],
     "methods": [
-      "Complex Adaptive Systems framing of remote teams and narrative ecosystems — Uses the CAS framework to explore how games played by remote teams could be harnessed through platform design choices.",
+      "Complex Adaptive Systems framing of remote teams and — Uses the CAS framework to explore how games played by remote teams could be harnessed through platform design choices.",
       "World of Warcraft PvE/PvP play as a case study of rapid team formation — Draws on WoW raid and player-vs-player teams to illustrate rapidly assembled teams and cultural transmission.",
-      "Design sketch: formal-informal interface for collaborative world-building — Idea I proposes formal memetics where technical users set world parameters while prose and art contributors co-evolve the narrative.",
+      "Design sketch: formal-informal interface for collaborative — Idea I proposes formal memetics where technical users set world parameters while prose and art contributors co-evolve the narrative.",
       "Design sketch: Red/Blue/Green 'Cadavre Exquis' role-playing game — Idea II proposes a case-management-like knowledge-mapping game with sword, shield and integrating roles plus role-specific guiding questions."
     ],
     "related_software": [],

@@ -23,7 +23,7 @@ This review is bound to the linked source commit. Current summaries, downloads a
 
 ## Keywords
 
-`Markdown Decision Process` · `document analysis` · `Markov chains` · `reinforcement learning` · `POMDP` · `probabilistic modeling` · `document generation`
+_No keywords recorded for this work._
 
 ## Methods
 

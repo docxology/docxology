@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting"
 description: "Floating-point arithmetic introduces systematic approximation errors that obscure fundamental mathematical relationships in geometric calculations, producing results like 2.999999999999999 instead of the exact integer 3. These compounding and confoun..."
-tags: ["symergetics", "synergetics", "buckminster-fuller", "rational-arithmetic", "quadray-coordinates", "ivm-lattice", "symbolic-computation", "computational-geometry"]
+tags: ["synergetics"]
 domain: "Art & Synergetics"
 citation: "Daniel Friedman (2025). *Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting*. Zenodo."
 doi: "10.5281/zenodo.17114389"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.17114389"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: Symergetics, Synergetics, Buckminster Fuller, rational arithmetic.
+This work addresses topics in **Art & Synergetics**: Synergetics.
 
 ## Methods
 
@@ -23,7 +23,7 @@ Primary methods and techniques applied in this work:
 - **SymergeticsNumber exact-rational wrapper over Python fractions.Fraction** — Arithmetic is done with a Fraction-based class that keeps exact fractional representations and auto-simplifies via GCD.
 - **Quadray (four-axis tetrahedral) coordinates in the IVM lattice** — Points are represented as (a, b, c, d) along four tetrahedral axes, normalized by subtracting the minimum coordinate.
 - **IVM-unit volume calculation for Platonic solids** — The package computes polyhedron volumes in IVM units with the tetrahedron as the unit volume.
-- **Pattern analysis of Scheherazade numbers (1001^n), primorials, palindromes** — Exact-arithmetic routines analyze powers of 1001, primorial sequences, and multi-base palindromes.
+- **Pattern analysis of Scheherazade numbers (1001^n), primorials** — Exact-arithmetic routines analyze powers of 1001, primorial sequences, and multi-base palindromes.
 - **Test suite of 953 test functions across 32 files** — Validation is via a pytest suite covering arithmetic, coordinate transforms, geometry and integration cases.
 
 ## Key Findings
@@ -55,7 +55,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Symergetics, Synergetics, Buckminster Fuller
+- Familiarity with Synergetics
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

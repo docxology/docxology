@@ -36,12 +36,12 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Section-by-section dialogue between Blake's text and ecological-psychology prose",
+      "name": "Section-by-section dialogue between Blake's text",
       "description": "The work pairs passages of Blake's The Marriage of Heaven and Hell with commentary prose framed in active inference and ecological terms.",
       "evidence": "A dialogue between William Blake's revolutionary vision and esoteric ecological psychology"
     },
     {
-      "name": "Paraphrastic rewriting of Blake's lines in information-theoretic vocabulary",
+      "name": "Paraphrastic rewriting of Blake's lines in information-theoretic",
       "description": "Each Blake passage is followed by a reworking that substitutes concepts such as singular value decomposition, priors and free energy for Blake's imagery.",
       "evidence": "As I was walking among the fires of hell, delighted with the enjoyments of Cognition – each flame a singular value decomposition of experience"
     },

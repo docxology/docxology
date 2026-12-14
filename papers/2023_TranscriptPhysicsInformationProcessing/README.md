@@ -19,7 +19,7 @@
 ## Methods
 
 - **Twelve-session alternating lecture and discussion curriculum** — Documents six thematic lectures paired with six follow-up community discussion sessions spanning historical foundations, quantum reference frames, communicating observers, emergent spacetime, and biology.
-- **Topological two-system boundary formalism for quantum information exchange** — Models interacting observers Alice and Bob exchanging discrete energy and information across a shared boundary without assuming a background spacetime geometry.
+- **Topological two-system boundary formalism for quantum information** — Models interacting observers Alice and Bob exchanging discrete energy and information across a shared boundary without assuming a background spacetime geometry.
 
 ## Key Findings
 

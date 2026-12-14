@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing"
 description: "Looking at the sun, William Blake saw an innumerable company of the heavenly host where Newton's heirs saw only a golden coin. \"If the doors of perception were cleansed,\" Blake wrote, \"every thing would appear to man as it is: infinite.\" This paper a..."
-tags: ["william-blake", "active-inference", "perception", "prediction", "thematic-atlas", "prophetic-vision", "generative-models", "markov-blankets"]
+tags: ["doorsofperception"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman (2026). *The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing*. Zenodo."
 doi: "10.5281/zenodo.18600040"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.18600040"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: William Blake, Active Inference, perception, prediction.
+This work addresses topics in **Art & Synergetics**: DoorsOfPerception.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Close reading of Blake's Marriage of Heaven and Hell, Milton, Jerusalem** — Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.
-- **Eight-theme correspondence mapping (Boundary to Collectives) with equations** — Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.
+- **Close reading of Blake's Marriage of Heaven and** — Blake's texts (Erdman edition as textual authority) are read closely to extract perceptual-philosophy claims for comparison with Active Inference.
+- **Eight-theme correspondence mapping (Boundary to Collectives)** — Each theme pairs a Blake quotation/image with an Active Inference formalism such as Markov blankets, precision dynamics or multi-agent models.
 - **Review of FEP/Active Inference formalisms as theoretical foundation** — Variational free energy, Markov blankets, hierarchical generative models, precision and expected free energy are presented before the synthesis.
 - **Four Zoas modeled as a factorized collective generative model** — Blake's Four Zoas are interpreted as factors of a joint model of collective mind within the Collectives theme.
 
@@ -54,7 +54,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with William Blake, Active Inference, perception
+- Familiarity with DoorsOfPerception
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

@@ -30,6 +30,11 @@
       "url": "https://momicoh.pastperfectonline.com/library/109156A6-63A6-4806-A21C-436136549197"
     }
   ],
+  "key_findings": [
+    "The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.",
+    "The record lists the article title among its search terms and Daniel A. Friedman in the issue-level people index.",
+    "No article-level PDF, byline order, page range, or full text is exposed; the catalog makes no claim about the article's argument."
+  ],
   "license_spdx": null,
   "license_evidence": {
     "status": "museum_catalog_record_only",
@@ -38,8 +43,26 @@
   "source": "Museum of Osteopathic Medicine catalog record 2017.73.01; issue-level metadata only",
   "checked_at": "2026-12-10",
   "authors": "No individual byline",
-  "methods": [],
-  "methods_status": "not_extracted",
+  "methods": [
+    {
+      "name": "Issue-level museum cataloging",
+      "description": "Issue-level museum cataloging: the Museum of Osteopathic Medicine record describes The Cranial Letter 70(4) (November 2017, 23 pages), including cover, dimensions, and condition.",
+      "evidence": "https://momicoh.pastperfectonline.com/library/109156A6-63A6-4806-A21C-436136549197"
+    },
+    {
+      "name": "Name and search-term indexing links Daniel A",
+      "description": "Name and search-term indexing links Daniel A. Friedman and the article title to the issue, without exposing article-level pagination, byline order, or text.",
+      "evidence": "https://momicoh.pastperfectonline.com/library/109156A6-63A6-4806-A21C-436136549197"
+    }
+  ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_access_note": "No public PDF identified for this work.",
+  "content_completion": {
+    "status": "verified",
+    "source": "metadata",
+    "evidence": [
+      "https://momicoh.pastperfectonline.com/library/109156A6-63A6-4806-A21C-436136549197"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

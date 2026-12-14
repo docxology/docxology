@@ -2,7 +2,7 @@ FieldShifter: Directed research transfer across 31 fields
 
 Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.
 
-The paper's stated implications are documented in the linked work.
+Implication: The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.
 
 Paper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html
 

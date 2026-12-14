@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)"
 description: "A presentation for '52 Living Ideas' comparing the lives and works of William Blake and Buckminster Fuller in juxtaposition. The study in comprehensivity explores structural parallels between Blake's prophetic vision and Fuller's design science, iden..."
-tags: ["william-blake", "buckminster-fuller", "comprehensivity", "design-science", "prophetic-vision", "art-science-synthesis", "52-living-ideas", "juxtaposition"]
+tags: ["william-blake", "buckminster-fuller", "comprehensivity"]
 domain: "Art & Synergetics"
 citation: "Daniel Ari Friedman (2023). *William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)*. Zenodo."
 doi: "10.5281/zenodo.7514367"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.7514367"
 
 ## Context
 
-This work addresses topics in **Art & Synergetics**: William Blake, Buckminster Fuller, comprehensivity, design science.
+This work addresses topics in **Art & Synergetics**: William Blake, Buckminster Fuller, Comprehensivity.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
 - **Slide-by-slide juxtaposition of Blake and Fuller images and texts** — Each slide places images and texts related to Blake alongside those related to Fuller to surface concordances, points of contact and provocative connections.
-- **Thematic comparison across topics (symmetry, fourfold vision, faith, etc.)** — The deck is organized into themed pages such as Life & Times, Symmetries, Four-fold Vision, Negations & Contradictions, World-View and Faith.
+- **Thematic comparison across topics (symmetry, fourfold vision, faith** — The deck is organized into themed pages such as Life & Times, Symmetries, Four-fold Vision, Negations & Contradictions, World-View and Faith.
 - **Quotation of primary sources (Blake's plates; Fuller's Synergetics)** — Quotes primary texts such as Jerusalem and The Marriage of Heaven and Hell for Blake and numbered Synergetics passages for Fuller.
 
 ## Key Findings
@@ -51,7 +51,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with William Blake, Buckminster Fuller, comprehensivity
+- Familiarity with William Blake, Buckminster Fuller, Comprehensivity
 - Background in Art & Synergetics fundamentals
 - Access to source repository: N/A
 

@@ -18,7 +18,10 @@
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Book chapter applying the cadCAD simulation framework to** — Book chapter applying the cadCAD simulation framework to multiagent Active Inference models for complex cyber-physical systems.
+- **Reviews Active Inference in cognitive modeling, including the** — Reviews Active Inference in cognitive modeling, including the Active Entity Ontology for Science (AEOS) for decentralized science communities.
+- **Describes a discrete perception-action loop linking external states** — Frames cognitive systems as active inference agents whose generative models support perception, action and policy selection in a cadCAD simulation setting.
+- **Closes with proposed preferences and expectations for composable** — Closes with proposed preferences and expectations for composable, tractable cognitive modeling frameworks.
 
 ## Key Findings
 

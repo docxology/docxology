@@ -68,7 +68,7 @@
       "evidence": "a controlled deformation of the usual independent policy posterior by a scalar coupling strength and explicit compatibility and preference potentials."
     },
     {
-      "name": "Lean 4 formalization: Mathlib proof of the central identity plus stock-Lean boundary",
+      "name": "Lean 4 formalization: Mathlib proof of the central",
       "description": "MathlibProofs machine-checks the S01 free-energy identity with an axiom audit and negative controls; a stock-Lean fragment exposes a 21-row theorem surface as typed contracts.",
       "evidence": "MathlibProofs/, which machine-checks the central S01 free-energy identity (Theorem 5.1)"
     },
@@ -83,7 +83,7 @@
       "evidence": "conservative interval brackets on the K=2 decomposition sweep certify Float residuals within a widened high-precision envelope"
     },
     {
-      "name": "Claim-strength ledger separating exact, parametric, numerical, and analogical claims",
+      "name": "Claim-strength ledger separating exact, parametric, numerical,",
       "description": "Connections to prior frameworks are tagged as exact recoveries, parameterized embeddings, numerical witnesses, or structural analogies.",
       "evidence": "The framework keeps a claim-strength ledger that distinguishes exact recoveries, parameterized embeddings, numerical witnesses, and structural analogies."
     }

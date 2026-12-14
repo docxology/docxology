@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:06Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2022_WorkedExampleBayesian/full_text.md",
@@ -51,7 +51,10 @@
       "papers/2022_WorkedExampleBayesian/images/highlight-3.webp": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects"
     },
     "hashtags": [
-      "#ActiveInference"
+      "#ActiveInference",
+      "#BayesianMechanics",
+      "#ClassicalMechanics",
+      "#FreeEnergyPrinciple"
     ],
     "implications": "Implication: Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.",
     "intents": {
@@ -77,9 +80,16 @@
       "Sakthivadivel explains that the path minimizing classical action is the mode (most likely path), so classical mechanics can be structured as a least-surprisal problem leading to equation 15.",
       "Sakthivadivel describes path tracking as handling nonstationary systems by relating the FEP over paths to the principle of maximum caliber."
     ],
-    "keywords": [],
+    "keywords": [
+      "Bayesian mechanics",
+      "classical mechanics",
+      "free energy principle",
+      "constrained maximum entropy",
+      "path tracking",
+      "supersymmetry"
+    ],
     "methods": [
-      "Transcripts of ActInf Livestream #049.0–049.2 discussing Sakthivadivel's preprint — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.",
+      "Transcripts of ActInf Livestream #049.0–049.2 discussing — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.",
       "Background/context session (49.0) by facilitators before author sessions — The 49.0 session by Friedman, Rahmjoo and Smékal gives background and a preliminary discussion rather than a review or synthesis.",
       "Section-by-section walk-through of the paper in 49.2 — In 49.2 the participants go through the paper's sections, building toward its equation 15 for Bayesian classical mechanics."
     ],

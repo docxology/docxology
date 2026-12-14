@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Catechism for: \"Towards Active Diffusion: A Tale of Multiple (den)Cities\""
 description: "This document is a call for participation in the initiative \"Towards Active Diffusion: A Tale of Multiple (den)Cities\" (2023-AD). The work will characterize mathematical formalisms and computational applications of Active Inference and Diffusion Mode..."
-tags: ["active-diffusion", "diffusion-models", "active-inference", "generative-ai", "probabilistic-modeling", "free-energy-minimization"]
+tags: ["active-inference", "diffusion-model", "catechism"]
 domain: "AII Ecosystem"
 citation: "Jakub Smékal, Daniel Friedman (2022). *Catechism for: \"Towards Active Diffusion: A Tale of Multiple (den)Cities\"*. Zenodo."
 doi: "10.5281/zenodo.7443847"
@@ -14,14 +14,14 @@ doi: "10.5281/zenodo.7443847"
 
 ## Context
 
-This work addresses topics in **AII Ecosystem**: Active Diffusion, diffusion models, Active Inference, generative AI.
+This work addresses topics in **AII Ecosystem**: Active Inference, Diffusion Model, Catechism.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Proposed theoretical analysis of formal relations between ActInf and diffusion models** — The catechism plans (for 2023) an analytical paper and literature review comparing Latent Diffusion Models with belief propagation in Active Inference.
-- **Proposed integration of diffusion models into the Active Inference formalism** — Planned applied work: build on existing implementations and design experiments testing DMs as learned representations within the action-perception loop.
+- **Proposed theoretical analysis of formal relations between ActInf** — The catechism plans (for 2023) an analytical paper and literature review comparing Latent Diffusion Models with belief propagation in Active Inference.
+- **Proposed integration of diffusion models into the Active** — Planned applied work: build on existing implementations and design experiments testing DMs as learned representations within the action-perception loop.
 - **Proposed cadCAD-based multi-agent work extending Active Blockference** — Plans to use the cadCAD complex adaptive dynamics package for cognitive ecosystem design and to extend the Active Blockference package.
 
 ## Key Findings
@@ -51,7 +51,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with Active Diffusion, diffusion models, Active Inference
+- Familiarity with Active Inference, Diffusion Model, Catechism
 - Background in AII Ecosystem fundamentals
 - Access to source repository: N/A
 

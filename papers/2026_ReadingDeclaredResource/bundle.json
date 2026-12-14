@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": "https://github.com/docxology/copper_line",
     "full_text": "https://docxology.github.io/media/papers/2026_ReadingDeclaredResource/full_text.md",
@@ -48,7 +48,7 @@
       "#IntervalArithmetic",
       "#BurdenAttribution"
     ],
-    "implications": "The paper's stated implications are documented in the linked work.",
+    "implications": "Implication: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Reading%20Declared%20Resource%20Use%20and%20Commitments%20with%20Copper%20Line%0A%0ACopper%20Line%20helps%20maintainers%20and%20reviewers%20read%20one%20dated%20declaration%20of%20finite%20resources.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReadingDeclaredResourceUse255.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcopper_line",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReadingDeclaredResourceUse255.html",
@@ -56,24 +56,36 @@
     },
     "platforms": {
       "bluesky": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources.\n\nhttps://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nhttps://github.com/docxology/copper_line",
-      "linkedin": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nCode: https://github.com/docxology/copper_line",
+      "linkedin": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.\n\nImplication: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nCode: https://github.com/docxology/copper_line",
       "mastodon": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nCode: https://github.com/docxology/copper_line",
       "x": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources.\n\nhttps://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html"
     },
-    "post": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nCode: https://github.com/docxology/copper_line",
+    "post": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.\n\nImplication: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nCode: https://github.com/docxology/copper_line",
     "short_post": "Reading Declared Resource Use and Commitments with Copper Line\n\nCopper Line helps maintainers and reviewers read one dated declaration of finite resources.\n\nhttps://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html\n\nhttps://github.com/docxology/copper_line",
     "summary": "Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation."
   },
   "structured": {
     "domain_name": "Computational",
-    "findings": [],
+    "findings": [
+      "Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.",
+      "Adding a separate three-hour commitment raises complete exposure to [10, 10] with headroom [-2, -2] (exceeded); widening the remaining band to [5, 7] gives exposure [7, 9] and headroom [-1, 1] (uncertain).",
+      "A known subtotal [9, 9] plus an unknown commitment already proves exceedance of capacity 8 while headroom stays null; an unknown proposal leaves exposure [7, 7] and headroom [1, 1] and marks only proposal completeness false.",
+      "Separate pools never combine even with the same unit: an added November cash pool reads [1,500, 1,500] exposure against 4,000 cents, and a December time pool reads [1, 1] against eight hours, while dimension-mismatched rows are retained but block the reading."
+    ],
     "keywords": [
       "finite resources",
       "interval arithmetic",
       "burden attribution",
-      "line set"
+      "line set",
+      "exposure completeness",
+      "declared commitments"
     ],
-    "methods": [],
+    "methods": [
+      "Deterministic Python evaluator (copper-line CLI) with staged strict-JSON — Deterministic Python evaluator (copper-line CLI) with staged strict-JSON intake: exact object shapes, duplicate-field and non-finite rejection, and typed rejection of booleans, floats, negative values, reversed bounds and unequal measured bands.",
+      "Per-pool interval arithmetic over nonnegative integer bounds — Per-pool interval arithmetic over nonnegative integer bounds: recorded use and remaining commitments enter exposure, proposals stay separate, and completeness requires no blocking intake and no unknown exposure entries for that pool.",
+      "Pool-state precedence COPPER_LIMIT_EXCEEDED — Pool-state precedence COPPER_LIMIT_EXCEEDED, COPPER_EXPOSURE_INCOMPLETE, COPPER_NO_ENTRIES, COPPER_LIMIT_UNCERTAIN and COPPER_WITHIN_DECLARED_LIMIT, with signed headroom [capacity - U, capacity - L] only for complete nonempty exposure.",
+      "Canonical sorted-key JSON SHA-256 identities bind the declaration — Canonical sorted-key JSON SHA-256 identities bind the declaration, complete report and archive; the CLI archive, explicit replay and canonical report projection all consume the same native reading, exercised by worked cases C1-C7."
+    ],
     "related_software": [],
     "type": "Paper"
   },

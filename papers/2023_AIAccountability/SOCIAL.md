@@ -38,7 +38,7 @@ Paper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityP
 | --- | --- |
 | Domain | Cognitive Security |
 | Type | Paper |
-| Keywords | AI accountability; NTIA; policy comment; cognitive security; P3IF; information risk; AI governance; synthetic intelligence |
+| Keywords | Artificial Intelligence; Cyberinsurance; Professionalization; Regulation; Self-Regulation; Policy |
 | Findings | The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.; They argue sectoral standards (e.g. 'AI in medicine') built on existing licensure and duties of care are more practical than standards for AI as a whole.; The comment describes HIPPO, a no-fault mutual self-insurance structure considered in forthcoming proposals by several contributors, with strict liability, pooled reserve and mass contract components.; They call for data 'meta-standards' covering stable external reference to data and abstract entities, verified clearinghouses/data trusts, and annotation affordances.; They recommend NTIA act as facilitating and convening authority for professionalization, data standardization/stable reference, and insurance-like structures. |
 | Methods | Joint public comment to NTIA docket NTIA-2023-0005-0001 — Four organizations (IRSIRI, AII, PFH, COGSEC) submitted a policy comment organized as background/basis followed by recommendations.; BOLTS (business, operations, legal, technical, social) framing — The authors frame AI use-cases and risks across business, operations, legal, technical and social contexts drawing on their combined backgrounds. |
 | Related software | — |

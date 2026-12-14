@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Active Inference-augmented Ant Colony Optimization for the TSP, Belief-weighted node selection and free-energy tour scoring, Benchmark against basic ACO and Nearest Neighbor on random symmetric graphs
+- Extracts methods: Active Inference-augmented Ant Colony Optimization for the TSP, Belief-weighted node selection and free-energy tour scoring, Benchmark against basic ACO and Nearest Neighbor on
 - Identifies findings: The Active Inference-enhanced ACO gave mean tour-length improvements over basic ACO at every graph size tested, peaking at 8.81% for 100-node graphs., Relative computational overhead fell with graph size, from 9.46% at 25 nodes to 1.97% at 500 nodes., Tour-length improvements were significant by paired t-test and Wilcoxon test, but the Mann-Whitney U test found no significant difference in overall distributions.
 - Maps contributions to Active Inference literature
 

@@ -14,13 +14,13 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Infinite Games` · `Instantaneous Remote Teams` · `Complex Adaptive Systems` · `memetics` · `narrative design` · `cognitive security`
 
 ## Methods
 
-- **Complex Adaptive Systems framing of remote teams and narrative ecosystems** — Uses the CAS framework to explore how games played by remote teams could be harnessed through platform design choices.
+- **Complex Adaptive Systems framing of remote teams and** — Uses the CAS framework to explore how games played by remote teams could be harnessed through platform design choices.
 - **World of Warcraft PvE/PvP play as a case study of rapid team formation** — Draws on WoW raid and player-vs-player teams to illustrate rapidly assembled teams and cultural transmission.
-- **Design sketch: formal-informal interface for collaborative world-building** — Idea I proposes formal memetics where technical users set world parameters while prose and art contributors co-evolve the narrative.
+- **Design sketch: formal-informal interface for collaborative** — Idea I proposes formal memetics where technical users set world parameters while prose and art contributors co-evolve the narrative.
 - **Design sketch: Red/Blue/Green 'Cadavre Exquis' role-playing game** — Idea II proposes a case-management-like knowledge-mapping game with sword, shield and integrating roles plus role-specific guiding questions.
 
 ## Key Findings

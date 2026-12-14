@@ -14,11 +14,14 @@
 
 ## Keywords
 
-`NSF reporting` · `postdoctoral research` · `synthetic intelligence` · `automated reporting` · `research dissemination` · `prompt engineering`
+`Postdoctoral reporting` · `National Science Foundation` · `Generative intelligence` · `Prompt engineering` · `Synthetic intelligence` · `Dynamic reporting`
 
 ## Methods
 
-_No paper-specific methods have been summarized yet; see the abstract and the full text._
+- **Updatable postdoc profiles as the system's data layer** — The proposed system has postdocs supply structured and unstructured data on deliverables, research progress, insights and collaborations, optionally including social media and websites for a comprehensive digital footprint.
+- **Prompt-engineered normalization of report content** — Prompt engineering and synthetic intelligence approaches reformat and standardize submissions without distorting factual content, for example converting publication details into bullet points.
+- **Dynamic, multi-format real-time reporting system** — A dynamic reporting component generates real-time, evolving reports that can be adapted in length, language, genre and media form, including imagery, video and augmented/virtual reality.
+- **Implementation strategy spanning architecture, interface, security** — The proposal outlines implementation through system composition, a user-centric interface, robust cyber and cognitive security, and ongoing adaptive refinement based on feedback and technological progress.
 
 ## Key Findings
 

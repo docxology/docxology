@@ -14,13 +14,13 @@
 
 ## Keywords
 
-`ResNei` · `Research Neighbourhood` · `collaborative research` · `distributed collaboration` · `interdisciplinary` · `knowledge sharing`
+_No keywords recorded for this work._
 
 ## Methods
 
 - **Action-Intention interaction model (no predictive intent inference yet)** — Design treats explicit user actions (uploading, annotating, opening a concept map) as signals of research direction; the document states intent is not yet inferred predictively.
 - **Knowledge graph of Conceptual Nexus Models (Research Discovery Engine)** — The proposed core engine builds a knowledge graph structured as Conceptual Nexus Models, modular representations of connected ideas from a research corpus.
-- **Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB, Docker)** — Specifies frontend/backend components including PDF.js and LaTeX rendering, NLP document processing, ElasticSearch indexing, a graph database, and Docker/CI deployment.
+- **Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB** — Specifies frontend/backend components including PDF.js and LaTeX rendering, NLP document processing, ElasticSearch indexing, a graph database, and Docker/CI deployment.
 - **Assumptions and harms/risks/amelioration tables** — Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalisation of less-cited research) with proposed mitigations.
 - **Neuro-informed cognitive load design principles** — Applies progressive disclosure, contextual cues, fault tolerance (undo/redo, version history), and adaptive complexity, referencing a neuroscience-informed UX table.
 

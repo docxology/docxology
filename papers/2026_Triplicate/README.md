@@ -33,7 +33,7 @@
 
 - **Pure-Python engine rendering YAML content to a print-ready PDF** — template_newspaper reads a masthead manifest and per-page YAML files and renders a twelve-page large-format newspaper to PDF.
 - **Hybrid drawn-furniture / ReportLab-flowed-body layout strategy** — Fixed furniture is drawn on the canvas first, then body copy flows through ReportLab frames via Frame.addFromList, splitting paragraphs across columns.
-- **Nine single-responsibility modules with a deterministic four-step pipeline** — Editions are produced by Load, Measure, Compose and Emit steps across modules such as geometry, content, typography, figures, layout and engine.
+- **Nine single-responsibility modules with a deterministic four-step** — Editions are produced by Load, Measure, Compose and Emit steps across modules such as geometry, content, typography, figures, layout and engine.
 - **Procedural Pillow halftone scenes and monochrome Matplotlib charts** — Photographic elements are procedural grayscale Pillow scenes with a 45-degree halftone screen; data graphics are black-and-gray Matplotlib charts.
 - **pytest end-to-end render tests, mypy type checking, ruff linting** — A pytest suite tests the pure logic and renders the edition end-to-end, asserting a valid twelve-page PDF at correct trim with no over-set page.
 

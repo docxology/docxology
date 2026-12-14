@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations"
 description: "Sparse waypoint analysis is privacy-sensitive: it must separate movement from irregular reporting, missingness, spatial coarsening, and corruption while preserving uncertainty about hidden location. Active FractalRabbit provides a controlled, artifac..."
-tags: ["activefractalrabbit"]
+tags: ["active-inference", "pomdp", "belief-filtering", "synthetic-benchmark", "sparse-waypoint-observations", "pymdp"]
 domain: "Cognitive Security"
 citation: "Daniel Ari Friedman (2026). *Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations*. Zenodo."
 doi: "10.5281/zenodo.21330636"
@@ -14,17 +14,17 @@ doi: "10.5281/zenodo.21330636"
 
 ## Context
 
-This work addresses topics in **Cognitive Security**: ActiveFractalRabbit.
+This work addresses topics in **Cognitive Security**: active inference, POMDP, belief filtering, synthetic benchmark.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator lane** — The headline lane uses a deterministic synthetic FractalRabbit-format fixture; a separate lane runs the pinned open-source NSA FractalRabbit software.
-- **Discrete POMDP generative model over grid cells with four categorical modalities** — Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.
-- **Matched-information comparison of 14 predictors incl. HMM, particle, pymdp** — Temporal, Markov, sequence, state-space, neural, latent-state and active inference predictors are scored on held-out next-cell log-loss under matched information sets.
-- **Soft-vs-hard marginalization protocol under a K-ary symmetric noisy emission** — Soft belief, hard MAP and observed-Markov predictors share transition, emission and priors, differing only in marginalize-versus-commit, across emission flip probabilities.
-- **Traveller-clustered bootstrap with Holm and Benjamini-Hochberg correction** — Paired loss differences use traveller-clustered bootstrap intervals (B = 2000) with Holm-Bonferroni primary and BH secondary correction.
+- **Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator** — The headline lane uses a deterministic synthetic FractalRabbit-format fixture; a separate lane runs the pinned open-source NSA FractalRabbit software.
+- **Discrete POMDP generative model over grid cells with** — Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.
+- **Matched-information comparison of 14 predictors incl. HMM, particle** — Temporal, Markov, sequence, state-space, neural, latent-state and active inference predictors are scored on held-out next-cell log-loss under matched information sets.
+- **Soft-vs-hard marginalization protocol under a K-ary symmetric noisy** — Soft belief, hard MAP and observed-Markov predictors share transition, emission and priors, differing only in marginalize-versus-commit, across emission flip probabilities.
+- **Traveller-clustered bootstrap with Holm and Benjamini-Hochberg** — Paired loss differences use traveller-clustered bootstrap intervals (B = 2000) with Holm-Bonferroni primary and BH secondary correction.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ Verification points for this work:
 
 ## Prerequisites
 
-- Familiarity with ActiveFractalRabbit
+- Familiarity with active inference, POMDP, belief filtering
 - Background in Cognitive Security fundamentals
 - Access to source repository: ActiveInferenceInstitute/active_fractal_rabbit
 

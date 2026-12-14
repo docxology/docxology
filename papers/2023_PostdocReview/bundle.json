@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T22:14:27Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_PostdocReview/full_text.md",
@@ -60,9 +60,9 @@
     },
     "hashtags": [
       "#MediaTeaching",
-      "#PostdoctoralReview",
-      "#ResearchPortfolio",
-      "#ActiveInference"
+      "#ActiveInference",
+      "#CognitiveSecurity",
+      "#Biology"
     ],
     "implications": "Implication: The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.",
     "intents": {
@@ -89,15 +89,10 @@
       "Beyond research, it reports 230 total drawing livestreams (about 150 in the last three years), plus Synergetics and PaperStreams on a personal channel."
     ],
     "keywords": [
-      "postdoctoral review",
-      "research portfolio",
       "Active Inference",
-      "entomology",
-      "cognitive security",
-      "meta-science",
-      "philosophy",
-      "biology",
-      "interdisciplinary research"
+      "Cognitive Security",
+      "Biology",
+      "Entomology"
     ],
     "methods": [
       "Review structured by six working areas — The slide deck organizes 2020-2023 postdoc outputs into Biology, Entomology, Active Inference, Cognitive Security, Meta-Science, and Philosophy & Arts.",

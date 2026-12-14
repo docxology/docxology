@@ -21,7 +21,7 @@ This work addresses topics in **Active Inference**: Consciousness, Science, Comm
 
 Primary methods and techniques applied in this work:
 
-- **Timestamped transcript of a July 26, 2023 Active Inference Institute livestream** — Records a ~10-minute talk by Megan Peters followed by a three-way discussion with Nora Bradford and Daniel Friedman.
+- **Timestamped transcript of a July 26, 2023 Active** — Records a ~10-minute talk by Megan Peters followed by a three-way discussion with Nora Bradford and Daniel Friedman.
 - **Peters' case examples of media coverage of consciousness science** — Peters walks through quoted headlines and passages from news coverage (e.g. Nature, Science, The Economist) and critiques each.
 
 ## Key Findings

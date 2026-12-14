@@ -14,7 +14,7 @@
 
 ## Keywords
 
-_No keywords recorded for this work._
+`Social cortex` · `Beacons` · `Object labeling` · `Signal pulses` · `Epigenetic table` · `Agent simulation`
 
 ## Methods
 

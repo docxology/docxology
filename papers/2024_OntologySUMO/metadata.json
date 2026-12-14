@@ -110,17 +110,17 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Tentative term-by-term alignment of Active Inference topics to SUMO entities",
+      "name": "Tentative term-by-term alignment of Active Inference topics to",
       "description": "Built an alignment table proposing, for a subset of Active Inference Ontology terms, the SUMO files, supersets, subsets and relations likely to correspond to each topic.",
       "evidence": "For a subset of Active Inference terms, we identify published SUMO files (i.e. .kif files) likely to contain correctly delineated mappings of those topics; likely SUMO supersets of"
     },
     {
-      "name": "Grouping Active Inference topics into modules and core/entailed/supplemental lists",
+      "name": "Grouping Active Inference topics into modules",
       "description": "Organized topics into informal modules (e.g. Action, Bayesian Statistics, Markov Partitioning) and assigned each to one of three exposition lists.",
       "evidence": "List. Each individual topics has been assigned to one of three “lists.” This is a porous partition, created to help organize exposition."
     },
     {
-      "name": "Structured SUMO columns: superclass/instanceOf, subclasses, domains, other relations",
+      "name": "Structured SUMO columns: superclass/instanceOf, subclasses, domains",
       "description": "Situated each aligned term in SUMO via columns for more-general relations, less-general subclasses/subrelations, argument domains, and other SUMO relations.",
       "evidence": "this column situates a conceptual entity in the whole SUMO ontology by showing the term’s place one or more “upward” or “including” or contextual or more-general relationships"
     },

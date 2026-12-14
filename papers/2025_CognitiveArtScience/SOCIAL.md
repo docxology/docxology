@@ -40,7 +40,7 @@ Paper: https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward
 | --- | --- |
 | Domain | Art & Synergetics |
 | Type | Paper |
-| Keywords | cognitive art-science; aesthetic experience; creative cognition; Active Inference; art-science integration |
+| Keywords | — |
 | Findings | The essay argues that alternating 2→3 analytical and 4→3 generative moves lets systems balance exploitation with exploration and optimization with open-ended creativity.; It concludes that cognitive wholeness emerges when explanation and anticipation co-operate in sustained dialogue across scales.; The author proposes that self-awareness of crossing the intra-activity threshold is when cognitive science becomes cognitive art. |
 | Methods | Four-fold firstness-to-fourthness conceptual schema — Frames procedural craft, conceptual articulation, adaptive intelligence, and the observing niche as firstness through fourthness to relate cognitive science and art.; Contrast of analytical 2→3 and generative 4→3 moves — Distinguishes moves that compress past data into predictive structure from moves that open space for unknown futures, illustrated with Blake quotations and Goodhart's Law. |
 | Related software | — |
