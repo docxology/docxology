@@ -1,31 +1,44 @@
-# Green Line: a capacity-under-development instrument
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 Green Line: a capacity-under-development instrument
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24069456.svg)](https://doi.org/10.5281/zenodo.24069456)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24069456-blue)](https://doi.org/10.5281/zenodo.24069456)
 
 ---
 
 ## Abstract
 
-A capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry. Observations phrased as certification or credential language are staged aside with a note, never scored. It measures what is still growing — never competence, mastery, or virtue. Code and prose are Apache-2.0 licensed. See LICENSE in the repository.
+> A capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry. Observations phrased as certification or credential language are staged aside with a note, never scored. It measures what is still growing — never competence, mastery, or virtue. Code and prose are Apache-2.0 licensed. See LICENSE in the repository.
 
 ## Keywords
 
-active inference · governance · apprenticeship · growth records · capacity under development · open science
+`active inference` · `governance` · `apprenticeship` · `growth records` · `capacity under development` · `open science`
+
+## Methods
+
+- **Three-stage read: intake, tag-intersection matching, status projection** — Self-declared observations are normalized fail-closed, matched to growth records whose tags intersect the attempt's tags, then projected into present/missing/stale marker surfaces.
+- **Formal definitions of growth records, freshness windows and aggregation** — Defines growth records, cultivation attempts, freshness relative to a review date and window, a finding rule, and an aggregation rule over four statuses.
+- **Lexical counter-signal staging of certification/credential language** — Observations labeled with certification, credential or resume language are set aside with a note and not counted toward any marker surface.
+- **Canonical serialization pinned by SHA-256 digests (pure stdlib package)** — Each read is a pure function of attempt, registry and review config, serialized canonically and pinned by a SHA-256 digest of reading and registry.
+
+## Key Findings
+
+- A read returns one of four staged statuses describing marker coverage at a review date, explicitly not competence, mastery or permission.
+- In the worked example, one applied record reads STAGED and the rest NEEDS_MARKER, so the overall status is NEEDS_MARKER.
+- Adding a 'certified as expert' observation leaves the read unchanged because certification language is staged aside rather than scored.
+- The author states the limit that a read describes marker declarations, not verified practice or skill growth.
+- The author notes counter-signal detection is lexical, so an innocently phrased resume-shaped record passes intake.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
-| Field | Value |
-|------|-------|
-| **DOI** | [10.5281/zenodo.24069456](https://doi.org/10.5281/zenodo.24069456) |
-| **Published** | 2026-09-18 |
-| **Version** | 0.1.0 |
-| **Zenodo record** | https://zenodo.org/records/22833491 |
-
-## Files
-
-- `green_line_combined.pdf` - Zenodo PDF
+- DOI: [10.5281/zenodo.24069456](https://doi.org/10.5281/zenodo.24069456)
+- Zenodo record: [https://zenodo.org/records/22833491](https://zenodo.org/records/22833491)
+- PDF: [green_line_combined.pdf](https://docxology.github.io/media/papers/2026_GreenLine/green_line_combined.pdf)
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/22833491)
 
 ## Citation
 
@@ -33,11 +46,11 @@ active inference · governance · apprenticeship · growth records · capacity u
 
 ## Related
 
-- Zenodo record: https://zenodo.org/records/22833491
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md) · [All Papers](../README.md)
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
 
-## Source archive (2026-11-15)
-
-[Repository archive](https://doi.org/10.5281/zenodo.24124419). [Prior manuscript deposit](https://doi.org/10.5281/zenodo.24069456). The retained manuscript PDF and extracted text represent their earlier documented editions.
-
-Prior manuscript deposit: https://doi.org/10.5281/zenodo.22833491. The retained PDF and extraction retain their earlier documented edition.
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

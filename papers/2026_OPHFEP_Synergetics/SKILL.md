@@ -1,32 +1,58 @@
 ---
-name: oph-fep-synergetics
-description: Navigate executable correspondences across OPH, FEP and Synergetics.
-tags: ["active-inference", "synergetics"]
-domain: Active Inference
-citation: "Friedman, Daniel Ari and Mueller, Bernhard (2026). Observers, Blankets, and Screens, v0.2.0."
+# docxology:generated-document SKILL.md; ownership=explicit-manifest
+name: "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
+description: "An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and F..."
+tags: ["active-inference", "synergetics", "observer-patch-holography"]
+domain: "Active Inference"
+citation: "Daniel Ari Friedman, Bernhard Mueller (2026). *Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics*. Zenodo."
+doi: "10.5281/zenodo.25072948"
+artifact_doi: "10.5281/zenodo.25072949"
 ---
 
-# OPH-FEP-Synergetics
+# Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+
+**Daniel Ari Friedman, Bernhard Mueller** (2026) · Active Inference
 
 ## Context
-A correspondence battery across three frameworks.
+
+This work addresses topics in **Active Inference**: free energy principle, active inference, cellular sheaves, Synergetics.
 
 ## Methods
-Read each probe and its stated premises.
+
+Primary methods and techniques applied in this work:
+
+No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
 
 ## Key Findings
-Reported correspondences and obstructions require source review; no independent replication claimed.
+
+Core contributions and results:
+
+No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
 
 ## Related Works
-See the unified bibliography.
+
+See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 
 ## Validation
-Verify the edition DOI and compare the source-evidence digest with the release PDF. The retained local PDF and earlier text belong to v0.1.0.
+
+Verification points for this work:
+
+- Canonical DOI: 10.5281/zenodo.25072948
+- PDF SHA-256: Not recorded
+- Pairing confidence: strong
+- Last checked: 2026-12-11T21:11:00Z
+- Artifact DOI: 10.5281/zenodo.25072949
 
 ## Prerequisites
-Familiarity with active inference and Synergetics.
+
+- Familiarity with free energy principle, active inference, cellular sheaves
+- Background in Active Inference fundamentals
+- Access to source repository: docxology/OPH-FEP-Synergetics
 
 ## Instructions
-1. Open the [v0.1.0 repository release](https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0) and check the [local evidence receipt](source_evidence.json). The [paper overview](README.md) links the manuscript and citation.
-2. Read the manuscript and probe definitions.
-3. Keep failed probes and premises explicit when explaining results.
+
+When working with this paper:
+
+1. Reference the DOI for citation: `10.5281/zenodo.25072948`
+2. Consult the published source for the methods before reusing this work.
+3. Check reported findings against the published source and metadata.

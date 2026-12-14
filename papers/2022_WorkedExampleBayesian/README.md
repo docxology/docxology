@@ -10,7 +10,11 @@
 
 ## Abstract
 
-> Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel. https://arxiv.org/abs/2206.12996 Session 049.0, September 30, 2022 https://www.youtube.com/watch?v=OtX2Fpzn7KA Session 049.1, October 5, 2022 https://www.youtube.com/watch?v=dAtC-Enmc8M Session 049.2, October 12, 2022 https://www.youtube.com/watch?v=2SuBJBEg9LI
+> Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel. …
+
+## Keywords
+
+_No keywords recorded for this work._
 
 ## Methods
 
@@ -42,3 +46,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

@@ -12,6 +12,10 @@
 
 > BehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so that they are decomposable Onto the lowest level (which is muscle tension %) “ BevCYC is a framework that implements a decomposable Chain of Node ( N – N – N ) Representing an Action Sequence / Concept Sequence That is based on the Epigenetic Cycle ideations.
 
+## Keywords
+
+_No keywords recorded for this work._
+
 ## Methods
 
 - **Decomposable chain of nodes (N–N–N) for action/concept sequences** — Proposes BevCYC as a chain of empty nodes for action-context pairs, modeled on epigenetic-cycle ideas, representing action or concept sequences.
@@ -44,3 +48,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

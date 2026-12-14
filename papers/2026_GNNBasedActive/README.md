@@ -1,42 +1,57 @@
-# GNN-based active inference for Battleship
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 GNN-based active inference for Battleship
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23670187.svg)](https://doi.org/10.5281/zenodo.23670187)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23670187-blue)](https://doi.org/10.5281/zenodo.23670187)
 
 ---
 
 ## Abstract
 
-An inspectable Generalized Notation Notation (GNN)-specified active inference Battleship implementation, manuscript, and reproducibility materials. Finite-catalog Bayesian inference and one-shot objectives; no unrestricted optimality or empirical efficacy claim. Version 0.5.0 is the organization and visual-explanation edition: transferred GitHub repository, updated DOI-bearing manuscript, enhanced dashboard explanations, and a captioned 20-minute lecture with slides and transcript. Scientific traces and statistical design are unchanged. Synthetic local Aiden narration; original script and artwork are CC BY 4.0.
+> The selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective. It reports a prospectively specified 1280-search follow-up across 256 paired units and five strategies, with strategy comparisons limited to the declared generator and objectives. The text explicitly disclaims an unrestricted Battleship solver, a new inference principle or a validated educational intervention. This catalog refresh does not reproduce its seeded analyses or statistical results.
 
 ## Keywords
 
-active inference · Battleship · Generalized Notation Notation · Bayesian inference · active sensing · reproducible software
+`active inference` · `Battleship` · `Generalized Notation Notation` · `Bayesian inference` · `active sensing` · `reproducible software`
+
+## Methods
+
+- **Finite-catalog Bayesian inference and one-step objective** — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.
+- **Specified paired strategy comparison** — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.
+
+## Key Findings
+
+- The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.
+- The manuscript presents an inspectable implementation rather than an unrestricted solver or validated educational intervention.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
-| Field | Value |
-|------|-------|
-| **DOI** | [10.5281/zenodo.23670187](https://doi.org/10.5281/zenodo.23670187) |
-| **Published** | 2026-10-26 |
-| **Version** | 0.5.0 |
-| **Zenodo record** | https://zenodo.org/records/23670187 |
-| **GitHub release** | https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0 |
-| **Source repository** | https://github.com/ActiveInferenceInstitute/active_inference_battleship |
-
-## Files
-
-- `Active_Inference_Battleship_slides.pdf` - Zenodo PDF
-- `active_inference_battleship_combined.pdf` - Zenodo PDF
+- GitHub repository: [ActiveInferenceInstitute/active_inference_battleship](https://github.com/ActiveInferenceInstitute/active_inference_battleship)
+- GitHub release: [v0.5.0](https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0)
+- DOI: [10.5281/zenodo.23670187](https://doi.org/10.5281/zenodo.23670187)
+- Artifact DOI: [10.5281/zenodo.23676081](https://doi.org/10.5281/zenodo.23676081)
+- Zenodo record: [https://zenodo.org/records/23676081](https://zenodo.org/records/23676081)
+- Historical local PDF: [Active_Inference_Battleship_slides.pdf](https://docxology.github.io/media/papers/2026_GNNBasedActive/Active_Inference_Battleship_slides.pdf)
+- Current PDF (Zenodo, version 0.5.0): [active_inference_battleship_combined.pdf](https://zenodo.org/api/records/23676081/files/active_inference_battleship_combined.pdf/content)
+- Local PDFs remain preserved historical archives.
+- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
+- PDF SHA-256: 185ef512d594656acfee81c14fdd8e280e7d4e837e2b27a8d0c597c46b3cde00
 
 ## Citation
 
-> Friedman, D. A. (2026). *GNN-based active inference for Battleship*. Zenodo. DOI: 10.5281/zenodo.23670187. URL: https://doi.org/10.5281/zenodo.23670187.
+> Daniel Ari Friedman (2026). *GNN-based active inference for Battleship*. Zenodo. DOI: 10.5281/zenodo.23670187. URL: https://doi.org/10.5281/zenodo.23670187.
 
 ## Related
 
-- Zenodo record: https://zenodo.org/records/23670187
-- GitHub release: https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.0
-- Source repository: https://github.com/ActiveInferenceInstitute/active_inference_battleship
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md) · [All Papers](../README.md)
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

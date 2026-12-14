@@ -1226,6 +1226,11 @@ UTILITIES = [
         "audit",
     ),
     (
+        "audit_paper_docs.py",
+        "Read-only completeness, ownership, counts-signpost, and hardcoded-total audit for papers/*/README.md and AGENTS.md; runs in validate_repo.py",
+        "audit",
+    ),
+    (
         "sync_paper_editions.py",
         "Audits and verifies local paper PDF editions against declared metadata; downloads missing reviewed remote primaries with checksum/size receipts",
         "audit/network",

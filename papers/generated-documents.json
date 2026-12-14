@@ -1199,6 +1199,15 @@
       "path": "2026_ActInfMetaAnalysis/SKILL.md"
     },
     {
+      "path": "2026_ActiveAssemblyTheory/AGENTS.md"
+    },
+    {
+      "path": "2026_ActiveAssemblyTheory/README.md"
+    },
+    {
+      "path": "2026_ActiveAssemblyTheory/SKILL.md"
+    },
+    {
       "path": "2026_ActiveCardference/AGENTS.md"
     },
     {
@@ -1215,6 +1224,15 @@
     },
     {
       "path": "2026_ActiveChessference/SKILL.md"
+    },
+    {
+      "path": "2026_ActiveComputeference/AGENTS.md"
+    },
+    {
+      "path": "2026_ActiveComputeference/README.md"
+    },
+    {
+      "path": "2026_ActiveComputeference/SKILL.md"
     },
     {
       "path": "2026_ActiveFractalRabbit/AGENTS.md"
@@ -1242,6 +1260,15 @@
     },
     {
       "path": "2026_ActiveInferenceJournal/SKILL.md"
+    },
+    {
+      "path": "2026_ActiveInferenceLanguage/AGENTS.md"
+    },
+    {
+      "path": "2026_ActiveInferenceLanguage/README.md"
+    },
+    {
+      "path": "2026_ActiveInferenceLanguage/SKILL.md"
     },
     {
       "path": "2026_ActiveInferenceMulti/AGENTS.md"
@@ -1280,6 +1307,15 @@
       "path": "2026_ActiveSkillference/SKILL.md"
     },
     {
+      "path": "2026_AgenticSecurityOperating/AGENTS.md"
+    },
+    {
+      "path": "2026_AgenticSecurityOperating/README.md"
+    },
+    {
+      "path": "2026_AgenticSecurityOperating/SKILL.md"
+    },
+    {
       "path": "2026_AlphaCOGANT/AGENTS.md"
     },
     {
@@ -1287,6 +1323,15 @@
     },
     {
       "path": "2026_AlphaCOGANT/SKILL.md"
+    },
+    {
+      "path": "2026_Antropy/AGENTS.md"
+    },
+    {
+      "path": "2026_Antropy/README.md"
+    },
+    {
+      "path": "2026_Antropy/SKILL.md"
     },
     {
       "path": "2026_AutopoieticProjectGeneration/AGENTS.md"
@@ -1361,6 +1406,15 @@
       "path": "2026_BlakeanEntomology/SKILL.md"
     },
     {
+      "path": "2026_BlueLine/AGENTS.md"
+    },
+    {
+      "path": "2026_BlueLine/README.md"
+    },
+    {
+      "path": "2026_BlueLine/SKILL.md"
+    },
+    {
       "path": "2026_BoundedAutoResearchTiny/AGENTS.md"
     },
     {
@@ -1395,6 +1449,15 @@
     },
     {
       "path": "2026_CallSigner/SKILL.md"
+    },
+    {
+      "path": "2026_CascadianSynergetics/AGENTS.md"
+    },
+    {
+      "path": "2026_CascadianSynergetics/README.md"
+    },
+    {
+      "path": "2026_CascadianSynergetics/SKILL.md"
     },
     {
       "path": "2026_Codomyrmex/AGENTS.md"
@@ -1433,6 +1496,24 @@
       "path": "2026_CognitiveIntegrity/SKILL.md"
     },
     {
+      "path": "2026_CognitiveIntegrityFramework/AGENTS.md"
+    },
+    {
+      "path": "2026_CognitiveIntegrityFramework/README.md"
+    },
+    {
+      "path": "2026_CognitiveIntegrityFramework/SKILL.md"
+    },
+    {
+      "path": "2026_CognitiveIntegrityFramework2/AGENTS.md"
+    },
+    {
+      "path": "2026_CognitiveIntegrityFramework2/README.md"
+    },
+    {
+      "path": "2026_CognitiveIntegrityFramework2/SKILL.md"
+    },
+    {
       "path": "2026_ConvergenceAnalysisGradient/AGENTS.md"
     },
     {
@@ -1440,6 +1521,15 @@
     },
     {
       "path": "2026_ConvergenceAnalysisGradient/SKILL.md"
+    },
+    {
+      "path": "2026_CoordinatingField/AGENTS.md"
+    },
+    {
+      "path": "2026_CoordinatingField/README.md"
+    },
+    {
+      "path": "2026_CoordinatingField/SKILL.md"
     },
     {
       "path": "2026_CrescentCity/AGENTS.md"
@@ -1631,6 +1721,15 @@
       "path": "2026_FourfoldVision/SKILL.md"
     },
     {
+      "path": "2026_FractiSkills/AGENTS.md"
+    },
+    {
+      "path": "2026_FractiSkills/README.md"
+    },
+    {
+      "path": "2026_FractiSkills/SKILL.md"
+    },
+    {
       "path": "2026_FrontierHandbook/AGENTS.md"
     },
     {
@@ -1649,6 +1748,15 @@
       "path": "2026_FrontierStudio/SKILL.md"
     },
     {
+      "path": "2026_GNNBasedActive/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNBasedActive/README.md"
+    },
+    {
+      "path": "2026_GNNBasedActive/SKILL.md"
+    },
+    {
       "path": "2026_GeneralizedNotationNotationGNN/AGENTS.md"
     },
     {
@@ -1665,6 +1773,15 @@
     },
     {
       "path": "2026_GoldenLine/SKILL.md"
+    },
+    {
+      "path": "2026_GreenLine/AGENTS.md"
+    },
+    {
+      "path": "2026_GreenLine/README.md"
+    },
+    {
+      "path": "2026_GreenLine/SKILL.md"
     },
     {
       "path": "2026_H3Dymaxion/AGENTS.md"
@@ -1694,6 +1811,24 @@
       "path": "2026_IllegalStatesMostly/SKILL.md"
     },
     {
+      "path": "2026_IronLine/AGENTS.md"
+    },
+    {
+      "path": "2026_IronLine/README.md"
+    },
+    {
+      "path": "2026_IronLine/SKILL.md"
+    },
+    {
+      "path": "2026_JevPractice/AGENTS.md"
+    },
+    {
+      "path": "2026_JevPractice/README.md"
+    },
+    {
+      "path": "2026_JevPractice/SKILL.md"
+    },
+    {
       "path": "2026_LineSet/AGENTS.md"
     },
     {
@@ -1710,6 +1845,15 @@
     },
     {
       "path": "2026_LivingMetaAnalysis/SKILL.md"
+    },
+    {
+      "path": "2026_LocalFirstVisual/AGENTS.md"
+    },
+    {
+      "path": "2026_LocalFirstVisual/README.md"
+    },
+    {
+      "path": "2026_LocalFirstVisual/SKILL.md"
     },
     {
       "path": "2026_MappingWilliamBlake/AGENTS.md"
@@ -1739,6 +1883,15 @@
       "path": "2026_MusicNeverStopped/SKILL.md"
     },
     {
+      "path": "2026_OPHFEP_Synergetics/AGENTS.md"
+    },
+    {
+      "path": "2026_OPHFEP_Synergetics/README.md"
+    },
+    {
+      "path": "2026_OPHFEP_Synergetics/SKILL.md"
+    },
+    {
       "path": "2026_ObserversAllYouNeed/AGENTS.md"
     },
     {
@@ -1746,6 +1899,15 @@
     },
     {
       "path": "2026_ObserversAllYouNeed/SKILL.md"
+    },
+    {
+      "path": "2026_ObserversReadUniverse/AGENTS.md"
+    },
+    {
+      "path": "2026_ObserversReadUniverse/README.md"
+    },
+    {
+      "path": "2026_ObserversReadUniverse/SKILL.md"
     },
     {
       "path": "2026_PROJECTBONDSpecial/AGENTS.md"
@@ -1818,6 +1980,24 @@
     },
     {
       "path": "2026_PriorCognitiveArt/SKILL.md"
+    },
+    {
+      "path": "2026_PyCIPro/AGENTS.md"
+    },
+    {
+      "path": "2026_PyCIPro/README.md"
+    },
+    {
+      "path": "2026_PyCIPro/SKILL.md"
+    },
+    {
+      "path": "2026_ReadingDeclaredResource/AGENTS.md"
+    },
+    {
+      "path": "2026_ReadingDeclaredResource/README.md"
+    },
+    {
+      "path": "2026_ReadingDeclaredResource/SKILL.md"
     },
     {
       "path": "2026_RealizingEmptiness/AGENTS.md"
@@ -1928,6 +2108,24 @@
       "path": "2026_ShapeBetween/SKILL.md"
     },
     {
+      "path": "2026_SilverLine/AGENTS.md"
+    },
+    {
+      "path": "2026_SilverLine/README.md"
+    },
+    {
+      "path": "2026_SilverLine/SKILL.md"
+    },
+    {
+      "path": "2026_Skillarum/AGENTS.md"
+    },
+    {
+      "path": "2026_Skillarum/README.md"
+    },
+    {
+      "path": "2026_Skillarum/SKILL.md"
+    },
+    {
       "path": "2026_SortitionUpstreamNTQR/AGENTS.md"
     },
     {
@@ -2034,6 +2232,15 @@
     },
     {
       "path": "2026_Triplicate/SKILL.md"
+    },
+    {
+      "path": "2026_VioletLine/AGENTS.md"
+    },
+    {
+      "path": "2026_VioletLine/README.md"
+    },
+    {
+      "path": "2026_VioletLine/SKILL.md"
     },
     {
       "path": "2026_WhenDoBugs/AGENTS.md"

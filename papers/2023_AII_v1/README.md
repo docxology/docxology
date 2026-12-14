@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Versioned living-document survey of the Institute and Ecosystem** — Surveys the Institute's current state and future directions in a document meant to be versioned and updated over time.
+- **Versioned living-document survey of the Institute and Ecosystem** — Surveys the Institute's state as reported in the 2023 v001.1 document and sets out future directions; the document is designed to be versioned and updated.
 - **PubMed citation-share trend for "Active Inference" (2006-July 2023)** — Plots the proportion of PubMed citations per 100,000 publications for "Active Inference" to illustrate growth of the field.
 - **Keyword scrape of affiliations in the Institute's livestream roster** — Scrapes affiliation keywords from people who appeared or were invited on livestreams, acknowledged as a partial sample.
 - **Three-scale evaluation plan: participant, Institute, Ecosystem** — Proposes evaluation of quality, performance and growth at three scales, using metrics such as surveys, commits, and course completion.
@@ -50,3 +50,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
 - [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

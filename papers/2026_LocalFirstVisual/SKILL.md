@@ -1,40 +1,56 @@
 ---
-name: "LocalFirstVisual"
-description: "Use for A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, a paired GitHub and Zenodo publication with DOI 10.5281/zenodo.25024929."
-tags: ["pen-and-ink-art", "science-art", "visual-archive", "data-descriptor", "apple-vision-featureprint", "image-embeddings", "t-sne", "k-means-clustering"]
+# docxology:generated-document SKILL.md; ownership=explicit-manifest
+name: "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis"
+description: "docxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a depend..."
+tags: ["pen-and-ink-art", "science-art", "visual-archive", "data-descriptor", "apple-vision-featureprint", "image-embeddings", "t-sne", "k-means-clustering", "reproducible-research", "digital-humanities"]
+domain: "Computational"
+citation: "Daniel Ari Friedman (2026). *A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis*. Zenodo."
+doi: "10.5281/zenodo.25024929"
 ---
 
 # A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
 
-## Instructions
+**Daniel Ari Friedman** (2026) · Computational
 
-Use this skill when working with the publication **A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis** or its paired release artifacts.
+## Context
 
-1. Ground citations in DOI `10.5281/zenodo.25024929`.
-2. Treat the Zenodo record as the archival source and the GitHub release as the executable/source release.
-3. Keep release tag `v1.0.0` and repository `docxology/docxology-art` linked when updating catalog surfaces.
+This work addresses topics in **Computational**: pen-and-ink art, science art, visual archive, data descriptor.
 
-## Key Concepts
+## Methods
 
-- **pen-and-ink art**
-- **science art**
-- **visual archive**
-- **data descriptor**
-- **Apple Vision FeaturePrint**
-- **image embeddings**
-- **t-SNE**
-- **k-means clustering**
-- **reproducible research**
-- **digital humanities**
-- **FAIR data**
-- **active inference**
+Primary methods and techniques applied in this work:
+
+No paper-specific methods summary is recorded. See the [paper overview](README.md) for the source.
+
+## Key Findings
+
+Core contributions and results:
+
+No paper-specific findings summary is recorded. See the [paper overview](README.md) for the source.
+
+## Related Works
+
+See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
+
+## Validation
+
+Verification points for this work:
+
+- Canonical DOI: 10.5281/zenodo.25024929
+- PDF SHA-256: Not recorded
+- Pairing confidence: strong
+- Last checked: 2026-12-11T21:11:00Z
 
 ## Prerequisites
 
-- Familiarity with the source repository and Zenodo record.
-- Awareness that new versions may update both GitHub and Zenodo surfaces.
+- Familiarity with pen-and-ink art, science art, visual archive
+- Background in Computational fundamentals
+- Access to source repository: docxology/docxology-art
 
-## Related
+## Instructions
 
-- [README.md](README.md)
-- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+When working with this paper:
+
+1. Reference the DOI for citation: `10.5281/zenodo.25024929`
+2. Consult the published source for the methods before reusing this work.
+3. Check reported findings against the published source and metadata.

@@ -16,7 +16,16 @@ Every catalogued work has a paper folder under `papers/` and a generated posting
 | `SOCIAL.md`, `social/post.txt` | `build_paper_bundles.py` | Human-ready posting view and plain-text post |
 | `social/<citation_key>.json` | `build_paper_bundles.py` | Secondary bundle when two catalogued works share one folder |
 
-The aggregate `data/social-bundles.json` contains all 253 works, including the rare rows without a folder. `social/README.md` is the cross-work index. Generated image names are reserved; extraction and media writers never overwrite `pageN_imgM.*` files.
+The aggregate `data/social-bundles.json` contains every catalogued work, including the rare rows without a folder; totals live in [`reports/current_counts.md`](../../reports/current_counts.md), backed by [`data/current-counts.json`](../../data/current-counts.json). `social/README.md` is the cross-work index. Generated image names are reserved; extraction and media writers never overwrite `pageN_imgM.*` files.
+
+## Documentation contract
+
+Every folder under `papers/` carries a generated `README.md` and `AGENTS.md`, owned by [`papers/generated-documents.json`](../../papers/generated-documents.json). README keeps `Abstract`, `Keywords`, `Methods`, `Key Findings`, `Artifacts`, `Citation`, and `Related`; AGENTS keeps `Agent Roles`, `Extraction Log`, `Cross-References`, and `Repository Context`. Both link the generated counts — [`reports/current_counts.md`](../../reports/current_counts.md) and [`data/current-counts.json`](../../data/current-counts.json) — instead of hardcoding repository totals. Rebuild managed guides with `regenerate_docs.py --apply` and audit coverage, structure, and evergreen links with `audit_paper_docs.py --check`:
+
+```bash
+uv run --no-sync python3 code/orchestrators/regenerate_docs.py --apply
+uv run --no-sync python3 code/orchestrators/audit_paper_docs.py --check
+```
 
 ## Build and check
 
