@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T01:46:04Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_AII_v1/full_text.md",
@@ -97,7 +97,7 @@
       "community building"
     ],
     "methods": [
-      "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's current state and future directions in a document meant to be versioned and updated over time.",
+      "Versioned living-document survey of the Institute and Ecosystem — Surveys the Institute's state as reported in the 2023 v001.1 document and sets out future directions; the document is designed to be versioned and updated.",
       "PubMed citation-share trend for \"Active Inference\" (2006-July 2023) — Plots the proportion of PubMed citations per 100,000 publications for \"Active Inference\" to illustrate growth of the field.",
       "Keyword scrape of affiliations in the Institute's livestream roster — Scrapes affiliation keywords from people who appeared or were invited on livestreams, acknowledged as a partial sample.",
       "Three-scale evaluation plan: participant, Institute, Ecosystem — Proposes evaluation of quality, performance and growth at three scales, using metrics such as surveys, commits, and course completion."
