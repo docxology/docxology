@@ -72,7 +72,7 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-14T00:00:00Z",
   "methods": [
     {
       "name": "Separated acquisition-to-rendering pipeline with provenance",

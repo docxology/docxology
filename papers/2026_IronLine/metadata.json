@@ -160,5 +160,7 @@
       "papers/2026_IronLine/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "domain": "Computational",
+  "type": "Paper"
 }

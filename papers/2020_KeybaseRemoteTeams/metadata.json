@@ -9,7 +9,7 @@
     "title": "Course",
     "type": "course"
   },
-  "domain": "🎥",
+  "domain": "Presentations & Media",
   "type": "Course",
   "venue": "Udemy",
   "creators": [
@@ -46,7 +46,7 @@
     "decision": "Link the current and archived public course pages; do not copy or redistribute course videos, slides, or page text."
   },
   "source": "Udemy course page archived 2022-01-25; current page is bot-protected",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Five-lecture introductory course",
