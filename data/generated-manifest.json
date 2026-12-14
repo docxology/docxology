@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:31:32Z",
+  "generated_at": "2026-12-14T00:43:47Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -200,8 +200,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-13.json",
-        "reports/source_coverage_2026-12-13.md"
+        "reports/source_coverage_2026-12-14.json",
+        "reports/source_coverage_2026-12-14.md"
       ],
       "sources": [
         "data/works.json",
@@ -344,7 +344,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-12.json"
+        "reports/pages_artifact_growth_2026-12-14.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -997,7 +997,7 @@
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-12.json"
+        "reports/asset_size_2026-12-14.json"
       ],
       "sources": [
         "root HTML pages",
@@ -1013,7 +1013,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-12.json"
+        "reports/accessibility_static_2026-12-14.json"
       ],
       "sources": [
         "root HTML pages",
