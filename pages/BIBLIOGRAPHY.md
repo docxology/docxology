@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**257 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**258 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**231** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **2** Reports
+**232** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **2** Reports
 
-> **257** works in the table below **·** **254** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
+> **258** works in the table below **·** **255** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links to a folder where one exists; some rows (e.g. YouTube series) have no per-paper folder in this table.
 
 ---
 
@@ -301,6 +301,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 259 | 2026 | 💻 | Paper | An Agentic Energy and Information Ledger | *Zenodo* | [10.5281/zenodo.25024885](https://doi.org/10.5281/zenodo.25024885) | [📁](../papers/2026_AgenticEnergyInformation/) | Friedman, Daniel |
 | 260 | 2026 | 🧠 | Paper | Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation | *arXiv (preprint)* | [10.48550/arXiv.2607.14833](https://doi.org/10.48550/arXiv.2607.14833) | [📁](../papers/2026_RecognizingMindWandering/) | Kavi, Prakash Chandra; Friedman, Daniel Ari; Patow, Gustavo |
 | 261 | 2026 | 💻 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | *GitHub Releases* | [Public manuscript release](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) | [📁](../papers/2026_ExoplanetReviewPipeline/) | Friedman, Daniel Ari |
+| 262 | 2026 | 💻 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | *Zenodo* | [10.5281/zenodo.25168404](https://doi.org/10.5281/zenodo.25168404) | [📁](../papers/2026_LeanScripture/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index

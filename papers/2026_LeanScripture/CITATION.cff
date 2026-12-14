@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions"
+version: "0.3.0"
+date-released: 2026-12-13
+doi: 10.5281/zenodo.25168404
+url: "https://doi.org/10.5281/zenodo.25168404"
+repository-code: "https://github.com/docxology/Lean_Scripture"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25168404"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25168404"
+    description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.25168405"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25168405"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/25168405"
+    description: "Version/download landing page (Zenodo artifact)"
+  - type: url
+    value: "https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0"
+    description: "GitHub release"

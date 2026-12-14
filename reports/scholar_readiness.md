@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 257. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 258. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -14,7 +14,7 @@ Audited works: 257. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 64 |
+| no_selected_local_pdf | 65 |
 | pdf_directory_differs_from_abstract | 188 |
 | pdf_exceeds_byte_limit | 41 |
 
@@ -281,3 +281,4 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [An Agentic Energy and Information Ledger](../works/Friedman2026AgenticEnergyInformationLedger259.html) | individual work | — | no_selected_local_pdf |
 | [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](../works/Friedman2026RecognizingMindWanderingComputational260.html) | individual work | — | no_selected_local_pdf |
 | [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](../works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | individual work | — | no_selected_local_pdf |
+| [Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions](../works/Friedman2026LeanScriptureFiveLayer262.html) | individual work | — | no_selected_local_pdf |
