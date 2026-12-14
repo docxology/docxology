@@ -20,10 +20,10 @@ Paper: https://danielarifriedman.com/works/Friedman2019PhDBehavioralPhysiologica
 
 ## Alt text
 
-- `papers/2019_PhDDissertation/images/cover.webp` — Cover page of PhDDissertation
-- `papers/2019_PhDDissertation/images/highlight-1.webp` — Page 2 of PhDDissertation
-- `papers/2019_PhDDissertation/images/highlight-2.webp` — Page 12 of PhDDissertation
-- `papers/2019_PhDDissertation/images/highlight-3.webp` — Page 24 of PhDDissertation
+- `papers/2019_PhDDissertation/images/cover.webp` — Cover page of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)
+- `papers/2019_PhDDissertation/images/highlight-1.webp` — Page 2 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)
+- `papers/2019_PhDDissertation/images/highlight-2.webp` — Page 12 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)
+- `papers/2019_PhDDissertation/images/highlight-3.webp` — Page 24 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)
 
 ## Images
 

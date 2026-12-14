@@ -20,10 +20,10 @@ Paper: https://danielarifriedman.com/works/Friedman2016ContextDependentExpressio
 
 ## Alt text
 
-- `papers/2016_ForagingGene/images/cover.webp` — Cover page of Context-dependent expression of the foraging gene in field colonies of ants
-- `papers/2016_ForagingGene/images/highlight-1.webp` — Page 2 of Context-dependent expression of the foraging gene in field colonies of ants
-- `papers/2016_ForagingGene/images/highlight-2.webp` — Page 5 of Context-dependent expression of the foraging gene in field colonies of ants
-- `papers/2016_ForagingGene/images/highlight-3.webp` — Page 9 of Context-dependent expression of the foraging gene in field colonies of ants
+- `papers/2016_ForagingGene/images/cover.webp` — Cover page of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+- `papers/2016_ForagingGene/images/highlight-1.webp` — Page 2 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+- `papers/2016_ForagingGene/images/highlight-2.webp` — Page 5 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+- `papers/2016_ForagingGene/images/highlight-3.webp` — Page 9 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
 
 ## Images
 

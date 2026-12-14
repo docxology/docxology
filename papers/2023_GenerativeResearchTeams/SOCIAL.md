@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsAc
 
 ## Alt text
 
-- `papers/2023_GenerativeResearchTeams/images/cover.webp` — Cover page of Generative Research Teams: Active Inference Compositions For Research and Meta-Science
-- `papers/2023_GenerativeResearchTeams/images/highlight-1.webp` — Figure from Generative Research Teams: Active Inference Compositions For Research and Meta-Science, page 11
-- `papers/2023_GenerativeResearchTeams/images/highlight-2.webp` — Page 2 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science
-- `papers/2023_GenerativeResearchTeams/images/highlight-3.webp` — Page 12 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science
-- `papers/2023_GenerativeResearchTeams/images/highlight-4.webp` — Page 23 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science
+- `papers/2023_GenerativeResearchTeams/images/cover.webp` — Cover page of Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+- `papers/2023_GenerativeResearchTeams/images/highlight-1.webp` — Figure from Generative Research Teams: Active Inference Compositions for Research and Meta-Science, page 11
+- `papers/2023_GenerativeResearchTeams/images/highlight-2.webp` — Page 2 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+- `papers/2023_GenerativeResearchTeams/images/highlight-3.webp` — Page 12 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+- `papers/2023_GenerativeResearchTeams/images/highlight-4.webp` — Page 23 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science
 
 ## Images
 

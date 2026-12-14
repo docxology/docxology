@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:22:39Z",
+  "generated_at": "2026-12-14T05:49:37Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2016_ForagingGene/full_text.md",
@@ -17,25 +17,25 @@
       "papers/2016_ForagingGene/images/highlight-3.webp"
     ],
     "cover": {
-      "alt": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants",
+      "alt": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
       "caption": "Cover page",
       "path": "papers/2016_ForagingGene/images/cover.webp"
     },
     "highlights": [
       {
-        "alt": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants",
+        "alt": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
         "caption": "Page screenshot · page 2",
         "path": "papers/2016_ForagingGene/images/highlight-1.webp",
         "source_page": 2
       },
       {
-        "alt": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants",
+        "alt": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
         "caption": "Page screenshot · page 5",
         "path": "papers/2016_ForagingGene/images/highlight-2.webp",
         "source_page": 5
       },
       {
-        "alt": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants",
+        "alt": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
         "caption": "Page screenshot · page 9",
         "path": "papers/2016_ForagingGene/images/highlight-3.webp",
         "source_page": 9
@@ -45,10 +45,10 @@
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2016_ForagingGene/images/cover.webp": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants",
-      "papers/2016_ForagingGene/images/highlight-1.webp": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants",
-      "papers/2016_ForagingGene/images/highlight-2.webp": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants",
-      "papers/2016_ForagingGene/images/highlight-3.webp": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants"
+      "papers/2016_ForagingGene/images/cover.webp": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
+      "papers/2016_ForagingGene/images/highlight-1.webp": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
+      "papers/2016_ForagingGene/images/highlight-2.webp": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
+      "papers/2016_ForagingGene/images/highlight-3.webp": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task"
     },
     "hashtags": [
       "#Entomology",

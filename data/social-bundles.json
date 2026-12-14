@@ -588,7 +588,7 @@
       }
     },
     "Friedman2016ContextDependentExpressionForaging104": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2016_ForagingGene/full_text.md",
@@ -606,25 +606,25 @@
           "papers/2016_ForagingGene/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants",
+          "alt": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
           "caption": "Cover page",
           "path": "papers/2016_ForagingGene/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants",
+            "alt": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
             "caption": "Page screenshot · page 2",
             "path": "papers/2016_ForagingGene/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants",
+            "alt": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
             "caption": "Page screenshot · page 5",
             "path": "papers/2016_ForagingGene/images/highlight-2.webp",
             "source_page": 5
           },
           {
-            "alt": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants",
+            "alt": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
             "caption": "Page screenshot · page 9",
             "path": "papers/2016_ForagingGene/images/highlight-3.webp",
             "source_page": 9
@@ -634,10 +634,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2016_ForagingGene/images/cover.webp": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants",
-          "papers/2016_ForagingGene/images/highlight-1.webp": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants",
-          "papers/2016_ForagingGene/images/highlight-2.webp": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants",
-          "papers/2016_ForagingGene/images/highlight-3.webp": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants"
+          "papers/2016_ForagingGene/images/cover.webp": "Cover page of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
+          "papers/2016_ForagingGene/images/highlight-1.webp": "Page 2 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
+          "papers/2016_ForagingGene/images/highlight-2.webp": "Page 5 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task",
+          "papers/2016_ForagingGene/images/highlight-3.webp": "Page 9 of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task"
         },
         "hashtags": [
           "#Entomology",
@@ -1602,7 +1602,7 @@
       }
     },
     "Friedman2018PartnerPenPlayParallel099": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2018_PPPiP/full_text.md",
@@ -1621,31 +1621,31 @@
           "papers/2018_PPPiP/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement",
+          "alt": "Cover page of Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement",
           "caption": "Cover page",
           "path": "papers/2018_PPPiP/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 1",
+            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2018_PPPiP/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 1",
+            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2018_PPPiP/images/highlight-2.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 7",
+            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 7",
             "caption": "Highlight figure · page 7",
             "path": "papers/2018_PPPiP/images/highlight-3.webp",
             "source_page": 7
           },
           {
-            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 8",
+            "alt": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 8",
             "caption": "Highlight figure · page 8",
             "path": "papers/2018_PPPiP/images/highlight-4.webp",
             "source_page": 8
@@ -1655,11 +1655,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2018_PPPiP/images/cover.webp": "Cover page of Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement",
-          "papers/2018_PPPiP/images/highlight-1.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 1",
-          "papers/2018_PPPiP/images/highlight-2.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 1",
-          "papers/2018_PPPiP/images/highlight-3.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 7",
-          "papers/2018_PPPiP/images/highlight-4.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New Paradigm for Relationship Improvement, page 8"
+          "papers/2018_PPPiP/images/cover.webp": "Cover page of Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement",
+          "papers/2018_PPPiP/images/highlight-1.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1",
+          "papers/2018_PPPiP/images/highlight-2.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1",
+          "papers/2018_PPPiP/images/highlight-3.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 7",
+          "papers/2018_PPPiP/images/highlight-4.webp": "Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 8"
         },
         "hashtags": [
           "#ArtSynergetics",
@@ -1852,7 +1852,7 @@
       }
     },
     "Friedman2018WoodliceMenBayesianAccount098": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2018_WoodliceAndMen/full_text.md",
@@ -1871,31 +1871,31 @@
           "papers/2018_WoodliceAndMen/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+          "alt": "Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
           "caption": "Cover page",
           "path": "papers/2018_WoodliceAndMen/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston), page 2",
+            "alt": "Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston., page 2",
             "caption": "Highlight figure · page 2",
             "path": "papers/2018_WoodliceAndMen/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+            "alt": "Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
             "caption": "Page screenshot · page 2",
             "path": "papers/2018_WoodliceAndMen/images/highlight-2.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+            "alt": "Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
             "caption": "Page screenshot · page 14",
             "path": "papers/2018_WoodliceAndMen/images/highlight-3.webp",
             "source_page": 14
           },
           {
-            "alt": "Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
+            "alt": "Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
             "caption": "Page screenshot · page 27",
             "path": "papers/2018_WoodliceAndMen/images/highlight-4.webp",
             "source_page": 27
@@ -1905,11 +1905,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2018_WoodliceAndMen/images/cover.webp": "Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
-          "papers/2018_WoodliceAndMen/images/highlight-1.webp": "Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston), page 2",
-          "papers/2018_WoodliceAndMen/images/highlight-2.webp": "Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
-          "papers/2018_WoodliceAndMen/images/highlight-3.webp": "Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)",
-          "papers/2018_WoodliceAndMen/images/highlight-4.webp": "Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness (with Karl Friston)"
+          "papers/2018_WoodliceAndMen/images/cover.webp": "Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
+          "papers/2018_WoodliceAndMen/images/highlight-1.webp": "Figure from Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston., page 2",
+          "papers/2018_WoodliceAndMen/images/highlight-2.webp": "Page 2 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
+          "papers/2018_WoodliceAndMen/images/highlight-3.webp": "Page 14 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.",
+          "papers/2018_WoodliceAndMen/images/highlight-4.webp": "Page 27 of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston."
         },
         "hashtags": [
           "#ActiveInference",
@@ -2104,7 +2104,7 @@
       }
     },
     "Friedman2019DennettExplainedInterviewDaniel092": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2019_DennettExplained/full_text.md",
@@ -2122,25 +2122,25 @@
           "papers/2019_DennettExplained/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of Dennett Explained (interview with Daniel Dennett)",
+          "alt": "Cover page of Dennett Explained. An interview with Daniel Dennett.",
           "caption": "Cover page",
           "path": "papers/2019_DennettExplained/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of Dennett Explained (interview with Daniel Dennett)",
+            "alt": "Page 2 of Dennett Explained. An interview with Daniel Dennett.",
             "caption": "Page screenshot · page 2",
             "path": "papers/2019_DennettExplained/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 8 of Dennett Explained (interview with Daniel Dennett)",
+            "alt": "Page 8 of Dennett Explained. An interview with Daniel Dennett.",
             "caption": "Page screenshot · page 8",
             "path": "papers/2019_DennettExplained/images/highlight-2.webp",
             "source_page": 8
           },
           {
-            "alt": "Page 15 of Dennett Explained (interview with Daniel Dennett)",
+            "alt": "Page 15 of Dennett Explained. An interview with Daniel Dennett.",
             "caption": "Page screenshot · page 15",
             "path": "papers/2019_DennettExplained/images/highlight-3.webp",
             "source_page": 15
@@ -2150,10 +2150,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2019_DennettExplained/images/cover.webp": "Cover page of Dennett Explained (interview with Daniel Dennett)",
-          "papers/2019_DennettExplained/images/highlight-1.webp": "Page 2 of Dennett Explained (interview with Daniel Dennett)",
-          "papers/2019_DennettExplained/images/highlight-2.webp": "Page 8 of Dennett Explained (interview with Daniel Dennett)",
-          "papers/2019_DennettExplained/images/highlight-3.webp": "Page 15 of Dennett Explained (interview with Daniel Dennett)"
+          "papers/2019_DennettExplained/images/cover.webp": "Cover page of Dennett Explained. An interview with Daniel Dennett.",
+          "papers/2019_DennettExplained/images/highlight-1.webp": "Page 2 of Dennett Explained. An interview with Daniel Dennett.",
+          "papers/2019_DennettExplained/images/highlight-2.webp": "Page 8 of Dennett Explained. An interview with Daniel Dennett.",
+          "papers/2019_DennettExplained/images/highlight-3.webp": "Page 15 of Dennett Explained. An interview with Daniel Dennett."
         },
         "hashtags": [
           "#GeneticsBiomedical",
@@ -2219,7 +2219,7 @@
       }
     },
     "Friedman2019PhDBehavioralPhysiologicalTranscriptomic093": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2019_PhDDissertation/full_text.md",
@@ -2237,25 +2237,25 @@
           "papers/2019_PhDDissertation/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of PhDDissertation",
+          "alt": "Cover page of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
           "caption": "Cover page",
           "path": "papers/2019_PhDDissertation/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of PhDDissertation",
+            "alt": "Page 2 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
             "caption": "Page screenshot · page 2",
             "path": "papers/2019_PhDDissertation/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 12 of PhDDissertation",
+            "alt": "Page 12 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
             "caption": "Page screenshot · page 12",
             "path": "papers/2019_PhDDissertation/images/highlight-2.webp",
             "source_page": 12
           },
           {
-            "alt": "Page 24 of PhDDissertation",
+            "alt": "Page 24 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
             "caption": "Page screenshot · page 24",
             "path": "papers/2019_PhDDissertation/images/highlight-3.webp",
             "source_page": 24
@@ -2265,10 +2265,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2019_PhDDissertation/images/cover.webp": "Cover page of PhDDissertation",
-          "papers/2019_PhDDissertation/images/highlight-1.webp": "Page 2 of PhDDissertation",
-          "papers/2019_PhDDissertation/images/highlight-2.webp": "Page 12 of PhDDissertation",
-          "papers/2019_PhDDissertation/images/highlight-3.webp": "Page 24 of PhDDissertation"
+          "papers/2019_PhDDissertation/images/cover.webp": "Cover page of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
+          "papers/2019_PhDDissertation/images/highlight-1.webp": "Page 2 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
+          "papers/2019_PhDDissertation/images/highlight-2.webp": "Page 12 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)",
+          "papers/2019_PhDDissertation/images/highlight-3.webp": "Page 24 of Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)"
         },
         "hashtags": [
           "#Entomology",
@@ -3177,7 +3177,7 @@
       }
     },
     "Friedman2020GreatPresetRemoteTeams089": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2020_GreatPreset/full_text.md",
@@ -3196,31 +3196,31 @@
           "papers/2020_GreatPreset/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of GreatPreset",
+          "alt": "Cover page of The Great Preset: Remote Teams and Operational Art",
           "caption": "Cover page",
           "path": "papers/2020_GreatPreset/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from GreatPreset, page 1",
+            "alt": "Figure from The Great Preset: Remote Teams and Operational Art, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2020_GreatPreset/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from GreatPreset, page 2",
+            "alt": "Figure from The Great Preset: Remote Teams and Operational Art, page 2",
             "caption": "Highlight figure · page 2",
             "path": "papers/2020_GreatPreset/images/highlight-2.webp",
             "source_page": 2
           },
           {
-            "alt": "Figure from GreatPreset, page 49",
+            "alt": "Figure from The Great Preset: Remote Teams and Operational Art, page 49",
             "caption": "Highlight figure · page 49",
             "path": "papers/2020_GreatPreset/images/highlight-3.webp",
             "source_page": 49
           },
           {
-            "alt": "Figure from GreatPreset, page 50",
+            "alt": "Figure from The Great Preset: Remote Teams and Operational Art, page 50",
             "caption": "Highlight figure · page 50",
             "path": "papers/2020_GreatPreset/images/highlight-4.webp",
             "source_page": 50
@@ -3230,11 +3230,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2020_GreatPreset/images/cover.webp": "Cover page of GreatPreset",
-          "papers/2020_GreatPreset/images/highlight-1.webp": "Figure from GreatPreset, page 1",
-          "papers/2020_GreatPreset/images/highlight-2.webp": "Figure from GreatPreset, page 2",
-          "papers/2020_GreatPreset/images/highlight-3.webp": "Figure from GreatPreset, page 49",
-          "papers/2020_GreatPreset/images/highlight-4.webp": "Figure from GreatPreset, page 50"
+          "papers/2020_GreatPreset/images/cover.webp": "Cover page of The Great Preset: Remote Teams and Operational Art",
+          "papers/2020_GreatPreset/images/highlight-1.webp": "Figure from The Great Preset: Remote Teams and Operational Art, page 1",
+          "papers/2020_GreatPreset/images/highlight-2.webp": "Figure from The Great Preset: Remote Teams and Operational Art, page 2",
+          "papers/2020_GreatPreset/images/highlight-3.webp": "Figure from The Great Preset: Remote Teams and Operational Art, page 49",
+          "papers/2020_GreatPreset/images/highlight-4.webp": "Figure from The Great Preset: Remote Teams and Operational Art, page 50"
         },
         "hashtags": [
           "#CognitiveSecurity",
@@ -3633,7 +3633,7 @@
       }
     },
     "Friedman2020MeasurementNaturalVariationNeurotransmitter088": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2020_NeurotransmitterVariation/full_text.md",
@@ -3652,31 +3652,31 @@
           "papers/2020_NeurotransmitterVariation/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains",
+          "alt": "Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies",
           "caption": "Cover page",
           "path": "papers/2020_NeurotransmitterVariation/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 3",
+            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 3",
             "caption": "Highlight figure · page 3",
             "path": "papers/2020_NeurotransmitterVariation/images/highlight-1.webp",
             "source_page": 3
           },
           {
-            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 4",
+            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 4",
             "caption": "Highlight figure · page 4",
             "path": "papers/2020_NeurotransmitterVariation/images/highlight-2.webp",
             "source_page": 4
           },
           {
-            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 5",
+            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 5",
             "caption": "Highlight figure · page 5",
             "path": "papers/2020_NeurotransmitterVariation/images/highlight-3.webp",
             "source_page": 5
           },
           {
-            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 6",
+            "alt": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 6",
             "caption": "Highlight figure · page 6",
             "path": "papers/2020_NeurotransmitterVariation/images/highlight-4.webp",
             "source_page": 6
@@ -3686,11 +3686,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2020_NeurotransmitterVariation/images/cover.webp": "Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains",
-          "papers/2020_NeurotransmitterVariation/images/highlight-1.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 3",
-          "papers/2020_NeurotransmitterVariation/images/highlight-2.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 4",
-          "papers/2020_NeurotransmitterVariation/images/highlight-3.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 5",
-          "papers/2020_NeurotransmitterVariation/images/highlight-4.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains, page 6"
+          "papers/2020_NeurotransmitterVariation/images/cover.webp": "Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies",
+          "papers/2020_NeurotransmitterVariation/images/highlight-1.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 3",
+          "papers/2020_NeurotransmitterVariation/images/highlight-2.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 4",
+          "papers/2020_NeurotransmitterVariation/images/highlight-3.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 5",
+          "papers/2020_NeurotransmitterVariation/images/highlight-4.webp": "Figure from Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies, page 6"
         },
         "hashtags": [
           "#Entomology",
@@ -3762,7 +3762,7 @@
       }
     },
     "Friedman2020NeuroscienceDecisionMakingInterview091": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2020_NeuroscienceDecision/full_text.md",
@@ -3780,25 +3780,25 @@
           "papers/2020_NeuroscienceDecision/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of The neuroscience of decision making (interview with Timothy Hanks)",
+          "alt": "Cover page of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
           "caption": "Cover page",
           "path": "papers/2020_NeuroscienceDecision/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of The neuroscience of decision making (interview with Timothy Hanks)",
+            "alt": "Page 2 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
             "caption": "Page screenshot · page 2",
             "path": "papers/2020_NeuroscienceDecision/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 7 of The neuroscience of decision making (interview with Timothy Hanks)",
+            "alt": "Page 7 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
             "caption": "Page screenshot · page 7",
             "path": "papers/2020_NeuroscienceDecision/images/highlight-2.webp",
             "source_page": 7
           },
           {
-            "alt": "Page 13 of The neuroscience of decision making (interview with Timothy Hanks)",
+            "alt": "Page 13 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
             "caption": "Page screenshot · page 13",
             "path": "papers/2020_NeuroscienceDecision/images/highlight-3.webp",
             "source_page": 13
@@ -3808,10 +3808,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2020_NeuroscienceDecision/images/cover.webp": "Cover page of The neuroscience of decision making (interview with Timothy Hanks)",
-          "papers/2020_NeuroscienceDecision/images/highlight-1.webp": "Page 2 of The neuroscience of decision making (interview with Timothy Hanks)",
-          "papers/2020_NeuroscienceDecision/images/highlight-2.webp": "Page 7 of The neuroscience of decision making (interview with Timothy Hanks)",
-          "papers/2020_NeuroscienceDecision/images/highlight-3.webp": "Page 13 of The neuroscience of decision making (interview with Timothy Hanks)"
+          "papers/2020_NeuroscienceDecision/images/cover.webp": "Cover page of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
+          "papers/2020_NeuroscienceDecision/images/highlight-1.webp": "Page 2 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
+          "papers/2020_NeuroscienceDecision/images/highlight-2.webp": "Page 7 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.",
+          "papers/2020_NeuroscienceDecision/images/highlight-3.webp": "Page 13 of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman."
         },
         "hashtags": [
           "#GeneticsBiomedical",
@@ -6496,7 +6496,7 @@
       }
     },
     "Friedman2022StructuringInformationCommonsOpen071": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_InformationCommons/full_text.md",
@@ -6515,31 +6515,31 @@
           "papers/2022_InformationCommons/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of InformationCommons",
+          "alt": "Cover page of Structuring the Information Commons: Open Standards and Cognitive Security",
           "caption": "Cover page",
           "path": "papers/2022_InformationCommons/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from InformationCommons, page 1",
+            "alt": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2022_InformationCommons/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from InformationCommons, page 2",
+            "alt": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 2",
             "caption": "Highlight figure · page 2",
             "path": "papers/2022_InformationCommons/images/highlight-2.webp",
             "source_page": 2
           },
           {
-            "alt": "Figure from InformationCommons, page 68",
+            "alt": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 68",
             "caption": "Highlight figure · page 68",
             "path": "papers/2022_InformationCommons/images/highlight-3.webp",
             "source_page": 68
           },
           {
-            "alt": "Figure from InformationCommons, page 69",
+            "alt": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 69",
             "caption": "Highlight figure · page 69",
             "path": "papers/2022_InformationCommons/images/highlight-4.webp",
             "source_page": 69
@@ -6549,11 +6549,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2022_InformationCommons/images/cover.webp": "Cover page of InformationCommons",
-          "papers/2022_InformationCommons/images/highlight-1.webp": "Figure from InformationCommons, page 1",
-          "papers/2022_InformationCommons/images/highlight-2.webp": "Figure from InformationCommons, page 2",
-          "papers/2022_InformationCommons/images/highlight-3.webp": "Figure from InformationCommons, page 68",
-          "papers/2022_InformationCommons/images/highlight-4.webp": "Figure from InformationCommons, page 69"
+          "papers/2022_InformationCommons/images/cover.webp": "Cover page of Structuring the Information Commons: Open Standards and Cognitive Security",
+          "papers/2022_InformationCommons/images/highlight-1.webp": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 1",
+          "papers/2022_InformationCommons/images/highlight-2.webp": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 2",
+          "papers/2022_InformationCommons/images/highlight-3.webp": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 68",
+          "papers/2022_InformationCommons/images/highlight-4.webp": "Figure from Structuring the Information Commons: Open Standards and Cognitive Security, page 69"
         },
         "hashtags": [
           "#CognitiveSecurity",
@@ -8143,7 +8143,7 @@
       }
     },
     "Friedman2023DistributedScienceScientificProcess053": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_DistributedScience/full_text.md",
@@ -8162,31 +8162,31 @@
           "papers/2023_DistributedScience/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Distributed Science — The Scientific Process as Multi-Scale Active Inference",
+          "alt": "Cover page of Distributed Science - The Scientific Process as Multi-Scale Active Inference",
           "caption": "Cover page",
           "path": "papers/2023_DistributedScience/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
+            "alt": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_DistributedScience/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
+            "alt": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_DistributedScience/images/highlight-2.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
+            "alt": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_DistributedScience/images/highlight-3.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
+            "alt": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_DistributedScience/images/highlight-4.webp",
             "source_page": 1
@@ -8196,11 +8196,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2023_DistributedScience/images/cover.webp": "Cover page of Distributed Science — The Scientific Process as Multi-Scale Active Inference",
-          "papers/2023_DistributedScience/images/highlight-1.webp": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
-          "papers/2023_DistributedScience/images/highlight-2.webp": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
-          "papers/2023_DistributedScience/images/highlight-3.webp": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1",
-          "papers/2023_DistributedScience/images/highlight-4.webp": "Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1"
+          "papers/2023_DistributedScience/images/cover.webp": "Cover page of Distributed Science - The Scientific Process as Multi-Scale Active Inference",
+          "papers/2023_DistributedScience/images/highlight-1.webp": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
+          "papers/2023_DistributedScience/images/highlight-2.webp": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
+          "papers/2023_DistributedScience/images/highlight-3.webp": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1",
+          "papers/2023_DistributedScience/images/highlight-4.webp": "Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1"
         },
         "hashtags": [
           "#ActiveInference",
@@ -8577,7 +8577,7 @@
       }
     },
     "Friedman2023GenerativeResearchTeamsActive057": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_GenerativeResearchTeams/full_text.md",
@@ -8596,31 +8596,31 @@
           "papers/2023_GenerativeResearchTeams/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+          "alt": "Cover page of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
           "caption": "Cover page",
           "path": "papers/2023_GenerativeResearchTeams/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Generative Research Teams: Active Inference Compositions For Research and Meta-Science, page 11",
+            "alt": "Figure from Generative Research Teams: Active Inference Compositions for Research and Meta-Science, page 11",
             "caption": "Highlight figure · page 11",
             "path": "papers/2023_GenerativeResearchTeams/images/highlight-1.webp",
             "source_page": 11
           },
           {
-            "alt": "Page 2 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+            "alt": "Page 2 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
             "caption": "Page screenshot · page 2",
             "path": "papers/2023_GenerativeResearchTeams/images/highlight-2.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 12 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+            "alt": "Page 12 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
             "caption": "Page screenshot · page 12",
             "path": "papers/2023_GenerativeResearchTeams/images/highlight-3.webp",
             "source_page": 12
           },
           {
-            "alt": "Page 23 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+            "alt": "Page 23 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
             "caption": "Page screenshot · page 23",
             "path": "papers/2023_GenerativeResearchTeams/images/highlight-4.webp",
             "source_page": 23
@@ -8630,11 +8630,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2023_GenerativeResearchTeams/images/cover.webp": "Cover page of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
-          "papers/2023_GenerativeResearchTeams/images/highlight-1.webp": "Figure from Generative Research Teams: Active Inference Compositions For Research and Meta-Science, page 11",
-          "papers/2023_GenerativeResearchTeams/images/highlight-2.webp": "Page 2 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
-          "papers/2023_GenerativeResearchTeams/images/highlight-3.webp": "Page 12 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
-          "papers/2023_GenerativeResearchTeams/images/highlight-4.webp": "Page 23 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science"
+          "papers/2023_GenerativeResearchTeams/images/cover.webp": "Cover page of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
+          "papers/2023_GenerativeResearchTeams/images/highlight-1.webp": "Figure from Generative Research Teams: Active Inference Compositions for Research and Meta-Science, page 11",
+          "papers/2023_GenerativeResearchTeams/images/highlight-2.webp": "Page 2 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
+          "papers/2023_GenerativeResearchTeams/images/highlight-3.webp": "Page 12 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
+          "papers/2023_GenerativeResearchTeams/images/highlight-4.webp": "Page 23 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science"
         },
         "hashtags": [
           "#ActiveInference",
@@ -8706,7 +8706,7 @@
       }
     },
     "Friedman2023GuidedTourThroughSpaces045": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_GuidedTourMinds/full_text.md",
@@ -8723,19 +8723,19 @@
           "papers/2023_GuidedTourMinds/images/highlight-2.webp"
         ],
         "cover": {
-          "alt": "Cover page of A guided tour through the spaces of particular \"minds\"",
+          "alt": "Cover page of A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”",
           "caption": "Cover page",
           "path": "papers/2023_GuidedTourMinds/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from A guided tour through the spaces of particular \"minds\", page 1",
+            "alt": "Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_GuidedTourMinds/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from A guided tour through the spaces of particular \"minds\", page 1",
+            "alt": "Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_GuidedTourMinds/images/highlight-2.webp",
             "source_page": 1
@@ -8745,9 +8745,9 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2023_GuidedTourMinds/images/cover.webp": "Cover page of A guided tour through the spaces of particular \"minds\"",
-          "papers/2023_GuidedTourMinds/images/highlight-1.webp": "Figure from A guided tour through the spaces of particular \"minds\", page 1",
-          "papers/2023_GuidedTourMinds/images/highlight-2.webp": "Figure from A guided tour through the spaces of particular \"minds\", page 1"
+          "papers/2023_GuidedTourMinds/images/cover.webp": "Cover page of A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”",
+          "papers/2023_GuidedTourMinds/images/highlight-1.webp": "Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1",
+          "papers/2023_GuidedTourMinds/images/highlight-2.webp": "Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1"
         },
         "hashtags": [
           "#ActiveInference",
@@ -9039,7 +9039,7 @@
       }
     },
     "Friedman2023OpenAccessScienceNeeds059": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_OpenScienceSensemaking/full_text.md",
@@ -9057,25 +9057,25 @@
           "papers/2023_OpenScienceSensemaking/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of Open Access science needs Open Science Sensemaking (OSSm)",
+          "alt": "Cover page of Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data",
           "caption": "Cover page",
           "path": "papers/2023_OpenScienceSensemaking/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
+            "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
             "caption": "Highlight figure · page 6",
             "path": "papers/2023_OpenScienceSensemaking/images/highlight-1.webp",
             "source_page": 6
           },
           {
-            "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
+            "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
             "caption": "Highlight figure · page 6",
             "path": "papers/2023_OpenScienceSensemaking/images/highlight-2.webp",
             "source_page": 6
           },
           {
-            "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
+            "alt": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
             "caption": "Highlight figure · page 6",
             "path": "papers/2023_OpenScienceSensemaking/images/highlight-3.webp",
             "source_page": 6
@@ -9085,10 +9085,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2023_OpenScienceSensemaking/images/cover.webp": "Cover page of Open Access science needs Open Science Sensemaking (OSSm)",
-          "papers/2023_OpenScienceSensemaking/images/highlight-1.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
-          "papers/2023_OpenScienceSensemaking/images/highlight-2.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6",
-          "papers/2023_OpenScienceSensemaking/images/highlight-3.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm), page 6"
+          "papers/2023_OpenScienceSensemaking/images/cover.webp": "Cover page of Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data",
+          "papers/2023_OpenScienceSensemaking/images/highlight-1.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
+          "papers/2023_OpenScienceSensemaking/images/highlight-2.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6",
+          "papers/2023_OpenScienceSensemaking/images/highlight-3.webp": "Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6"
         },
         "hashtags": [
           "#CognitiveSecurity",
@@ -9406,7 +9406,7 @@
       }
     },
     "Friedman2023SinglePheromoneModelAccounts046": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_SinglePheromone/full_text.md",
@@ -9425,31 +9425,31 @@
           "papers/2023_SinglePheromone/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging",
+          "alt": "Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones",
           "caption": "Cover page",
           "path": "papers/2023_SinglePheromone/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
+            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_SinglePheromone/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
+            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2023_SinglePheromone/images/highlight-2.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 3",
+            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 3",
             "caption": "Highlight figure · page 3",
             "path": "papers/2023_SinglePheromone/images/highlight-3.webp",
             "source_page": 3
           },
           {
-            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 4",
+            "alt": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 4",
             "caption": "Highlight figure · page 4",
             "path": "papers/2023_SinglePheromone/images/highlight-4.webp",
             "source_page": 4
@@ -9459,11 +9459,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2023_SinglePheromone/images/cover.webp": "Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging",
-          "papers/2023_SinglePheromone/images/highlight-1.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
-          "papers/2023_SinglePheromone/images/highlight-2.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 1",
-          "papers/2023_SinglePheromone/images/highlight-3.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 3",
-          "papers/2023_SinglePheromone/images/highlight-4.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging, page 4"
+          "papers/2023_SinglePheromone/images/cover.webp": "Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones",
+          "papers/2023_SinglePheromone/images/highlight-1.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1",
+          "papers/2023_SinglePheromone/images/highlight-2.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1",
+          "papers/2023_SinglePheromone/images/highlight-3.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 3",
+          "papers/2023_SinglePheromone/images/highlight-4.webp": "Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 4"
         },
         "hashtags": [
           "#Entomology",
@@ -10538,7 +10538,7 @@
       }
     },
     "Friedman2024BridgingGapsImageMeme031": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2024_ImageMemeResearch/full_text.md",
@@ -10557,31 +10557,31 @@
           "papers/2024_ImageMemeResearch/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm",
+          "alt": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses",
           "caption": "Cover page",
           "path": "papers/2024_ImageMemeResearch/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2",
+            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 2",
             "caption": "Highlight figure · page 2",
             "path": "papers/2024_ImageMemeResearch/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5",
+            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 5",
             "caption": "Highlight figure · page 5",
             "path": "papers/2024_ImageMemeResearch/images/highlight-2.webp",
             "source_page": 5
           },
           {
-            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9",
+            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 9",
             "caption": "Highlight figure · page 9",
             "path": "papers/2024_ImageMemeResearch/images/highlight-3.webp",
             "source_page": 9
           },
           {
-            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10",
+            "alt": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 10",
             "caption": "Highlight figure · page 10",
             "path": "papers/2024_ImageMemeResearch/images/highlight-4.webp",
             "source_page": 10
@@ -10591,11 +10591,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2024_ImageMemeResearch/images/cover.webp": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm",
-          "papers/2024_ImageMemeResearch/images/highlight-1.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 2",
-          "papers/2024_ImageMemeResearch/images/highlight-2.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 5",
-          "papers/2024_ImageMemeResearch/images/highlight-3.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 9",
-          "papers/2024_ImageMemeResearch/images/highlight-4.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm, page 10"
+          "papers/2024_ImageMemeResearch/images/cover.webp": "Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses",
+          "papers/2024_ImageMemeResearch/images/highlight-1.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 2",
+          "papers/2024_ImageMemeResearch/images/highlight-2.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 5",
+          "papers/2024_ImageMemeResearch/images/highlight-3.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 9",
+          "papers/2024_ImageMemeResearch/images/highlight-4.webp": "Figure from Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses, page 10"
         },
         "hashtags": [
           "#CognitiveSecurity",
@@ -12189,7 +12189,7 @@
       }
     },
     "Friedman2024WhyPaleolithicRockstarsWere043": {
-      "generated_at": "2026-12-13T23:57:06Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": null,
@@ -12207,25 +12207,25 @@
           "papers/2024_PaleolithicRockstars/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic",
+          "alt": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
           "caption": "Cover page",
           "path": "papers/2024_PaleolithicRockstars/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic",
+            "alt": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
             "caption": "Highlight figure",
             "path": "papers/2024_PaleolithicRockstars/images/highlight-1.webp",
             "source_page": null
           },
           {
-            "alt": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic",
+            "alt": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
             "caption": "Highlight figure",
             "path": "papers/2024_PaleolithicRockstars/images/highlight-2.webp",
             "source_page": null
           },
           {
-            "alt": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic",
+            "alt": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
             "caption": "Highlight figure",
             "path": "papers/2024_PaleolithicRockstars/images/highlight-3.webp",
             "source_page": null
@@ -12235,10 +12235,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2024_PaleolithicRockstars/images/cover.webp": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic",
-          "papers/2024_PaleolithicRockstars/images/highlight-1.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic",
-          "papers/2024_PaleolithicRockstars/images/highlight-2.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic",
-          "papers/2024_PaleolithicRockstars/images/highlight-3.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic"
+          "papers/2024_PaleolithicRockstars/images/cover.webp": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+          "papers/2024_PaleolithicRockstars/images/highlight-1.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+          "papers/2024_PaleolithicRockstars/images/highlight-2.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+          "papers/2024_PaleolithicRockstars/images/highlight-3.webp": "Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago"
         },
         "hashtags": [
           "#GeneticsBiomedical"
@@ -12284,7 +12284,7 @@
       }
     },
     "Friedman2024WritingCurioCardsNFT044": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2024_CurioCards/full_text.md",
@@ -12303,31 +12303,31 @@
           "papers/2024_CurioCards/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of CurioCards",
+          "alt": "Cover page of Writing on Curio Cards for the \"On NFT\" book",
           "caption": "Cover page",
           "path": "papers/2024_CurioCards/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from CurioCards, page 1",
+            "alt": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2024_CurioCards/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from CurioCards, page 1",
+            "alt": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2024_CurioCards/images/highlight-2.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from CurioCards, page 1",
+            "alt": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2024_CurioCards/images/highlight-3.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from CurioCards, page 1",
+            "alt": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2024_CurioCards/images/highlight-4.webp",
             "source_page": 1
@@ -12337,11 +12337,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2024_CurioCards/images/cover.webp": "Cover page of CurioCards",
-          "papers/2024_CurioCards/images/highlight-1.webp": "Figure from CurioCards, page 1",
-          "papers/2024_CurioCards/images/highlight-2.webp": "Figure from CurioCards, page 1",
-          "papers/2024_CurioCards/images/highlight-3.webp": "Figure from CurioCards, page 1",
-          "papers/2024_CurioCards/images/highlight-4.webp": "Figure from CurioCards, page 1"
+          "papers/2024_CurioCards/images/cover.webp": "Cover page of Writing on Curio Cards for the \"On NFT\" book",
+          "papers/2024_CurioCards/images/highlight-1.webp": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
+          "papers/2024_CurioCards/images/highlight-2.webp": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
+          "papers/2024_CurioCards/images/highlight-3.webp": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1",
+          "papers/2024_CurioCards/images/highlight-4.webp": "Figure from Writing on Curio Cards for the \"On NFT\" book, page 1"
         },
         "hashtags": [
           "#ArtSynergetics",
@@ -15191,7 +15191,7 @@
       }
     },
     "Friedman2025TemporalDepthCoherentSelf023": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_TemporalDepth/full_text.md",
@@ -15210,31 +15210,31 @@
           "papers/2025_TemporalDepth/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Temporal Depth in a Coherent Self and in Depersonalization",
+          "alt": "Cover page of Temporal depth in a coherent self and in depersonalization: theoretical model",
           "caption": "Cover page",
           "path": "papers/2025_TemporalDepth/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 5",
+            "alt": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 5",
             "caption": "Highlight figure · page 5",
             "path": "papers/2025_TemporalDepth/images/highlight-1.webp",
             "source_page": 5
           },
           {
-            "alt": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 6",
+            "alt": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 6",
             "caption": "Highlight figure · page 6",
             "path": "papers/2025_TemporalDepth/images/highlight-2.webp",
             "source_page": 6
           },
           {
-            "alt": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 11",
+            "alt": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11",
             "caption": "Highlight figure · page 11",
             "path": "papers/2025_TemporalDepth/images/highlight-3.webp",
             "source_page": 11
           },
           {
-            "alt": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 11",
+            "alt": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11",
             "caption": "Highlight figure · page 11",
             "path": "papers/2025_TemporalDepth/images/highlight-4.webp",
             "source_page": 11
@@ -15244,11 +15244,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2025_TemporalDepth/images/cover.webp": "Cover page of Temporal Depth in a Coherent Self and in Depersonalization",
-          "papers/2025_TemporalDepth/images/highlight-1.webp": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 5",
-          "papers/2025_TemporalDepth/images/highlight-2.webp": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 6",
-          "papers/2025_TemporalDepth/images/highlight-3.webp": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 11",
-          "papers/2025_TemporalDepth/images/highlight-4.webp": "Figure from Temporal Depth in a Coherent Self and in Depersonalization, page 11"
+          "papers/2025_TemporalDepth/images/cover.webp": "Cover page of Temporal depth in a coherent self and in depersonalization: theoretical model",
+          "papers/2025_TemporalDepth/images/highlight-1.webp": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 5",
+          "papers/2025_TemporalDepth/images/highlight-2.webp": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 6",
+          "papers/2025_TemporalDepth/images/highlight-3.webp": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11",
+          "papers/2025_TemporalDepth/images/highlight-4.webp": "Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11"
         },
         "hashtags": [
           "#ActiveInference",
@@ -15533,7 +15533,7 @@
       }
     },
     "Friedman2025TowardsScienceConsciousnessSocial028": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_ConsciousnessAnts/full_text.md",
@@ -15552,31 +15552,31 @@
           "papers/2025_ConsciousnessAnts/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of ConsciousnessAnts",
+          "alt": "Cover page of Towards a Science of Consciousness and Social Complexity... For Ants",
           "caption": "Cover page",
           "path": "papers/2025_ConsciousnessAnts/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from ConsciousnessAnts, page 1",
+            "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2025_ConsciousnessAnts/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from ConsciousnessAnts, page 4",
+            "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 4",
             "caption": "Highlight figure · page 4",
             "path": "papers/2025_ConsciousnessAnts/images/highlight-2.webp",
             "source_page": 4
           },
           {
-            "alt": "Figure from ConsciousnessAnts, page 122",
+            "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 122",
             "caption": "Highlight figure · page 122",
             "path": "papers/2025_ConsciousnessAnts/images/highlight-3.webp",
             "source_page": 122
           },
           {
-            "alt": "Figure from ConsciousnessAnts, page 125",
+            "alt": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 125",
             "caption": "Highlight figure · page 125",
             "path": "papers/2025_ConsciousnessAnts/images/highlight-4.webp",
             "source_page": 125
@@ -15586,11 +15586,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2025_ConsciousnessAnts/images/cover.webp": "Cover page of ConsciousnessAnts",
-          "papers/2025_ConsciousnessAnts/images/highlight-1.webp": "Figure from ConsciousnessAnts, page 1",
-          "papers/2025_ConsciousnessAnts/images/highlight-2.webp": "Figure from ConsciousnessAnts, page 4",
-          "papers/2025_ConsciousnessAnts/images/highlight-3.webp": "Figure from ConsciousnessAnts, page 122",
-          "papers/2025_ConsciousnessAnts/images/highlight-4.webp": "Figure from ConsciousnessAnts, page 125"
+          "papers/2025_ConsciousnessAnts/images/cover.webp": "Cover page of Towards a Science of Consciousness and Social Complexity... For Ants",
+          "papers/2025_ConsciousnessAnts/images/highlight-1.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 1",
+          "papers/2025_ConsciousnessAnts/images/highlight-2.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 4",
+          "papers/2025_ConsciousnessAnts/images/highlight-3.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 122",
+          "papers/2025_ConsciousnessAnts/images/highlight-4.webp": "Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 125"
         },
         "hashtags": [
           "#Entomology",
@@ -17198,10 +17198,10 @@
       }
     },
     "Friedman2026AgenticEnergyInformationLedger259": {
-      "generated_at": "2026-12-14T03:22:00Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": "https://github.com/docxology/agentic-energy-ledger",
-        "full_text": null,
+        "full_text": "https://docxology.github.io/media/papers/2026_AgenticEnergyInformation/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_AgenticEnergyInformation",
         "pdf": "https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content",
         "pdf_source": "remote",
@@ -17213,7 +17213,8 @@
           "papers/2026_AgenticEnergyInformation/images/cover.webp",
           "papers/2026_AgenticEnergyInformation/images/highlight-1.webp",
           "papers/2026_AgenticEnergyInformation/images/highlight-2.webp",
-          "papers/2026_AgenticEnergyInformation/images/highlight-3.webp"
+          "papers/2026_AgenticEnergyInformation/images/highlight-3.webp",
+          "papers/2026_AgenticEnergyInformation/images/highlight-4.webp"
         ],
         "cover": {
           "alt": "Cover page of An Agentic Energy and Information Ledger",
@@ -17222,22 +17223,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from An Agentic Energy and Information Ledger",
-            "caption": "Highlight figure",
+            "alt": "Figure from An Agentic Energy and Information Ledger, page 3",
+            "caption": "Highlight figure · page 3",
             "path": "papers/2026_AgenticEnergyInformation/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 3
           },
           {
-            "alt": "Figure from An Agentic Energy and Information Ledger",
-            "caption": "Highlight figure",
+            "alt": "Figure from An Agentic Energy and Information Ledger, page 7",
+            "caption": "Highlight figure · page 7",
             "path": "papers/2026_AgenticEnergyInformation/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 7
           },
           {
-            "alt": "Figure from An Agentic Energy and Information Ledger",
-            "caption": "Highlight figure",
+            "alt": "Figure from An Agentic Energy and Information Ledger, page 8",
+            "caption": "Highlight figure · page 8",
             "path": "papers/2026_AgenticEnergyInformation/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 8
+          },
+          {
+            "alt": "Figure from An Agentic Energy and Information Ledger, page 9",
+            "caption": "Highlight figure · page 9",
+            "path": "papers/2026_AgenticEnergyInformation/images/highlight-4.webp",
+            "source_page": 9
           }
         ]
       },
@@ -17245,9 +17252,10 @@
       "social": {
         "alt_text": {
           "papers/2026_AgenticEnergyInformation/images/cover.webp": "Cover page of An Agentic Energy and Information Ledger",
-          "papers/2026_AgenticEnergyInformation/images/highlight-1.webp": "Figure from An Agentic Energy and Information Ledger",
-          "papers/2026_AgenticEnergyInformation/images/highlight-2.webp": "Figure from An Agentic Energy and Information Ledger",
-          "papers/2026_AgenticEnergyInformation/images/highlight-3.webp": "Figure from An Agentic Energy and Information Ledger"
+          "papers/2026_AgenticEnergyInformation/images/highlight-1.webp": "Figure from An Agentic Energy and Information Ledger, page 3",
+          "papers/2026_AgenticEnergyInformation/images/highlight-2.webp": "Figure from An Agentic Energy and Information Ledger, page 7",
+          "papers/2026_AgenticEnergyInformation/images/highlight-3.webp": "Figure from An Agentic Energy and Information Ledger, page 8",
+          "papers/2026_AgenticEnergyInformation/images/highlight-4.webp": "Figure from An Agentic Energy and Information Ledger, page 9"
         },
         "hashtags": [
           "#Computational",
@@ -21926,10 +21934,10 @@
       }
     },
     "Friedman2026EntomologyTechnologyEntoTechQuantitative258": {
-      "generated_at": "2026-12-14T03:22:00Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": null,
-        "full_text": null,
+        "full_text": "https://docxology.github.io/media/papers/2026_EntoTech/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EntoTech",
         "pdf": "https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content",
         "pdf_source": "remote",
@@ -21941,7 +21949,8 @@
           "papers/2026_EntoTech/images/cover.webp",
           "papers/2026_EntoTech/images/highlight-1.webp",
           "papers/2026_EntoTech/images/highlight-2.webp",
-          "papers/2026_EntoTech/images/highlight-3.webp"
+          "papers/2026_EntoTech/images/highlight-3.webp",
+          "papers/2026_EntoTech/images/highlight-4.webp"
         ],
         "cover": {
           "alt": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
@@ -21950,22 +21959,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
-            "caption": "Highlight figure",
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 1",
+            "caption": "Highlight figure · page 1",
             "path": "papers/2026_EntoTech/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 1
           },
           {
-            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
-            "caption": "Highlight figure",
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 2",
+            "caption": "Highlight figure · page 2",
             "path": "papers/2026_EntoTech/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 2
           },
           {
-            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
-            "caption": "Highlight figure",
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 3",
+            "caption": "Highlight figure · page 3",
             "path": "papers/2026_EntoTech/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_EntoTech/images/highlight-4.webp",
+            "source_page": 4
           }
         ]
       },
@@ -21973,9 +21988,10 @@
       "social": {
         "alt_text": {
           "papers/2026_EntoTech/images/cover.webp": "Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
-          "papers/2026_EntoTech/images/highlight-1.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
-          "papers/2026_EntoTech/images/highlight-2.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
-          "papers/2026_EntoTech/images/highlight-3.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework"
+          "papers/2026_EntoTech/images/highlight-1.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 1",
+          "papers/2026_EntoTech/images/highlight-2.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 2",
+          "papers/2026_EntoTech/images/highlight-3.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 3",
+          "papers/2026_EntoTech/images/highlight-4.webp": "Figure from Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework, page 4"
         },
         "hashtags": [
           "#Entomology",
@@ -23031,7 +23047,7 @@
       }
     },
     "Friedman2026GeneralizedNotationNotationGNN168": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
         "full_text": "https://docxology.github.io/media/papers/2026_GeneralizedNotationNotationGNN/full_text.md",
@@ -23049,25 +23065,25 @@
           "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of GeneralizedNotationNotation (GNN)",
+          "alt": "Cover page of Generalized_Notation_Notation (GNN)",
           "caption": "Cover page",
           "path": "papers/2026_GeneralizedNotationNotationGNN/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of GeneralizedNotationNotation (GNN)",
+            "alt": "Page 2 of Generalized_Notation_Notation (GNN)",
             "caption": "Page screenshot · page 2",
             "path": "papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 15 of GeneralizedNotationNotation (GNN)",
+            "alt": "Page 15 of Generalized_Notation_Notation (GNN)",
             "caption": "Page screenshot · page 15",
             "path": "papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp",
             "source_page": 15
           },
           {
-            "alt": "Page 30 of GeneralizedNotationNotation (GNN)",
+            "alt": "Page 30 of Generalized_Notation_Notation (GNN)",
             "caption": "Page screenshot · page 30",
             "path": "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp",
             "source_page": 30
@@ -23077,10 +23093,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_GeneralizedNotationNotationGNN/images/cover.webp": "Cover page of GeneralizedNotationNotation (GNN)",
-          "papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp": "Page 2 of GeneralizedNotationNotation (GNN)",
-          "papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp": "Page 15 of GeneralizedNotationNotation (GNN)",
-          "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp": "Page 30 of GeneralizedNotationNotation (GNN)"
+          "papers/2026_GeneralizedNotationNotationGNN/images/cover.webp": "Cover page of Generalized_Notation_Notation (GNN)",
+          "papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp": "Page 2 of Generalized_Notation_Notation (GNN)",
+          "papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp": "Page 15 of Generalized_Notation_Notation (GNN)",
+          "papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp": "Page 30 of Generalized_Notation_Notation (GNN)"
         },
         "hashtags": [
           "#ActiveInference",
@@ -23508,7 +23524,7 @@
       }
     },
     "Friedman2026ITraceVerificationFirstWebcam165": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": "https://github.com/docxology/itrace",
         "full_text": "https://docxology.github.io/media/papers/2026_ITrace/full_text.md",
@@ -23527,31 +23543,31 @@
           "papers/2026_ITrace/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of iTrace: verification-first webcam eye-movement analysis",
+          "alt": "Cover page of iTrace: verification-first webcam eye-movement analysis (corrected manuscript)",
           "caption": "Cover page",
           "path": "papers/2026_ITrace/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis, page 1",
+            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2026_ITrace/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis, page 10",
+            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 10",
             "caption": "Highlight figure · page 10",
             "path": "papers/2026_ITrace/images/highlight-2.webp",
             "source_page": 10
           },
           {
-            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis, page 11",
+            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 11",
             "caption": "Highlight figure · page 11",
             "path": "papers/2026_ITrace/images/highlight-3.webp",
             "source_page": 11
           },
           {
-            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis, page 12",
+            "alt": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 12",
             "caption": "Highlight figure · page 12",
             "path": "papers/2026_ITrace/images/highlight-4.webp",
             "source_page": 12
@@ -23561,11 +23577,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_ITrace/images/cover.webp": "Cover page of iTrace: verification-first webcam eye-movement analysis",
-          "papers/2026_ITrace/images/highlight-1.webp": "Figure from iTrace: verification-first webcam eye-movement analysis, page 1",
-          "papers/2026_ITrace/images/highlight-2.webp": "Figure from iTrace: verification-first webcam eye-movement analysis, page 10",
-          "papers/2026_ITrace/images/highlight-3.webp": "Figure from iTrace: verification-first webcam eye-movement analysis, page 11",
-          "papers/2026_ITrace/images/highlight-4.webp": "Figure from iTrace: verification-first webcam eye-movement analysis, page 12"
+          "papers/2026_ITrace/images/cover.webp": "Cover page of iTrace: verification-first webcam eye-movement analysis (corrected manuscript)",
+          "papers/2026_ITrace/images/highlight-1.webp": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 1",
+          "papers/2026_ITrace/images/highlight-2.webp": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 10",
+          "papers/2026_ITrace/images/highlight-3.webp": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 11",
+          "papers/2026_ITrace/images/highlight-4.webp": "Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 12"
         },
         "hashtags": [
           "#Computational",
@@ -30022,7 +30038,7 @@
       }
     },
     "Friedman2026VioletLineConsentLedger222": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-14T05:49:37Z",
       "links": {
         "codebase": "https://github.com/docxology/violet_line_public",
         "full_text": "https://docxology.github.io/media/papers/2026_VioletLine/full_text.md",
@@ -30041,31 +30057,31 @@
           "papers/2026_VioletLine/images/highlight-4.webp"
         ],
         "cover": {
-          "alt": "Cover page of Violet Line: Reviewing Records of Affected-Party Consent",
+          "alt": "Cover page of The Violet Line: A Consent Ledger of Affected Parties",
           "caption": "Cover page",
           "path": "papers/2026_VioletLine/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Figure from Violet Line: Reviewing Records of Affected-Party Consent, page 1",
+            "alt": "Figure from The Violet Line: A Consent Ledger of Affected Parties, page 1",
             "caption": "Highlight figure · page 1",
             "path": "papers/2026_VioletLine/images/highlight-1.webp",
             "source_page": 1
           },
           {
-            "alt": "Page 2 of Violet Line: Reviewing Records of Affected-Party Consent",
+            "alt": "Page 2 of The Violet Line: A Consent Ledger of Affected Parties",
             "caption": "Page screenshot · page 2",
             "path": "papers/2026_VioletLine/images/highlight-2.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 6 of Violet Line: Reviewing Records of Affected-Party Consent",
+            "alt": "Page 6 of The Violet Line: A Consent Ledger of Affected Parties",
             "caption": "Page screenshot · page 6",
             "path": "papers/2026_VioletLine/images/highlight-3.webp",
             "source_page": 6
           },
           {
-            "alt": "Page 12 of Violet Line: Reviewing Records of Affected-Party Consent",
+            "alt": "Page 12 of The Violet Line: A Consent Ledger of Affected Parties",
             "caption": "Page screenshot · page 12",
             "path": "papers/2026_VioletLine/images/highlight-4.webp",
             "source_page": 12
@@ -30075,11 +30091,11 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_VioletLine/images/cover.webp": "Cover page of Violet Line: Reviewing Records of Affected-Party Consent",
-          "papers/2026_VioletLine/images/highlight-1.webp": "Figure from Violet Line: Reviewing Records of Affected-Party Consent, page 1",
-          "papers/2026_VioletLine/images/highlight-2.webp": "Page 2 of Violet Line: Reviewing Records of Affected-Party Consent",
-          "papers/2026_VioletLine/images/highlight-3.webp": "Page 6 of Violet Line: Reviewing Records of Affected-Party Consent",
-          "papers/2026_VioletLine/images/highlight-4.webp": "Page 12 of Violet Line: Reviewing Records of Affected-Party Consent"
+          "papers/2026_VioletLine/images/cover.webp": "Cover page of The Violet Line: A Consent Ledger of Affected Parties",
+          "papers/2026_VioletLine/images/highlight-1.webp": "Figure from The Violet Line: A Consent Ledger of Affected Parties, page 1",
+          "papers/2026_VioletLine/images/highlight-2.webp": "Page 2 of The Violet Line: A Consent Ledger of Affected Parties",
+          "papers/2026_VioletLine/images/highlight-3.webp": "Page 6 of The Violet Line: A Consent Ledger of Affected Parties",
+          "papers/2026_VioletLine/images/highlight-4.webp": "Page 12 of The Violet Line: A Consent Ledger of Affected Parties"
         },
         "hashtags": [
           "#ActiveInference",
@@ -30502,6 +30518,6 @@
     }
   },
   "count": 257,
-  "generated_at": "2026-12-14T03:22:00Z",
+  "generated_at": "2026-12-14T05:49:37Z",
   "schema_version": "SocialBundles.v1"
 }

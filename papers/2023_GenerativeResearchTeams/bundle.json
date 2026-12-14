@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-14T05:49:37Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2023_GenerativeResearchTeams/full_text.md",
@@ -18,31 +18,31 @@
       "papers/2023_GenerativeResearchTeams/images/highlight-4.webp"
     ],
     "cover": {
-      "alt": "Cover page of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+      "alt": "Cover page of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
       "caption": "Cover page",
       "path": "papers/2023_GenerativeResearchTeams/images/cover.webp"
     },
     "highlights": [
       {
-        "alt": "Figure from Generative Research Teams: Active Inference Compositions For Research and Meta-Science, page 11",
+        "alt": "Figure from Generative Research Teams: Active Inference Compositions for Research and Meta-Science, page 11",
         "caption": "Highlight figure · page 11",
         "path": "papers/2023_GenerativeResearchTeams/images/highlight-1.webp",
         "source_page": 11
       },
       {
-        "alt": "Page 2 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+        "alt": "Page 2 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
         "caption": "Page screenshot · page 2",
         "path": "papers/2023_GenerativeResearchTeams/images/highlight-2.webp",
         "source_page": 2
       },
       {
-        "alt": "Page 12 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+        "alt": "Page 12 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
         "caption": "Page screenshot · page 12",
         "path": "papers/2023_GenerativeResearchTeams/images/highlight-3.webp",
         "source_page": 12
       },
       {
-        "alt": "Page 23 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
+        "alt": "Page 23 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
         "caption": "Page screenshot · page 23",
         "path": "papers/2023_GenerativeResearchTeams/images/highlight-4.webp",
         "source_page": 23
@@ -52,11 +52,11 @@
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2023_GenerativeResearchTeams/images/cover.webp": "Cover page of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
-      "papers/2023_GenerativeResearchTeams/images/highlight-1.webp": "Figure from Generative Research Teams: Active Inference Compositions For Research and Meta-Science, page 11",
-      "papers/2023_GenerativeResearchTeams/images/highlight-2.webp": "Page 2 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
-      "papers/2023_GenerativeResearchTeams/images/highlight-3.webp": "Page 12 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science",
-      "papers/2023_GenerativeResearchTeams/images/highlight-4.webp": "Page 23 of Generative Research Teams: Active Inference Compositions For Research and Meta-Science"
+      "papers/2023_GenerativeResearchTeams/images/cover.webp": "Cover page of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
+      "papers/2023_GenerativeResearchTeams/images/highlight-1.webp": "Figure from Generative Research Teams: Active Inference Compositions for Research and Meta-Science, page 11",
+      "papers/2023_GenerativeResearchTeams/images/highlight-2.webp": "Page 2 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
+      "papers/2023_GenerativeResearchTeams/images/highlight-3.webp": "Page 12 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science",
+      "papers/2023_GenerativeResearchTeams/images/highlight-4.webp": "Page 23 of Generative Research Teams: Active Inference Compositions for Research and Meta-Science"
     },
     "hashtags": [
       "#ActiveInference",

@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousne
 
 ## Alt text
 
-- `papers/2025_ConsciousnessAnts/images/cover.webp` — Cover page of ConsciousnessAnts
-- `papers/2025_ConsciousnessAnts/images/highlight-1.webp` — Figure from ConsciousnessAnts, page 1
-- `papers/2025_ConsciousnessAnts/images/highlight-2.webp` — Figure from ConsciousnessAnts, page 4
-- `papers/2025_ConsciousnessAnts/images/highlight-3.webp` — Figure from ConsciousnessAnts, page 122
-- `papers/2025_ConsciousnessAnts/images/highlight-4.webp` — Figure from ConsciousnessAnts, page 125
+- `papers/2025_ConsciousnessAnts/images/cover.webp` — Cover page of Towards a Science of Consciousness and Social Complexity... For Ants
+- `papers/2025_ConsciousnessAnts/images/highlight-1.webp` — Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 1
+- `papers/2025_ConsciousnessAnts/images/highlight-2.webp` — Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 4
+- `papers/2025_ConsciousnessAnts/images/highlight-3.webp` — Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 122
+- `papers/2025_ConsciousnessAnts/images/highlight-4.webp` — Figure from Towards a Science of Consciousness and Social Complexity... For Ants, page 125
 
 ## Images
 

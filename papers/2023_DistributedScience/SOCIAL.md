@@ -20,11 +20,11 @@ Paper: https://danielarifriedman.com/works/Friedman2023DistributedScienceScienti
 
 ## Alt text
 
-- `papers/2023_DistributedScience/images/cover.webp` — Cover page of Distributed Science — The Scientific Process as Multi-Scale Active Inference
-- `papers/2023_DistributedScience/images/highlight-1.webp` — Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1
-- `papers/2023_DistributedScience/images/highlight-2.webp` — Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1
-- `papers/2023_DistributedScience/images/highlight-3.webp` — Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1
-- `papers/2023_DistributedScience/images/highlight-4.webp` — Figure from Distributed Science — The Scientific Process as Multi-Scale Active Inference, page 1
+- `papers/2023_DistributedScience/images/cover.webp` — Cover page of Distributed Science - The Scientific Process as Multi-Scale Active Inference
+- `papers/2023_DistributedScience/images/highlight-1.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
+- `papers/2023_DistributedScience/images/highlight-2.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
+- `papers/2023_DistributedScience/images/highlight-3.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
+- `papers/2023_DistributedScience/images/highlight-4.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
 
 ## Images
 

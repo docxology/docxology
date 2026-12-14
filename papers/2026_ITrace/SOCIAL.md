@@ -22,11 +22,11 @@ Code: https://github.com/docxology/itrace
 
 ## Alt text
 
-- `papers/2026_ITrace/images/cover.webp` — Cover page of iTrace: verification-first webcam eye-movement analysis
-- `papers/2026_ITrace/images/highlight-1.webp` — Figure from iTrace: verification-first webcam eye-movement analysis, page 1
-- `papers/2026_ITrace/images/highlight-2.webp` — Figure from iTrace: verification-first webcam eye-movement analysis, page 10
-- `papers/2026_ITrace/images/highlight-3.webp` — Figure from iTrace: verification-first webcam eye-movement analysis, page 11
-- `papers/2026_ITrace/images/highlight-4.webp` — Figure from iTrace: verification-first webcam eye-movement analysis, page 12
+- `papers/2026_ITrace/images/cover.webp` — Cover page of iTrace: verification-first webcam eye-movement analysis (corrected manuscript)
+- `papers/2026_ITrace/images/highlight-1.webp` — Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 1
+- `papers/2026_ITrace/images/highlight-2.webp` — Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 10
+- `papers/2026_ITrace/images/highlight-3.webp` — Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 11
+- `papers/2026_ITrace/images/highlight-4.webp` — Figure from iTrace: verification-first webcam eye-movement analysis (corrected manuscript), page 12
 
 ## Images
 
