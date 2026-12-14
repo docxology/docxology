@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-14T06:18:05Z",
+      "generated_at": "2026-12-14T08:00:24Z",
       "path": "data/claims.json",
-      "sha256": "f06212df8d1bbd8249a9bdcd6af81a85be933ecfa6fd2e26798ef1dc74107c09",
+      "sha256": "34bac99474f6d78ecb9f974c2763820db33cbac27d0ed8a77ba4da0d4a2aa884",
       "source_commit": null
     },
     "doi_role_review": {
@@ -27,9 +27,9 @@
       "source_commit": null
     },
     "paired_publications": {
-      "generated_at": "2026-12-13T20:39:16Z",
-      "path": "reports/paired_publications_2026-12-13.json",
-      "sha256": "63e9551a2b265460c039b5a339716d32177ae482d2e6ae847906cec3d35f05a9",
+      "generated_at": "2026-12-14T07:50:54Z",
+      "path": "reports/paired_publications_2026-12-14.json",
+      "sha256": "373617aabeea93c6f83a170c48dc24618a6611b21ff83694828da7cfbecee260",
       "source_commit": null
     },
     "previous_public_source_snapshot": {
@@ -57,9 +57,9 @@
       "source_commit": "58d604d314dcbee88388e6872f1cb756975fd638"
     },
     "repository_classification": {
-      "generated_at": "2026-12-11T21:16:36Z",
+      "generated_at": "2026-12-14T07:54:59Z",
       "path": "data/repository-classification.json",
-      "sha256": "4938723c0731f89d1a24052cd404cd1ce16bba7732552f2bc3d9b8468551a1a0",
+      "sha256": "81c636608729a3cddefe0b2d85026a70c19f21f8dda3c7e406a8eb6f84a7d200",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1102,2658 +1102,6 @@
     },
     {
       "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.16903351",
-        "folder": "2026_ReproducibleResearch",
-        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_template",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v2.0.0",
-        "title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
-        "zenodo_record_url": "https://zenodo.org/records/16903351"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.16903351:https://github.com/docxology/template_template/releases/tag/v2.0.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.19139089",
-        "folder": "2026_TemplateApproachReproducible2",
-        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_template",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v2.0.0",
-        "title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
-        "zenodo_record_url": "https://zenodo.org/records/19139089"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.19139089:https://github.com/docxology/template_template/releases/tag/v2.0.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754239",
-        "folder": "2026_PersonalRedLines2",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/21754239"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754239",
-        "folder": "2026_PersonalRedLines2",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/21754239"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754239",
-        "folder": "2026_PersonalRedLines2",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/21754239"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754239",
-        "folder": "2026_PersonalRedLines2",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/21754239"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754241",
-        "folder": "2026_WhiteLine2",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/21754241"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754241",
-        "folder": "2026_WhiteLine2",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/21754241"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754241",
-        "folder": "2026_WhiteLine2",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/21754241"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21754241",
-        "folder": "2026_WhiteLine2",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/21754241"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.21864003",
-        "folder": "2026_RobustBeliefSharing",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/historical-manuscripts-v1",
-        "github_repo": "ActiveInferenceInstitute/Active_Fedference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "historical-manuscripts-v1",
-        "title": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-        "zenodo_record_url": "https://zenodo.org/records/21864003"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.21864003:https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/historical-manuscripts-v1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.22833487",
-        "folder": "2026_VioletLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
-        "zenodo_record_url": "https://zenodo.org/records/22833487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.22833487",
-        "folder": "2026_VioletLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
-        "zenodo_record_url": "https://zenodo.org/records/22833487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.22833487",
-        "folder": "2026_VioletLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
-        "zenodo_record_url": "https://zenodo.org/records/22833487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.22833487",
-        "folder": "2026_VioletLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
-        "zenodo_record_url": "https://zenodo.org/records/22833487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.23670187",
-        "folder": "2026_GNNBasedActive",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1",
-        "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.5.1",
-        "title": "GNN-based active inference for Battleship",
-        "zenodo_record_url": "https://zenodo.org/records/23670187"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.23670187:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069255",
-        "folder": "2026_PersonalRedLines",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/24069255"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069255",
-        "folder": "2026_PersonalRedLines",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/24069255"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069255",
-        "folder": "2026_PersonalRedLines",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/24069255"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069255",
-        "folder": "2026_PersonalRedLines",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Personal Red Lines for Development",
-        "zenodo_record_url": "https://zenodo.org/records/24069255"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069414",
-        "folder": "2026_BlackLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Black Line: Strong Work in Public",
-        "zenodo_record_url": "https://zenodo.org/records/24069414"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069414",
-        "folder": "2026_BlackLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Black Line: Strong Work in Public",
-        "zenodo_record_url": "https://zenodo.org/records/24069414"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069414",
-        "folder": "2026_BlackLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Black Line: Strong Work in Public",
-        "zenodo_record_url": "https://zenodo.org/records/24069414"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069414",
-        "folder": "2026_BlackLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Black Line: Strong Work in Public",
-        "zenodo_record_url": "https://zenodo.org/records/24069414"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069423",
-        "folder": "2026_GoldenLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Golden Line: Toward What Matters",
-        "zenodo_record_url": "https://zenodo.org/records/24069423"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069423",
-        "folder": "2026_GoldenLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Golden Line: Toward What Matters",
-        "zenodo_record_url": "https://zenodo.org/records/24069423"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069423",
-        "folder": "2026_GoldenLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Golden Line: Toward What Matters",
-        "zenodo_record_url": "https://zenodo.org/records/24069423"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069423",
-        "folder": "2026_GoldenLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Golden Line: Toward What Matters",
-        "zenodo_record_url": "https://zenodo.org/records/24069423"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069433",
-        "folder": "2026_WhiteLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/24069433"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069433",
-        "folder": "2026_WhiteLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/24069433"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069433",
-        "folder": "2026_WhiteLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/24069433"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069433",
-        "folder": "2026_WhiteLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "White Line: A Typed Ledger for the Edge of the Claim",
-        "zenodo_record_url": "https://zenodo.org/records/24069433"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069438",
-        "folder": "2026_SilverLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "The Silver Line: A Memory-and-Succession Instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069438"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069438",
-        "folder": "2026_SilverLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "The Silver Line: A Memory-and-Succession Instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069438"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069438",
-        "folder": "2026_SilverLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "The Silver Line: A Memory-and-Succession Instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069438"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069438",
-        "folder": "2026_SilverLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "The Silver Line: A Memory-and-Succession Instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069438"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069450",
-        "folder": "2026_BlueLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "The Blue Line: A Stewardship Instrument for Maintained Commitments",
-        "zenodo_record_url": "https://zenodo.org/records/24069450"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069450",
-        "folder": "2026_BlueLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "The Blue Line: A Stewardship Instrument for Maintained Commitments",
-        "zenodo_record_url": "https://zenodo.org/records/24069450"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069450",
-        "folder": "2026_BlueLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "The Blue Line: A Stewardship Instrument for Maintained Commitments",
-        "zenodo_record_url": "https://zenodo.org/records/24069450"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069450",
-        "folder": "2026_BlueLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "The Blue Line: A Stewardship Instrument for Maintained Commitments",
-        "zenodo_record_url": "https://zenodo.org/records/24069450"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069456",
-        "folder": "2026_GreenLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Green Line: a capacity-under-development instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069456"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069456",
-        "folder": "2026_GreenLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Green Line: a capacity-under-development instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069456"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069456",
-        "folder": "2026_GreenLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Green Line: a capacity-under-development instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069456"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069456",
-        "folder": "2026_GreenLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Green Line: a capacity-under-development instrument",
-        "zenodo_record_url": "https://zenodo.org/records/24069456"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-        "github_repo": "docxology/copper_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.3.0",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-        "github_repo": "docxology/iron_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.2.1",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-        "github_repo": "docxology/violet_line_public",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.5.0",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069474",
-        "folder": "2026_LineSet",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "The Line Set: The Collected Volume",
-        "zenodo_record_url": "https://zenodo.org/records/24069474"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-        "github_repo": "docxology/copper_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.3.0",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-        "github_repo": "docxology/iron_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.2.1",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-        "github_repo": "docxology/violet_line_public",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.5.0",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24069487",
-        "folder": "2026_WitnessRegister",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "The Witness Register: Co-Registration Without Aggregation",
-        "zenodo_record_url": "https://zenodo.org/records/24069487"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24688362",
-        "folder": "2026_PersistenceLinkageModel",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.08",
-        "title": "Persistence-linkage model: code and results",
-        "zenodo_record_url": "https://zenodo.org/records/24688362"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24688362:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24837981",
-        "folder": "2026_ActiveCardference",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/manuscript-pdfs-v1",
-        "github_repo": "ActiveInferenceInstitute/Active_Cardference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "manuscript-pdfs-v1",
-        "title": "Active Inference at the Card Table",
-        "zenodo_record_url": "https://zenodo.org/records/24837981"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24837981:https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/manuscript-pdfs-v1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24837995",
-        "folder": "2026_ActiveChessference",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v1",
-        "github_repo": "ActiveInferenceInstitute/Active_Chessference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "large-outputs-v1",
-        "title": "Chess as Generative Models",
-        "zenodo_record_url": "https://zenodo.org/records/24837995"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24837995",
-        "folder": "2026_ActiveChessference",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v2",
-        "github_repo": "ActiveInferenceInstitute/Active_Chessference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "large-outputs-v2",
-        "title": "Chess as Generative Models",
-        "zenodo_record_url": "https://zenodo.org/records/24837995"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v2",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.07.1",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.08",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.1",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.2",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.3",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.4",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.5",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24948910",
-        "folder": "2026_Docxology",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.6",
-        "title": "docxology: Daniel Ari Friedman public research and software index",
-        "zenodo_record_url": "https://zenodo.org/records/24948910"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24987645",
-        "folder": "2026_ConvergenceAnalysisGradient",
-        "github_release_url": "https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
-        "github_repo": "docxology/template_code_project",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v3.0.0",
-        "title": "Convergence Analysis of Gradient Descent Optimization",
-        "zenodo_record_url": "https://zenodo.org/records/24987645"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24987645:https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24987669",
-        "folder": "2026_DomainLanguageSpecifying",
-        "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_methods_paper",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v2.0.0",
-        "title": "A Domain Language for Specifying Controlled Methods",
-        "zenodo_record_url": "https://zenodo.org/records/24987669"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24987669:https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24987713",
-        "folder": "2026_TemplateApproachReproducible",
-        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_template",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v2.0.0",
-        "title": "A template/ approach to Reproducible Generative Research",
-        "zenodo_record_url": "https://zenodo.org/records/24987713"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24987713:https://github.com/docxology/template_template/releases/tag/v2.0.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24991933",
-        "folder": "2026_RobustBeliefSharing2",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/historical-manuscripts-v1",
-        "github_repo": "ActiveInferenceInstitute/Active_Fedference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "historical-manuscripts-v1",
-        "title": "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus",
-        "zenodo_record_url": "https://zenodo.org/records/24991933"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24991933:https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/historical-manuscripts-v1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.24991940",
-        "folder": "2026_ActiveSkillference2",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Active_Skillference/releases/tag/archive-v1.0.0",
-        "github_repo": "ActiveInferenceInstitute/Active_Skillference",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "archive-v1.0.0",
-        "title": "Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract",
-        "zenodo_record_url": "https://zenodo.org/records/24991940"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.24991940:https://github.com/ActiveInferenceInstitute/Active_Skillference/releases/tag/archive-v1.0.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024885",
-        "folder": "2026_AgenticEnergyInformation",
-        "github_release_url": "https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0",
-        "github_repo": "docxology/agentic-energy-ledger",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.1.0",
-        "title": "An Agentic Energy and Information Ledger",
-        "zenodo_record_url": "https://zenodo.org/records/25024885"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024885:https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.07.1",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.08",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.08",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.1",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.2",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.3",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.4",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.5",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
-        "github_repo": "docxology/docxology",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
-        "release_tag": "v2026.12.09.6",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25025725",
-        "folder": "2026_GNNBasedActive",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1",
-        "github_repo": "ActiveInferenceInstitute/active_inference_battleship",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.5.1",
-        "title": "GNN-based active inference for Battleship",
-        "zenodo_record_url": "https://zenodo.org/records/25025725"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25025725:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069690",
-        "folder": "2026_ReadingDeclaredResource",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "Reading Declared Resource Use and Commitments with Copper Line",
-        "zenodo_record_url": "https://zenodo.org/records/25069690"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069690",
-        "folder": "2026_ReadingDeclaredResource",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "Reading Declared Resource Use and Commitments with Copper Line",
-        "zenodo_record_url": "https://zenodo.org/records/25069690"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069690",
-        "folder": "2026_ReadingDeclaredResource",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "Reading Declared Resource Use and Commitments with Copper Line",
-        "zenodo_record_url": "https://zenodo.org/records/25069690"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069690",
-        "folder": "2026_ReadingDeclaredResource",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "Reading Declared Resource Use and Commitments with Copper Line",
-        "zenodo_record_url": "https://zenodo.org/records/25069690"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069692",
-        "folder": "2026_IronLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.0",
-        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-        "zenodo_record_url": "https://zenodo.org/records/25069692"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069692",
-        "folder": "2026_IronLine",
-        "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-        "github_repo": "docxology/line_set",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.9.1",
-        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-        "zenodo_record_url": "https://zenodo.org/records/25069692"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069692",
-        "folder": "2026_IronLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.0",
-        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-        "zenodo_record_url": "https://zenodo.org/records/25069692"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/witness_register/releases/tag/v0.6.0",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.25069692",
-        "folder": "2026_IronLine",
-        "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-        "github_repo": "docxology/witness_register",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v0.6.1",
-        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-        "zenodo_record_url": "https://zenodo.org/records/25069692"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/witness_register/releases/tag/v0.6.1",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7752714",
-        "folder": "2026_JournalUtilities",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/corpus-full-json-2026-12",
-        "github_repo": "ActiveInferenceInstitute/Journal_Utilities",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "corpus-full-json-2026-12",
-        "title": "Journal_Utilities",
-        "zenodo_record_url": "https://zenodo.org/records/7752714"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/corpus-full-json-2026-12",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7752714",
-        "folder": "2026_JournalUtilities",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-html",
-        "github_repo": "ActiveInferenceInstitute/Journal_Utilities",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "export-html",
-        "title": "Journal_Utilities",
-        "zenodo_record_url": "https://zenodo.org/records/7752714"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-html",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7752714",
-        "folder": "2026_JournalUtilities",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-json",
-        "github_repo": "ActiveInferenceInstitute/Journal_Utilities",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "export-json",
-        "title": "Journal_Utilities",
-        "zenodo_record_url": "https://zenodo.org/records/7752714"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-json",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7752714",
-        "folder": "2026_JournalUtilities",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-markdown",
-        "github_repo": "ActiveInferenceInstitute/Journal_Utilities",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "export-markdown",
-        "title": "Journal_Utilities",
-        "zenodo_record_url": "https://zenodo.org/records/7752714"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-markdown",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7752714",
-        "folder": "2026_JournalUtilities",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-pdf",
-        "github_repo": "ActiveInferenceInstitute/Journal_Utilities",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "export-pdf",
-        "title": "Journal_Utilities",
-        "zenodo_record_url": "https://zenodo.org/records/7752714"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-pdf",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7752714",
-        "folder": "2026_JournalUtilities",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-plaintext",
-        "github_repo": "ActiveInferenceInstitute/Journal_Utilities",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "export-plaintext",
-        "title": "Journal_Utilities",
-        "zenodo_record_url": "https://zenodo.org/records/7752714"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-plaintext",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "needs_review",
-        "applied_receipt_reason": "",
-        "applied_receipt_valid": false,
-        "confidence": "needs_review",
-        "doi": "10.5281/zenodo.7803313",
-        "folder": "2026_GeneralizedNotationNotationGNN",
-        "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
-        "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
-        "release_tag": "v2026.12.12",
-        "title": "Generalized_Notation_Notation (GNN)",
-        "zenodo_record_url": "https://zenodo.org/records/7803313"
-      },
-      "category": "ambiguous_doi_change",
-      "id": "paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
-      "reason": "The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
         "checked_at": "2026-08-26",
         "claim": "The Active Inference Institute board page lists 11 current members.",
         "claim_id": "aii-board-count",
@@ -4406,6 +1754,44 @@
     },
     {
       "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/math-and-science",
+        "html_url": "https://github.com/docxology/math-and-science",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/math-and-science",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/oh-my-pi",
+        "html_url": "https://github.com/docxology/oh-my-pi",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/oh-my-pi",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "acknowledged_reason": "private_mirror",
         "archived": false,
         "catalog_role": "acknowledged_not_curated",
@@ -4482,6 +1868,291 @@
     },
     {
       "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/active-computeference",
+        "html_url": "https://github.com/ActiveInferenceInstitute/active-computeference",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/active-computeference",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-active-inference-skills",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-active-inference-skills",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-config",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-config",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-config",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-publish",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-publish",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-publish",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-software",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-software",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-software",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-visualize",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-visualize",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-visualize",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-categorical",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-categorical",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-connector",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-connector",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-connector",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-execute",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-execute",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-execute",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-models",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-models",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-models",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-orchestrate",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-orchestrate",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-router",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-router",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-router",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-viz",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-viz",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-viz",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "docxology/EntoTech",
+        "html_url": "https://github.com/docxology/EntoTech",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/EntoTech",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "docxology/media",
+        "html_url": "https://github.com/docxology/media",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/media",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
         "current": {
           "citations": 835,
           "h_index": 14,
@@ -4507,255 +2178,47 @@
     },
     {
       "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
+        "action_type": "create_new",
+        "applied_receipt_reason": "",
         "applied_receipt_valid": false,
         "confidence": "strong",
-        "doi": "10.5281/zenodo.20417136",
-        "folder": "2026_ConvergenceAnalysisGradient",
-        "github_release_url": "https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
-        "github_repo": "docxology/template_code_project",
+        "doi": "10.5281/zenodo.25168404",
+        "folder": "2026_LeanScripture",
+        "github_release_url": "https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0",
+        "github_repo": "docxology/Lean_Scripture",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v3.0.0",
-        "title": "Convergence Analysis of Gradient Descent Optimization",
-        "zenodo_record_url": "https://zenodo.org/records/20417136"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.20417136:https://github.com/docxology/template_code_project/releases/tag/v3.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.20419007",
-        "folder": "2026_TemplateApproachReproducible",
-        "github_release_url": "https://github.com/docxology/template_template/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_template",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v2.0.0",
-        "title": "A template/ approach to Reproducible Generative Research",
-        "zenodo_record_url": "https://zenodo.org/records/20419007"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.20419007:https://github.com/docxology/template_template/releases/tag/v2.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.21086548",
-        "folder": "2026_DomainLanguageSpecifying",
-        "github_release_url": "https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
-        "github_repo": "docxology/template_methods_paper",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v2.0.0",
-        "title": "A Domain Language for Specifying Controlled Methods",
-        "zenodo_record_url": "https://zenodo.org/records/21086548"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.21086548:https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.22833487",
-        "folder": "2026_VioletLine",
-        "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-        "github_repo": "docxology/violet_line_public",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.5.0",
-        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
-        "zenodo_record_url": "https://zenodo.org/records/22833487"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25024929",
-        "folder": "2026_LocalFirstVisual",
-        "github_release_url": "https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
-        "github_repo": "docxology/docxology-art",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v1.0.0",
-        "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-        "zenodo_record_url": "https://zenodo.org/records/25024929"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology-art/releases/tag/v1.0.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25069690",
-        "folder": "2026_ReadingDeclaredResource",
-        "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-        "github_repo": "docxology/copper_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "pairing_reason": "strong new DOI/release pair",
         "release_tag": "v0.3.0",
-        "title": "Reading Declared Resource Use and Commitments with Copper Line",
-        "zenodo_record_url": "https://zenodo.org/records/25069690"
+        "title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+        "zenodo_record_url": "https://zenodo.org/records/25168404"
       },
       "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/copper_line/releases/tag/v0.3.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
+      "id": "paired-publication:10.5281/zenodo.25168404:https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0",
+      "reason": "Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.",
       "sources": [
         "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25069692",
-        "folder": "2026_IronLine",
-        "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-        "github_repo": "docxology/iron_line",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.2.1",
-        "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-        "zenodo_record_url": "https://zenodo.org/records/25069692"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25072948",
-        "folder": "2026_OPHFEP_Synergetics",
-        "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
-        "github_repo": "docxology/OPH-FEP-Synergetics",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.2.0",
-        "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "zenodo_record_url": "https://zenodo.org/records/25072948"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "action_type": "update_existing",
-        "applied_receipt_reason": "No exact applied-action receipt matches this strong pairing update.",
-        "applied_receipt_valid": false,
-        "confidence": "strong",
-        "doi": "10.5281/zenodo.25072948",
-        "folder": "2026_OPHFEP_Synergetics",
-        "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.3.0",
-        "github_repo": "docxology/OPH-FEP-Synergetics",
-        "historical_supersession": {},
-        "historical_supersession_valid": false,
-        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
-        "release_tag": "v0.3.0",
-        "title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "zenodo_record_url": "https://zenodo.org/records/25072948"
-      },
-      "category": "zenodo_candidate",
-      "id": "paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.3.0",
-      "reason": "The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.",
-      "sources": [
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-13.json"
+        "reports/paired_publications_2026-12-14.json"
       ],
       "status": "deferred"
     }
   ],
   "policy": "Review-only evidence report. It never modifies curated bibliography rows, paper metadata, claims, Scholar metrics, repository classifications, or generated site data. Public observations become curated changes only through an explicit review.",
   "refresh_context": {
-    "pairing_refresh_note": "",
+    "pairing_refresh_note": "Scoped intake: sync_paired_publications.py --include-aii --since 2026-12-14 --apply (Lean Scripture v0.3.0). Candidates from earlier release windows remain recorded in public_source_review_2026-12-13.",
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "1962cc88b1aeef50aab65b28d0199d070d7f7e8f",
-  "source_tree_sha": "3ce373ec4d0794511e157247a7ccbe91b4dcfad9",
+  "source_commit": "366abb08b8bf29d35ccabe6227bf3849d8a2c16b",
+  "source_tree_sha": "1d7bf56a63f245c4dc6e383e45ebf5366fa4975a",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 88,
+    "applied": 90,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
-        "deferred": 102,
+        "deferred": 0,
         "rejected": 0
       },
       "biographical_claim_change": {
@@ -4769,8 +2232,8 @@
         "rejected": 0
       },
       "repository_classification": {
-        "applied": 14,
-        "deferred": 0,
+        "applied": 16,
+        "deferred": 15,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -4780,12 +2243,12 @@
       },
       "zenodo_candidate": {
         "applied": 0,
-        "deferred": 9,
+        "deferred": 1,
         "rejected": 0
       }
     },
-    "deferred": 117,
-    "items": 205,
+    "deferred": 22,
+    "items": 112,
     "rejected": 0,
     "review_required": true
   }

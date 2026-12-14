@@ -2,159 +2,64 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `1962cc88b1aeef50aab65b28d0199d070d7f7e8f`
+Source commit: `366abb08b8bf29d35ccabe6227bf3849d8a2c16b`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 88 |
-| Deferred | 117 |
+| Applied | 90 |
+| Deferred | 22 |
 | Rejected | 0 |
 
 | Category | Applied | Deferred | Rejected |
 |---|---:|---:|---:|
-| `ambiguous_doi_change` | 64 | 102 | 0 |
+| `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 9 | 1 | 0 |
 | `public_source_observation` | 0 | 5 | 0 |
-| `repository_classification` | 14 | 0 | 0 |
+| `repository_classification` | 16 | 15 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
-| `zenodo_candidate` | 0 | 9 | 0 |
+| `zenodo_candidate` | 0 | 1 | 0 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e`)
-- `claims_ledger`: `data/claims.json` (`f06212df8d1bbd8249a9bdcd6af81a85be933ecfa6fd2e26798ef1dc74107c09`)
+- `claims_ledger`: `data/claims.json` (`34bac99474f6d78ecb9f974c2763820db33cbac27d0ed8a77ba4da0d4a2aa884`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`172900fc203086e1f91869e4d410871e25bbf3224494acabd0b5c7438105ea17`)
-- `paired_publications`: `reports/paired_publications_2026-12-13.json` (`63e9551a2b265460c039b5a339716d32177ae482d2e6ae847906cec3d35f05a9`)
+- `paired_publications`: `reports/paired_publications_2026-12-14.json` (`373617aabeea93c6f83a170c48dc24618a6611b21ff83694828da7cfbecee260`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-12-10.json` (`3e0d699021c7ca5bda42cb580bdf462dcf9e814ea9d329562a7c2ab8dc3d6a9f`)
 - `public_source_inventory`: `reports/public_source_inventory_2026-12-11.json` (`8f2e1d3209b2dcc3e7942ec39b61edbf7756733df2e2e5fa45abb18086c69b98`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-12-13.json` (`8bbea778dbbed25816e8170fe306d365dadc9c6d8f7338abcb71c22d4cc3f80b`)
-- `repository_classification`: `data/repository-classification.json` (`4938723c0731f89d1a24052cd404cd1ce16bba7732552f2bc3d9b8468551a1a0`)
+- `repository_classification`: `data/repository-classification.json` (`81c636608729a3cddefe0b2d85026a70c19f21f8dda3c7e406a8eb6f84a7d200`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d`)
 
 ## Deferred review
 
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.16903351:https://github.com/docxology/template_template/releases/tag/v2.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19139089:https://github.com/docxology/template_template/releases/tag/v2.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754239:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21754241:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.21864003:https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/historical-manuscripts-v1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.23670187:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069255:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069414:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069423:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069433:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069438:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069450:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069456:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/copper_line/releases/tag/v0.3.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/iron_line/releases/tag/v0.2.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/copper_line/releases/tag/v0.3.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/iron_line/releases/tag/v0.2.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24688362:https://github.com/docxology/docxology/releases/tag/v2026.12.08**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24837981:https://github.com/ActiveInferenceInstitute/Active_Cardference/releases/tag/manuscript-pdfs-v1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24837995:https://github.com/ActiveInferenceInstitute/Active_Chessference/releases/tag/large-outputs-v2**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.07.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.08**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.2**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.3**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.4**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.5**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24948910:https://github.com/docxology/docxology/releases/tag/v2026.12.09.6**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24987645:https://github.com/docxology/template_code_project/releases/tag/v3.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24987669:https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24987713:https://github.com/docxology/template_template/releases/tag/v2.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24991933:https://github.com/ActiveInferenceInstitute/Active_Fedference/releases/tag/historical-manuscripts-v1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24991940:https://github.com/ActiveInferenceInstitute/Active_Skillference/releases/tag/archive-v1.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024885:https://github.com/docxology/agentic-energy-ledger/releases/tag/v0.1.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.07.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.08**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.2**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.3**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.4**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.5**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology/releases/tag/v2026.12.09.6**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25025725:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/line_set/releases/tag/v0.9.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/line_set/releases/tag/v0.9.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/witness_register/releases/tag/v0.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/witness_register/releases/tag/v0.6.1**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/corpus-full-json-2026-12**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-html**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-json**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-markdown**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-pdf**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-plaintext**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
-- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
 - **`biographical_claim_change` — biographical-claim:aii-scientific-advisory-board-count**: A durable review decision exists, but its SHA-bound claim or cited-source evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:GitHub user ActiveInferenceInstitute**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:GitHub user docxology**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:Zenodo ORCID-linked records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:Zenodo exact-name creator records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.20417136:https://github.com/docxology/template_code_project/releases/tag/v3.0.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.20419007:https://github.com/docxology/template_template/releases/tag/v2.0.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.21086548:https://github.com/docxology/template_methods_paper/releases/tag/v2.0.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25024929:https://github.com/docxology/docxology-art/releases/tag/v1.0.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/copper_line/releases/tag/v0.3.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/iron_line/releases/tag/v0.2.1**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.3.0**: The strong existing-work pairing update is not release-complete until its exact applied-action provenance and approval can be verified: No exact applied-action receipt matches this strong pairing update.
+- **`repository_classification` — repository:ActiveInferenceInstitute/active-computeference**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/aii-active-inference-skills**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/aii-config**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/aii-publish**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/aii-software**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/aii-visualize**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-categorical**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-connector**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-execute**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-models**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-orchestrate**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-router**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-viz**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:docxology/EntoTech**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:docxology/media**: The repository remains outside the curated catalog pending a human classification decision.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25168404:https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0**: Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.
 
 ## Applied decisions
 
@@ -241,6 +146,8 @@ Source commit: `1962cc88b1aeef50aab65b28d0199d070d7f7e8f`
 - **`repository_classification` — repository:docxology/covid19-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/crescent_city**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/links**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
+- **`repository_classification` — repository:docxology/math-and-science**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
+- **`repository_classification` — repository:docxology/oh-my-pi**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/prior_cognitive_art**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/rsv-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/template-release-smoke**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
