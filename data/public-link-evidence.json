@@ -1027,6 +1027,14 @@
       "date": "2026-11-30",
       "projection": "reports/public_projection_github_inventory_review_2026-11-05.json",
       "projection_sha256": "7b42b44e21a579329ae893504fc9b70bb871a67c8bcdffe07233228118367c74"
+    },
+    {
+      "path": "papers/2026_AgenticEnergyInformation/full_text.md",
+      "sha256": "9694f184522d6260216dbd3a816e61c6507173616d7eb5cdd63e78cceb69de2c",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim extraction retains the manuscript's repository reference; the link is not rendered as a public repository route.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-12-14"
     }
   ]
 }
