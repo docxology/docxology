@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:56:42Z",
+  "generated_at": "2026-12-14T18:23:57Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -1053,7 +1053,7 @@
     {
       "name": "Live site verification",
       "outputs": [
-        "reports/live_site_verification_2026-11-05.json"
+        "reports/live_site_verification_2026-12-14.json"
       ],
       "sources": [
         "https://danielarifriedman.com/",
