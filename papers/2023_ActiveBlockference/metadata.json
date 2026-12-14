@@ -10,7 +10,7 @@
     "type": "publication",
     "subtype": "book-chapter"
   },
-  "domain": "🧠",
+  "domain": "Active Inference",
   "type": "Paper",
   "venue": "Communications in Computer and Information Science",
   "creators": [
@@ -60,7 +60,7 @@
     "decision": "Link the publisher DOI and record the closed-access status; do not commit a PDF or extracted text."
   },
   "source": "Springer publisher record; closed access, no local PDF",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Book chapter applying the cadCAD simulation framework to",

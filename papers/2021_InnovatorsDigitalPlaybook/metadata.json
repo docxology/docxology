@@ -10,7 +10,7 @@
     "type": "publication",
     "subtype": "other"
   },
-  "domain": "🎥",
+  "domain": "Presentations & Media",
   "type": "Playbook",
   "venue": "Web",
   "creators": [
@@ -54,7 +54,7 @@
     "decision": "Link the public site and development notes; do not copy page text or media."
   },
   "source": "Public web playbook; no local copy",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
       "name": "Web-native playbook structured as a sequence of ideas and questions",

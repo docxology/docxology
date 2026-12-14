@@ -46,7 +46,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25072948
 - PDF SHA-256: a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a
 - Pairing confidence: strong
-- Last checked: 2026-12-14
+- Last checked: 2026-12-14T00:00:00Z
 - Artifact DOI: 10.5281/zenodo.25072949
 
 ## Prerequisites

@@ -44,7 +44,7 @@ Verification points for this work:
 - Canonical DOI: Not assigned
 - PDF SHA-256: 33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f
 - Pairing confidence: unknown
-- Last checked: 2026-12-12
+- Last checked: 2026-12-12T00:00:00Z
 
 ## Prerequisites
 
