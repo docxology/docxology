@@ -933,26 +933,64 @@ def build_paper_media(
 def check_paper_media(
     repo_root: Path, folders: Sequence[str] | None = None
 ) -> list[str]:
-    """Return every exact-byte or SHA-256 drift in the selected bundles."""
+    """Check committed manifests against their files without re-rendering.
+
+    Rendering raster images from a PDF can differ by platform encoder, so the
+    check verifies the committed manifest and bytes rather than recomputing a
+    platform-dependent expected image. Source drift is still caught by the
+    generation plan's declared-input fingerprints.
+    """
     root = repo_root.resolve()
     errors: list[str] = []
-    for plan in iter_paper_media_plans(root, folders):
-        manifest_rel = plan.manifest_path.relative_to(root).as_posix()
+    for name in selected_paper_folders(root, folders):
+        manifest_path = root / manifest_rel_path(name)
+        manifest_rel = manifest_path.relative_to(root).as_posix()
         try:
             observed_manifest = read_generated_output_text(
-                root, plan.manifest_path, newline=""
+                root, manifest_path, newline=""
             )
-            if observed_manifest is None:
-                errors.append(f"Missing paper media manifest: {manifest_rel}")
-            elif observed_manifest.encode("utf-8") != plan.manifest_bytes:
-                errors.append(f"Paper media manifest drift: {manifest_rel}")
         except (OSError, ValueError) as exc:
             errors.append(f"Unsafe paper media manifest: {manifest_rel}: {exc}")
-
-        for path, payload in plan.images:
-            relative = path.relative_to(root).as_posix()
+            continue
+        if observed_manifest is None:
+            errors.append(f"Missing paper media manifest: {manifest_rel}")
+            continue
+        try:
+            manifest = json.loads(observed_manifest)
+        except ValueError as exc:
+            errors.append(f"Invalid paper media manifest: {manifest_rel}: {exc}")
+            continue
+        if not isinstance(manifest, dict):
+            errors.append(f"Invalid paper media manifest: {manifest_rel}")
+            continue
+        if manifest.get("schema_version") != PAPER_MEDIA_SCHEMA_VERSION:
+            errors.append(f"Invalid paper media manifest: {manifest_rel}")
+            continue
+        if manifest.get("folder") != paper_folder_rel(name):
+            errors.append(f"Paper media manifest folder mismatch: {manifest_rel}")
+        entries = manifest.get("images")
+        if not isinstance(entries, list):
+            errors.append(f"Invalid paper media manifest: {manifest_rel}")
+            continue
+        seen: set[str] = set()
+        for entry in entries:
+            if not isinstance(entry, dict):
+                errors.append(f"Invalid paper media manifest: {manifest_rel}")
+                continue
+            relative = entry.get("path")
+            expected_bytes = entry.get("bytes")
+            expected_sha256 = entry.get("sha256")
+            if (
+                not isinstance(relative, str)
+                or not isinstance(expected_bytes, int)
+                or not isinstance(expected_sha256, str)
+                or relative in seen
+            ):
+                errors.append(f"Invalid paper media manifest: {manifest_rel}")
+                continue
+            seen.add(relative)
             try:
-                target = safe_generated_output_path(root, path)
+                target = safe_generated_output_path(root, root / relative)
                 if not target.is_file():
                     errors.append(f"Missing paper media image: {relative}")
                     continue
@@ -961,10 +999,15 @@ def check_paper_media(
                         f"Hardlinked paper media image not allowed: {relative}"
                     )
                     continue
-                if target.read_bytes() != payload:
-                    errors.append(f"Paper media image drift: {relative}")
+                payload = target.read_bytes()
             except (OSError, ValueError) as exc:
                 errors.append(f"Unsafe paper media image: {relative}: {exc}")
+                continue
+            if len(payload) != expected_bytes:
+                errors.append(f"Paper media image drift: {relative}")
+                continue
+            if hashlib.sha256(payload).hexdigest() != expected_sha256:
+                errors.append(f"Paper media image drift: {relative}")
     return errors
 
 

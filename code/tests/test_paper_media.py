@@ -30,8 +30,6 @@ from docxology_tools.paper_media import (  # noqa: E402
 )
 import build_paper_media as builder  # noqa: E402
 
-pymupdf = pytest.importorskip("pymupdf")
-
 
 def _noise_png(path: Path, size: tuple[int, int] = (320, 240), seed: int = 0) -> None:
     width, height = size
@@ -44,7 +42,9 @@ def _solid_png(path: Path, size: tuple[int, int] = (200, 200)) -> None:
 
 
 def _pdf(path: Path, pages: int = 1) -> None:
+    pymupdf = pytest.importorskip("pymupdf")
     document = pymupdf.open()
+
     try:
         for index in range(pages):
             page = document.new_page(width=612, height=792)
