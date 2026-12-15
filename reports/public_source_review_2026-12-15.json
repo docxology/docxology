@@ -33465,8 +33465,12 @@
   "schema_version": "1.0",
   "source_commit": "090d6478c83b01400118234ec9bc6d974830b8cc",
   "source_tree_sha": "2c2bf1fe713cf14b1d55aea6220425557c891078",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "discovery.html",
+    "llms.txt",
+    "pages/DISCOVERY.md"
+  ],
   "summary": {
     "applied": 343,
     "categories": {
