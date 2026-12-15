@@ -66,7 +66,7 @@ built and checked.
 | Program | Materials |
 | --- | --- |
 | **College of the Redwoods** | [BIOL-1 General Biology](https://github.com/docxology/biol-1) at Pelican Bay, Spring and Fall 2026 · [BIOL-8 Human Biology](https://github.com/docxology/biol-8), Spring 2026 |
-| **Active Inference Textbook Group** | Nine completed cohorts on [Parr, Pezzulo & Friston's 2022 textbook](https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind) and a first cohort on [Namjoshi's 2026 Fundamentals](https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/). [Course and cohort links](pages/VIDEOS.md#active-inference-textbook-groups) |
+| **Active Inference Textbook Group** | Nine completed cohorts on [Parr, Pezzulo & Friston's 2022 textbook](https://doi.org/10.7551/mitpress/12441.001.0001) and a first cohort on [Namjoshi's 2026 Fundamentals](https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/). [Course and cohort links](pages/VIDEOS.md#active-inference-textbook-groups) |
 | **Talks and recorded discussions** | [Conference talks](pages/MEDIA.md#conference-presentations) · [Podcasts and interviews](pages/MEDIA.md#podcast--interview-appearances) · [Video archive](videos.html) |
 
 ## Art

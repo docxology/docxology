@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology"
-version: "v1"
-date-released: 2026-04-15
+version: "1.3.1"
+date-released: 2026-10-10
 doi: 10.5281/zenodo.19574117
 url: "https://doi.org/10.5281/zenodo.19574117"
 authors:
@@ -19,6 +19,15 @@ identifiers:
   - type: url
     value: "https://doi.org/10.5281/zenodo.19574117"
     description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.23287623"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.23287623"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/23287623"
+    description: "Version/download landing page (Zenodo artifact)"
   - type: url
     value: "https://github.com/docxology/ento_linguistics/releases/tag/v1.1.1"
     description: "GitHub release"

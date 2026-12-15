@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "Observers are all you need"
-version: "r2054"
-date-released: 2026-10-28
+version: "r2065"
+date-released: 2026-11-11
 doi: 10.5281/zenodo.18288113
 url: "https://doi.org/10.5281/zenodo.18288113"
 authors:
@@ -30,12 +30,3 @@ identifiers:
   - type: url
     value: "https://doi.org/10.5281/zenodo.18288113"
     description: "Canonical citation DOI resolver"
-  - type: doi
-    value: "10.5281/zenodo.24151588"
-    description: "Version/download DOI (Zenodo artifact)"
-  - type: url
-    value: "https://doi.org/10.5281/zenodo.24151588"
-    description: "Version/download DOI resolver (Zenodo artifact)"
-  - type: url
-    value: "https://zenodo.org/records/24151588"
-    description: "Version/download landing page (Zenodo artifact)"

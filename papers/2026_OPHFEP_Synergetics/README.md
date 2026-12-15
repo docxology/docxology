@@ -18,24 +18,27 @@
 
 ## Methods
 
-- **Registry of 109 scoped, executable cross-programme claims** — Pairs each claim across OPH, the Free Energy Principle and Synergetics with a probe that reports the computed values and a verdict (identification, obstruction or complementarity), plus source pins so every comparison can be rerun.
-- **Finite icosahedral carrier treated as a simplicial complex** — Models OPH's carrier with ports as vertices and seams as edges, carries integer load configurations and a native seam event, and reuses one graph Laplacian as free-exchange Hamiltonian, mean repair update and Gaussian precision.
-- **Exact arithmetic and closed-form spectra on the carrier** — Derives the port chart, spectra, symmetry group and cohomology of the icosahedral carrier exactly, and separates exact results from numerical corroboration at a stated tolerance.
-- **Gaussian-inference and stability-transfer probes on graphs and lattices** — Compares harmonic extension with the predictive-coding fixed point, tests area-weighted field steps on trivalent charts and cuboctahedra, and runs journal/reader experiments on Goldberg duals reconstructed from the carrier’s twenty faces.
+- **Executable claim registry** — The authors specify the object, assumptions and observable for each comparison. A probe computes the values used to decide the claim.
+- **Icosahedral graph construction** — The authors reconstruct the 12-port graph from oriented faces and compare the resulting 30 seams with the independent seam list.
+- **Journal arrival times** — With fixed enrollment, the authors compare the origins reached at each journal update with an independent calculation of shortest paths.
+- **Classification on fresh copies** — The authors compare link and phase measurements on separately prepared copies and enumerate the decision rules for distinguishing a coherent pair from its dephased control.
+- **Bridge and face controls** — The authors perturb a bridge between two hexagonal loops and compare local and distant readings. A second perturbation on the receiver’s own face tests its response.
 
 ## Key Findings
 
-- Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.
-- The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there.
-- Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.
-- A post-release control shows a bridge flux visible locally while a distant face-driven receiver returns the same trace for both preparations.
+- The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.
+- With equal prior odds, the lowest classification error for a coherent pair and its dephased control was 1/2 for the link reader and 1/4 for the phase reader.
+- The area-weighted field step preserved a centered Gaussian on the trivalent charts tested. A face mode on the cuboctahedron grew at a step size within the trivalent stability interval.
+- In the synthetic bridge test, the local meter changed by one unit while receivers on either loop saw the same trace as before.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
 - GitHub repository: [docxology/OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics)
 - GitHub release: [v0.3.0](https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.3.0)
 - DOI: [10.5281/zenodo.25072948](https://doi.org/10.5281/zenodo.25072948)
-- Artifact DOI: [10.5281/zenodo.25072949](https://doi.org/10.5281/zenodo.25072949)
+- Artifact DOI: [10.5281/zenodo.25090846](https://doi.org/10.5281/zenodo.25090846)
 - Zenodo record: [https://zenodo.org/records/25072948](https://zenodo.org/records/25072948)
 - PDF: [OPH-FEP-Synergetics_combined.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_combined.pdf)
 - PDF: [OPH-FEP-Synergetics_v0.3.0.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_v0.3.0.pdf)

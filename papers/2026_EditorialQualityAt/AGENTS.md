@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Five-stage pure-function pipeline: read, analyse, cross-check, Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning, Heuristic quality flags: passive voice, hedge density, citation
-- Identifies findings: The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own., On the bundled manuscript, the run analysed 8 files totalling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67., Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).
+- Extracts methods: Five-stage pure-function pipeline: read, analyze, cross-check, Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning, Heuristic quality flags: passive voice, hedge density, citation
+- Identifies findings: The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own., On the bundled manuscript, the run analyzed 8 files totaling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67., Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

@@ -89,7 +89,7 @@
     },
     {
       "name": "Assumptions and harms/risks/amelioration tables",
-      "description": "Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalisation of less-cited research) with proposed mitigations.",
+      "description": "Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalization of less-cited research) with proposed mitigations.",
       "evidence": "Citation count is a tunable parameter, not a ranking default."
     },
     {

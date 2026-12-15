@@ -103,7 +103,7 @@ def test_art_count_is_derived_from_the_artworks_export():
     )["count"]
     assert build_start_here.load_artwork_count() == export_count
     markup = PAGE_PATH.read_text(encoding="utf-8")
-    assert f"{export_count:,} catalogued pen-and-ink drawings" in markup
+    assert f"{export_count:,} cataloged pen-and-ink drawings" in markup
     assert build_start_here.check_art_count(markup, export_count) == []
 
 
@@ -115,29 +115,29 @@ def test_load_artwork_count_reads_the_given_export(tmp_path):
 
 def test_stamp_art_count_rewrites_only_the_art_number():
     markup = (
-        "<li><strong>Art</strong> — 942 catalogued pen-and-ink drawings at <a>art</a>, "
+        "<li><strong>Art</strong> — 942 cataloged pen-and-ink drawings at <a>art</a>, "
         "a unified bibliography of 7 works</li>"
     )
     stamped = build_start_here.stamp_art_count(markup, 943)
-    assert "943 catalogued pen-and-ink drawings" in stamped
+    assert "943 cataloged pen-and-ink drawings" in stamped
     assert "942" not in stamped
     assert "a unified bibliography of 7 works" in stamped
     # Idempotent, and thousands separators are accepted on input and written from 1,000.
     assert build_start_here.stamp_art_count(stamped, 943) == stamped
-    assert "1,043 catalogued pen-and-ink drawings" in build_start_here.stamp_art_count(
+    assert "1,043 cataloged pen-and-ink drawings" in build_start_here.stamp_art_count(
         stamped, 1043
     )
     assert build_start_here.stamp_art_count(
-        "1,043 catalogued pen-and-ink drawings", 943
-    ).startswith("943 catalogued")
+        "1,043 cataloged pen-and-ink drawings", 943
+    ).startswith("943 cataloged")
 
 
 def test_check_counts_flags_a_stale_art_count():
     export_count = build_start_here.load_artwork_count()
     markup = PAGE_PATH.read_text(encoding="utf-8")
     stale = markup.replace(
-        f"{export_count:,} catalogued pen-and-ink drawings",
-        "7 catalogued pen-and-ink drawings",
+        f"{export_count:,} cataloged pen-and-ink drawings",
+        "7 cataloged pen-and-ink drawings",
     )
     assert stale != markup
     assert build_start_here.check_counts(markup) == []
@@ -150,7 +150,7 @@ def test_check_counts_flags_a_stale_art_count():
 
 
 def test_check_art_count_requires_an_exact_number_not_a_suffix():
-    phrase = "catalogued pen-and-ink drawings"
+    phrase = "cataloged pen-and-ink drawings"
     # Exact formatted count passes, with and without a thousands separator.
     assert build_start_here.check_art_count(f"<li>943 {phrase}</li>", 943) == []
     assert build_start_here.check_art_count(f"<li>1,943 {phrase}</li>", 1943) == []
@@ -161,7 +161,7 @@ def test_check_art_count_requires_an_exact_number_not_a_suffix():
     assert build_start_here.check_art_count(f"<li>1,943 {phrase}</li>", 943) == [stale]
     assert build_start_here.check_art_count(f"<li>9943 {phrase}</li>", 943) == [stale]
     assert build_start_here.check_art_count(f"<li>x943 {phrase}</li>", 943) == [
-        "missing 'N catalogued pen-and-ink drawings' count in start-here.html (artworks.json says 943)"
+        "missing 'N cataloged pen-and-ink drawings' count in start-here.html (artworks.json says 943)"
     ]
     # Every occurrence is compared, not just the first.
     assert build_start_here.check_art_count(
@@ -181,14 +181,14 @@ def test_check_art_count_errors_when_the_phrase_is_missing():
         "<p>no drawings line, 943 drawings</p>", 943
     )
     assert errors == [
-        "missing 'N catalogued pen-and-ink drawings' count in start-here.html (artworks.json says 943)"
+        "missing 'N cataloged pen-and-ink drawings' count in start-here.html (artworks.json says 943)"
     ]
 
 
 def test_check_counts_rejects_a_larger_stale_art_count_on_the_real_page():
     export_count = build_start_here.load_artwork_count()
     markup = PAGE_PATH.read_text(encoding="utf-8")
-    phrase = "catalogued pen-and-ink drawings"
+    phrase = "cataloged pen-and-ink drawings"
     larger = markup.replace(
         f"{export_count:,} {phrase}", f"{export_count + 1000:,} {phrase}"
     )

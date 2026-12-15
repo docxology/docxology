@@ -1,27 +1,30 @@
 # Full Text: A template/ approach to Reproducible Generative Research
 
-> Extracted from `Friedman_2026_Template_cc674248.pdf`
-
-> 7 figures extracted to `images/`
+> Extracted from `Friedman_2026_Template_ca30ec30.pdf`
 
 ---
 
 ## Page 1
 
+A template/ approach to Reproducible Generative Research
+Daniel Ari Friedman
+Active Inference Institute
+daniel@activeinference.institute
+ORCID: 0000-0001-6232-9096
+DOI: 10.5281/zenodo.20419007
+2026-06-27
 BEGINNING OF TRANSMISSION
 State: unpublished / pending pairing
-Pairing: pending — unresolved: - ￿GitHub release URL: pending - ￿PDF SHA-256: pending
+Pairing: pending — unresolved: - × GitHub release URL: pending - × PDF SHA-256: pending
 Release metadata
 Field
 Value
 Title
 A template/ approach to Reproducible Generative Research
 Version
-1.0.7
+2.0.0
 Concept DOI
 10.5281/zenodo.20419007
-Version DOI
-10.5281/zenodo.20420387
 GitHub
 docxology/template_template
 Zenodo
@@ -36,429 +39,462 @@ How to verify
 • Full hashes and structured fields: ../data/transmission_manifest.json.
 Figure 1: Integrity QR strip
 Structured manifest: ../data/transmission_manifest.json
-Figure 2: Publication pairing flow
 Stego: off | overlays text | barcodes on | XMP on | manifest on →./secure_run.sh
-
-![page1_img1.png](images/page1_img1.png)
-
-![page1_img2.png](images/page1_img2.png)
 
 ## Page 2
 
-A template/ approach to Reproducible Generative
-Research
-Architecture and Ergonomics from Configuration through Publication
-Daniel Ari Friedman
-Active Inference Institute
-daniel@activeinference.institute
-ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.20419007
-2026-05-03
-2026-05-03
-
-## Page 3
-
+Figure 2: Publication pairing flow
 Contents
 1
 Abstract
-4
+5
 2
 Introduction
-5
+6
 2.1
 Research Tools as Epistemic Infrastructure
 . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5
+6
 2.2
 Related Work . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5
+6
 2.2.1
 Workflow Managers
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5
+6
 2.2.2
 Literate Programming and Publication Tools . . . . . . . . . . . . . . . . . . . . . . .
 6
 2.2.3
 Containerization and Environment Capture . . . . . . . . . . . . . . . . . . . . . . . .
-6
+7
 2.2.4
 Best-Practice Frameworks and Data Standards . . . . . . . . . . . . . . . . . . . . . .
-6
+7
 2.2.5
 The Gap . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-7
+8
 2.2.6
 Summary: Gaps Left by Existing Tools
 . . . . . . . . . . . . . . . . . . . . . . . . . .
-7
+8
 2.3
 template/: An Integrated Solution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-7
+8
 2.4
 Scope and Contributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-8
+9
 2.5
 Paper Organization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-9
+10
 3
 Methods
-10
+11
 3.1
 The Two-Layer Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-10
+11
 3.2
 The Standalone Project Paradigm
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-10
+11
 3.3
 The Thin Orchestrator Pattern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-10
+12
 3.4
 DAG Pipeline Declared by pipeline.yaml
 . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-12
+13
 3.4.1
 Stage Highlights
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-12
+13
 3.4.2
 Interactive Orchestration
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-12
+14
 3.5
 Documentation Duality and AI Collaboration . . . . . . . . . . . . . . . . . . . . . . . . . . .
-14
+15
 3.6
 Agentic Skill Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-14
+15
 3.6.1
 The Three-Tier Skill Protocol . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-14
+15
 3.6.2
 Module Skill Coverage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-15
+16
 3.6.3
 MCP Server Mapping . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-15
+16
 3.7
 FAIR Alignment and Research Infrastructure as Code
 . . . . . . . . . . . . . . . . . . . . . .
-16
+17
 3.7.1
 Principle-by-Principle Alignment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-16
+17
 3.7.2
 Infrastructure as Code for Research
 . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-16
+17
 3.8
 Quality Assurance
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17
+18
 3.8.1
 Zero-Mock Testing Policy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17
+18
 3.8.2
 Coverage Thresholds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17
+18
 3.8.3
 Test Suite Composition
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17
+18
 3.8.4
 Visualization Standards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17
+18
 4
 Results
-19
+20
 4.1
 Multi-Project Pipeline Execution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-19
+20
 4.2
 Infrastructure Test Suite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-19
+20
 4.3
 Infrastructure Module Inventory
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-19
+20
 4.4
 Agentic Skill Documentation Coverage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21
+22
+2
+
+## Page 3
+
 4.5
 DAG Reference (Declarative Executor) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21
+23
 4.6
-Steganographic Performance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-22
+Steganographic Performance Boundary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+23
 4.7
 Self-Referential Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-22
+23
 4.8
 Comparative Feature Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-24
+27
 4.9
 Test Quality Metrics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-25
+27
 5
 Discussion
-26
+28
 5.1
 The Zero-Mock Tradeoff . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-26
+28
 5.1.1
 When Mocks Are Not the Problem . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-26
+28
 5.1.2
 Practical Implementation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-26
+28
 5.2
 Scalability: From 1 to N Projects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-27
+29
 5.2.1
 Multi-Project Orchestration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-27
-
-## Page 4
-
+29
 5.2.2
 Scaling Metrics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-27
+29
 5.3
 Comparison to Existing Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-28
+31
 5.3.1
 FAIR4RS Evolution (2024–2026) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-28
+31
 5.4
 The AI Collaboration Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-29
+32
 5.5
 The Learning Curve
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-29
+32
 5.6
 Limitations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-29
+32
 5.7
 Future Directions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-31
+34
 5.8
 Conclusion
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-31
+34
 6
 Infrastructure Module Reference
-33
+36
 6.1
 Alphabetical summaries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-34
+37
 6.1.1
-infrastructure.autoresearch (8 files) . . . . . . . . . . . . . . . . . . . . . . . . . .
-34
+infrastructure.autoresearch (11 files) . . . . . . . . . . . . . . . . . . . . . . . . .
+37
 6.1.2
-infrastructure.benchmark (3 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-34
+infrastructure.benchmark (4 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
 6.1.3
 infrastructure/config (non-package subdirectory) . . . . . . . . . . . . . . . . . . .
-34
+38
 6.1.4
-infrastructure.core (105 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-34
+infrastructure.core (206 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
 6.1.5
 infrastructure.doctor (14 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-34
+38
 6.1.6
 infrastructure.docker (0 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
+38
 6.1.7
-infrastructure.documentation (12 files)
+infrastructure.documentation (23 files)
 . . . . . . . . . . . . . . . . . . . . . . . .
-35
+38
 6.1.8
-infrastructure.llm (54 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
+infrastructure.formal_contracts (5 files) . . . . . . . . . . . . . . . . . . . . . . .
+38
 6.1.9
-infrastructure.methods (5 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.10 infrastructure.orchestration (8 files) . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.11 infrastructure.project (27 files)
-. . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.12 infrastructure.prose (8 files)
+infrastructure.fonds (6 files)
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.13 infrastructure.publishing (44 files)
-. . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.14 infrastructure.reference (16 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.15 infrastructure.rendering (48 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.16 infrastructure.reporting (57 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.17 infrastructure.scientific (4 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.18 infrastructure.search (44 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35
-6.1.19 infrastructure.sia (9 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-36
-6.1.20 infrastructure.skills (6 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-36
-6.1.21 infrastructure.steganography (11 files)
+38
+6.1.10 infrastructure.llm (57 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
+6.1.11 infrastructure.metadata (3 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
+6.1.12 infrastructure.methods (10 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38
+6.1.13 infrastructure.orchestration (14 files)
 . . . . . . . . . . . . . . . . . . . . . . . .
-36
-6.1.22 infrastructure.validation (83 files)
+39
+6.1.14 infrastructure.project (126 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.15 infrastructure.prose (9 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.16 infrastructure.provenance (9 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.17 infrastructure.publishing (91 files)
 . . . . . . . . . . . . . . . . . . . . . . . . . .
-36
-6.1.23 infrastructure/logrotate.d (0 files)
+39
+6.1.18 infrastructure.reference (16 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.19 infrastructure.rendering (134 files)
 . . . . . . . . . . . . . . . . . . . . . . . . . .
-36
+39
+6.1.20 infrastructure.reporting (430 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.21 infrastructure.research (3 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.22 infrastructure.rules (6 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.23 infrastructure.scientific (4 files) . . . . . . . . . . . . . . . . . . . . . . . . . . .
+39
+6.1.24 infrastructure.search (77 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.25 infrastructure.sia (10 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.26 infrastructure.skills (8 files) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.27 infrastructure.steganography (15 files)
+. . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.28 infrastructure.tools (6 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.29 infrastructure.transmission (6 files) . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.30 infrastructure.validation (90 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+6.1.31 infrastructure/logrotate.d (0 files)
+. . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+3
+
+## Page 4
+
 7
 Security and Provenance
-37
+41
 7.1
 Threat Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-37
+41
 7.2
 Steganographic Layers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-37
+41
 7.2.1
 Layer 1: PDF Metadata Injection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-37
+41
 7.2.2
 Layer 2: Cryptographic Hashing
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-37
+41
 7.2.3
-Layer 3: Alpha-Channel Text Overlay . . . . . . . . . . . . . . . . . . . . . . . . . . .
-37
+Layer 3: Alpha-Channel Overlay, Footer, and Invisible Text . . . . . . . . . . . . . . .
+41
 7.2.4
-Layer 4: QR Code Injection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-38
+Layer 4: QR and Barcode Injection . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+42
 7.3
 The secure_run.sh Orchestrator . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-38
+42
 7.4
 Tamper Detection
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-38
+42
 7.5
 Limitations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-38
+42
 7.6
 Relationship to Software Supply Chain Integrity
 . . . . . . . . . . . . . . . . . . . . . . . . .
-38
+43
 7.7
 Relationship to FAIR and Formal Provenance Standards . . . . . . . . . . . . . . . . . . . . .
-39
+43
 8
 Appendices
-40
+44
 8.1
 Appendix: Pipeline Stage Reference
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-40
+44
+8.1.1
+Preparation and analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+44
+8.1.2
+Search, provenance and rendering . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+44
+8.1.3
+Review and delivery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+45
+8.1.4
+Optional packaging and publication
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+45
 8.2
 Appendix: Configuration Reference . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-41
+47
 8.3
 Appendix: Repository Directory Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-42
+49
 8.4
 Appendix: Exemplar Project Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-43
+50
 8.5
 Appendix: Documentation Inventory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-44
-2
+51
+8.6
+Appendix: Comparative Tool Matrix . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+52
+4
 
 ## Page 5
 
-8.6
-Appendix: Comparative Tool Matrix . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-45
-3
-
-## Page 6
-
 1
 Abstract
-The reproducibility crisis in computational research is fundamentally structural: research artifacts are scat-
-tered across disconnected tools—LaTeX editors, Jupyter notebooks, ad-hoc shell scripts—with no enforced
-mechanism to keep code, data, and manuscript synchronized. Studies have shown that most published find-
-ings are false positives, replication rates in psychology hover around 36%, and only 24% of 1.4 million Jupyter
-notebooks can be successfully re-executed.
-Existing tools address fragments of this problem: workflow
-managers (Snakemake, Nextflow, CWL) orchestrate computation; literate programming systems (Quarto,
-Jupyter Book, R Markdown, Overleaf, OpenAI Prism) render documents; data versioning tools (DVC) track
-artifacts—but none enforces cross-cutting quality standards as architectural invariants. template/ applies
-the principle of Infrastructure as Code to the research lifecycle, making the manuscript, test suite, and
-provenance chain version-controlled, deterministically buildable, and independently verifiable. It is built
-on a Two-Layer Architecture that separates 23 infrastructure subdirectories (20 importable Python pack-
-ages, about 566 modules, validated by about 7,310 tests) from self-contained project workspaces, connected
-by a YAML-declared pipeline (12 stages; default full 10)-based build pipeline progressing from environ-
-ment sanitization through test execution (with a Zero-Mock testing policy enforcing 90% project-level and
-60% infrastructure-level coverage via real filesystem operations and subprocess invocations), analysis script
-invocation, Pandoc/XeLaTeX rendering, SHA-256 cryptographic hashing with steganographic watermark-
-ing, structural PDF validation, and LLM-assisted review. A Documentation Duality standard equips every
-directory with both human-readable README.md and machine-readable AGENTS.md files, while each infrastruc-
-ture module additionally carries a SKILL.md—a structured skill descriptor aligned with the Model Context
-Protocol—enabling AI agents to locate and invoke module capabilities without hallucinating API signatures.
-Scalability is demonstrated across the generated public exemplar roster (templates/template_active_i
-nference, templates/template_autoresearch_project, templates/template_autoscientists, temp
-lates/template_code_project, templates/template_newspaper, templates/template_prose_proje
-ct, templates/template_sia, templates/template_template, templates/template_textbook), with
-representative heterogeneous cases under projects/templates/: optimization (template_code_project,
-197 tests), prose (template_prose_project, 78 tests), and AutoResearch readiness (template_autoresearc
-h_project, 157 tests). These guarantee control-positive layouts for code-centric, prose-centric, and retrieval-
-centric workflows at 90%+ project coverage alongside 60%+ infrastructure gates. All three share identical
-pipeline stages without cross-project coupling. This manuscript adds a complementary reflexive artifact:
-authored from projects/templates/template_template (89 tests) as a public exemplar in the same
-discovered/rendered tree, using the same analysis and render path and injecting counters from repository
-introspection. The fact that these words, metrics, and figures were generated by the pipeline they describe
-demonstrates self-documenting capacity: rendered through the DAG, validated without mocks, optionally
-watermarked. A comparative analysis against nine peer tools across fourteen dimensions positions template/
-as integrating fourteen distinctive enforcement capabilities—testing thresholds, cryptographic provenance,
-steganographic watermarking, multi-project management, MCP-aligned skill descriptors, Zero-Mock policy,
-orchestration through publication—in one repository. Code is released under the Apache License 2.0 at git
-hub.com/docxology/template; the work remains open-ended.
-4
+The reproducibility problem in computational research is partly structural: research artifacts are often
+distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism
+that keeps code, data, and manuscript synchronized. Existing tools address important parts of this life-
+cycle: workflow managers orchestrate computation, literate-programming systems render documents, and
+data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by
+applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastruc-
+ture subdirectories (28 importable Python packages, about 1393 modules, validated by about 13,198 tests)
+from self-contained project workspaces. A YAML-declared pipeline (17 stages; 10 in a default full run) co-
+ordinates environment checks, test execution, analysis, Pandoc/XeLaTeX rendering, SHA-256 hashing with
+optional steganographic watermarking, structural validation, and optional LLM review. The declared quality
+floors—90% for project source and 60% for infrastructure source—are injected from executable configuration
+rather than copied into the manuscript. Documentation Duality equips repository directories with human-
+facing README.md and agent-facing AGENTS.md files; skill-enabled infrastructure packages additionally expose
+structured SKILL.md descriptors so agents can discover supported capabilities from versioned interfaces.
+The generated public exemplar roster (templates/template_active_inference, templates/template_
+advanced_literature_review, templates/template_autopoiesis, templates/template_autoresearch_
+project,
+templates/template_autoscientists,
+templates/template_code_project,
+templates/
+template_data_descriptor,
+templates/template_eda_notebook,
+templates/template_experiment_
+tree,
+templates/template_formal,
+templates/template_gold_refinement,
+templates/template_
+literature_meta_analysis,
+templates/template_madlib,
+templates/template_methods_paper,
+templates/template_newspaper,
+templates/template_pitch_deck,
+templates/template_pools_
+rules_tools, templates/template_prose_project, templates/template_redacted_report, templates/
+template_registered_report,
+templates/template_search_project,
+templates/template_sia,
+templates/template_storybook,
+templates/template_template,
+templates/template_textbook)
+supplies heterogeneous control-positive layouts, including optimization (template_code_project, 260
+discovered tests), prose (template_prose_project, 165 discovered tests), and AutoResearch readiness
+(template_autoresearch_project, 313 discovered tests).
+Each declares the same 90% project-source
+floor and consumes the shared pipeline without project-to-project imports.
+This manuscript adds a
+reflexive artifact: template_template (155 discovered tests) follows the same analysis and render path
+while injecting repository counters and figures from live introspection.
+The result is a self-documenting
+build whose quantitative repository claims are generated artifacts, whose manuscript claims are checked
+against an evidence registry, and whose output can be validated and optionally watermarked. A versioned
+comparative matrix situates template/ against peer tools across the capabilities reported in the Results
+section.
+Code is released under the Apache License 2.0 at github.com/docxology/template; the work
+remains open-ended.
+5
 
-## Page 7
+## Page 6
 
 2
 Introduction
 2.1
 Research Tools as Epistemic Infrastructure
 Scientific research operates through a layered ecology of tools, documents, and practices—each shaping what
-can be known, communicated, and verified. When these layers are fragmented, the artifacts of research
-(manuscripts, data, code, figures) drift out of alignment with one another, creating gaps that are structural
-rather than incidental. The “reproducibility crisis” is one symptom of this deeper misalignment: a 2016
-Nature survey of 1,576 researchers found that 70% had tried and failed to reproduce another scientist’s
-experiments, and more than half had failed to reproduce their own [Baker, 2016]. Freedman et al. estimate
-that the biomedical industry alone loses $28 billion annually to irreproducible preclinical research [Freedman
-et al., 2015]. But reproducibility is only the most visible face of a broader problem. Research software
+can be known, communicated, and verified. When these layers are fragmented, manuscripts, data, code,
+and figures can drift out of alignment, creating gaps that are structural rather than incidental. Survey and
+economic evidence documents the practical cost of failed reproduction attempts [Baker, 2016, Freedman
+et al., 2015], but reproducibility is only the most visible face of a broader problem.
+Research software
 engineering, epistemic integrity, and the coordination between human researchers and AI collaborators all
-depend on the same underlying question: whether the tools that produce research artifacts can themselves
-be made transparent, testable, and self-documenting. Nosek et al. [Nosek et al., 2018] have argued that the
-preregistration revolution—requiring researchers to commit to analytical plans before data collection—is a
-necessary structural reform; we extend this logic to the entire research build pipeline.
+depend on whether the tools that produce research artifacts can themselves be transparent, testable, and
+self-documenting. Nosek et al. [Nosek et al., 2018] argue that committing to analytical plans before data
+collection is a necessary structural reform; we extend this logic to the research build pipeline.
 One root cause is fragmentation—of attention (in the mind) as well as in the cyberphysical niche (documents,
 versions, and reproducibility artefacts). A typical research project scatters its artifacts across disconnected
 tools: LaTeX editors [Lamport, 1994] for prose, Jupyter notebooks for analysis, ad-hoc shell scripts for figure
 generation, and manual copy-paste for integrating results into manuscripts. Each boundary between tools
-is a potential locus of desynchronization. The version of the figure embedded in the PDF may not match
-the version of the code that ostensibly generated it. The test suite, if it exists at all, likely tests the code
-in isolation from the rendering pipeline. Pimentel et al. [Pimentel et al., 2019] analyzed 1.4 million Jupyter
-notebooks from GitHub and found that only 24% could be successfully re-executed, with 36% producing
-different results—quantifying the reproducibility cost of notebook-based workflows. Peng [Peng, 2011] argues
-that reproducibility in computational science requires, at minimum, that the data and code underlying a
-published result be available for independent verification—yet the tools for enforcing this standard remain
-ad hoc. Indeed, even the terminology is fractured: Barba [Barba, 2018] documents how “reproducibility,”
-“replicability,” and “repeatability” carry conflicting definitions across disciplines, undermining cross-field
+is a potential locus of desynchronization. The version of a figure embedded in a PDF may not match the
+code that ostensibly generated it, while tests may exercise analysis code without exercising the rendering
+path. Pimentel et al. [Pimentel et al., 2019] studied a corpus described as 1.4 million Jupyter notebooks;
+in the valid execution subset, 24.11% ran without errors and 4.03% reproduced the recorded results. Those
+distinctions matter: execution success is not equivalent to result reproduction. Peng [Peng, 2011] argues that
+reproducibility in computational science requires, at minimum, that the data and code underlying a published
+result be available for independent verification. Barba [Barba, 2018] further documents how “reproducibility,”
+“replicability,” and “repeatability” carry conflicting definitions across disciplines, complicating cross-field
 standards.
 2.2
 Related Work
@@ -470,10 +506,11 @@ programming systems, containerization approaches, and best-practice frameworks.
 2.2.1
 Workflow Managers
 Snakemake [Köster and Rahmann, 2012] uses a rule-based, Python-derived DSL to specify computational
-workflows as directed acyclic graphs of file-producing steps. It supports containerized execution via Conda
-and Singularity environments. Snakemake 9.x (2024–2025) introduced a plugin architecture for extended
-execution backends and storage providers, yet its scope remains computational pipeline orchestration—it
-does not integrate manuscript rendering, testing enforcement, or provenance watermarking.
+workflows as directed acyclic graphs of file-producing steps.
+It supports containerized execution and an
+extension architecture for execution and storage backends, while its central scope remains computational
+pipeline orchestration rather than this repository’s combined manuscript, test, and document-provenance
+contract.
 Nextflow [Di Tommaso et al., 2017] employs a dataflow programming paradigm with native support for
 container-based execution across heterogeneous computing environments (local, SLURM, AWS). Like Snake-
 make, Nextflow excels at bioinformatics pipeline parallelism but does not address manuscript production,
@@ -482,14 +519,14 @@ CWL (Common Workflow Language) [Amstutz et al., 2016] provides a portable, YAML-
 for describing computational workflows and their dependencies. Its strength lies in interoperability across
 execution engines (cwltool, Toil, Arvados), but it requires external tooling for manuscript generation and
 offers no built-in testing or provenance framework.
-5
-
-## Page 8
-
 2.2.2
 Literate Programming and Publication Tools
 Knuth’s literate programming [Knuth, 1984] established the principle that programs should be authored
 as documents intended for human comprehension. Schulte et al. [Schulte et al., 2012] extended this to
+6
+
+## Page 7
+
 multi-language computing environments (Org-mode), demonstrating that literate programming could span
 languages and output formats.
 Quarto [Allaire et al., 2024] extends the R Markdown tradition to support Python, Julia, and Observable,
@@ -540,13 +577,13 @@ active reproduction environments. The W3C PROV data model [Moreau and Missier, 2
 vocabulary for expressing provenance records, while in-toto [Torres-Arias et al., 2019] provides a framework
 for end-to-end software supply chain integrity verification, and SLSA [Open Source Security Foundation,
 2023] (Supply-chain Levels for Software Artifacts) extends this to graduated, attestation-based supply-chain
-6
-
-## Page 9
-
 security levels for build pipelines. These frameworks articulate what reproducible research requires but do
 not provide an integrated how—they lack the tooling, enforcement mechanisms, and architectural patterns
 that translate standards into practice.
+7
+
+## Page 8
+
 2.2.5
 The Gap
 Despite advances in FAIR4RS principles [Barker et al., 2022, Lamprecht et al., 2020], automated FAIR
@@ -567,13 +604,12 @@ Gap
 Partially Addressed By
 Not Addressed By
 Pipeline orchestration
-Snakemake 9.x, Nextflow 25.x, CWL 1.2
+Snakemake, Nextflow, CWL
 Quarto, Jupyter Book, R Markdown,
 Typst, Overleaf, Prism
 Manuscript rendering
-Quarto 1.x, Jupyter Book 2.x, R
-Markdown, Typst, Overleaf (2025),
-Prism
+Quarto, Jupyter Book, R Markdown,
+Typst, Overleaf, Prism
 Snakemake, Nextflow, CWL, DVC
 Testing enforcement
 —
@@ -606,39 +642,41 @@ manuscripts, and provenance into a single, pipeline-enforced system with version
 [Ram, 2013]. It stands on four primary pillars:
 1. Ergonomic Modularity: A Two-Layer Architecture cleanly separates globally shared infrastructure
 (logging, rendering, validation, steganography) from project-specific logic (manuscripts, scripts, data).
-23 infrastructure subdirectories (20 importable packages) comprising about 566 Python modules pro-
+31 infrastructure subdirectories (28 importable packages) comprising about 1393 Python modules pro-
 vide reusable services; projects consume them without modification.
-2. Execution Integrity: A Zero-Mock testing policy where pipeline advancement is contingent on test
-passage. Infrastructure tests must achieve 60% coverage; project tests must achieve 90%. All tests
-use real filesystem operations, real subprocess calls, and real network connections—no mock objects,
-7
-
-## Page 10
-
-no fake services, no synthetic test doubles. about 7,310 infrastructure tests and 1163+ project tests
-enforce this standard.
+2. Execution Integrity: Pipeline advancement is contingent on test passage. The configured source-
+coverage floors are 60% for infrastructure and 90% for each project. The static gate rejects prohibited
+mock-framework imports, while the suites exercise real filesystem and subprocess behavior and use local
+protocol servers or explicitly enabled live services for network boundaries. about 13,198 infrastructure
+tests and 6336+ project tests are discovered by the introspection build.
 3. Automated Provenance: Steganographic watermarking and cryptographic hashing are integrated
-directly into the rendering pipeline. Every generated PDF carries a SHA-256 fingerprint, an alpha-
-channel text overlay encoding the build timestamp and commit hash, and optionally a QR code linking
-to the repository. Provenance is not asserted by policy; it is enforced by architecture.
-4. AI-Agent Collaboration and Skill-Based Agentic Operations: A three-tier documentation ar-
-chitecture enables AI agents to operate at every level of the system. At the system level, CLAUDE.md
-asserts global architectural constraints.
-At the structural level, AGENTS.md files at every directory
-expose local API surfaces, file inventories, and integration contracts. At the module level, SKILL.md
-files—written to a discoverable YAML+Markdown schema aligned with the Model Context Protocol
-[Anthropic, 2024]—define each infrastructure module as a reusable, self-describing tool. An agent in-
-voking infrastructure.rendering does not need to read source code: it reads the rendering/SK
-ILL.md, which declares the module’s name, description, key imports, and example invocations in a
-machine-parseable YAML frontmatter block. This architecture is the practical realization of the skill-
-library paradigm established in the agent literature: Yao et al.’s ReAct framework [Yao et al., 2023]
-demonstrated that interleaving reasoning traces with tool invocations dramatically improves LLM re-
-liability; Schick et al.’s Toolformer [Schick et al., 2023] showed that self-supervised tool use can be
-bootstrapped from natural language; Wang et al.’s Voyager [Wang et al., 2023] proved that growing
-skill libraries enable open-ended autonomous exploration in complex environments. template/ instan-
-tiates this vision in the domain of scientific research infrastructure: each SKILL.md is a Voyager-style
-skill, each pipeline stage is a ReAct action, and the full infrastructure layer constitutes a composable,
-protocol-aligned skill library for scientific computation.
+directly into the rendering pipeline. Every generated PDF carries SHA-256 (and, when enabled, SHA-
+512) fingerprints, an alpha-channel watermark (configurable text or QR overlay), per-page provenance
+8
+
+## Page 9
+
+footers and barcode strips, and embedded PDF metadata recording the build timestamp, document
+identifier, and Git commit hash. Provenance is not asserted by policy; it is enforced by architecture.
+4. AI-Agent Collaboration and Skill-Based Agentic Operations: A three-tier documentation
+architecture enables AI agents to operate at every level of the system.
+At the system level, root
+AGENTS.md and .agents/ define shared constraints and generic workflows; client entrypoints reference
+these shared contracts. At the structural level, AGENTS.md files in documented directories expose local
+API surfaces, file inventories, and integration contracts. At the module level, SKILL.md files—written
+to a discoverable YAML+Markdown schema aligned with the Model Context Protocol [Anthropic,
+2024]—describe skill-enabled modules and exemplars as reusable capabilities.
+An agent invoking infrastructure.rendering does not need to read source code: it reads the rendering/
+SKILL.md, which declares the module’s name, description, activation metadata in YAML frontmatter and
+imports and example invocations in its Markdown body. This architecture is the practical realization of the
+skill-library paradigm established in the agent literature: Yao et al.’s ReAct framework [Yao et al., 2023]
+demonstrated that interleaving reasoning traces with tool invocations dramatically improves LLM reliability;
+Schick et al.’s Toolformer [Schick et al., 2023] showed that self-supervised tool use can be bootstrapped from
+natural language; Wang et al.’s Voyager [Wang et al., 2023] proved that growing skill libraries enable open-
+ended autonomous exploration in complex environments. template/ instantiates this vision in the domain
+of scientific research infrastructure: each SKILL.md is a Voyager-style skill, each pipeline stage is a ReAct
+action, and the full infrastructure layer constitutes a composable, protocol-aligned skill library for scientific
+computation.
 2.4
 Scope and Contributions
 This paper is itself a product of the template it describes. The metrics populating its tables were computed
@@ -650,50 +688,79 @@ but structural, a concrete demonstration that template/ can sustain the full lif
 published artifact within a single, version-controlled, pipeline-enforced repository. Our contributions are:
 • A formal description of the Two-Layer Architecture and Standalone Project Paradigm that enables N
 independent research projects to share infrastructure without coupling.
-• A detailed specification of the 12-stage DAG in infrastructure/core/pipeline/pipeline.yaml:
-default full runs use 10 stages; --core-only runs 8; opt-in bundle and archival stages via --tags.
+• A detailed specification of the 17-stage DAG in infrastructure/core/pipeline/pipeline.yaml:
+default full runs use 10 stages; --mode core runs 8; opt-in ebook, docxplus, metadata, bundle, and
+archival stages via --tags.
 • A comparative analysis positioning template/ against nine peer tools—Snakemake, Nextflow, CWL,
 Quarto, Jupyter Book, R Markdown, DVC, Overleaf, OpenAI Prism—across fourteen feature dimen-
-sions, demonstrating that template/ uniquely bundles the fourteen enforcement capabilities enumer-
-ated in §Results.
-• An empirical evaluation across the canonical exemplar projects under projects/templates/ (templa
-tes/template_active_inference, templates/template_autoresearch_project, templates/temp
-late_autoscientists, templates/template_code_project, templates/template_newspaper, tem
-plates/template_prose_project, templates/template_sia, templates/template_template, tem
-plates/template_textbook)—including this meta manuscript from projects/templates/template
-_template, which exercises introspection-derived metrics.
+sions, demonstrating that template/ uniquely bundles the eleven capabilities it supports (testing,
+provenance, documentation, and orchestration enforcement) of the fourteen surveyed dimensions enu-
+merated in §Results.
+• An empirical evaluation across the canonical exemplar projects under projects/templates/
+(templates/template_active_inference,
+templates/template_advanced_literature_review,
+templates/template_autopoiesis,
+templates/template_autoresearch_project,
+templates/
+template_autoscientists,
+templates/template_code_project,
+templates/template_data_
+descriptor,
+templates/template_eda_notebook,
+templates/template_experiment_tree,
+templates/template_formal,
+templates/template_gold_refinement,
+templates/template_
+literature_meta_analysis, templates/template_madlib, templates/template_methods_paper,
+templates/template_newspaper, templates/template_pitch_deck, templates/template_pools_
+rules_tools,
+templates/template_prose_project,
+templates/template_redacted_report,
+templates/template_registered_report,
+templates/template_search_project,
+templates/
+template_sia,
+templates/template_storybook,
+templates/template_template,
+templates/
+template_textbook)—including
+this
+meta
+manuscript
+from
+projects/templates/template_
+template, which exercises introspection-derived metrics.
 • A security analysis of the steganographic provenance layer, including a formal threat model and tamper-
+9
+
+## Page 10
+
 detection capabilities aligned with the W3C PROV data model [Moreau and Missier, 2013] and SLSA
 [Open Source Security Foundation, 2023].
 • An open-source reference implementation available at github.com/docxology/template.
-8
-
-## Page 11
-
 2.5
 Paper Organization
 The Methods describe the Two-Layer Architecture, Thin Orchestrator pattern, pipeline stages, and AI col-
 laboration model. Results present quantitative metrics from multi-project execution, coverage analysis, and
 steganographic benchmarks. The Discussion addresses the Zero-Mock tradeoff, scalability implications, a
 detailed tool comparison, and future directions. The Infrastructure Module Reference provides detailed docu-
-mentation for all 23 subdirectories. Security and Provenance describes the steganographic and cryptographic
+mentation for all 31 subdirectories. Security and Provenance describes the steganographic and cryptographic
 integrity layer. The Appendices provide pipeline, configuration, and comparative references.
-9
+10
 
-## Page 12
+## Page 11
 
 3
 Methods
 The template/ architecture is deliberately bifurcated into a globally shared infrastructure/ layer and
 project-specific projects/ silos. This section describes the four core design patterns, the YAML-declared
-pipeline (12 stages; default full 10) pipeline that operationalizes them, and the AI collaboration model that
+pipeline (17 stages; default full 10) pipeline that operationalizes them, and the AI collaboration model that
 distinguishes this system from conventional research templates.
 3.1
 The Two-Layer Architecture
 The repository is organized into two strictly separated layers:
-Infrastructure Layer (infrastructure/): 23 infrastructure subdirectories—20 of them independently-
-importable Python packages—comprising about 566 modules and providing reusable services.
-Each im-
+Infrastructure Layer (infrastructure/): 31 infrastructure subdirectories—28 of them independently-
+importable Python packages—comprising about 1393 modules and providing reusable services. Each im-
 portable package has its own __init__.py, AGENTS.md, and README.md, and exports a well-defined public
 API (the remaining subdirectories, e.g. config/, hold shared configuration). The infrastructure layer knows
 nothing about any specific project—it provides generic capabilities (logging, rendering, validation, steganog-
@@ -728,11 +795,31 @@ project is automatically discovered if and only if it satisfies two conditions:
 This paradigm enables horizontal scaling: N researchers can maintain N independent projects within a
 single repository, sharing infrastructure without coupling. Each project declares its own testing tolerances,
 manuscript metadata, LLM review preferences, and rendering configuration in its config.yaml. The system
-currently hosts its public canonical exemplars under projects/templates/ (templates/template_active
-_inference, templates/template_autoresearch_project, templates/template_autoscientists, temp
-lates/template_code_project, templates/template_newspaper, templates/template_prose_project,
-templates/template_sia, templates/template_template, templates/template_textbook), including
-this meta-manuscript at projects/templates/template_template/.
+currently hosts its public canonical exemplars under projects/templates/ (templates/template_
+active_inference,
+templates/template_advanced_literature_review,
+templates/template_
+autopoiesis,
+templates/template_autoresearch_project,
+templates/template_autoscientists,
+templates/template_code_project,
+templates/template_data_descriptor,
+templates/template_
+eda_notebook,
+templates/template_experiment_tree,
+templates/template_formal,
+templates/
+template_gold_refinement, templates/template_literature_meta_analysis, templates/template_
+madlib, templates/template_methods_paper, templates/template_newspaper, templates/template_
+pitch_deck, templates/template_pools_rules_tools, templates/template_prose_project, templates/
+template_redacted_report, templates/template_registered_report, templates/template_search_
+project, templates/template_sia, templates/template_storybook, templates/template_template,
+templates/template_textbook), including this meta-manuscript at projects/templates/template_
+template/.
+11
+
+## Page 12
+
 3.3
 The Thin Orchestrator Pattern
 All scripts in scripts/ (both infrastructure-level and project-level) follow the Thin Orchestrator pattern
@@ -740,10 +827,6 @@ All scripts in scripts/ (both infrastructure-level and project-level) follow the
 • No domain logic: Scripts contain zero algorithmic implementation. They import functions from
 src/ modules and wire them to infrastructure services.
 • Configuration-driven: Behavior is parameterized by config.yaml, not by hardcoded values.
-10
-
-## Page 13
-
 • Stateless: Scripts read inputs, call functions, write outputs.
 They maintain no persistent state
 between invocations.
@@ -765,53 +848,87 @@ result = calculate_average([1, 2, 3])
 The critical property is that calculate_average in the correct pattern lives in a testable src/ module, is
 covered by the Zero-Mock test suite, and can be independently imported, tested, and reused—whereas the
 anti-pattern buries logic in a script that is invisible to coverage tools.
-11
+12
 
-## Page 14
+## Page 13
 
 3.4
 DAG Pipeline Declared by pipeline.yaml
-Single-project pipelines read infrastructure/core/pipeline/pipeline.yaml. scripts/execute_pipeli
-ne.py expands the declarative DAG, applies tag filters (--core-only skips llm stages), checkpoints between
-nodes, then dispatches numbered scripts (scripts/NN_*.py) or builtin methods (_run_clean_outputs).
-The default YAML graph contains ten named stages (plus telemetry configuration metadata):
+Single-project
+pipelines
+read
+infrastructure/core/pipeline/pipeline.yaml.
+scripts/runner/
+execute_pipeline.py expands the declarative DAG, applies tag filters (--mode core skips llm stages),
+checkpoints between nodes, then dispatches the declared scripts/pipeline/stage_NN_*.py scripts or
+builtin methods (_run_clean_outputs).
+The YAML declares 17 stages. Tag filtering selects 10 stages for a default full run and 8 for core
+mode. The overview below covers the default full selection: core stages plus live LLM stages. Telemetry
+settings are configuration metadata, not additional DAG nodes.
 1. Clean Output Directories — wipes prior projects/<name>/output/ + delivered output/<name>/
 paths so stale PDFs cannot satisfy validation.
-2. Environment Setup (00_setup_environment.py) — Python/uv probing, toolchain discovery, scaf-
-folding directories, PYTHONPATH wiring.
-3. Infrastructure Tests (01_run_tests.py --infra-only) — tests/ suite with infra coverage thresh-
-olds (>=60 %).
-4. Project Tests (01_run_tests.py --project-only) — per-project suites with >=90 % coverage
-mandate.
-5. Project Analysis (02_run_analysis.py) — lexicographically ordered projects/<name>/scripts/*.py,
-each a thin orchestrator (src/ does real work).
-6. PDF Rendering (03_render_pdf.py) — Pandoc →XeLaTeX loop, bibliography assembly, injected
-variables from Stage 02 artefacts.
-7. Output Validation (04_validate_output.py) — PDF structure, manifests, Markdown hygiene.
-8. LLM Scientific Review (06_llm_review.py --reviews-only; tags: llm) — executive + quality
-critiques via local Ollama; allow_skip: true.
-9. LLM Translations (06_llm_review.py --translations-only; tags llm, same dependency edges)
-— multilingual abstract expansion.
-10. Copy Outputs (05_copy_outputs.py) — reproducible snapshots into canonical output/<project>/.
-Two LLM nodes intentionally share one script module with orthogonal CLI switches; both depend only on
-validation so they can parallelize logically while remaining optional.
-Executive reporting (scripts/07_generate_executive_report.py) is not a YAML node inside the
-single-project executor.
---all-projects / execute_multi_project.py invokes it once after iterating
-projects, consolidating cross-project KPIs dashboards.
-Topological order therefore differs slightly from lexical script numbering (e.g., copy executes after validation
-even though script 05 precedes 06 lexically).
+2. Environment Setup (scripts/pipeline/stage_00_setup.py) — Python/uv probing, toolchain
+discovery, scaffolding directories, PYTHONPATH wiring.
+3. Infrastructure
+Tests (scripts/pipeline/stage_01_test.py,
+--infra-only,
+--infra-scope
+pipeline-smoke) — focused real infrastructure contracts for the project pipeline.
+The full
+infrastructure suite and its configured ≥60% coverage floor remain separate verification.
+4. Project Tests (scripts/pipeline/stage_01_test.py --project-only) — isolated per-project
+suites with each project’s declared floor (≥90% for this exemplar).
+5. Project
+Analysis
+(scripts/pipeline/stage_02_analysis.py)
+—
+lexicographically
+ordered
+projects/<name>/scripts/*.py, each a thin orchestrator (src/ does real work).
+6. PDF Rendering (scripts/pipeline/stage_03_render.py) — Pandoc →XeLaTeX loop, bibliog-
+raphy assembly, injected variables from Stage 02 artefacts.
+7. Output Validation (scripts/pipeline/stage_04_validate.py) — PDF structure, manifests,
+Markdown hygiene.
+8. LLM
+Manuscript
+Review
+(scripts/pipeline/stage_06_llm_review.py --reviews-only;
+tags: llm) — executive + quality critiques via local Ollama; allow_skip: true.
+9. LLM
+Translations (scripts/pipeline/stage_06_llm_review.py --translations-only;
+tags
+llm, same dependency edges) — multilingual abstract expansion.
+10. Copy Outputs (scripts/pipeline/stage_05_copy.py) — reproducible snapshots into canonical
+output/<project>/.
+The two LLM nodes share one script module with orthogonal CLI switches and depend on output validation.
+Full mode includes them; core mode excludes them. When a stage permits a skip, it must retain a fresh
+policy-bound reason receipt; unavailable required live acceptance remains blocked.
+Executive reporting (scripts/pipeline/stage_07_executive_report.py) is a separate multi-project
+reporting operation, not an additional YAML node inside the single-project executor.
+execute_multi_
+project.py writes aggregate summary reports after project execution.
+Topological order therefore differs slightly from declaration order (e.g., copy executes after validation even
+though stage stage_05_copy.py precedes stage_06_llm_review.py lexically).
 3.4.1
 Stage Highlights
-Infrastructure vs project tests. Splitting pytest invocations isolates flaky infra regressions (MAX_TEST_F
-AILURES knobs) from zero-tolerance gates on domain code (max_project_test_failures default 0 declared
-in YAML front-matter/testing blocks).
-Stage 02 illustration.
-Rather than hypothetical diagram factories, canonical projects ship concrete
-behaviours—template_autoresearch_project runs readiness validation; archived template_search_p
-roject merges remote literature JSON, scripted figures (y_generate_search_figures.py), and manifest
-writers; template_code_project emits optimization plots; template_prose_project mainly triggers struc-
-tural validation scaffolding.
+Infrastructure and project tests. Separate invocations isolate the focused infrastructure smoke contract
+from each project’s nonempty test suite and project-local coverage gate. Required test or coverage failures
+and unsuccessful runners block pipeline completion; configured failure tolerances cannot turn a nonzero child
+test result into success. The full infrastructure coverage floor (≥60%) is verified separately. An explicitly
+skippable stage may accept exit 2 only with a fresh reason receipt bound to the current run, stage, command,
+and plan. That recorded skip does not satisfy required live acceptance.
+Stage 02 illustration. The analysis stage is deliberately concrete rather than a hypothetical diagram fac-
+tory: each canonical project ships real behaviour at this node. template_autoresearch_project runs readi-
+ness validation; template_search_project merges remote literature JSON, generates scripted figures (y_
+generate_search_figures.py), and writes manifests; template_code_project emits optimization plots;
+and template_prose_project triggers structural validation scaffolding.
+The pipeline shape is identical
+across all four—only the Stage 02 payload differs—which is exactly what lets one orchestrator serve hetero-
+geneous research domains. The live public roster is generated in active_projects.md.
+13
+
+## Page 14
+
 3.4.2
 Interactive Orchestration
 3.4.2.1
@@ -827,18 +944,15 @@ itive menu redraw.
 secure_run.sh
 Executes Python secure path: standard pipeline artefact reproduction then in-
 vokes run_secure_pipeline for steganographic PDF hardening (infrastructure.steganography). Origi-
-12
+nal PDFs stay immutable; hardened companions carry QR overlays plus hash manifests sidecars.
+14
 
 ## Page 15
 
-nal PDFs stay immutable; hardened companions carry QR overlays plus hash manifests sidecars.
-13
-
-## Page 16
-
 3.5
 Documentation Duality and AI Collaboration
-Every directory at every level of the repository hierarchy contains two documentation files:
+The Documentation Duality standard pairs two files in documented source directories; the live inventory
+reports actual coverage:
 • README.md: Human-readable overview, quick-start instructions, and directory structure.
 • AGENTS.md: Machine-readable technical specification optimized for AI coding assistants. Contains API
 tables, dependency graphs, implementation patterns, and architectural constraints.
@@ -850,15 +964,15 @@ the codebase, they update the corresponding AGENTS.md files, keeping documentati
 implementation. Lau and Guo’s survey of 90 AI coding assistant systems [Lau and Guo, 2025] identifies
 contextual code understanding as a primary bottleneck; the Documentation Duality standard addresses this
 by providing pre-structured context at every directory level.
-The template additionally includes CLAUDE.md at the repository root, providing system-level instructions
-for AI coding assistants—architectural principles, testing requirements, and naming conventions that apply
-globally. This creates a three-tier documentation architecture: per-directory AGENTS.md for local context,
-root README.md and CLAUDE.md for global constraints, and README.md for human navigation.
+Root AGENTS.md defines shared architectural and testing constraints. .agents/ supplies generic skills, roles,
+workflows, and confined local state. .agents/AGENTS.md documents that catalog. Per-directory AGENTS.md
+adds local contracts, and README.md supplies human navigation.
 3.6
 Agentic Skill Architecture
-The Documentation Duality standard addresses human and AI navigation at the directory level. A comple-
-mentary layer operates at the module level: every infrastructure subpackage carries two additional machine-
-readable files that transform it from a passive code library into an active, protocol-aligned skill endpoint.
+The Documentation Duality standard addresses human and AI navigation at the directory level. A com-
+plementary layer operates at the module level: capability-specific SKILL.md descriptors add discoverable
+instructions and invocation examples to documented modules. A descriptor supplies context; executable
+tools remain separately registered interfaces.
 3.6.1
 The Three-Tier Skill Protocol
 template/ implements a progression of agent-facing documentation, escalating in specificity from global
@@ -868,88 +982,82 @@ File
 Scope
 Purpose
 1 — System
-README.md
-Repository root
-Global architectural principles,
-Zero-Mock policy, naming
-conventions
+Root AGENTS.md,
+.agents/
+Repository-wide
+Shared constraints, skills, roles,
+workflows, and local state
 2 — Structure
 AGENTS.md
-Every directory
+Documented directories
 Local file inventories, API
 surfaces, integration patterns,
 architectural constraints
 3 — Skill
 SKILL.md
-Every infrastructure
-module
+Skill-enabled modules
+and exemplars
 Machine-parseable skill
 descriptor: module name,
 description, key imports, usage
 pattern
 Tier 1 and Tier 2 have direct analogues in the prompt-engineering literature: system prompts and retrieval-
-augmented context [Lau and Guo, 2025]. Tier 3 is novel. The SKILL.md files follow a YAML frontmatter
-+ Markdown instruction format precisely aligned with the tool-descriptor schemas of the Model Context
-Protocol [Anthropic, 2024]. The following is the exact frontmatter from infrastructure/rendering/SKIL
-L.md:
+augmented context [Lau and Guo, 2025]. Tier 3 is novel. The SKILL.md files combine YAML discovery
+metadata with Markdown instructions. These descriptors complement the separately registered tools ex-
+posed through the Model Context Protocol [Anthropic, 2024]. The following presents the metadata from
+infrastructure/rendering/SKILL.md, with its description folded into equivalent YAML for readability:
 ---
-name: rendering
-description: >
-Multi-format output generation (PDF, HTML, slides).
-Use for: Pandoc/XeLaTeX rendering, RenderManager, slide deck generation.
-Key imports: RenderManager, RenderingConfig from infrastructure.rendering
+name: infrastructure-rendering
+description: >-
+Skill for the rendering infrastructure module providing multi-format
+output generation including PDF manuscripts, HTML web pages, and
+Beamer/Reveal.js slides. Use when rendering research outputs,
+converting markdown to PDF, generating slides, or configuring LaTeX
+15
+
+## Page 16
+
+rendering.
 ---
-14
-
-## Page 17
-
-An MCP client reading this block immediately knows the module name, its natural-language activation
-condition (“use for”), and which Python symbols to import. No source-code inspection is required. This is
-the practical implementation of Toolformer-style self-documented tools [Schick et al., 2023]—rather than a
-language model learning tool APIs from training data, the APIs are encoded directly in version-controlled,
-co-located skill files that evolve with the codebase.
+A skill loader reading this block discovers the module name and its natural-language activation condition.
+The Markdown body supplies Python imports and usage examples; the frontmatter does not itself register
+an executable MCP tool. This is the practical implementation of Toolformer-style self-documented tools
+[Schick et al., 2023]—rather than a language model learning tool APIs from training data, the APIs are
+encoded directly in version-controlled, co-located skill files that evolve with the codebase.
 3.6.2
 Module Skill Coverage
-Each infrastructure subdirectory surfaced by discover_infrastructure_modules() carries paired
-README.md + AGENTS.md; agent-facing SKILL.md manifests exist wherever teams enable Cursor / PAI mani-
-fests (regenerated via python -m infrastructure.skills). Root-level PAI.md summarizes cross-package
-obligations.
+discover_infrastructure_modules() reports whether each enumerated subdirectory has README.md,
+AGENTS.md, and SKILL.md.
+python -m infrastructure.skills maintains the shared .agents/skill_
+manifest.json. Module and public-exemplar skills participate independently of any editor.
 Promotion policy:
 new Layer‑1 directories must ship human + machine-readable docs (README.md,
 AGENTS.md) immediately; Tier‑3 SKILL assets follow once APIs stabilize.
 3.6.3
 MCP Server Mapping
-The mapping from SKILL.md descriptors to MCP server endpoints is intentional but not yet automated; it
-represents the principal next integration step. In the MCP architecture [Anthropic, 2024], a server exposes
-three primitive types: Tools (executable functions), Resources (data the model can read), and Prompts
-(structured query templates). Each infrastructure module maps naturally onto this taxonomy:
-• infrastructure.llm →MCP Tool (query, apply_template) + MCP Prompt (research prompt
-templates)
-• infrastructure.rendering →MCP Tool (render_pdf, render_html) + MCP Resource (rendered
-PDFs as URI-addressable resources)
-• infrastructure.validation →MCP Tool (validate_pdf_rendering, validate_markdown)
-• infrastructure.publishing →MCP Tool (publish_to_zenodo, generate_citation_bibtex) +
-MCP Resource (DOI registry)
-• infrastructure.steganography →MCP Tool (SteganographyProcessor.process) + MCP Re-
-source (hash manifests)
-• infrastructure.search ⋅infrastructure.reference →MCP Tool wrappers over literature re-
-trieval + BibTeX handling + MCP Resource exports for corpus JSON / .bib
-An agent orchestrating a full research pipeline could, in principle, compose these MCP tools to reproduce the
-declarative DAG programmatically—discovering capabilities via SKILL.md frontmatter, executing them via
-MCP protocol calls, and consuming their outputs as Resources. The SKILL.md files parallel Voyager’s skill
-library [Wang et al., 2023]—Voyager’s agent accumulates a growing library of executable Minecraft skills
-represented as JavaScript functions; template/’s agent accumulates a curated library of research pipeline
-skills represented as YAML-frontmattered SKILL.md files. In both cases, the skill representation is machine-
-readable, version-controlled, and self-describing.
-Wang et al.’s LLM agent survey [Wang et al., 2024a]
-identifies tool use, planning, and memory as the three fundamental capabilities of autonomous agents; Yao
-et al.’s ReAct framework [Yao et al., 2023] demonstrates that interleaving reasoning traces with tool actions
-dramatically improves agent reliability in interactive settings. The template/ skill architecture provides the
-tool-use layer aligned with these frameworks, the 12 declared stages in pipeline.yaml; default full runs use
-10 provides the planning scaffold, and the checkpoint system provides the memory layer.
-15
+The opt-in infrastructure.mcp_server exposes the existing operation catalog, pipeline description, dis-
+covered skills, and curated CLI invocation through list_operations, describe_pipeline, list_skills,
+and invoke_cli.
+CLI invocation is confined to registered infrastructure modules; mutating or external
+operations require the server’s explicit opt-in. Skill discovery and tool execution therefore remain separate
+contracts.
+The server does not automatically expose every Python function, rendered file, or suggested
+module-to-resource mapping.
+An agent can inspect these catalogs and choose supported operations while retaining the pipeline’s declared
+dependencies and acceptance gates. Discovery alone does not establish successful execution or publication.
+The SKILL.md files parallel Voyager’s skill library [Wang et al., 2023]—Voyager’s agent accumulates a growing
+library of executable Minecraft skills represented as JavaScript functions; template/’s agent accumulates a
+curated library of research pipeline skills represented as YAML-frontmattered SKILL.md files. In both cases,
+the skill representation is machine-readable, version-controlled, and self-describing. Wang et al.’s LLM agent
+survey [Wang et al., 2024a] identifies tool use, planning, and memory as the three fundamental capabilities of
+autonomous agents; Yao et al.’s ReAct framework [Yao et al., 2023] demonstrates that interleaving reasoning
+traces with tool actions dramatically improves agent reliability in interactive settings. The template/ skill
+architecture maps cleanly onto these three capabilities: the SKILL.md descriptors supply the tool-use layer,
+the declarative DAG of 17 pipeline.yaml stages (a default full run executes 10) supplies the planning
+scaffold, and the per-criterion checkpoint system supplies the memory layer.
+16
 
-## Page 18
+## Page 17
 
 3.7
 FAIR Alignment and Research Infrastructure as Code
@@ -990,8 +1098,8 @@ emailed to collaborators, but built from version-controlled Markdown sources, te
 thresholds, and deployed to a provenance-embedded PDF.
 Every component of the research pipeline—the test suite, the analysis scripts, the rendering configuration,
 and the steganographic watermark—is specified in code, committed to git, and reproducible from a clean
-checkout. This deterministic build property means that any researcher can clone the repository, run ./run.s
-h --pipeline, and produce a byte-for-byte identical manuscript (modulo timestamps in the steganographic
+checkout. This deterministic build property means that any researcher can clone the repository, run ./run.sh
+--pipeline, and produce a byte-for-byte identical manuscript (modulo timestamps in the steganographic
 metadata).
 Software Heritage [Di Cosmo et al., 2020] provides persistent SWHIDs (Software Hash Identifiers) for source
 code snapshots, enabling stable citation of any specific version of template/ as a discrete software artifact—
@@ -999,35 +1107,33 @@ closing the loop from research infrastructure to citable scientific contribution
 Combined with Zenodo
 DOI registration (supported by infrastructure.publishing), this creates a dual-identifier citation chain:
 SWHID for source provenance, DOI for publication metadata [Katz et al., 2021].
-16
+17
 
-## Page 19
+## Page 18
 
 3.8
 Quality Assurance
 3.8.1
 Zero-Mock Testing Policy
-All tests use real methods exclusively [Martin, 2008, Meszaros, 2007]. No unittest.mock, no MagicMock,
-no patch decorators.
-Tests that require external services (Ollama, network) use pytest.mark markers
-for conditional execution.
-The philosophical motivation—analogizing mock objects to Simmons et al.’s
-researcher degrees of freedom [Simmons et al., 2011] and the pre-registration remedy [Nosek et al., 2018]—
-is developed fully in the Zero-Mock Tradeoff discussion.
-To our knowledge, no prior research software
-engineering framework has formalized a zero-mock policy as an architectural invariant enforced by pipeline
-gates, where mock usage is not merely discouraged but structurally prevented from passing the build.
-The following example, drawn from the infrastructure test suite, illustrates zero-mock compliance:
-def test_discover_infrastructure_modules_returns_nonempty(tmp_path):
+The repository policy prohibits mock frameworks such as unittest.mock, MagicMock, and patch decorators
+[Martin, 2008, Meszaros, 2007].
+A static gate rejects those imports, and a separate inventory surfaces
+semantic dependency-replacement patterns for review. Tests that require external services (Ollama or public
+networks) use explicit pytest.mark markers for conditional execution; deterministic network tests use real
+local HTTP servers. The philosophical motivation—analogizing excessive interaction mocking to Simmons
+et al.’s researcher degrees of freedom [Simmons et al., 2011] and the preregistration remedy [Nosek et al.,
+2018]—is developed fully in the Zero-Mock Tradeoff discussion.
+The following example, drawn from this meta-project’s own suite, illustrates zero-mock compliance:
+def test_core_module_present(self):
 # Real filesystem, real YAML parsing — no MagicMock anywhere
 modules = discover_infrastructure_modules(REPO_ROOT)
-assert len(modules) >= 8
-# actual subpackages on disk
-assert any(m.name == "core" for m in modules)
-This test exercises the real discover_infrastructure_modules function against the real filesystem. There
-are no mock objects substituting for the directory walk, no patched YAML parsers, and no synthetic return
-values—the test passes only if the infrastructure modules genuinely exist and are discoverable at their
-expected paths.
+names = [m.name for m in modules]
+assert "core" in names, f"'core' not found in {names}"
+This test (tests/core/test_meta.py::TestDiscoverInfrastructureModules::test_core_module_
+present) exercises the real discover_infrastructure_modules function against the real repository root.
+There are no mock objects substituting for the directory walk, no patched YAML parsers, and no synthetic
+return values—the test passes only if the infrastructure modules genuinely exist and are discoverable at
+their expected paths.
 3.8.2
 Coverage Thresholds
 The pipeline enforces two coverage tiers:
@@ -1039,132 +1145,133 @@ Rationale
 Project
 projects/*/src/
 90%
-90%+
+Reported by the
+current test artifact
 Domain code must be
 thoroughly validated
 Infrastructure
 infrastructure/
 60%
-83%+
-Broader scope, some
-code unreachable in test
-These thresholds are enforced at Stage 01 of the pipeline.
-If project test coverage falls below 90%, the
-pipeline halts and refuses to produce a PDF—ensuring that no published artifact is backed by undertested
-source code.
+Reported by the
+current test artifact
+Broader shared surface
+These thresholds are enforced at Stage 01 of the pipeline. A project test run below its declared 90% floor fails
+before downstream publication stages. This manuscript deliberately does not quote an achieved coverage
+percentage unless a fresh coverage artifact supplies it.
 3.8.3
 Test Suite Composition
 The repository maintains three test suites:
-• Infrastructure tests (tests/): about 7,310 tests validating the 23 infrastructure subdirectories,
+• Infrastructure tests (tests/): about 13,198 tests validating the 31 infrastructure subdirectories,
 covering logging, rendering, validation, steganography, reporting, and LLM integration.
-• Project tests (projects/*/tests/): Per-project suites whose sizes scale with each exemplar’s surface
-area — for example 157 tests in template_autoresearch_project and 197 in template_code_pr
-oject, with several exemplars larger still. (A true min/max span would require dedicated project
-_test_count_min/project_test_count_max tokens in build_manuscript_metrics_dict; see the
-meta-template’s generator backlog.)
+• Project tests (projects/*/tests/):
+Per-project suites whose sizes scale with each exemplar’s
+surface area — for example 313 tests in template_autoresearch_project and 260 in template_
+code_project, with several exemplars larger still. (A true min/max span would require dedicated
+project_test_count_min/project_test_count_max tokens in build_manuscript_metrics_dict;
+see the meta-template’s generator backlog.)
 • Integration tests: Embedded within infrastructure tests, these exercise full pipeline stages against
 real manuscript inputs, validating end-to-end behavior from Markdown source to rendered PDF.
 3.8.4
 Visualization Standards
 All generated figures must meet accessibility requirements:
-• Minimum 16pt font size for all text elements (the accessibility floor).
+• Shared 16pt font constant for primary text elements, with compact annotations derived from that
+constant.
+18
+
+## Page 19
+
 • Colorblind-safe palettes (IBM Design / Wong palette) with high-contrast fallbacks.
-• 150–300 DPI rendering for publication quality.
-17
-
-## Page 20
-
+• 200 DPI PNG rendering, sourced from the same constant used by every figure writer.
 • Descriptive axis labels and figure titles.
 • No reliance on color alone to convey information—redundant encoding via shape, pattern, or annotation
 is used where applicable.
-These standards are validated by the test_architecture_viz.py test suite, which verifies that generated
-figures exist, have non-zero file size, and conform to expected output specifications. The 16pt font floor en-
-sures readability in both screen and print contexts, while the DPI range balances file size against reproduction
-fidelity.
-18
+The tests/figures/test_architecture_viz.py suite verifies that each real figure generator writes a non-
+empty PNG and that the comparative matrix has its declared shape and value domain. The font and render-
+resolution values above are injected from src/template_template/figures/viz_palette.py, preventing
+prose and implementation from drifting even though visual accessibility still requires human inspection of
+rendered figures.
+19
 
-## Page 21
+## Page 20
 
 4
 Results
-template/ was evaluated through multi-project pipeline execution, measuring test coverage, pipeline timing,
-output integrity, and steganographic performance across the canonical exemplars under projects/.
+This section reports repository facts produced by the meta-project’s live introspection pass. Test counts,
+module inventories, pipeline-stage counts, and figure data are injected from generated artifacts. Runtime
+and achieved-coverage claims are intentionally omitted when no versioned benchmark or coverage artifact
+backs them.
 4.1
 Multi-Project Pipeline Execution
-Runs used the ./run.sh interactive orchestrator (“all projects core (fast)” / menu key d) skipping infras-
-tructure replication and optional LLM stages orchestrated via python -m infrastructure.orchestratio
-n. Note: lone menu d returns after success without redrawing the TUI banner.
+The ./run.sh interactive orchestrator can execute the public roster through the shared DAG. The table
+below is a structural snapshot, not a timing benchmark: counts come from repository introspection, and the
+coverage column states each exemplar’s declared policy floor rather than an unversioned observed percentage.
 Project
 Effective core stages1
-Approx. duration
-Tests2
-Coverage
-template_c
-ode_projec
-t
+Discovered tests
+Declared project floor
+template_
+code_
+project
 8
-about 40 s
-197/197
-90%+
-template_p
-rose_proje
-ct
+260
+90%
+template_
+prose_
+project
 8
-about 35 s
-78/78
-90%+
-template_a
-utoresearc
-h_project
+165
+90%
+template_
+autoresearch_
+project
 8
-about 30 s
-157/157
-90%+
-1“Core-only” disables LLM-tagged YAML stages; durations exclude optional network-heavy LLM or long-
-running retrieval scripts when run with cached fixtures.
-2Counts show passing tests versus discovered tests for the sampled configuration.
-3template_search_project lives under projects/archive/ (local-only literature-search exemplar); it is
-not part of the public CI roster.
-Overall success: 100 % pipeline completion for sampled runs.
-Timing illustrative (Apple Silicon workstation, SSD, fixed seeds).
-Search-stage overhead dwarfs the optimization exemplar’s runtime—confirming Stage 02 remains the bottle-
-neck for outbound API traﬀic while retaining Zero-Mock subprocess + filesystem checks downstream.
+313
+90%
+1“Core-only” excludes LLM-tagged and other opt-in stages according to the YAML stage tags. A fresh
+run must be used to establish completion status or wall-clock performance for a particular machine and
+dependency set.
 4.2
 Infrastructure Test Suite
 Metric
 Value
 Test files
-424+
+1006+
 Total tests
-about 7,310
+about 13,198
 Infrastructure coverage gate
->=60 % (repo >=80 %+ during recent audits)
-Zero-mock imports
-Verified via static scanning
+≥60% configured floor
+Prohibited mock-framework imports
+Checked by the static no-mocks gate
 Exercises Pandoc/XeLaTeX paths, steganography hashing, telemetry, YAML-driven pipeline DAG resolution,
 HTTPS-bound optional suites (pytest-httpserver), and local Ollama-gated subsets.
 4.3
 Infrastructure Module Inventory
-The introspection module (template_template.introspection) emits the authoritative table below—every
-row reflects discover_infrastructure_modules(REPO_ROOT).
-19
-
-## Page 22
-
+The introspection module (template_template.core.introspection) emits the authoritative table below—
+every row reflects discover_infrastructure_modules(REPO_ROOT).
 Module
 Python Files
 Has AGENTS.md
 Has README.md
 Key Exports
 autoresearch
-8
+11
 ✓
 ✓
-build_autoresear
-ch_plan, readiness
+build_
+autoresearch_
+plan, readiness
 validation CLI
+20
+
+## Page 21
+
+Module
+Python Files
+Has AGENTS.md
+Has README.md
+Key Exports
 benchmark
-3
+4
 ✓
 ✓
 Template harness
@@ -1178,7 +1285,7 @@ Repository defaults
 + hardened
 templates
 core
-105
+206
 ✓
 ✓
 get_logger,
@@ -1198,13 +1305,26 @@ Checkout
 diagnose/fix/undo
 repairs
 documentation
-12
+23
 ✓
 ✓
-FigureManager, ge
-nerate_glossary
+FigureManager,
+build_api_index,
+generate_
+markdown_table
+fonds
+6
+✓
+✓
+—
+formal_
+contracts
+5
+✓
+✓
+—
 llm
-54
+57
 ✓
 ✓
 Ollama helpers,
@@ -1218,43 +1338,67 @@ logrotate.d
 Rotation snippets
 (documentation-
 first)
+metadata
+3
+✓
+✓
+normalized_
+repository_url,
+generate_
+metadata_package
 methods
-5
+10
 ✓
 ✓
-build_methods_or
-chestration_plan,
+build_methods_
+orchestration_
+plan,
 methods-stage
 contracts +
 validation
 orchestration
-8
+14
 ✓
 ✓
 PipelineRunner,
 entry point for
 ./run.sh
 project
-27
+126
 ✓
 ✓
-discover_project
-s, workspace
+discover_
+projects,
+workspace
 management
 prose
-8
+9
 ✓
 ✓
 Markdown
 readability + prose
 tooling
+provenance
+9
+✓
+✓
+—
 publishing
-44
+91
 ✓
 ✓
 Zenodo, executable
 bundle, archival
 targets
+21
+
+## Page 22
+
+Module
+Python Files
+Has AGENTS.md
+Has README.md
+Key Exports
 reference
 16
 ✓
@@ -1262,44 +1406,47 @@ reference
 BibTeX models,
 parsers, converters
 rendering
-48
+134
 ✓
 ✓
 PDF/HTML/slide
 rendering, Pandoc
 filters
 reporting
-57
+430
 ✓
 ✓
 Coverage parsers,
 dashboards,
 executive artefacts
-20
-
-## Page 23
-
-Module
-Python Files
-Has AGENTS.md
-Has README.md
-Key Exports
+research
+3
+✓
+✓
+—
+rules
+6
+✓
+✓
+—
 scientific
 4
 ✓
 ✓
 check_numerical_
-stability, benchm
-ark_function
+stability,
+benchmark_
+function
 search
-44
+77
 ✓
 ✓
-infrastructure.s
-earch.literature
-clients + cache
+infrastructure.
+search.
+literature clients
++ cache
 sia
-9
+10
 ✓
 ✓
 Self-Improving-AI
@@ -1307,199 +1454,188 @@ loop: task
 validation, harness,
 metric capture
 skills
-6
+8
 ✓
 ✓
 discover_skills,
 SKILL manifest
 regeneration
 steganography
-11
+15
 ✓
 ✓
 Watermark
 overlays + hash
 manifests
+tools
+6
+✓
+✓
+—
+transmission
+6
+✓
+✓
+—
 validation
-83
+90
 ✓
 ✓
 PDF + Markdown
 + integrity CLIs
-All 23 enumerated subdirectories carry Tier‑1/README.md and Tier‑2/AGENTS.md coverage wherever the
-Documentation Duality standard applies; subsets ship Tier‑3 SKILL.md descriptors for MCP routing (infr
-astructure/skills manifest generation).
+All 31 enumerated subdirectories carry Tier‑1/README.md and Tier‑2/AGENTS.md coverage wherever the
+Documentation Duality standard applies; subsets ship Tier‑3 SKILL.md descriptors for MCP routing
+(infrastructure/skills manifest generation).
 4.4
 Agentic Skill Documentation Coverage
 Layer
 Role
-System prompts
-Root CLAUDE.md, README policy
+Shared agent guidance
+Root AGENTS.md, .agents/ skills, roles, and
+workflows
 Structural
 AGENTS.md directories
 Skills
-Optional SKILL.md manifests + generated .cur
-sor/skill_manifest.json
-PAI capsule
-Repository level PAI.md narratives
-374+ Markdown shards under docs/ capture operational knowledge without duplicating auto-generated
+Optional SKILL.md manifests + generated .
+agents/skill_manifest.json
+394+ Markdown shards under docs/ capture operational knowledge without duplicating auto-generated
 inventories.
+22
+
+## Page 23
+
 4.5
 DAG Reference (Declarative Executor)
-Stages below mirror pipeline.yaml (executor-topological order—not strict numeric script filenames).
-Scripts live under scripts/.
+The table summarizes the 10 default full-run stages (core plus live LLM nodes) from 17 YAML declarations;
+core mode selects 8. Separately tagged opt-in extensions are omitted here. Entries follow dependency order
+rather than numeric script filenames.
 Name
 Typical script / method
 Responsibility
 Failure semantics
-Clean
-Output
-Directo-
-ries
+Clean Output
+Directories
 _run_clean_outputs
 Deletes stale output/
 trees
 Blocking
 Environment
 Setup
-00_setup_environment.py
+scripts/pipeline/stage_00_
+setup.py
 Validates tooling,
 PYTHONPATH
 scaffolding
 Blocking
-21
-
-## Page 24
-
-Name
-Typical script / method
-Responsibility
-Failure semantics
 Infrastructure
 Tests
-01_run_tests.py --infra-only
-Infra pytest + coverage
-gates
-Tunable thresholds
-Project
-Tests
-01_run_tests.py --project-only
-Project pytest +
+scripts/pipeline/stage_01_
+test.py --infra-only
+--infra-scope
+pipeline-smoke
+Focused
+infrastructure smoke
+contracts
+Required tests must pass
+Project Tests
+scripts/pipeline/stage_01_
+test.py --project-only
+Project-local tests +
 coverage gates
-Zero failures default
-Project
-Analysis
-02_run_analysis.py
+Required tests and
+coverage must pass
+Project Analysis
+scripts/pipeline/stage_02_
+analysis.py
 Executes
 projects/<name>/scripts/*.py
 Blocking
-PDF
-Render-
-ing
-03_render_pdf.py
+PDF Rendering
+scripts/pipeline/stage_03_
+render.py
 Pandoc →XeLaTeX
 manuscripts
 Blocking
-Output
-Valida-
-tion
-04_validate_output.py
+Output Validation
+scripts/pipeline/stage_04_
+validate.py
 Structural
-PDF/markdown probes
+PDF/markdown
+probes
 Blocking / warnings
-LLM
-Scientific
+LLM Manuscript
 Review
-06_llm_review.py --reviews-onl
-y
+scripts/pipeline/stage_06_
+llm_review.py
+--reviews-only
 Local Ollama reviews
-Skippable / exit 2 tolerated
-LLM
-Transla-
-tions
-06_llm_review.py --translation
-s-only
+Fresh policy-bound skip;
+required live acceptance
+remains blocking
+LLM Translations
+scripts/pipeline/stage_06_
+llm_review.py
+--translations-only
 Optional translations
-Skippable
-Copy
-Outputs
-05_copy_outputs.py
-Mirrors deliverables →
+Fresh policy-bound skip
+Copy Outputs
+scripts/pipeline/stage_05_
+copy.py
+Mirrors deliverables
+→
 output/<project>/
-Soft-fail surfaced in logs
-scripts/07_generate_executive_report.py is multi-project orchestration glue invoked after iterat-
-ing active projects—not a tenth DAG node for single-repo runs (execute_pipeline.py).
+Blocking
+scripts/pipeline/stage_07_executive_report.py provides separate multi-project executive report-
+ing, not an additional single-project DAG node (execute_pipeline.py). The multi-project executor writes
+its aggregate summary after project execution.
 4.6
-Steganographic Performance
-Project
-Pages (approx.)
-Metadata
-SHA-256
-Overlay
-QR Code
-Total (approx.)
-template
-_code_pr
-oject
-about 20
-<0.3 s
-<0.05 s
-<0.8 s
-<0.4 s
-<1.5 s
-template
-_prose_p
-roject
-about 25
-<0.3 s
-<0.05 s
-<0.9 s
-<0.4 s
-<1.6 s
-template
-_autores
-earch_pr
-oject
-about 25
-<0.2 s
-<0.04 s
-<0.9 s
-<0.3 s
-<1.5 s
-Measurements single-thread Apple Silicon; dominated by watermark overlay complexity.
+Steganographic Performance Boundary
+The steganography path exposes metadata injection, SHA-256 hashing, overlay generation, and optional QR-
+code insertion as separately testable operations. This revision makes no latency claim because the project
+does not currently generate a versioned benchmark artifact recording hardware, input PDF, warm-up policy,
+repetitions, and dispersion. A future performance table should be compiled from such an artifact rather
+than copied from an ad-hoc workstation run.
 4.7
 Self-Referential Analysis
 Rendered via projects/templates/template_template (generate_manuscript_metrics.py →injected
-tokens such as 23). Architecture figures stem from template_template.architecture_viz—font sizes
-constrained by §QA.
-22
+tokens such as 31). Architecture figures stem from template_template.figures.architecture_viz—font
+sizes constrained by §QA.
+The long tail of small, single-purpose packages beside a handful of larger ones (core, validation,
+publishing) is the visual signature of the Unix-philosophy modularity the architecture section argues
+23
+
+## Page 24
+
+Figure 3: Live rendering of the Two-Layer Architecture from repository introspection. The infrastructure
+layer (top) holds the 31 enumerated infrastructure directories, each annotated with its Python file count
+and a three-slot documentation badge. The slots show A for AGENTS.md, R for README.md, and S for
+SKILL.md. A ⋅marks an absent file, so a module with all three files reads [ARS]. A YAML DAG arrow
+connects it to the project layer (bottom) of public exemplars labelled with chapter and test-file counts.
+Documentation-duality coverage is near-uniform across the infrastructure, and every box was placed from
+the same live data the prose cites.
+24
 
 ## Page 25
 
-Figure 1. Live Two-Layer graph with documentation badges [ARSP] and per-module file counts derived
-from introspection snapshots.
-Figure 2. Pipeline DAG with 12 YAML-declared stages (core, LLM, bundle, archival tags).
-23
-
-![page25_img1.png](images/page25_img1.png)
-
-![page25_img2.png](images/page25_img2.png)
+Figure 4: Declared-stage reference with all 17 YAML stages in reading order, showing complete names and
+tags (core, LLM, ebook, docxplus, metadata, bundle, archival). Panel order documents declarations; it does
+not imply a linear dependency chain.
+25
 
 ## Page 26
 
-Figure 3. File-count histogram for each infrastructure subdirectory.
-4.8
-Comparative Feature Analysis
-Figure 4 summarizes the Appendix F capability matrix.
-24
-
-![page26_img1.png](images/page26_img1.png)
+Figure 5: Horizontal file-count histogram of every infrastructure subdirectory, sorted largest-first.
+26
 
 ## Page 27
 
-Figure 4. 14 × 10 heatmap annotated in appendix text—green ✓full native capability, yellow ￿partial /
+for—capability concentrated where it compounds, not spread evenly by fiat.
+4.8
+Comparative Feature Analysis
+The comparative feature matrix below summarizes the Appendix F capability matrix.
+Figure 6: 14 × 10 heatmap annotated in appendix text—green ✓full native capability, yellow partial /
 plugin-hosted, red — unavailable. Rows group Core Pipeline, Quality & Security, then Ecosystem.
-1 Nextflow 25.04.0: lineage records exist at workflow scope, not per rendered PDF citation graph.
+1 Nextflow lineage records exist at workflow scope, not per rendered PDF citation graph.
 2 DVC: content-addressed artifacts without native prose rendering.
 3 DVC: remote object stores (S3, GCS, Azure) without turnkey CI manuscript gates.
 4.9
@@ -1508,11 +1644,9 @@ Test Quality Metrics
 • Filesystem + subprocess realism: ephemeral directories + actual CLI binaries.
 • HTTP realism: infra suites favour pytest-httpserver; literature tests hit recorded fixtures.
 • template_code_project focuses on numerical reproducibility assertions.
-• template_autoresearch_project exercises the AutoResearch readiness planner (infrastructure/a
-utoresearch/). template_search_project remains archive-only for literature-search workflows.
-25
-
-![page27_img1.png](images/page27_img1.png)
+• template_autoresearch_project exercises the AutoResearch readiness planner (infrastructure/
+autoresearch/). template_search_project exercises literature-search workflows.
+27
 
 ## Page 28
 
@@ -1523,9 +1657,10 @@ The Zero-Mock Tradeoff
 The Zero-Mock testing policy is template/’s most distinctive design decision.
 By prohibiting all mock
 objects, we gain confidence that tests exercise real code paths—a pytest run against the template genuinely
-invokes pandoc, writes to disk, and parses real YAML. The cost is test duration: the full infrastructure test
-suite (about 7,310 tests) takes 2–4 minutes, compared to sub-second execution typical of heavily-mocked
-suites.
+invokes pandoc, writes to disk, and parses real YAML. The cost is test duration: the full infrastructure
+test suite (about 13,198 tests) runs for minutes rather than the sub-second execution typical of heavily-
+mocked suites. This manuscript deliberately reports no wall-clock figure, consistent with the Results section’s
+discipline of declining timing claims without a versioned benchmark artifact.
 We argue this tradeoff is strongly favorable for research software. Unlike web applications where millisecond
 latency and thousands of daily deploys demand fast feedback loops, research pipelines run infrequently (once
 per manuscript revision) and correctness vastly outweighs speed. A mocked test that passes while the real
@@ -1553,12 +1688,12 @@ Practical Implementation
 The template enforces zero-mock compliance at three levels:
 1. Code review: AGENTS.md at every directory level explicitly states the prohibition, ensuring both
 human and AI contributors are aware before writing tests.
-2. Static analysis: grep -rn "MagicMock\|unittest.mock\|@patch" tests/ can be run as a pre-
-commit hook to catch violations.
-3. Cultural norm: template_code_project documents filesystem + YAML + plotting paths while t
-emplate_autoresearch_project exercises readiness planning; template_search_project (archive-
-only) reinforces HTTP-realistic literature queries—both serve as onboarding references alongside infra
-suites.
+2. Static analysis: scripts/audit/verify_no_mocks.py implements the enforced lexical gate (prohib-
+ited mock-framework imports and calls) and an --inventory mode that separately classifies environ-
+ment isolation from dependency-replacement debt; pre-push runs it automatically.
+3. Cultural norm: template_code_project documents filesystem + YAML + plotting paths while
+template_autoresearch_project exercises readiness planning; template_search_project reinforces
+HTTP-realistic literature queries—both serve as onboarding references alongside infra suites.
 However, the policy requires careful management of external dependencies. Tests requiring Ollama (the local
 LLM backend) use @pytest.mark.requires_ollama and are skipped in environments where the service is
 unavailable. Tests requiring network access use @pytest.mark.network. This marker system preserves the
@@ -1566,34 +1701,35 @@ Zero-Mock principle while acknowledging that not all environments provide all se
 tationally intensive ones. The key distinction is between replacing an external dependency (which mock
 objects do, hiding failures) and skipping a test when a dependency is absent (which markers do, preserving
 transparency).
-26
+28
 
 ## Page 29
 
 5.2
 Scalability: From 1 to N Projects
-The Standalone Project Paradigm enables horizontal scaling: adding a new project requires creating a direc-
-tory with manuscript/config.yaml and nothing else. No infrastructure code changes, no pyproject.toml
-modifications, no CI configuration updates. The run.sh orchestrator automatically discovers new projects
-and presents them in its interactive menu.
-We have validated scaling with 9 canonical exemplars under projects/templates/—always present for
-onboarding and tooling—and with this manuscript from projects/templates/template_template (89
+The Standalone Project Paradigm enables horizontal scaling: a project supplies its manuscript/config, iso-
+lated source and tests, thin analysis scripts, and declared dependencies. New projects use existing infras-
+tructure interfaces; admission to the tracked public roster and release matrix remains explicit. The run.sh
+orchestrator automatically discovers new projects and presents them in its interactive menu.
+We have validated scaling with 25 canonical exemplars under projects/templates/—always present for
+onboarding and tooling—and with this manuscript from projects/templates/template_template (155
 tests) as a git-tracked public exemplar in the same automated discovery menus.
 Canonical trio:
-• template_code_project: Numerical optimization example with gradient-descent narration, 197 tests,
-90%+ coverage. Minimal footprint: compact src/, scripted analysis, short manuscript sections.
-• template_prose_project: Prose-heavy manuscript emphasizing narrative structure and bibliogra-
-phy discipline, 78 tests, 90%+ coverage—tests exercise rendering and Markdown integrity without
-heavyweight numerics.
-• template_autoresearch_project: AutoResearch readiness workflow invoking projects/template
-_search_project/scripts/ to run corpus builders, scripted figures (../figures/), and manifold-
-variable injection (the archive-only literature-search exemplar, restored on demand). Typical Stage 02
-workloads include bibliography fusion, corpus JSON assembly, deep-search aggregates, and report
-composition.
+• template_code_project: Numerical optimization example with gradient-descent narration and 260
+discovered tests. Its pyproject.toml declares the 90% project-source floor. Minimal footprint: com-
+pact src/, scripted analysis, short manuscript sections.
+• template_prose_project: Prose-heavy manuscript emphasizing narrative structure and bibliography
+discipline, with 165 discovered tests and the same declared project-source floor; tests exercise rendering
+and Markdown integrity without heavyweight numerics.
+• template_autoresearch_project: AutoResearch readiness workflow — bounded ML task loop (de-
+terministic MNIST run), plan validation (infrastructure.autoresearch), evidence-registry reports,
+and manuscript hydration; its own scripts (run_autoresearch_loop.py, z_generate_manuscript_
+variables.py) stay thin over src/ logic. template_search_project exercises literature-search work-
+flows (remote corpus JSON fusion, y_generate_search_figures.py, review reports).
 Meta manuscript (projects/templates/template_template) analyzes the repository via src/template_
-template/ introspection metrics; it now lives alongside the other public exemplars under projects/templ
-ates/.
-These workspaces share no project-level code—only Layer 1 (23 infrastructure subdirectories, about 566
+template/ introspection metrics; it now lives alongside the other public exemplars under projects/
+templates/.
+These workspaces share no project-level code—only Layer 1 (31 infrastructure subdirectories, about 1393
 Python files)—validating insulation between domain repos and reusable services.
 5.2.1
 Multi-Project Orchestration
@@ -1613,16 +1749,16 @@ search_project
 Source
 modules
 25
-6
-60
+8
+61
 Test files
-11
-7
-15
+16
+13
+22
 Test count
-197
-78
-157
+260
+165
+313
 Manuscript
 chapters
 9
@@ -1630,21 +1766,25 @@ chapters
 6
 Analysis
 scripts
-6
-4
-4
+9
+5
+5
 Figures
 (auto-
 generated)
-8
+9
 5
 27
-The infrastructure overhead per project is constant regardless of project size: the same 23 modules, the same
-11 pipeline stages, the same rendering and validation logic. This O(1) infrastructure cost is the architectural
-payoff of the Two-Layer separation.
-27
+The infrastructure overhead per project is constant regardless of project size: the same 31 modules, the same
+29
 
 ## Page 30
+
+17 declared pipeline stages, the same rendering and validation logic. The shared implementation does not
+grow with the project roster; execution time and output volume still grow with the work performed.
+30
+
+## Page 31
 
 5.3
 Comparison to Existing Tools
@@ -1661,18 +1801,17 @@ complementary—a mature deployment might use Nextflow upstream and template/ fo
 enforcement, and provenance downstream. Typst [Mädje and Haug, 2023], with its faster compilation cycle,
 is not one of the nine compared peers but could serve as an alternative rendering backend if a Pandoc writer
 were contributed.
-Second, the eight enforcement capabilities template/ co-enforces—testing enforcement, coverage thresholds,
-steganographic watermarking, multi-project management, AI-agent documentation, the agentic skill proto-
-col, an interactive TUI, and Zero-Mock policy—are individually straightforward (and several, such as multi-
-project management and AI-agent documentation, are matched in part by individual peers); their novelty
-lies in co-enforcement within a single pipeline, ensuring that a passing build guarantees documentation com-
-pleteness, provenance embedding, and AI-navigability alongside computational correctness. The FAIR4RS
-principles [Barker et al., 2022, Lamprecht et al., 2020] articulate what research software quality requires;
-FAIRsoft [Garijo et al., 2024] scores compliance observationally; template/ operationalizes these standards
-by coupling them to pipeline gates that halt the build if coverage drops below 90% or provenance embedding
-fails. Cohen et al.’s four pillars of research software engineering [Cohen et al., 2021]—sustainability, quality,
-community, and policy—are operationalized by template/ through the first two pillars via quality-gated
-automation.
+Second, the eight enforcement capabilities template/ co-locates—testing enforcement, coverage thresholds,
+steganographic watermarking, multi-project management, AI-agent documentation, the agentic skill protocol,
+an interactive TUI, and Zero-Mock policy—are individually straightforward (and several, such as multi-
+project management and AI-agent documentation, are matched in part by individual peers). Their value
+here lies in a shared pipeline contract: required test and documentation gates run together, while selected
+provenance stages carry their own validation. The FAIR4RS principles [Barker et al., 2022, Lamprecht et al.,
+2020] articulate what research software quality requires; FAIRsoft [Garijo et al., 2024] scores compliance
+observationally; template/ operationalizes part of this agenda by failing project tests below the declared
+90% floor and validating provenance artifacts when those stages are enabled. Cohen et al.’s four pillars
+of research software engineering [Cohen et al., 2021]—sustainability, quality, community, and policy—are
+addressed primarily through the first two pillars via quality-gated automation.
 Third, the AI-agent documentation dimension reveals an underserved need. Overleaf and Prism provide
 AI writing assistance, but neither exposes structured documentation for external agents to consume.
 template/’s AGENTS.md + SKILL.md layer enables an agent entering the repository to discover capabilities,
@@ -1699,9 +1838,9 @@ with shared infrastructure, automated testing, and embedded provenance. Nüst et
 compendium (ERC) [Nüst et al., 2017] extends this vision with containerized reproduction environments;
 template/ complements containerization by adding the testing enforcement, multi-project management, and
 provenance embedding layers that ERCs do not address.
-28
+31
 
-## Page 31
+## Page 32
 
 5.4
 The AI Collaboration Model
@@ -1709,36 +1848,37 @@ The Documentation Duality standard and three-tier skill architecture represent a
 tured, machine-readable documentation measurably improves AI agent performance in research codebases.
 This section reports our key observations.
 The documentation investment creates a positive feedback loop: as agents produce higher-quality outputs
-from structured context, developers maintain that documentation, which in turn improves future interactions
-[Lau and Guo, 2025]. We observed this concretely during template/ development—each module’s SKILL.md
-was refined through iterative AI-assisted generation, serving as both input prompt and output validator.
-The SKILL.md layer, with its MCP-aligned YAML frontmatter [Anthropic, 2024], provides a critical bridge to
-the agentic software paradigm. Lu et al.’s AI Scientist [Lu et al., 2024] demonstrates end-to-end autonomous
-research; Wang et al.’s OpenHands [Wang et al., 2024b] achieved 53% on SWE-Bench Verified [Jimenez
-et al., 2024]—the first open-source system to exceed 50%.
-These systems require structured, protocol-
-aligned tool inventories to navigate unfamiliar codebases. An OpenHands-class agent navigating template/
-reads CLAUDE.md for global constraints, scans AGENTS.md for module surfaces, and invokes capabilities via
-SKILL.md without hallucinating function signatures. All 23 infrastructure modules carry AGENTS.md and
-README.md; all additionally carry SKILL.md, ensuring no documentation blind spots.
+from structured context, developers maintain that documentation, which in turn improves future interac-
+tions [Lau and Guo, 2025]. We observed this concretely during template/ development—capability-specific
+SKILL.md descriptors were refined through iterative AI-assisted generation, serving as both input prompt
+and output validator.
+The SKILL.md layer, with its MCP-aligned YAML frontmatter [Anthropic, 2024], provides a bridge to the
+agentic software paradigm. Lu et al.’s AI Scientist [Lu et al., 2024] demonstrates end-to-end autonomous
+research, while OpenHands is evaluated on SWE-Bench Verified [Wang et al., 2024b, Jimenez et al., 2024].
+These systems motivate structured, protocol-aligned tool inventories for unfamiliar codebases. An agent
+navigating template/ reads root AGENTS.md and .agents/AGENTS.md for shared constraints and generic
+workflows, scans AGENTS.md for local contracts, and can invoke skill-enabled capabilities through SKILL.md
+descriptors. The live module inventory verifies AGENTS.md and README.md coverage; SKILL.md remains a
+capability-specific layer rather than a universal claim about every infrastructure directory.
 This three-tier model is, to our knowledge, novel in the research software engineering literature. The scale
-of the investment—approximately 170 documentation files across docs/, AGENTS.md/README.md pairs, and
-per-module skill descriptors—represents a deliberate commitment to machine-readable context that reduces
-hallucination surface area.
+of the investment is substantial: 394 Markdown files under docs/ alone, plus an AGENTS.md/README.md pair
+in documented directories and a SKILL.md descriptor on skill-enabled infrastructure modules. That count
+is itself injected from live introspection—the manuscript refuses to quote a documentation total it cannot
+recompute—and it represents a deliberate commitment to machine-readable context that shrinks the surface
+on which an agent can hallucinate.
 5.5
 The Learning Curve
 The Thin Orchestrator pattern imposes a cognitive overhead on researchers accustomed to writing monolithic
 scripts.
 The requirement to factor all logic into src/ modules and use scripts only as stateless wiring
 introduces an additional layer of indirection. We mitigate this through:
-1. Template exemplars: template_code_project ships minimal optimization commentary; template
-_prose_project and template_autoresearch_project broaden narrative + retrieval scaffolding.
+1. Template exemplars: template_code_project ships minimal optimization commentary; template_
+prose_project and template_autoresearch_project broaden narrative + retrieval scaffolding.
 2. Documentation Duality: Every directory has both README.md (for humans) and AGENTS.md (for AI
 collaborators), reducing the cost of navigation.
 3. Interactive orchestrator: run.sh provides a TUI menu that abstracts pipeline complexity.
-4. Skill-level documentation: The docs/guides/ directory provides four progressive guides (Levels
-1–3 Beginner, 4–6 Intermediate, 7–9 Advanced, 10–12 Expert) alongside a comprehensive new-project
-setup checklist.
+4. Skill-level documentation: The docs/guides/ directory provides a progressive sequence of beginner,
+intermediate, advanced, and expert guides alongside a comprehensive new-project setup checklist.
 5.6
 Limitations
 • LaTeX dependency: The rendering pipeline requires a full TeX distribution (TeX Live or MiKTeX),
@@ -1756,16 +1896,19 @@ mark without having run the original pipeline.
 • Test duration: The Zero-Mock policy increases test execution time from sub-second (mocked) to
 multi-minute (real) for the full infrastructure suite. This is acceptable for research workflows but may
 not suit continuous deployment scenarios.
-• AI-native writing tools: template/ does not include an integrated AI writing assistant comparable
-to Overleaf’s Copilot features or OpenAI Prism’s GPT-5.2 context-aware editing. The infrastructur
-29
-
-## Page 32
-
-e.llm module provides LLM review as a pipeline stage but not as an interactive writing environment.
-30
+32
 
 ## Page 33
+
+• AI-native writing tools:
+template/ does not include an integrated AI writing assistant com-
+parable to Overleaf’s Copilot features or OpenAI Prism’s GPT-5.2 context-aware editing.
+The
+infrastructure.llm module provides LLM review as a pipeline stage but not as an interactive
+writing environment.
+33
+
+## Page 34
 
 5.7
 Future Directions
@@ -1793,20 +1936,20 @@ as pipeline artifacts alongside test coverage and rendering status.
 entries for automated meta-analysis and cross-project citation tracking.
 8. Formal verification: Static analysis tooling to enforce the Thin Orchestrator pattern—verifying that
 scripts contain no algorithmic logic and that src/ modules do not import from scripts/.
-9. Agentic research pipelines via MCP: The SKILL.md descriptors already define the interface con-
-tracts for each infrastructure module; the natural next step is to expose them as MCP server endpoints
-[Anthropic, 2024]. An MCP server wrapping infrastructure.llm would expose query, review_manu
-script, and translate_abstract as protocol-native Tools; an MCP server wrapping infrastructur
-e.publishing would expose publish_to_zenodo and generate_citation_bibtex. A research agent
-could then compose these Tools to execute the full pipeline—environment setup →test execution →
-analysis →rendering →validation →LLM review →DOI registration—without any human in the
-loop. This closes the loop opened by Lu et al.’s AI Scientist [Lu et al., 2024], which demonstrated
-automated hypothesis generation and experimental iteration but relied on ad hoc laboratory scaffold-
-ing. template/’s pipeline, fully exposed as MCP tools, provides that scaffolding in a reproducible,
-versioned, and certified form. Longer-term, the Agent2Agent (A2A) protocol [Google, 2025] enables
-heterogeneous specialist agents—a statistical analyst, a figure designer, a peer-review simulator—to
-coordinate via a shared, protocol-mediated workspace built on precisely the kind of modular, well-
-documented infrastructure that template/ provides.
+9. Agentic research pipelines via MCP: The SKILL.md descriptors already define the interface
+contracts for each infrastructure module; the natural next step is to expose them as MCP server
+endpoints [Anthropic, 2024]. An MCP server wrapping infrastructure.llm would expose query,
+review_manuscript, and translate_abstract as protocol-native Tools; an MCP server wrapping
+infrastructure.publishing would expose publish_to_zenodo and generate_citation_bibtex. A
+research agent could then compose these Tools to execute the full pipeline—environment setup →test
+execution →analysis →rendering →validation →LLM review →DOI registration—without any
+human in the loop. This closes the loop opened by Lu et al.’s AI Scientist [Lu et al., 2024], which
+demonstrated automated hypothesis generation and experimental iteration but relied on ad hoc lab-
+oratory scaffolding. template/’s pipeline, fully exposed as MCP tools, provides that scaffolding in a
+reproducible, versioned, and certified form. Longer-term, the Agent2Agent (A2A) protocol [Google,
+2025] enables heterogeneous specialist agents—a statistical analyst, a figure designer, a peer-review
+simulator—to coordinate via a shared, protocol-mediated workspace built on precisely the kind of
+modular, well-documented infrastructure that template/ provides.
 10. Research Infrastructure as Code and software citation: The DevOps IaC paradigm, applied
 to research, means the entire manuscript pipeline is a version-controlled, reproducible artifact in its
 own right. Software Heritage [Di Cosmo et al., 2020] provides persistent SWHIDs (Software Hash
@@ -1818,21 +1961,20 @@ DOI). This three-link citation chain operationalizes the Katz et al. [Katz et al
 principles at the infrastructure level.
 5.8
 Conclusion
-template/ demonstrates that high-integrity, reproducible research need not be onerous.
-By embedding
-provenance, testing, and documentation into the architecture itself—rather than layering them atop a frag-
-mented workflow—the template transforms “best practices” from aspirational guidelines into enforced in-
-variants [Wilson et al., 2017, Sandve et al., 2013, Lamprecht et al., 2020]. The Two-Layer Architecture
-31
+template/ demonstrates that high-integrity, reproducible research need not be onerous. By embedding prove-
+nance, testing, and documentation into the architecture itself—rather than layering them atop a fragmented
+workflow—the template transforms “best practices” from aspirational guidelines into enforced invariants
+[Wilson et al., 2017, Sandve et al., 2013, Lamprecht et al., 2020]. The Two-Layer Architecture ensures that
+34
 
-## Page 34
+## Page 35
 
-ensures that infrastructure improvements propagate to all projects without coupling. The Zero-Mock policy
-ensures that tests reflect reality. The steganographic provenance layer ensures that published artifacts carry
-their own authentication. The comparative analysis confirms that no existing tool integrates all eleven dis-
-tinctive capabilities—testing enforcement, coverage thresholds, cryptographic provenance, steganographic
-watermarking, multi-project management, AI-agent documentation, the agentic skill protocol, interactive
-TUI, Zero-Mock policy, manuscript rendering, and pipeline orchestration—within a single enforced pipeline.
+infrastructure improvements propagate to all projects without coupling. The Zero-Mock policy ensures that
+tests reflect reality. The steganographic provenance layer ensures that published artifacts carry their own
+authentication. The comparative analysis distinguishes native, partial, and absent support across its ver-
+sioned capability inventory. The total comparison inventory includes capabilities that template/ does not
+fully support, such as distributed execution and multi-language research. It is not the count of fully native
+template/ capabilities, and the snapshot does not establish an exhaustive claim about all existing tools.
 The template is not merely a build tool; it is an epistemological commitment. It asserts that a research
 paper is not a static document but a build artifact—reproducible, verifiable, and traceable to the code that
 generated it. As Knuth observed, programs should be written for humans to read and only incidentally
@@ -1840,34 +1982,46 @@ for machines to execute [Knuth, 1984]. We extend this dictum: research manuscrip
 verification and only incidentally for reading. In an era of generative AI, AI-native research workspaces,
 and synthetic media—where the boundary between human-authored and machine-generated text grows
 increasingly indeterminate [Gruenpeter et al., 2021]—the provenance chain from source code to published
-PDF is not an administrative convenience. It is the epistemic ground on which scientific trust must be
-rebuilt. That this manuscript was itself built, tested, and watermarked by the pipeline it describes—its
-metrics computed from the repository it inhabits, its figures rendered by the code it documents—is not a
-rhetorical device but a structural proof: the system works because you are reading its output.
-32
+PDF is not an administrative convenience. It is the epistemic ground on which scientific trust must be rebuilt.
+That this manuscript was itself built, tested, and watermarked by the pipeline it describes—its metrics
+computed from the repository it inhabits, its figures rendered by the code it documents—demonstrates
+one reproducible artifact path; broader reliability claims require the declared checks and candidate-bound
+execution evidence.
+35
 
-## Page 35
+## Page 36
 
 6
 Infrastructure Module Reference
-This section inventories every Layer‑1 subdirectory returned by 23 discover_infrastructure_modules(re
-po_root). File totals use 566 Python sources across infra + 7,310 infra tests guarding them. Documentation
-Duality = paired README.md + AGENTS.md; optional SKILL.md manifests feed python -m infrastructure
-.skills.
+This
+section
+inventories
+every
+Layer‑1
+subdirectory
+returned
+by
+31
+discover_infrastructure_
+modules(repo_root).
+File totals use 1393 Python sources across infra + 13,198 infra tests guard-
+ing them. Documentation Duality = paired README.md + AGENTS.md; optional SKILL.md manifests feed
+python -m infrastructure.skills.
 Module
 Python Files
 Has AGENTS.md
 Has README.md
 Key Exports
 autoresearch
-8
+11
 ✓
 ✓
-build_autoresear
-ch_plan, readiness
+build_
+autoresearch_
+plan, readiness
 validation CLI
 benchmark
-3
+4
 ✓
 ✓
 Template harness
@@ -1881,7 +2035,7 @@ Repository defaults
 + hardened
 templates
 core
-105
+206
 ✓
 ✓
 get_logger,
@@ -1901,13 +2055,26 @@ Checkout
 diagnose/fix/undo
 repairs
 documentation
-12
+23
 ✓
 ✓
-FigureManager, ge
-nerate_glossary
+FigureManager,
+build_api_index,
+generate_
+markdown_table
+fonds
+6
+✓
+✓
+—
+formal_
+contracts
+5
+✓
+✓
+—
 llm
-54
+57
 ✓
 ✓
 Ollama helpers,
@@ -1921,38 +2088,62 @@ logrotate.d
 Rotation snippets
 (documentation-
 first)
+metadata
+3
+✓
+✓
+normalized_
+repository_url,
+generate_
+metadata_package
 methods
-5
+10
 ✓
 ✓
-build_methods_or
-chestration_plan,
+build_methods_
+orchestration_
+plan,
 methods-stage
 contracts +
 validation
 orchestration
-8
+14
 ✓
 ✓
 PipelineRunner,
 entry point for
 ./run.sh
+36
+
+## Page 37
+
+Module
+Python Files
+Has AGENTS.md
+Has README.md
+Key Exports
 project
-27
+126
 ✓
 ✓
-discover_project
-s, workspace
+discover_
+projects,
+workspace
 management
 prose
-8
+9
 ✓
 ✓
 Markdown
 readability + prose
 tooling
+provenance
+9
+✓
+✓
+—
 publishing
-44
+91
 ✓
 ✓
 Zenodo, executable
@@ -1964,45 +2155,48 @@ reference
 ✓
 BibTeX models,
 parsers, converters
-33
-
-## Page 36
-
-Module
-Python Files
-Has AGENTS.md
-Has README.md
-Key Exports
 rendering
-48
+134
 ✓
 ✓
 PDF/HTML/slide
 rendering, Pandoc
 filters
 reporting
-57
+430
 ✓
 ✓
 Coverage parsers,
 dashboards,
 executive artefacts
+research
+3
+✓
+✓
+—
+rules
+6
+✓
+✓
+—
 scientific
 4
 ✓
 ✓
 check_numerical_
-stability, benchm
-ark_function
+stability,
+benchmark_
+function
 search
-44
+77
 ✓
 ✓
-infrastructure.s
-earch.literature
-clients + cache
+infrastructure.
+search.
+literature clients
++ cache
 sia
-9
+10
 ✓
 ✓
 Self-Improving-AI
@@ -2010,21 +2204,31 @@ loop: task
 validation, harness,
 metric capture
 skills
-6
+8
 ✓
 ✓
 discover_skills,
 SKILL manifest
 regeneration
 steganography
-11
+15
 ✓
 ✓
 Watermark
 overlays + hash
 manifests
+tools
+6
+✓
+✓
+—
+transmission
+6
+✓
+✓
+—
 validation
-83
+90
 ✓
 ✓
 PDF + Markdown
@@ -2033,11 +2237,25 @@ PDF + Markdown
 Alphabetical summaries
 Below, ${module_*_python_file_count} placeholders expand per subdirectory at render-time.
 6.1.1
-infrastructure.autoresearch (8 files)
-Readiness planner, validation CLI, and report models for AutoResearch-style project promotion (infrastr
-ucture/autoresearch/).
+infrastructure.autoresearch (11 files)
+Readiness
+planner,
+validation
+CLI,
+and
+report
+models
+for
+AutoResearch-style
+project
+promotion
+(infrastructure/autoresearch/).
+37
+
+## Page 38
+
 6.1.2
-infrastructure.benchmark (3 files)
+infrastructure.benchmark (4 files)
 Template harness scoring and comparative gate helpers exercised in CI smoke paths.
 6.1.3
 infrastructure/config (non-package subdirectory)
@@ -2045,91 +2263,151 @@ Repository-wide YAML templates and secure manifests (.env.template, hardened def
 Docker + CLI). config/ carries no __init__.py, so it is a configuration subdirectory rather than an
 importable package.
 6.1.4
-infrastructure.core (105 files)
+infrastructure.core (206 files)
 Checkpointing, logging, pipeline YAML parsing, telemetry bridges, filesystem helpers, hardened exceptions.
 Everything else imports logging + error taxonomy from here first.
 6.1.5
 infrastructure.doctor (14 files)
 Checkout diagnose/fix/undo repairs for broken local workspace states.
-34
-
-## Page 37
-
 6.1.6
 infrastructure.docker (0 files)
 Pinned images / compose scaffolding for reproducible CI + remote builds.
 6.1.7
-infrastructure.documentation (12 files)
+infrastructure.documentation (23 files)
 Figure registries plus glossary tooling feeding manuscript automation.
 6.1.8
-infrastructure.llm (54 files)
+infrastructure.formal_contracts (5 files)
+Typed, machine-checkable manuscript contract layer: frozen block model, evidence-tier policies, monoidal
+composition, and a fail-closed checker with stable FORMAL.* diagnostics.
+6.1.9
+infrastructure.fonds (6 files)
+Resource pool management for curated fonds (tracked reference datasets, bibliographic collections, and evi-
+dence corpora). Fonds mirror projects/templates/ with git-tracked templates/* exemplars and sidecar-
+linked private lifecycle folders.
+6.1.10
+infrastructure.llm (57 files)
 Ollama integrations, sanitization adapters, templated reviewer flows. Literature ingestion now lives
 primarily in search/literature + citation helpers in reference/.
-6.1.9
-infrastructure.methods (5 files)
+6.1.11
+infrastructure.metadata (3 files)
+Shared publication-metadata leaves:
+repository-URL normalization (normalized_repository_url) and
+ebook metadata package generation (ONIX, metadata.json, EPUB OPF). Consumed by publishing, ren-
+dering, documentation, and project layers; extracted from publishing by RENDERING-LAYERING-1 so
+renderers import it without an inverted publishing dependency.
+6.1.12
+infrastructure.methods (10 files)
 Deterministic methods-orchestration contracts (MethodStage, MethodsOrchestrationPlan, MethodsIssue):
 builds and validates an ordered methods plan for a research project so the manuscript’s “Methods” track
 stays bound to executable stages.
-6.1.10
-infrastructure.orchestration (8 files)
-python -m infrastructure.orchestration exposes interactive menus, subprocess wiring for thin shell
-wrappers (run.sh, secure_run.sh), and stubs used in CI for menu parsing tests.
-6.1.11
-infrastructure.project (27 files)
-Canonical discovery (discover_projects) enforcing src/ + tests/, slug validation, nested WIP names-
-paces.
-6.1.12
-infrastructure.prose (8 files)
-Readability metrics + Markdown tooling for prose-centric manuscripts / CI gates.
-6.1.13
-infrastructure.publishing (44 files)
-Metadata models, APA/BibTeX/MLA formatters, optional Zenodo clients.
-6.1.14
-infrastructure.reference (16 files)
-Citation/BibTeX parsing + conversion utilities leveraged by manuscripts and retrieval scripts.
-6.1.15
-infrastructure.rendering (48 files)
-Pandoc shim, Unicode/XeLaTeX postprocessors, combined PDF/HTML/slide exporters.
-6.1.16
-infrastructure.reporting (57 files)
-Parses pytest + coverage artefacts for dashboards; pairs with Stage 01 summaries and downstream executive
-exports.
-6.1.17
-infrastructure.scientific (4 files)
-Stability probing, benchmarking hooks—consumed heavily by optimization exemplars (template_code_pr
-oject scripts).
-6.1.18
-infrastructure.search (44 files)
-literature/ client stack (client.py, backends, caches) powering archive-only template_search_project
-literature workflows when copied locally from projects/archive/.
-35
-
-## Page 38
-
-6.1.19
-infrastructure.sia (9 files)
-Generic Self-Improving-AI loop utilities: task-layout validation, execution harness, and metric capture reused
-by template_sia (fixture-replay by default).
-6.1.20
-infrastructure.skills (6 files)
-Discovers SKILL.md frontmatter →.cursor/skill_manifest.json.
-6.1.21
-infrastructure.steganography (11 files)
-Watermark overlays, hashing companions triggered by secure pipeline path.
-6.1.22
-infrastructure.validation (83 files)
-Markdown + PDF + integrity CLIs underpinning Stage 04 diagnostics.
-6.1.23
-infrastructure/logrotate.d (0 files)
-Operational templates for deployments (documentation-first; intentionally minimal Python footprint).
-Documentation maturity: Coverage statements in Results pull from introspection—not hand-maintained
-denominators—so newly promoted modules automatically flow into manuscripts after generate_manuscri
-pt_metrics.py.
-FAIR+RSE linkage: MCP-ready SKILL.md artefacts align with evaluator heuristics (executability + meta-
-data richness) emphasized by FAIRsoft guidance [Garijo et al., 2024].
-36
+38
 
 ## Page 39
+
+6.1.13
+infrastructure.orchestration (14 files)
+python -m infrastructure.orchestration exposes interactive menus, subprocess wiring for thin shell
+wrappers (run.sh, secure_run.sh), and stubs used in CI for menu parsing tests.
+6.1.14
+infrastructure.project (126 files)
+Canonical discovery (discover_projects) enforcing src/ + tests/, slug validation, nested WIP names-
+paces.
+6.1.15
+infrastructure.prose (9 files)
+Readability metrics + Markdown tooling for prose-centric manuscripts / CI gates.
+6.1.16
+infrastructure.provenance (9 files)
+Content-addressed provenance DAG. Records artifact lineage (which run produced which file, from which
+inputs) as a verifiable graph of artifact/run/source/claim nodes connected by produced/consumed/derived-
+from/supports/refutes edges. Includes a structured Review system with severity (blocking/major/minor/info)
+and verdict (refutes/supports). Features a CLI and pipeline integration hooks for automatic lineage recording
+after every stage.
+6.1.17
+infrastructure.publishing (91 files)
+Metadata models, APA/BibTeX/MLA formatters, optional Zenodo clients.
+6.1.18
+infrastructure.reference (16 files)
+Citation/BibTeX parsing + conversion utilities leveraged by manuscripts and retrieval scripts.
+6.1.19
+infrastructure.rendering (134 files)
+Pandoc shim, Unicode/XeLaTeX postprocessors, combined PDF/HTML/slide exporters.
+6.1.20
+infrastructure.reporting (430 files)
+Parses pytest + coverage artefacts for dashboards; pairs with Stage 01 summaries and downstream executive
+exports.
+6.1.21
+infrastructure.research (3 files)
+Seven-stage research workflow (SCOPE →LITERATURE →REASON →DESIGN →COMPUTE →
+SYNTHESIZE →WRITE) defined as typed ResearchStage data classes with explicit outputs, skills, and
+template commands per stage. Includes a full PRISMA-adapted literature review prompt and a research
+workflow prompt referencing template/ infrastructure commands.
+6.1.22
+infrastructure.rules (6 files)
+Governance rules layer for validating project lifecycle transitions, sidecar sync policies, and pipeline gate
+orchestration. Rules mirror projects/templates/ with git-tracked templates/* exemplars.
+6.1.23
+infrastructure.scientific (4 files)
+Stability probing, benchmarking hooks—consumed heavily by optimization exemplars (template_code_
+project scripts).
+39
+
+## Page 40
+
+6.1.24
+infrastructure.search (77 files)
+Two-tier search architecture: the literature/ client stack (client.py, backends, caches) powers literature
+search with arXiv, Crossref, local, and Paperclip backends.
+connectors/ exposes the built-in scientific
+database adapters through a uniform ConnectorRegistry; OpenAlex, UniProt, PDB, Semantic Scholar,
+European PMC, bioRxiv, and other registered adapters share list/search CLI commands with HTTP timeout,
+retry, and TTL caching. monid/ provides an opt-in paid gateway (discover / inspect / run) with offline
+USD/1k pricing reference in monid/PRICING.md. deep_research/ dispatches long-horizon provider-neutral
+manuscript research (PAID, opt-in). The live registry, not this prose, is authoritative for connector count.
+6.1.25
+infrastructure.sia (10 files)
+Generic Self-Improving-AI loop utilities: task-layout validation, execution harness, and metric capture reused
+by template_sia (fixture-replay by default).
+6.1.26
+infrastructure.skills (8 files)
+Discovers SKILL.md frontmatter →.agents/skill_manifest.json.
+6.1.27
+infrastructure.steganography (15 files)
+Watermark overlays, hashing companions triggered by secure pipeline path.
+6.1.28
+infrastructure.tools (6 files)
+Invocable tool definitions registered by resource-pool governance; tools mirror projects/templates/ with
+git-tracked templates/* exemplars.
+6.1.29
+infrastructure.transmission (6 files)
+Rendered-release transmission leaves: LaTeX single-page bookends (transmission_bookends), page-check
+validation for Stage 04 (transmission_page_check), barcode strips, figure embedding, and shared models.
+Consumed by the publishing release workflow; regular package so the documentation module-reference guard
+resolves nested refs on disk.
+6.1.30
+infrastructure.validation (90 files)
+Markdown + PDF + integrity CLIs underpinning Stage 04 diagnostics.
+6.1.31
+infrastructure/logrotate.d (0 files)
+Operational templates for deployments (documentation-first; intentionally minimal Python footprint).
+Documentation
+maturity:
+Coverage statements in Results pull from introspection—not hand-
+maintained
+denominators—so
+newly
+promoted
+modules
+automatically
+flow
+into
+manuscripts
+after
+generate_manuscript_metrics.py.
+FAIR+RSE linkage: MCP-ready SKILL.md artefacts align with evaluator heuristics (executability + meta-
+data richness) emphasized by FAIRsoft guidance [Garijo et al., 2024].
+40
+
+## Page 41
 
 7
 Security and Provenance
@@ -2159,49 +2437,54 @@ The system applies four complementary layers of provenance information:
 Layer 1: PDF Metadata Injection
 The inject_pdf_metadata function writes structured metadata into both the PDF Info dictionary and an
 XMP (Extensible Metadata Platform) packet:
-• /Creator: Pipeline identifier
+• /Creator: Research Template Steganography Module
 • /Producer: Module path (infrastructure.steganography)
-• /CreationDate: UTC timestamp in ISO 8601 format
+• /CreationDate / /ModDate: UTC timestamp in ISO 8601 format
 • /Author: From config.yaml
 • /Title: From config.yaml
-• Custom fields: DOI, ORCID, repository URL
+• /Subject: document identifier, plus /DocumentID
+• Dedicated /Hash_<ALGO> fields for each computed digest (e.g. /Hash_SHA256)
+• Custom fields: GitCommit, GitCommitAvailable, /SteganographyTimestamp
+• An embedded stego_manifest.json attachment carrying the document id, digests, title, and git
+commit
 7.2.2
 Layer 2: Cryptographic Hashing
-Before watermarking, a SHA-256 hash of the rendered PDF is computed and stored in:
-• The output manifest (output/manifest.json)
-• The PDF metadata (/Subject field)
-• An external hash file (output/<name>.sha256)
-This enables post-hoc verification: anyone with the hash can verify that the PDF has not been modified
+Before watermarking, SHA-256 (and SHA-512 when configured) digests of the original PDF are computed
+and stored in:
+• A JSON hash manifest sidecar (<pdf>.hashes.json, e.g. output/pdf/<name>_combined.hashes.json)
+• Dedicated PDF metadata fields (/Hash_SHA256, /Hash_SHA512)
+• The embedded stego_manifest.json attachment
+This enables post-hoc verification: anyone with the manifest can verify that the PDF has not been modified
 since rendering.
 7.2.3
-Layer 3: Alpha-Channel Text Overlay
-A semi-transparent text overlay is applied to each page of the PDF, encoding:
-• Build timestamp
-• Git commit hash (short SHA)
-• Project name
-• Pipeline version
-37
+Layer 3: Alpha-Channel Overlay, Footer, and Invisible Text
+A semi-transparent overlay is merged onto every page of the hardened PDF:
+41
 
-## Page 40
+## Page 42
 
-The overlay is rendered at low opacity (typically 3–5% alpha) to be invisible during normal viewing but
-detectable through image analysis. It survives printing (as a faint watermark) and standard PDF operations.
-A representative overlay text string takes the following form:
-template/ | built: 2026-03-19T14:23:11Z | commit: a4f2c1b | pipeline: v2.0.0 | project: template
-This single line, tiled across each page at 3–5% opacity, encodes the complete build provenance chain: the
-system identifier, ISO 8601 build timestamp, short Git commit hash, pipeline version, and project name.
-Together these fields allow a verifier to reconstruct—from the watermark alone—which version of the code,
-at which moment in time, produced the document.
+• Watermark overlay: in the default text mode, a configurable string (default CONFIDENTIAL) is
+repeated diagonally across the page; in qr mode a tiled QR overlay replaces it. The overlay is rendered
+at low opacity — the default is 8% (overlay_opacity: 0.08), configurable from 0.02 (subtle) to 0.30
+(strong) — to be invisible during normal viewing but detectable through image analysis.
+• Provenance footer: every page additionally receives a footer carrying the document identifier, page
+number / total pages, a digest prefix, title, authors, and source filename/size.
+• Invisible text layer: the first page embeds a hidden text string with the machine-readable payload:
+STEG_ID:<document-id>|TITLE:<title>|HASHES:<hash-prefix>
+The build timestamp and Git commit hash (short SHA) are recorded in the PDF metadata and the hash
+manifest rather than in the visible watermark text itself. Together these fields allow a verifier to reconstruct—
+from the hardened PDF alone—which version of the code, at which moment in time, produced the document.
 7.2.4
-Layer 4: QR Code Injection
-An optional QR code is generated containing a URL pointing to the repository (e.g., github.com/docxolo
-gy/template). The QR code is placed in a configurable position (default: bottom-right corner of the last
-page) at a specified size.
+Layer 4: QR and Barcode Injection
+When barcodes are enabled, a bottom-of-page barcode strip (QR code + Code128 label) is merged onto every
+page, encoding the document identifier and page number (ID:<doc-id-prefix>|P:<page>). In overlay_
+mode: "qr", a tiled QR overlay covers the full page in place of the text watermark. Both are configurable via
+the steganography: block in manuscript/config.yaml (or the repo-level secure_config.yaml defaults).
 7.3
 The secure_run.sh Orchestrator
 The steganographic pipeline is orchestrated by secure_run.sh, a Bash script that wraps the standard run.sh
 pipeline with post-processing steganography:
-1. Execute the standard YAML-declared pipeline (12 stages; default full 10) pipeline for the target project.
+1. Execute the standard YAML-declared pipeline (17 stages; default full 10) pipeline for the target project.
 2. The secure_run.sh script invokes SteganographyProcessor.
 3. Apply metadata injection, hashing, text overlay, and QR code injection.
 4. Save the secured PDF alongside the original.
@@ -2229,16 +2512,16 @@ metadata); (4) PROV-O serialization—emitting the provenance graph as OWL-RDF (
 text (PROV-N) alongside the PDF. Steps (2) and (3) are already implemented; steps (1) and (4) are
 the primary remaining gaps. A future infrastructure.provenance module would close both gaps
 automatically.
+42
+
+## Page 43
+
 7.6
 Relationship to Software Supply Chain Integrity
 The steganographic provenance layer operates at the document level—it certifies the integrity of a specific
 PDF artifact. A complementary concern is build-level provenance: certifying that the pipeline itself was
 executed with verified source code and dependencies. Frameworks such as in-toto [Torres-Arias et al., 2019]
 and SLSA (Supply-chain Levels for Software Artifacts) address this concern by defining attestation chains
-38
-
-## Page 41
-
 from source commit through build steps to final artifact. The NTIA’s minimum elements for a Software Bill of
 Materials (SBOM) [National Telecommunications and Information Administration, 2021] further standardize
 the enumeration of software components and dependencies—essential for establishing the provenance lineage
@@ -2281,131 +2564,293 @@ published SWHID alongside the PDF DOI creates a complete, two-artifact citation 
 content is versioned via DOI; the code that generated it is versioned via SWHID. This combination satisfies
 the Katz et al. [Katz et al., 2021] software citation principles’ requirement that software used in research be
 independently citable and permanently accessible.
-39
+43
 
-## Page 42
+## Page 44
 
 8
 Appendices
 8.1
 Appendix: Pipeline Stage Reference
-Table 1: Single-project DAG exported from default pipeline.yaml (names shown in topological order).
+8.1.1
+Preparation and analysis
+Table 1: Single-project DAG reference from default pipeline.yaml (names shown in dependency order).
 Scripts live under scripts/.
 Stage name
 Script / method
 Primary inputs
 Outputs / artefacts
 Failure mode
-Clean
-Output
+Clean Output
 Directories
-_run_clean_output
-s
+_run_clean_
+outputs
 prior
 projects/<name>/output/,
-mirrored
-output/<name>/
+mirrored output/<name>/
 targets
 emptied trees
 Blocking
 Environment
 Setup
-00_setup_environm
-ent.py
+scripts/
+pipeline/
+stage_00_
+setup.py
 toolchain probes
-scaffold dirs, env exports
+scaffold dirs, env
+exports
 Blocking
 Infrastructure
 Tests
-01_run_tests.py -
--infra-only --inf
-ra-scope pipeline
--smoke
-tests/infra_tes
-ts/
-coverage + junit-style logs
-tolerant ceilings
+scripts/
+pipeline/
+stage_01_
+test.py
+--infra-only
+--infra-scope
+pipeline-smoke
+tests/infra_tests/
+smoke-test results
+Required
+smoke tests
+must pass
 Project Tests
-01_run_tests.py -
--project-only
+scripts/
+pipeline/
+stage_01_
+test.py
+--project-only
 projects/<name>/tests/
 coverage artefacts
-blocking by
-default
+Nonempty
+tests, own
+coverage,
+verifier, and
+runner
 Project
 Analysis
-02_run_analysis.p
-y
+scripts/
+pipeline/
+stage_02_
+analysis.py
 thin scripts
-figures/, data/, reports
+figures/, data/,
+reports
 Blocking
+8.1.2
+Search, provenance and rendering
+Stage name
+Script / method
+Primary inputs
+Outputs / artefacts
+Failure mode
+Connector
+Search
+scripts/
+pipeline/
+stage_08_
+connector_
+search.py
+manuscript/config.yaml
+output/data/
+connector_search/
+opt-in
+(science
+tag); fresh
+policy-bound
+skip if
+unconfigured
+44
+
+## Page 45
+
+Stage name
+Script / method
+Primary inputs
+Outputs / artefacts
+Failure mode
+Provenance
+Record
+scripts/
+pipeline/
+stage_09_
+provenance_
+record.py
+--stage
+"Connector
+Search"
+prior stage outputs
+.provenance/
+graph.json
+opt-in
+(provenance
+tag); fresh
+policy-bound
+skip if
+unconfigured
 PDF
 Rendering
-03_render_pdf.py
-manuscript/,
-placeholders
+scripts/
+pipeline/
+stage_03_
+render.py
+manuscript/, placeholders
 .pdf/.tex bundles
 Blocking
 Output
 Validation
-04_validate_outpu
-t.py
+scripts/
+pipeline/
+stage_04_
+validate.py
 render tree
 Markdown + PDF
 diagnostics JSON
-Blocking /
-downgrade
+Enabled
+formats,
+bookends,
+and
+provenance
+block; prose
+diagnostics
+advisory
+8.1.3
+Review and delivery
+Stage name
+Script / method
+Primary inputs
+Outputs / artefacts
+Failure mode
 LLM
-Scientific
+Manuscript
 Review
-06_llm_review.py
+scripts/
+pipeline/
+stage_06_llm_
+review.py
 --reviews-only
-resolved
-manuscript
-artefacts
+resolved manuscript artefacts
 textual reviews
-Optional skip
-(allow_skip)
+Fresh
+policy-bound
+skip; required
+live
+acceptance
+remains
+blocking
 LLM
 Translations
-06_llm_review.py
---translations-on
-ly
+scripts/
+pipeline/
+stage_06_llm_
+review.py
+--translations-only
 abstract metadata
 multilingual snippets
-Optional skip
-(allow_skip)
-Copy
-Outputs
-05_copy_outputs.p
-y
+Fresh
+policy-bound
+skip; required
+live
+acceptance
+remains
+blocking
+Copy Outputs
+scripts/
+pipeline/
+stage_05_
+copy.py
 validated tree
 mirrored
 output/<name>/…
-soft fail logged
+Blocking
+8.1.4
+Optional packaging and publication
+45
+
+## Page 46
+
+Stage name
+Script / method
+Primary inputs
+Outputs / artefacts
+Failure mode
+Ebook
+Generation
+scripts/
+pipeline/
+stage_11_
+ebook.py
+rendered combined
+markdown
+output/ebook/
+(EPUB/MOBI/DOCX)
+opt-in (ebook
+tag);
+blocking
+when invoked
+docxplus
+Export
+scripts/
+pipeline/
+stage_13_
+docxplus.py
+project source tree +
+metadata
+output/docxplus/
+(.docx, .docxplus)
+opt-in
+(docxplus
+tag);
+blocking
+when invoked
+Metadata
+Package
+scripts/
+pipeline/
+stage_12_
+metadata.py
+manuscript/config.yaml
+output/metadata/
+(ONIX/JSON/OPF)
+opt-in
+(metadata
+tag);
+blocking
+when invoked
 Executable
 Bundle
-08_executable_bun
-dle.py
-project tree +
-outputs
-container bundle manifest
-opt-in (bundle
-tag)
+scripts/
+runner/
+bundle_
+executable.py
+project tree + outputs
+container bundle
+manifest
+opt-in
+(bundle tag)
 Archival
 Publication
-09_archive_public
-ation.py
-bundle +
-deliverables
-archival deposit manifest
+scripts/
+runner/
+archive_
+publication.
+py
+bundle + deliverables
+archival deposit
+manifest
 opt-in
-(archival tag)
-scripts/07_generate_executive_report.py is invoked outside this DAG whenever execute_multi_pro
-ject.py aggregates pipelines—supplying cross-project KPI dashboards absent from lone-project checkpoints.
-40
+(archival
+tag)
+scripts/pipeline/stage_07_executive_report.py provides separate multi-project executive report-
+ing, not an additional single-project DAG node. execute_multi_project.py writes aggregate summaries
+after project execution; this does not imply automatic invocation of that separate Stage 07 script.
+Opt-in stages also prevent completion when invoked and unsuccessful. An allowed skip requires a fresh
+policy-bound reason receipt; it is not a successful execution. The executable DAG and its contracts remain
+authoritative.
+46
 
-## Page 43
+## Page 47
 
 8.2
 Appendix: Configuration Reference
@@ -2423,6 +2868,22 @@ affiliation: "Institution"
 corresponding: true
 publication:
 doi: "10.5281/zenodo.XXXXXX"
+version_doi: "10.5281/zenodo.XXXXXX"
+version_record: "https://zenodo.org/records/XXXXXX"
+github_repository: "owner/repository"
+repository_url: "https://github.com/owner/repository"
+published_artifacts:
+github_pages: "https://owner.github.io/repository/"
+software_heritage: "https://archive.softwareheritage.org/..."
+pypi: "https://test.pypi.org/project/..."
+osf: "https://osf.io/..."
+huggingface_hub: "https://huggingface.co/datasets/owner/repository"
+netlify: "https://..."
+ipfs_pinata: "https://gateway.pinata.cloud/ipfs/..."
+transmission_bookends:
+enabled: false
+max_prior_releases: 5
+show_steganography: true
 journal: "Target Journal"
 volume: "1"
 pages: "1-10"
@@ -2439,205 +2900,241 @@ enabled: true
 types: [executive_summary, quality_review]
 translations:
 enabled: false
+47
+
+## Page 48
+
 testing:
 max_test_failures: 0
 max_infra_test_failures: 3
 max_project_test_failures: 0
-41
+48
 
-## Page 44
+## Page 49
 
 8.3
 Appendix: Repository Directory Structure
 template/
-￿￿￿infrastructure/
-￿
-￿￿￿config/ docker/ documentation/ llm/
-￿
-￿￿￿orchestration/
+|-- infrastructure/
+|
+|-- config/ docker/ documentation/ llm/
+|
+|-- orchestration/
 # Thin Python entry equal to `./run.sh` backend
-￿
-￿￿￿prose/ reference/ rendering/ reporting/
-￿
-￿￿￿scientific/ search/ skills/ steganography/ validation/
-￿
-￿￿￿project/ core/
-￿
-￿￿￿logrotate.d/
+|
+|-- prose/ reference/ rendering/ reporting/
+|
+|-- scientific/ search/ skills/ steganography/ validation/
+|
+|-- project/ core/
+|
+`-- logrotate.d/
 # Operational rotation templates (no Python pkg)
-￿￿￿scripts/
-￿
-￿￿￿00_setup_environment.py … 07_generate_executive_report.py
-￿
-￿￿￿execute_pipeline.py execute_multi_project.py
-￿￿￿projects/
+|-- scripts/
+|
+|-- pipeline/
+# stage_00_setup.py … stage_12_metadata.py (canonical, cited
+by pipeline.yaml)
+|
+`-- runner/
+# execute_pipeline.py execute_multi_project.py
+bundle_executable.py archive_publication.py
+|-- projects/
 # Typed program subfolders (`discover_projects`)
-￿
-￿￿￿templates/
-# Public exemplars (git-tracked)
-￿
-￿
-￿￿￿template_active_inference/
-￿
-￿
-￿￿￿template_autoresearch_project/
-￿
-￿
-￿￿￿template_code_project/
-￿
-￿
-￿￿￿template_prose_project/
-￿
-￿
-￿￿￿template_template/
+|
+|-- templates/
+# Public exemplars (git-tracked) — full roster:
+|
+|
+|
+#
+docs/_generated/active_projects.md (regenerated by
+scripts/docgen/active_projects.py)
+|
+|
+`-- template_template/
 # Present manuscript (`manuscript/` here)
-￿
-￿￿￿active/
+|
+|-- active/
 # Hot-seat rendered set (symlinked, private)
-￿
-￿￿￿working/
+|
+|-- working/
 # Non-rendered backburner (symlinked, private)
-￿
-￿￿￿published/
+|
+|-- published/
 # Non-rendered published (symlinked, private)
-￿
-￿￿￿archive/
+|
+|-- archive/
 # Non-rendered retired (symlinked, private)
-￿
-￿￿￿other/
+|
+`-- other/
 # Non-rendered misc (symlinked, private)
-￿￿￿docs/ (17 top-level areas, 374+ markdown files per live counter)
-￿￿￿tests/
-# Infra suites (424+ files)
-￿￿￿AGENTS.md / README.md / CLAUDE.md / pyproject.toml
-￿￿￿run.sh / secure_run.sh
-￿￿￿output/ …
+|-- docs/ (20 top-level areas, 394+ markdown files per live counter)
+|-- tests/
+# Infra suites (1006+ files)
+|-- AGENTS.md / README.md / pyproject.toml
+|-- run.sh / secure_run.sh
+`-- output/ …
 # Mirrors after copy stage
-See docs/_generated/active_projects.md for regenerated slugs (uv run python scripts/generate_ac
-tive_projects_doc.py).
-42
+See docs/_generated/active_projects.md for regenerated slugs (uv run python scripts/docgen/
+active_projects.py).
+49
 
-## Page 45
+## Page 50
 
 8.4
 Appendix: Exemplar Project Summary
 Table 3: Three representative workspaces under projects/templates/ illustrating heterogeneous domains
-while sharing Layer 1. This is a hand-picked sample, not the full roster: the complete public exemplar set
-(currently nine workspaces) is enumerated dynamically from PUBLIC_PROJECT_NAMES and listed below.
-The full public exemplar roster is: templates/template_active_inference, templates/template_autor
-esearch_project, templates/template_autoscientists, templates/template_code_project, templa
-tes/template_newspaper, templates/template_prose_project, templates/template_sia, templates
-/template_template, templates/template_textbook. The three rows below are a representative sample;
-a future exemplar_summary_table token in build_manuscript_metrics_dict would let this table cover
-every exemplar without hand-editing.
+while sharing Layer 1. This is a hand-picked sample, not the full roster: the complete public exemplar set is
+enumerated dynamically from PUBLIC_PROJECT_NAMES and listed below.
+The full public exemplar roster is:
+templates/template_active_inference, templates/template_
+advanced_literature_review, templates/template_autopoiesis, templates/template_autoresearch_
+project,
+templates/template_autoscientists,
+templates/template_code_project,
+templates/
+template_data_descriptor,
+templates/template_eda_notebook,
+templates/template_experiment_
+tree,
+templates/template_formal,
+templates/template_gold_refinement,
+templates/template_
+literature_meta_analysis,
+templates/template_madlib,
+templates/template_methods_paper,
+templates/template_newspaper,
+templates/template_pitch_deck,
+templates/template_pools_
+rules_tools, templates/template_prose_project, templates/template_redacted_report, templates/
+template_registered_report,
+templates/template_search_project,
+templates/template_sia,
+templates/template_storybook,
+templates/template_template,
+templates/template_textbook.
+The three rows below are a representative sample; a future exemplar_summary_table token in build_
+manuscript_metrics_dict would let this table cover every exemplar without hand-editing.
 Project slug
 Purpose
 Highlights
 Tests
 Figures (Stage 02 hint)
-template_code_pro
-ject
+template_code_
+project
 Optimization
 tutorial
 Convex demo
 figures, scripted
 tables
-197 @
-90%+
+260 dis-
+covered
+tests; 90%
+declared
 gate
 Controlled matplotlib exports
-template_prose_pr
-oject
+template_prose_
+project
 Prose-heavy
 workflow
 Validates
 narrative-only
 repos
-78
+165
 Lightweight / optional plots
-template_autorese
-arch_project
+template_
+autoresearch_
+project
 AutoResearch
 readiness
 Planner +
 validation CLI
-157
+313
 Readiness reports from Stage 02
-Meta manuscript location: introspective study lives in projects/templates/template_template/
-beside the public exemplar set. Discovery now follows the typed projects/ layout—projects/template
-s/** and projects/active/** are discovered/rendered, while projects/working/**, projects/publi
-shed/**, projects/archive/**, and projects/other/** remain non-rendered—see root CLAUDE.md for
-invocation patterns (resolve_project_root).
-43
+The meta manuscript lives in projects/templates/template_template/ beside the public exemplar set.
+Discovery and rendering include projects/templates/** and optional projects/active/** by default.
+The root AGENTS.md describes qualified invocations for projects/working/**, projects/ongoing/**, and
+projects/archive/**.
+50
 
-## Page 46
+## Page 51
 
 8.5
 Appendix: Documentation Inventory
-The repository maintains documentation at three levels:
-Table 4: Documentation inventory across the four-layer documentation architecture, from repository-wide
-system files to per-module skill descriptors.
+The repository organizes documentation by scope.
+Table 4: Documentation inventory from repository-wide system files to per-module skill descriptors.
 Level
 Files
 Purpose
 Repository root
-AGENTS.md, CLAUDE.md,
-README.md, RUN_GUIDE.md
+AGENTS.md, .agents/,
+README.md, docs/RUN_GUIDE.
+md
 Global navigation and AI agent context
 docs/ directory
-90+ files across 12
+394 files across 20
 subdirectories
 User guides, API reference,
 troubleshooting
 Per-directory
-AGENTS.md + README.md at
-every directory
+AGENTS.md + README.md in
+documented directories
 Documentation Duality standard
 Per-module (Tier 3)
-SKILL.md at every
-infrastructure module
+SKILL.md on skill-enabled
+modules and public exemplars
 Machine-parseable MCP-aligned skill
 descriptor
-Infrastructure-level (PAI)
-PAI.md at infrastructure/
-directory
-Personal AI Infrastructure integration
-contract
-The docs/ subdirectories cover:
-core/ (essential docs), guides/ (skill levels 1–12), architecture/
-(system design), usage/ (content authoring), operational/ (build, config, logging, troubleshooting),
-reference/ (API, FAQ, glossary), modules/ (23 infrastructure modules), development/ (contributing,
-testing), best-practices/ (version control, migration), prompts/ (9 AI prompt templates), security/
-(steganography, hashing), and audit/ (review reports).
-44
+The docs/ subdirectories
+cover:
+core/ (essential docs),
+guides/ (progressive skill-level guides),
+architecture/ (system design), usage/ (content authoring), operational/ (build, config, logging,
+troubleshooting), reference/ (API, FAQ, glossary), modules/ (31 infrastructure modules), development/
+(contributing, testing), maintenance/ (long-horizon maintenance:
+private projects, CI-local, regression,
+archival, bundle), best-practices/ (version control, migration), plans/ (strategic plans and decision
+records), rules/ (contributor norms), prompts/ (22 AI prompt templates), security/ (steganogra-
+phy, hashing), streams/ (livestream notes), and audit/ (review reports), plus the machine-generated
+_generated/ snippets and images/ assets.
+Every count in this appendix is injected from live repository introspection rather than hand-maintained:
+394 counts every Markdown file beneath docs/ recursively, 20 counts its first-level subdirectories, and 22
+counts the workflow subdirectories that each carry a SKILL.md descriptor. This is the same discipline the
+manuscript argues for throughout—a hand-typed documentation total silently rots as the tree grows, whereas
+a token re-resolves on every render. A reader onboarding to the repository should start at docs/core/, follow
+the graduated docs/guides/ skill ladder, and consult the per-directory AGENTS.md/README.md pair nearest
+to whatever code they are editing; AI agents begin with root AGENTS.md and .agents/AGENTS.md, then
+read local contracts and available SKILL.md descriptors. The shared skill manifest supplies discovery; client-
+specific entrypoints reference the shared contracts.
+51
 
-## Page 47
+## Page 52
 
 8.6
 Appendix: Comparative Tool Matrix
 Symbol key (applies to all cells): Y = full native support ⋅about = partial or plugin-based ⋅N = absent.
-See also Figure 4 for a colour-coded heatmap rendering of this table.
+See the comparative feature matrix in the Results section for a colour-coded heatmap rendering of this table.
 Table 5: Comparative feature matrix (14 capabilities × 10 tools). Y = full native support, about = partial
 or plugin-based, N = absent.
 Capability
-template/
-Snakemake
-9
-Nextflow
-25
-CWL
-1.2
-Quarto
-1
+templa
+te/
+Snake
+make
+Nextfl
+ow
+CW
+L
+Quar
+to
 Jupyter
-Book 2
-R
-Mark-
-down
-DVC
-3
+Book
+R Mar
+kdown
+DV
+C
 Overleaf
-(2025)
 OpenAI
 Prism
 Pipeline
@@ -2786,7 +3283,7 @@ N
 N
 Container
 support
-N
+about
 Y
 Y
 Y
@@ -2822,20 +3319,19 @@ Y
 Y
 N
 N
-1 Nextflow 25.04.0 introduced data-lineage provenance tracking (build-level, not document-level).
-2 DVC
-provides content-addressed versioning for data artifacts via its object store. 3 DVC integrates with remote
-45
+1 Nextflow lineage records operate at workflow scope rather than as a rendered-document citation graph. 2
+DVC provides content-addressed versioning for data artifacts via its object store.
+3 DVC integrates with
+52
 
-## Page 48
+## Page 53
 
-storage (S3, GCS, Azure) but does not natively orchestrate distributed compute.
-4 Overleaf and OpenAI
-Prism are collaborative cloud LaTeX/AI writing environments; their AI features (GPT-5.2 for Prism, Over-
-leaf Labs AI for Overleaf) are partial/early-stage as of 2025–2026.
-46
+remote storage (S3, GCS, Azure) but does not natively orchestrate distributed compute. This matrix is a
+versioned manuscript snapshot, not a continuously updated product survey. A future refresh should re-check
+every external capability against current primary documentation before changing a cell.
+53
 
-## Page 49
+## Page 54
 
 References
 J. J. Allaire, Charles Teague, Carlos Scheidegger, Yihui Xie, and Christophe Dervieux. Quarto, 2024. URL
@@ -2882,9 +3378,9 @@ Computational and Graphical Statistics, 16(1):1–23, 2007. doi: 10.1198/1061860
 Carole Goble, Sarah Cohen-Boulakia, Stian Soiland-Reyes, Daniel Garijo, Yolanda Gil, Michael R. Crusoe,
 Kristian Peters, and Daniel Schober. FAIR computational workflows. Data Intelligence, 2(1–2):108–121,
 2020. doi: 10.1162/dint_a_00033.
-47
+54
 
-## Page 50
+## Page 55
 
 Google. Agent2agent (A2A) protocol specification. Open Protocol Specification, 2025. URL https://a2a-
 protocol.org/latest/specification/. Open protocol for AI agent interoperability built on HTTP, JSON-RPC,
@@ -2942,9 +3438,9 @@ arXiv:2408.06292, 2024. URL https://arxiv.org/abs/2408.06292.
 Robert C. Martin. Clean Code: A Handbook of Agile Software Craftsmanship. Prentice Hall, 2008. ISBN
 978-0132350884.
 Gerard Meszaros. xUnit Test Patterns: Refactoring Test Code. Addison-Wesley, 2007. ISBN 978-0131495050.
-48
+55
 
-## Page 51
+## Page 56
 
 Luc Moreau and Paolo Missier. PROV-DM: The PROV data model. W3c recommendation, World Wide
 Web Consortium, 2013. URL https://www.w3.org/TR/prov-dm/.
@@ -2995,9 +3491,9 @@ for literate programming and reproducible research. Journal of Statistical Softw
 Joseph P. Simmons, Leif D. Nelson, and Uri Simonsohn. False-positive psychology: Undisclosed flexibility
 in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11):
 1359–1366, 2011. doi: 10.1177/0956797611417632.
-49
+56
 
-## Page 52
+## Page 57
 
 Victoria Stodden, Marcia McNutt, David H. Bailey, Ewa Deelman, Yolanda Gil, Brooks Hanson, Michael A.
 Heroux, John P. A. Ioannidis, and Michela Taufer. Enhancing reproducibility for computational methods.
@@ -3033,16 +3529,14 @@ Hall/CRC, 2018. ISBN 978-1138359338. doi: 10.1201/9781138359444.
 Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. Re-
 Act: Synergizing reasoning and acting in language models. In Proceedings of the Eleventh International
 Conference on Learning Representations (ICLR 2023), 2023. URL https://arxiv.org/abs/2210.03629.
-50
+57
 
-## Page 53
+## Page 58
 
 END OF TRANSMISSION
-Release: v1.0.7 ⋅DOI 10.5281/zenodo.20419007 ⋅SHA-256 pending… ⋅pairing pending
-Figure 3: Integrity QR strip
-Prior: No prior releases.
-
-![page53_img1.png](images/page53_img1.png)
+Release: v2.0.0 ⋅DOI 10.5281/zenodo.20419007 ⋅SHA-256 pending… ⋅pairing pending
+Figure 7: Integrity QR strip
+Prior: v1.0.8 ⋅10.5281/zenodo.20932076 ⋅b9bc5cf3…
 
 
 ---

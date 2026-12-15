@@ -98,7 +98,7 @@
   "pdf_file": "2026_RecognizingMindWandering.pdf",
   "pages": 47,
   "pdf_sha256": "106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
-  "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2607.14833 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 47 pages). Page 1 title and authors Kavi, Friedman and Patow match the catalogued DOI 10.48550/arXiv.2607.14833; no separate journal version was identified.",
+  "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2607.14833 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 47 pages). Page 1 title and authors Kavi, Friedman and Patow match the cataloged DOI 10.48550/arXiv.2607.14833; no separate journal version was identified.",
   "content_completion": {
     "status": "verified",
     "source": "full_text",

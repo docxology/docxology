@@ -69,8 +69,8 @@
       "evidence": "We suggest studying allostasis in terms of control theory, reviewing control theory’s applications to related issues in physiology, motor control, and decision making."
     },
     {
-      "name": "Capacity curves formalised as probability densities",
-      "description": "Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
+      "name": "Capacity curves formalized as probability densities",
+      "description": "Normalizes physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
       "evidence": "The probability density function (PDF) corresponding to the capacity curve shown in Figure 1, with the tick-marks delineating threshold (left) and saturation (right) values."
     },
     {

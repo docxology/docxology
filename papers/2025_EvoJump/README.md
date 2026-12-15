@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Cross-sectional 'laser plane' view of ontogeny as a stochastic process** — Development is conceptualised as stochastic trajectories examined through phenotype distributions at successive timepoints.
+- **Cross-sectional 'laser plane' view of ontogeny as a stochastic process** — Development is conceptualized as stochastic trajectories examined through phenotype distributions at successive timepoints.
 - **Python package unifying OU-jump, fBM, Cox-Ingersoll-Ross and Lévy** — EvoJump implements several stochastic process models for developmental trajectories behind consistent interfaces.
 - **Wavelet, copula, extreme value and regime-switching analyses of** — Statistical modules apply wavelets for multi-scale patterns, copulas for dependence, EVT for rare events and regime-switching for phase detection.
 - **Validation via synthetic data, analytical solutions and integration** — Each process model and statistical method is checked with synthetic data of known parameters, analytical solutions where available, and end-to-end tests.

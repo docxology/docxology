@@ -18,10 +18,10 @@
 
 ## Methods
 
-- **Active Inference generative model drawn as a Bayesian graph** — The slides open with a labelled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.
+- **Active Inference generative model drawn as a Bayesian graph** — The slides open with a labeled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.
 - **Mapping GPT onto a minimal prior/state/observation model** — A reduced D-s-o model is used to describe what GPT does: prior as training set and parameters, latent semantic state, and word strings as observations.
 - **Perceptual-inference extension with a transition matrix B** — Temporal dynamics are added via the perceptual inference part of Active Inference, with hidden states changing over time and no action selection.
-- **Renormalization-group model of nested attention (Friston et al. 2023)** — A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modelled as nested attention.
+- **Renormalization-group model of nested attention (Friston et al. 2023)** — A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modeled as nested attention.
 
 ## Key Findings
 

@@ -177,11 +177,11 @@ remaining entries are records of mechanized or resolved state:
   `fetch_work_authors.py` title_mismatch flag.
 - **On Time version-DOI exception: RESOLVED (2026-09-11).** Record 15168382
   (row #17, commit `d086e7a3`) is registered in
-  `VERSION_SPECIFIC_CITATION_EXCEPTIONS` (`code/orchestrators/check_zenodo_uncatalogued.py`)
+  `VERSION_SPECIFIC_CITATION_EXCEPTIONS` (`code/orchestrators/check_zenodo_uncataloged.py`)
   with full identity (title, concept 10.5281/zenodo.15168381, version DOI
   10.5281/zenodo.15168382); the next report's `non_canonical_doi` count drops
   to zero.
-- **Uncatalogued Zenodo supplement: RESOLVED (2026-09-11).** Record 22666981
+- **Uncataloged Zenodo supplement: RESOLVED (2026-09-11).** Record 22666981
   (software-only supplement to the CCD paper; the paper row cites concept
   10.5281/zenodo.19695259) is registered in `KNOWN_STALE_RECORD_IDS` by bare
   record id — the matcher compares record ids, so the concept id in the

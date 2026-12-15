@@ -139,3 +139,50 @@ def test_historical_gallery_provenance_must_remain_exact(gallery, monkeypatch, f
     monkeypatch.setattr(paper_pages, "REPO_ROOT", root)
     with pytest.raises(ValueError, match="image|Image|historical|Historical"):
         paper_pages.image_gallery_link(folder, "Example", _resources(gallery))
+
+
+def test_mixed_gallery_labels_only_bound_originals_and_their_previews(gallery, monkeypatch):
+    root, folder, _ = gallery
+    monkeypatch.setattr(paper_pages, "REPO_ROOT", root)
+    manifest = folder / "social/images/manifest.json"
+    manifest.parent.mkdir(parents=True)
+    media = {"schema_version": "PaperMedia.v1", "folder": "papers/2026_Example/", "images": []}
+    for name, source in (
+        ("cover.webp", "current.pdf#page=1"),
+        ("highlight-1.webp", "images/page10_img1.png"),
+        ("highlight-2.webp", "current.pdf#page=2"),
+    ):
+        image = folder / "images" / name
+        image.write_bytes(name.encode())
+        media["images"].append({
+            "path": image.relative_to(root).as_posix(),
+            "source": media["folder"] + source,
+            "sha256": hashlib.sha256(image.read_bytes()).hexdigest(),
+        })
+    manifest.write_text(json.dumps(media), encoding="utf-8")
+    preview = paper_pages.image_gallery_link(folder, "Example", _resources(gallery))
+    work = _work_page(gallery, monkeypatch).split('id="figures"', 1)[1].split("</section>", 1)[0]
+    old = 'alt="Historical figure from Example, edition 0.1.0, source old.pdf'
+    for output in (preview, work):
+        assert "Figures and previews" in output
+        assert "Historical figures (edition 0.1.0)" in output
+        assert "full_text_v0.1.md" in output
+        assert 'alt="Figure from Example (cover)"' in output
+        assert 'alt="Figure from Example (highlight-2)"' in output
+        assert old + ' (highlight-1)"' in output
+    assert old + ', page 10"' in preview
+    assert "highlight-1 · edition 0.1.0" in work
+
+    # A stale digest or absent manifest cannot confer a historical edition.
+    (folder / "images/highlight-1.webp").write_bytes(b"new preview")
+    for missing in (False, True):
+        if missing:
+            manifest.unlink()
+        preview = paper_pages.image_gallery_link(folder, "Example", _resources(gallery))
+        assert 'alt="Figure from Example (highlight-1)"' in preview
+        assert old + ', page 10"' in preview
+
+    media["images"].append(dict(media["images"][1], source="current.pdf#page=3"))
+    manifest.write_text(json.dumps(media), encoding="utf-8")
+    with pytest.raises(ValueError, match="historical gallery media entry"):
+        paper_pages.image_gallery_link(folder, "Example", _resources(gallery))

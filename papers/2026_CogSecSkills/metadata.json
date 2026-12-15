@@ -45,7 +45,7 @@
   "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.8.0",
   "release_tag": "v1.8.0",
   "release_name": "v1.8.0 — reliability, modular runtime, and coherent archives",
-  "pdf_sha256": "",
+  "pdf_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
@@ -57,7 +57,7 @@
   "methods": [
     {
       "name": "Plan/Build/Teach architecture: registry, definitions, skills tree",
-      "description": "Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
+      "description": "Separates a catalog registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
       "evidence": "A description of the Plan/Build/Teach architecture that keeps registry/, skills/, and docs/ageint/ coherent."
     },
     {
@@ -82,7 +82,7 @@
     }
   ],
   "key_findings": [
-    "The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+    "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
     "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
     "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
     "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
@@ -110,5 +110,17 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Software/skills-library manuscript; all reported results are repository-local conformance checks, explicitly not empirical validation. Large supplemental catalogue (S10-S11) not used.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-  }
+  },
+  "primary_pdf": "Friedman_2026_Cogsecskills_1a99a2e4.pdf",
+  "primary_pdf_observation": {
+    "file": "Friedman_2026_Cogsecskills_1a99a2e4.pdf",
+    "pages": 72,
+    "sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
+    "printed_version": "1.0.0",
+    "printed_date": "2026-06-22",
+    "source": "https://github.com/docxology/CogSecSkills/releases/tag/v1.0.0",
+    "scope": "The selected manuscript is the June release. The October registry record describes the software ZIP."
+  },
+  "pages": 72,
+  "edition_version": "1.0.0"
 }

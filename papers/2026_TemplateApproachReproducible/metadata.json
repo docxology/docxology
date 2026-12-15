@@ -276,14 +276,14 @@
       "evidence": "A formal description of the Two-Layer Architecture and Standalone Project Paradigm that enables N independent research projects to share infrastructure without coupling."
     },
     {
-      "name": "YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX",
-      "description": "Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.",
-      "evidence": "A detailed specification of the 12-stage DAG in infrastructure/core/pipeline/pipeline.yaml:"
+      "name": "Build graph with 17 stages",
+      "description": "The YAML configuration selects ten stages for default runs and eight for core runs.",
+      "evidence": "A detailed specification of the 17-stage DAG in infrastructure/core/pipeline/pipeline.yaml: default full runs use 10 stages; --mode core runs 8"
     },
     {
-      "name": "Zero-Mock testing policy with 90% project and 60%",
-      "description": "Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.",
-      "evidence": "with a Zero-Mock testing policy enforcing 90% project-level and 60% infrastructure-level coverage via real filesystem operations and subprocess invocations"
+      "name": "Coverage thresholds and checks for mocks",
+      "description": "The pipeline sets a 90% project coverage floor and a 60% infrastructure floor. It checks imports for prohibited mocking frameworks.",
+      "evidence": "coverage floors are 60% for infrastructure and 90% for each project. The static gate rejects prohibited mock-framework imports"
     },
     {
       "name": "Feature comparison against nine peer tools across fourteen dimensions",
@@ -291,15 +291,15 @@
       "evidence": "A comparative analysis positioning template/ against nine peer tools—Snakemake, Nextflow, CWL, Quarto, Jupyter Book, R Markdown, DVC, Overleaf, OpenAI Prism"
     },
     {
-      "name": "Multi-project pipeline runs measuring coverage, timing, integrity and",
-      "description": "Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings.",
-      "evidence": "template/ was evaluated through multi-project pipeline execution, measuring test coverage, pipeline timing, output integrity, and steganographic performance across the canonical exemplars under projects/."
+      "name": "Comparison of the project configurations",
+      "description": "Inspects the repository for stage and test counts and records the declared coverage floor for each example.",
+      "evidence": "counts come from repository introspection, and the coverage column states each exemplar’s declared policy floor rather than an unversioned observed percentage."
     }
   ],
   "key_findings": [
-    "Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.",
+    "The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.",
     "The manuscript was itself produced by the pipeline it describes, with metrics injected from repository introspection.",
-    "The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.",
+    "The comparison identifies eleven capabilities in the template across fourteen surveyed dimensions.",
     "States that the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures.",
     "Acknowledges the pipeline is single-machine, without native distributed execution, where Snakemake, Nextflow and CWL are superior."
   ],
@@ -312,19 +312,21 @@
     "docxology/template_template"
   ],
   "key_findings_evidence": [
-    "Overall success: 100 % pipeline completion for sampled runs.",
+    "A fresh run must be used to establish completion status or wall-clock performance for a particular machine and dependency set.",
     "This paper is itself a product of the template it describes.",
-    "A comparative analysis against nine peer tools across fourteen dimensions positions template/ as integrating fourteen distinctive enforcement capabilities",
+    "the eleven capabilities it supports (testing, provenance, documentation, and orchestration enforcement) of the fourteen surveyed dimensions",
     "The current system provides tamper detection (via SHA-256 hashing) but not non-repudiation in the cryptographic sense—it lacks private-key digital signatures.",
     "Distributed execution (e.g., across a compute cluster) is not natively supported, a gap where Snakemake, Nextflow, and CWL have clear superiority."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
+    "date": "2026-12-15",
     "work_kind": "software/methods",
-    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "Software/infrastructure paper evaluated on its own exemplar projects. Internal inconsistency: abstract and Results cite fourteen distinctive capabilities, while the Conclusion says 'all eleven distinctive capabilities'.",
-    "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
+    "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+    "notes": "The paper distinguishes configured thresholds from measured coverage. The project table alone cannot establish a run’s success or timing.",
+    "source_pdf_sha256": "ca30ec301ff7026bde57f88b384f7483774520e092039cf83208b360113eebe0",
+    "source_text_sha256": "06d1bd77a4d374539e3b60b992f6b778595b7ca189679f745ed12b1e28dc6087",
+    "selected_record_id": "24987671"
   },
   "remote_primary_pdf": {
     "name": "Friedman_2026_Template_ca30ec30.pdf",
@@ -333,5 +335,9 @@
     "record_id": "24987671",
     "bytes": 2054089,
     "sha256": "ca30ec301ff7026bde57f88b384f7483774520e092039cf83208b360113eebe0"
-  }
+  },
+  "artifact_doi": "10.5281/zenodo.24987671",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24987671",
+  "primary_pdf": "Friedman_2026_Template_ca30ec30.pdf",
+  "pages": 58
 }

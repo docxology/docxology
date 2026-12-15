@@ -17,6 +17,10 @@ nav: ["Home](../README.md)", "Evidence](EVIDENCE.md)", "Cite & Verify](CITE_VERI
 > authoritative for the fact but no source independent of it corroborates the
 > specific identifier.
 
+## 2026-12-15 — Scientific Advisory Board directory and 2027 roster
+
+The [Institute’s advisory board page](https://activeinference.institute/structure/scientific-advisory-board/) listed 26 people under the current directory, with 25 links to individual pages. Its separate 2027 announcement named 82 members. These are dated first-party observations. A change in the number of directory entries does not establish that a particular person joined or left.
+
 ## 2026-11-08 — Scientific Advisory Board roster
 
 | Claim | Verdict | Primary source | Notes |

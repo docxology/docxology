@@ -81,7 +81,7 @@ def test_resume_payload_merges_canonical_works_and_software_counts():
     github_counts = inputs["data/github-repositories.json"]["counts"]
     payload = build_resume_payload(FIXED_TIME, REPO_ROOT)
     assert payload["metrics"]["works"] == biblio["works"]
-    assert payload["metrics"]["software_catalogued"] == software["total"]
+    assert payload["metrics"]["software_cataloged"] == software["total"]
     assert len(payload["works"]) == biblio["works"]
     assert len(payload["software"]) == software["total"]
     assert (

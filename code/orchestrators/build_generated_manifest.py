@@ -564,7 +564,7 @@ ARTIFACTS = [
         "sources": [
             "Zenodo Records API",
             "docs/operations/publication-sync.md",
-            "code/orchestrators/check_zenodo_uncatalogued.py",
+            "code/orchestrators/check_zenodo_uncataloged.py",
         ],
         "command": "manual curation; follow docs/operations/publication-sync.md#zenodo-only-publications",
     },
@@ -631,6 +631,7 @@ ARTIFACTS = [
             "papers/*/source_evidence.json",
             "papers/*/*.[pP][dD][fF]",
             "papers/*/images/*",
+            "papers/*/social/images/manifest.json",
             ".gitignore",
             "code/orchestrators/build_work_pages.py",
             "code/src/paper_artifacts.py",
@@ -837,6 +838,7 @@ ARTIFACTS = [
             "papers/*/source_evidence.json",
             "papers/*/*.[pP][dD][fF]",
             "papers/*/images/*",
+            "papers/*/social/images/manifest.json",
             ".gitignore",
             "code/orchestrators/build_paper_pages.py",
             "code/src/paper_artifacts.py",
@@ -1256,8 +1258,8 @@ UTILITIES = [
         "audit",
     ),
     (
-        "check_zenodo_uncatalogued.py",
-        "Diffs live Zenodo records under the profile ORCID against the curated bibliography and catalogued software supplements",
+        "check_zenodo_uncataloged.py",
+        "Diffs live Zenodo records under the profile ORCID against the curated bibliography and cataloged software supplements",
         "audit",
     ),
     (

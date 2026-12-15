@@ -223,7 +223,7 @@
       }
     },
     "Friedman2015LargeScaleCodingSequence108": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2015_HoneyBeeEvolution/full_text.md",
@@ -329,7 +329,7 @@
           "Ten RNA-Seq experiments across novel and conserved honey bee tissues — Tissues from nurse and forager bees (three colonies, three biological replicates per tissue and caste) were sequenced to compare novel and conserved tissues.",
           "Illumina HiSeq 2000 sequencing with Tophat/bowtie2, HTSeq, and EdgeR — Reads were aligned to Apis mellifera genome build 4.5, counted per gene with HTSeq, and differentially expressed genes called with EdgeR at FDR < 0.05.",
           "BLASTx against 71 genomes to classify taxonomically restricted genes — Each honey bee transcript was blasted against proteins from 71 published genomes to assign genes to TRG classes (Orphans, bee-specific, Hymenoptera, etc.) or conserved.",
-          "Positive selection calls from published MK-test selection coefficients — Genes were labelled positively selected or not using a population genomic study's MK-test estimates comparing A. mellifera and A. cerana.",
+          "Positive selection calls from published MK-test selection coefficients — Genes were labeled positively selected or not using a population genomic study's MK-test estimates comparing A. mellifera and A. cerana.",
           "WGCNA gene coexpression network connectivity — Weighted Gene Coexpression Network Analysis in R was used to estimate within-module and total connectivity for each gene."
         ],
         "related_software": [],
@@ -1271,7 +1271,7 @@
       }
     },
     "Friedman2017TwoLineagesThatNeed102": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2017_TwoLineages/full_text.md",
@@ -1340,7 +1340,7 @@
         "methods": [
           "News and Views commentary on Romiguier et al.'s — News and Views commentary on Romiguier et al.'s RNA-sequencing demonstration of a dependent-lineage system in Messor harvester ants, read against earlier microsatellite and population-genetic work in Pogonomyrmex.",
           "Comparative evaluation of hybridization and hybridogenesis hypotheses — Comparative evaluation of hybridization and hybridogenesis hypotheses against the cited phylogenetic evidence (Anderson et al. 2008; Sirvio et al. 2011; Mott et al. 2015).",
-          "Synthesis of the authors' long-term Pogonomyrmex population data — Synthesis of the authors' long-term Pogonomyrmex population data (survival, mortality, nest mound size, foraging behaviour) to weigh ecological explanations against lineage differences in male production for asymmetric lineage ratios.",
+          "Synthesis of the authors' long-term Pogonomyrmex population data — Synthesis of the authors' long-term Pogonomyrmex population data (survival, mortality, nest mound size, foraging behavior) to weigh ecological explanations against lineage differences in male production for asymmetric lineage ratios.",
           "Argument by analogy to sex-ratio theory, plus identification — Argument by analogy to sex-ratio theory, plus identification of open questions about gene flow across lineages and broader sampling with high-throughput sequencing."
         ],
         "related_software": [],
@@ -1363,7 +1363,7 @@
       }
     },
     "Friedman2018ForagingBehaviorLocomotionInvasive096": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2018_ArgentineAnt/full_text.md",
@@ -1467,7 +1467,7 @@
           "Field observation of three L. humile winter aggregations — Three winter aggregations nesting at the base of Coast live oak trees were monitored simultaneously in three 17–27 h observation sets in winter 2016.",
           "Hourly trail counts of foraging rate and timed walking speed — Ants crossing a rate line 1 m up the trunk were counted in sixteen 30 s intervals, and 1–10 foragers were timed over a 10 cm speed line.",
           "Arduino-based logger for temperature, humidity, and light — A DHT22 sensor, CdS photoresistor, and Arduino UNO logged ambient conditions every 5 s; P. imparis abundance was also counted on trunks.",
-          "Linear vs quadratic mixed effects models of foraging and speed — Log-transformed foraging rate and walking speed were modelled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.",
+          "Linear vs quadratic mixed effects models of foraging and speed — Log-transformed foraging rate and walking speed were modeled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.",
           "Autoregressive partial correlations of up- and down-tree traffic — Partial correlation coefficients between normalized hourly foraging rates in both directions were computed at time shifts of -12 to 12 hours."
         ],
         "related_software": [],
@@ -1986,7 +1986,7 @@
       }
     },
     "Friedman2019AntColonyAsTest094": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2019_AntConsciousness/full_text.md",
@@ -2072,7 +2072,7 @@
         "findings": [
           "Neuroanatomical theories exclude colony consciousness a priori, so the ACT suggests they have limited carryover to other species or architectures.",
           "Under IIT, the authors tentatively argue that the colony seems to have a higher Φmax than aggregate individual workers and thus would represent a conscious entity, while noting it is too early for firm claims.",
-          "Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modelling might support rudimentary colony self-awareness, though few experiments exist.",
+          "Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modeling might support rudimentary colony self-awareness, though few experiments exist.",
           "Since several frameworks predict colony-level awareness, either colonies are aware or current approaches are individually inadequate and collectively inconsistent.",
           "Unlike brains, social insect colonies can be ethically manipulated, divided, or drugged, which the authors present as making the ant colony a tractable model system for consciousness experiments."
         ],
@@ -2086,7 +2086,7 @@
           "scientific theories of consciousness"
         ],
         "methods": [
-          "Forward vs reverse tests, framed as Kuhnian normal — Theories of consciousness are classed as forward tests (classifying arbitrary systems) needing calibration by a reverse test, analogised to normal vs revolutionary science.",
+          "Forward vs reverse tests, framed as Kuhnian normal — Theories of consciousness are classed as forward tests (classifying arbitrary systems) needing calibration by a reverse test, analogized to normal vs revolutionary science.",
           "The Ant Colony Test (ACT): does a theory — The authors define the ACT as a reverse test that checks the internal and external coherence of theories of consciousness against the ant colony.",
           "Applying the ACT to four genres of consciousness frameworks — The ACT is juxtaposed with neurobiological (structural/functional), behaviorist spatial-awareness, cognitive (emotion/bias), and mathematical (IIT, FEP) frameworks.",
           "Redeployment of published social insect neurobehavioral and ecological — Existing empirical studies of ant and bee colonies (planning, information transfer, inter-colony interaction) are used to evaluate each framework's predictions."
@@ -4040,7 +4040,7 @@
       }
     },
     "Friedman2021ActiveInferantsActiveInference075": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/MetaInformAnt",
         "full_text": "https://docxology.github.io/media/papers/2021_ActiveInferants/full_text.md",
@@ -4132,9 +4132,9 @@
           "eco-evo-devo"
         ],
         "methods": [
-          "Per-forager MDP formulation of active inference — Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modelled as one agent.",
+          "Per-forager MDP formulation of active inference — Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modeled as one agent.",
           "In silico alternating T-maze foraging paradigm — Simulated colonies search a T-maze in which the food patch switches arm every 500 of 2,000 time steps, with a decaying attractant trail pheromone.",
-          "Inbound-only trail pheromone deposition rule — Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modelled on Formica red wood ants.",
+          "Inbound-only trail pheromone deposition rule — Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modeled on Formica red wood ants.",
           "Simulations of colony sizes 10, 30, 50, and 70 foragers — Ran 2,000-step simulations at four colony sizes and tracked round trips and a mean Euclidean inter-ant distance coefficient as colony-level phenotypes."
         ],
         "related_software": [],
@@ -4511,7 +4511,7 @@
       }
     },
     "Friedman2021DigitalRhetoricalEcosystemAnalysis077": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2021_DigitalRhetorical/full_text.md",
@@ -4611,9 +4611,9 @@
         ],
         "methods": [
           "Mapping concepts between rhetorical studies and ecology — The authors extend existing links between rhetoric and ecology, proposing ecological-rhetorical mappings (e.g., predator-prey style relations between communities) for digital discourse.",
-          "Three-phase DRE3 analysis: entity, rhetorical, hidden-state — Image memes are analysed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.",
+          "Three-phase DRE3 analysis: entity, rhetorical, hidden-state — Image memes are analyzed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.",
           "Qualitative 'boutique' case analyses of two image memes — The DRE3 model is applied to one meme without text (Bob Ross / G.W. Bush) and one with text (Bill Murray) to show the three tiers.",
-          "Blueprint of a meme-analysis pipeline styled as a SCADA system — The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analysing, and disseminating image memes at scale."
+          "Blueprint of a meme-analysis pipeline styled as a SCADA system — The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analyzing, and disseminating image memes at scale."
         ],
         "related_software": [],
         "type": "Paper"
@@ -4865,7 +4865,7 @@
       }
     },
     "Friedman2021InnovatorSDigitalPlaybook078": {
-      "generated_at": "2026-12-15T00:17:08Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2021_InnovatorsDigitalPlaybook/full_text.md",
@@ -4964,7 +4964,7 @@
           "playbook"
         ],
         "methods": [
-          "Question-driven guidance for online teams — Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.",
+          "Question-driven guidance for online teams — Organizes trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.",
           "Three-part curriculum for digital collaboration — Moves from mindset and approach, through igniting innovation as a group, to the Innovator's Catechism.",
           "Divergent and convergent thinking cycle — Frames group innovation as repeated divergence and convergence, from generating many options to narrowing them by cost and feasibility.",
           "Innovator's Catechism (ICAT) project documentation — Presents a staged, question-based documentation system that carries team alignment from ideation through curation to pitch."
@@ -5105,7 +5105,7 @@
       }
     },
     "Friedman2021NarrativeInformationEcosystemsConflict079": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2021_NarrativeEcosystems/full_text.md",
@@ -5207,7 +5207,7 @@
         ],
         "methods": [
           "Cross-field survey of information challenges (finance, ancestry — Chapter I synthesizes features of information systems from knowledge-management literature and examines ad hoc solutions in several applied fields.",
-          "Rhetorical plus ecological analysis of image memes (DRE3 model) — Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloguing and studying digital image memes.",
+          "Rhetorical plus ecological analysis of image memes (DRE3 model) — Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloging and studying digital image memes.",
           "Exploratory bibliometric co-occurrence analysis via Google Scholar — Chapter III queried Google Scholar with combined search strings for knowledge-management-related fields, then quantified and visualized co-occurrence.",
           "Survey of conflict models and Active Inference Conflict — Chapter IV surveys prior war/conflict models (OODA, generations of warfare, Rumsfeld Matrix) and recasts conflict using Active Inference."
         ],
@@ -5736,7 +5736,7 @@
       }
     },
     "Friedman2022CanonicalNeuralNetworksPerform140": {
-      "generated_at": "2026-12-15T00:17:08Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_CanonicalNeuralNetworks/full_text.md",
@@ -5823,7 +5823,7 @@
           "A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
           "Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.",
           "Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.",
-          "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour."
+          "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behavior."
         ],
         "keywords": [
           "canonical neural networks",
@@ -6200,7 +6200,7 @@
       }
     },
     "Friedman2022FromUsersSenseMakers068": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_StigmergicAnnotation/full_text.md",
@@ -6291,7 +6291,7 @@
           "digital attention"
         ],
         "methods": [
-          "Stigmergic-cognition lens: sematectonic stigmergy vs stigmergic markers — Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signalling stigmergic markers such as likes, annotations and links.",
+          "Stigmergic-cognition lens: sematectonic stigmergy vs stigmergic markers — Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signaling stigmergic markers such as likes, annotations and links.",
           "Three-element architecture for a maker-centered ecology — Specifies the proposed ecosystem as annotation tools, self-sovereign storage, and content discovery services, contrasted with a platform-centric loop (Fig. 1).",
           "Comparison with the Solid ecosystem and dokieli annotation client — Positions the proposal against Solid and dokieli as the closest existing decentralization efforts and notes their limitations."
         ],
@@ -6318,7 +6318,7 @@
       }
     },
     "Friedman2022InteroceptionAsModelingAllostasis141": {
-      "generated_at": "2026-12-15T00:17:08Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_InteroceptionAsModeling/full_text.md",
@@ -6409,7 +6409,7 @@
         ],
         "methods": [
           "Control-theoretic synthesis across physiology, motor control and decision making — Reviews control theory's applications to physiology, motor control and decision making, and relates them to allostatic regulation as a control problem.",
-          "Capacity curves formalised as probability densities — Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
+          "Capacity curves formalized as probability densities — Normalizes physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
           "Log-density objective functions for allostatic control — Uses the logarithm of the capacity-curve density as an objective function, with maxima at operating points and slopes set by tolerance.",
           "Trajectory-tracking stochastic optimal control (APIC) — Sketches the Allostatic Path-Integral Control model as a path-integral stochastic optimal control problem over a hierarchical generative model."
         ],
@@ -8215,7 +8215,7 @@
       }
     },
     "Friedman2023DistributedScienceScientificProcess053": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_DistributedScience/full_text.md",
@@ -8300,7 +8300,7 @@
         "domain_name": "Active Inference",
         "findings": [
           "The authors claim science can be described as a higher-level ensemble of Markov-blanketed systems that constrains and is constrained by its parts.",
-          "They argue the approach naturalises science as distributed self-evidencing, foregrounding inference to the best explanation over truth-pointing.",
+          "They argue the approach naturalizes science as distributed self-evidencing, foregrounding inference to the best explanation over truth-pointing.",
           "They propose scientific practice as collective inference on shared generative models, yielding persistent entities: the scientific community and cultural technologies.",
           "They argue framing science as nested active inference implies a shift from falsificationism to evidence-based model comparison.",
           "As future work, they claim an FEP-based computational model of scientific cognition could be used to predict via simulation which interactions and constraints promote higher-level intelligence."
@@ -9610,7 +9610,7 @@
       }
     },
     "Friedman2023SlidesIris139": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_SlidesIris/full_text.md",
@@ -9706,10 +9706,10 @@
           "Generalized Notation Notation"
         ],
         "methods": [
-          "Active Inference generative model drawn as a Bayesian graph — The slides open with a labelled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.",
+          "Active Inference generative model drawn as a Bayesian graph — The slides open with a labeled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.",
           "Mapping GPT onto a minimal prior/state/observation model — A reduced D-s-o model is used to describe what GPT does: prior as training set and parameters, latent semantic state, and word strings as observations.",
           "Perceptual-inference extension with a transition matrix B — Temporal dynamics are added via the perceptual inference part of Active Inference, with hidden states changing over time and no action selection.",
-          "Renormalization-group model of nested attention (Friston et al. 2023) — A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modelled as nested attention."
+          "Renormalization-group model of nested attention (Friston et al. 2023) — A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modeled as nested attention."
         ],
         "related_software": [],
         "type": "Paper"
@@ -10096,7 +10096,7 @@
       }
     },
     "Friedman2023VariationalSynthesisEvolutionaryDevelopmental048": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2023_VariationalSynthesis/full_text.md",
@@ -10173,8 +10173,8 @@
         "domain_name": "Active Inference",
         "findings": [
           "The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).",
-          "The synthesis implies that a population of conspecifics cannot be modelled per se; one must consider populations of distinct natural kinds that influence each other.",
-          "Genotype and phenotype fitness are both selected through minimisation of the same free energy functional (Bayesian model evidence).",
+          "The synthesis implies that a population of conspecifics cannot be modeled per se; one must consider populations of distinct natural kinds that influence each other.",
+          "Genotype and phenotype fitness are both selected through minimization of the same free energy functional (Bayesian model evidence).",
           "In the synaptic-selection simulation, free energy progressively decreased at the slow timescale as synapses enabling the cell to predict its inputs were selected.",
           "The authors caution that the account is limited to mathematical apparatus, is not a process theory, and did not examine when the variational fitness lemma holds."
         ],
@@ -10190,8 +10190,8 @@
         ],
         "methods": [
           "Bayesian mechanics of particular partitions (free energy principle) — Particular partitions are used to analyze how slow phylogenetic processes constrain and are constrained by fast phenotypic processes.",
-          "Two coupled random dynamical systems linked by a renormalisation group — Phylogenetic and phenotypic processes are modelled as two random dynamical systems coupled via renormalisation-group reduction and grouping operators.",
-          "Variational recipe: Bayesian filtering plus stochastic gradient descent — A four-step protocol samples particles, finds least-action paths by generalised Bayesian filtering, scores the free-energy path integral, and updates parameters.",
+          "Two coupled random dynamical systems linked by a renormalization group — Phylogenetic and phenotypic processes are modeled as two random dynamical systems coupled via renormalization-group reduction and grouping operators.",
+          "Variational recipe: Bayesian filtering plus stochastic gradient descent — A four-step protocol samples particles, finds least-action paths by generalized Bayesian filtering, scores the free-energy path integral, and updates parameters.",
           "Numerical simulation of synaptic selection in a single neuron — A single dendrite with 20 synapses over five segments was simulated over 64 cycles, with synapses eliminated via Bayesian model reduction on synaptic precision."
         ],
         "related_software": [],
@@ -11311,7 +11311,7 @@
       }
     },
     "Friedman2024FederatedInferenceBeliefSharing036": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2024_FederatedInference/full_text.md",
@@ -11412,9 +11412,9 @@
           "privacy-preserving inference"
         ],
         "methods": [
-          "Numerical simulations of language generation, acquisition and emergence — Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimising variational free energy over states, parameters and structure.",
+          "Numerical simulations of language generation, acquisition and emergence — Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimizing variational free energy over states, parameters and structure.",
           "Discrete-state generative model of three sentinels observing a subject — Three agents with complementary views share a model with location, proximity, pose and gaze factors, four visual, one proprioceptive and three auditory modalities.",
-          "With/without-communication comparison via zero-precision auditory — Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognise auditory cues.",
+          "With/without-communication comparison via zero-precision auditory — Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognize auditory cues.",
           "Active learning of Dirichlet counts and structure learning — Language acquisition uses accumulation of Dirichlet counts; emergence uses structure learning updating priors over Dirichlet counts with Bayesian model reduction.",
           "SPM Matlab routines (spm_MDP_VB_XXX.m) for belief updating — Generic belief updates were implemented with standard SPM academic software routines."
         ],
@@ -12340,7 +12340,7 @@
       }
     },
     "Friedman2024WritingCurioCardsNFT044": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2024_CurioCards/full_text.md",
@@ -12437,7 +12437,7 @@
           "art history"
         ],
         "methods": [
-          "Catalogue table of all 30 Curio Cards with on-chain metadata — Lists each card's artist, title, timestamp, medium, chain, contract address, token ID and edition size.",
+          "Catalog table of all 30 Curio Cards with on-chain metadata — Lists each card's artist, title, timestamp, medium, chain, contract address, token ID and edition size.",
           "Provenance analysis of Curio Cards' technical firsts on Ethereum — Traces the project's place in NFT history, including its launch as the first art NFT project on Ethereum on 9 May 2017, its mixed-media physical and animated works, and its citation in the original ERC-721 standard."
         ],
         "related_software": [],
@@ -13592,7 +13592,7 @@
       }
     },
     "Friedman2025ComputationalComplexityEnergeticsAnt011": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_AntStackComplexity/full_text.md",
@@ -13677,8 +13677,8 @@
           "In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.",
           "In the energy model, biological sparsity allowed 16× sensory scaling (64 to 1024 channels) with constant energy consumption.",
           "AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15.",
-          "Modelled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity.",
-          "The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
+          "Modeled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity.",
+          "The modeled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
         ],
         "keywords": [
           "Ant"
@@ -13824,7 +13824,7 @@
       }
     },
     "Friedman2025ConCatEnatePilot133": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_ConCatEnate2/full_text.md",
@@ -13889,7 +13889,7 @@
           "#BEACONS",
           "#BEVCYC"
         ],
-        "implications": "Implication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
+        "implications": "Implication: The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Con-cat-enate%3A%20pilot%20overview%0A%0AShort%20overview%20of%20the%20concatenate%20amateur%20cat%20Combined%20with%20Beacons%20Bevcyc%20and%20demo%200.01%20plan%E2%80%A6%20Con-cat-enate%3A%20pilot%20overview%20is%20a%20Paper%20in%20the%20Genetics%20%26%20Biomedical%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnatePilot133.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ConCatEnatePilot133.html",
@@ -13897,18 +13897,18 @@
         },
         "platforms": {
           "bluesky": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
-          "linkedin": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nImplication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+          "linkedin": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nImplication: The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
           "mastodon": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
           "x": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html"
         },
-        "post": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nImplication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
+        "post": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nImplication: The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
         "short_post": "Con-cat-enate: pilot overview\n\nShort overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.\n\nhttps://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html",
         "summary": "Short overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain."
       },
       "structured": {
         "domain_name": "Genetics & Biomedical",
         "findings": [
-          "The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
+          "The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
           "The authors state the methods are currently handwritten and optimization is still in progress.",
           "The authors state they lack a consistent automated formula but believe they can produce a full behavior table for any requested video or activity."
         ],
@@ -14077,7 +14077,7 @@
       }
     },
     "Friedman2025EvoJumpStochasticModelingEvolutionary012": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/EvoJump",
         "full_text": "https://docxology.github.io/media/papers/2025_EvoJump/full_text.md",
@@ -14175,7 +14175,7 @@
           "fractional Brownian motion"
         ],
         "methods": [
-          "Cross-sectional 'laser plane' view of ontogeny as a stochastic process — Development is conceptualised as stochastic trajectories examined through phenotype distributions at successive timepoints.",
+          "Cross-sectional 'laser plane' view of ontogeny as a stochastic process — Development is conceptualized as stochastic trajectories examined through phenotype distributions at successive timepoints.",
           "Python package unifying OU-jump, fBM, Cox-Ingersoll-Ross and Lévy — EvoJump implements several stochastic process models for developmental trajectories behind consistent interfaces.",
           "Wavelet, copula, extreme value and regime-switching analyses of — Statistical modules apply wavelets for multi-scale patterns, copulas for dependence, EVT for rare events and regime-switching for phase detection.",
           "Validation via synthetic data, analytical solutions and integration — Each process model and statistical method is checked with synthetic data of known parameters, analytical solutions where available, and end-to-end tests.",
@@ -14761,7 +14761,7 @@
       }
     },
     "Friedman2025ResNeiSolutionDesignDocument019": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_ResNei/full_text.md",
@@ -14852,7 +14852,7 @@
           "Action-Intention interaction model (no predictive intent inference yet) — Design treats explicit user actions (uploading, annotating, opening a concept map) as signals of research direction; the document states intent is not yet inferred predictively.",
           "Knowledge graph of Conceptual Nexus Models (Research Discovery Engine) — The proposed core engine builds a knowledge graph structured as Conceptual Nexus Models, modular representations of connected ideas from a research corpus.",
           "Proposed full-stack architecture (PDF.js, ElasticSearch, graph DB — Specifies frontend/backend components including PDF.js and LaTeX rendering, NLP document processing, ElasticSearch indexing, a graph database, and Docker/CI deployment.",
-          "Assumptions and harms/risks/amelioration tables — Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalisation of less-cited research) with proposed mitigations.",
+          "Assumptions and harms/risks/amelioration tables — Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalization of less-cited research) with proposed mitigations.",
           "Neuro-informed cognitive load design principles — Applies progressive disclosure, contextual cues, fault tolerance (undo/redo, version history), and adaptive complexity, referencing a neuroscience-informed UX table."
         ],
         "related_software": [],
@@ -14995,7 +14995,7 @@
       }
     },
     "Friedman2025SynthesisAgentNiche021": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/mhh",
         "full_text": "https://docxology.github.io/media/papers/2025_AgentAndNiche/full_text.md",
@@ -15070,7 +15070,7 @@
         "findings": [
           "The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.",
           "It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate.",
-          "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems."
+          "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modeling systems."
         ],
         "keywords": [],
         "methods": [
@@ -15097,7 +15097,7 @@
       }
     },
     "Friedman2025SystemsProcessesActiveInference022": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_SystemsProcesses/full_text.md",
@@ -15159,7 +15159,7 @@
         "hashtags": [
           "#MediaTeaching"
         ],
-        "implications": "Implication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
+        "implications": "Implication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Systems%20Processes%2C%20Active%20Inference%2C%20and%20Beyond%0A%0ASlides%20for%20a%20session%20at%20%22Enduring%20Patterns%2C%20Emerging%20Futures%3A%20Celebrating%20Dr%20Len%20Troncale%22%2C%20an%20online%20event%20in%20September%202025.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SystemsProcessesActiveInference022.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SystemsProcessesActiveInference022.html",
@@ -15167,18 +15167,18 @@
         },
         "platforms": {
           "bluesky": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nhttps://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
-          "linkedin": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
+          "linkedin": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
           "mastodon": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
           "x": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nhttps://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html"
         },
-        "post": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
+        "post": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
         "short_post": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nhttps://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
         "summary": "Slides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025."
       },
       "structured": {
         "domain_name": "Media & Teaching",
         "findings": [
-          "The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
+          "The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.",
           "The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view."
         ],
         "keywords": [],
@@ -15206,7 +15206,7 @@
       }
     },
     "Friedman2025TemporalDepthCoherentSelf023": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2025_TemporalDepth/full_text.md",
@@ -15307,7 +15307,7 @@
         ],
         "methods": [
           "Framework combining FEP, nonlinear dynamics, clinical and neurobiology — The authors build a model of dissociation by combining a first-principles (FEP/TAME) perspective with dynamical systems, clinical and neurobiological perspectives.",
-          "Self modelled as a hierarchical component of the — Using TAME and the Free Energy Principle, the Self is defined as part of a generative model with a Core Self and peripheral layers bounded by informational Markov blankets.",
+          "Self modeled as a hierarchical component of the — Using TAME and the Free Energy Principle, the Self is defined as part of a generative model with a Core Self and peripheral layers bounded by informational Markov blankets.",
           "Attractor-landscape and phase-transition description of Self regimes — Health is cast as a point-attractor regime ('I am me'), with trauma potentially causing a phase transition to unstable or chaotic regimes.",
           "Literature analysis of co-occurring temporal depth collapse and — Lacking an experimental design for humans, the authors rely on published literature showing co-occurrence as indirect illustration of the thesis."
         ],
@@ -16081,7 +16081,7 @@
       }
     },
     "Friedman2026ActiveComputeference257": {
-      "generated_at": "2026-12-15T18:46:47Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/active-computeference",
         "full_text": "https://docxology.github.io/media/papers/2026_ActiveComputeference/full_text.md",
@@ -16158,7 +16158,8 @@
         "domain_name": "Computational",
         "findings": [
           "The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.",
-          "The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.",
+          "Integrating over each shared rate in the 60-rate product makes the pair of observations at that coordinate dependent.",
+          "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
           "In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748."
         ],
         "keywords": [
@@ -16169,10 +16170,10 @@
           "reproducibility"
         ],
         "methods": [
-          "Source admission and audit of a declared GNN portfolio — Source admission and audit of a declared GNN portfolio: 30 ComputingStackComponentModel bundles, each pairing a GNN document, exact sidecar, supported family adapter, observation contract and parameter axes, with five evidence classes (native semantics, source notation, projection/composition, retained assessment, execution custody) kept separate.",
-          "Executable analytic evaluation of the admitted laws — Executable analytic evaluation of the admitted laws - scalar and contextual Beta-Bernoulli rates, Gaussian mean, categorical HMM, scalar linear-Gaussian state space, and controlled categorical policy scoring - against independent references (exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning, bounded policy sums).",
-          "Joint composition through a versioned frontend — Joint composition through a versioned frontend: a 60-rate independent product at two observation indices, a finite shared-regime selector with posterior weights, canonical max-centred log-weight probabilities, and separate Float64 projection-availability checks.",
-          "Witnessed validation and qualification — Witnessed validation and qualification: 496 calls with 393 completed results and 103 expected refusals against 5,071 scalar entries, a dedicated-VM assessment of 30 profiles and 5 cross-layer compositions, and a TCP-retransmission replication with fixed forecast, Brier score and per-topology error limits."
+          "Observation contracts across the computer stack — Links observations to executable GNN models in 30 bundles covering hardware, operating systems, runtimes, and services.",
+          "Independent analytic references — Uses exact Beta conditioning, enumeration of hidden Markov model paths, and Gaussian conditioning as independent checks.",
+          "Joint specifications — Compares two dependence structures, including a product with 60 rates and 120 observation slots.",
+          "Validation against mathematical references — Checks production responses against independent calculations on the specified inputs."
         ],
         "related_software": [],
         "type": "Paper"
@@ -16193,7 +16194,7 @@
       }
     },
     "Friedman2026ActiveFractalRabbitSyntheticBenchmark195": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/active_fractal_rabbit",
         "full_text": "https://docxology.github.io/media/papers/2026_ActiveFractalRabbit/full_text.md",
@@ -16285,7 +16286,7 @@
         ],
         "methods": [
           "Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator — The headline lane uses a deterministic synthetic FractalRabbit-format fixture; a separate lane runs the pinned open-source NSA FractalRabbit software.",
-          "Discrete POMDP generative model over grid cells with — Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
+          "Discrete POMDP generative model over grid cells with — Waypoints are discretized into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
           "Matched-information comparison of 14 predictors incl. HMM, particle — Temporal, Markov, sequence, state-space, neural, latent-state and active inference predictors are scored on held-out next-cell log-loss under matched information sets.",
           "Soft-vs-hard marginalization protocol under a K-ary symmetric noisy — Soft belief, hard MAP and observed-Markov predictors share transition, emission and priors, differing only in marginalize-versus-commit, across emission flip probabilities.",
           "Traveller-clustered bootstrap with Holm and Benjamini-Hochberg — Paired loss differences use traveller-clustered bootstrap intervals (B = 2000) with Holm-Bonferroni primary and BH secondary correction."
@@ -17006,6 +17007,116 @@
         "domain_name": "Active Inference",
         "num": 199,
         "title": "Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
+    "Friedman2026ActiveInferenceSkills263": {
+      "generated_at": "2026-12-15T22:47:15Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+        "full_text": "https://docxology.github.io/media/papers/2026_ActiveInferenceSkills/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveInferenceSkills",
+        "pdf": "https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content",
+        "pdf_source": "remote",
+        "software_page": "software/activeinferenceinstitute--aii-active-inference-skills.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_ActiveInferenceSkills/images/cover.webp",
+          "papers/2026_ActiveInferenceSkills/images/highlight-1.webp",
+          "papers/2026_ActiveInferenceSkills/images/highlight-2.webp",
+          "papers/2026_ActiveInferenceSkills/images/highlight-3.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Active Inference Skills",
+          "caption": "Cover page",
+          "path": "papers/2026_ActiveInferenceSkills/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Page 2 of Active Inference Skills",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2026_ActiveInferenceSkills/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 14 of Active Inference Skills",
+            "caption": "Page screenshot · page 14",
+            "path": "papers/2026_ActiveInferenceSkills/images/highlight-2.webp",
+            "source_page": 14
+          },
+          {
+            "alt": "Page 28 of Active Inference Skills",
+            "caption": "Page screenshot · page 28",
+            "path": "papers/2026_ActiveInferenceSkills/images/highlight-3.webp",
+            "source_page": 28
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_ActiveInferenceSkills/images/cover.webp": "Cover page of Active Inference Skills",
+          "papers/2026_ActiveInferenceSkills/images/highlight-1.webp": "Page 2 of Active Inference Skills",
+          "papers/2026_ActiveInferenceSkills/images/highlight-2.webp": "Page 14 of Active Inference Skills",
+          "papers/2026_ActiveInferenceSkills/images/highlight-3.webp": "Page 28 of Active Inference Skills"
+        },
+        "hashtags": [
+          "#ActiveInference",
+          "#AgentSkills",
+          "#ScientificReproducibility",
+          "#ModelAudit"
+        ],
+        "implications": "Implication: The four packs contain 43 skills and 56 reference modules.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20Skills%0A%0AActive%20Inference%20Skills%20connects%20modeling%20tasks%20to%20the%20software%2C%20inputs%2C%20and%20checks%20required%20to%20perform%20them.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Faii-active-inference-skills",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html",
+          "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20Skills%0A%0AActive%20Inference%20Skills%20connects%20modeling%20tasks%20to%20the%20software%2C%20inputs%2C%20and%20checks%20required%20to%20perform%20them.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Faii-active-inference-skills"
+        },
+        "platforms": {
+          "bluesky": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nhttps://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+          "linkedin": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.\n\nImplication: The four packs contain 43 skills and 56 reference modules.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nCode: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+          "mastodon": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nCode: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+          "x": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html"
+        },
+        "post": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.\n\nImplication: The four packs contain 43 skills and 56 reference modules.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nCode: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+        "short_post": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nhttps://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+        "summary": "Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports."
+      },
+      "structured": {
+        "domain_name": "Active Inference",
+        "findings": [
+          "The four packs contain 43 skills and 56 reference modules.",
+          "The author reports that all 38 retained checks passed their stated criteria. Those checks covered 31 of the 43 skills.",
+          "In the maze example, averaging by maze gives a success rate of 65%. Pooling the individual trials gives 75% because some mazes contributed more trials."
+        ],
+        "keywords": [
+          "active inference",
+          "agent skills",
+          "scientific reproducibility",
+          "model audit"
+        ],
+        "methods": [
+          "Skill selection and prerequisites — The finder ranks task descriptions and aliases against a query. Exporting a skill also includes its prerequisites, such as validating a model before comparing inference engines.",
+          "Replaying a recorded check — A reviewer recovers a specific input and source revision, checks the input digest, and compares the output and a control against the original criterion.",
+          "Comparing success rates — A worked example compares equal weights per maze with equal weights per trial, then repeats the calculation with equal trial counts."
+        ],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026ActiveInferenceSkills263",
+        "doi": "10.5281/zenodo.25216383",
+        "doi_url": "https://doi.org/10.5281/zenodo.25216383",
+        "domain_name": "Active Inference",
+        "num": 263,
+        "title": "Active Inference Skills",
         "type": "Paper",
         "venue": "Zenodo",
         "year": 2026
@@ -17985,7 +18096,7 @@
       }
     },
     "Friedman2026BeeStackEvidenceTypedScaffold125": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/BeeStack",
         "full_text": "https://docxology.github.io/media/papers/2026_BeeStack/full_text.md",
@@ -18070,7 +18181,7 @@
         "domain_name": "Computational",
         "findings": [
           "The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.",
-          "All module contract self-tests pass (rate 1.000) alongside 11 catalogued open gaps; the authors stress this is contract conformance, not biological validation.",
+          "All module contract self-tests pass (rate 1.000) alongside 11 cataloged open gaps; the authors stress this is contract conformance, not biological validation.",
           "BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.",
           "Strict swarm scenes are small scripted-pose contact scenes (3 scenes, 15 unique contact pairs); colony dynamics use reduced kernels with 50 agents representing 20,000 workers.",
           "The authors state the results do not show BeeStack can yet predict colony survival, pesticide response, full dance-language use, or field foraging success."
@@ -18463,7 +18574,7 @@
       }
     },
     "Friedman2026BlueLineStewardshipInstrument221": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/blue_line",
         "full_text": "https://docxology.github.io/media/papers/2026_BlueLine/full_text.md",
@@ -18562,7 +18673,7 @@
           "Versioned registry of twelve commitments with SHA-256 digest pinning — Commitments are frozen records (id, title, wire, tags, required care signals, kind) whose sorted canonical form is hashed and pinned in every reading.",
           "Staged, fail-closed intake normalization of declared files — Declared files are normalized; malformed tags or undated signals are set aside as intake notes rather than causing crashes or invented values.",
           "Freshness-window evaluation into MAINTAINED / NEEDS_ATTENTION / STALE — Required signals of tag-matched commitments are compared with signals declared within a freshness window (180 days by default) to assign a verdict.",
-          "Formal definition of readings, commitments and fresh sets — A reading is formalised as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
+          "Formal definition of readings, commitments and fresh sets — A reading is formalized as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
           "Worked examples: maintained quarter, stale repository, unmatched scan — Three illustrative declared files show the verdicts the instrument returns; these are examples, not an empirical evaluation."
         ],
         "related_software": [],
@@ -19314,7 +19425,7 @@
       }
     },
     "Friedman2026CogSecSkillsMultiharnessAgenticSkills174": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/CogSecSkills",
         "full_text": "https://docxology.github.io/media/papers/2026_CogSecSkills/full_text.md",
@@ -19379,7 +19490,7 @@
           "#AgenticAI",
           "#IntelligenceAnalysis"
         ],
-        "implications": "Implication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+        "implications": "Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=CogSecSkills%3A%20Multiharness%20Agentic%20Skills%20for%20Cognitive%20Security%0A%0AA%20defensive%2C%20educational%2C%20harness-neutral%20library%20of%20100%20agentic%20tool-use%20skills%20for%20Cognitive%20Security%20and%20analytic%20tradecraft%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
@@ -19387,18 +19498,18 @@
         },
         "platforms": {
           "bluesky": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
-          "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+          "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
           "mastodon": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex,…\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
           "x": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
         },
-        "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+        "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
         "short_post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
         "summary": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance."
       },
       "structured": {
         "domain_name": "Cognitive Security",
         "findings": [
-          "The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+          "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
           "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
           "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
           "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
@@ -19414,7 +19525,7 @@
           "multiharness skills"
         ],
         "methods": [
-          "Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
+          "Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalog registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
           "Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.",
           "Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.",
           "Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.",
@@ -19914,7 +20025,7 @@
       }
     },
     "Friedman2026ConvergenceAnalysisGradientDescent121": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/template_code_project",
         "full_text": "https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/full_text.md",
@@ -19979,7 +20090,7 @@
           "#GradientDescent",
           "#ConvergenceAnalysis"
         ],
-        "implications": "Implication: Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.",
+        "implications": "Implication: Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Convergence%20Analysis%20of%20Gradient%20Descent%20Optimization%0A%0AThis%20paper%20presents%20a%20convergence%20study%20of%20fixed-step%20gradient%20descent%20on%20a%20convex%20quadratic%2C%20framed%20as%20the%20computational%20exemplar%20of%20the%20Research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ConvergenceAnalysisGradientDescent121.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ConvergenceAnalysisGradientDescent121.html",
@@ -19987,22 +20098,22 @@
         },
         "platforms": {
           "bluesky": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html",
-          "linkedin": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model. The build chain exercises template infrastructure end-to-end: scientific helpers (infrastructure.scientific.stability, infrastructure.scientific.benchmarking), validation, rendering (infrastructure/rendering/pdf_renderer.py), and reporting.\n\nImplication: Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
+          "linkedin": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model. The build chain exercises template infrastructure end-to-end: scientific helpers (infrastructure.scientific.stability, infrastructure.scientific.benchmarking), validation, rendering (infrastructure/rendering/pdf_renderer.py), and reporting.\n\nImplication: Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
           "mastodon": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
           "x": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar…\n\nhttps://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html"
         },
-        "post": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model.\n\nImplication: Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
+        "post": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model.\n\nImplication: Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html\n\nCode: https://github.com/docxology/template_code_project",
         "short_post": "Convergence Analysis of Gradient Descent Optimization\n\nThis paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html",
         "summary": "This paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\\alpha = 0.25$ to $\\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model. The build chain exercises template infrastructure end-to-end: scientific helpers (infrastructure.scientific.stability, infrastructure.scientific.benchmarking), validation, rendering (infrastructure/rendering/pdf_renderer.py), and reporting."
       },
       "structured": {
         "domain_name": "Computational",
         "findings": [
-          "Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.",
-          "α=1.0 reached the optimum in one iteration for this unit-Hessian problem, the fastest configuration.",
-          "The paper reports a stability boundary at α=2: α<2 converges and α≥2 diverges for the unit-Hessian problem.",
-          "In the dimensional benchmark, iterations to convergence rose only modestly (219 to 238) across two decades of dimension.",
-          "The author states the scientific claims are textbook material and the non-standard contribution is procedural (config-driven figures, CSV and manuscript numbers)."
+          "Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.",
+          "At α = 1.0 the optimizer reached the minimum in one update.",
+          "A nonzero error contracts for 0 < α < 2, oscillates without decay at α = 2, and grows for α > 2.",
+          "The similar iteration counts across dimensions reflect a contraction factor of 0.9 for the identity-Hessian benchmark.",
+          "A shared configuration drives the experiment, figures, CSV exports, and manuscript values."
         ],
         "keywords": [
           "optimization algorithms",
@@ -20015,10 +20126,10 @@
         ],
         "methods": [
           "Fixed-step gradient descent on a 1-D convex quadratic (A=1, b=1) — Runs fixed-step gradient descent on f(x)=½xᵀAx−bᵀx with A=[1], b=[1], analytic optimum x*=1, f(x*)=−0.5.",
-          "Six-point step-size grid from α=0.01 to α=2.5 — Sweeps six fixed step sizes spanning conservative, near-optimal, aggressive and divergent regimes, with a gradient-norm tolerance and iteration cap.",
+          "Four fixed step sizes from α = 0.25 to α = 2.5 — Tests four step sizes spanning the contracting and divergent regimes of the unit-Hessian example.",
           "Comparison to scalar contraction factor ρ(α)=|1−α| — Relates empirical iteration counts and error decay to the contraction factor of the linear error recurrence for the unit-Hessian case.",
-          "Stability grid (8 starts × 6 step sizes) — Evaluates accuracy over 48 start/step-size combinations and separately times gradient_descent() on identity-Hessian quadratics of increasing dimension.",
-          "Zero-mock test suite with ≥90% coverage gate and — Tests src/ without mocks under a CI coverage gate; results are injected into the manuscript from the analysis CSV via placeholders."
+          "Nine stability evaluations — Crosses three starting points with three step sizes to measure sensitivity to initial conditions.",
+          "Statement coverage gate — Requires at least 90% statement coverage for the project source in continuous integration."
         ],
         "related_software": [
           "docxology/template_code_project"
@@ -20396,7 +20507,7 @@
       }
     },
     "Friedman2026DataDescriptorTemplateSchema192": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/template_data_descriptor",
         "full_text": "https://docxology.github.io/media/papers/2026_DataDescriptorTemplate/full_text.md",
@@ -20481,7 +20592,7 @@
         "domain_name": "Computational",
         "findings": [
           "The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.",
-          "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised.",
+          "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalized.",
           "The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.",
           "The work explicitly makes no scientific claim about the synthetic data; claims are limited to how to describe and release a dataset."
         ],
@@ -21005,7 +21116,7 @@
       }
     },
     "Friedman2026DomainLanguageSpecifyingControlled182": {
-      "generated_at": "2026-12-13T23:22:39Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/template_methods_paper",
         "full_text": "https://docxology.github.io/media/papers/2026_DomainLanguageSpecifying/full_text.md",
@@ -21093,7 +21204,7 @@
           "Live recompilation of each example method produced identical plan hashes, and a 3-record demonstration provenance hash-chain verified.",
           "The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.",
           "Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.",
-          "The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain."
+          "Sensor calibration used the existing vocabulary without introducing a new step kind or execution target."
         ],
         "keywords": [
           "methods paper",
@@ -21108,7 +21219,7 @@
           "Dimensional-safety unit system (Quantity/Dimension) — Each quantity resolves to a controlled unit table and combining quantities of different dimensions raises an error at construction rather than at the bench.",
           "Four staged validation gates with short-circuit — Structural, semantic, plan (acyclicity) and target-compatibility gates run in fixed order, returning early if the first two fail.",
           "Deterministic compilation via Kahn's algorithm and SHA-256 plan hash — Validated steps are topologically scheduled with an explicit ascending step_id tie-break and the canonical JSON plan is hashed with SHA-256.",
-          "Two worked example methods and zero-mock test suite — Demonstrates the DSL on a wet-lab PBS preparation and an automated sensor-calibration sweep, tested without mocks under a 90% coverage gate."
+          "Two worked procedures — Compares a manual bench preparation with a sensor calibration that combines automation and human sign-off."
         ],
         "related_software": [
           "docxology/template_methods_paper"
@@ -21362,7 +21473,7 @@
       }
     },
     "Friedman2026DynamicAttentionalAgentsFocused111": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": null,
@@ -21457,7 +21568,7 @@
         ],
         "methods": [
           "Three-level hierarchical Active Inference model of focused attention — Models FA meditation as a predictive-processing system grounded in the Free Energy Principle and the Neuronal Packet Hypothesis.",
-          "Thoughtseed agents as transient Markov blankets coupled to — Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.",
+          "Thoughtseed agents coupled to attentional networks — Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.",
           "Simulation sweep over biologically plausible parameters — Runs simulations across biologically plausible parameter ranges to compare expert and novice meditators."
         ],
         "related_software": [],
@@ -21606,7 +21717,7 @@
       }
     },
     "Friedman2026EditorialQualityAtScale122": {
-      "generated_at": "2026-12-15T13:52:22Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/template_prose_project",
         "full_text": "https://docxology.github.io/media/papers/2026_EditorialQualityAt/full_text.md",
@@ -21691,7 +21802,7 @@
         "domain_name": "Computational",
         "findings": [
           "The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.",
-          "On the bundled manuscript, the run analysed 8 files totalling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
+          "On the bundled manuscript, the run analyzed 8 files totaling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
           "Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).",
           "The stated contribution is architectural: a reusable prose-quality module any template project can opt into, plus a minimal configurable exemplar."
         ],
@@ -21703,7 +21814,7 @@
           "manuscript quality"
         ],
         "methods": [
-          "Five-stage pure-function pipeline: read, analyse, cross-check — template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.",
+          "Five-stage pure-function pipeline: read, analyze, cross-check — template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.",
           "Readability metrics: Flesch Reading Ease, Flesch-Kincaid grade, Gunning — Per-file metrics are computed with textbook readability formulae over a vowel-group syllable heuristic.",
           "Heuristic quality flags: passive voice, hedge density, citation — A quality analyser flags passive-voice candidates, hedge words, Pandoc [@key] citation density, and long sentences.",
           "Citation-key cross-check against references.bib with configurable policy — Every cited key is matched against the BibTeX file, with fail_on_missing / fail_on_unused settings in config.yaml.",
@@ -21730,12 +21841,12 @@
       }
     },
     "Friedman2026EntoLinguisticsLanguageAmbiguity109": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/ento_linguistics",
         "full_text": "https://docxology.github.io/media/papers/2026_EntoLinguistics/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EntoLinguistics",
-        "pdf": "https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf",
+        "pdf": "https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_manuscript.pdf",
         "pdf_source": "local",
         "software_page": "software/docxology--ento_linguistics.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html"
@@ -21795,7 +21906,7 @@
           "#LanguageAnalysis",
           "#DiscourseAnalysis"
         ],
-        "implications": "Implication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.",
+        "implications": "Implication: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Ento-Linguistics%3A%20Language%2C%20Ambiguity%2C%20and%20Scientific%20Communication%20in%20Entomology%0A%0AEnto-Linguistics%20v1.3.1%20is%20a%20corpus-custody%20patch%20to%20the%20v1.3.0%20complexity%20edition.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntoLinguisticsLanguageAmbiguity109.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntoLinguisticsLanguageAmbiguity109.html",
@@ -21803,22 +21914,22 @@
         },
         "platforms": {
           "bluesky": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nhttps://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html",
-          "linkedin": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports. Six overlapping terminology domains and four source layers retain their descriptive scope; fixed-margin comparisons and heuristic entropy/CACE measures remain distinct from biological interactions, validated meaning or causal reader effects.\n\nImplication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
+          "linkedin": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports. Six overlapping terminology domains and four source layers retain their descriptive scope; fixed-margin comparisons and heuristic entropy/CACE measures remain distinct from biological interactions, validated meaning or causal reader effects.\n\nImplication: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
           "mastodon": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
           "x": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nhttps://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html"
         },
-        "post": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports.\n\nImplication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
+        "post": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports.\n\nImplication: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html\n\nCode: https://github.com/docxology/ento_linguistics",
         "short_post": "Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology\n\nEnto-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.\n\nhttps://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html",
         "summary": "Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports. Six overlapping terminology domains and four source layers retain their descriptive scope; fixed-margin comparisons and heuristic entropy/CACE measures remain distinct from biological interactions, validated meaning or causal reader effects."
       },
       "structured": {
         "domain_name": "Entomology",
         "findings": [
-          "The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.",
-          "Terminology networks are strongly modular with cross-domain bridging, most prominently in Power and Labor, which has 43 bridging terms.",
-          "16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.",
-          "Economics terms have the highest mean semantic entropy (1.21 bits) of all domains despite having zero bridging terms.",
-          "CACE scoring of the \"slave\" to \"host worker\" reform shows aggregate scores rising from 0.38 to 0.81."
+          "The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.",
+          "The six predefined concept categories shared vocabulary across fifteen relationships.",
+          "Multiple labels applied to 11.9% of assigned terms. This percentage measures overlap in classification.",
+          "The selected-term graph had fewer edges and lower clustering than the randomized reference.",
+          "The proposed CACE scores still need validation against independent human judgments."
         ],
         "keywords": [
           "entomology",
@@ -21836,10 +21947,10 @@
           "representation sensitivity"
         ],
         "methods": [
-          "Corpus of 369 entomology publications mined from PubMed and arXiv — Literature-mining classes queried PubMed (ants/eusocial/colony terms) and arXiv q-bio, then deduplicated and quality-filtered the records.",
-          "Seed-expansion term extraction into six Ento-Linguistic domains — Tokens matched to domain seed lexicons (e.g. Power & Labor, Kin & Relatedness, Economics) are extended to co-occurring tokens in a 3-token window.",
-          "Semantic entropy of terms via k-means over TF-IDF usage contexts — Ambiguity of each sufficiently attested term is scored as Shannon entropy (bits) over clustered usage contexts.",
-          "Six-layer deterministic analysis pipeline including networks and CACE — Layers cover extraction, entropy, domain statistics, conceptual networks/centrality, rhetorical scoring, and CACE meta-standard evaluation."
+          "Identification of the abstract corpus — The main analysis uses the 7,599 abstracts that could be linked to their sources. Ten unmatched strings were excluded.",
+          "Separate document and concept networks — Distinguishes term co-occurrence in documents from vocabulary overlap among six predefined categories.",
+          "Sentence-context analysis — Uses TF-IDF clustering and Shannon entropy to describe how terms appear across sentence contexts.",
+          "Fixed-margin network comparison — Compares the selected-term network with a randomized reference that preserves the incidence margins."
         ],
         "related_software": [],
         "type": "Paper"
@@ -23856,7 +23967,7 @@
       }
     },
     "Friedman2026IntroductionBiologyGenerativeApproach117": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/biology_textbook",
         "full_text": "https://docxology.github.io/media/papers/2026_BiologyTextbook/full_text.md",
@@ -23950,8 +24061,8 @@
         "methods": [
           "Generation from version-controlled Markdown, tested Python, and Mermaid — The open textbook is built from Markdown manuscript sources, tested Python modules, programmatically generated figures and rendered Mermaid diagrams.",
           "Python modules for models such as Michaelis-Menten and Hodgkin-Huxley — Each quantitative model introduced in a chapter exists as a working module in the codebase, used to generate figures.",
-          "Manifest-driven organisation from manuscript/config.yaml — Navigation, scope tables and appendix ordering are generated from a single config.yaml manifest so they stay aligned with the rendered table of contents.",
-          "Five Big Ideas mapped to AAAS Vision and Change core concepts — The book organises recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts."
+          "Manifest-driven organization from manuscript/config.yaml — Navigation, scope tables and appendix ordering are generated from a single config.yaml manifest so they stay aligned with the rendered table of contents.",
+          "Five Big Ideas mapped to AAAS Vision and Change core concepts — The book organizes recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts."
         ],
         "related_software": [
           "docxology/biology_textbook"
@@ -24077,7 +24188,7 @@
       }
     },
     "Friedman2026JevPracticeComposablePython219": {
-      "generated_at": "2026-12-15T13:52:22Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/daf-jev",
         "full_text": "https://docxology.github.io/media/papers/2026_JevPractice/full_text.md",
@@ -24162,10 +24273,10 @@
         "domain_name": "Computational",
         "findings": [
           "Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.",
-          "At the widest batch width the sequential strategy used 4.22 times the tokens of the batched call, so batching was both faster and cheaper.",
+          "At the widest batch width, sequential calls used 4.22 times as many tokens as the batched call. The ratio measures token use.",
           "End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).",
-          "Under a self-consistency proxy, the calibration benchmark reported ECE 0.0730 and Brier 0.0252; the author notes this shows consistency with proxy labels, not correctness about the world.",
-          "The unit test suite reached 93.08 measured coverage."
+          "Against proxy labels, the choice benchmark reported an expected calibration error of 0.0730 and a Brier score of 0.0252.",
+          "The paper reports software coverage of 92.95% for the retained verification inputs."
         ],
         "keywords": [
           "decision-models",
@@ -24176,11 +24287,11 @@
           "selective-prediction"
         ],
         "methods": [
-          "daf-jev layered Python client for the System One endpoint — Implements typed builders (noul, choice, score), sync/async clients with a pure retry policy, and a typed exception hierarchy over one HTTP endpoint.",
-          "Pure-function decision patterns and a concurrent batch Evaluator — composite_score, confidence_gate, and route/pick turn typed answers into decisions locally; the Evaluator runs a fixed question set over many states without aborting on failures.",
+          "Typed decision clients and provider adapters — Combines typed clients and pure composition with adapters for local models, hosted endpoints, constrained generation, and supervised references.",
+          "Grouped evaluation and decision policies — Supports grouped evaluation, policy selection on validation data, cost-aware cascade replay, and per-attempt accounting.",
           "Live-API batching benchmark at batch widths 5, 10, and 20 — Compares one batched call against sequential single-question calls on the jev-latest model, recording wall time and token totals.",
           "Self-consistency calibration benchmark (6 states × 5 repeats) — Scores choice answers against the modal choice across repeats and noul answers by pairwise stability, computing ECE and Brier score without external ground truth.",
-          "No-mock test suite and hash-manifested documentation snapshot — Unit tests drive the real transport against a local HTTP server; model claims are grounded in a 108-page hashed snapshot of the vendor documentation."
+          "Scoring against independent labels — Distinguishes scores based on independent labels from the concentration of predictions and agreement across repeated responses."
         ],
         "related_software": [],
         "type": "Paper"
@@ -24321,7 +24432,7 @@
       }
     },
     "Friedman2026LineSetHoldingInstruments201": {
-      "generated_at": "2026-12-14T19:31:52Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/line_set",
         "full_text": "https://docxology.github.io/media/papers/2026_LineSet/full_text.md",
@@ -24339,25 +24450,25 @@
           "papers/2026_LineSet/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of The Line Set: Holding Instruments Apart",
+          "alt": "Cover page of The Line Set: The Collected Volume",
           "caption": "Cover page",
           "path": "papers/2026_LineSet/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of The Line Set: Holding Instruments Apart",
+            "alt": "Page 2 of The Line Set: The Collected Volume",
             "caption": "Page screenshot · page 2",
             "path": "papers/2026_LineSet/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 124 of The Line Set: Holding Instruments Apart",
+            "alt": "Page 124 of The Line Set: The Collected Volume",
             "caption": "Page screenshot · page 124",
             "path": "papers/2026_LineSet/images/highlight-2.webp",
             "source_page": 124
           },
           {
-            "alt": "Page 248 of The Line Set: Holding Instruments Apart",
+            "alt": "Page 248 of The Line Set: The Collected Volume",
             "caption": "Page screenshot · page 248",
             "path": "papers/2026_LineSet/images/highlight-3.webp",
             "source_page": 248
@@ -24367,10 +24478,10 @@
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_LineSet/images/cover.webp": "Cover page of The Line Set: Holding Instruments Apart",
-          "papers/2026_LineSet/images/highlight-1.webp": "Page 2 of The Line Set: Holding Instruments Apart",
-          "papers/2026_LineSet/images/highlight-2.webp": "Page 124 of The Line Set: Holding Instruments Apart",
-          "papers/2026_LineSet/images/highlight-3.webp": "Page 248 of The Line Set: Holding Instruments Apart"
+          "papers/2026_LineSet/images/cover.webp": "Cover page of The Line Set: The Collected Volume",
+          "papers/2026_LineSet/images/highlight-1.webp": "Page 2 of The Line Set: The Collected Volume",
+          "papers/2026_LineSet/images/highlight-2.webp": "Page 124 of The Line Set: The Collected Volume",
+          "papers/2026_LineSet/images/highlight-3.webp": "Page 248 of The Line Set: The Collected Volume"
         },
         "hashtags": [
           "#Computational",
@@ -24380,19 +24491,19 @@
         ],
         "implications": "Implication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.",
         "intents": {
-          "bluesky": "https://bsky.app/intent/compose?text=The%20Line%20Set%3A%20Holding%20Instruments%20Apart%0A%0AThe%20selected%20deposit%20is%20a%20248-page%20collected%20volume%20whose%20cover%20names%20nine%20works%3B%20the%20canonical%20registry%20citation%20remains%20The%20Line%20Set%3A%20Holding%20Instruments%20Apart.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html",
+          "bluesky": "https://bsky.app/intent/compose?text=The%20Line%20Set%3A%20The%20Collected%20Volume%0A%0AThe%20selected%20248-page%20manuscript%20collects%20nine%20works.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fline_set",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html",
-          "x": "https://twitter.com/intent/tweet?text=The%20Line%20Set%3A%20Holding%20Instruments%20Apart%0A%0AThe%20selected%20deposit%20is%20a%20248-page%20collected%20volume%20whose%20cover%20names%20nine%20works%3B%20the%20canonical%20registry%20citation%20remains%20The%20Line%20Set%3A%20Holding%20Instruments%20Apart.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html"
+          "x": "https://twitter.com/intent/tweet?text=The%20Line%20Set%3A%20The%20Collected%20Volume%0A%0AThe%20selected%20248-page%20manuscript%20collects%20nine%20works.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fline_set"
         },
         "platforms": {
-          "bluesky": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html",
-          "linkedin": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
-          "mastodon": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
-          "x": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding…\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html"
+          "bluesky": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nhttps://github.com/docxology/line_set",
+          "linkedin": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
+          "mastodon": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
+          "x": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nhttps://github.com/docxology/line_set"
         },
-        "post": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
-        "short_post": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html",
-        "summary": "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries."
+        "post": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
+        "short_post": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nhttps://github.com/docxology/line_set",
+        "summary": "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose."
       },
       "structured": {
         "domain_name": "Computational",
@@ -24426,14 +24537,14 @@
         "doi_url": "https://doi.org/10.5281/zenodo.24069474",
         "domain_name": "Computational",
         "num": 201,
-        "title": "The Line Set: Holding Instruments Apart",
+        "title": "The Line Set: The Collected Volume",
         "type": "Paper",
         "venue": "Zenodo",
         "year": 2026
       }
     },
     "Friedman2026LivingMetaAnalysisArchitecture110": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2026_ActInfMetaAnalysis/full_text.md",
@@ -24526,7 +24637,7 @@
           "Keyword-based A/B/C domain taxonomy (200+ indicators, 8 categories) — Papers were classified into Core Theory, Tools & Translation and Application Domains by keyword matching rather than expert annotation.",
           "Abstract-only LLM assertion extraction with gemma3:4b on local Ollama — Each abstract was assessed against eight hypotheses via a JSON-schema prompt returning direction, confidence and reasoning.",
           "Nanopublication knowledge graph with citation-weighted hypothesis — Extracted assertions became structured nanopublications in an RDF-compatible knowledge graph scored by a citation-weighted evidence function.",
-          "NMF topic modelling and intra-corpus citation network analysis — Non-negative matrix factorization was used to find latent topics, and citation edges among corpus papers were analyzed for network topology."
+          "NMF topic modeling and intra-corpus citation network analysis — Non-negative matrix factorization was used to find latent topics, and citation edges among corpus papers were analyzed for network topology."
         ],
         "related_software": [],
         "type": "Paper"
@@ -24924,7 +25035,7 @@
       }
     },
     "Friedman2026MusicNeverStoppedGrateful150": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/grateful_data",
         "full_text": "https://docxology.github.io/media/papers/2026_MusicNeverStopped/full_text.md",
@@ -25009,7 +25120,7 @@
         "domain_name": "Computational",
         "findings": [
           "The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.",
-          "Completeness is referential only: 282 of the 3341 catalogued shows have an empty setlist in gdshowsdb.",
+          "Completeness is referential only: 282 of the 3341 cataloged shows have an empty setlist in gdshowsdb.",
           "Repertoire is highly skewed: the song-performance Gini coefficient is 0.74 and the top decile of songs accounts for 50.61% of non-segment performances.",
           "The most frequent explicit segue in the corpus is the structural \"drums\" -> \"space\" passage, with 1197 occurrences.",
           "Wide pullbacks over a show recover its setlist and over a song recover its performance history, while the active roster is a non-monotone presheaf on the date poset."
@@ -25049,7 +25160,7 @@
       }
     },
     "Friedman2026OPHFEPSynergeticsExecutable238": {
-      "generated_at": "2026-12-15T13:52:22Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/OPH-FEP-Synergetics",
         "full_text": "https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/full_text.md",
@@ -25106,7 +25217,7 @@
           "#CellularSheaves",
           "#Synergetics"
         ],
-        "implications": "Implication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.",
+        "implications": "Implication: The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Observers%2C%20Blankets%2C%20and%20Screens%3A%20Executable%20Correspondences%2C%20Obstructions%2C%20and%20Complementarities%20across%20Observer%20Patch%20Holography%2C%20the%20Free%20Energy%20Principle%2C%20and%20Fuller%27s%20Synergetics%0A%0AObservers%20working%20on%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html",
@@ -25114,21 +25225,21 @@
         },
         "platforms": {
           "bluesky": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
-          "linkedin": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.\n\nImplication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
+          "linkedin": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.\n\nImplication: The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
           "mastodon": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
           "x": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html"
         },
-        "post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.\n\nImplication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
+        "post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.\n\nImplication: The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
         "short_post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
         "summary": "Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.",
-          "The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there.",
-          "Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.",
-          "A post-release control shows a bridge flux visible locally while a distant face-driven receiver returns the same trace for both preparations."
+          "The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.",
+          "With equal prior odds, the lowest classification error for a coherent pair and its dephased control was 1/2 for the link reader and 1/4 for the phase reader.",
+          "The area-weighted field step preserved a centered Gaussian on the trivalent charts tested. A face mode on the cuboctahedron grew at a step size within the trivalent stability interval.",
+          "In the synthetic bridge test, the local meter changed by one unit while receivers on either loop saw the same trace as before."
         ],
         "keywords": [
           "free energy principle",
@@ -25140,10 +25251,11 @@
           "executable research"
         ],
         "methods": [
-          "Registry of 109 scoped, executable cross-programme claims — Pairs each claim across OPH, the Free Energy Principle and Synergetics with a probe that reports the computed values and a verdict (identification, obstruction or complementarity), plus source pins so every comparison can be rerun.",
-          "Finite icosahedral carrier treated as a simplicial complex — Models OPH's carrier with ports as vertices and seams as edges, carries integer load configurations and a native seam event, and reuses one graph Laplacian as free-exchange Hamiltonian, mean repair update and Gaussian precision.",
-          "Exact arithmetic and closed-form spectra on the carrier — Derives the port chart, spectra, symmetry group and cohomology of the icosahedral carrier exactly, and separates exact results from numerical corroboration at a stated tolerance.",
-          "Gaussian-inference and stability-transfer probes on graphs and lattices — Compares harmonic extension with the predictive-coding fixed point, tests area-weighted field steps on trivalent charts and cuboctahedra, and runs journal/reader experiments on Goldberg duals reconstructed from the carrier’s twenty faces."
+          "Executable claim registry — The authors specify the object, assumptions and observable for each comparison. A probe computes the values used to decide the claim.",
+          "Icosahedral graph construction — The authors reconstruct the 12-port graph from oriented faces and compare the resulting 30 seams with the independent seam list.",
+          "Journal arrival times — With fixed enrollment, the authors compare the origins reached at each journal update with an independent calculation of shortest paths.",
+          "Classification on fresh copies — The authors compare link and phase measurements on separately prepared copies and enumerate the decision rules for distinguishing a coherent pair from its dephased control.",
+          "Bridge and face controls — The authors perturb a bridge between two hexagonal loops and compare local and distant readings. A second perturbation on the receiver’s own face tests its response."
         ],
         "related_software": [],
         "type": "Paper"
@@ -27099,7 +27211,7 @@
       }
     },
     "Friedman2026RecoveringLLMPersonaAccuracies152": {
-      "generated_at": "2026-12-13T23:13:45Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/ntqr_llm",
         "full_text": "https://docxology.github.io/media/papers/2026_RecoveringLLMPersona/full_text.md",
@@ -27207,7 +27319,7 @@
           "Three system-prompted trader personas as binary judges — Optimist, neutral and pessimist personas each make a bullish/bearish call on the same 64 authored market scenarios, run through six local models via Ollama.",
           "Unsupervised NTQR ErrorIndependentEvaluation on vote counts — Recovers per-persona, per-label accuracy from unlabeled vote patterns only; authored truth is held out and used afterward to score recovery error.",
           "Deliberately unbalanced 40/24 scenario deck — The answer key is set to prevalence 0.625 to avoid the evaluator's removable singularity at prevalence exactly 1/2.",
-          "Schema-constrained JSON vote collection — Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analysed.",
+          "Schema-constrained JSON vote collection — Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analyzed.",
           "Scenario bootstrap and deterministic synthetic-ensemble study — Bootstraps over scenarios for a CI on recovery MAE, and runs synthetic ensembles with known truth to test error scaling, correlated errors and tie-break failure."
         ],
         "related_software": [
@@ -27820,7 +27932,7 @@
       }
     },
     "Friedman2026ReproducibleMultiPhaseLiterature261": {
-      "generated_at": "2026-12-15T00:17:08Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/template_advanced_literature_review",
         "full_text": "https://docxology.github.io/media/papers/2026_ExoplanetReviewPipeline/full_text.md",
@@ -27920,7 +28032,7 @@
           "Three-phase progressive search architecture — Organizes retrieval into ordered foundation, JWST, and molecular-detection phases that share de-duplication and cross-phase citation validation while progressively narrowing coverage.",
           "Multi-engine retrieval with canonical identifier de-duplication — Dispatches configured queries to arXiv, OpenAlex, Semantic Scholar, and Crossref adapters, then reconciles records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > normalized-title digest.",
           "Deterministic relevance and year screening with optional LLM filters — Drops records whose title and abstract contain none of the configured relevance keywords, treats an empty keyword list as no filter, applies configured year bounds, and allows optional LLM classification by phase.",
-          "Offline deterministic fixture replay — Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers."
+          "Offline deterministic fixture replay — Replays a labeled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers."
         ],
         "related_software": [
           "template_advanced_literature_review"
@@ -29457,7 +29569,7 @@
       }
     },
     "Friedman2026TemplateApproachReproducibleGenerative123": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/template_template",
         "full_text": "https://docxology.github.io/media/papers/2026_TemplateApproachReproducible/full_text.md",
@@ -29522,7 +29634,7 @@
           "#InfrastructureAsCode",
           "#Steganography"
         ],
-        "implications": "Implication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.",
+        "implications": "Implication: The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=A%20template%2F%20approach%20to%20Reproducible%20Generative%20Research%0A%0AThe%20reproducibility%20problem%20in%20computational%20research%20is%20partly%20structural%3A%20research%20artifacts%20are%20often%20distributed%20across%20editors%2C%20notebooks%2C%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative123.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateApproachReproducibleGenerative123.html",
@@ -29530,20 +29642,20 @@
         },
         "platforms": {
           "bluesky": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks,…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html",
-          "linkedin": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.\n\nImplication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
+          "linkedin": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.\n\nImplication: The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
           "mastodon": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
           "x": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html"
         },
-        "post": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.\n\nImplication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
+        "post": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.\n\nImplication: The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html\n\nCode: https://github.com/docxology/template_template",
         "short_post": "A template/ approach to Reproducible Generative Research\n\nThe reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks,…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html",
         "summary": "The reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces."
       },
       "structured": {
         "domain_name": "Computational",
         "findings": [
-          "Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.",
+          "The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.",
           "The manuscript was itself produced by the pipeline it describes, with metrics injected from repository introspection.",
-          "The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.",
+          "The comparison identifies eleven capabilities in the template across fourteen surveyed dimensions.",
           "States that the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures.",
           "Acknowledges the pipeline is single-machine, without native distributed execution, where Snakemake, Nextflow and CWL are superior."
         ],
@@ -29563,10 +29675,10 @@
         ],
         "methods": [
           "Two-Layer Architecture separating shared infrastructure from project — Describes a repository design where N independent research projects share infrastructure packages without coupling to each other.",
-          "YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX — Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.",
-          "Zero-Mock testing policy with 90% project and 60% — Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.",
+          "Build graph with 17 stages — The YAML configuration selects ten stages for default runs and eight for core runs.",
+          "Coverage thresholds and checks for mocks — The pipeline sets a 90% project coverage floor and a 60% infrastructure floor. It checks imports for prohibited mocking frameworks.",
           "Feature comparison against nine peer tools across fourteen dimensions — Compares template/ with workflow managers, literate-programming systems, DVC, Overleaf and OpenAI Prism on enforcement features.",
-          "Multi-project pipeline runs measuring coverage, timing, integrity and — Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings."
+          "Comparison of the project configurations — Inspects the repository for stage and test counts and records the declared coverage floor for each example."
         ],
         "related_software": [
           "docxology/template_template"
@@ -30314,7 +30426,7 @@
       }
     },
     "Friedman2026VioletLineConsentLedger222": {
-      "generated_at": "2026-12-15T13:52:22Z",
+      "generated_at": "2026-12-15T22:47:15Z",
       "links": {
         "codebase": "https://github.com/docxology/violet_line_public",
         "full_text": "https://docxology.github.io/media/papers/2026_VioletLine/full_text.md",
@@ -30379,29 +30491,28 @@
           "#AffectedParties",
           "#ResearchEthics"
         ],
-        "implications": "Implication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.",
+        "implications": "Implication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.",
         "intents": {
-          "bluesky": "https://bsky.app/intent/compose?text=The%20Violet%20Line%3A%20A%20Consent%20Ledger%20of%20Affected%20Parties%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
+          "bluesky": "https://bsky.app/intent/compose?text=Violet%20Line%3A%20Reviewing%20Records%20of%20Affected-Party%20Consent%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
-          "x": "https://twitter.com/intent/tweet?text=The%20Violet%20Line%3A%20A%20Consent%20Ledger%20of%20Affected%20Parties%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html"
+          "x": "https://twitter.com/intent/tweet?text=Violet%20Line%3A%20Reviewing%20Records%20of%20Affected-Party%20Consent%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html"
         },
         "platforms": {
-          "bluesky": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
-          "linkedin": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
-          "mastodon": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
-          "x": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under…\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html"
+          "bluesky": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
+          "linkedin": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+          "mastodon": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+          "x": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under…\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html"
         },
-        "post": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
-        "short_post": "The Violet Line: A Consent Ledger of Affected Parties\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
+        "post": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+        "short_post": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
         "summary": "Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.",
-          "Empty, fully set-aside, or unscorable inputs return UNACCOUNTED with a note rather than raising an exception or a fabricated value.",
-          "No verdict, including ACCOUNTED, grants or implies permission; it describes ledger coverage only.",
-          "The author notes the instrument cannot verify that a recorded state was given honestly, freely, or recently, and that ACCOUNTED is coverage, not safety."
+          "Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.",
+          "In the October 19 review, the evaluator sets aside a withdrawal dated October 20 and returns ACCOUNTED.",
+          "The verdict describes documentation coverage. It cannot grant permission."
         ],
         "keywords": [
           "consent",
@@ -30410,11 +30521,8 @@
           "governance"
         ],
         "methods": [
-          "Per-project consent ledger with four recorded states — Defines a ledger of (party, state, scope, date) records where absence of consent is represented only by an explicit UNRECORDED state.",
-          "Staged, fail-closed intake with set-aside codes — Intake dispositions every submitted record as KEPT or one of four set-aside codes with a preserving note, never dropping or inventing states.",
-          "Tag-matched rule registry producing three verdicts — Versioned consent rules are matched to projects by declared tags and scored against the kept ledger to yield ACCOUNTED, UNACCOUNTED, or OUT_OF_SCOPE.",
-          "Formal definitions and propositions bound to tests — States the instrument's behaviour as definitions and propositions (non-permission, fail-closed, declines persist, scope travels) linked to a claim-ledger test.",
-          "Worked example reviews — Illustrates behaviour with a community interview study, a fully set-aside submission, and an out-of-scope project."
+          "Dated review of a project dossier — The reviewer supplies a project file and a review date. The evaluator checks the declared parties, statements and uses against a versioned set of rules.",
+          "Worked comparisons — The study varies one type of evidence or the review date while holding the project description, tags and roster fixed."
         ],
         "related_software": [],
         "type": "Paper"
@@ -30428,7 +30536,7 @@
         "doi_url": "https://doi.org/10.5281/zenodo.22833487",
         "domain_name": "Active Inference",
         "num": 222,
-        "title": "The Violet Line: A Consent Ledger of Affected Parties",
+        "title": "Violet Line: Reviewing Records of Affected-Party Consent",
         "type": "Paper",
         "venue": "Zenodo",
         "year": 2026
@@ -30793,7 +30901,7 @@
       }
     }
   },
-  "count": 258,
-  "generated_at": "2026-12-15T18:46:47Z",
+  "count": 259,
+  "generated_at": "2026-12-15T22:47:15Z",
   "schema_version": "SocialBundles.v1"
 }

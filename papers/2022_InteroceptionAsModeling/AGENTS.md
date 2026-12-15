@@ -16,7 +16,7 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Control-theoretic synthesis across physiology, motor control and decision making, Capacity curves formalised as probability densities, Log-density objective functions for allostatic control
+- Extracts methods: Control-theoretic synthesis across physiology, motor control and decision making, Capacity curves formalized as probability densities, Log-density objective functions for allostatic control
 - Identifies findings: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem., Physiological responsiveness is optimal at the operating point of a capacity curve, where the tangent line has maximal slope., A capacity curve can be read as a probability density whose height represents relative responsiveness to perturbation, not the frequency of events.
 - Maps contributions to Active Inference literature
 

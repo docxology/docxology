@@ -720,7 +720,7 @@ def resume_item(resume: dict) -> dict:
         "url": "/resume/resume.html",
         "summary": (
             f"Structured CV export: {metrics['works']} works, "
-            f"{metrics['software_catalogued']} software rows, {metrics['github_inventory']['public']} public GitHub repositories, education, experience, service, media, and art-use records."
+            f"{metrics['software_cataloged']} software rows, {metrics['github_inventory']['public']} public GitHub repositories, education, experience, service, media, and art-use records."
         ),
         "tags": [
             "resume",

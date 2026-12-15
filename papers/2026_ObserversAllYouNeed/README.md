@@ -34,8 +34,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
+- GitHub release: [Release](https://github.com/FloatingPragma/observer-patch-holography/releases/tag/r2065)
 - DOI: [10.5281/zenodo.18288113](https://doi.org/10.5281/zenodo.18288113)
-- Artifact DOI: [10.5281/zenodo.24151588](https://doi.org/10.5281/zenodo.24151588)
 - Zenodo record: [https://zenodo.org/records/18288113](https://zenodo.org/records/18288113)
 - PDF: [observers_are_all_you_need_r2065.pdf](https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf)
 - PDF SHA-256: 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e

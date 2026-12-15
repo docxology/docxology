@@ -4,9 +4,16 @@
     <title>Active Inference &amp; Free Energy Principle — RSS</title>
     <link>https://danielarifriedman.com/domain-active-inference.html</link>
     <description>Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-active-inference.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Active Inference Skills</title>
+      <link>https://doi.org/10.5281/zenodo.25216383</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25216383</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
     <item>
       <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller&#x27;s Synergetics</title>
       <link>https://doi.org/10.5281/zenodo.25072948</link>
@@ -15,7 +22,7 @@
       <description>Paper — Zenodo — Friedman, Daniel Ari, Mueller, Bernhard</description>
     </item>
     <item>
-      <title>The Violet Line: A Consent Ledger of Affected Parties</title>
+      <title>Violet Line: Reviewing Records of Affected-Party Consent</title>
       <link>https://doi.org/10.5281/zenodo.22833487</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.22833487</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
@@ -208,13 +215,6 @@
       <link>https://danielarifriedman.com/videos/institute-GdnjIgX0ZN8.html</link>
       <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-GdnjIgX0ZN8.html</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 9, Session 42) September 4, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-40oviQkOjbc.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-40oviQkOjbc.html</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
       <description>Video — Active Inference Institute</description>
     </item>
   </channel>

@@ -406,7 +406,7 @@ def _claims() -> list[dict]:
             "confidence": "high",
             "verification_method": "GitHub REST API user profile response.",
             "maintenance_owner": "INTEGRATOR",
-            "caveat": "GitHub profile count includes forks and repositories not catalogued in SOFTWARE.md.",
+            "caveat": "GitHub profile count includes forks and repositories not cataloged in SOFTWARE.md.",
         },
         {
             "id": "aii-github-public-repos",
@@ -529,18 +529,18 @@ def _claims() -> list[dict]:
         },
         {
             "id": "aii-scientific-advisory-board-count",
-            "claim": "On 2026-11-08, the Active Inference Institute site listed 31 current Scientific Advisory Board members.",
+            "claim": "On December 15, 2026, the Active Inference Institute listed 26 people in its current Scientific Advisory Board directory and announced 82 members for 2027.",
             "status": "public-profile",
             "sources": [
                 "https://activeinference.institute/structure/scientific-advisory-board/",
                 "pages/LINKS.md",
                 "pages/DISCOVERY.md",
             ],
-            "checked_at": "2026-11-08",
+            "checked_at": "2026-12-15",
             "confidence": "medium",
-            "verification_method": "The current Scientific Advisory Board section listed 31 members with public directory profiles and 30 additional public-page links.",
+            "verification_method": "Counted 26 entries and 25 individual page links in the current directory. The 2027 total comes from the separate membership announcement on the same page.",
             "maintenance_owner": "INTEGRATOR",
-            "caveat": "State this as the current public membership count, not a cohort announcement or a claim about any specific announcement month.",
+            "caveat": "The directory and the 2027 announcement cover different periods. Report the observation date with the counts.",
         },
         {
             "id": "aii-textbook-cohorts",
@@ -629,7 +629,7 @@ def _hydrate_claim_checks(*, enforce_stale_checks: bool = True) -> list[dict]:
     folder_count = payload_counts.get(
         "paper_folder_docs", _current_paper_folder_count()
     )
-    _, catalogued_aii = parse_software_catalog_counts()
+    _, cataloged_aii = parse_software_catalog_counts()
     counts_payload = (
         _current_counts_payload().get("counts", {}).get("github_inventory", {})
     )
@@ -695,7 +695,7 @@ def _hydrate_claim_checks(*, enforce_stale_checks: bool = True) -> list[dict]:
             claim_copy["verification_method"] = aii_texts["verification_method"]
             claim_copy["caveat"] = (
                 f"{aii_texts['caveat']} "
-                f"Local software catalog tracks {catalogued_aii} AII repositories with docxology contributions."
+                f"Local software catalog tracks {cataloged_aii} AII repositories with docxology contributions."
             )
         # Do not stamp claim_copy["checked_at"] with the export run's timestamp here:
         # every claim in _claims() already carries its own checked_at, set from when it

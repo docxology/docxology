@@ -54,7 +54,7 @@ validation error rather than a quietly acknowledged row — a primary repository
 is always an individual call.
 
 The standing policy in force is the principal's 2026-08-26 decision recorded in
-[DOC-005](backlog.md#doc-005--classify-uncatalogued-repositories): public forks stay
+[DOC-005](backlog.md#doc-005--classify-uncataloged-repositories): public forks stay
 `fork_not_curated`. A new fork appearing in
 an inventory refresh may be recorded under it; anything else waits for a
 decision.

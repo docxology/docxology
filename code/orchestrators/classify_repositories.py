@@ -8,7 +8,7 @@ asks for a decision that has already been made. That happened because
 recomputed when ``build_github_inventory.py`` ran a network fetch and froze the
 flag into its snapshot. Every catalog promotion therefore left a false queue row
 until someone happened to run an authenticated refresh — ``docxology/millennium_audit``
-sat in the queue for days after it was catalogued.
+sat in the queue for days after it was cataloged.
 
 The catalog is read here directly instead. A repository is out of the queue if
 *either* source says it is curated, so this can only ever remove a false row,
@@ -210,11 +210,11 @@ def curated_catalog_keys(path: Path | None = None) -> set[str]:
 def build_payload() -> dict:
     source = json.loads(IN.read_text(encoding="utf-8"))
     acknowledged = load_acknowledged()
-    catalogued = curated_catalog_keys()
+    cataloged = curated_catalog_keys()
     rows = []
     for repo in source.get("repositories", []):
         full_name_key = str(repo.get("full_name") or "").lower()
-        if repo.get("curated") or full_name_key in catalogued:
+        if repo.get("curated") or full_name_key in cataloged:
             continue
         fork = bool(repo.get("fork"))
         archived = bool(repo.get("archived"))
@@ -249,7 +249,7 @@ def build_payload() -> dict:
         elif ack:
             catalog_role, exclusion_reason, review_status = (
                 "acknowledged_not_curated",
-                "acknowledged_not_catalogued",
+                "acknowledged_not_cataloged",
                 "acknowledged",
             )
         else:
@@ -288,7 +288,7 @@ def build_payload() -> dict:
                 row["policy_source"] = ack["policy_source"]
         rows.append(row)
     return {
-        "schema_version": "1.4",
+        "schema_version": "1.5",
         "generated_at": datetime.now(timezone.utc)
         .replace(microsecond=0)
         .isoformat()
@@ -298,7 +298,7 @@ def build_payload() -> dict:
         "policy": "Complete GitHub inventory remains distinct from the curated software catalog; unknown primary repositories stay reviewable and are never auto-promoted. Repositories listed in data/repository-exclusions.json are deliberate not-catalog decisions (profile/website/test/mirror/duplicate or public forks) and are marked acknowledged only when their full_name and immutable github_id/github_node_id match the reviewed repository. Each row reports how its decision was reached in reviewed_by: principal means the principal reviewed that repository individually; standing_policy means an already-recorded principal decision was applied to a fork nobody reviewed one by one, and policy_source names that decision.",
         "summary": {
             "total_inventory": len(source.get("repositories", [])),
-            "uncatalogued": len(rows),
+            "uncataloged": len(rows),
             "forks": sum(row["fork"] for row in rows),
             "acknowledged_forks": sum(
                 row["fork"] and row["review_status"] == "acknowledged" for row in rows
@@ -308,7 +308,7 @@ def build_payload() -> dict:
                 for row in rows
             ),
             "acknowledged_excluded": sum(
-                row["exclusion_reason"] == "acknowledged_not_catalogued" for row in rows
+                row["exclusion_reason"] == "acknowledged_not_cataloged" for row in rows
             ),
             "archived": sum(row["archived"] for row in rows),
             "missing_description": sum(

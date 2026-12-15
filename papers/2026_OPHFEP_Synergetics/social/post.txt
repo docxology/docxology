@@ -2,7 +2,7 @@ Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and 
 
 Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.
 
-Implication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.
+Implication: The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.
 
 Paper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
 

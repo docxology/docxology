@@ -396,7 +396,7 @@ SCHEMAS = {
             "recently_updated": "boolean; current inventory freshness flag",
             "relevance": "unknown until manual review",
             "catalog_role": "not_curated, or acknowledged_not_curated for deliberate exclusions",
-            "exclusion_reason": "fork_not_curated, primary_repo_requires_manual_review, or acknowledged_not_catalogued",
+            "exclusion_reason": "fork_not_curated, primary_repo_requires_manual_review, or acknowledged_not_cataloged",
             "review_status": "defer, acknowledged, accept, reject, or supersede",
             "acknowledged_reason": "present when review_status is acknowledged; one of profile_repo, profile_infrastructure, test_repo, website, rename_duplicate, private_mirror, empty_repo, fork_not_curated (see data/repository-exclusions.json)",
             "reviewed_by": "present when review_status is acknowledged; principal for an individual decision about this repository, standing_policy for a fork retired by an already-recorded principal decision",

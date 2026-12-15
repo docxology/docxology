@@ -19,7 +19,7 @@
 ## Methods
 
 - **Control-theoretic synthesis across physiology, motor control and decision making** — Reviews control theory's applications to physiology, motor control and decision making, and relates them to allostatic regulation as a control problem.
-- **Capacity curves formalised as probability densities** — Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.
+- **Capacity curves formalized as probability densities** — Normalizes physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.
 - **Log-density objective functions for allostatic control** — Uses the logarithm of the capacity-curve density as an objective function, with maxima at operating points and slopes set by tolerance.
 - **Trajectory-tracking stochastic optimal control (APIC)** — Sketches the Allostatic Path-Integral Control model as a path-integral stochastic optimal control problem over a hierarchical generative model.
 

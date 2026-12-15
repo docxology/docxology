@@ -16,7 +16,7 @@
 
 ## Methods
 
-- **Question-driven guidance for online teams** — Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.
+- **Question-driven guidance for online teams** — Organizes trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.
 - **Three-part curriculum for digital collaboration** — Moves from mindset and approach, through igniting innovation as a group, to the Innovator's Catechism.
 - **Divergent and convergent thinking cycle** — Frames group innovation as repeated divergence and convergence, from generating many options to narrowing them by cost and feasibility.
 - **Innovator's Catechism (ICAT) project documentation** — Presents a staged, question-based documentation system that carries team alignment from ideation through curation to pitch.

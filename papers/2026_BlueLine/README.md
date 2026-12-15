@@ -21,7 +21,7 @@
 - **Versioned registry of twelve commitments with SHA-256 digest pinning** — Commitments are frozen records (id, title, wire, tags, required care signals, kind) whose sorted canonical form is hashed and pinned in every reading.
 - **Staged, fail-closed intake normalization of declared files** — Declared files are normalized; malformed tags or undated signals are set aside as intake notes rather than causing crashes or invented values.
 - **Freshness-window evaluation into MAINTAINED / NEEDS_ATTENTION / STALE** — Required signals of tag-matched commitments are compared with signals declared within a freshness window (180 days by default) to assign a verdict.
-- **Formal definition of readings, commitments and fresh sets** — A reading is formalised as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.
+- **Formal definition of readings, commitments and fresh sets** — A reading is formalized as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.
 - **Worked examples: maintained quarter, stale repository, unmatched scan** — Three illustrative declared files show the verdicts the instrument returns; these are examples, not an empirical evaluation.
 
 ## Key Findings

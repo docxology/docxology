@@ -4,8 +4,7 @@
   "doi": "10.5281/zenodo.18288113",
   "doi_url": "https://doi.org/10.5281/zenodo.18288113",
   "zenodo_record": "https://zenodo.org/records/18288113",
-  "record_id": "24151588",
-  "publication_date": "2026-11-12",
+  "publication_date": "2026-11-11",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -104,8 +103,6 @@
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-12-14T23:52:12Z",
-  "artifact_doi": "10.5281/zenodo.24151588",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24151588",
   "pages": 71,
   "pdf_file": "observers_are_all_you_need_r2065.pdf",
   "primary_pdf": "observers_are_all_you_need_r2065.pdf",
@@ -238,11 +235,14 @@
       "retired_at": "2026-12-14",
       "tombstone_removal_date": "2026-11-21T07:01:49.273797+00:00",
       "tombstone_reason": "duplicate",
-      "note": "Zenodo record 24151588 was deleted as a duplicate; the API, record page and file URL return HTTP 410. Its bytes are retained here as registry history; the recovered r2065 release is not byte-identical."
+      "note": "Zenodo record 24151588 was deleted as a duplicate; the API, record page and file URL return HTTP 410. Its bytes are retained here as registry history; the recovered r2065 release is not byte-identical.",
+      "artifact_doi": "10.5281/zenodo.24151588",
+      "artifact_doi_url": "https://doi.org/10.5281/zenodo.24151588",
+      "registry_date": "2026-11-12"
     }
   ],
   "pdf_status": "current",
-  "pdf_access_note": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the catalogued title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
+  "pdf_access_note": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the cataloged title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
   "pdf_source": {
     "name": "observers_are_all_you_need_r2065.pdf",
     "kind": "author_repository_release",
@@ -379,5 +379,6 @@
       "papers/2026_ObserversAllYouNeed/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "github_release_url": "https://github.com/FloatingPragma/observer-patch-holography/releases/tag/r2065"
 }

@@ -52,7 +52,7 @@
   "methods": [
     {
       "name": "Numerical simulations of language generation, acquisition and emergence",
-      "description": "Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimising variational free energy over states, parameters and structure.",
+      "description": "Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimizing variational free energy over states, parameters and structure.",
       "evidence": "We use numerical studies to simulate the generation, acquisition and emergence of language in synthetic agents."
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "name": "With/without-communication comparison via zero-precision auditory",
-      "description": "Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognise auditory cues.",
+      "description": "Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognize auditory cues.",
       "evidence": "we compare belief updating with and without communication, where communication is suppressed by reducing the precision of the auditory likelihood mappings to zero."
     },
     {

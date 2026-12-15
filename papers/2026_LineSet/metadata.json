@@ -1,5 +1,5 @@
 {
-  "title": "The Line Set: Holding Instruments Apart",
+  "title": "The Line Set: The Collected Volume",
   "version": "0.2.0",
   "doi": "10.5281/zenodo.24069474",
   "doi_url": "https://doi.org/10.5281/zenodo.24069474",
@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.",
+  "description": "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose. The manuscript comes from the September 2026 deposit. The December 2026 Zenodo record archives the project source.",
   "keywords": [
     "modularity",
     "information hiding",
@@ -75,18 +75,18 @@
   },
   "artifact_doi": "10.5281/zenodo.22833507",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.22833507",
-  "concept_doi": "10.5281/zenodo.21754243",
+  "concept_doi": "10.5281/zenodo.24069474",
   "doi_role_verification": {
-    "date": "2026-10-01",
-    "source": "https://zenodo.org/api/records/21754244",
-    "response_sha256": "8a699b891a0515290e6677213ff317702d52d925bcda503b642d4bf389807f99",
-    "note": "The archived local PDF matches the registered version-file MD5 and size. The concept DOI remains the citation identity; the printed version DOI identifies the archived artifact.",
+    "date": "2026-12-15",
+    "source": "https://zenodo.org/api/records/22833507",
+    "citation_source": "https://api.datacite.org/dois/10.5281/zenodo.24069474",
+    "note": "The current citation identifies the collected volume. Its selected manuscript remains version 0.2.0 under the prior concept DOI 10.5281/zenodo.21754243.",
     "local_pdf_checks": [
       {
         "path": "papers/2026_LineSet/line_set_combined.pdf",
-        "size_bytes": 22672214,
-        "md5": "2368ccd965706d43be340c5e03d6f3f2",
-        "sha256": "00fe16032bb4965b226a7770718177c6843ef0d08c413d7b82f4261b929b6838",
+        "size_bytes": 25165563,
+        "md5": "51440aad9385052f8f250b616c197a2a",
+        "sha256": "deaac4ed4bb747b4fd7c97fe67535ff28fd65764b4ae9a45e2225ab589b69f25",
         "matching_registered_files": [
           "line_set_combined.pdf"
         ]
@@ -94,28 +94,22 @@
     ]
   },
   "latest_software_release": {
-    "version": "v0.8.0",
-    "publication_date": "2026-11-11",
-    "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.8.0",
-    "source_report": "https://github.com/docxology/docxology/blob/1b39d8fd56e17d1c68eb23dd145192e7b1e3010f/reports/paired_publications_2026-11-16.json",
-    "source_report_sha256": "f07dc875526301ff8647dd0d10526eb37b71a65d0ae4e4797044830e4debd452",
-    "scope": "Verified repository release and source ZIP archive; retained manuscript PDF version, extracted text and source-specific findings remain independent earlier editions.",
-    "source_report_projection": {
-      "policy": "public-owned-repositories-v1",
-      "original_report_sha256": "265636a68bc9f03574578ee378d4f4f4a6bfa0602f0a560907086411b3072c22"
-    }
+    "version": "v0.9.1",
+    "publication_date": "2026-12-11",
+    "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
+    "scope": "The release includes a separate PDF. The catalog text, methods and findings describe the selected September manuscript."
   },
   "pages": 248,
   "pdf_sha256": "deaac4ed4bb747b4fd7c97fe67535ff28fd65764b4ae9a45e2225ab589b69f25",
-  "abstract": "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.",
+  "abstract": "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose. The manuscript comes from the September 2026 deposit. The December 2026 Zenodo record archives the project source.",
   "abstract_provenance": {
     "source": "full_text.md",
     "source_text_sha256": "de1e5f5fc75320eae3b52c951d051ceb1a296e6cf56fa4675d813a929da5e2c2",
     "source_pdf_sha256": "deaac4ed4bb747b4fd7c97fe67535ff28fd65764b4ae9a45e2225ab589b69f25",
-    "date": "2026-11-06",
+    "date": "2026-12-15",
     "kind": "curated_summary",
     "reviewed_by": "Codex AI-assisted public-source curator",
-    "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
+    "scope": "Summary of the selected manuscript and its relationship to the December source archive. The manuscript supplies the methods and findings."
   },
   "remote_primary_pdf": {
     "name": "line_set_combined.pdf",
@@ -144,23 +138,23 @@
     }
   ],
   "latest_source_archive": {
-    "doi": "10.5281/zenodo.24124421",
+    "doi": "10.5281/zenodo.25071244",
     "concept_doi": "10.5281/zenodo.24069474",
-    "record_id": "24124421",
-    "version": "0.8.0",
-    "publication_date": "2026-11-11",
+    "record_id": "25071244",
+    "version": "0.9.0",
+    "publication_date": "2026-12-10",
     "files": [
       {
-        "id": "6df351bf-e008-4fe5-9161-be740722fc28",
-        "key": "docxology/line_set-v0.8.0.zip",
-        "size": 605251,
-        "checksum": "md5:6eeb35ba6710e4655b078b2f3ec03b5a",
+        "id": "9ee279b9-e649-464f-8405-b6108bd6e5c9",
+        "key": "docxology/line_set-v0.9.0.zip",
+        "size": 619712,
+        "checksum": "md5:18b54411fe7ed663513d176a3c8eddb2",
         "links": {
-          "self": "https://zenodo.org/api/records/24124421/files/docxology/line_set-v0.8.0.zip/content"
+          "self": "https://zenodo.org/api/records/25071244/files/docxology/line_set-v0.9.0.zip/content"
         }
       }
     ],
-    "scope": "Repository ZIP archive; retained manuscript PDF, extracted text and scientific summary are earlier independent editions."
+    "scope": "The current citation points to a source archive. This record supplies no manuscript PDF."
   },
   "domain": "Computational",
   "type": "Paper",
@@ -174,5 +168,6 @@
       "reason": "Checksum did not match the declared current remote edition 0.2.0; preserved during the 2026-12-14 refresh so no prior edition was lost.",
       "preserved_at": "2026-12-14"
     }
-  ]
+  ],
+  "selected_pdf_concept_doi": "10.5281/zenodo.21754243"
 }

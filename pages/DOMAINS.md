@@ -65,14 +65,14 @@ Ant colony behavior, physiology, transcriptomics, and computational models of co
 - [Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) — Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2
 - [ant_stack](https://github.com/docxology/ant_stack) — The Ant Stack — layered computational model of collective ant-colony intelligence · GitHub release v2.0.0
 - [ant-pheromone](https://github.com/docxology/ant-pheromone) — Computational simulation of ant pheromone trail dynamics and stigmergic communication
-- [ento_linguistics](https://github.com/docxology/ento_linguistics) — Ento-Linguistics corpus pipeline — term extraction, terminology networks, semantic entropy, CACE scoring · Zenodo · GitHub release v1.3.1
+- [ento_linguistics](https://github.com/docxology/ento_linguistics) — Ento-Linguistics corpus pipeline — term extraction, terminology networks, semantic entropy, CACE scoring · Citation DOI · Manuscript version 1.3.1 · GitHub release v1.3.1
 - [FORMINDEX](https://github.com/docxology/FORMINDEX) — Analysis and tooling around FORMIS, the world's largest ant-literature database; bibliometric mining and structured index generation · Repository version DOI · GitHub release 0.3
 
 ## 🧠 [Active Inference & Free Energy Principle](../domain-active-inference.html)
 
 Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.
 
-- Works: 55
+- Works: 56
 - Selected repositories: 14
 - Collaborator context: Karl Friston, Thomas Parr, Maxwell J. D. Ramstead, Conor Heins, Tim Verbelen
 
@@ -98,11 +98,11 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 
 **Recent bibliography additions**
 
+- 2026 — [Active Inference Skills](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html)
 - 2026 — [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html)
 - 2026 — [Persistence-linkage model: code and results](https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html)
 - 2026 — [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics](https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html)
 - 2026 — [Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision](https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html)
-- 2026 — [Active Inference -- A Synthetic Overview](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html)
 
 **Selected repositories**
 
@@ -167,7 +167,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 **Learning path**
 
-- Browse the curated visual archive on the Visual Art Gallery (940+ catalogued pen-and-ink drawings).
+- Browse the curated visual archive on the Visual Art Gallery (940+ cataloged pen-and-ink drawings).
 - Follow the William Blake reading pathway through the source texts and related studies.
 - Browse the themed drawing collections: Sacred Geometry &amp; Kabbalistic Triangles and Americana &amp; Seals, each with one page per artwork.
 - Explore early blockchain history with Curio Cards (Cards 24, 25, 26 — Complexity, Passion, Education; 2017).

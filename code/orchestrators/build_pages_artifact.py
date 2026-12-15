@@ -999,7 +999,7 @@ def _manifest_payload(
             for path in controls
             # growth_rel is exempt from the existence check: write_manifest()
             # creates it *after* this payload is built, so requiring it on disk
-            # cancelled the pre-inclusion above and left the freshly written
+            # canceled the pre-inclusion above and left the freshly written
             # manifest one control entry short of its own recomputation —
             # permanently stale until a second pass.
             if (REPO_ROOT / path).is_file() or path == growth_rel

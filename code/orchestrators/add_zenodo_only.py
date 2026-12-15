@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse
 
 GUIDE = "docs/operations/publication-sync.md#zenodo-only-publications"
-CHECK_COMMAND = "uv run python3 code/orchestrators/check_zenodo_uncatalogued.py"
+CHECK_COMMAND = "uv run python3 code/orchestrators/check_zenodo_uncataloged.py"
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "25069476",
+    "concept_doi": "10.5281/zenodo.22833487",
+    "artifact_doi": "10.5281/zenodo.25069476",
+    "version": "0.5.0",
+    "url": "https://zenodo.org/api/records/25069476/files/violet_line_combined.pdf/content",
+    "name": "violet_line_combined.pdf",
+    "bytes": 405688,
+    "sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+    "md5": "e2419b7bad78c66f74219c210a8739f1",
+    "pages": 12,
+    "storage": "Local primary PDF matched to the versioned Zenodo file."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "bf2d83dd7b035e07be24a2df2456a6f1a29bc9627e534de3ee2d2ea557d231a6",
+    "source_pdf_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+    "tool": "PyMuPDF 1.28.2",
+    "method": "Extracted all 12 pages in order with code/orchestrators/extract_paper_texts.py. No OCR or new image extraction."
+  },
+  "registry_observation": {
+    "record_id": "25069476",
+    "doi": "10.5281/zenodo.25069476",
+    "conceptdoi": "10.5281/zenodo.22833487",
+    "title": "Violet Line: Reviewing Records of Affected-Party Consent",
+    "publication_date": "2026-12-10",
+    "version": "0.5.0",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "source": "https://zenodo.org/api/records/25069476",
+    "citation_source": "https://api.datacite.org/dois/10.5281/zenodo.22833487",
+    "release": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
+    "manuscript_license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "document_observation": {
+    "title": "Violet Line: Reviewing Records of Affected-Party Consent",
+    "subtitle": "A dated check of the declared roster, statements, and uses",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "orcid": "0000-0001-6232-9096",
+    "affiliation": "Active Inference Institute",
+    "printed_doi": "10.5281/zenodo.22833487",
+    "printed_date": "2026-12-10"
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-15.md",
+      "sha256": "021b955e6c5b1f1c66cd77c6ba5e922b414893f7fdd55fe55c59f043b5858c70",
+      "edition": "0.1.0",
+      "images": "images/",
+      "source_pdf": "violet_line_combined.pdf",
+      "source_pdf_sha256": "413041c34ff94ab33a9904f2fe38549bbf91e4715cd271cba30d528c87dcb811",
+      "source_pdf_bytes": 93857,
+      "source_pdf_md5": "b78893b70a077a8c045f2842b291b4ca",
+      "record_id": "22833488",
+      "title": "The Violet Line: A Consent Ledger of Affected Parties",
+      "printed_date": "2026-08-29",
+      "publication_date": "2026-09-18",
+      "source_pdf_url": "https://zenodo.org/api/records/22833488/files/violet_line_combined.pdf/content",
+      "prior_pdf_git": "https://github.com/docxology/docxology/blob/52dfbded203453b59b2f2875c8917acc9ee6880a/papers/2026_VioletLine/violet_line_combined.pdf",
+      "prior_image_git": "https://github.com/docxology/docxology/blob/52dfbded203453b59b2f2875c8917acc9ee6880a/papers/2026_VioletLine/images/page1_img1.png",
+      "image_sha256": "67a87f4fc4f8c27c1d7f5236da963fd376fa95fa12287c32869364f2f090c969",
+      "previous_metadata": "https://github.com/docxology/docxology/blob/c4c20237cfa0ba450b8ad6af421061bdc5eb2e10/papers/2026_VioletLine/metadata.json",
+      "previous_metadata_sha256": "ca23fc21b42125e15f353778df5671d61a73d9df9715980a766398e229cc5abf",
+      "binding_basis": "The retained text prints version DOI 10.5281/zenodo.22833488. The archived PDF matches the registered file size and MD5. The gallery image is unchanged from the same Git commit."
+    }
+  ],
+  "reviewed_on": "2026-12-15",
+  "review_scope": "Title page, author, identifiers, file checksums, edition and quoted evidence. No independent scientific or runtime review."
+}
