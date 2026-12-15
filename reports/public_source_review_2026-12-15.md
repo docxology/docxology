@@ -2,14 +2,14 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `273f2e31f2457c9a167f3c7715895d626837208b`
+Source commit: `b6c9301a64ccb5d75c73b484356b38ed6a0a79ed`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 90 |
-| Deferred | 22 |
+| Applied | 91 |
+| Deferred | 7 |
 | Rejected | 0 |
 
 | Category | Applied | Deferred | Rejected |
@@ -17,14 +17,14 @@ Source commit: `273f2e31f2457c9a167f3c7715895d626837208b`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 9 | 1 | 0 |
 | `public_source_observation` | 0 | 5 | 0 |
-| `repository_classification` | 16 | 15 | 0 |
+| `repository_classification` | 17 | 0 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 0 | 1 | 0 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e`)
-- `claims_ledger`: `data/claims.json` (`27c49d594bc6d75056b8e7ecf1ce99a394d1cfb40e8f2b4b86b33fa442742e47`)
+- `claims_ledger`: `data/claims.json` (`b47fa4d71eb8ed455cf4759733b0091a977f84268ff0b488c0986c89cf8cb1dc`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`172900fc203086e1f91869e4d410871e25bbf3224494acabd0b5c7438105ea17`)
 - `paired_publications`: `reports/paired_publications_2026-12-14.json` (`373617aabeea93c6f83a170c48dc24618a6611b21ff83694828da7cfbecee260`)
@@ -32,7 +32,7 @@ Source commit: `273f2e31f2457c9a167f3c7715895d626837208b`
 - `public_source_inventory`: `reports/public_source_inventory_2026-12-11.json` (`8f2e1d3209b2dcc3e7942ec39b61edbf7756733df2e2e5fa45abb18086c69b98`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-12-13.json` (`8bbea778dbbed25816e8170fe306d365dadc9c6d8f7338abcb71c22d4cc3f80b`)
-- `repository_classification`: `data/repository-classification.json` (`81c636608729a3cddefe0b2d85026a70c19f21f8dda3c7e406a8eb6f84a7d200`)
+- `repository_classification`: `data/repository-classification.json` (`9a1224adbf8a6bcd6f90a080201c1c0a2afdc2297810d1832abb45aff396c802`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d`)
 
@@ -44,21 +44,6 @@ Source commit: `273f2e31f2457c9a167f3c7715895d626837208b`
 - **`public_source_observation` — public-source-observation:GitHub user docxology**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:Zenodo ORCID-linked records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
 - **`public_source_observation` — public-source-observation:Zenodo exact-name creator records**: A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.
-- **`repository_classification` — repository:ActiveInferenceInstitute/active-computeference**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/aii-active-inference-skills**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/aii-config**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/aii-publish**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/aii-software**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/aii-visualize**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-categorical**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-connector**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-execute**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-models**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-orchestrate**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-router**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-viz**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/EntoTech**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/media**: The repository remains outside the curated catalog pending a human classification decision.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25168404:https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0**: Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.
 
 ## Applied decisions
@@ -147,6 +132,7 @@ Source commit: `273f2e31f2457c9a167f3c7715895d626837208b`
 - **`repository_classification` — repository:docxology/crescent_city**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/links**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/math-and-science**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
+- **`repository_classification` — repository:docxology/media**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/oh-my-pi**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/prior_cognitive_art**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/rsv-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.

@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-15T01:00:21Z",
+      "generated_at": "2026-12-15T13:23:28Z",
       "path": "data/claims.json",
-      "sha256": "27c49d594bc6d75056b8e7ecf1ce99a394d1cfb40e8f2b4b86b33fa442742e47",
+      "sha256": "b47fa4d71eb8ed455cf4759733b0091a977f84268ff0b488c0986c89cf8cb1dc",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "58d604d314dcbee88388e6872f1cb756975fd638"
     },
     "repository_classification": {
-      "generated_at": "2026-12-14T07:54:59Z",
+      "generated_at": "2026-12-15T13:15:05Z",
       "path": "data/repository-classification.json",
-      "sha256": "81c636608729a3cddefe0b2d85026a70c19f21f8dda3c7e406a8eb6f84a7d200",
+      "sha256": "9a1224adbf8a6bcd6f90a080201c1c0a2afdc2297810d1832abb45aff396c802",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1773,6 +1773,25 @@
     },
     {
       "candidate": {
+        "acknowledged_reason": "profile_infrastructure",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/media",
+        "html_url": "https://github.com/docxology/media",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/media",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
         "acknowledged_reason": "fork_not_curated",
         "archived": false,
         "catalog_role": "acknowledged_not_curated",
@@ -1868,291 +1887,6 @@
     },
     {
       "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/active-computeference",
-        "html_url": "https://github.com/ActiveInferenceInstitute/active-computeference",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/active-computeference",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/aii-active-inference-skills",
-        "html_url": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/aii-active-inference-skills",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/aii-config",
-        "html_url": "https://github.com/ActiveInferenceInstitute/aii-config",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/aii-config",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/aii-publish",
-        "html_url": "https://github.com/ActiveInferenceInstitute/aii-publish",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/aii-publish",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/aii-software",
-        "html_url": "https://github.com/ActiveInferenceInstitute/aii-software",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/aii-software",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/aii-visualize",
-        "html_url": "https://github.com/ActiveInferenceInstitute/aii-visualize",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/aii-visualize",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-categorical",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-categorical",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-connector",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-connector",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-connector",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-execute",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-execute",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-execute",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-models",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-models",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-models",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-orchestrate",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-orchestrate",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-router",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-router",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-router",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-viz",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-viz",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-viz",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/EntoTech",
-        "html_url": "https://github.com/docxology/EntoTech",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/EntoTech",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/media",
-        "html_url": "https://github.com/docxology/media",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/media",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
         "current": {
           "citations": 835,
           "h_index": 14,
@@ -2209,12 +1943,12 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "273f2e31f2457c9a167f3c7715895d626837208b",
-  "source_tree_sha": "ae14585509422f1fc928daf493af838f7ffefeae",
+  "source_commit": "b6c9301a64ccb5d75c73b484356b38ed6a0a79ed",
+  "source_tree_sha": "b370a4045000f2963f3c691e9285120d8781a31c",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 90,
+    "applied": 91,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
@@ -2232,8 +1966,8 @@
         "rejected": 0
       },
       "repository_classification": {
-        "applied": 16,
-        "deferred": 15,
+        "applied": 17,
+        "deferred": 0,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -2247,8 +1981,8 @@
         "rejected": 0
       }
     },
-    "deferred": 22,
-    "items": 112,
+    "deferred": 7,
+    "items": 98,
     "rejected": 0,
     "review_required": true
   }
