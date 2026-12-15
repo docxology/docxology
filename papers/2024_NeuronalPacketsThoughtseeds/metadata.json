@@ -94,7 +94,7 @@
   "pdf_file": "2024_NeuronalPacketsThoughtseeds.pdf",
   "pages": 48,
   "pdf_sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
-  "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the catalogued DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed.",
+  "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the cataloged DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed.",
   "content_completion": {
     "status": "verified",
     "source": "full_text",

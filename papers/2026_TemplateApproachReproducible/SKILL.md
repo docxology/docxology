@@ -6,6 +6,7 @@ tags: ["reproducible-research", "infrastructure-as-code", "steganography", "cryp
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *A template/ approach to Reproducible Generative Research*. Zenodo."
 doi: "10.5281/zenodo.20419007"
+artifact_doi: "10.5281/zenodo.24987671"
 ---
 
 # A template/ approach to Reproducible Generative Research
@@ -21,18 +22,18 @@ This work addresses topics in **Computational**: reproducible research, infrastr
 Primary methods and techniques applied in this work:
 
 - **Two-Layer Architecture separating shared infrastructure from project** — Describes a repository design where N independent research projects share infrastructure packages without coupling to each other.
-- **YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX** — Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.
-- **Zero-Mock testing policy with 90% project and 60%** — Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.
+- **Build graph with 17 stages** — The YAML configuration selects ten stages for default runs and eight for core runs.
+- **Coverage thresholds and checks for mocks** — The pipeline sets a 90% project coverage floor and a 60% infrastructure floor. It checks imports for prohibited mocking frameworks.
 - **Feature comparison against nine peer tools across fourteen dimensions** — Compares template/ with workflow managers, literate-programming systems, DVC, Overleaf and OpenAI Prism on enforcement features.
-- **Multi-project pipeline runs measuring coverage, timing, integrity and** — Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings.
+- **Comparison of the project configurations** — Inspects the repository for stage and test counts and records the declared coverage floor for each example.
 
 ## Key Findings
 
 Core contributions and results:
 
-- Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.
+- The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.
 - The manuscript was itself produced by the pipeline it describes, with metrics injected from repository introspection.
-- The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.
+- The comparison identifies eleven capabilities in the template across fourteen surveyed dimensions.
 - States that the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures.
 - Acknowledges the pipeline is single-machine, without native distributed execution, where Snakemake, Nextflow and CWL are superior.
 
@@ -52,6 +53,7 @@ Verification points for this work:
 - PDF SHA-256: ca30ec301ff7026bde57f88b384f7483774520e092039cf83208b360113eebe0
 - Pairing confidence: strong
 - Last checked: 2026-12-15T13:39:36Z
+- Artifact DOI: 10.5281/zenodo.24987671
 
 ## Prerequisites
 

@@ -2,7 +2,12 @@
 
 ## 2026-12-15 — Software catalog and publication links
 
+- Catalog [Active Inference Skills](https://doi.org/10.5281/zenodo.25216383) and link its [0.4.0 deposit](https://zenodo.org/records/25216384), source revision, and full text. The earlier 0.2.0 software release remains available separately.
+- Reconcile the reviewed [December 15 publication evidence](reports/publication_evidence_2026-12-15.md). Align selected manuscripts and citations, retain historical full texts, and label figures by their source edition.
+- The repository classification export moves to schema 1.5. Use `summary.uncataloged` and `acknowledged_not_cataloged`. Resume metrics now use `software_cataloged`, `owned_software_cataloged`, and `aii_software_cataloged`. The exclusion ledger stays at 1.4. The Zenodo checker reads both dated report formats.
 - Add [Lean Scripture](https://doi.org/10.5281/zenodo.25168404), a five-layer Lean 4 formalization, to the bibliography and software catalog.
+- Refresh the public source counts and directory links, distinguish current advisory board listings from the 2027 roster, and link the archived course descriptions.
+- Honor the primary bibliography row for shared folders and distinguish a containing feature from a standalone DOI during reconciliation.
 - Use American English in the catalog, guides, and tools. Keep published titles and historical evidence intact, and read both spellings of the software archive action in pairing reports.
 - Add EntoTech, Active Computeference, the Institute's scientific tools and skills, and seven GNN projects. Link the two manuscripts to their catalog entries and distinguish the software archive from the paper DOI.
 - Include [FourCast](https://github.com/docxology/fourcast/tree/f48a5cc9f0d8d917702d94f74bb8838343ba3a49) as an owned OBS Studio project and [aii-evidence](https://github.com/ActiveInferenceInstitute/aii-evidence/tree/58020f74425ef6517b3fc01fb55a1c30c1cb24b5) as an Institute contribution. Both repositories document runnable tools and include contributions by docxology.

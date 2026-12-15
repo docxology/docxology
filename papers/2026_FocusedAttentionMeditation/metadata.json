@@ -34,7 +34,7 @@
       "evidence": "We develop a three-level hierarchical framework to model the attentional dynamics of focused attention (FA) meditation"
     },
     {
-      "name": "Thoughtseed agents as transient Markov blankets coupled to",
+      "name": "Thoughtseed agents coupled to attentional networks",
       "description": "Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.",
       "evidence": "'thoughtseeds'—transient, agent-like entities forming Markov blankets—minimize variational free energy via bidirectional coupling with attentional networks (DMN, VAN, DAN, FPN)."
     },
@@ -67,9 +67,9 @@
   "doi": "10.1007/978-3-032-16955-6_11",
   "doi_url": "https://doi.org/10.1007/978-3-032-16955-6_11",
   "summary_provenance": {
-    "source": "none",
-    "date": "2026-10-01",
-    "notes": "No licensed full text is archived; domain-template methods and ungrounded findings have been cleared."
+    "source": "abstract",
+    "date": "2026-12-15",
+    "notes": "Methods and findings paraphrase the publisher abstract. The reported differences are simulation results. No licensed full text is archived."
   },
   "abstract_provenance": {
     "source": "abridged publisher synopsis",
@@ -88,5 +88,13 @@
   "pdf_file": null,
   "pages": null,
   "pdf_sha256": null,
-  "pdf_access_note": "No legal PDF found. Checked https://link.springer.com/chapter/10.1007/978-3-032-16955-6_11, https://link.springer.com/content/pdf/10.1007/978-3-032-16955-6_11.pdf (bot challenge), https://api.crossref.org/works/10.1007/978-3-032-16955-6_11 (TDM terms only), OpenAlex and Semantic Scholar (closed), plus arXiv, OSF and Zenodo title searches. docxology/aif_iwai2025_thoughtseeds is not public and https://github.com/prakash-kavi/aif_iwai2025_thoughtseeds contains no manuscript PDF."
+  "pdf_access_note": "No legal PDF found. Checked https://link.springer.com/chapter/10.1007/978-3-032-16955-6_11, https://link.springer.com/content/pdf/10.1007/978-3-032-16955-6_11.pdf (bot challenge), https://api.crossref.org/works/10.1007/978-3-032-16955-6_11 (TDM terms only), OpenAlex and Semantic Scholar (closed), plus arXiv, OSF and Zenodo title searches. docxology/aif_iwai2025_thoughtseeds is not public and https://github.com/prakash-kavi/aif_iwai2025_thoughtseeds contains no manuscript PDF.",
+  "publication_date": "2026-04-01",
+  "related_resources": [
+    {
+      "type": "publisher",
+      "label": "Springer chapter, pp. 182–207",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-16955-6_11"
+    }
+  ]
 }

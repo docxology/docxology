@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T22:47:15Z",
   "links": {
     "codebase": "https://github.com/docxology/CogSecSkills",
     "full_text": "https://docxology.github.io/media/papers/2026_CogSecSkills/full_text.md",
@@ -64,7 +64,7 @@
       "#AgenticAI",
       "#IntelligenceAnalysis"
     ],
-    "implications": "Implication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+    "implications": "Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=CogSecSkills%3A%20Multiharness%20Agentic%20Skills%20for%20Cognitive%20Security%0A%0AA%20defensive%2C%20educational%2C%20harness-neutral%20library%20of%20100%20agentic%20tool-use%20skills%20for%20Cognitive%20Security%20and%20analytic%20tradecraft%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
@@ -72,18 +72,18 @@
     },
     "platforms": {
       "bluesky": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
-      "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+      "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
       "mastodon": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex,…\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
       "x": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
     },
-    "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+    "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
     "short_post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft…\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
     "summary": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance."
   },
   "structured": {
     "domain_name": "Cognitive Security",
     "findings": [
-      "The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+      "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
       "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
       "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
       "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
@@ -99,7 +99,7 @@
       "multiharness skills"
     ],
     "methods": [
-      "Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
+      "Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalog registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
       "Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.",
       "Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.",
       "Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.",

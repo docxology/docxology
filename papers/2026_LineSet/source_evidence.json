@@ -469,5 +469,34 @@
       "original_observation_sha256": "0aee623001fa52f8d3f5a50d8db9a981826917ada5bc888cf71a7ed9eaac4c00",
       "scope": "Public projection only; does not refresh or approve upstream observations."
     }
+  },
+  "citation_review_2026_12_15": {
+    "date": "2026-12-15",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24069474",
+    "title": "The Line Set: The Collected Volume",
+    "doi": "10.5281/zenodo.24069474",
+    "source_archive": "https://zenodo.org/api/records/25071244",
+    "source_archive_version": "0.9.0",
+    "source_archive_doi": "10.5281/zenodo.25071244",
+    "registered_author": {
+      "family": "Friedman",
+      "given": "Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    },
+    "release": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
+    "release_published_at": "2026-12-11T09:15:57Z",
+    "release_pdf": {
+      "bytes": 3998614,
+      "sha256": "e0afe14bd2743b6ddda7e5b82d3255a8ff32ae07fd578a8ba5b6be6801ddad20"
+    },
+    "selected_manuscript": "https://zenodo.org/api/records/22833507",
+    "selected_manuscript_title": "The Line Set: Holding Instruments Apart",
+    "selected_manuscript_cover_title": "The Line Set: The Collected Volume",
+    "scope": "The December citation title agrees with the September cover. The September registry title remains in the original extraction header and registry observation. The September PDF, extraction and quotations remain together. The earlier PDF and its extraction are preserved separately. The separate GitHub release PDF was excluded.",
+    "previous_metadata": "https://github.com/docxology/docxology/blob/c4c20237cfa0ba450b8ad6af421061bdc5eb2e10/papers/2026_LineSet/metadata.json",
+    "previous_metadata_sha256": "e4febccb619ad6a26ee5d275185987ab5c5c27bb5ac8a1a830d9050f1f733139",
+    "earlier_pdf_path": "papers/2026_LineSet/editions/line_set_combined.pdf",
+    "earlier_pdf_sha256": "00fe16032bb4965b226a7770718177c6843ef0d08c413d7b82f4261b929b6838",
+    "earlier_pdf_record": "https://zenodo.org/api/records/21754244"
   }
 }

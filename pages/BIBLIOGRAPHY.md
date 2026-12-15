@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**258 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**259 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**232** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **2** Reports
+**233** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **2** Reports
 
-> **258** works in the table below **·** **257** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **259** works in the table below **·** **258** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -240,7 +240,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 198 | 2026 | 💻 | Paper | SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer | *Zenodo* | [10.5281/zenodo.21418782](https://doi.org/10.5281/zenodo.21418782) | [📁](../papers/2026_SynthOBSFractiSynth/) | Friedman, Daniel Ari |
 | 199 | 2026 | 🧠 | Paper | Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings | *Zenodo* | [10.5281/zenodo.21695160](https://doi.org/10.5281/zenodo.21695160) | [📁](../papers/2026_ActiveInferencePower/) | Friedman, Daniel Ari |
 | 200 | 2026 | 💻 | Paper | The Witness Register: Co-Registration Without Aggregation | *Zenodo* | [10.5281/zenodo.24069487](https://doi.org/10.5281/zenodo.24069487) · [Prior deposit](https://doi.org/10.5281/zenodo.21754245) | [📁](../papers/2026_WitnessRegister/) | Friedman, Daniel Ari |
-| 201 | 2026 | 💻 | Paper | The Line Set: Holding Instruments Apart | *Zenodo* | [10.5281/zenodo.24069474](https://doi.org/10.5281/zenodo.24069474) · [Prior deposit](https://doi.org/10.5281/zenodo.21754243) | [📁](../papers/2026_LineSet/) | Friedman, Daniel Ari |
+| 201 | 2026 | 💻 | Paper | The Line Set: The Collected Volume | *Zenodo* | [10.5281/zenodo.24069474](https://doi.org/10.5281/zenodo.24069474) · [Prior deposit](https://doi.org/10.5281/zenodo.21754243) | [📁](../papers/2026_LineSet/) | Friedman, Daniel Ari |
 | 202 | 2026 | 💻 | Paper | White Line: A Typed Ledger for the Edge of the Claim | *Zenodo* | [10.5281/zenodo.24069433](https://doi.org/10.5281/zenodo.24069433) · [Prior deposit](https://doi.org/10.5281/zenodo.21754241) | [📁](../papers/2026_WhiteLine/) | Friedman, Daniel Ari |
 | 203 | 2026 | 🛡️ | Paper | Personal Red Lines for Development | *Zenodo* | [10.5281/zenodo.24069255](https://doi.org/10.5281/zenodo.24069255) · [Prior deposit](https://doi.org/10.5281/zenodo.21754239) | [📁](../papers/2026_PersonalRedLines/) | Friedman, Daniel Ari |
 | 204 | 2026 | 💻 | Paper | Golden Line: Toward What Matters | *Zenodo* | [10.5281/zenodo.24069423](https://doi.org/10.5281/zenodo.24069423) · [Prior deposit](https://doi.org/10.5281/zenodo.21754237) | [📁](../papers/2026_GoldenLine/) | Friedman, Daniel Ari |
@@ -261,7 +261,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 219 | 2026 | 💻 | Paper | daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation | *Zenodo* | [10.5281/zenodo.22816187](https://doi.org/10.5281/zenodo.22816187) | [📁](../papers/2026_JevPractice/) | Friedman, Daniel Ari |
 | 220 | 2026 | 💻 | Paper | Green Line: a capacity-under-development instrument | *Zenodo* | [10.5281/zenodo.24069456](https://doi.org/10.5281/zenodo.24069456) · [Prior deposit](https://doi.org/10.5281/zenodo.22833491) | [📁](../papers/2026_GreenLine/) | Friedman, Daniel Ari |
 | 221 | 2026 | 🧠 | Paper | The Blue Line: A Stewardship Instrument for Maintained Commitments | *Zenodo* | [10.5281/zenodo.24069450](https://doi.org/10.5281/zenodo.24069450) · [Prior deposit](https://doi.org/10.5281/zenodo.22833489) | [📁](../papers/2026_BlueLine/) | Friedman, Daniel Ari |
-| 222 | 2026 | 🧠 | Paper | The Violet Line: A Consent Ledger of Affected Parties | *Zenodo* | [10.5281/zenodo.22833487](https://doi.org/10.5281/zenodo.22833487) | [📁](../papers/2026_VioletLine/) | Friedman, Daniel Ari |
+| 222 | 2026 | 🧠 | Paper | Violet Line: Reviewing Records of Affected-Party Consent | *Zenodo* | [10.5281/zenodo.22833487](https://doi.org/10.5281/zenodo.22833487) | [📁](../papers/2026_VioletLine/) | Friedman, Daniel Ari |
 | 223 | 2026 | 💻 | Paper | The Silver Line: A Memory-and-Succession Instrument | *Zenodo* | [10.5281/zenodo.24069438](https://doi.org/10.5281/zenodo.24069438) · [Prior deposit](https://doi.org/10.5281/zenodo.22833485) | [📁](../papers/2026_SilverLine/) | Friedman, Daniel Ari |
 | 224 | 2026 | 🌍 | Paper | Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference | *Zenodo* | [10.5281/zenodo.23066903](https://doi.org/10.5281/zenodo.23066903) | [📁](../papers/2026_CoordinatingField/) | Ober, Edward; Maren, Alianna; Friston, Karl J.; Hurtado, Ana Magdalena; Pashea, Andrew; Friedman, Daniel; Sabine, Alexander; Safron, Adam |
 | 225 | 2026 | 🧠 | Paper | Active Inference -- A Synthetic Overview | *Zenodo* | [10.5281/zenodo.23321280](https://doi.org/10.5281/zenodo.23321280) | [📁](../papers/2026_ActiveInferenceSynthetic/) | Friedman, Daniel Ari; Alexandra Mikhailova |
@@ -302,6 +302,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 260 | 2026 | 🧠 | Paper | Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation | *arXiv (preprint)* | [10.48550/arXiv.2607.14833](https://doi.org/10.48550/arXiv.2607.14833) | [📁](../papers/2026_RecognizingMindWandering/) | Kavi, Prakash Chandra; Friedman, Daniel Ari; Patow, Gustavo |
 | 261 | 2026 | 💻 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | *GitHub Releases* | [Public manuscript release](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) | [📁](../papers/2026_ExoplanetReviewPipeline/) | Friedman, Daniel Ari |
 | 262 | 2026 | 💻 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | *Zenodo* | [10.5281/zenodo.25168404](https://doi.org/10.5281/zenodo.25168404) | [📁](../papers/2026_LeanScripture/) | Friedman, Daniel Ari |
+| 263 | 2026 | 🧠 | Paper | Active Inference Skills | *Zenodo* | [10.5281/zenodo.25216383](https://doi.org/10.5281/zenodo.25216383) | [📁](../papers/2026_ActiveInferenceSkills/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index
@@ -323,6 +324,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 
 > Current domain total: [current totals](../reports/current_counts.md)
 
+- **2026** — Active Inference Skills · [📁](../papers/2026_ActiveInferenceSkills/)
 - **2026** — Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics · [📁](../papers/2026_FEPLean/)
 - **2026** — Compositional Approaches to Linguistic Case for Cognitive Modeling · [📁](../papers/2026_CognitiveCaseDiagrams/)
 - **2026** — A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring · [📁](../papers/2026_ActInfMetaAnalysis/)

@@ -72,32 +72,32 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Corpus of 369 entomology publications mined from PubMed and arXiv",
-      "description": "Literature-mining classes queried PubMed (ants/eusocial/colony terms) and arXiv q-bio, then deduplicated and quality-filtered the records.",
-      "evidence": "The primary corpus was assembled by querying two open-access databases — PubMed (NCBI) and arXiv — using the PubMedMiner and ArXivMiner classes implemented in src/data/literature_mining.py ."
+      "name": "Identification of the abstract corpus",
+      "description": "The main analysis uses the 7,599 abstracts that could be linked to their sources. Ten unmatched strings were excluded.",
+      "evidence": "The headline layer contains 7599 source-identified abstracts from 7609 stored strings; 10 unreconciled strings are re- tained but excluded."
     },
     {
-      "name": "Seed-expansion term extraction into six Ento-Linguistic domains",
-      "description": "Tokens matched to domain seed lexicons (e.g. Power & Labor, Kin & Relatedness, Economics) are extended to co-occurring tokens in a 3-token window.",
-      "evidence": "tokens are first matched against a domain seed lexicon, then extended to co-occurring tokens within a 3-token sliding window."
+      "name": "Separate document and concept networks",
+      "description": "Distinguishes term co-occurrence in documents from vocabulary overlap among six predefined categories.",
+      "evidence": "The pipeline separates observed document-level term co-occurrence from a map of 6 predefined concept categories with 15 vocabulary-overlap relationships."
     },
     {
-      "name": "Semantic entropy of terms via k-means over TF-IDF usage contexts",
-      "description": "Ambiguity of each sufficiently attested term is scored as Shannon entropy (bits) over clustered usage contexts.",
-      "evidence": "To quantify terminological ambiguity, we compute Semantic Entropy 𝐻(𝑡) for each term 𝑡with suﬀicient attestation (≥5 valid contexts):"
+      "name": "Sentence-context analysis",
+      "description": "Uses TF-IDF clustering and Shannon entropy to describe how terms appear across sentence contexts.",
+      "evidence": "TF-IDF clustering and Shannon entropy summarize sentence-context distributions"
     },
     {
-      "name": "Six-layer deterministic analysis pipeline including networks and CACE",
-      "description": "Layers cover extraction, entropy, domain statistics, conceptual networks/centrality, rhetorical scoring, and CACE meta-standard evaluation.",
-      "evidence": "(4) conceptual network construction and centrality analysis, (5) rhetorical and discourse pattern scoring, and (6) CACE meta-standard evaluation."
+      "name": "Fixed-margin network comparison",
+      "description": "Compares the selected-term network with a randomized reference that preserves the incidence margins.",
+      "evidence": "A separately receipted fixed-margin comparison finds fewer edges and lower clustering in the selected-term graph than in its finite-chain randomized reference"
     }
   ],
   "key_findings": [
-    "The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.",
-    "Terminology networks are strongly modular with cross-domain bridging, most prominently in Power and Labor, which has 43 bridging terms.",
-    "16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.",
-    "Economics terms have the highest mean semantic entropy (1.21 bits) of all domains despite having zero bridging terms.",
-    "CACE scoring of the \"slave\" to \"host worker\" reform shows aggregate scores rising from 0.38 to 0.81."
+    "The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.",
+    "The six predefined concept categories shared vocabulary across fifteen relationships.",
+    "Multiple labels applied to 11.9% of assigned terms. This percentage measures overlap in classification.",
+    "The selected-term graph had fewer edges and lower clustering than the randomized reference.",
+    "The proposed CACE scores still need validation against independent human judgments."
   ],
   "related_papers": [
     "2016_AntGenetics",
@@ -107,32 +107,38 @@
   "github_release_url": "https://github.com/docxology/ento_linguistics/releases/tag/v1.3.1",
   "release_tag": "v1.3.1",
   "release_name": "Ento-Linguistics v1.3.1 — corpus-custody patch",
-  "pdf_sha256": "",
+  "pdf_sha256": "5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
     "github_repo_self_linked"
   ],
   "key_findings_evidence": [
-    "extracts 888 candidate terms (with 261 assigned to specific semantic domains across 6 conceptual clusters linked by 9 weighted relationships).",
-    "The resulting terminology networks display strong modularity alongside systematic cross-domain bridging—most prominently in the Power and Labor domain, where 43 bridging terms generate extensive semantic bleed-over into adjacent domains.",
-    "Across all 261 domain-assigned terms, 16.9% exhibit context-dependent semantic drift",
-    "Notably, Economics terms exhibit the highest mean semantic entropy (1.21 bits) of all domains despite zero",
-    "Aggregate scores rise from 0.38 (“slave”) to 0.81 (“host worker”)"
+    "This headline layer contains 998,645 processed tokens and 11,700 candidate terms, of which 1330 receive rule-based domain assignments.",
+    "a map of 6 predefined concept categories with 15 vocabulary-overlap relationships",
+    "Among assigned terms, 11.9% receive multiple labels; this measures classification overlap rather than semantic drift.",
+    "fewer edges and lower clustering in the selected-term graph than in its finite-chain randomized reference",
+    "CACE scores have not been validated against independent human judgments."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
+    "date": "2026-12-15",
     "work_kind": "empirical",
-    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "Computational corpus analysis plus a proposed CACE (Clarity, Appropriateness, Consistency, Evolvability) framework. The semantic-entropy quote preserves an 'ff' ligature (U+FB00) and math-italic characters from extraction. Corpus is English-only, per the paper's stated limitations.",
-    "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
+    "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+    "notes": "The headline analysis uses source-identified abstracts. The other text collections remain separate, and the study does not infer reader effects from vocabulary overlap.",
+    "source_pdf_sha256": "5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
+    "source_text_sha256": "fe24efd21912c393fcfefc9608a5bff1e4b2a5d071e227c21063c726829255ac",
+    "selected_record_id": "23287623"
   },
-  "abstract": "Scientific language does not merely describe biological phenomena; it actively constitutes the generative models through which researchers parse complex systems. This paper makes three core contributions to understanding—and correcting—the epistemic consequences of this constitutive role. First, we introduce a six-domain Ento-Linguistic framework that decomposes the terminological landscape of insect research into analytically tractable themes, isolating domains where anthropomorphic language most severely distorts causal modeling. Second, we develop an open-source computational pipeline that integrates automated term extraction, co-occurrence network construction, and information-theoretic ambiguity scoring with principles from Active Inference and Complex Systems Theory. Third, we propose and validate four evidence-based meta-standards—Clarity, Appropriateness, Consistency, and Evolvability (CACE)—as a formalized protocol for lexical engineering. Analysis of a corpus encompassing 369 entomological publications (48787 tokens; 7105 unique token types; Type–Token Ratio 0.1456) extracts 888 candidate terms (with 261 assigned to specific semantic domains across 6 conceptual clusters linked by 9 weighted relationships). The resulting terminology networks display strong modularity alongside systematic cross-domain bridging—most prominently in the Power and Labor domain, where 43 bridging terms generate extensive semantic bleed-over into adjacent domains. Terms such as “queen” (241 occurrences), “worker” (269), and “caste” (121) implicitly impose hierarchical control topologies onto biological structures that are fundamentally stigmergic and decentralized. Across all 261 domain-assigned terms, 16.9% exhibit context-dependent semantic drift, demonstrating how conceptual constructs like “individuality” span multiple biological scales and consequently blur the formal systemic boundaries (Markov Blankets) required for mathematically rigorous modeling. The accompanying fully reproducible computational pipeline provides the quantitative analytical tools necessary for a more self-aware and epistemically rigorous scientific practice. All code and data are available at https://github.com/docxology/ento_linguistics.",
+  "abstract": "Terms such as queen, worker, and colony connect biological descriptions to familiar social concepts. This study introduces a six-domain Ento-Linguistic framework and an open-source descriptive text-analysis pipeline. The headline layer contains 7599 source-identified abstracts from 7609 stored strings; 10 unreconciled strings are retained but excluded. This headline layer contains 998,645 processed tokens and 11,700 candidate terms, of which 1330 receive rule-based domain assignments. The pipeline separates observed document-level term co-occurrence from a map of 6 predefined concept categories with 15 vocabulary-overlap relationships. Among assigned terms, 11.9% receive multiple labels; this measures classification overlap rather than semantic drift. Complementary analyses use 6997 PMC full-text records, 2430 historical OCR documents, and a separate arXiv layer. TF-IDF clustering and Shannon entropy summarize sentence-context distributions, while lexical patterns identify candidate framing contexts. A separately receipted fixed-margin comparison finds fewer edges and lower clustering in the selected-term graph than in its finite-chain randomized reference, indicating concentration of co-occurrence relative to the preserved incidence margins. Clarity, Appropriateness, Consistency, and Evolvability (CACE) are proposed as heuristic evaluation dimensions. Neither cluster entropy nor marker occurrence establishes distortion of biological understanding, and CACE scores have not been validated against independent human judgments. A deterministic vocabulary–threshold diagnostic makes the dependence of density and clustering on network representation explicit. Complexity motivates questions about units, coupling, feedback and scale; it is not inferred from a dense lexical projection. Provenance gaps, mixed-topic retrieval, OCR errors, overlapping groups, and explicitly bounded analyses limit interpretation. The contribution is a reproducible descriptive workflow and a framework for subsequent annotated, hypothesis-driven research, rather than a causal test of language shaping scientific thought.",
   "abstract_provenance": {
-    "source": "papers/paper_metadata.json",
-    "date": "2026-10-01",
-    "basis": "Passage recovered from the document",
-    "evidence_source": "full_text.md"
-  }
+    "source": "full_text.md",
+    "evidence_source": "full_text.md",
+    "date": "2026-12-15",
+    "basis": "Abstract section of the selected manuscript, with line wrapping and line-end hyphenation removed."
+  },
+  "artifact_doi": "10.5281/zenodo.23287623",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.23287623",
+  "primary_pdf": "Ento_Linguistics_manuscript.pdf",
+  "pages": 53
 }

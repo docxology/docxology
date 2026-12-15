@@ -23,9 +23,7 @@ from generated_outputs import read_generated_output_text
 ORCID = "0000-0001-6232-9096"
 
 
-# Pairing reports dated before 2026-12-14 spell one action type in British English. They are
-# immutable receipts that the public-source review replays and current counts copy, so readers
-# translate the legacy name on load rather than rewriting recorded bytes.
+# Translate legacy action names on read. Historical report bytes are evidence.
 LEGACY_ACTION_TYPES = {"software_catalogued": "software_cataloged"}
 
 
@@ -38,14 +36,22 @@ def current_pairing_report(payload: Any) -> Any:
     if isinstance(actions, list):
         out["actions"] = [
             {**action, "action_type": LEGACY_ACTION_TYPES[action["action_type"]]}
-            if isinstance(action, dict) and action.get("action_type") in LEGACY_ACTION_TYPES
+            if isinstance(action, dict)
+            and isinstance(action.get("action_type"), str)
+            and action["action_type"] in LEGACY_ACTION_TYPES
             else action
             for action in actions
         ]
     counts = payload.get("counts")
     if isinstance(counts, dict):
-        out["counts"] = {LEGACY_ACTION_TYPES.get(key, key): value for key, value in counts.items()}
+        for legacy, current in LEGACY_ACTION_TYPES.items():
+            if legacy in counts and current in counts:
+                raise ValueError(f"Ambiguous pairing counts for {current}")
+        out["counts"] = {
+            LEGACY_ACTION_TYPES.get(key, key): value for key, value in counts.items()
+        }
     return out
+
 
 DOI_RE = re.compile(r"10\.\d{4,9}/[-._;()/:A-Z0-9]+", re.I)
 GITHUB_RELEASE_RE = re.compile(

@@ -39,6 +39,7 @@ COMMON_INPUTS = (
     "papers/Example/source_evidence.json",
     "papers/Example/manuscript.PDF",
     "papers/Example/images/page1.png",
+    "papers/Example/social/images/manifest.json",
     "code/src/paper_artifacts.py",
     "code/src/paper_gallery.py",
     "code/src/site_nav.py",

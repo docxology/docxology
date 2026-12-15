@@ -18,9 +18,9 @@
 
 ## Methods
 
-- **Per-forager MDP formulation of active inference** — Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modelled as one agent.
+- **Per-forager MDP formulation of active inference** — Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modeled as one agent.
 - **In silico alternating T-maze foraging paradigm** — Simulated colonies search a T-maze in which the food patch switches arm every 500 of 2,000 time steps, with a decaying attractant trail pheromone.
-- **Inbound-only trail pheromone deposition rule** — Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modelled on Formica red wood ants.
+- **Inbound-only trail pheromone deposition rule** — Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modeled on Formica red wood ants.
 - **Simulations of colony sizes 10, 30, 50, and 70 foragers** — Ran 2,000-step simulations at four colony sizes and tracked round trips and a mean Euclidean inter-ant distance coefficient as colony-level phenotypes.
 
 ## Key Findings

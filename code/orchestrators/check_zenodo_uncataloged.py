@@ -614,7 +614,20 @@ def check_report(
     report_path: Path | None = None, *, repo_root: Path = REPO_ROOT
 ) -> list[str]:
     """Check reports; new manual grants re-resolve their saved observation context."""
-    path = report_path or latest_report("zenodo_uncataloged_*.json", required=False)
+    path = report_path
+    if path is None:
+        # Compare dates across prefixes. Prefer the current name on a tie.
+        paths = (
+            latest_report(
+                f"zenodo_{key}_*.json", required=False, report_dir=repo_root / "reports"
+            )
+            for key in ("uncataloged", "uncatalogued")
+        )
+        path = max(
+            (p for p in paths if p is not None),
+            default=None,
+            key=lambda p: p.stem.rsplit("_", 1)[-1],
+        )
     if path is None:
         return [
             "no zenodo_uncataloged report found -- run this script without --check first"
@@ -623,11 +636,27 @@ def check_report(
     problems = []
     if payload.get("warnings"):
         problems.append(f"API warnings present: {payload['warnings']}")
-    count = payload.get("uncataloged_count", 0)
-    if count:
-        titles = ", ".join(
-            item["title"] for item in payload.get("uncataloged", [])[:5]
-        )
+    findings = []
+    for key in ("uncataloged", "uncatalogued"):
+        count_key = f"{key}_count"
+        if key not in payload and count_key not in payload:
+            continue
+        count, rows = payload.get(count_key), payload.get(key)
+        if (
+            type(count) is not int
+            or not isinstance(rows, list)
+            or count != len(rows)
+            or any(
+                not isinstance(row, dict) or not isinstance(row.get("title"), str)
+                for row in rows
+            )
+        ):
+            return [*problems, f"Malformed {key} count or records"]
+        findings.append(rows)
+    if not findings or any(rows != findings[0] for rows in findings):
+        return [*problems, "Missing or conflicting uncataloged records"]
+    if count := len(findings[0]):
+        titles = ", ".join(item["title"] for item in findings[0][:5])
         problems.append(f"{count} Zenodo record(s) not in the bibliography: {titles}")
     non_canonical_count = payload.get("non_canonical_doi_count", 0)
     if non_canonical_count:

@@ -2,7 +2,7 @@ CogSecSkills: Multiharness Agentic Skills for Cognitive Security
 
 A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.
 
-Implication: The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.
+Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.
 
 Paper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
 

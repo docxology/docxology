@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Mapping of SoSPT systems processes onto Active Inference concepts, Terminology alignment via the Active Inference Ontology, Curated literature pointers per systems process
-- Identifies findings: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries., The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view.
+- Identifies findings: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries., The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view.
 - Maps contributions to Presentations & Media literature
 
 ### 🎓 EDUCATOR

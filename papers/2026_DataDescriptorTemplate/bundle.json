@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:45Z",
+  "generated_at": "2026-12-15T22:47:15Z",
   "links": {
     "codebase": "https://github.com/docxology/template_data_descriptor",
     "full_text": "https://docxology.github.io/media/papers/2026_DataDescriptorTemplate/full_text.md",
@@ -84,7 +84,7 @@
     "domain_name": "Computational",
     "findings": [
       "The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.",
-      "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised.",
+      "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalized.",
       "The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.",
       "The work explicitly makes no scientific claim about the synthetic data; claims are limited to how to describe and release a dataset."
     ],

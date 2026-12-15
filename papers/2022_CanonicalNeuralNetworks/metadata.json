@@ -71,7 +71,7 @@
     "A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
     "Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.",
     "Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.",
-    "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour."
+    "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behavior."
   ],
   "related_papers": [
     "2018_WoodliceAndMen",
@@ -98,7 +98,7 @@
   "pdf_file": "2022_CanonicalNeuralNetworks.pdf",
   "pages": 15,
   "pdf_sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
-  "pdf_access_note": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the catalogued title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2.",
+  "pdf_access_note": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the cataloged title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2.",
   "content_completion": {
     "status": "verified",
     "source": "full_text",

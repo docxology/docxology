@@ -529,18 +529,18 @@ def _claims() -> list[dict]:
         },
         {
             "id": "aii-scientific-advisory-board-count",
-            "claim": "On 2026-11-08, the Active Inference Institute site listed 31 current Scientific Advisory Board members.",
+            "claim": "On December 15, 2026, the Active Inference Institute listed 26 people in its current Scientific Advisory Board directory and announced 82 members for 2027.",
             "status": "public-profile",
             "sources": [
                 "https://activeinference.institute/structure/scientific-advisory-board/",
                 "pages/LINKS.md",
                 "pages/DISCOVERY.md",
             ],
-            "checked_at": "2026-11-08",
+            "checked_at": "2026-12-15",
             "confidence": "medium",
-            "verification_method": "The current Scientific Advisory Board section listed 31 members with public directory profiles and 30 additional public-page links.",
+            "verification_method": "Counted 26 entries and 25 individual page links in the current directory. The 2027 total comes from the separate membership announcement on the same page.",
             "maintenance_owner": "INTEGRATOR",
-            "caveat": "State this as the current public membership count, not a cohort announcement or a claim about any specific announcement month.",
+            "caveat": "The directory and the 2027 announcement cover different periods. Report the observation date with the counts.",
         },
         {
             "id": "aii-textbook-cohorts",

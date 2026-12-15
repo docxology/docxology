@@ -18,9 +18,9 @@
 
 ## Methods
 
-- **Numerical simulations of language generation, acquisition and emergence** — Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimising variational free energy over states, parameters and structure.
+- **Numerical simulations of language generation, acquisition and emergence** — Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimizing variational free energy over states, parameters and structure.
 - **Discrete-state generative model of three sentinels observing a subject** — Three agents with complementary views share a model with location, proximity, pose and gaze factors, four visual, one proprioceptive and three auditory modalities.
-- **With/without-communication comparison via zero-precision auditory** — Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognise auditory cues.
+- **With/without-communication comparison via zero-precision auditory** — Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognize auditory cues.
 - **Active learning of Dirichlet counts and structure learning** — Language acquisition uses accumulation of Dirichlet counts; emergence uses structure learning updating priors over Dirichlet counts with Bayesian model reduction.
 - **SPM Matlab routines (spm_MDP_VB_XXX.m) for belief updating** — Generic belief updates were implemented with standard SPM academic software routines.
 

@@ -18,19 +18,19 @@
 
 ## Methods
 
-- **daf-jev layered Python client for the System One endpoint** — Implements typed builders (noul, choice, score), sync/async clients with a pure retry policy, and a typed exception hierarchy over one HTTP endpoint.
-- **Pure-function decision patterns and a concurrent batch Evaluator** — composite_score, confidence_gate, and route/pick turn typed answers into decisions locally; the Evaluator runs a fixed question set over many states without aborting on failures.
+- **Typed decision clients and provider adapters** — Combines typed clients and pure composition with adapters for local models, hosted endpoints, constrained generation, and supervised references.
+- **Grouped evaluation and decision policies** — Supports grouped evaluation, policy selection on validation data, cost-aware cascade replay, and per-attempt accounting.
 - **Live-API batching benchmark at batch widths 5, 10, and 20** — Compares one batched call against sequential single-question calls on the jev-latest model, recording wall time and token totals.
 - **Self-consistency calibration benchmark (6 states × 5 repeats)** — Scores choice answers against the modal choice across repeats and noul answers by pairwise stability, computing ECE and Brier score without external ground truth.
-- **No-mock test suite and hash-manifested documentation snapshot** — Unit tests drive the real transport against a local HTTP server; model claims are grounded in a 108-page hashed snapshot of the vendor documentation.
+- **Scoring against independent labels** — Distinguishes scores based on independent labels from the concentration of predictions and agreement across repeated responses.
 
 ## Key Findings
 
 - Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.
-- At the widest batch width the sequential strategy used 4.22 times the tokens of the batched call, so batching was both faster and cheaper.
+- At the widest batch width, sequential calls used 4.22 times as many tokens as the batched call. The ratio measures token use.
 - End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).
-- Under a self-consistency proxy, the calibration benchmark reported ECE 0.0730 and Brier 0.0252; the author notes this shows consistency with proxy labels, not correctness about the world.
-- The unit test suite reached 93.08 measured coverage.
+- Against proxy labels, the choice benchmark reported an expected calibration error of 0.0730 and a Brier score of 0.0252.
+- The paper reports software coverage of 92.95% for the retained verification inputs.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
@@ -39,6 +39,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub repository: [docxology/daf-jev](https://github.com/docxology/daf-jev)
 - GitHub release: [v0.7.0](https://github.com/docxology/daf-jev/releases/tag/v0.7.0)
 - DOI: [10.5281/zenodo.22816187](https://doi.org/10.5281/zenodo.22816187)
+- Artifact DOI: [10.5281/zenodo.23270982](https://doi.org/10.5281/zenodo.23270982)
 - Zenodo record: [https://zenodo.org/records/22816187](https://zenodo.org/records/22816187)
 - PDF: [daf-jev-0.7.2-manuscript.pdf](https://docxology.github.io/media/papers/2026_JevPractice/daf-jev-0.7.2-manuscript.pdf)
 - PDF: [daf-jev_combined.pdf](https://docxology.github.io/media/papers/2026_JevPractice/daf-jev_combined.pdf)

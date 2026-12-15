@@ -21,7 +21,7 @@ This work addresses topics in **Cognitive Security**: active inference, POMDP, b
 Primary methods and techniques applied in this work:
 
 - **Synthetic waypoint benchmark: FractalRabbit fixture plus NSA simulator** — The headline lane uses a deterministic synthetic FractalRabbit-format fixture; a separate lane runs the pinned open-source NSA FractalRabbit software.
-- **Discrete POMDP generative model over grid cells with** — Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.
+- **Discrete POMDP generative model over grid cells with** — Waypoints are discretized into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.
 - **Matched-information comparison of 14 predictors incl. HMM, particle** — Temporal, Markov, sequence, state-space, neural, latent-state and active inference predictors are scored on held-out next-cell log-loss under matched information sets.
 - **Soft-vs-hard marginalization protocol under a K-ary symmetric noisy** — Soft belief, hard MAP and observed-Markov predictors share transition, emission and priors, differing only in marginalize-versus-commit, across emission flip probabilities.
 - **Traveller-clustered bootstrap with Holm and Benjamini-Hochberg** — Paired loss differences use traveller-clustered bootstrap intervals (B = 2000) with Holm-Bonferroni primary and BH secondary correction.

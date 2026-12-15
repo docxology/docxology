@@ -22,8 +22,8 @@
 
 - **Generation from version-controlled Markdown, tested Python, and Mermaid** — The open textbook is built from Markdown manuscript sources, tested Python modules, programmatically generated figures and rendered Mermaid diagrams.
 - **Python modules for models such as Michaelis-Menten and Hodgkin-Huxley** — Each quantitative model introduced in a chapter exists as a working module in the codebase, used to generate figures.
-- **Manifest-driven organisation from manuscript/config.yaml** — Navigation, scope tables and appendix ordering are generated from a single config.yaml manifest so they stay aligned with the rendered table of contents.
-- **Five Big Ideas mapped to AAAS Vision and Change core concepts** — The book organises recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts.
+- **Manifest-driven organization from manuscript/config.yaml** — Navigation, scope tables and appendix ordering are generated from a single config.yaml manifest so they stay aligned with the rendered table of contents.
+- **Five Big Ideas mapped to AAAS Vision and Change core concepts** — The book organizes recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts.
 
 ## Key Findings
 

@@ -562,6 +562,11 @@ def _version_for(
 ) -> str | None:
     if remote is not None and remote.version:
         return remote.version
+    # A software release can be newer than its companion manuscript.
+    if local_name and local_name == metadata.get("primary_pdf"):
+        edition = _plain_text(metadata.get("edition_version"))
+        if edition:
+            return edition
     declared = _plain_text(metadata.get("version"))
     if declared:
         return declared

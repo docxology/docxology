@@ -23,7 +23,7 @@ Primary methods and techniques applied in this work:
 - **Three system-prompted trader personas as binary judges** — Optimist, neutral and pessimist personas each make a bullish/bearish call on the same 64 authored market scenarios, run through six local models via Ollama.
 - **Unsupervised NTQR ErrorIndependentEvaluation on vote counts** — Recovers per-persona, per-label accuracy from unlabeled vote patterns only; authored truth is held out and used afterward to score recovery error.
 - **Deliberately unbalanced 40/24 scenario deck** — The answer key is set to prevalence 0.625 to avoid the evaluator's removable singularity at prevalence exactly 1/2.
-- **Schema-constrained JSON vote collection** — Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analysed.
+- **Schema-constrained JSON vote collection** — Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analyzed.
 - **Scenario bootstrap and deterministic synthetic-ensemble study** — Bootstraps over scenarios for a CI on recovery MAE, and runs synthetic ensembles with known truth to test error scaling, correlated errors and tie-break failure.
 
 ## Key Findings

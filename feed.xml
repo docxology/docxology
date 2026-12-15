@@ -6,20 +6,20 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:55:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:48:35 +0000</lastBuildDate>
+    <item>
+      <title>Active Inference Skills</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html</link>
+      <guid isPermaLink="false">work-Friedman2026ActiveInferenceSkills263</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Active Inference · 2026</description>
+    </item>
     <item>
       <title>Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions</title>
       <link>https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html</link>
       <guid isPermaLink="false">work-Friedman2026LeanScriptureFiveLayer262</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller&#x27;s Synergetics</title>
-      <link>https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html</link>
-      <guid isPermaLink="false">work-Friedman2026OPHFEPSynergeticsExecutable238</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
     </item>
     <item>
       <title>Active Computeference: Bayesian Generative Models of the Computer Stack</title>

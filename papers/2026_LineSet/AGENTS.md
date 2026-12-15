@@ -1,8 +1,8 @@
 <!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
 
-# AGENTS.md — The Line Set: Holding Instruments Apart
+# AGENTS.md — The Line Set: The Collected Volume
 
-**Paper**: The Line Set: Holding Instruments Apart (2026)
+**Paper**: The Line Set: The Collected Volume (2026)
 **Domain**: Computational
 **Authors**: Daniel Ari Friedman
 
@@ -26,7 +26,7 @@
 - Maintains prerequisite knowledge mapping
 
 ### 🔗 INTEGRATOR
-- Connects The Line Set: Holding Instruments Apart to related works in the bibliography
+- Connects The Line Set: The Collected Volume to related works in the bibliography
 - Maps paper-to-software relationships
 - Updates cross-domain connections
 

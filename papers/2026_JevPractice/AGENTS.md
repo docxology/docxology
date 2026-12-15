@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: daf-jev layered Python client for the System One endpoint, Pure-function decision patterns and a concurrent batch Evaluator, Live-API batching benchmark at batch widths 5, 10, and 20
-- Identifies findings: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths., At the widest batch width the sequential strategy used 4.22 times the tokens of the batched call, so batching was both faster and cheaper., End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).
+- Extracts methods: Typed decision clients and provider adapters, Grouped evaluation and decision policies, Live-API batching benchmark at batch widths 5, 10, and 20
+- Identifies findings: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths., At the widest batch width, sequential calls used 4.22 times as many tokens as the batched call. The ratio measures token use., End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

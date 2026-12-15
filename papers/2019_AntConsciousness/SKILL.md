@@ -20,7 +20,7 @@ This work addresses topics in **Entomology**: consciousness, ant colony, Ant Col
 
 Primary methods and techniques applied in this work:
 
-- **Forward vs reverse tests, framed as Kuhnian normal** — Theories of consciousness are classed as forward tests (classifying arbitrary systems) needing calibration by a reverse test, analogised to normal vs revolutionary science.
+- **Forward vs reverse tests, framed as Kuhnian normal** — Theories of consciousness are classed as forward tests (classifying arbitrary systems) needing calibration by a reverse test, analogized to normal vs revolutionary science.
 - **The Ant Colony Test (ACT): does a theory** — The authors define the ACT as a reverse test that checks the internal and external coherence of theories of consciousness against the ant colony.
 - **Applying the ACT to four genres of consciousness frameworks** — The ACT is juxtaposed with neurobiological (structural/functional), behaviorist spatial-awareness, cognitive (emotion/bias), and mathematical (IIT, FEP) frameworks.
 - **Redeployment of published social insect neurobehavioral and ecological** — Existing empirical studies of ant and bee colonies (planning, information transfer, inter-colony interaction) are used to evaluate each framework's predictions.
@@ -31,7 +31,7 @@ Core contributions and results:
 
 - Neuroanatomical theories exclude colony consciousness a priori, so the ACT suggests they have limited carryover to other species or architectures.
 - Under IIT, the authors tentatively argue that the colony seems to have a higher Φmax than aggregate individual workers and thus would represent a conscious entity, while noting it is too early for firm claims.
-- Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modelling might support rudimentary colony self-awareness, though few experiments exist.
+- Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modeling might support rudimentary colony self-awareness, though few experiments exist.
 - Since several frameworks predict colony-level awareness, either colonies are aware or current approaches are individually inadequate and collectively inconsistent.
 - Unlike brains, social insect colonies can be ethically manipulated, divided, or drugged, which the authors present as making the ant colony a tractable model system for consciousness experiments.
 

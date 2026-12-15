@@ -30,7 +30,7 @@ Core contributions and results:
 
 - The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.
 - It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate.
-- It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems.
+- It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modeling systems.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 

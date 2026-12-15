@@ -2,6 +2,6 @@ Con-cat-enate: pilot overview
 
 Short overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.
 
-Implication: The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.
+Implication: The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.
 
 Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "23270982",
+    "concept_doi": "10.5281/zenodo.22816187",
+    "artifact_doi": "10.5281/zenodo.23270982",
+    "version": "0.7.2",
+    "name": "daf-jev-0.7.2-manuscript.pdf",
+    "url": "https://zenodo.org/api/records/23270982/files/daf-jev-0.7.2-manuscript.pdf/content",
+    "bytes": 1829991,
+    "sha256": "c5b3f5d21eee2a0b4ef7d44378eed85eb3e2af5a2c64888081ea9823bde4c7b6",
+    "md5": "ddc85f75a6a13fa72ce04f8aa627a263",
+    "pages": 30,
+    "storage": "Retained local PDF in this paper folder."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "c38923c836eb41dc5e0cce132de650f1f2eeeadc11f7c436548edeb68d371d1e",
+    "source_pdf_sha256": "c5b3f5d21eee2a0b4ef7d44378eed85eb3e2af5a2c64888081ea9823bde4c7b6",
+    "tool": "PyMuPDF 1.28.2",
+    "extractor": "code/orchestrators/extract_paper_texts.py",
+    "extractor_sha256": "1fd7990a7ec2ece01a686ec4d721999318566bf6a082b3fd0f356dafc15a8b15",
+    "method": "All 30 pages extracted in order with page markers. No OCR or new image extraction."
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-15.md",
+      "sha256": "8cbf0139190c0a6d79324e24a4ce81b30ba7827279ec3ac2977a13d0ebaffe16",
+      "source_pdf": "daf-jev_combined.pdf",
+      "source_pdf_bytes": 742862,
+      "source_pdf_sha256": "b33c88ec1a525f5190dfb6600ddff04f4e98fbb1689924c987ec6b3a60ee7f85",
+      "edition": "0.6.0",
+      "images": "images/",
+      "figure_sha256": {
+        "page10_img1.png": "a07fb7eda7b59943bfdf0809bed8fbb5314edb7f111f836c88e885515325fee0",
+        "page11_img1.png": "1d44a8488e36041d3ed877b07f9c9646868a6baebdd00c11761d19dd670db996",
+        "page1_img1.png": "74c2c45480d44980b9c218bb93ffa20f576b0fd425aa6edcb4d17d4075e83e22",
+        "page2_img1.png": "74c2c45480d44980b9c218bb93ffa20f576b0fd425aa6edcb4d17d4075e83e22",
+        "page5_img1.png": "c6f93440c106ee12b0f2aeed17f4ab1e46a2f731f221eb0839f71673e82edbcb",
+        "page6_img1.png": "63fe0237688757d864769c05de074790154cb18e606763fb4d6487020065b839",
+        "page7_img1.png": "b5578acbceeb8a698d917c4df37da204edae0e65171e80423f0abfdd8877708e",
+        "page9_img1.png": "449f8d2d9e95d543686f586e1d190993a48c1621be265a006d113343f239dd12"
+      },
+      "binding_basis": "The retained extraction names the prior PDF. Re-extraction from that PDF reproduced every archived page figure byte for byte. This check excludes cover and highlight artwork."
+    }
+  ],
+  "historical_curation": {
+    "file": "full_text_before_2026-12-15.md",
+    "folder_metadata": {
+      "methods": [
+        {
+          "name": "daf-jev layered Python client for the System One endpoint",
+          "description": "Implements typed builders (noul, choice, score), sync/async clients with a pure retry policy, and a typed exception hierarchy over one HTTP endpoint.",
+          "evidence": "daf-jev is organized as a strict layering: an ergonomic surface (CLI, MCP server, scripts, benchmarks) on top of pure-logic composition, on top of primitives and wire types, on top of a single transport and client layer that owns all I/O."
+        },
+        {
+          "name": "Pure-function decision patterns and a concurrent batch Evaluator",
+          "description": "composite_score, confidence_gate, and route/pick turn typed answers into decisions locally; the Evaluator runs a fixed question set over many states without aborting on failures.",
+          "evidence": "Per-state failures never abort the batch; they are captured into the evaluation record alongside the answers and the measured latency, so one malformed state cannot cost the run."
+        },
+        {
+          "name": "Live-API batching benchmark at batch widths 5, 10, and 20",
+          "description": "Compares one batched call against sequential single-question calls on the jev-latest model, recording wall time and token totals.",
+          "evidence": "The batching benchmark compares two strategies over the same state and question mix: one call carrying all questions in a batch, versus one sequential single-question call per question, repeated for each configured batch width over multiple measured runs."
+        },
+        {
+          "name": "Self-consistency calibration benchmark (6 states × 5 repeats)",
+          "description": "Scores choice answers against the modal choice across repeats and noul answers by pairwise stability, computing ECE and Brier score without external ground truth.",
+          "evidence": "benchmarks/bench_calibration.py runs 6 short states 5 times each against the jev-latest model and scores choice answers under a self-consistency proxy"
+        },
+        {
+          "name": "No-mock test suite and hash-manifested documentation snapshot",
+          "description": "Unit tests drive the real transport against a local HTTP server; model claims are grounded in a 108-page hashed snapshot of the vendor documentation.",
+          "evidence": "The test suite follows the no-mock convention: unit tests drive the real transport against a real local HTTP server fixture, and live tests hit the real API only when a key is present in the environment"
+        }
+      ],
+      "key_findings": [
+        "Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.",
+        "At the widest batch width the sequential strategy used 4.22 times the tokens of the batched call, so batching was both faster and cheaper.",
+        "End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).",
+        "Under a self-consistency proxy, the calibration benchmark reported ECE 0.0730 and Brier 0.0252; the author notes this shows consistency with proxy labels, not correctness about the world.",
+        "The unit test suite reached 93.08 measured coverage."
+      ],
+      "key_findings_evidence": [
+        "Batching a batch’s worth of questions into one call yields wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths",
+        "the sequential strategy consumes 4.22 times the tokens of the batched call at the widest setting — batching is simultaneously faster and cheaper.",
+        "End-to-end decision pipelines complete at a median wall time of 0.133 for composite scoring and 0.129 for intent routing, so confidence-gated decisions can sit inline on interactive request paths.",
+        "The expected calibration error of 0.0730 and the Brier score of 0.0252 indicate that reported choice confidence is broadly consistent with the proxy labels",
+        "The unit test suite stands at 93.08 measured coverage"
+      ],
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-10-01",
+        "work_kind": "software/methods",
+        "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
+        "notes": "All benchmarks are single-model (jev-latest) live-API measurements from one session (2026-09-16); the paper flags live-API variance, early-access documentation, and the self-referential calibration proxy as limitations. One method quote contains a Greek question mark (U+037E) from extraction in place of a semicolon.",
+        "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
+      }
+    },
+    "scope": "Prior values of replaced metadata fields. The prior methods, findings, and summary provenance were identical in both metadata files when present."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        12
+      ],
+      [
+        14
+      ],
+      [
+        2
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        13
+      ],
+      [
+        13
+      ],
+      [
+        14
+      ],
+      [
+        15
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  "reviewed_at": "2026-12-15T22:25:15Z",
+  "reviewed_by": "Codex AI-assisted source review",
+  "review_scope": "Selected PDF byte integrity, all-page extraction and evidence quotations. No independent replication of reported results."
+}

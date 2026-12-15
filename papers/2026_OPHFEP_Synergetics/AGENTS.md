@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Registry of 109 scoped, executable cross-programme claims, Finite icosahedral carrier treated as a simplicial complex, Exact arithmetic and closed-form spectra on the carrier
-- Identifies findings: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader., The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there., Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.
+- Extracts methods: Executable claim registry, Icosahedral graph construction, Journal arrival times
+- Identifies findings: The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities., With equal prior odds, the lowest classification error for a coherent pair and its dephased control was 1/2 for the link reader and 1/4 for the phase reader., The area-weighted field step preserved a centered Gaussian on the trivalent charts tested. A face mode on the cuboctahedron grew at a step size within the trivalent stability interval.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR

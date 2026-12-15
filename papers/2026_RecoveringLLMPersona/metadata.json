@@ -79,7 +79,7 @@
     },
     {
       "name": "Schema-constrained JSON vote collection",
-      "description": "Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analysed.",
+      "description": "Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analyzed.",
       "evidence": "First, a schema-constrained collection interface makes parsing a measured engineering boundary rather than a hidden source of invented labels."
     },
     {

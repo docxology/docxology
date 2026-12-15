@@ -25,18 +25,18 @@
 ## Methods
 
 - **Fixed-step gradient descent on a 1-D convex quadratic (A=1, b=1)** — Runs fixed-step gradient descent on f(x)=½xᵀAx−bᵀx with A=[1], b=[1], analytic optimum x*=1, f(x*)=−0.5.
-- **Six-point step-size grid from α=0.01 to α=2.5** — Sweeps six fixed step sizes spanning conservative, near-optimal, aggressive and divergent regimes, with a gradient-norm tolerance and iteration cap.
+- **Four fixed step sizes from α = 0.25 to α = 2.5** — Tests four step sizes spanning the contracting and divergent regimes of the unit-Hessian example.
 - **Comparison to scalar contraction factor ρ(α)=|1−α|** — Relates empirical iteration counts and error decay to the contraction factor of the linear error recurrence for the unit-Hessian case.
-- **Stability grid (8 starts × 6 step sizes)** — Evaluates accuracy over 48 start/step-size combinations and separately times gradient_descent() on identity-Hessian quadratics of increasing dimension.
-- **Zero-mock test suite with ≥90% coverage gate and** — Tests src/ without mocks under a CI coverage gate; results are injected into the manuscript from the analysis CSV via placeholders.
+- **Nine stability evaluations** — Crosses three starting points with three step sizes to measure sensitivity to initial conditions.
+- **Statement coverage gate** — Requires at least 90% statement coverage for the project source in continuous integration.
 
 ## Key Findings
 
-- Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.
-- α=1.0 reached the optimum in one iteration for this unit-Hessian problem, the fastest configuration.
-- The paper reports a stability boundary at α=2: α<2 converges and α≥2 diverges for the unit-Hessian problem.
-- In the dimensional benchmark, iterations to convergence rose only modestly (219 to 238) across two decades of dimension.
-- The author states the scientific claims are textbook material and the non-standard contribution is procedural (config-driven figures, CSV and manuscript numbers).
+- Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.
+- At α = 1.0 the optimizer reached the minimum in one update.
+- A nonzero error contracts for 0 2.
+- The similar iteration counts across dimensions reflect a contraction factor of 0.9 for the identity-Hessian benchmark.
+- A shared configuration drives the experiment, figures, CSV exports, and manuscript values.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
@@ -45,6 +45,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - GitHub repository: [docxology/template_code_project](https://github.com/docxology/template_code_project)
 - GitHub release: [v3.0.0](https://github.com/docxology/template_code_project/releases/tag/v3.0.0)
 - DOI: [10.5281/zenodo.20417136](https://doi.org/10.5281/zenodo.20417136)
+- Artifact DOI: [10.5281/zenodo.24987624](https://doi.org/10.5281/zenodo.24987624)
 - Zenodo record: [https://zenodo.org/records/20417136](https://zenodo.org/records/20417136)
 - Historical local PDF: [Friedman_2026_Convergence_33ceeb67.pdf](https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/Friedman_2026_Convergence_33ceeb67.pdf)
 - Historical local PDF: [Friedman_2026_Convergence_cd54b958.pdf](https://docxology.github.io/media/papers/2026_ConvergenceAnalysisGradient/Friedman_2026_Convergence_cd54b958.pdf)

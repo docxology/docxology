@@ -58,7 +58,7 @@
     },
     {
       "name": "Linear vs quadratic mixed effects models of foraging and speed",
-      "description": "Log-transformed foraging rate and walking speed were modelled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.",
+      "description": "Log-transformed foraging rate and walking speed were modeled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.",
       "evidence": "we performed both linear and quadratic mixed effects analyses with foraging rate or walking speed as dependent vari- ables and ambient temperature, relative humidity, light level, and P. imparis abundance as independent variables."
     },
     {

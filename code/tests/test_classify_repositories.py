@@ -73,6 +73,7 @@ def test_repository_classification_exposes_description_quality_and_review_contra
     assert payload["summary"]["primary_requires_review"] + payload["summary"][
         "acknowledged_excluded"
     ] + payload["summary"]["forks"] == len(rows)
+    assert payload["schema_version"] == "1.5"
     assert payload["summary"]["uncataloged"] == len(rows)
     assert payload["summary"]["missing_description"] + payload["summary"][
         "short_description"

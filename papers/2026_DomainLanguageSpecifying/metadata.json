@@ -77,9 +77,9 @@
       "evidence": "topological_order schedules the validated steps with Kahn’s algorithm [Kahn, 1962]: repeatedly remove a step whose dependencies are all already scheduled, breaking ties by ascending step_id so the same method always yields the same order"
     },
     {
-      "name": "Two worked example methods and zero-mock test suite",
-      "description": "Demonstrates the DSL on a wet-lab PBS preparation and an automated sensor-calibration sweep, tested without mocks under a 90% coverage gate.",
-      "evidence": "We specify two methods with all_example_methods() (src/methods_dsl/examples_methods.py): PBSPreparation, an original — not copied from BPL’s shipped examples — manual bench preparation in BPL’s own domain, and SensorCalibrationSweep"
+      "name": "Two worked procedures",
+      "description": "Compares a manual bench preparation with a sensor calibration that combines automation and human sign-off.",
+      "evidence": "PBSPreparation, an original — not copied from BPL’s shipped examples — manual bench preparation in BPL’s own domain, and SensorCalibrationSweep, a non-biology controlled procedure mixing automated measurement with a human sign-off step."
     }
   ],
   "key_findings": [
@@ -87,7 +87,7 @@
     "Live recompilation of each example method produced identical plan hashes, and a 3-record demonstration provenance hash-chain verified.",
     "The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.",
     "Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.",
-    "The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain."
+    "Sensor calibration used the existing vocabulary without introducing a new step kind or execution target."
   ],
   "related_papers": [
     "2023_NSFReporting",
@@ -102,15 +102,17 @@
     "Recompiling each example method twice and comparing plan_hash values yields: determinism check = Yes.",
     "a controlled vocabulary expressed as typed, validated dataclasses — not a parsed text grammar — is suﬀicient to reproduce BPL’s core safety properties at a scope appropriate for a template exemplar.",
     "Kahn’s algorithm [Kahn, 1962] alone does not guarantee a stable schedule across runs — the ascending-step_id tie-break is what makes plan_hash reproducible",
-    "SensorCalibrationSweep reuses every StepKind and Target the wet-lab-flavored PBSPreparation example uses; nothing was added to support a second domain."
+    "SensorCalibrationSweep introduces no new StepKind or Target"
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
+    "date": "2026-12-15",
     "work_kind": "software/methods",
-    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "Methods-paper template exemplar; only two worked examples (not a corpus). The abstract says units span six dimensions while the methodology and setup tables list seven.",
-    "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
+    "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+    "notes": "The author evaluates two deliberately valid examples. The gate counts describe those examples.",
+    "source_pdf_sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667",
+    "source_text_sha256": "40e894bad50a824555aa79b81ebe1ea15a2c03db6c4921d19aa73deeeaa26e48",
+    "selected_record_id": "24987655"
   },
   "remote_primary_pdf": {
     "name": "Friedman_2026_Domain_692cfd4a.pdf",
@@ -119,5 +121,9 @@
     "record_id": "24987655",
     "bytes": 143286,
     "sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667"
-  }
+  },
+  "artifact_doi": "10.5281/zenodo.24987655",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.24987655",
+  "primary_pdf": "Friedman_2026_Domain_692cfd4a.pdf",
+  "pages": 16
 }

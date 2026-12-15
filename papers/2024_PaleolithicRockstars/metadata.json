@@ -85,5 +85,12 @@
   "pages": null,
   "pdf_sha256": null,
   "pdf_access_note": "No legally open copy found. Checked https://doi.org/10.1016/j.plrev.2024.04.010, Unpaywall (is_oa false, oa_status closed), OpenAlex (no OA location), Semantic Scholar (openAccessPdf status CLOSED), Europe PMC (PMID 38735269, no free full text), PubMed, Crossref license fields (Elsevier TDM licenses only, no CC license), the author works page https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html (no PDF), the Active Inference Institute research page https://activeinference.org/pages/research.html (no PDF), and OSF, arXiv and Zenodo title searches (no record). Elsevier subscription article; nothing committed.",
-  "key_findings_evidence": []
+  "key_findings_evidence": [],
+  "related_resources": [
+    {
+      "type": "index",
+      "label": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38735269/"
+    }
+  ]
 }

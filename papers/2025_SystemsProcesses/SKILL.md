@@ -28,7 +28,7 @@ Primary methods and techniques applied in this work:
 
 Core contributions and results:
 
-- The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.
+- The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.
 - The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).

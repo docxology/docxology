@@ -81,8 +81,8 @@ Friedman has conducted in-depth published interviews with leading researchers fo
 
 | Course | Platform | Link |
 |--------|----------|------|
-| Communication for Remote Teams | Udemy | [udemy.com](https://www.udemy.com/course/communication-for-remote-teams/) |
-| How to use Keybase for Remote Teams | Udemy | [udemy.com](https://www.udemy.com/course/keybase-for-remote-teams/) |
+| Communication for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/communication-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/) |
+| How to use Keybase for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/keybase-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/) |
 | Physics as Information Processing (Chris Fields transcript) | Zenodo | [10.5281/zenodo.10447642](https://doi.org/10.5281/zenodo.10447642) |
 | Innovator's Digital Playbook | Web | [innovatorsdigitalplaybook.com](https://innovatorsdigitalplaybook.com/) |
 | Facilitator's Catechism Playbook | Zenodo | [10.5281/zenodo.4579413](https://doi.org/10.5281/zenodo.4579413) |

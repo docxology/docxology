@@ -288,7 +288,7 @@ def build_payload() -> dict:
                 row["policy_source"] = ack["policy_source"]
         rows.append(row)
     return {
-        "schema_version": "1.4",
+        "schema_version": "1.5",
         "generated_at": datetime.now(timezone.utc)
         .replace(microsecond=0)
         .isoformat()

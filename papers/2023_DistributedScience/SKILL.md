@@ -30,7 +30,7 @@ Primary methods and techniques applied in this work:
 Core contributions and results:
 
 - The authors claim science can be described as a higher-level ensemble of Markov-blanketed systems that constrains and is constrained by its parts.
-- They argue the approach naturalises science as distributed self-evidencing, foregrounding inference to the best explanation over truth-pointing.
+- They argue the approach naturalizes science as distributed self-evidencing, foregrounding inference to the best explanation over truth-pointing.
 - They propose scientific practice as collective inference on shared generative models, yielding persistent entities: the scientific community and cultural technologies.
 - They argue framing science as nested active inference implies a shift from falsificationism to evidence-based model comparison.
 - As future work, they claim an FEP-based computational model of scientific cognition could be used to predict via simulation which interactions and constraints promote higher-level intelligence.

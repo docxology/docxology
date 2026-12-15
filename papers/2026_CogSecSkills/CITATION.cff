@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 type: article
 title: "CogSecSkills: Multiharness Agentic Skills for Cognitive Security"
 version: "1.0.0"
-date-released: 2026
+date-released: 2026-06-22
 doi: 10.5281/zenodo.21513316
 url: "https://doi.org/10.5281/zenodo.21513316"
 repository-code: "https://github.com/docxology/CogSecSkills"

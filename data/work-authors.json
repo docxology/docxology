@@ -5062,10 +5062,10 @@
     },
     "Friedman2026LineSetHoldingInstruments201": {
       "num": 201,
-      "doi": "10.5281/zenodo.21754243",
-      "title": "The Line Set: Holding Instruments Apart",
+      "doi": "10.5281/zenodo.24069474",
+      "title": "The Line Set: The Collected Volume",
       "registration_agency": "DataCite",
-      "resolved_title": "The Line Set: Holding Instruments Apart",
+      "resolved_title": "The Line Set: The Collected Volume",
       "title_similarity": 1.0,
       "status": "verified",
       "authors": [
@@ -5412,9 +5412,9 @@
     "Friedman2026VioletLineConsentLedger222": {
       "num": 222,
       "doi": "10.5281/zenodo.22833487",
-      "title": "The Violet Line: A Consent Ledger of Affected Parties",
+      "title": "Violet Line: Reviewing Records of Affected-Party Consent",
       "registration_agency": "DataCite",
-      "resolved_title": "The Violet Line: A Consent Ledger of Affected Parties",
+      "resolved_title": "Violet Line: Reviewing Records of Affected-Party Consent",
       "title_similarity": 1.0,
       "status": "verified",
       "authors": [
@@ -5721,7 +5721,7 @@
       "review": {
         "reviewed_at": "2026-11-05T03:21:46Z",
         "reviewed_by": "Codex docs_review",
-        "reason": "The frozen Zenodo API observation title and sole creator match the cataloged work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
+        "reason": "The frozen Zenodo API observation title and sole creator match the catalogued work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
       },
       "source_report_projection": {
         "policy": "public-owned-repositories-v1",
@@ -5766,7 +5766,7 @@
       "review": {
         "reviewed_at": "2026-11-05T03:21:46Z",
         "reviewed_by": "Codex docs_review",
-        "reason": "The frozen Zenodo API observation title and sole creator match the cataloged work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
+        "reason": "The frozen Zenodo API observation title and sole creator match the catalogued work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
       },
       "source_report_projection": {
         "policy": "public-owned-repositories-v1",
@@ -6779,6 +6779,22 @@
       "title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
       "registration_agency": "DataCite",
       "resolved_title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026ActiveInferenceSkills263": {
+      "num": 263,
+      "doi": "10.5281/zenodo.25216383",
+      "title": "Active Inference Skills",
+      "registration_agency": "DataCite",
+      "resolved_title": "Active Inference Skills",
       "title_similarity": 1.0,
       "status": "verified",
       "authors": [
