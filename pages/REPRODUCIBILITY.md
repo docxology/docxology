@@ -32,10 +32,10 @@ from that computation.
 | Public archive | 199 / 258 | 77% | Fetch a deposited copy from a third-party archive. |
 | Open full text | 243 / 258 | 94% | Read the full text without a paywall or request. |
 | Source documents | 258 / 258 | 100% | Inspect the working folder behind the entry. |
-| Executable code | 118 / 258 | 46% | Run the software that produced or accompanies it. |
+| Executable code | 119 / 258 | 46% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 258 / 258 | 100% | Parse structured guidance without scraping prose. |
 
-Mean score 5.105 of 6.
+Mean score 5.109 of 6.
 
 ## Bands
 

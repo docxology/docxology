@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: software-consulting
-Generated: 2026-12-15T01:02:22Z
+Generated: 2026-12-15T13:23:28Z
 
-Current public metrics: 258 curated works; 235 catalogued software repositories (187 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 201 docxology + 65 AII public repositories (256 primary, 10 forks).
+Current public metrics: 258 curated works; 249 catalogued software repositories (188 owned + 61 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 201 docxology + 65 AII public repositories (256 primary, 10 forks).
 
 SUMMARY
 -------
@@ -306,8 +306,9 @@ WORKS AND PUBLICATIONS (249)
 [261] 2026 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | GitHub Releases | https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0
 [262] 2026 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | Zenodo | 10.5281/zenodo.25168404
 
-SOFTWARE (235)
+SOFTWARE (249)
 --------------
+docxology/EntoTech | Python | https://github.com/docxology/EntoTech | Entomology Technology — configurable, provenance-first cross-sector analysis framework and 112-page report on entomology technology · Citation DOI · Release v0.1.0 | paper: papers/2026_EntoTech/ | zenodo: https://doi.org/10.5281/zenodo.25130682
 docxology/Lean_Scripture | Lean | https://github.com/docxology/Lean_Scripture | Five-layer, axiom-audited Lean 4 formalization of scriptural and philosophical-logical traditions, with a kernel-checked premise ledger, pinned corpora and a reproducible paper · Citation DOI · Software artifact v0.3.0 · Release v0.3.0 | paper: papers/2026_LeanScripture/ | zenodo: https://doi.org/10.5281/zenodo.25168404
 docxology/SEMWEFT | HTML | https://github.com/docxology/SEMWEFT | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · Citation DOI · Software artifact v0.20.0 · Release v0.20.0 | paper: papers/2026_SEMWEFT/ | zenodo: https://doi.org/10.5281/zenodo.24910333
 docxology/CallSigner | Python | https://github.com/docxology/CallSigner | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · Citation DOI · Software artifact v1.0.1 · Release v1.0.1 | paper: papers/2026_CallSigner/ | zenodo: https://doi.org/10.5281/zenodo.24908939
@@ -543,6 +544,19 @@ ActiveInferenceInstitute/.github | unspecified | https://github.com/ActiveInfere
 ActiveInferenceInstitute/Active_Chessference | HTML | https://github.com/ActiveInferenceInstitute/Active_Chessference | Chess as Generative Models — Active Inference agents specified in Generalized Notation Notation from Hexapawn to full chess, Kriegspiel, and noisy perception · Citation DOI · Artifact v1 · Release paper-v1 | paper: papers/2026_ActiveChessference/ | zenodo: https://doi.org/10.5281/zenodo.24837995
 ActiveInferenceInstitute/Active_Cardference | Python | https://github.com/ActiveInferenceInstitute/Active_Cardference | Active Inference at the Card Table — replayable card-game transitions, GNN encoders, and matched-deal evaluations · Citation DOI · Artifact v1 · Release paper-v1 | paper: papers/2026_ActiveCardference/ | zenodo: https://doi.org/10.5281/zenodo.24837981
 ActiveInferenceInstitute/FieldShifter | Python | https://github.com/ActiveInferenceInstitute/FieldShifter | FieldShifter study source and 31-by-31 directed research-transfer evidence browser · Citation DOI · Artifact v0.3.0 · Release v0.3.0 | paper: papers/2026_FieldShifter/ | zenodo: https://doi.org/10.5281/zenodo.24878254
+ActiveInferenceInstitute/active-computeference | Python | https://github.com/ActiveInferenceInstitute/active-computeference | Active Computeference — executable Generalized Notation Notation (GNN) models, validation, and Bayesian inference across the computer stack, with the linked research manuscript · Manuscript release
+ActiveInferenceInstitute/aii-active-inference-skills | Python | https://github.com/ActiveInferenceInstitute/aii-active-inference-skills | Portable skills for learning, teaching, applying, and auditing active inference · Release v0.2.0
+ActiveInferenceInstitute/aii-config | Python | https://github.com/ActiveInferenceInstitute/aii-config | Versioned scientific publication profiles and repository audits — locate an equation across editions and trace it to a specific Git revision
+ActiveInferenceInstitute/aii-publish | Python | https://github.com/ActiveInferenceInstitute/aii-publish | Number and cross-reference mathematical statements in Pandoc manuscripts, with linked HTML (MathML), XeLaTeX PDF, and Pandoc JSON editions
+ActiveInferenceInstitute/aii-software | Python | https://github.com/ActiveInferenceInstitute/aii-software | Offline dependency inventories and reviewable patch proposals across scientific repositories
+ActiveInferenceInstitute/aii-visualize | Python | https://github.com/ActiveInferenceInstitute/aii-visualize | Reproducible scientific figures with accessible tables and source checks — editable SVG, keyboard-accessible HTML table, and a verifiable record of the inputs
+ActiveInferenceInstitute/gnn-categorical | Python | https://github.com/ActiveInferenceInstitute/gnn-categorical | Coherent theories of generative models in Generalized Notation Notation (GNN) · Release v2026.12.12
+ActiveInferenceInstitute/gnn-connector | Python | https://github.com/ActiveInferenceInstitute/gnn-connector | Translate GNN models to and from external formats with explicit fidelity, provenance, and loss reports · Release v2026.12.12
+ActiveInferenceInstitute/gnn-execute | Python | https://github.com/ActiveInferenceInstitute/gnn-execute | Run categorical observation updates or controlled filters on source-bound GNN models with native PyMDP or RxInfer, checked against a finite Bayes calculation · Release v2026.12.12
+ActiveInferenceInstitute/gnn-models | Python | https://github.com/ActiveInferenceInstitute/gnn-models | Select a GNN model by stable ID, export its Markdown or public core model record, and check a stated scientific expectation · Release v2026.12.12
+ActiveInferenceInstitute/gnn-orchestrate | Python | https://github.com/ActiveInferenceInstitute/gnn-orchestrate | Run networks of GNN models, local programs, HTTP workers, LLMs, and human reviewers from one Linux coordinator, with the workflow and its evidence retained in SQLite · Release v2026.12.12
+ActiveInferenceInstitute/gnn-router | Python | https://github.com/ActiveInferenceInstitute/gnn-router | Wire separately authored GNN models, services, and human participants through named input and output ports into a validated topology · Release v2026.12.12
+ActiveInferenceInstitute/gnn-viz | Python | https://github.com/ActiveInferenceInstitute/gnn-viz | Render GNN routing topologies, coordinator traces, or disclosed belief trajectories as offline HTML, accessible SVG, and CSV reports · Release v2026.12.12
 
 CONFERENCES, POSTERS, SEMINARS, WORKSHOPS
 -----------------------------------------
