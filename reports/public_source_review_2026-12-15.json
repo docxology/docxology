@@ -2209,15 +2209,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "a83dab3b21e7091eb23bd8a17e3ed64a6e5dbf52",
-  "source_tree_sha": "c76e211d5c182c7cc9fec444b9f55dad55d78c13",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "code/orchestrators/build_pages_artifact.py",
-    "code/tests/test_pages_artifact.py",
-    "data/media-plane.json",
-    "docs/operations/pdf-media-plane.md"
-  ],
+  "source_commit": "273f2e31f2457c9a167f3c7715895d626837208b",
+  "source_tree_sha": "ae14585509422f1fc928daf493af838f7ffefeae",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 90,
     "categories": {
