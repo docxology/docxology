@@ -3,13 +3,13 @@
 Status: **active split**, 2026-12-11.
 
 The main `docxology/docxology` Pages artifact carries the catalog, HTML, metadata,
-covers, search, reports, and Scholar alias PDFs. Canonical paper PDFs under
-`papers/**/*.pdf` are served by the separate
+covers, search, reports, and Scholar alias PDFs. Reviewed current paper PDFs
+from `data/paper-editions.json` are served by the separate
 [`docxology/media`](https://github.com/docxology/media) Pages site at
-`https://docxology.github.io/media/`. Full-text media routing is active:
-232 current `papers/<folder>/full_text.md` files are deployed with the 250
-paper PDFs, and run `48863462439` verified every declared PDF and text route.
-Historical full-text variants are not routed.
+`https://docxology.github.io/media/`. Full-text media routing is active for
+current `papers/<folder>/full_text.md` files. Historical PDF editions,
+superseded versions, and historical full-text variants remain in Git source
+custody but are not deployed.
 
 The canonical PDF and current full-text bytes remain in the source repository
 for provenance and offline validation. The source manifest records every moved
@@ -24,8 +24,9 @@ contract.
 
 - Main artifact: catalog and HTML, no `papers/**/*.pdf`, and no current
   `papers/<folder>/full_text.md` while full-text routing is enabled.
-- Media artifact: 250 paper PDFs (about 781 MiB) plus 232 current
-  `papers/<folder>/full_text.md` files.
+- Media artifact: reviewed current paper PDFs plus current
+  `papers/<folder>/full_text.md` files. Historical editions and superseded
+  PDFs stay in Git only.
 - Media deployment source: sparse checkout of `docxology/docxology`, so the
   media repository does not duplicate PDF or current text bytes in Git.
 - Main page policy: `build_pages_artifact.py` records the omitted PDFs and
