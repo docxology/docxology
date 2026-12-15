@@ -41,7 +41,7 @@
 
 ## 2026-12-10 (`2026.12.09.5`) — Release metadata and changelog completion
 
-- Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`.
+- Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`. The `.4` archived-source release shares the `2026.12.09.3` / `0.5.3` package metadata, so no `0.5.4` project version exists.
 - No work-page, bibliography, or source-record content changes.
 
 ## 2026-12-10 (`2026.12.09.4`) — Archived course sources and Cranial Letter records
@@ -92,14 +92,14 @@
 - Catalog new Zenodo and GitHub releases across Active Inference, computational geometry, and provenance tooling: works #242 (`2026_EvolutionaryEcology`), #243 (`2026_StepByStepActiveInference`), #248 (`2026_CallSigner`), #249 (`2026_ActiveChessference`), #250 (`2026_ActiveCardference`), #251 (`2026_SEMWEFT`), and #252 (`2026_FieldShifter`), expanding the bibliography to 248 works, curated software to 228 entries, and indexed paper folders to 233.
 - Integrate and verify thin works #161 (`2021_KnowledgeManagementArchipelago`) and #64 (`2023_TranscriptPhysicsInformationProcessing`) from PDF primary sources (superseding PR #114) and add literal page-indexed `full_text.md` and `source_evidence.json` for #240 (`2026_PyCIPro`), #244 (`2026_FrontierStudio`), #245 (`2026_FrontierHandbook`), and #246 (`2026_H3Dymaxion`).
 - Add the `exact-provenance-and-geometry` guided research trail, register permanent work identifiers and verified DataCite/document authors (`data/work-authors.json`), resolve 2026 William Blake text reviews (`data/blake-review.json`), and refresh `public_source_snapshot_2026-12-07.json`, `reconciliation_2026-12-07.md`, and `external_links_triage_2026-12-07.*`.
-- Compact generated JSON/JSON-LD outputs (`separators=(",", ":")`) across work/video/artwork/software/external-link exporters to hold the Pages projection at `929.6 MiB` (`928.47 MiB` artifact budget) below the `930 MiB` threshold, and update release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`).
+- Compact generated JSON/JSON-LD outputs (`separators=(",", ":")`) across work/video/artwork/software/external-link exporters to hold the Pages projection at `929.6 MiB` (`928.47 MiB` artifact budget) below the `930 MiB` threshold, and update release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.07.1` / `0.3.0`.
 
-## 2026-12-07 — 2026 full-text extraction, schema parity, and discovery updates
+## 2026-12-07 (`2026.12.07`) — 2026 full-text extraction, schema parity, and discovery updates
 
 - Extract literal page-indexed full text and verified methods, findings, and domain classifications for 2026 papers (`2026_ActiveInferenceLanguage` and `2026_CoordinatingField` `full_text.md`, plus updated `metadata.json` across 2026 works), bringing local full-text coverage to 216 of 243 works.
 - Align `PaperMetadata` schema validation (`Report` work type and `manually_reviewed` pairing confidence), `count_consistency` Report prose pluralization, `domain_inference` emoji mapping, and `pages/` documentation (`BLAKE.md`, `CITE_VERIFY.md`, `DISCOVERY.md`, `EVIDENCE.md`, `LINKS.md`, `REPRODUCIBILITY.md`, `docs/operations/backlog.md`).
 - Expand public discovery and agent interfaces: expose `data/reproducibility.json`, `data/work-identifiers.json`, `data/coverage-exceptions.json`, `data/repository-classification.json`, `data/pages-artifact-manifest.json`, and `data/release-integrity.json` across `catalog.html`, `exports.html`, `llms.txt`, and `data/agent-index.json` (while trimming the full per-work array from the embedded agent-index summary), stabilize `export_agent_data.py` timestamps, and add regression tests for the new contracts.
-- Refresh static accessibility, asset-size, growth, external-link, and source-coverage reports and update citation/release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`).
+- Refresh static accessibility, asset-size, growth, external-link, and source-coverage reports and update citation/release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.07` / `0.2.0`.
 
 ## 2026-12-04 — Leanpub editions
 
