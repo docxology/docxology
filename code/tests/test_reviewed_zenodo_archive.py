@@ -16,8 +16,8 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 import docxology_tools  # noqa: E402,F401
 from docxology_tools.publication_pairing import ZenodoRecord  # noqa: E402
-import check_zenodo_uncatalogued  # noqa: E402
-from check_zenodo_uncatalogued import build_report, check_report  # noqa: E402
+import check_zenodo_uncataloged  # noqa: E402
+from check_zenodo_uncataloged import build_report, check_report  # noqa: E402
 
 
 def _json(path: Path, payload: dict) -> None:
@@ -89,14 +89,14 @@ def _build(fixture, record=None):
 
 
 def _assert_not_exempt(report):
-    assert report["uncatalogued_count"] == 1
+    assert report["uncataloged_count"] == 1
     assert report.get("reviewed_source_archive_count", 0) == 0
 
 
 def test_exact_reviewed_workingpaper_archive_is_separate_from_software_type(archive_review):
     report = _build(archive_review)
-    assert report["uncatalogued_count"] == 0
-    assert report["software_catalogued_count"] == 0
+    assert report["uncataloged_count"] == 0
+    assert report["software_cataloged_count"] == 0
     assert report["reviewed_source_archive_count"] == 1
     approved = report["reviewed_source_archives"][0]
     assert approved["record_id"] == "501"
@@ -209,7 +209,7 @@ def test_pinned_source_reads_frozen_blob_and_revalidates_saved_receipt(pinned_re
     root, _, source, ledger = review
     source.unlink()
     report = _build(review)
-    assert report["uncatalogued_count"] == report["reviewed_source_archive_drift_count"] == 0
+    assert report["uncataloged_count"] == report["reviewed_source_archive_drift_count"] == 0
     assert report["reviewed_source_archive_count"] == 1
     assert report["reviewed_source_archives"][0]["source_report"] == (
         ledger["groups"][0]["raw_candidates"][0]["source_report"]
@@ -252,7 +252,7 @@ def test_pinned_source_fails_closed(pinned_review, failure, monkeypatch):
         source.unlink()
         source.write_bytes(contents)
     elif failure == "oversize":
-        monkeypatch.setattr(check_zenodo_uncatalogued, "_ARCHIVE_REPORT_LIMIT", 64)
+        monkeypatch.setattr(check_zenodo_uncataloged, "_ARCHIVE_REPORT_LIMIT", 64)
     else:
         raw["source_report_sha256"] = "b" * 64
     raw["source_report"] = locator
@@ -287,7 +287,7 @@ def test_persisted_check_revalidates_manual_exception(archive_review, drift):
     report = _build(archive_review)
     report["version_specific_doi_exception_drift_count"] = 0
     report["version_specific_doi_exception_drift"] = []
-    saved = root / "reports/zenodo_uncatalogued_2026-11-05.json"
+    saved = root / "reports/zenodo_uncataloged_2026-11-05.json"
     _json(saved, report)
     assert check_report(saved, repo_root=root) == []
     if drift == "source":
@@ -344,7 +344,7 @@ def _next_review(group, record, repository, tag, source, digest, group_id, folde
 def _assert_saved_report_passes(root, report):
     report["version_specific_doi_exception_drift_count"] = 0
     report["version_specific_doi_exception_drift"] = []
-    saved = root / "reports/zenodo_uncatalogued_2026-11-05.json"
+    saved = root / "reports/zenodo_uncataloged_2026-11-05.json"
     _json(saved, report)
     assert check_report(saved, repo_root=root) == []
 
@@ -376,7 +376,7 @@ def test_represented_template_review_does_not_invalidate_active_archive_context(
         "| [template](https://github.com/docxology/template) | Template · "
         "[DOI](https://doi.org/10.5281/zenodo.700) · [📄](../papers/2026_Template/) | Python | 0 | 2026 |\n", encoding="utf-8")
     report = build_report(root, records=[original, template], records_source="cached")
-    assert report["uncatalogued_count"] == 0
+    assert report["uncataloged_count"] == 0
     assert report["reviewed_source_archive_count"] == 1
     assert report["reviewed_source_archive_drift_count"] == 0
     assert [row["record_id"] for row in report["reviewed_source_archive_context"]["records"]] == ["501"]
@@ -402,7 +402,7 @@ def test_later_review_preserves_nonobserved_historical_decision_without_false_dr
     _json(root / "data/paired-publication-decisions.json", ledger)
     historical_source.unlink()  # An unrelated historical dependency is not consulted.
     report = _build(archive_review, current)
-    assert report["uncatalogued_count"] == 0
+    assert report["uncataloged_count"] == 0
     assert report["reviewed_source_archive_count"] == 1
     assert report["reviewed_source_archives"][0]["record_id"] == "502"
     assert report["reviewed_source_archive_drift_count"] == 0
@@ -413,8 +413,8 @@ def test_current_ordinary_software_coverage_does_not_require_a_manual_exception(
     root, original, _, _ = archive_review
     software_record = replace(original, resource_type={"type": "software", "title": "Software"})
     report = _build(archive_review, software_record)
-    assert report["uncatalogued_count"] == 0
-    assert report["software_catalogued_count"] == 1
+    assert report["uncataloged_count"] == 0
+    assert report["software_cataloged_count"] == 1
     assert report["reviewed_source_archive_count"] == 0
     assert report["reviewed_source_archive_drift_count"] == 0
     assert report["reviewed_source_archive_context"]["records"] == []

@@ -5,7 +5,7 @@
 ``papers/*/metadata.json`` stores that value in ``doi`` and may store a
 version-specific download identifier in ``artifact_doi``. A paper CFF must
 therefore expose the canonical DOI in its top-level ``doi`` and ``url``
-fields, while retaining a distinct artifact DOI only as explicitly labelled
+fields, while retaining a distinct artifact DOI only as explicitly labeled
 secondary identifier metadata.
 
 The synchronizer owns these DOI-role fields plus, for works whose bibliography
@@ -19,7 +19,7 @@ making the citation identity deterministic and checkable.
 
 Usage:
     uv run python3 code/orchestrators/generate_citation_cff.py
-        Create CFF files that are missing entirely (legacy behaviour).
+        Create CFF files that are missing entirely (legacy behavior).
     uv run python3 code/orchestrators/generate_citation_cff.py --apply
         Reconcile DOI-role fields in every renderable CFF.
     uv run python3 code/orchestrators/generate_citation_cff.py --check
@@ -376,7 +376,7 @@ def cff_doi_role_errors(text: str, meta: dict[str, Any], paper_dir: Path) -> lis
         and not _artifact_identifier_is_explicit(text, artifact)
     ):
         errors.append(
-            f"artifact DOI {artifact} must be an explicitly labelled secondary identifier"
+            f"artifact DOI {artifact} must be an explicitly labeled secondary identifier"
         )
     _before, entries, _after = _identifier_entries(text)
     managed = sorted(

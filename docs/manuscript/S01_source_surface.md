@@ -37,7 +37,7 @@ This supplement maps statements to the source owners that should be inspected wh
 
 - **Critical deployment coverage.** Source: [artifact verifier](../../code/orchestrators/verify_deployed_artifact.py). Verification: [real HTTP regressions](../../code/tests/test_deployed_artifact.py), including stale research-desk assets.
 
-- **Complete external intake.** Source: [Zenodo pagination](../../code/src/zenodo_pagination.py). Verification: [completion and refusal tests](../../code/tests/test_zenodo_pagination.py), [paired-reader tests](../../code/tests/test_check_zenodo_uncatalogued.py).
+- **Complete external intake.** Source: [Zenodo pagination](../../code/src/zenodo_pagination.py). Verification: [completion and refusal tests](../../code/tests/test_zenodo_pagination.py), [paired-reader tests](../../code/tests/test_check_zenodo_uncataloged.py).
 
 - **Selected editions and document bylines.** Source: [paper resources](../../code/src/paper_artifacts.py). Verification: [artifact tests](../../code/tests/test_paper_artifacts.py), [PDF safety tests](../../code/tests/test_zenodo_pdf_safety.py), [document authority tests](../../code/tests/test_doi_document_authors.py).
 

@@ -22,6 +22,31 @@ from generated_outputs import read_generated_output_text
 
 ORCID = "0000-0001-6232-9096"
 
+
+# Pairing reports dated before 2026-12-14 spell one action type in British English. They are
+# immutable receipts that the public-source review replays and current counts copy, so readers
+# translate the legacy name on load rather than rewriting recorded bytes.
+LEGACY_ACTION_TYPES = {"software_catalogued": "software_cataloged"}
+
+
+def current_pairing_report(payload: Any) -> Any:
+    """Return a pairing report using current action-type names; *payload* is not modified."""
+    if not isinstance(payload, dict):
+        return payload
+    out = dict(payload)
+    actions = payload.get("actions")
+    if isinstance(actions, list):
+        out["actions"] = [
+            {**action, "action_type": LEGACY_ACTION_TYPES[action["action_type"]]}
+            if isinstance(action, dict) and action.get("action_type") in LEGACY_ACTION_TYPES
+            else action
+            for action in actions
+        ]
+    counts = payload.get("counts")
+    if isinstance(counts, dict):
+        out["counts"] = {LEGACY_ACTION_TYPES.get(key, key): value for key, value in counts.items()}
+    return out
+
 DOI_RE = re.compile(r"10\.\d{4,9}/[-._;()/:A-Z0-9]+", re.I)
 GITHUB_RELEASE_RE = re.compile(
     r"https://github\.com/([^/\s)]+)/([^/\s)]+)/releases/tag/([^\s)]+)",
@@ -611,7 +636,7 @@ def reviewed_pair_decision_index(
 
 
 def is_ignored_release(release: GitHubRelease) -> bool:
-    """Return True for integration-test releases that should never be catalogued."""
+    """Return True for integration-test releases that should never be cataloged."""
     text = " ".join([release.repo, release.tag, release.name, release.body]).lower()
     ignore_markers = (
         "do not cite",

@@ -11,12 +11,12 @@ The label carries two distinct facts, each named:
   re-renders of an unchanged payload tree stay byte-stable.
 * **When the page was generated.** The UTC wall-clock instant of the rendering
   run, memoized per process so every page stamped in one run agrees. It is not
-  derived from the payload commit, which is why the two are labelled separately:
+  derived from the payload commit, which is why the two are labeled separately:
   a page can describe an old payload and still have been rendered much later.
 
 The ``build <short-sha> <YYYY-MM-DD>`` prefix is a fixed contract and must stay
 first and unchanged: ``code/src/deploy_freshness.py:STAMP_RE`` parses the payload
-SHA out of exactly that text, so relabelling it disarms the deploy freshness
+SHA out of exactly that text, so relabeling it disarms the deploy freshness
 alarm. The ``generated`` suffix is additive.
 
 ``BUILD_SHA``/``BUILD_DATE``/``BUILD_GENERATED_AT`` environment variables
@@ -51,7 +51,7 @@ GENERATED_AT_FMT = "%Y-%m-%dT%H:%M:%SZ"
 _GENERATED_AT_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 # The current label shape, in full. The leading ``build <short-sha> <date>``
-# prefix is fixed by code/src/deploy_freshness.py:STAMP_RE; the labelled
+# prefix is fixed by code/src/deploy_freshness.py:STAMP_RE; the labeled
 # ``generated`` suffix is the additive second fact. ``reuse_on_disk_stamp``
 # refuses to reuse a label that does not match this, so a format change forces
 # re-rendering instead of being silently forgiven as a stamp-only difference.
@@ -62,7 +62,7 @@ STAMP_LABEL_RE = re.compile(
 
 
 def label_has_current_shape(label: str) -> bool:
-    """Whether a stamp label carries the current, fully labelled shape."""
+    """Whether a stamp label carries the current, fully labeled shape."""
     return bool(STAMP_LABEL_RE.match(label))
 
 
@@ -150,7 +150,7 @@ def reuse_on_disk_stamp(candidate: str, on_disk: str | None) -> str:
     ``--check`` stays green across non-rendering commits).
 
     Reuse is refused unless the on-disk label already carries the current,
-    fully labelled shape. Drift forgiveness is for a differing stamp *value*,
+    fully labeled shape. Drift forgiveness is for a differing stamp *value*,
     never for a differing stamp *format*: without this check a format change
     would be silently forgiven on every page whose content did not otherwise
     change, so the site would converge on the new footer only as pages happened
@@ -178,12 +178,12 @@ def reuse_on_disk_stamp(candidate: str, on_disk: str | None) -> str:
 
 
 def find_stamp_label_problems(paths: Iterable[Path]) -> list[tuple[Path, str]]:
-    """Return pages whose footer stamp is not a current, parseable labelled anchor.
+    """Return pages whose footer stamp is not a current, parseable labeled anchor.
 
     A page that carries no stamp is not a problem: most hand-authored pages
     never get a footer stamp. A hand-authored page that does carry one
     (``index.html``, so deploy freshness has a stamp to verify on the home page)
-    must carry the same labelled shape as a generated page.
+    must carry the same labeled shape as a generated page.
 
     Two shapes are reported. A label in the pre-suffix format is a problem,
     because that format does not say which of its two values is the payload
@@ -225,7 +225,7 @@ def build_generated_at() -> str:
 
     The second, independent fact in the label: which payload the page describes
     is a committed property, while when it was generated is a rendering
-    property, so the two are labelled separately rather than one standing in
+    property, so the two are labeled separately rather than one standing in
     for the other. Memoized per process so every page stamped in one run agrees,
     and overridable with ``BUILD_GENERATED_AT`` for a release run that must pin
     it.

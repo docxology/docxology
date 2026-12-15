@@ -24,7 +24,7 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
 from docxology_tools import build_stamp  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 
-# The full labelled label: the payload-anchored build plus the rendering
+# The full labeled label: the payload-anchored build plus the rendering
 # instant. The build prefix stays first so deploy_freshness.STAMP_RE can still
 # parse the payload SHA from the live footer.
 FOOTER_STAMP_RE = re.compile(
@@ -129,7 +129,7 @@ def test_stamp_is_byte_stable_across_head_moves_on_the_same_payload_tree(tmp_pat
     label = build_stamp.build_stamp_text(repo)
     build_part, separator, generated = label.partition(" · generated ")
     assert build_part == payload_build, label
-    assert separator, f"label missing the labelled second fact: {label!r}"
+    assert separator, f"label missing the labeled second fact: {label!r}"
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", generated), label
     # A second render in the same process is byte-identical: the rendering
     # instant is memoized per process, so moving HEAD does not churn bytes.
@@ -174,7 +174,7 @@ def _stamped_page(
 
 
 def _legacy_stamped_page(body: str, sha: str, date: str) -> str:
-    """A page stamped before the label carried its second, labelled fact."""
+    """A page stamped before the label carried its second, labeled fact."""
     return (
         f"<main>{body}</main><footer>"
         f'<p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/{sha}">'

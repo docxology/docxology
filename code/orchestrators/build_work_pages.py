@@ -944,14 +944,14 @@ def related_works_html(work: dict) -> str:
     )
     return f"""
         <section class="section">
-            <div class="section-header"><h2>Related works</h2><p>Ranked by recorded methods, topics, contributors and associated software, with contributor roles and domain-only matches labelled. Metadata overlap is not a citation or a scientific equivalence.</p><div class="section-divider"></div></div>
+            <div class="section-header"><h2>Related works</h2><p>Ranked by recorded methods, topics, contributors and associated software, with contributor roles and domain-only matches labeled. Metadata overlap is not a citation or a scientific equivalence.</p><div class="section-divider"></div></div>
             <ul class="related-list">{items}</ul>
             {hub_link}
         </section>"""
 
 
 def series_sessions_html(work: dict) -> str:
-    """Render bounded, payload-verified session links for a catalogued video Series."""
+    """Render bounded, payload-verified session links for a cataloged video Series."""
     series = series_hub_summary(REPO_ROOT, work["citation_key"])
     if series is None or not series["recent"]:
         return ""

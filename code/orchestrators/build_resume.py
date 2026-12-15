@@ -696,7 +696,7 @@ def _cover_page(story: list, payload: dict, styles: dict, provenance: dict) -> N
                 ),
                 _metric_card(
                     "Software Rows",
-                    str(metrics["software_catalogued"]),
+                    str(metrics["software_cataloged"]),
                     "data/software.json",
                     styles,
                     note_url="https://danielarifriedman.com/data/software.json",
@@ -940,12 +940,12 @@ def render_pdf(
             [
                 _paragraph("Software Rows", styles["metric_label"], linkify=False),
                 _paragraph(
-                    str(metrics["software_catalogued"]),
+                    str(metrics["software_cataloged"]),
                     styles["metric_value"],
                     linkify=False,
                 ),
                 _paragraph(
-                    f"{metrics['owned_software_catalogued']} owned + {metrics['aii_software_catalogued']} AII",
+                    f"{metrics['owned_software_cataloged']} owned + {metrics['aii_software_cataloged']} AII",
                     styles["metric_note"],
                     linkify=False,
                 ),
@@ -982,8 +982,8 @@ def render_pdf(
     story.append(
         _paragraph(
             f"Variant: {variant}. Generated: {payload['generated_at']}. Current public metrics: "
-            f"{metrics['works']} curated works; {metrics['software_catalogued']} catalogued software repositories "
-            f"({metrics['owned_software_catalogued']} owned + {metrics['aii_software_catalogued']} AII); "
+            f"{metrics['works']} curated works; {metrics['software_cataloged']} cataloged software repositories "
+            f"({metrics['owned_software_cataloged']} owned + {metrics['aii_software_cataloged']} AII); "
             f"{metrics['google_scholar']['citations']} Google Scholar citations, "
             f"h-index {metrics['google_scholar']['h_index']}, i10-index {metrics['google_scholar']['i10_index']} "
             f"as of {metrics['google_scholar']['as_of']}. GitHub inventory: "
@@ -1572,7 +1572,7 @@ def render_resume_html(payload: dict, variant: str = "full") -> bytes:
             <p class="cv-card"><strong>Profiles</strong><br>{_html_link("GitHub", contact.get("github"))}<br>{_html_link("ORCID", "https://orcid.org/" + str(contact.get("orcid", "")))}<br>{_html_link("Google Scholar", contact.get("google_scholar"))}</p>
         </div></section>
         <section aria-labelledby="metrics"><h2 id="metrics">Current public metrics</h2><div class="cv-metrics">
-            <p class="cv-card"><span class="cv-metric">{metrics["works"]}</span>curated works</p><p class="cv-card"><span class="cv-metric">{metrics["software_catalogued"]}</span>catalogued software rows</p><p class="cv-card"><span class="cv-metric">{metrics["github_inventory"]["docxology"]} + {metrics["github_inventory"]["ActiveInferenceInstitute"]}</span>public GitHub repositories by account</p><p class="cv-card"><span class="cv-metric">{metrics["google_scholar"]["citations"]}</span>Google Scholar citations <small>(as of {_html_escape(metrics["google_scholar"]["as_of"])})</small></p>
+            <p class="cv-card"><span class="cv-metric">{metrics["works"]}</span>curated works</p><p class="cv-card"><span class="cv-metric">{metrics["software_cataloged"]}</span>cataloged software rows</p><p class="cv-card"><span class="cv-metric">{metrics["github_inventory"]["docxology"]} + {metrics["github_inventory"]["ActiveInferenceInstitute"]}</span>public GitHub repositories by account</p><p class="cv-card"><span class="cv-metric">{metrics["google_scholar"]["citations"]}</span>Google Scholar citations <small>(as of {_html_escape(metrics["google_scholar"]["as_of"])})</small></p>
         </div><p>Counts are generated from canonical exports. GitHub inventory generated {_html_escape(metrics["github_inventory"]["generated_at"])}; Scholar metrics remain explicitly dated.</p></section>
         {"".join(sections)}
         <footer class="cv-footer"><p>Generated {_html_escape(payload["generated_at"])}. Source manifest: <code>{_html_escape(payload["integrity"]["source_manifest"]["sha256"])}</code>.</p><p>PDF rendering provides selectable text, embedded fonts, link annotations, language metadata, and deterministic hashes. It does not claim a fully tagged PDF/UA structure; use this semantic HTML view or plain text for maximum assistive-technology compatibility.</p></footer>
@@ -1611,7 +1611,7 @@ def render_verify_html(payload: dict, provenance: dict) -> bytes:
                 </article>"""
         for label, count in [
             ("Curated works", metrics["works"]),
-            ("Software rows", metrics["software_catalogued"]),
+            ("Software rows", metrics["software_cataloged"]),
             ("Scholar citations", metrics["google_scholar"]["citations"]),
             ("Public GitHub repositories", github_metrics["public"]),
             *section_counts,

@@ -38,7 +38,7 @@ def test_legacy_intake_refuses_before_network_or_writes(argv, monkeypatch, capsy
     assert stopped.value.code == 2
     message = capsys.readouterr().err
     assert "writes have been retired" in message
-    assert "check_zenodo_uncatalogued.py" in message
+    assert "check_zenodo_uncataloged.py" in message
     assert "docs/operations/publication-sync.md#zenodo-only-publications" in message
 
 
@@ -48,5 +48,5 @@ def test_help_explains_the_reviewed_intake_route(capsys):
 
     assert stopped.value.code == 0
     message = capsys.readouterr().out
-    assert "check_zenodo_uncatalogued.py" in message
+    assert "check_zenodo_uncataloged.py" in message
     assert "docs/operations/publication-sync.md#zenodo-only-publications" in message

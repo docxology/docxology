@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compose and verify social posting bundles for every catalogued work."""
+"""Compose and verify social posting bundles for every cataloged work."""
 
 from __future__ import annotations
 

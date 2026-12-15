@@ -8,7 +8,7 @@ is validation and targeted enrichment, never wholesale re-rendering:
   exists, contains all four curated reading paths, every local link resolves
   to a real file in the repository, no visible card title exceeds 65
   characters, the hand-authored bibliography/paper-folder counts match
-  ``data/current-counts.json``, and the catalogued-drawings count matches
+  ``data/current-counts.json``, and the cataloged-drawings count matches
   ``data/artworks.json``.
 * ``--enrich``: rewrite the page's shared navigation from the single nav
   manifest in ``code/src/site_nav.py`` (keeping ``aria-current`` on the
@@ -120,7 +120,7 @@ def load_public_counts() -> dict:
 # groups, not preceded by a word character, comma or period) so a stale larger
 # number such as "1,943" or "9943" can never satisfy a check for "943".
 _ART_COUNT_RE = re.compile(
-    r"(?<![\w,.])(?P<count>\d+(?:,\d{3})*) catalogued pen-and-ink drawings"
+    r"(?<![\w,.])(?P<count>\d+(?:,\d{3})*) cataloged pen-and-ink drawings"
 )
 
 
@@ -164,7 +164,7 @@ def check_extraction_counts(markup: str, counts: dict) -> list[str]:
 
 
 def load_artwork_count(path: Path | None = None) -> int:
-    """Number of catalogued artworks in the Flickr gallery export (``data/artworks.json``)."""
+    """Number of cataloged artworks in the Flickr gallery export (``data/artworks.json``)."""
     with open(path or ARTWORKS, encoding="utf-8") as f:
         payload = json.load(f)
     count = payload.get("count") if isinstance(payload, dict) else None
@@ -176,12 +176,12 @@ def load_artwork_count(path: Path | None = None) -> int:
 
 
 def stamp_art_count(markup: str, art_count: int) -> str:
-    """Stamp the 'N catalogued pen-and-ink drawings' count (thousands separator from 1,000)."""
-    return _ART_COUNT_RE.sub(f"{art_count:,} catalogued pen-and-ink drawings", markup)
+    """Stamp the 'N cataloged pen-and-ink drawings' count (thousands separator from 1,000)."""
+    return _ART_COUNT_RE.sub(f"{art_count:,} cataloged pen-and-ink drawings", markup)
 
 
 def check_art_count(markup: str, art_count: int) -> list[str]:
-    """The catalogued-drawings count must be present and every occurrence must equal the export count.
+    """The cataloged-drawings count must be present and every occurrence must equal the export count.
 
     The phrase is matched with the same anchored regex ``stamp_art_count``
     rewrites and each captured number is compared exactly with the formatted
@@ -193,7 +193,7 @@ def check_art_count(markup: str, art_count: int) -> list[str]:
     found = [match.group("count") for match in _ART_COUNT_RE.finditer(markup)]
     if not found:
         return [
-            "missing 'N catalogued pen-and-ink drawings' count in start-here.html "
+            "missing 'N cataloged pen-and-ink drawings' count in start-here.html "
             f"(artworks.json says {art_count})"
         ]
     if any(number != expected for number in found):

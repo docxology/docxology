@@ -167,7 +167,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 **Learning path**
 
-- Browse the curated visual archive on the Visual Art Gallery (940+ catalogued pen-and-ink drawings).
+- Browse the curated visual archive on the Visual Art Gallery (940+ cataloged pen-and-ink drawings).
 - Follow the William Blake reading pathway through the source texts and related studies.
 - Browse the themed drawing collections: Sacred Geometry &amp; Kabbalistic Triangles and Americana &amp; Seals, each with one page per artwork.
 - Explore early blockchain history with Curio Cards (Cards 24, 25, 26 — Complexity, Passion, Education; 2017).

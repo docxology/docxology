@@ -44,7 +44,7 @@ def _assets() -> list[tuple[str, str, str]]:
         (
             "og-software.jpg",
             "Software",
-            f"{software_count} catalogued repositories plus public-source software release anchors",
+            f"{software_count} cataloged repositories plus public-source software release anchors",
         ),
         (
             "og-discovery.jpg",

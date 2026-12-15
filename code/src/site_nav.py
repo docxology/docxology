@@ -87,7 +87,7 @@ CITE_EXPORT_SCRIPT_TAG = (
     '<script src="/js/cite-export.js?v=work-access-20261001" defer></script>'
 )
 
-# Work pages that are duplicates of another catalogued work (same paper, different
+# Work pages that are duplicates of another cataloged work (same paper, different
 # Zenodo deposit/version) point their rel=canonical at the primary entry so search
 # engines consolidate ranking signals instead of splitting them across duplicates.
 #   key (duplicate citation_key) -> value (canonical/primary citation_key)

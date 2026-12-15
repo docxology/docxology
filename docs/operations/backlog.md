@@ -55,13 +55,13 @@ Recurring checks below are operating obligations, not unfinished feature work.
 
 ## P1 — Evidence, intake, and agent navigation
 
-### DOC-005 — Classify uncatalogued repositories
+### DOC-005 — Classify uncataloged repositories
 
 - Priority: P1
 - Owner: INTEGRATOR
 - Trigger: GitHub inventory refresh
 - Deliverable: update `data/repository-classification.json` and promote only manually reviewed repositories into `pages/SOFTWARE.md`
-- Acceptance: all uncatalogued repositories have ownership, fork/archive state, catalog role, exclusion reason, and review status
+- Acceptance: all uncataloged repositories have ownership, fork/archive state, catalog role, exclusion reason, and review status
 - Dependencies: `data/github-repositories.json`
 - Review rule: standing-policy fork exclusions name their policy source;
   primary-repository promotion requires an individual source-backed decision.
@@ -99,7 +99,7 @@ Recurring checks below are operating obligations, not unfinished feature work.
   are incomplete or bot-protected.
 - Latest intake (2026-12-11): live GitHub/Zenodo scans are recorded in the
   [paired-publication report](../../reports/paired_publications_2026-12-11.json)
-  and [uncatalogued-Zenodo report](../../reports/zenodo_uncatalogued_2026-12-11.json).
+  and [uncataloged-Zenodo report](../../reports/zenodo_uncatalogued_2026-12-11.json).
   Applied three new works (#254 LocalFirstVisual, #255 ReadingDeclaredResource,
   #256 IronLine) plus the independently curated #257 ActiveComputeference.
   Added six curated software rows, including docxology-art, copper_line,
@@ -110,8 +110,8 @@ Recurring checks below are operating obligations, not unfinished feature work.
   Journal_Utilities (software row and concept DOI already exist),
   GNN-based Battleship (a version archive with a file-set mismatch; retain the
   existing paper/software rows pending an edition review), and Agentic Energy
-  (software row already exists). The uncatalogued-Zenodo count is now zero; the
-  exact review is encoded in `code/orchestrators/check_zenodo_uncatalogued.py`.
+  (software row already exists). The uncataloged-Zenodo count is now zero; the
+  exact review is encoded in `code/orchestrators/check_zenodo_uncataloged.py`.
   The 2026-12-11 strong-pairing apply recorded 13 provenance-safe updates with
   exact receipts and converted nine provenance-bound abstract changes to
   `needs_review`; no partial or unreceipted metadata update was committed.
@@ -302,7 +302,7 @@ Recurring checks below are operating obligations, not unfinished feature work.
     permanent 404s.
   - Editorial: work pages without in-repository full text (tracked in
     `reports/source_coverage_*.md`) remain thin when only bibliography metadata is
-    present (domain-page "Selected Works" order currently favours lower identifiers
+    present (domain-page "Selected Works" order currently favors lower identifiers
     within a year).
   - Continue selective **Request indexing** for indexable canonical work and
     video pages, spread across days for the quota; never the noindex `videos/`

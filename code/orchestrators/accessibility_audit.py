@@ -144,7 +144,7 @@ def audit_page(path: Path) -> dict:
         "main": parser.main,
         "og_image": parser.og_image,
         "no_img_alt_gaps": not parser.images_without_alt,
-        "buttons_labelled": parser.buttons_without_label == 0,
+        "buttons_labeled": parser.buttons_without_label == 0,
         "focus_visible_css": "focus-visible"
         in (REPO_ROOT / "style.css").read_text(encoding="utf-8"),
         "reduced_motion_css": "prefers-reduced-motion"
@@ -155,7 +155,7 @@ def audit_page(path: Path) -> dict:
             parser.headings[i] <= parser.headings[i - 1] + 1
             for i in range(1, len(parser.headings))
         ),
-        "form_controls_labelled": all(
+        "form_controls_labeled": all(
             c["has_label"] or (c["id"] and c["id"] in parser.label_fors)
             for c in parser.form_controls
         ),

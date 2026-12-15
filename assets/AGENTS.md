@@ -14,7 +14,7 @@ record and generated page.
   unnoticed.
 - Generated thumbnail directories are manifest-owned: re-run their writer/check
   instead of pruning files directly.
-- Keep provenance (source and licence) where the using page or runbook records it; this
+- Keep provenance (source and license) where the using page or runbook records it; this
   guide does not track licensing.
 - Listing first: this guide is not a manifest.
 

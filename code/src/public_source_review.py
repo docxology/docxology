@@ -20,6 +20,7 @@ from docxology_tools.software_table import software_catalog_dois
 
 from publication_pairing import (
     canonical_pair_candidate_fingerprint,
+    current_pairing_report,
     reviewed_pair_decision_index,
     reviewed_pair_edition_index,
     publication_edition_matches,
@@ -785,7 +786,7 @@ def paired_publication_items(
                 if status != "deferred"
                 else "The pairing report says this candidate was reviewed, but no exact durable decision was found; re-review it."
             )
-        elif action_type == "software_catalogued":
+        elif action_type == "software_cataloged":
             catalog = software_catalog_dois(repo_root).get(doi.casefold())
             valid = bool(
                 catalog
@@ -1540,7 +1541,9 @@ def build_review_report(
     snapshot = _load_object(snapshot_path)
     inventory = _load_object(inventory_path) if inventory_path else None
     paired = (
-        _load_object(paired_publications_path) if paired_publications_path else None
+        current_pairing_report(_load_object(paired_publications_path))
+        if paired_publications_path
+        else None
     )
     decisions = _load_object(pair_decisions_path) if pair_decisions_path else None
     doi_review = _load_object(doi_review_path) if doi_review_path else None

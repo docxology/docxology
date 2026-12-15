@@ -564,7 +564,7 @@ ARTIFACTS = [
         "sources": [
             "Zenodo Records API",
             "docs/operations/publication-sync.md",
-            "code/orchestrators/check_zenodo_uncatalogued.py",
+            "code/orchestrators/check_zenodo_uncataloged.py",
         ],
         "command": "manual curation; follow docs/operations/publication-sync.md#zenodo-only-publications",
     },
@@ -1256,8 +1256,8 @@ UTILITIES = [
         "audit",
     ),
     (
-        "check_zenodo_uncatalogued.py",
-        "Diffs live Zenodo records under the profile ORCID against the curated bibliography and catalogued software supplements",
+        "check_zenodo_uncataloged.py",
+        "Diffs live Zenodo records under the profile ORCID against the curated bibliography and cataloged software supplements",
         "audit",
     ),
     (

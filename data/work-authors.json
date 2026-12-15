@@ -9,7 +9,7 @@
     ],
     "agency_lookup": "https://doi.org/doiRA/{doi}",
     "title_similarity_floor": 0.8,
-    "note": "Authors are adopted only from a record whose title matches the catalogued title; never inferred.",
+    "note": "Authors are adopted only from a record whose title matches the cataloged title; never inferred.",
     "document_verified": "Works without a DOI may carry hand-reviewed authors read from their own archived document, with source path and verbatim evidence; re-checked by --check."
   },
   "works": {
@@ -5721,7 +5721,7 @@
       "review": {
         "reviewed_at": "2026-11-05T03:21:46Z",
         "reviewed_by": "Codex docs_review",
-        "reason": "The frozen Zenodo API observation title and sole creator match the catalogued work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
+        "reason": "The frozen Zenodo API observation title and sole creator match the cataloged work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
       },
       "source_report_projection": {
         "policy": "public-owned-repositories-v1",
@@ -5766,7 +5766,7 @@
       "review": {
         "reviewed_at": "2026-11-05T03:21:46Z",
         "reviewed_by": "Codex docs_review",
-        "reason": "The frozen Zenodo API observation title and sole creator match the catalogued work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
+        "reason": "The frozen Zenodo API observation title and sole creator match the cataloged work and the deposited PDF title-page byline; no DOI-agency fetch is claimed."
       },
       "source_report_projection": {
         "policy": "public-owned-repositories-v1",

@@ -215,11 +215,11 @@ def _metrics(
     github_counts = github_inventory.get("counts", {})
     return {
         "works": works["count"],
-        "software_catalogued": software["count"],
-        "owned_software_catalogued": sum(
+        "software_cataloged": software["count"],
+        "owned_software_cataloged": sum(
             1 for row in software["repositories"] if row.get("owner") == "docxology"
         ),
-        "aii_software_catalogued": sum(
+        "aii_software_cataloged": sum(
             1
             for row in software["repositories"]
             if row.get("owner") == "ActiveInferenceInstitute"
@@ -430,8 +430,8 @@ def render_text(payload: dict[str, Any], variant: str) -> str:
         f"Variant: {variant}",
         f"Generated: {payload['generated_at']}",
         "",
-        f"Current public metrics: {metrics['works']} curated works; {metrics['software_catalogued']} catalogued software repositories "
-        f"({metrics['owned_software_catalogued']} owned + {metrics['aii_software_catalogued']} AII); "
+        f"Current public metrics: {metrics['works']} curated works; {metrics['software_cataloged']} cataloged software repositories "
+        f"({metrics['owned_software_cataloged']} owned + {metrics['aii_software_cataloged']} AII); "
         f"{metrics['google_scholar']['citations']} Google Scholar citations, h-index {metrics['google_scholar']['h_index']}, "
         f"i10-index {metrics['google_scholar']['i10_index']} as of {metrics['google_scholar']['as_of']}; "
         f"GitHub inventory {metrics['github_inventory']['docxology']} docxology + "

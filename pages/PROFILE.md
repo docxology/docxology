@@ -71,7 +71,7 @@ Founded by Thomas Hunt, Travis Uhrig, and Rhett Creighton, the 30-card collectio
 
 ### Computational Frameworks
 
-Friedman develops open-source tools spanning Python, Rust, Go, TypeScript, and Julia — including AI-native coding workspaces (codomyrmex), cryptographic steganography tools, research templates with CI/CD pipelines, markdown-based document processing frameworks, and the **ento_linguistics** corpus pipeline (Ento-Linguistics; Zenodo). His catalogued owned repositories and Active Inference Institute contributions in [SOFTWARE.md](SOFTWARE.md) ([current totals](../reports/current_counts.md)), plus the [primary generated repository inventory](../repositories.html) and [fork archive](../repositories-forks.html), represent a significant body of open-source scientific software.
+Friedman develops open-source tools spanning Python, Rust, Go, TypeScript, and Julia — including AI-native coding workspaces (codomyrmex), cryptographic steganography tools, research templates with CI/CD pipelines, markdown-based document processing frameworks, and the **ento_linguistics** corpus pipeline (Ento-Linguistics; Zenodo). His cataloged owned repositories and Active Inference Institute contributions in [SOFTWARE.md](SOFTWARE.md) ([current totals](../reports/current_counts.md)), plus the [primary generated repository inventory](../repositories.html) and [fork archive](../repositories-forks.html), represent a significant body of open-source scientific software.
 
 ---
 
@@ -168,9 +168,9 @@ Curio Cards debuted on Ethereum on May 9, 2017, and all original cards were mint
 | h-index | 14 |
 | i10-index | 16 |
 | Citations since 2021 | 604 (as of 2026-11-01) |
-| Open-Source Repositories (owned, catalogued) | [SOFTWARE.md](SOFTWARE.md) · [current totals](../reports/current_counts.md) |
+| Open-Source Repositories (owned, cataloged) | [SOFTWARE.md](SOFTWARE.md) · [current totals](../reports/current_counts.md) |
 | GitHub Public Repositories (total) | [Current generated count](../reports/current_counts.md) |
-| Active Inference Institute Repos (catalogued) | [SOFTWARE.md](SOFTWARE.md) · [current totals](../reports/current_counts.md) |
+| Active Inference Institute Repos (cataloged) | [SOFTWARE.md](SOFTWARE.md) · [current totals](../reports/current_counts.md) |
 | Livestreams & Videos | 700+ |
 | Research Domains | 8 |
 | Books Authored | 5 |

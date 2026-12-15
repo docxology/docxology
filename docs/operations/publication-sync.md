@@ -21,7 +21,7 @@ The safest default is: **scan live sources, inspect the report, apply only stron
 ## Source Contract
 
 - [`code/orchestrators/sync_paired_publications.py`](../../code/orchestrators/sync_paired_publications.py) is the canonical GitHub Releases + Zenodo Records pairing tool.
-- [`code/orchestrators/check_zenodo_uncatalogued.py`](../../code/orchestrators/check_zenodo_uncatalogued.py) reports Zenodo records for [reviewed intake](#zenodo-only-publications) even when no release pairing exists.
+- [`code/orchestrators/check_zenodo_uncataloged.py`](../../code/orchestrators/check_zenodo_uncataloged.py) reports Zenodo records for [reviewed intake](#zenodo-only-publications) even when no release pairing exists.
 - GitHub releases provide source-repository and release context. Zenodo records provide DOI, archival metadata, record URLs, and downloadable PDFs.
 - Strong `create_new` and `update_existing` actions may be applied automatically with `--apply`.
 - A strong pair whose GitHub repository is listed in
@@ -32,8 +32,8 @@ The safest default is: **scan live sources, inspect the report, apply only stron
 - `needs_review` actions are review-only. Do not auto-apply them without manual curation.
 - Same-title / same-GitHub-release Zenodo versions update the existing row instead of creating duplicate bibliography entries.
 - **Canonical citation DOI = the DOI in `pages/BIBLIOGRAPHY.md`.** This is normally Zenodo's *concept* DOI (which resolves to the latest version), but a deliberately distinct work may use a version DOI to remain unique. Mirror that selected citation DOI in `metadata.json` as `doi`; retain a version/download record separately as optional `artifact_doi` and `artifact_doi_url`. Never replace the bibliography citation DOI merely because an artifact record has a different DOI.
-- Run `check_zenodo_uncatalogued.py` after a Zenodo refresh. Its dated report records any approved version-DOI exception with the exact record id, title, concept DOI, and bibliography DOI; a missing or changed approved exception, or any new version-only DOI citation, fails `--check` for explicit review.
-- A Zenodo **software** record that supplements an already catalogued work (typically the GitHub-release archive of that work's repository) is catalogued by linking its concept DOI from the repository's `pages/SOFTWARE.md` row, provided the row's `[📄]` paper folder is cited by a bibliography row. The check lists such records under `software_catalogued` with that folder, and later releases under the same concept need no further entry. Zenodo also types many paper repositories' own archives as software, so any other record, including a software-typed one from a row without a catalogued paper, is still reported as uncatalogued.
+- Run `check_zenodo_uncataloged.py` after a Zenodo refresh. Its dated report records any approved version-DOI exception with the exact record id, title, concept DOI, and bibliography DOI; a missing or changed approved exception, or any new version-only DOI citation, fails `--check` for explicit review.
+- A Zenodo **software** record that supplements an already cataloged work (typically the GitHub-release archive of that work's repository) is cataloged by linking its concept DOI from the repository's `pages/SOFTWARE.md` row, provided the row's `[📄]` paper folder is cited by a bibliography row. The check lists such records under `software_cataloged` with that folder, and later releases under the same concept need no further entry. Zenodo also types many paper repositories' own archives as software, so any other record, including a software-typed one from a row without a cataloged paper, is still reported as uncataloged.
 - A differently typed record may be a **manually reviewed supplemental source
   archive** of an existing paper. Preserve its observed upstream type. An
   independent manual review must record an attributed `accept` decision with
@@ -430,7 +430,7 @@ This writes `reports/paired_publications_YYYY-MM-DD.json`. Review:
   - `create_new`: strong GitHub + Zenodo pair not already represented in the bibliography.
   - `update_existing`: existing row/folder should receive newer DOI, version, PDF, metadata, or source links.
   - `needs_review`: plausible but ambiguous pair; inspect manually before changing curated files.
-  - `software_catalogued`: a software-typed record already linked by concept DOI from a software row whose paper folder is cited in the bibliography; preserve that supplemental linkage without creating or updating a publication. Publication-typed records and unlinked software methods manuscripts still require normal intake.
+  - `software_cataloged`: a software-typed record already linked by concept DOI from a software row whose paper folder is cited in the bibliography; preserve that supplemental linkage without creating or updating a publication. Publication-typed records and unlinked software methods manuscripts still require normal intake.
 - `already_reviewed`: exact release/record pair is recorded in `data/paired-publication-decisions.json` as represented, superseded, or version-history-only; do not create a duplicate row.
 - `warnings[]` for API or metadata issues that may affect completeness.
 
@@ -460,7 +460,7 @@ Expected source-owned updates include:
 - per-paper folders under [`papers/`](../../papers/) with `README.md`, `AGENTS.md`, `SKILL.md`, `metadata.json`, `CITATION.cff`, and reviewed local or remote PDF links
 - [`papers/paper_metadata.json`](../../papers/paper_metadata.json)
 - [`papers/README.md`](../../papers/README.md) and [`papers/AGENTS.md`](../../papers/AGENTS.md)
-- software cross-links in [`pages/SOFTWARE.md`](../../pages/SOFTWARE.md) when a paired repository should be catalogued
+- software cross-links in [`pages/SOFTWARE.md`](../../pages/SOFTWARE.md) when a paired repository should be cataloged
 
 Apply mode writes **folders and curated files only**. Run
 [`regenerate_all.py`](#regenerate-dependent-surfaces) afterward for its two ordered
@@ -498,7 +498,7 @@ GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/refresh_public
 GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/refresh_public_source_inventory.py --cache-reports
 GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/sync_paired_publications.py --include-aii --cache-reports
 GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/sync_paired_publications.py --include-aii --apply --cache-reports
-uv run python3 code/orchestrators/check_zenodo_uncatalogued.py --records-from reports/paired_publications_YYYY-MM-DD.json
+uv run python3 code/orchestrators/check_zenodo_uncataloged.py --records-from reports/paired_publications_YYYY-MM-DD.json
 uv run python3 code/orchestrators/regenerate_all.py --validate
 ```
 
@@ -531,11 +531,11 @@ What each cache buys:
   `create_new`/`update_existing`/`needs_review` are always re-derived.
   Cached-but-warned scans fail validation; `--force` lifts the same-day
   requirement only (warnings still fail closed).
-- `--records-from <paired_report.json>` on `check_zenodo_uncatalogued.py`
+- `--records-from <paired_report.json>` on `check_zenodo_uncataloged.py`
   reuses the pairing scan's Zenodo records — **one Zenodo fetch per intake
   instead of two**. It fails closed on a non-pairing source report, a warned
   scan, or a stale report unless `--force`. With this flag the recipe no
-  longer needs a separate uncatalogued-records network pass.
+  longer needs a separate uncataloged-records network pass.
 - `regenerate_all.py` is input-gated: every plan step that declares source
   inputs (`regenerate_all.py --list` prints each step's effective inputs)
   is **skipped when its input
@@ -567,7 +567,7 @@ validation:
   `--check` battery remains the ungated authority regardless of skip state.
 - `verify_live_site.py` whenever counts changed — the live snapshot must
   match local expected counts.
-- `check_zenodo_uncatalogued.py` — still required after every Zenodo-touching
+- `check_zenodo_uncataloged.py` — still required after every Zenodo-touching
   intake; `--records-from` only deduplicates its fetch.
 - Sitemap re-commit **after** landing (its `<lastmod>` derives from git
   commit dates) — see [Acceptance Checks](#acceptance-checks).
@@ -624,7 +624,7 @@ Do not create duplicate rows for newer Zenodo versions of the same work; update 
 Scan for candidates that have no matching GitHub release:
 
 ```bash
-uv run python3 code/orchestrators/check_zenodo_uncatalogued.py
+uv run python3 code/orchestrators/check_zenodo_uncataloged.py
 ```
 
 Use `--records-from <paired_publications_report.json>` to review records from a

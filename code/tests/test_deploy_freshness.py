@@ -31,10 +31,10 @@ def test_extract_live_stamp_anchor_markup() -> None:
     assert extract_live_stamp(html) == "94bd369"
 
 
-def test_extract_live_stamp_labelled_suffix_plain_markup() -> None:
-    # The label carries a second, labelled fact after the payload build. The
+def test_extract_live_stamp_labeled_suffix_plain_markup() -> None:
+    # The label carries a second, labeled fact after the payload build. The
     # alarm must still read the payload SHA out of the contiguous prefix; a
-    # relabelled pair (for example "build payload <sha> committed <date>")
+    # relabeled pair (for example "build payload <sha> committed <date>")
     # would not match, which is why the prefix stays first and untouched.
     html = (
         '<p class="build-stamp">'
@@ -43,7 +43,7 @@ def test_extract_live_stamp_labelled_suffix_plain_markup() -> None:
     assert extract_live_stamp(html) == "94bd369"
 
 
-def test_extract_live_stamp_labelled_suffix_anchor_markup() -> None:
+def test_extract_live_stamp_labeled_suffix_anchor_markup() -> None:
     html = (
         '<p class="build-stamp"><a href="https://github.com/docxology/docxology/'
         'commit/94bd369">build 94bd369 2026-08-28 · generated '
@@ -52,8 +52,8 @@ def test_extract_live_stamp_labelled_suffix_anchor_markup() -> None:
     assert extract_live_stamp(html) == "94bd369"
 
 
-def test_relabelled_pair_does_not_match_the_alarm() -> None:
-    # Documents the constraint that keeps the prefix contiguous: labelling the
+def test_relabeled_pair_does_not_match_the_alarm() -> None:
+    # Documents the constraint that keeps the prefix contiguous: labeling the
     # SHA and the committer date individually makes the alarm blind.
     html = (
         '<p class="build-stamp"><a href="https://github.com/docxology/docxology/'

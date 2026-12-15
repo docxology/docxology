@@ -64,7 +64,7 @@ def build_payload(root: Path = REPO_ROOT) -> dict:
             continue
         work = by_folder.get(folder)
         if work is None:
-            raise ValueError(f"Uncatalogued full-text match: {folder}")
+            raise ValueError(f"Uncataloged full-text match: {folder}")
         if decision is None:
             pending.append(work["citation_key"])
             decision = {"relation": "needs_review", "note": "Unclassified text match"}

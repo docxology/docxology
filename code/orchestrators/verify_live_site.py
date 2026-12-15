@@ -176,7 +176,7 @@ def load_dynamic_checks(
     if software_docx is not None:
         checks[2]["markers"].append(f"{software_docx} owned")
     if software_aii is not None:
-        checks[2]["markers"].append(f"{software_aii} catalogued")
+        checks[2]["markers"].append(f"{software_aii} cataloged")
     if public_repos is not None:
         checks[2]["markers"].append(f"{public_repos} public repositories")
 
