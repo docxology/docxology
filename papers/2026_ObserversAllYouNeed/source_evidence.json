@@ -1,28 +1,25 @@
 {
   "schema_version": "1.0",
   "source_pdf": {
+    "name": "observers_are_all_you_need_r2065.pdf",
+    "url": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf:",
+    "bytes": 449384,
+    "sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+    "pages": 71,
+    "text_sha256": "b105a28cad1d09044102ff3c161d7bee5b349784a4ecc9506ba4d7e0b47dfda0",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the catalogued title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
     "record_id": "23719196",
-    "concept_doi": "10.5281/zenodo.18288113",
-    "version": null,
-    "url": "https://zenodo.org/api/records/23719196/files/observers_are_all_you_need.pdf/content",
-    "name": "observers_are_all_you_need.pdf",
-    "bytes": 1017315,
-    "sha256": "d88de3b37c7686d894a7a4e4ed731358f310888c00e9f4a33e6db824889dde68",
-    "md5": "c28482248292ff6727f9515f0c530c13",
-    "pages": 191,
-    "text_sha256": "0e588a7706b155ae3e7cd4d503c10dcd8be9f81290a51143c01f56d0efd2945c",
-    "extractor": "pypdf",
-    "extractor_version": "6.21.4",
-    "source_report": "https://github.com/docxology/docxology/blob/d9a4d674e3efa1a8789e259e9172a30f1ee62b7f/reports/publication_intake_2026-11-05.json",
-    "source_report_sha256": "db46247a829c34c630554fe205b79fbc3a8bbc9819f94b4b28dec5f4a1d9a645",
-    "review_scope": "Streamed size/checksum and all-page extraction; no independent mathematical, scientific or visual verification."
+    "recovered_release": "r2065",
+    "note": "Recovered r2065 GitHub release bound to the work record; not byte-identical to the retired Zenodo r2065 upload."
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "0e588a7706b155ae3e7cd4d503c10dcd8be9f81290a51143c01f56d0efd2945c",
-    "source_pdf_sha256": "d88de3b37c7686d894a7a4e4ed731358f310888c00e9f4a33e6db824889dde68",
-    "tool": "pypdf 6.21.4",
-    "method": "All 191 pages extracted in order with page markers."
+    "sha256": "b105a28cad1d09044102ff3c161d7bee5b349784a4ecc9506ba4d7e0b47dfda0",
+    "source_pdf_sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+    "tool": "PyMuPDF",
+    "method": "All 71 pages extracted in order with page markers."
   },
   "registry_observation": {
     "record_id": "23719196",
@@ -68,9 +65,15 @@
     },
     "record_json_sha256": "f44d68e5a9fde6f481bec81a8ea8f5c6372d61a46bd138185f7e22a3b8874f62"
   },
+  "rights_observation": {
+    "status": "verified_public_copy",
+    "license": "CC-BY-NC-SA-4.0",
+    "note": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the catalogued title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
+    "observed": "2026-12-14"
+  },
   "document_observation": {
-    "release": "r2054",
-    "date": "2026-10-26",
+    "release": "r2065",
+    "date": "2026-11-11",
     "byline": [
       "Mueller, Bernhard",
       "Poneder, Mario",
@@ -80,7 +83,8 @@
       "Nguyen, Peter",
       "Friedman, Daniel Ari"
     ],
-    "note": "Deposited PDF title-page byline in document order. The registry puts Friedman fourth and abbreviates his given names; the PDF puts Daniel Ari Friedman seventh. Raw registry creators and discrepancy are retained in source_evidence.json."
+    "license": "CC-BY-NC-SA-4.0",
+    "note": "Recovered r2065 GitHub release title-page byline in document order; Friedman is seventh. Bound to the work record after the retired Zenodo duplicate."
   },
   "distinct_work_review": {
     "folder": "2026_ObserversReadUniverse",
@@ -88,5 +92,34 @@
     "citation_url": "https://philpapers.org/rec/MUEFOC",
     "reason": "Frozen flagship explicitly cites Observers Are All You Need as a separate component manuscript; frozen paper index lists separate files, roles and entries."
   },
-  "review_scope": "Streamed size/checksum and all-page extraction; no independent mathematical, scientific or visual verification."
+  "historical_sources": [
+    {
+      "source_pdf": {
+        "record_id": "23719196",
+        "concept_doi": "10.5281/zenodo.18288113",
+        "version": null,
+        "url": "https://zenodo.org/api/records/23719196/files/observers_are_all_you_need.pdf/content",
+        "name": "observers_are_all_you_need.pdf",
+        "bytes": 1017315,
+        "sha256": "d88de3b37c7686d894a7a4e4ed731358f310888c00e9f4a33e6db824889dde68",
+        "md5": "c28482248292ff6727f9515f0c530c13",
+        "pages": 191,
+        "text_sha256": "0e588a7706b155ae3e7cd4d503c10dcd8be9f81290a51143c01f56d0efd2945c",
+        "extractor": "pypdf",
+        "extractor_version": "6.21.4",
+        "source_report": "https://github.com/docxology/docxology/blob/d9a4d674e3efa1a8789e259e9172a30f1ee62b7f/reports/publication_intake_2026-11-05.json",
+        "source_report_sha256": "db46247a829c34c630554fe205b79fbc3a8bbc9819f94b4b28dec5f4a1d9a645",
+        "review_scope": "Streamed size/checksum and all-page extraction; no independent mathematical, scientific or visual verification."
+      },
+      "extraction": {
+        "file": "full_text.md",
+        "sha256": "0e588a7706b155ae3e7cd4d503c10dcd8be9f81290a51143c01f56d0efd2945c",
+        "source_pdf_sha256": "d88de3b37c7686d894a7a4e4ed731358f310888c00e9f4a33e6db824889dde68",
+        "tool": "pypdf 6.21.4",
+        "method": "All 191 pages extracted in order with page markers."
+      },
+      "note": "r2054 Zenodo edition superseded by the recovered r2065 release; retained for provenance."
+    }
+  ],
+  "review_scope": "Downloaded and hashed the r2065 GitHub release; extracted all 71 pages with PyMuPDF. No independent mathematical, scientific or visual verification."
 }

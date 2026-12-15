@@ -14,9 +14,9 @@ Audited works: 258. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 65 |
-| pdf_directory_differs_from_abstract | 188 |
-| pdf_exceeds_byte_limit | 41 |
+| no_selected_local_pdf | 56 |
+| pdf_directory_differs_from_abstract | 197 |
+| pdf_exceeds_byte_limit | 43 |
 
 ## Work-level findings
 
@@ -99,7 +99,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Active Inferants: An Active Inference Framework for Ant Colony Behavior](../works/Friedman2021ActiveInferantsActiveInference075.html) | individual work | 1004293 | Separate content and indexing review required |
 | [Active Inference in Modeling Conflict](../works/Friedman2021ActiveInferenceModelingConflict076.html) | individual work | 1025494 | pdf_directory_differs_from_abstract |
 | [Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse](../works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html) | individual work | 2259667 | pdf_directory_differs_from_abstract |
-| [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | individual work | — | no_selected_local_pdf |
+| [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | individual work | 5442995 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier](../works/Friedman2021NarrativeInformationEcosystemsConflict079.html) | edited book | 3554577 | pdf_directory_differs_from_abstract |
 | [Narrative Information Management](../works/Friedman2021NarrativeInformationManagement080.html) | individual work | 738658 | pdf_directory_differs_from_abstract |
 | [The Facilitator's Catechism Playbook](../works/Friedman2021FacilitatorSCatechismPlaybook081.html) | individual work | — | no_selected_local_pdf |
@@ -160,10 +160,10 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism"](../works/Friedman2023TranscriptActiveInferenceGuestStream137.html) | individual work | 69428 | pdf_directory_differs_from_abstract |
 | [Modern Nostr Index Card-based Knowledge Engineering](../works/Friedman2023ModernNostrIndexCard138.html) | individual work | 42755 | pdf_directory_differs_from_abstract |
 | [Slides for Iris](../works/Friedman2023SlidesIris139.html) | individual work | 280048 | pdf_directory_differs_from_abstract |
-| [Canonical neural networks perform active inference](../works/Friedman2022CanonicalNeuralNetworksPerform140.html) | individual work | — | no_selected_local_pdf |
-| [Interoception as modeling, allostasis as control](../works/Friedman2022InteroceptionAsModelingAllostasis141.html) | individual work | — | no_selected_local_pdf |
+| [Canonical neural networks perform active inference](../works/Friedman2022CanonicalNeuralNetworksPerform140.html) | individual work | 1705238 | pdf_directory_differs_from_abstract |
+| [Interoception as modeling, allostasis as control](../works/Friedman2022InteroceptionAsModelingAllostasis141.html) | individual work | 3288861 | pdf_directory_differs_from_abstract |
 | [Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016](../works/Friedman2022TranscriptMarkSolmsConsciousness142.html) | individual work | 5617660 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
-| [A Worked Example of the Bayesian Mechanics of Classical Objects](../works/Friedman2022WorkedExampleBayesianMechanics143.html) | individual work | — | no_selected_local_pdf |
+| [A Worked Example of the Bayesian Mechanics of Classical Objects](../works/Friedman2022WorkedExampleBayesianMechanics143.html) | individual work | 340174 | pdf_directory_differs_from_abstract |
 | [Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"](../works/Friedman2022TranscriptDiscussionsCommunicationAs144.html) | individual work | — | no_selected_local_pdf |
 | [Tracking Public Sensemaking through Rhetorical Annotation of Image Memes](../works/Friedman2022TrackingPublicSensemakingThrough145.html) | individual work | 4247899 | pdf_directory_differs_from_abstract |
 | [Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021](../works/Friedman2021TranscriptKarlFriston1st146.html) | individual work | 4775810 | pdf_directory_differs_from_abstract |
@@ -178,9 +178,9 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Lessons from the colony](../works/Friedman2016LessonsFromColony155.html) | individual work | — | no_selected_local_pdf |
 | [Full speed ahead to the City on the Hill](../works/Friedman2016FullSpeedAheadCity156.html) | individual work | — | missing_citation_author, no_selected_local_pdf |
 | [Disinforge](../works/Friedman2021Disinforge157.html) | individual work | — | citation_source_evidence_unverified, missing_citation_title, missing_citation_author, missing_citation_publication_date, no_selected_local_pdf. The linked Science feature is the containing work (#158); no standalone DOI, byline, or abstract is exposed. |
-| [Defining events: 2020 in hindsight](../works/Friedman2021DefiningEvents2020Hindsight158.html) | individual work | — | no_selected_local_pdf |
+| [Defining events: 2020 in hindsight](../works/Friedman2021DefiningEvents2020Hindsight158.html) | individual work | 727619 | pdf_directory_differs_from_abstract |
 | [Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling](../works/Friedman2022ActiveBlockferenceCadCADActive159.html) | individual work | — | no_selected_local_pdf |
-| [From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace](../works/Friedman2024FromNeuronalPacketsThoughtseeds160.html) | individual work | — | no_selected_local_pdf |
+| [From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace](../works/Friedman2024FromNeuronalPacketsThoughtseeds160.html) | individual work | 1432392 | pdf_directory_differs_from_abstract |
 | [Knowledge Management Archipelago](../works/Friedman2021KnowledgeManagementArchipelago161.html) | individual work | — | no_selected_local_pdf |
 | [Comments Submitted by BlockScience, University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Cognitive Security and Education Forum (COGSEC), and the Active Inference Institute (AII) to the Networking and Information Technology Research and Development National Coordination Office's Request for Comment on The Creation of a National Digital Twins R&D Strategic Plan NITRD-2024-13379](../works/Friedman2024CommentsSubmittedByBlockScience162.html) | individual work | 595764 | pdf_directory_differs_from_abstract |
 | [Osteopathy and the Variable Variability of Health](../works/Friedman2017OsteopathyVariableVariabilityHealth163.html) | individual work | — | citation_source_evidence_unverified, missing_citation_title, missing_citation_author, missing_citation_publication_date, no_selected_local_pdf. The Cranial Letter 70(4) contents or a page scan must establish the printed title, byline, and date. |
@@ -254,7 +254,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [GNN-based active inference for Battleship](../works/Friedman2026GNNBasedActiveInference232.html) | individual work | — | no_selected_local_pdf |
 | [Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention](../works/Friedman2026BlakeanEntomologySmallLives233.html) | individual work | — | no_selected_local_pdf |
 | [States Change: Blakean Federalism and composition without capture](../works/Friedman2026StatesChangeBlakeanFederalism234.html) | individual work | — | no_selected_local_pdf |
-| [Observers are all you need](../works/Friedman2026ObserversAreAllYou235.html) | individual work | — | no_selected_local_pdf |
+| [Observers are all you need](../works/Friedman2026ObserversAreAllYou235.html) | individual work | 449384 | pdf_directory_differs_from_abstract |
 | [Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology](../works/Friedman2026RikishiReproducibleOperationAnalysis236.html) | individual work | — | no_selected_local_pdf |
 | [2026 Active Inference Symposium — Presenter Program](../works/Friedman20262026ActiveInferenceSymposium237.html) | individual work | — | no_selected_local_pdf |
 | [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics](../works/Friedman2026OPHFEPSynergeticsExecutable238.html) | individual work | — | no_selected_local_pdf |
@@ -279,6 +279,6 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | 875768 | pdf_directory_differs_from_abstract |
 | [Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework](../works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html) | individual work | — | no_selected_local_pdf |
 | [An Agentic Energy and Information Ledger](../works/Friedman2026AgenticEnergyInformationLedger259.html) | individual work | — | no_selected_local_pdf |
-| [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](../works/Friedman2026RecognizingMindWanderingComputational260.html) | individual work | — | no_selected_local_pdf |
-| [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](../works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | individual work | — | no_selected_local_pdf |
+| [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](../works/Friedman2026RecognizingMindWanderingComputational260.html) | individual work | 2902113 | pdf_directory_differs_from_abstract |
+| [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](../works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | individual work | 5745656 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions](../works/Friedman2026LeanScriptureFiveLayer262.html) | individual work | — | no_selected_local_pdf |

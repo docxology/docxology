@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html) | — | — | [DOI](https://doi.org/10.5281/zenodo.7400525) |
+| [Work page](https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html) | [PDF](https://docxology.github.io/media/papers/2022_CanonicalNeuralNetworks/2022_CanonicalNeuralNetworks.pdf) | — | [DOI](https://doi.org/10.5281/zenodo.7400525) |
 
 ## Post
 
@@ -13,7 +13,7 @@ Canonical neural networks perform active inference
 
 Canonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper "Canonical neural networks perform active inference" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.
 
-Implication: As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.
+Implication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.
 
 Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html
 ```
@@ -21,16 +21,18 @@ Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPe
 ## Alt text
 
 - `papers/2022_CanonicalNeuralNetworks/images/cover.webp` — Cover page of Canonical neural networks perform active inference
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Figure from Canonical neural networks perform active inference
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Figure from Canonical neural networks perform active inference
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp` — Figure from Canonical neural networks perform active inference
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Figure from Canonical neural networks perform active inference, page 3
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Figure from Canonical neural networks perform active inference, page 3
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp` — Figure from Canonical neural networks perform active inference, page 4
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp` — Figure from Canonical neural networks perform active inference, page 8
 
 ## Images
 
 - `papers/2022_CanonicalNeuralNetworks/images/cover.webp` — Cover page
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Highlight figure
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Highlight figure
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp` — Highlight figure
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Highlight figure · page 3
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Highlight figure · page 3
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp` — Highlight figure · page 4
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp` — Highlight figure · page 8
 
 ## Structured
 
@@ -39,6 +41,6 @@ Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPe
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | canonical neural networks; variational Bayesian inference; active inference; complete class theorem; partially observable Markov decision process; free energy principle |
-| Findings | As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.; Friedman relays the paper's corollary of the complete class theorem: any neural network minimizing a cost function can be viewed as variational Bayesian inference under some priors.; Quoted from the paper: a network of rate coding models with sigmoid activation formally corresponds to a class of POMDP models.; The paper's maze-task simulations are described as supporting the proposition, and the implicit prior was estimated from simulated neural activity as a good approximation to the true value. |
-| Methods | Three-session Active Inference livestream (#051) on Isomura et — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.; Solo slide walkthrough by Daniel Friedman with colour-coded — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.; Discussion of the complete class theorem via external online resources — Friedman introduces the complete class theorem using external blog/LessWrong posts, inviting others with more expertise to contribute. |
+| Findings | A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.; Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.; Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.; A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour. |
+| Methods | Analytical reverse-engineering of canonical network cost functions — Derives a class of biologically plausible cost functions for two-layer recurrent rate-coding networks under three assumptions about activity, plasticity and delayed modulation.; One-to-one correspondence between network cost and variational free energy — Transforms variational free energy under a POMDP generative model into a form that matches the network cost function component by component.; Maze-task simulations of delayed-reward learning — Runs canonical networks as agents in discrete mazes with action and learning phases, in which risk-dependent modulation updates policy synapses.; Bayesian estimation of implicit priors and network reconstruction — Estimates threshold-encoded priors from simulated neural activity, then reconstructs the network to predict learning in previously unseen mazes. |
 | Related software | — |

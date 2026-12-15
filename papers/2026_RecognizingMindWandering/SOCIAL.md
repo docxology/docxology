@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html) | — | — | [DOI](https://doi.org/10.48550/arXiv.2607.14833) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html) | [PDF](https://docxology.github.io/media/papers/2026_RecognizingMindWandering/2026_RecognizingMindWandering.pdf) | — | [DOI](https://doi.org/10.48550/arXiv.2607.14833) |
 
 ## Post
 
@@ -13,7 +13,7 @@ Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention M
 
 This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.
 
-Implication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.
+Implication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.
 
 Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
 ```
@@ -21,16 +21,14 @@ Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingC
 ## Alt text
 
 - `papers/2026_RecognizingMindWandering/images/cover.webp` — Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
-- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
-- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
-- `papers/2026_RecognizingMindWandering/images/highlight-3.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13
+- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13
 
 ## Images
 
 - `papers/2026_RecognizingMindWandering/images/cover.webp` — Cover page
-- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Highlight figure
-- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Highlight figure
-- `papers/2026_RecognizingMindWandering/images/highlight-3.webp` — Highlight figure
+- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Highlight figure · page 13
+- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Highlight figure · page 13
 
 ## Structured
 
@@ -39,6 +37,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingC
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | Active Inference; focused-attention meditation; mind wandering; meta-awareness |
-| Findings | Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.; Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.; Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.; Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse. |
-| Methods | Computational phenomenology combining Buddhist analyses of mind and — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.; Three-layer architecture in which thoughtseeds are inferred from — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.; A separate graded monitor supports discrete recognition of — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks. |
+| Findings | Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.; Recognition during established mind wandering remained intermittent: the share of complete episodes with no recognition onset after the first 3 s was 0.59 (expert) and 0.44 (novice), and the 90th-percentile longest unrecognized stretch was 19.2 and 31.4 s.; Recognition releases stabilization of the current regime and lets the Meta Awareness policy depart from the learned return habit.; The model separates access to distracting content, monitoring of attention, and recognition of a lapse, showing that awareness of wandering can change its regulation without immediately ending it. |
+| Methods | Three-layer active-inference-inspired simulation architecture — Combines a physiological generative process over seven large-scale brain networks, inference of thoughtseed contents, and a capacity-limited workspace with monitoring, detection, and a return policy.; Semi-Markov regimes and switching Ornstein–Uhlenbeck network dynamics — Treats Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention as controlled explicit-duration regimes with Gamma dwell times and phenotype-specific transition tables, while seven network activations follow a switching multivariate OU process.; Switching Kalman filter for thoughtseed and regime inference — L2 infers the regime belief and five thoughtseed activations from network activity with a switching Kalman filter and a learned linear decoder, passing corrected activations to the workspace.; Graded monitoring, discrete detection, and precision-weighted return policy — A graded monitoring-clarity signal and lapse belief feed a detection rule with a departure-evidence flag; recognition then releases broadcast stabilization and weights a habit-versus-score return policy. |
 | Related software | — |

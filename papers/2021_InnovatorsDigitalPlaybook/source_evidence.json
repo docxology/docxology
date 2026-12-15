@@ -1,14 +1,22 @@
 {
   "schema_version": "1.0",
-  "web_source": {
+  "source_pdf": {
+    "name": "Innovators-Digital-Playbook.pdf",
     "url": "https://www.innovatorsdigitalplaybook.com/",
-    "observed": "2026-12-10",
-    "http_status": 200,
-    "observed_title": "Innovator’s Digital Playbook",
-    "observed_description": "Have you ever been on an online team that got lost, distracted, or otherwise failed to succeed? What you were missing may have been a playbook for these situations. The Innovator’s Digital Playbook is meant to be read, discussed, and used by modern teams. It provides a sequence of ideas and questions designed to walk through some of the most critical concepts involved in online work—building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.",
-    "observed_related_page": "https://blog.innovatorsbox.com/helloidp/",
-    "review_scope": "Read the public landing page and its linked development-notes page. Recorded the title, description, scope, and the Innovator's Catechism; no page text or media is committed.",
-    "storage": "remote web pages only"
+    "bytes": 5442995,
+    "sha256": "b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8",
+    "pages": 41,
+    "text_sha256": "0991707acbdb3b564135a94395e02787bb79469dc265309e3c2be821b74f149e",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Downloaded 2026-12-14 from the official Download the Innovator's Digital Playbook link on https://www.innovatorsdigitalplaybook.com/ (Google Drive file 1hIoG2-Mq5LcYoYzh4cP7RPqShsnfM8Qk, https://drive.google.com/file/d/1hIoG2-Mq5LcYoYzh4cP7RPqShsnfM8Qk/view). PDF page 1 states the title, authors Monica H Kang, RJ Cordes and Daniel Ari Friedman, publication date 5 November 2021, ISBN 978-0-578-31739-7, and CC BY-NC-ND 2.0; title and authors match the catalog metadata. 41 pages; SHA-256 b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8. License: CC-BY-NC-ND-2.0."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "0991707acbdb3b564135a94395e02787bb79469dc265309e3c2be821b74f149e",
+    "source_pdf_sha256": "b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8",
+    "tool": "PyMuPDF",
+    "method": "All 41 pages extracted in order with page markers."
   },
   "registry_observation": {
     "doi": null,
@@ -23,14 +31,9 @@
     "observed": "2026-12-10"
   },
   "rights_observation": {
-    "status": "public_web_resource",
-    "decision": "Link the public web resource; do not copy page text or media.",
-    "observed": "2026-12-10"
-  },
-  "summary_review": {
-    "status": "owner_authorized_curated_summary",
-    "source": "Original catalog summary of the public landing page; no source sentences copied.",
-    "reviewed_by": "omp AI-assisted public-source curator",
-    "reviewed_at": "2026-12-10T00:55:00Z"
+    "status": "cc-by-nc-nd-2.0",
+    "license": "CC-BY-NC-ND-2.0",
+    "decision": "Host the official PDF with attribution; do not modify.",
+    "observed": "2026-12-14"
   }
 }

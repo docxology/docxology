@@ -78,6 +78,9 @@
     ],
     "completed_at": "2026-12-14"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_status": "not_applicable",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "Not applicable: this is a Udemy video course rather than a text work, and no PDF artifact is published. Checked https://www.udemy.com/course/keybase-for-remote-teams/ (bot-protected) and the archived page https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/. Course videos and materials are not redistributable."
 }

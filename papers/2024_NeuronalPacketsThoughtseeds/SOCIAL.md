@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html) | — | — | [DOI](https://doi.org/10.48550/arXiv.2408.15982) |
+| [Work page](https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html) | [PDF](https://docxology.github.io/media/papers/2024_NeuronalPacketsThoughtseeds/2024_NeuronalPacketsThoughtseeds.pdf) | — | [DOI](https://doi.org/10.48550/arXiv.2408.15982) |
 
 ## Post
 
@@ -13,7 +13,7 @@ From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognitio
 
 Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.
 
-Implication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.
+Implication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.
 
 Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
 ```
@@ -21,16 +21,18 @@ Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThough
 ## Alt text
 
 - `papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp` — Cover page of From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 7
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 9
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 13
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp` — Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 31
 
 ## Images
 
 - `papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp` — Cover page
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp` — Highlight figure
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp` — Highlight figure
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp` — Highlight figure
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp` — Highlight figure · page 7
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp` — Highlight figure · page 9
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp` — Highlight figure · page 13
+- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp` — Highlight figure · page 31
 
 ## Structured
 
@@ -39,6 +41,6 @@ Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThough
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | thoughtseeds; Active Inference; neuronal packets; Global Workspace |
-| Findings | Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.; Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.; Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.; Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms. |
-| Methods | Theoretical framework integrating evolutionary theory, neuronal — Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.; Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains — Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.; Formalizes thoughtseed dynamics with a mathematical framework grounded — Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,. |
+| Findings | The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.; A dominant thoughtseed is selected by cumulative expected-free-energy minimization and then shapes unitary conscious experience.; Thoughtseeds are proposed to revisit the cognitive landscape even when not required, contributing to mind-wandering.; Thoughtseed dynamics are inherently metastable, with rapid transitions that make core attractors representing stable knowledge or behaviors difficult to isolate empirically. |
+| Methods | Four-level hierarchical/heterarchical thoughtseed model — Defines Neuronal Packet Domains, Knowledge Domains, the Thoughtseed Network, and meta-cognition as nested Markov-blanketed levels whose interplay generates thoughtseeds.; Nested Markov blankets with reciprocal message passing — Treats NPs and superordinate ensembles as Markov-blanketed units, with lower-level blankets nested inside higher-level ones and top-down predictions balanced against bottom-up prediction errors.; Generative-model and free-energy formalism across levels — Formalizes state representations, generative models, and complexity/accuracy decompositions for NPs, SEs, KDs, and thoughtseeds, including agent-level GFE, VFE, and EFE.; Winner-take-all workspace selection with activation threshold — Models active thoughtseeds competing through cumulative expected-free-energy minimization, with a global activation threshold gating the active pool and a dominant thoughtseed shaping conscious content. |
 | Related software | — |

@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html) | [PDF](https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content) | — | [DOI](https://doi.org/10.5281/zenodo.18288113) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html) | [PDF](https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf) | — | [DOI](https://doi.org/10.5281/zenodo.18288113) |
 
 ## Post
 
@@ -13,7 +13,7 @@ Observers are all you need
 
 Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.
 
-Implication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.
+Implication: All seven operational observer clauses are inhabited at one finite cut.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html
 ```
@@ -21,16 +21,16 @@ Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.htm
 ## Alt text
 
 - `papers/2026_ObserversAllYouNeed/images/cover.webp` — Cover page of Observers are all you need
-- `papers/2026_ObserversAllYouNeed/images/highlight-1.webp` — Figure from Observers are all you need
-- `papers/2026_ObserversAllYouNeed/images/highlight-2.webp` — Figure from Observers are all you need
-- `papers/2026_ObserversAllYouNeed/images/highlight-3.webp` — Figure from Observers are all you need
+- `papers/2026_ObserversAllYouNeed/images/highlight-1.webp` — Page 2 of Observers are all you need
+- `papers/2026_ObserversAllYouNeed/images/highlight-2.webp` — Page 36 of Observers are all you need
+- `papers/2026_ObserversAllYouNeed/images/highlight-3.webp` — Page 71 of Observers are all you need
 
 ## Images
 
 - `papers/2026_ObserversAllYouNeed/images/cover.webp` — Cover page
-- `papers/2026_ObserversAllYouNeed/images/highlight-1.webp` — Highlight figure
-- `papers/2026_ObserversAllYouNeed/images/highlight-2.webp` — Highlight figure
-- `papers/2026_ObserversAllYouNeed/images/highlight-3.webp` — Highlight figure
+- `papers/2026_ObserversAllYouNeed/images/highlight-1.webp` — Page screenshot · page 2
+- `papers/2026_ObserversAllYouNeed/images/highlight-2.webp` — Page screenshot · page 36
+- `papers/2026_ObserversAllYouNeed/images/highlight-3.webp` — Page screenshot · page 71
 
 ## Structured
 
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.htm
 | Domain | Computational |
 | Type | Paper |
 | Keywords | Emergent spacetime; Quantum gravity; Holographic principle; Observer-centric physics; Information-theoretic foundations; Emergent gravity; Entanglement entropy; Einstein equations derivation; Lorentz invariance emergence; Modular Hamiltonian; Modular flow; Null surfaces; Measurement problem; Born rule; Quantum information; Quantum Markov property; Algebraic quantum field theory; Operator algebras; Cosmological constant problem; de Sitter space; Horizon entropy; Cosmic horizons; Holographic cosmology; Black hole information paradox; Hawking radiation; Event horizons; Edge modes; Entanglement wedge; Gauge symmetry emergence; Standard Model structure; Tannaka–Krein reconstruction; Doplicher–Roberts reconstruction; Massless gauge bosons; Dark matter phenomenology; MOND; Emergent dark matter; Galaxy rotation curves; Observer-dependent reality; No global wavefunction; Relational physics; Foundations of quantum mechanics; Foundations of spacetime; Observer-based ontology; First-person perspective; Hard problem of consciousness; Information and consciousness |
-| Findings | Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.; On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.; Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises. |
-| Methods | Finite observer-patch carrier and consensus-repair formalism — Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.; Machine-checked conditional theorem chain and interval diagnostics — Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics. |
+| Findings | All seven operational observer clauses are inhabited at one finite cut.; On finite matrix algebras, every nonnegative normalized valuation additive on coexisting effects is the Born weight of a unique density operator.; Under a registered repair law, a declared clock and energy calibration, and a refinement-uniform gap family, the four laws of thermodynamics, fluctuation relations, and the Landauer bound form one conditional theorem, with mean repair entropy production equal to input-to-repaired relative entropy.; Local closure fixed points return inverse couplings 136.9948352 and 137.0356601; the quoted relative residuals, 3.0e-4 and 2.5e-6, are presented as diagnostics of the declared source maps. |
+| Methods | Finite observer-patch algebra and seven-clause observerhood receipt — Models each observer as an accessible algebra, state, record algebra, overlap interfaces, repair instruments, and checkpoint data, and inhabits all seven operational observer clauses at one finite cut.; Twelve-port icosahedral carrier and finite response representation (A1) — Assumes a finite oriented observer-patch federation whose local carriers have twelve boundary ports, thirty seams, and twenty faces, with a faithful finite-dimensional unitary response representation closed under commutators.; Machine-checked conditional theorem chain with displayed premises — Packages the unconditional finite theorems together with the conditional four-law, closure, and modular-parameter readings, stating each premise where it enters the theorem chain.; Interval-certified closure roots and compound-capacity analysis — Solves the local closure P = φ + √π/AT(P) by interval-certified fixed points per declared map and reads global closure N = log M0(UN) through public-record capacity as the independence number of a compound confusability graph, with bounded counterfamilies testing uniqueness. |
 | Related software | — |

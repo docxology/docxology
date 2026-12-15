@@ -18,16 +18,17 @@
 
 ## Methods
 
-- **Three-session Active Inference livestream (#051) on Isomura et** — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.
-- **Solo slide walkthrough by Daniel Friedman with colour-coded** — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.
-- **Discussion of the complete class theorem via external online resources** — Friedman introduces the complete class theorem using external blog/LessWrong posts, inviting others with more expertise to contribute.
+- **Analytical reverse-engineering of canonical network cost functions** — Derives a class of biologically plausible cost functions for two-layer recurrent rate-coding networks under three assumptions about activity, plasticity and delayed modulation.
+- **One-to-one correspondence between network cost and variational free energy** — Transforms variational free energy under a POMDP generative model into a form that matches the network cost function component by component.
+- **Maze-task simulations of delayed-reward learning** — Runs canonical networks as agents in discrete mazes with action and learning phases, in which risk-dependent modulation updates policy synapses.
+- **Bayesian estimation of implicit priors and network reconstruction** — Estimates threshold-encoded priors from simulated neural activity, then reconstructs the network to predict learning in previously unseen mazes.
 
 ## Key Findings
 
-- As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.
-- Friedman relays the paper's corollary of the complete class theorem: any neural network minimizing a cost function can be viewed as variational Bayesian inference under some priors.
-- Quoted from the paper: a network of rate coding models with sigmoid activation formally corresponds to a class of POMDP models.
-- The paper's maze-task simulations are described as supporting the proposition, and the implicit prior was estimated from simulated neural activity as a good approximation to the true value.
+- A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.
+- Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.
+- Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.
+- A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
@@ -36,7 +37,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.7400525](https://doi.org/10.5281/zenodo.7400525)
 - Artifact DOI: [10.5281/zenodo.7400536](https://doi.org/10.5281/zenodo.7400536)
 - Zenodo record: [https://zenodo.org/records/7400536](https://zenodo.org/records/7400536)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/7400536)
+- PDF: [2022_CanonicalNeuralNetworks.pdf](https://docxology.github.io/media/papers/2022_CanonicalNeuralNetworks/2022_CanonicalNeuralNetworks.pdf)
+- PDF SHA-256: 950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4
 
 ## Citation
 

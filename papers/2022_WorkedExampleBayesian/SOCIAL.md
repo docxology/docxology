@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html) | — | — | [DOI](https://doi.org/10.5281/zenodo.7400785) |
+| [Work page](https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html) | [PDF](https://docxology.github.io/media/papers/2022_WorkedExampleBayesian/2022_WorkedExampleBayesian.pdf) | — | [DOI](https://doi.org/10.5281/zenodo.7400785) |
 
 ## Post
 
@@ -13,7 +13,7 @@ A Worked Example of the Bayesian Mechanics of Classical Objects
 
 A Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
 
-Implication: Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.
+Implication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.
 
 Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html
 ```
@@ -21,16 +21,16 @@ Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMech
 ## Alt text
 
 - `papers/2022_WorkedExampleBayesian/images/cover.webp` — Cover page of A Worked Example of the Bayesian Mechanics of Classical Objects
-- `papers/2022_WorkedExampleBayesian/images/highlight-1.webp` — Figure from A Worked Example of the Bayesian Mechanics of Classical Objects
-- `papers/2022_WorkedExampleBayesian/images/highlight-2.webp` — Figure from A Worked Example of the Bayesian Mechanics of Classical Objects
-- `papers/2022_WorkedExampleBayesian/images/highlight-3.webp` — Figure from A Worked Example of the Bayesian Mechanics of Classical Objects
+- `papers/2022_WorkedExampleBayesian/images/highlight-1.webp` — Page 2 of A Worked Example of the Bayesian Mechanics of Classical Objects
+- `papers/2022_WorkedExampleBayesian/images/highlight-2.webp` — Page 17 of A Worked Example of the Bayesian Mechanics of Classical Objects
+- `papers/2022_WorkedExampleBayesian/images/highlight-3.webp` — Page 34 of A Worked Example of the Bayesian Mechanics of Classical Objects
 
 ## Images
 
 - `papers/2022_WorkedExampleBayesian/images/cover.webp` — Cover page
-- `papers/2022_WorkedExampleBayesian/images/highlight-1.webp` — Highlight figure
-- `papers/2022_WorkedExampleBayesian/images/highlight-2.webp` — Highlight figure
-- `papers/2022_WorkedExampleBayesian/images/highlight-3.webp` — Highlight figure
+- `papers/2022_WorkedExampleBayesian/images/highlight-1.webp` — Page screenshot · page 2
+- `papers/2022_WorkedExampleBayesian/images/highlight-2.webp` — Page screenshot · page 17
+- `papers/2022_WorkedExampleBayesian/images/highlight-3.webp` — Page screenshot · page 34
 
 ## Structured
 
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMech
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | Bayesian mechanics; classical mechanics; free energy principle; constrained maximum entropy; path tracking; supersymmetry |
-| Findings | Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.; Rahmjoo highlights as new results the derivation of classical physics from constrained maximum entropy and the reintroduction of supersymmetry to explain classical chaos.; Sakthivadivel explains that the path minimizing classical action is the mode (most likely path), so classical mechanics can be structured as a least-surprisal problem leading to equation 15.; Sakthivadivel describes path tracking as handling nonstationary systems by relating the FEP over paths to the principle of maximum caliber. |
-| Methods | Transcripts of ActInf Livestream #049.0–049.2 discussing — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.; Background/context session (49.0) by facilitators before author sessions — The 49.0 session by Friedman, Rahmjoo and Smékal gives background and a preliminary discussion rather than a review or synthesis.; Section-by-section walk-through of the paper in 49.2 — In 49.2 the participants go through the paper's sections, building toward its equation 15 for Bayesian classical mechanics. |
+| Findings | The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.; For stationary modes, consistency requires Bayesian mechanics to imply Newton's first law: every applied force has an equal and opposite force.; In the supersymmetric path-integral formulation, ghost fields encode the sensitivity of motion to initial conditions.; Path-tracking, expressed as a functional gradient descent on surprisal, reproduces the Euler-Lagrange equation, i.e. classical mechanics. |
+| Methods | Constrained maximum-entropy derivation of Bayesian classical mechanics — Derives a general equation for Bayesian classical mechanics by constraining expected position to applied force and path variance to zero, then solving the constrained maximum-entropy problem.; Worked examples of mode-matching, mode-tracking and path-tracking — Applies the Bayesian-mechanics typology to a stationary stone, a tossed stone, an orbiting satellite and a circular path.; BRST path-integral construction with ghost fields — Rewrites the on-shell path integral using ghost fields and BRST transformations, obtaining an N = 2 supersymmetry and a candidate account of classical chaos.; Semiclassical path-integral argument for classical paths — Takes the ℏ → 0 limit of the path probability measure to show that the most likely path obeys a classical equation of motion. |
 | Related software | — |

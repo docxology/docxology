@@ -20,18 +20,21 @@ This work addresses topics in **Active Inference**: Active Inference, focused-at
 
 Primary methods and techniques applied in this work:
 
-- **Computational phenomenology combining Buddhist analyses of mind and** — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.
-- **Three-layer architecture in which thoughtseeds are inferred from** — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.
-- **A separate graded monitor supports discrete recognition of** — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks.
+- **Three-layer active-inference-inspired simulation architecture** — Combines a physiological generative process over seven large-scale brain networks, inference of thoughtseed contents, and a capacity-limited workspace with monitoring, detection, and a return policy.
+- **Semi-Markov regimes and switching Ornstein–Uhlenbeck network dynamics** — Treats Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention as controlled explicit-duration regimes with Gamma dwell times and phenotype-specific transition tables, while seven network activations follow a switching multivariate OU process.
+- **Switching Kalman filter for thoughtseed and regime inference** — L2 infers the regime belief and five thoughtseed activations from network activity with a switching Kalman filter and a learned linear decoder, passing corrected activations to the workspace.
+- **Graded monitoring, discrete detection, and precision-weighted return policy** — A graded monitoring-clarity signal and lapse belief feed a detection rule with a departure-evidence flag; recognition then releases broadcast stabilization and weights a habit-versus-score return policy.
 
 ## Key Findings
 
 Core contributions and results:
 
-- Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.
-- Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.
-- Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.
-- Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse.
+- Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.
+- Recognition during established mind wandering remained intermittent: the share of complete episodes with no recognition onset after the first 3 s was 0.59 (expert) and 0.44 (novice), and the 90th-percentile longest unrecognized stretch was 19.2 and 31.4 s.
+- Recognition releases stabilization of the current regime and lets the Meta Awareness policy depart from the learned return habit.
+- The model separates access to distracting content, monitoring of attention, and recognition of a lapse, showing that awareness of wandering can change its regulation without immediately ending it.
+
+Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
 ## Related Works
 
@@ -43,7 +46,7 @@ Core contributions and results:
 Verification points for this work:
 
 - Canonical DOI: 10.48550/arXiv.2607.14833
-- PDF SHA-256: Not recorded
+- PDF SHA-256: 106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e
 - Pairing confidence: unknown
 - Last checked: 2026-12-12T00:00:00Z
 

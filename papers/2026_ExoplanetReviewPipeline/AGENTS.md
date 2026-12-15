@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Configurable multi-phase literature-review pipeline with phase-aware, Three search phases—broad foundation (2010 onward), JWST-focused (2020, Downstream stages for deduplication, bibliometrics, text analytics
-- Identifies findings: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader., All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage., The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.
+- Extracts methods: Three-phase progressive search architecture, Multi-engine retrieval with canonical identifier de-duplication, Deterministic relevance and year screening with optional LLM filters
+- Identifies findings: The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records., Phase 3 retained 29 records under five configured molecule-oriented query groups (H2O, CO2, CH4, H2S, Na/K), a retrieval design that does not assert species prevalence or a scientific trend., Observational Methods is the largest configured subfield at 51.4% of the classified corpus.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

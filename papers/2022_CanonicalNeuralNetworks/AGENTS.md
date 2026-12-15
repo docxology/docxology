@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Three-session Active Inference livestream (#051) on Isomura et, Solo slide walkthrough by Daniel Friedman with colour-coded, Discussion of the complete class theorem via external online resources
-- Identifies findings: As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model., Friedman relays the paper's corollary of the complete class theorem: any neural network minimizing a cost function can be viewed as variational Bayesian inference under some priors., Quoted from the paper: a network of rate coding models with sigmoid activation formally corresponds to a class of POMDP models.
+- Extracts methods: Analytical reverse-engineering of canonical network cost functions, One-to-one correspondence between network cost and variational free energy, Maze-task simulations of delayed-reward learning
+- Identifies findings: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model., Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control., Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR

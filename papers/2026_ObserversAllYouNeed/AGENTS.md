@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Finite observer-patch carrier and consensus-repair formalism, Machine-checked conditional theorem chain and interval diagnostics
-- Identifies findings: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy., On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts., Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises.
+- Extracts methods: Finite observer-patch algebra and seven-clause observerhood receipt, Twelve-port icosahedral carrier and finite response representation (A1), Machine-checked conditional theorem chain with displayed premises
+- Identifies findings: All seven operational observer clauses are inhabited at one finite cut., On finite matrix algebras, every nonnegative normalized valuation additive on coexisting effects is the Born weight of a unique density operator., Under a registered repair law, a declared clock and energy calibration, and a refinement-uniform gap family, the four laws of thermodynamics, fluctuation relations, and the Landauer bound form one conditional theorem, with mean repair entropy production equal to input-to-repaired relative entropy.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

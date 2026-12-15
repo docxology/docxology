@@ -66,7 +66,10 @@
     }
   ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "No legally open copy found. Checked https://doi.org/10.1126/science.aag1520, https://api.unpaywall.org/v2/10.1126/science.aag1520 (is_oa false, oa_status closed), https://api.openalex.org/works/doi:10.1126/science.aag1520 (closed; the NVA record https://hdl.handle.net/11250/3816470 is a submitted version marked not OA), https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.aag1520 (openAccessPdf status CLOSED), and Crossref (no license; only the science.org PDF link). PubMed has no record and Europe PMC returns no hits; science.org blocks automated access with Cloudflare. The item is a publisher-copyright compiled NextGen Voices Letter, so no PDF was committed.",
   "content_completion": {
     "status": "verified",
     "source": "metadata",

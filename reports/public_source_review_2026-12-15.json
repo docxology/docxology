@@ -1,0 +1,3039 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:00:00Z",
+  "inputs": {
+    "biographical_claim_decisions": {
+      "generated_at": null,
+      "path": "data/biographical-claim-decisions.json",
+      "sha256": "01b0ad19e520c8d8190b5da9cb447fbbcfbc41b5a26ce7a5c5b200eab7d1c67e",
+      "source_commit": null
+    },
+    "claims_ledger": {
+      "generated_at": "2026-12-15T01:00:21Z",
+      "path": "data/claims.json",
+      "sha256": "27c49d594bc6d75056b8e7ecf1ce99a394d1cfb40e8f2b4b86b33fa442742e47",
+      "source_commit": null
+    },
+    "doi_role_review": {
+      "generated_at": "2026-08-25T19:11:00Z",
+      "path": "reports/doi_role_reconciliation_2026-08-25.json",
+      "sha256": "8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6",
+      "source_commit": null
+    },
+    "paired_publication_decisions": {
+      "generated_at": "2026-09-24T18:45:00Z",
+      "path": "data/paired-publication-decisions.json",
+      "sha256": "172900fc203086e1f91869e4d410871e25bbf3224494acabd0b5c7438105ea17",
+      "source_commit": null
+    },
+    "paired_publications": {
+      "generated_at": "2026-12-14T07:50:54Z",
+      "path": "reports/paired_publications_2026-12-14.json",
+      "sha256": "373617aabeea93c6f83a170c48dc24618a6611b21ff83694828da7cfbecee260",
+      "source_commit": null
+    },
+    "previous_public_source_snapshot": {
+      "generated_at": "2026-12-11T02:57:11.982844+00:00",
+      "path": "reports/public_source_snapshot_2026-12-11.json",
+      "sha256": "9623ae5e20aa05ec8bdb0c0b3fd544e79bde365c9f8d81b85aaa7883ec61368c",
+      "source_commit": "3f79ac8e76d57f50045594279a9e747e75b36f21"
+    },
+    "public_source_inventory": {
+      "generated_at": "2026-12-11T02:58:07Z",
+      "path": "reports/public_source_inventory_2026-12-11.json",
+      "sha256": "8f2e1d3209b2dcc3e7942ec39b61edbf7756733df2e2e5fa45abb18086c69b98",
+      "source_commit": "3f79ac8e76d57f50045594279a9e747e75b36f21"
+    },
+    "public_source_observation_decisions": {
+      "generated_at": null,
+      "path": "data/public-source-observation-decisions.json",
+      "sha256": "d3379a7c8ae5e6b5251b441d08fd6e7f9b6bd4116edbb2cd868ba1214937fb6c",
+      "source_commit": null
+    },
+    "public_source_snapshot": {
+      "generated_at": "2026-12-13T20:31:02.913278+00:00",
+      "path": "reports/public_source_snapshot_2026-12-13.json",
+      "sha256": "8bbea778dbbed25816e8170fe306d365dadc9c6d8f7338abcb71c22d4cc3f80b",
+      "source_commit": "58d604d314dcbee88388e6872f1cb756975fd638"
+    },
+    "repository_classification": {
+      "generated_at": "2026-12-14T07:54:59Z",
+      "path": "data/repository-classification.json",
+      "sha256": "81c636608729a3cddefe0b2d85026a70c19f21f8dda3c7e406a8eb6f84a7d200",
+      "source_commit": null
+    },
+    "scholar_snapshot": {
+      "generated_at": null,
+      "path": "data/scholar-snapshot.json",
+      "sha256": "2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9",
+      "source_commit": null
+    },
+    "scholar_verification_receipt": {
+      "generated_at": null,
+      "path": "data/scholar-verification-receipt.json",
+      "sha256": "889e829f258bfaaca0c17d3cc2eec68ac114152e41e32a31f75b6bb925f9b16d",
+      "source_commit": null
+    }
+  },
+  "items": [
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3389/fgene.2015.00261",
+        "folder": "2015_CryptoJews",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2015_CryptoJews",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.mehy.2015.09.015",
+        "folder": "2015_EhrlichialInfection",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2015_EhrlichialInfection",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1093/molbev/msu292",
+        "folder": "2015_HoneyBeeEvolution",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2015_HoneyBeeEvolution",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1146/annurev-neuro-070815-013927",
+        "folder": "2016_AntGenetics",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2016_AntGenetics",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1098/rspb.2016.0841",
+        "folder": "2016_ForagingGene",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2016_ForagingGene",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3109/09553002.2016.1144941",
+        "folder": "2016_NuclearStructure",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2016_NuclearStructure",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.cell.2017.07.046",
+        "folder": "2017_MutAnts",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2017_MutAnts",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1111/mec.13964",
+        "folder": "2017_TwoLineages",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2017_TwoLineages",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1371/journal.pone.0202117",
+        "folder": "2018_ArgentineAnt",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2018_ArgentineAnt",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.isci.2018.09.001",
+        "folder": "2018_DopamineForaging",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2018_DopamineForaging",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3390/arts7030039",
+        "folder": "2018_PPPiP",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2018_PPPiP",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.34700/h460-nz89",
+        "folder": "2018_WoodliceAndMen",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2018_WoodliceAndMen",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1007/s11229-019-02130-y",
+        "folder": "2019_AntConsciousness",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2019_AntConsciousness",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.34700/7gkw-zh08",
+        "folder": "2019_DennettExplained",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2019_DennettExplained",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1038/s41598-019-41586-3",
+        "folder": "2019_ForagerHydration",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2019_ForagerHydration",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.yhbeh.2020.104757",
+        "folder": "2020_DistributedPhysiology",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2020_DistributedPhysiology",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1038/s42003-020-0813-8",
+        "folder": "2020_GeneExpressionForagers",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2020_GeneExpressionForagers",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.12601675",
+        "canonical_doi": "10.5281/zenodo.12601674",
+        "folder": "2020_InfiniteGamesInfinite",
+        "prior_canonical_doi": "10.5281/zenodo.12601675"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2020_InfiniteGamesInfinite",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.34700/8pg4-0h12",
+        "folder": "2020_NeuroscienceDecision",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2020_NeuroscienceDecision",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1007/s00216-019-02355-3",
+        "folder": "2020_NeurotransmitterVariation",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2020_NeurotransmitterVariation",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.4170026",
+        "canonical_doi": "10.5281/zenodo.4170025",
+        "folder": "2020_ReimaginingMaps",
+        "prior_canonical_doi": "10.5281/zenodo.4170026"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2020_ReimaginingMaps",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3389/fnbeh.2021.647732",
+        "folder": "2021_ActiveInferants",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2021_ActiveInferants",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.4633921",
+        "canonical_doi": "10.5281/zenodo.4624298",
+        "folder": "2021_CollaborativeWritingCatechism",
+        "prior_canonical_doi": "10.5281/zenodo.4633921"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2021_CollaborativeWritingCatechism",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.5797072",
+        "canonical_doi": "10.5281/zenodo.5797040",
+        "folder": "2021_Transcript",
+        "prior_canonical_doi": "10.5281/zenodo.5797072"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2021_Transcript",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.7400536",
+        "canonical_doi": "10.5281/zenodo.7400525",
+        "folder": "2022_CanonicalNeuralNetworks",
+        "prior_canonical_doi": "10.5281/zenodo.7400536"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_CanonicalNeuralNetworks",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.7400709",
+        "canonical_doi": "10.5281/zenodo.7400708",
+        "folder": "2022_InteroceptionAsModeling",
+        "prior_canonical_doi": "10.5281/zenodo.7400709"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_InteroceptionAsModeling",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.48550/arXiv.2205.06345",
+        "folder": "2022_StigmergicAnnotation",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_StigmergicAnnotation",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.6904427",
+        "canonical_doi": "10.5281/zenodo.6904426",
+        "folder": "2022_TrackingPublicSensemaking",
+        "prior_canonical_doi": "10.5281/zenodo.6904427"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_TrackingPublicSensemaking",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.7267947",
+        "canonical_doi": "10.5281/zenodo.7259006",
+        "folder": "2022_Transcript",
+        "prior_canonical_doi": "10.5281/zenodo.7267947"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_Transcript",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.7401875",
+        "canonical_doi": "10.5281/zenodo.7401874",
+        "folder": "2022_TranscriptDiscussions",
+        "prior_canonical_doi": "10.5281/zenodo.7401875"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_TranscriptDiscussions",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.7400786",
+        "canonical_doi": "10.5281/zenodo.7400785",
+        "folder": "2022_WorkedExampleBayesian",
+        "prior_canonical_doi": "10.5281/zenodo.7400786"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2022_WorkedExampleBayesian",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.10362561",
+        "canonical_doi": "10.5281/zenodo.10296601",
+        "folder": "2023_ATLAS2",
+        "prior_canonical_doi": "10.5281/zenodo.10362561"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_ATLAS2",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.31219/osf.io/dnw5k",
+        "folder": "2023_DistributedScience",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_DistributedScience",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.plrev.2023.11.001",
+        "folder": "2023_GuidedTourMinds",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_GuidedTourMinds",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.8118156",
+        "canonical_doi": "10.5281/zenodo.8118155",
+        "folder": "2023_ModernNostrIndex",
+        "prior_canonical_doi": "10.5281/zenodo.8118156"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_ModernNostrIndex",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.10360148",
+        "canonical_doi": "10.5281/zenodo.10360056",
+        "folder": "2023_NaturalAIBased",
+        "prior_canonical_doi": "10.5281/zenodo.10360148"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_NaturalAIBased",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.31222/osf.io/9nb3u",
+        "folder": "2023_OpenScienceSensemaking",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_OpenScienceSensemaking",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.cogsys.2023.02.005",
+        "folder": "2023_SinglePheromone",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_SinglePheromone",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.7838653",
+        "canonical_doi": "10.5281/zenodo.7838652",
+        "folder": "2023_SlidesIris",
+        "prior_canonical_doi": "10.5281/zenodo.7838653"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_SlidesIris",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.plrev.2023.06.002",
+        "folder": "2023_ToComment",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_ToComment",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.8229512",
+        "canonical_doi": "10.5281/zenodo.8228934",
+        "folder": "2023_TranscriptActiveInference",
+        "prior_canonical_doi": "10.5281/zenodo.8229512"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_TranscriptActiveInference",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3390/e25070964",
+        "folder": "2023_VariationalSynthesis",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_VariationalSynthesis",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3791/65002",
+        "folder": "2023_VideoEntomology",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2023_VideoEntomology",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1002/ece3.70063",
+        "folder": "2024_BlattodeaDiversity",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_BlattodeaDiversity",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.neubiorev.2023.105500",
+        "folder": "2024_FederatedInference",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_FederatedInference",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1002/asi.24900",
+        "folder": "2024_ImageMemeResearch",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_ImageMemeResearch",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1016/j.plrev.2024.04.010",
+        "folder": "2024_PaleolithicRockstars",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_PaleolithicRockstars",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.48550/arXiv.2408.09548",
+        "folder": "2024_PopulationSearch",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_PopulationSearch",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.10659375",
+        "canonical_doi": "10.5281/zenodo.10659374",
+        "folder": "2024_PushPull",
+        "prior_canonical_doi": "10.5281/zenodo.10659375"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_PushPull",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3390/e26040303",
+        "folder": "2024_SharedProtentions",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2024_SharedProtentions",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.14737060",
+        "canonical_doi": "10.5281/zenodo.14737059",
+        "folder": "2025_BeaconsPreEmulation",
+        "prior_canonical_doi": "10.5281/zenodo.14737060"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_BeaconsPreEmulation",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.14737076",
+        "canonical_doi": "10.5281/zenodo.14737075",
+        "folder": "2025_BevCycPositPrimitive",
+        "prior_canonical_doi": "10.5281/zenodo.14737076"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_BevCycPositPrimitive",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.14738798",
+        "canonical_doi": "10.5281/zenodo.13626536",
+        "folder": "2025_ConCatEnate",
+        "prior_canonical_doi": "10.5281/zenodo.14738798"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_ConCatEnate",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.14737043",
+        "canonical_doi": "10.5281/zenodo.14737042",
+        "folder": "2025_ConCatEnate2",
+        "prior_canonical_doi": "10.5281/zenodo.14737043"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_ConCatEnate2",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.48550/arXiv.2505.17500",
+        "folder": "2025_DiscoveryEngine",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_DiscoveryEngine",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.14737157",
+        "canonical_doi": "10.5281/zenodo.14737156",
+        "folder": "2025_Graphspeak",
+        "prior_canonical_doi": "10.5281/zenodo.14737157"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_Graphspeak",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3389/fpsyg.2025.1585315",
+        "folder": "2025_TemporalDepth",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_TemporalDepth",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.3390/e27050459",
+        "folder": "2025_Thoughtseeds",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2025_Thoughtseeds",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.20286478",
+        "canonical_doi": "10.5281/zenodo.20286477",
+        "folder": "2026_BiologyTextbook",
+        "prior_canonical_doi": "10.5281/zenodo.20286478"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2026_BiologyTextbook",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.20144984",
+        "canonical_doi": "10.5281/zenodo.20144983",
+        "folder": "2026_BlakeJiang",
+        "prior_canonical_doi": "10.5281/zenodo.20144984"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2026_BlakeJiang",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.20286171",
+        "canonical_doi": "10.5281/zenodo.20286170",
+        "folder": "2026_CrescentCity",
+        "prior_canonical_doi": "10.5281/zenodo.20286171"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2026_CrescentCity",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.19699234",
+        "canonical_doi": "10.5281/zenodo.19699233",
+        "folder": "2026_FEPLean",
+        "prior_canonical_doi": "10.5281/zenodo.19699234"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2026_FEPLean",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_doi",
+        "artifact_doi": "",
+        "canonical_doi": "10.1007/978-3-032-16955-6_11",
+        "folder": "2026_FocusedAttentionMeditation",
+        "prior_canonical_doi": ""
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2026_FocusedAttentionMeditation",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action": "set_canonical_and_preserve_prior_as_artifact",
+        "artifact_doi": "10.5281/zenodo.20614909",
+        "canonical_doi": "10.5281/zenodo.20614908",
+        "folder": "2026_ITrace",
+        "prior_canonical_doi": "10.5281/zenodo.20614909"
+      },
+      "category": "ambiguous_doi_change",
+      "id": "doi-role:2026_ITrace",
+      "reason": "The exact DOI-role proposal was applied after a separately recorded review approval.",
+      "sources": [
+        "reports/doi_role_reconciliation_2026-08-25.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "The Active Inference Institute board page lists 11 current members.",
+        "claim_id": "aii-board-count",
+        "claim_sha256": "8a12958e67a5c091494ee21e9982ac9a84241b524daba76fd920bbbd03c093d0",
+        "claim_status": "public-profile",
+        "curated_targets": [
+          "code/orchestrators/export_agent_data.py",
+          "pages/LINKS.md",
+          "pages/WIKIPEDIA.md",
+          "pages/VERIFICATION_LOG.md",
+          "data/verification-log.json"
+        ],
+        "evidence_sha256": "95d419bea8ad4cc94d551d4a42a8f8f0fea993bb5acb8cf261d3fe72cd0fde36",
+        "refreshed_sources": [
+          "https://activeinference.institute/structure/board-of-directors/"
+        ],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review applied the current 11-member board count from the official board page."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:aii-board-count",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "https://activeinference.institute/structure/board-of-directors/",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "Active Inference Institute officers: Daniel Friedman is President and Treasurer, and Alexandra Mikhailova is Vice President and Secretary. Virginia Bleu Knight is a current Board member. The Institute is a 501(c)(3) public charity, EIN 88-2985125, with an IRS ruling in March 2024.",
+        "claim_id": "aii-officer-roles",
+        "claim_sha256": "651a81aa350833153341fb1267883d63096bb5c49fc174dc702ddded6a7e3327",
+        "claim_status": "public-profile",
+        "curated_targets": [
+          "code/orchestrators/export_agent_data.py",
+          "pages/PROFILE.md",
+          "pages/VERIFICATION_LOG.md",
+          "data/verification-log.json"
+        ],
+        "evidence_sha256": "92c05b35b254a7511bf0b20a9993bbf5f8f1f52dc16d64184307ad45050ba71e",
+        "refreshed_sources": [
+          "https://activeinference.institute/structure/board-of-directors/",
+          "https://activeinference.institute/structure/officers/"
+        ],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review applied only the current official officer roles and stopped reasserting unrefreshed historical office dates."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:aii-officer-roles",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "https://activeinference.institute/structure/board-of-directors/",
+        "https://activeinference.institute/structure/officers/",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-10-06",
+        "claim": "AII's Textbook Group reports nine completed 2022-textbook cohorts and a first 2026 Fundamentals cohort currently live.",
+        "claim_id": "aii-textbook-cohorts",
+        "claim_sha256": "e5da119b837e89d378a19cd773c76bfbdc280618119905cdb735b6c6a7a83e41",
+        "claim_status": "curated-program-copy",
+        "curated_targets": [
+          "code/orchestrators/export_agent_data.py"
+        ],
+        "evidence_sha256": "cc10cd33d616eb64e8f6dc1c5ed6922768fd38919069a0ed6a8b0bed72d10702",
+        "refreshed_sources": [
+          "https://activeinference.institute/projects/textbook-group/"
+        ],
+        "review_decision": "acknowledged",
+        "review_rationale": "Re-read the official Textbook Group page on 2026-10-06: it still reports nine completed cohorts on the 2022 textbook and a live first cohort on the 2026 Fundamentals textbook. The claim is unchanged; checked_at advanced to 2026-10-06. Reviewed under the principal's 2026-10-06 instruction to re-read the pages."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:aii-textbook-cohorts",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "https://activeinference.institute/projects/textbook-group/",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "COGSEC.org is the cognitive security publication and research context linked from the profile.",
+        "claim_id": "cogsec-role",
+        "claim_sha256": "2664634d343e25ba56cc6b333823fd1a547570807f6bf377070afce53f6f7672",
+        "claim_status": "public-site",
+        "curated_targets": [
+          "code/orchestrators/export_agent_data.py",
+          "data/verification-log.json"
+        ],
+        "evidence_sha256": "922fb2ac49f37fcc94ca1b9efb33855ede46c834bf68e42e4460150a8595644b",
+        "refreshed_sources": [],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review retained the cautious COGSEC research-context claim without inferring a stronger personal title."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:cogsec-role",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "Profile teaching copy lists BIOL-1 at Pelican Bay for Spring and Fall 2026 and BIOL-8 Human Biology for Spring 2026.",
+        "claim_id": "college-of-the-redwoods-teaching",
+        "claim_sha256": "00d80689b59378ebea09e0c4cd12a7830ef8274af810cda0069b37c8331e2291",
+        "claim_status": "principal-confirmed",
+        "curated_targets": [
+          "AGENTS.md",
+          "README.md",
+          "index.html",
+          "pages/COLLABORATORS.md",
+          "pages/PROFILE.md",
+          "pages/VERIFICATION_LOG.md",
+          "pages/WIKIPEDIA.md",
+          "data/verification-log.json",
+          "code/orchestrators/export_agent_data.py"
+        ],
+        "evidence_sha256": "8cefe0fd5e3396f1019d99f7087aa4f3d3d8e4792b92153c4a83635fd0411723",
+        "refreshed_sources": [],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized principal confirmation applied BIOL-1 at Pelican Bay for Spring and Fall 2026 and BIOL-8 for Spring 2026 without claiming a public-schedule verification."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:college-of-the-redwoods-teaching",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "Daniel Friedman created Curio Cards 24, 25, and 26, part of a collection that debuted on Ethereum on May 9, 2017; all original cards were minted in 2017. A full set of 30 cards plus 17b, representing seven artists, sold at Christie's New York in September 2021 for 393 ETH ($1,202,108).",
+        "claim_id": "curio-cards-early-ethereum-art",
+        "claim_sha256": "6d41527d8091fc8a14692c030b7fb19bb94dc1f04a383ebbd83e2e51bc1006c4",
+        "claim_status": "public-profile",
+        "curated_targets": [
+          "README.md",
+          "pages/LINKS.md",
+          "pages/PROFILE.md",
+          "pages/VERIFICATION_LOG.md",
+          "pages/WIKIPEDIA.md",
+          "resume/source.json",
+          "data/verification-log.json",
+          "code/orchestrators/export_agent_data.py"
+        ],
+        "evidence_sha256": "0d93662adc578166a3f1e81aad95acc747f9e03d7dc953cbfa85cc7685f24e79",
+        "refreshed_sources": [],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review corrected the collection debut, 2017 minting window, and Christie's sale wording without assigning the May 9 date to individual cards."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:curio-cards-early-ethereum-art",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "Daniel Ari Friedman held NSF Postdoctoral Fellowship in Biology award DBI-2010290 from 2020-10-01 through 2023-09-30, conducted at UC Davis and co-trained by Brian Johnson and Tim Linksvayer.",
+        "claim_id": "nsf-postdoc-affiliation",
+        "claim_sha256": "c643f323bc980487ba78c87dfcf1d58649839cc28578caf9583ca5fade74cbf4",
+        "claim_status": "public-grant-record",
+        "curated_targets": [
+          "AGENTS.md",
+          "README.md",
+          "pages/PROFILE.md",
+          "pages/VERIFICATION_LOG.md",
+          "resume/source.json",
+          "data/verification-log.json",
+          "code/orchestrators/export_agent_data.py"
+        ],
+        "evidence_sha256": "f82540dbc202c1e2e17ef3f0054f3f78999a146654f34b0cabffac50db572b2c",
+        "refreshed_sources": [],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review replaced the unsupported budget/no-cost-extension wording with official NSF award dates and the named co-training arrangement."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:nsf-postdoc-affiliation",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "ORCID 0000-0001-6232-9096 identifies Daniel Ari Friedman. It publicly links the secondary Google Scholar profile Y2bMf3MAAAAJ; DXjPFtYAAAAJ is the canonical metrics profile under this repository's direct-authenticated Scholar policy.",
+        "claim_id": "orcid-canonical-identifier",
+        "claim_sha256": "a54f4c21de7d19a16a1d7d6353257da618161f5fbbb903bbb0f7fe9d51e91806",
+        "claim_status": "public-identifier",
+        "curated_targets": [
+          "AGENTS.md",
+          "code/orchestrators/export_agent_data.py"
+        ],
+        "evidence_sha256": "185e5e714908b117c2f867f373ca8a20c12ebb963436bd37f20fb9376cb0a7ec",
+        "refreshed_sources": [],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review separates ORCID's secondary Scholar link from this repository's direct-authenticated canonical-metrics policy."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:orcid-canonical-identifier",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-08-26",
+        "claim": "Daniel Ari Friedman earned a PhD at Stanford University with dissertation record pb813wm1484.",
+        "claim_id": "stanford-phd",
+        "claim_sha256": "346193b6337f45aeb650e7ff110c8084435f27c3468d72db2067f449ab7df132",
+        "claim_status": "public-institutional-record",
+        "curated_targets": [
+          "pages/LINKS.md",
+          "pages/PROFILE.md",
+          "data/verification-log.json",
+          "code/orchestrators/export_agent_data.py"
+        ],
+        "evidence_sha256": "25a797f52c51eb59a63acec5c012bb95c8c4de0630e63a02b50db85d44b93141",
+        "refreshed_sources": [],
+        "review_decision": "acknowledged",
+        "review_rationale": "User-authorized review refreshed the institutional Stanford record and canonical HTTPS/MODS sources."
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:stanford-phd",
+      "reason": "A durable review decision matches the exact claim and cited-source evidence.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "checked_at": "2026-11-08",
+        "claim": "On 2026-11-08, the Active Inference Institute site listed 31 current Scientific Advisory Board members.",
+        "claim_id": "aii-scientific-advisory-board-count",
+        "claim_sha256": "3a583ac25ec5f9337a25b0f218e54367b9ff6247509aefa75f7a3acc49dcf007",
+        "claim_status": "public-profile",
+        "curated_targets": [],
+        "evidence_sha256": "696082534953d1f42556b5f9fb09a05bca0d4ab0e332cd731d25c00c2e86be17",
+        "refreshed_sources": [
+          "https://activeinference.institute/structure/scientific-advisory-board/"
+        ],
+        "review_decision": "",
+        "review_rationale": ""
+      },
+      "category": "biographical_claim_change",
+      "id": "biographical-claim:aii-scientific-advisory-board-count",
+      "reason": "A durable review decision exists, but its SHA-bound claim or cited-source evidence no longer matches; re-review is required.",
+      "sources": [
+        "data/biographical-claim-decisions.json",
+        "data/claims.json",
+        "https://activeinference.institute/structure/scientific-advisory-board/",
+        "reports/public_source_inventory_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "curated_targets": [],
+        "current": {
+          "full_name": "ActiveInferenceInstitute/ActiveInferenceJournal",
+          "html_url": "https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal",
+          "language": "HTML",
+          "stargazers_count": 48,
+          "updated_at": "2026-12-11T17:23:58Z"
+        },
+        "current_sha256": "6a6a661f2fe2d6cf4ee66816f840c3b58725e1b426d24ec390d6e42e80cfa1da",
+        "label": "GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal",
+        "previous": {
+          "full_name": "ActiveInferenceInstitute/ActiveInferenceJournal",
+          "html_url": "https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal",
+          "language": "HTML",
+          "stargazers_count": 47,
+          "updated_at": "2026-11-26T00:52:58Z"
+        },
+        "previous_sha256": "88f2efb04fe917cf7e66e01ea62006b4630441a0a3886869b787570284e3e760",
+        "review_decision": "",
+        "review_rationale": ""
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal",
+      "reason": "A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "curated_targets": [],
+        "current": {
+          "html_url": "https://github.com/ActiveInferenceInstitute",
+          "login": "ActiveInferenceInstitute",
+          "public_repos": 61,
+          "type": "Organization",
+          "updated_at": "2026-11-30T23:54:19Z"
+        },
+        "current_sha256": "ab2f6a6cdfbe0837c8918c40b2bfa19d062aa1590e10416008f661d0569254d8",
+        "label": "GitHub user ActiveInferenceInstitute",
+        "previous": {
+          "html_url": "https://github.com/ActiveInferenceInstitute",
+          "login": "ActiveInferenceInstitute",
+          "public_repos": 52,
+          "type": "Organization",
+          "updated_at": "2026-11-30T23:54:19Z"
+        },
+        "previous_sha256": "44cc723917244ebc39fb054c5f4daebfea7250e0d478deaeb4c99513ecd74370",
+        "review_decision": "",
+        "review_rationale": ""
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
+      "reason": "A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "curated_targets": [],
+        "current": {
+          "html_url": "https://github.com/docxology",
+          "login": "docxology",
+          "public_repos": 200,
+          "type": "User",
+          "updated_at": "2026-12-03T23:53:08Z"
+        },
+        "current_sha256": "279281587f01bcbc344626888eefca8fcd6ba7e31ab96648db6183c2f3af48fa",
+        "label": "GitHub user docxology",
+        "previous": {
+          "html_url": "https://github.com/docxology",
+          "login": "docxology",
+          "public_repos": 196,
+          "type": "User",
+          "updated_at": "2026-12-03T23:53:08Z"
+        },
+        "previous_sha256": "bba56f640c79969866debbe4f46cea5218ca7d34205ba5b53d3070a709e12862",
+        "review_decision": "",
+        "review_rationale": ""
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:GitHub user docxology",
+      "reason": "A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "curated_targets": [],
+        "current": {
+          "first_doi": "10.5281/zenodo.25136395",
+          "first_title": "Generalized_Notation_Notation (GNN)",
+          "total": 231
+        },
+        "current_sha256": "00d370f8ac750a86f026c4c325872ea9e11389c7508cb32c3e163077181674ef",
+        "label": "Zenodo ORCID-linked records",
+        "previous": {
+          "first_doi": "10.5281/zenodo.25072949",
+          "first_title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+          "total": 230
+        },
+        "previous_sha256": "1e220af85d22a489c224e3f518886ccf8ba1b6772851abce83af2d704fe09a48",
+        "review_decision": "",
+        "review_rationale": ""
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:Zenodo ORCID-linked records",
+      "reason": "A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "curated_targets": [],
+        "current": {
+          "first_doi": "10.5281/zenodo.25136395",
+          "first_title": "Generalized_Notation_Notation (GNN)",
+          "total": 141
+        },
+        "current_sha256": "c406525fe25e6361a59e484a597950caf37ffeba5c152fbf49aeff31cae2c473",
+        "label": "Zenodo exact-name creator records",
+        "previous": {
+          "first_doi": "10.5281/zenodo.25072949",
+          "first_title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+          "total": 140
+        },
+        "previous_sha256": "ee1102849ac50abf882bb2bacdc0a0e87578906c051cc803e67bb1e8c2e07b7b",
+        "review_decision": "",
+        "review_rationale": ""
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:Zenodo exact-name creator records",
+      "reason": "A durable review decision exists, but its SHA-bound before/after evidence no longer matches; re-review is required.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-11.json",
+        "reports/public_source_snapshot_2026-12-13.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "website",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-org",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-org",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-org",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "ActiveInferenceInstitute/ants",
+        "html_url": "https://github.com/ActiveInferenceInstitute/ants",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/ants",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "website",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/institute_website",
+        "html_url": "https://github.com/ActiveInferenceInstitute/institute_website",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/institute_website",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "ActiveInferenceInstitute/pymdp",
+        "html_url": "https://github.com/ActiveInferenceInstitute/pymdp",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/pymdp",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "profile_infrastructure",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/.github",
+        "html_url": "https://github.com/docxology/.github",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/.github",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/ActiveACO",
+        "html_url": "https://github.com/docxology/ActiveACO",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/ActiveACO",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/FluSight-forecast-hub",
+        "html_url": "https://github.com/docxology/FluSight-forecast-hub",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/FluSight-forecast-hub",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/covid19-forecast-hub",
+        "html_url": "https://github.com/docxology/covid19-forecast-hub",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/covid19-forecast-hub",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "rename_duplicate",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/crescent_city",
+        "html_url": "https://github.com/docxology/crescent_city",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/crescent_city",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "profile_infrastructure",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/links",
+        "html_url": "https://github.com/docxology/links",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/links",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/math-and-science",
+        "html_url": "https://github.com/docxology/math-and-science",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/math-and-science",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/oh-my-pi",
+        "html_url": "https://github.com/docxology/oh-my-pi",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/oh-my-pi",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "private_mirror",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/prior_cognitive_art",
+        "html_url": "https://github.com/docxology/prior_cognitive_art",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/prior_cognitive_art",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "fork_not_curated",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "fork_not_curated",
+        "fork": true,
+        "full_name": "docxology/rsv-forecast-hub",
+        "html_url": "https://github.com/docxology/rsv-forecast-hub",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/rsv-forecast-hub",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "test_repo",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/template-release-smoke",
+        "html_url": "https://github.com/docxology/template-release-smoke",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/template-release-smoke",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "rename_duplicate",
+        "archived": false,
+        "catalog_role": "acknowledged_not_curated",
+        "exclusion_reason": "acknowledged_not_catalogued",
+        "fork": false,
+        "full_name": "docxology/template_experiment_tree",
+        "html_url": "https://github.com/docxology/template_experiment_tree",
+        "review_status": "acknowledged"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/template_experiment_tree",
+      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/active-computeference",
+        "html_url": "https://github.com/ActiveInferenceInstitute/active-computeference",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/active-computeference",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-active-inference-skills",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-active-inference-skills",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-config",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-config",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-config",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-publish",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-publish",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-publish",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-software",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-software",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-software",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/aii-visualize",
+        "html_url": "https://github.com/ActiveInferenceInstitute/aii-visualize",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/aii-visualize",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-categorical",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-categorical",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-connector",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-connector",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-connector",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-execute",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-execute",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-execute",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-models",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-models",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-models",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-orchestrate",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-orchestrate",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-router",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-router",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-router",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-viz",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-viz",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-viz",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "docxology/EntoTech",
+        "html_url": "https://github.com/docxology/EntoTech",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/EntoTech",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "docxology/media",
+        "html_url": "https://github.com/docxology/media",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/media",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "current": {
+          "citations": 835,
+          "h_index": 14,
+          "i10_index": 16
+        },
+        "observed": {
+          "citations": 835,
+          "h_index": 14,
+          "i10_index": 16
+        },
+        "profile_id": "DXjPFtYAAAAJ",
+        "receipt_valid": true,
+        "receipt_verified_at": "2026-11-01T21:36:17Z"
+      },
+      "category": "scholar_metric_change",
+      "id": "scholar-metrics",
+      "reason": "The direct authenticated Scholar receipt matches the dated snapshot, so no metric change is required.",
+      "sources": [
+        "data/scholar-snapshot.json",
+        "data/scholar-verification-receipt.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "create_new",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.25168404",
+        "folder": "2026_LeanScripture",
+        "github_release_url": "https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0",
+        "github_repo": "docxology/Lean_Scripture",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "strong new DOI/release pair",
+        "release_tag": "v0.3.0",
+        "title": "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions",
+        "zenodo_record_url": "https://zenodo.org/records/25168404"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25168404:https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0",
+      "reason": "Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-14.json"
+      ],
+      "status": "deferred"
+    }
+  ],
+  "policy": "Review-only evidence report. It never modifies curated bibliography rows, paper metadata, claims, Scholar metrics, repository classifications, or generated site data. Public observations become curated changes only through an explicit review.",
+  "refresh_context": {
+    "pairing_refresh_note": "",
+    "pairing_refresh_status": "auto"
+  },
+  "schema_version": "1.0",
+  "source_commit": "a7ccc4d6ba2b66d9ea13526e2369190858403bd9",
+  "source_tree_sha": "d9ad33d3cb858a551a094f50a003bb360a15b246",
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "art.html",
+    "assets/work-covers/Friedman2021DefiningEvents2020Hindsight158.webp",
+    "assets/work-covers/Friedman2021InnovatorSDigitalPlaybook078.webp",
+    "assets/work-covers/Friedman2022CanonicalNeuralNetworksPerform140.webp",
+    "assets/work-covers/Friedman2022InteroceptionAsModelingAllostasis141.webp",
+    "assets/work-covers/Friedman2022WorkedExampleBayesianMechanics143.webp",
+    "assets/work-covers/Friedman2024FromNeuronalPacketsThoughtseeds160.webp",
+    "assets/work-covers/Friedman2026ObserversAreAllYou235.webp",
+    "assets/work-covers/Friedman2026RecognizingMindWanderingComputational260.webp",
+    "assets/work-covers/Friedman2026ReproducibleMultiPhaseLiterature261.webp",
+    "assets/work-figures/Friedman2016CellsMechanobiologyOsteopathy164-1.webp",
+    "assets/work-figures/Friedman2016CellsMechanobiologyOsteopathy164-2.webp",
+    "assets/work-figures/Friedman2016CellsMechanobiologyOsteopathy164-3.webp",
+    "assets/work-figures/Friedman2016FullSpeedAheadCity156-1.webp",
+    "assets/work-figures/Friedman2016FullSpeedAheadCity156-2.webp",
+    "assets/work-figures/Friedman2016FullSpeedAheadCity156-3.webp",
+    "assets/work-figures/Friedman2016LessonsFromColony155-1.webp",
+    "assets/work-figures/Friedman2016LessonsFromColony155-2.webp",
+    "assets/work-figures/Friedman2016LessonsFromColony155-3.webp",
+    "assets/work-figures/Friedman2017OsteopathyVariableVariabilityHealth163-1.webp",
+    "assets/work-figures/Friedman2017OsteopathyVariableVariabilityHealth163-2.webp",
+    "assets/work-figures/Friedman2017OsteopathyVariableVariabilityHealth163-3.webp",
+    "assets/work-figures/Friedman2020CommunicationRemoteTeams083-1.webp",
+    "assets/work-figures/Friedman2020CommunicationRemoteTeams083-2.webp",
+    "assets/work-figures/Friedman2020CommunicationRemoteTeams083-3.webp",
+    "assets/work-figures/Friedman2020HowUseKeybaseRemote087-1.webp",
+    "assets/work-figures/Friedman2020HowUseKeybaseRemote087-2.webp",
+    "assets/work-figures/Friedman2020HowUseKeybaseRemote087-3.webp",
+    "assets/work-figures/Friedman2021DefiningEvents2020Hindsight158-1.webp",
+    "assets/work-figures/Friedman2021Disinforge157-1.webp",
+    "assets/work-figures/Friedman2021Disinforge157-2.webp",
+    "assets/work-figures/Friedman2021Disinforge157-3.webp",
+    "assets/work-figures/Friedman2021InnovatorSDigitalPlaybook078-1.webp",
+    "assets/work-figures/Friedman2021InnovatorSDigitalPlaybook078-2.webp",
+    "assets/work-figures/Friedman2021InnovatorSDigitalPlaybook078-3.webp",
+    "assets/work-figures/Friedman2022CanonicalNeuralNetworksPerform140-1.webp",
+    "assets/work-figures/Friedman2022CanonicalNeuralNetworksPerform140-2.webp",
+    "assets/work-figures/Friedman2022CanonicalNeuralNetworksPerform140-3.webp",
+    "assets/work-figures/Friedman2022InteroceptionAsModelingAllostasis141-1.webp",
+    "assets/work-figures/Friedman2022InteroceptionAsModelingAllostasis141-2.webp",
+    "assets/work-figures/Friedman2022InteroceptionAsModelingAllostasis141-3.webp",
+    "assets/work-figures/Friedman2022TranscriptDiscussionsCommunicationAs144-1.webp",
+    "assets/work-figures/Friedman2022TranscriptDiscussionsCommunicationAs144-2.webp",
+    "assets/work-figures/Friedman2022TranscriptDiscussionsCommunicationAs144-3.webp",
+    "assets/work-figures/Friedman2022WorkedExampleBayesianMechanics143-1.webp",
+    "assets/work-figures/Friedman2022WorkedExampleBayesianMechanics143-2.webp",
+    "assets/work-figures/Friedman2022WorkedExampleBayesianMechanics143-3.webp",
+    "assets/work-figures/Friedman2023CommentOrNotComment063-1.webp",
+    "assets/work-figures/Friedman2023CommentOrNotComment063-2.webp",
+    "assets/work-figures/Friedman2023CommentOrNotComment063-3.webp",
+    "assets/work-figures/Friedman2024FromNeuronalPacketsThoughtseeds160-1.webp",
+    "assets/work-figures/Friedman2024FromNeuronalPacketsThoughtseeds160-2.webp",
+    "assets/work-figures/Friedman2024FromNeuronalPacketsThoughtseeds160-3.webp",
+    "assets/work-figures/Friedman2024WhyPaleolithicRockstarsWere043-1.webp",
+    "assets/work-figures/Friedman2024WhyPaleolithicRockstarsWere043-2.webp",
+    "assets/work-figures/Friedman2024WhyPaleolithicRockstarsWere043-3.webp",
+    "assets/work-figures/Friedman2026ActiveInferenceJournal500002-1.webp",
+    "assets/work-figures/Friedman2026ActiveInferenceJournal500002-2.webp",
+    "assets/work-figures/Friedman2026ActiveInferenceJournal500002-3.webp",
+    "assets/work-figures/Friedman2026DynamicAttentionalAgentsFocused111-1.webp",
+    "assets/work-figures/Friedman2026DynamicAttentionalAgentsFocused111-2.webp",
+    "assets/work-figures/Friedman2026DynamicAttentionalAgentsFocused111-3.webp",
+    "assets/work-figures/Friedman2026ObserversAreAllYou235-1.webp",
+    "assets/work-figures/Friedman2026ObserversAreAllYou235-2.webp",
+    "assets/work-figures/Friedman2026ObserversAreAllYou235-3.webp",
+    "assets/work-figures/Friedman2026PersonalYouTube200Livestreams006-1.webp",
+    "assets/work-figures/Friedman2026PersonalYouTube200Livestreams006-2.webp",
+    "assets/work-figures/Friedman2026PersonalYouTube200Livestreams006-3.webp",
+    "assets/work-figures/Friedman2026RecognizingMindWanderingComputational260-1.webp",
+    "assets/work-figures/Friedman2026RecognizingMindWanderingComputational260-2.webp",
+    "assets/work-figures/Friedman2026RecognizingMindWanderingComputational260-3.webp",
+    "assets/work-figures/Friedman2026ReproducibleMultiPhaseLiterature261-1.webp",
+    "assets/work-figures/Friedman2026ReproducibleMultiPhaseLiterature261-2.webp",
+    "assets/work-figures/Friedman2026ReproducibleMultiPhaseLiterature261-3.webp",
+    "assets/work-og/Friedman2021DefiningEvents2020Hindsight158.jpg",
+    "assets/work-og/Friedman2021InnovatorSDigitalPlaybook078.jpg",
+    "assets/work-og/Friedman2022CanonicalNeuralNetworksPerform140.jpg",
+    "assets/work-og/Friedman2022InteroceptionAsModelingAllostasis141.jpg",
+    "assets/work-og/Friedman2022WorkedExampleBayesianMechanics143.jpg",
+    "assets/work-og/Friedman2024FromNeuronalPacketsThoughtseeds160.jpg",
+    "assets/work-og/Friedman2026ObserversAreAllYou235.jpg",
+    "assets/work-og/Friedman2026RecognizingMindWanderingComputational260.jpg",
+    "assets/work-og/Friedman2026ReproducibleMultiPhaseLiterature261.jpg",
+    "blake-pathway.html",
+    "catalog.html",
+    "cite-verify.html",
+    "collaborators.html",
+    "data/blake-index.json",
+    "data/catalog.json",
+    "data/claims.json",
+    "data/coverage-exceptions.json",
+    "data/current-counts.json",
+    "data/organizations.json",
+    "data/paper-editions.json",
+    "data/people.json",
+    "data/reproducibility.json",
+    "data/resume.json",
+    "data/scholar-readiness.json",
+    "data/social-bundles.json",
+    "data/software.json",
+    "data/videos-index.json",
+    "data/videos.json",
+    "data/work-authors.json",
+    "data/work-covers-manifest.json",
+    "data/work-enrichment.json",
+    "data/work-figures-manifest.json",
+    "data/works.json",
+    "discovery.html",
+    "domain-active-inference.html",
+    "domain-aii-ecosystem.html",
+    "domain-art-synergetics.html",
+    "domain-biomedicine.html",
+    "domain-cognitive-security.html",
+    "domain-computational.html",
+    "domain-entomology.html",
+    "domain-presentations-media.html",
+    "domains.html",
+    "evidence.html",
+    "exports.html",
+    "index.html",
+    "llms.txt",
+    "media.html",
+    "pages/BLAKE.md",
+    "pages/DISCOVERY.md",
+    "pages/EVIDENCE.md",
+    "pages/REPRODUCIBILITY.md",
+    "papers/2016_CellsMechanobiologyOsteopathy/images/cover.webp",
+    "papers/2016_CellsMechanobiologyOsteopathy/images/highlight-1.webp",
+    "papers/2016_CellsMechanobiologyOsteopathy/images/highlight-2.webp",
+    "papers/2016_CellsMechanobiologyOsteopathy/images/highlight-3.webp",
+    "papers/2016_CellsMechanobiologyOsteopathy/metadata.json",
+    "papers/2016_CellsMechanobiologyOsteopathy/social/images/manifest.json",
+    "papers/2016_FullSpeedAheadCity/images/cover.webp",
+    "papers/2016_FullSpeedAheadCity/images/highlight-1.webp",
+    "papers/2016_FullSpeedAheadCity/images/highlight-2.webp",
+    "papers/2016_FullSpeedAheadCity/images/highlight-3.webp",
+    "papers/2016_FullSpeedAheadCity/metadata.json",
+    "papers/2016_FullSpeedAheadCity/social/images/manifest.json",
+    "papers/2016_LessonsFromColony/images/cover.webp",
+    "papers/2016_LessonsFromColony/images/highlight-1.webp",
+    "papers/2016_LessonsFromColony/images/highlight-2.webp",
+    "papers/2016_LessonsFromColony/images/highlight-3.webp",
+    "papers/2016_LessonsFromColony/metadata.json",
+    "papers/2016_LessonsFromColony/social/images/manifest.json",
+    "papers/2017_OsteopathyVariableVariability/images/cover.webp",
+    "papers/2017_OsteopathyVariableVariability/images/highlight-1.webp",
+    "papers/2017_OsteopathyVariableVariability/images/highlight-2.webp",
+    "papers/2017_OsteopathyVariableVariability/images/highlight-3.webp",
+    "papers/2017_OsteopathyVariableVariability/metadata.json",
+    "papers/2017_OsteopathyVariableVariability/social/images/manifest.json",
+    "papers/2020_CommunicationRemoteTeams/images/cover.webp",
+    "papers/2020_CommunicationRemoteTeams/images/highlight-1.webp",
+    "papers/2020_CommunicationRemoteTeams/images/highlight-2.webp",
+    "papers/2020_CommunicationRemoteTeams/images/highlight-3.webp",
+    "papers/2020_CommunicationRemoteTeams/metadata.json",
+    "papers/2020_CommunicationRemoteTeams/social/images/manifest.json",
+    "papers/2020_KeybaseRemoteTeams/images/cover.webp",
+    "papers/2020_KeybaseRemoteTeams/images/highlight-1.webp",
+    "papers/2020_KeybaseRemoteTeams/images/highlight-2.webp",
+    "papers/2020_KeybaseRemoteTeams/images/highlight-3.webp",
+    "papers/2020_KeybaseRemoteTeams/metadata.json",
+    "papers/2020_KeybaseRemoteTeams/social/images/manifest.json",
+    "papers/2021_DefiningEvents/README.md",
+    "papers/2021_DefiningEvents/SKILL.md",
+    "papers/2021_DefiningEvents/SOCIAL.md",
+    "papers/2021_DefiningEvents/bundle.json",
+    "papers/2021_DefiningEvents/images/cover.webp",
+    "papers/2021_DefiningEvents/index.html",
+    "papers/2021_DefiningEvents/metadata.json",
+    "papers/2021_DefiningEvents/social/images/manifest.json",
+    "papers/2021_DefiningEvents/source_evidence.json",
+    "papers/2021_Disinforge/images/cover.webp",
+    "papers/2021_Disinforge/images/highlight-1.webp",
+    "papers/2021_Disinforge/images/highlight-2.webp",
+    "papers/2021_Disinforge/images/highlight-3.webp",
+    "papers/2021_Disinforge/metadata.json",
+    "papers/2021_Disinforge/social/images/manifest.json",
+    "papers/2021_InnovatorsDigitalPlaybook/AGENTS.md",
+    "papers/2021_InnovatorsDigitalPlaybook/README.md",
+    "papers/2021_InnovatorsDigitalPlaybook/SKILL.md",
+    "papers/2021_InnovatorsDigitalPlaybook/SOCIAL.md",
+    "papers/2021_InnovatorsDigitalPlaybook/bundle.json",
+    "papers/2021_InnovatorsDigitalPlaybook/images/cover.webp",
+    "papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp",
+    "papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp",
+    "papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp",
+    "papers/2021_InnovatorsDigitalPlaybook/index.html",
+    "papers/2021_InnovatorsDigitalPlaybook/metadata.json",
+    "papers/2021_InnovatorsDigitalPlaybook/social/images/manifest.json",
+    "papers/2021_InnovatorsDigitalPlaybook/social/post.txt",
+    "papers/2021_InnovatorsDigitalPlaybook/source_evidence.json",
+    "papers/2022_CanonicalNeuralNetworks/AGENTS.md",
+    "papers/2022_CanonicalNeuralNetworks/README.md",
+    "papers/2022_CanonicalNeuralNetworks/SKILL.md",
+    "papers/2022_CanonicalNeuralNetworks/SOCIAL.md",
+    "papers/2022_CanonicalNeuralNetworks/bundle.json",
+    "papers/2022_CanonicalNeuralNetworks/full_text.md",
+    "papers/2022_CanonicalNeuralNetworks/images/cover.webp",
+    "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp",
+    "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp",
+    "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp",
+    "papers/2022_CanonicalNeuralNetworks/index.html",
+    "papers/2022_CanonicalNeuralNetworks/metadata.json",
+    "papers/2022_CanonicalNeuralNetworks/social/images/manifest.json",
+    "papers/2022_CanonicalNeuralNetworks/social/post.txt",
+    "papers/2022_InteroceptionAsModeling/AGENTS.md",
+    "papers/2022_InteroceptionAsModeling/README.md",
+    "papers/2022_InteroceptionAsModeling/SKILL.md",
+    "papers/2022_InteroceptionAsModeling/SOCIAL.md",
+    "papers/2022_InteroceptionAsModeling/bundle.json",
+    "papers/2022_InteroceptionAsModeling/full_text.md",
+    "papers/2022_InteroceptionAsModeling/images/cover.webp",
+    "papers/2022_InteroceptionAsModeling/images/highlight-1.webp",
+    "papers/2022_InteroceptionAsModeling/images/highlight-2.webp",
+    "papers/2022_InteroceptionAsModeling/images/highlight-3.webp",
+    "papers/2022_InteroceptionAsModeling/index.html",
+    "papers/2022_InteroceptionAsModeling/metadata.json",
+    "papers/2022_InteroceptionAsModeling/social/images/manifest.json",
+    "papers/2022_InteroceptionAsModeling/social/post.txt",
+    "papers/2022_TranscriptDiscussions/images/cover.webp",
+    "papers/2022_TranscriptDiscussions/images/highlight-1.webp",
+    "papers/2022_TranscriptDiscussions/images/highlight-2.webp",
+    "papers/2022_TranscriptDiscussions/images/highlight-3.webp",
+    "papers/2022_TranscriptDiscussions/metadata.json",
+    "papers/2022_TranscriptDiscussions/social/images/manifest.json",
+    "papers/2022_WorkedExampleBayesian/AGENTS.md",
+    "papers/2022_WorkedExampleBayesian/README.md",
+    "papers/2022_WorkedExampleBayesian/SKILL.md",
+    "papers/2022_WorkedExampleBayesian/SOCIAL.md",
+    "papers/2022_WorkedExampleBayesian/bundle.json",
+    "papers/2022_WorkedExampleBayesian/full_text.md",
+    "papers/2022_WorkedExampleBayesian/images/cover.webp",
+    "papers/2022_WorkedExampleBayesian/images/highlight-1.webp",
+    "papers/2022_WorkedExampleBayesian/images/highlight-2.webp",
+    "papers/2022_WorkedExampleBayesian/images/highlight-3.webp",
+    "papers/2022_WorkedExampleBayesian/index.html",
+    "papers/2022_WorkedExampleBayesian/metadata.json",
+    "papers/2022_WorkedExampleBayesian/social/images/manifest.json",
+    "papers/2022_WorkedExampleBayesian/social/post.txt",
+    "papers/2023_ActiveBlockference/metadata.json",
+    "papers/2023_ToComment/images/cover.webp",
+    "papers/2023_ToComment/images/highlight-1.webp",
+    "papers/2023_ToComment/images/highlight-2.webp",
+    "papers/2023_ToComment/images/highlight-3.webp",
+    "papers/2023_ToComment/metadata.json",
+    "papers/2023_ToComment/social/images/manifest.json",
+    "papers/2024_NeuronalPacketsThoughtseeds/AGENTS.md",
+    "papers/2024_NeuronalPacketsThoughtseeds/README.md",
+    "papers/2024_NeuronalPacketsThoughtseeds/SKILL.md",
+    "papers/2024_NeuronalPacketsThoughtseeds/SOCIAL.md",
+    "papers/2024_NeuronalPacketsThoughtseeds/bundle.json",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp",
+    "papers/2024_NeuronalPacketsThoughtseeds/index.html",
+    "papers/2024_NeuronalPacketsThoughtseeds/metadata.json",
+    "papers/2024_NeuronalPacketsThoughtseeds/social/images/manifest.json",
+    "papers/2024_NeuronalPacketsThoughtseeds/social/post.txt",
+    "papers/2024_PaleolithicRockstars/images/cover.webp",
+    "papers/2024_PaleolithicRockstars/images/highlight-1.webp",
+    "papers/2024_PaleolithicRockstars/images/highlight-2.webp",
+    "papers/2024_PaleolithicRockstars/images/highlight-3.webp",
+    "papers/2024_PaleolithicRockstars/metadata.json",
+    "papers/2024_PaleolithicRockstars/social/images/manifest.json",
+    "papers/2025_BiofirmDevelopmentWith/metadata.json",
+    "papers/2026_ActiveInferenceJournal/images/cover.webp",
+    "papers/2026_ActiveInferenceJournal/images/highlight-1.webp",
+    "papers/2026_ActiveInferenceJournal/images/highlight-2.webp",
+    "papers/2026_ActiveInferenceJournal/images/highlight-3.webp",
+    "papers/2026_ActiveInferenceJournal/metadata.json",
+    "papers/2026_ActiveInferenceJournal/social/images/manifest.json",
+    "papers/2026_ExoplanetReviewPipeline/AGENTS.md",
+    "papers/2026_ExoplanetReviewPipeline/README.md",
+    "papers/2026_ExoplanetReviewPipeline/SKILL.md",
+    "papers/2026_ExoplanetReviewPipeline/SOCIAL.md",
+    "papers/2026_ExoplanetReviewPipeline/bundle.json",
+    "papers/2026_ExoplanetReviewPipeline/images/cover.webp",
+    "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
+    "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
+    "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp",
+    "papers/2026_ExoplanetReviewPipeline/index.html",
+    "papers/2026_ExoplanetReviewPipeline/metadata.json",
+    "papers/2026_ExoplanetReviewPipeline/social/images/manifest.json",
+    "papers/2026_ExoplanetReviewPipeline/social/post.txt",
+    "papers/2026_FocusedAttentionMeditation/images/cover.webp",
+    "papers/2026_FocusedAttentionMeditation/images/highlight-1.webp",
+    "papers/2026_FocusedAttentionMeditation/images/highlight-2.webp",
+    "papers/2026_FocusedAttentionMeditation/images/highlight-3.webp",
+    "papers/2026_FocusedAttentionMeditation/metadata.json",
+    "papers/2026_FocusedAttentionMeditation/social/images/manifest.json",
+    "papers/2026_ObserversAllYouNeed/AGENTS.md",
+    "papers/2026_ObserversAllYouNeed/README.md",
+    "papers/2026_ObserversAllYouNeed/SKILL.md",
+    "papers/2026_ObserversAllYouNeed/SOCIAL.md",
+    "papers/2026_ObserversAllYouNeed/bundle.json",
+    "papers/2026_ObserversAllYouNeed/full_text.md",
+    "papers/2026_ObserversAllYouNeed/images/cover.webp",
+    "papers/2026_ObserversAllYouNeed/images/highlight-1.webp",
+    "papers/2026_ObserversAllYouNeed/images/highlight-2.webp",
+    "papers/2026_ObserversAllYouNeed/images/highlight-3.webp",
+    "papers/2026_ObserversAllYouNeed/index.html",
+    "papers/2026_ObserversAllYouNeed/metadata.json",
+    "papers/2026_ObserversAllYouNeed/social/images/manifest.json",
+    "papers/2026_ObserversAllYouNeed/social/post.txt",
+    "papers/2026_ObserversAllYouNeed/source_evidence.json",
+    "papers/2026_PersistenceLinkageModel/metadata.json",
+    "papers/2026_PersonalYouTube/images/cover.webp",
+    "papers/2026_PersonalYouTube/images/highlight-1.webp",
+    "papers/2026_PersonalYouTube/images/highlight-2.webp",
+    "papers/2026_PersonalYouTube/images/highlight-3.webp",
+    "papers/2026_PersonalYouTube/metadata.json",
+    "papers/2026_PersonalYouTube/social/images/manifest.json",
+    "papers/2026_RecognizingMindWandering/AGENTS.md",
+    "papers/2026_RecognizingMindWandering/README.md",
+    "papers/2026_RecognizingMindWandering/SKILL.md",
+    "papers/2026_RecognizingMindWandering/SOCIAL.md",
+    "papers/2026_RecognizingMindWandering/bundle.json",
+    "papers/2026_RecognizingMindWandering/images/cover.webp",
+    "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
+    "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
+    "papers/2026_RecognizingMindWandering/index.html",
+    "papers/2026_RecognizingMindWandering/metadata.json",
+    "papers/2026_RecognizingMindWandering/social/images/manifest.json",
+    "papers/2026_RecognizingMindWandering/social/post.txt",
+    "papers/paper_metadata.json",
+    "publications.html",
+    "reports/current_counts.md",
+    "reports/paper_editions_2026-12-15.json",
+    "reports/scholar_readiness.md",
+    "reports/source_coverage_2026-12-15.json",
+    "reports/source_coverage_2026-12-15.md",
+    "reproducibility.html",
+    "resume/academic.txt",
+    "resume/full.txt",
+    "resume/resume.html",
+    "resume/resume.pdf",
+    "resume/software-consulting.txt",
+    "resume/teaching-service.txt",
+    "resume/verify.html",
+    "search-index-bootstrap.json",
+    "search-index-content-video.json",
+    "search-index-content-work.json",
+    "search-index-core.json",
+    "search-index.json",
+    "search.html",
+    "sitemap.xml",
+    "social/README.md",
+    "software.html",
+    "start-here.html",
+    "videos.html",
+    "videos/institute--7YZ8olj7Wo.html",
+    "videos/institute--Y4OVfbxlMM.html",
+    "videos/institute--qZYxSbJ38E.html",
+    "videos/institute-00O1QK9FWh8.html",
+    "videos/institute-0A36OXIDLhQ.html",
+    "videos/institute-0CY0fTqtdHo.html",
+    "videos/institute-0OQx04x8-zA.html",
+    "videos/institute-0pKxmZg5qXA.html",
+    "videos/institute-0t14D4epcuw.html",
+    "videos/institute-15n6WN9jGrY.html",
+    "videos/institute-1FbOzAJ8CRQ.html",
+    "videos/institute-1Qr7um2W-Rc.html",
+    "videos/institute-1VTviUyntt8.html",
+    "videos/institute-1uIRljnLtc4.html",
+    "videos/institute-1yYFJnf_mHY.html",
+    "videos/institute-1z1MHiHiYuM.html",
+    "videos/institute-2IxxzY2ZDHA.html",
+    "videos/institute-2NB7hTsp_F0.html",
+    "videos/institute-3CQmexsuF64.html",
+    "videos/institute-3QpD4fXqQ7w.html",
+    "videos/institute-3Sg1sAlgQaM.html",
+    "videos/institute-3iQBiClVHuo.html",
+    "videos/institute-3zdTINcxZC0.html",
+    "videos/institute-4IL6KtlCn_o.html",
+    "videos/institute-4JfGs_m5QHo.html",
+    "videos/institute-4Mu8lDqzBog.html",
+    "videos/institute-4VApGjFESlE.html",
+    "videos/institute-4XR8mIw9gcc.html",
+    "videos/institute-4hTT6fUTMM8.html",
+    "videos/institute-4o-LmkycAC0.html",
+    "videos/institute-4ufIGiX0BWw.html",
+    "videos/institute-52eHP5ReG34.html",
+    "videos/institute-57-aRIjUrC4.html",
+    "videos/institute-5DB77oxbABo.html",
+    "videos/institute-5H164LqEwiA.html",
+    "videos/institute-5VPKmVoRvRY.html",
+    "videos/institute-5oSqT8a6-dQ.html",
+    "videos/institute-6WP7mY13lzc.html",
+    "videos/institute-6Yr_g9j4kso.html",
+    "videos/institute-6Z-6p1XPn8A.html",
+    "videos/institute-6gw6KEX10vo.html",
+    "videos/institute-72g62XJ-SpA.html",
+    "videos/institute-7AtInJ-q7Hk.html",
+    "videos/institute-7UbCTp7BAUQ.html",
+    "videos/institute-7_JLMK3agpA.html",
+    "videos/institute-7_YNInrALU8.html",
+    "videos/institute-7cJ8dmO3qlY.html",
+    "videos/institute-7vbtSdkDgc8.html",
+    "videos/institute-85ob-jrG7xQ.html",
+    "videos/institute-8JrGE02KzuY.html",
+    "videos/institute-8OT2EC-l0N4.html",
+    "videos/institute-8dPps0qLrp4.html",
+    "videos/institute-8mGBPhgYGCo.html",
+    "videos/institute-93lAa-xEmHY.html",
+    "videos/institute-99xQbWozPjc.html",
+    "videos/institute-9IIsoNMRSb8.html",
+    "videos/institute-9IPx38SHGqw.html",
+    "videos/institute-9MQQKaKEXs0.html",
+    "videos/institute-9zq1JUnN_eg.html",
+    "videos/institute-AKyK7kKgI28.html",
+    "videos/institute-B6Uqf_T-nec.html",
+    "videos/institute-BMrgdUnF2iI.html",
+    "videos/institute-BN2akPkfNxA.html",
+    "videos/institute-BcepTxAv_xI.html",
+    "videos/institute-C1NxyfMDP4U.html",
+    "videos/institute-C1Uqxg7mDCo.html",
+    "videos/institute-C94WDXAe4EE.html",
+    "videos/institute-CEKWhxnH3-E.html",
+    "videos/institute-CV7fsxhgVe0.html",
+    "videos/institute-Cgo-0UU848M.html",
+    "videos/institute-ChO1u1mJRGE.html",
+    "videos/institute-DAZNlhxOhSg.html",
+    "videos/institute-DJ9n6a8mMzM.html",
+    "videos/institute-Dl6v-3COgCo.html",
+    "videos/institute-E3vyVxMZanA.html",
+    "videos/institute-ElKVfCJrIHM.html",
+    "videos/institute-Fc7bUNNdTfY.html",
+    "videos/institute-FeD_L8oOhIk.html",
+    "videos/institute-Fh1e4sKh3Vs.html",
+    "videos/institute-Fx7xWUU1MlI.html",
+    "videos/institute-G-S-kq42evw.html",
+    "videos/institute-G2BaTneyOLA.html",
+    "videos/institute-GHcpJ_bMuu4.html",
+    "videos/institute-GR07coJNPUE.html",
+    "videos/institute-GYJ0UC6ykxk.html",
+    "videos/institute-Ga8EZMGO460.html",
+    "videos/institute-GfImcptiLsY.html",
+    "videos/institute-H6rjjPZE5hs.html",
+    "videos/institute-HK9ZkbxieLY.html",
+    "videos/institute-HQadNEGAtbY.html",
+    "videos/institute-HSu9sDa6-BQ.html",
+    "videos/institute-HThdpvQzA4o.html",
+    "videos/institute-Hvr-RgWZ7p4.html",
+    "videos/institute-IGKUS1W25rY.html",
+    "videos/institute-IM_NlUzyq8M.html",
+    "videos/institute-IOuJgpK9M_A.html",
+    "videos/institute-IPiazKlNZ4g.html",
+    "videos/institute-IXJn-BMsKVw.html",
+    "videos/institute-Il9sBNAia7g.html",
+    "videos/institute-IvY4acL8YeA.html",
+    "videos/institute-JPsdk7pVa1I.html",
+    "videos/institute-JtXvkawQ1rY.html",
+    "videos/institute-KR9KCKQ-KJo.html",
+    "videos/institute-KX62d4gvFAY.html",
+    "videos/institute-KbyPFR7xUDo.html",
+    "videos/institute-KrzDtSB9KWw.html",
+    "videos/institute-L0kFneuINsg.html",
+    "videos/institute-L6dhr5hUu8o.html",
+    "videos/institute-LI_ZIXys1xU.html",
+    "videos/institute-LPj_ok8Pxxw.html",
+    "videos/institute-LQuXltGQ8Xk.html",
+    "videos/institute-Lo95GakwV5w.html",
+    "videos/institute-M3r2AMBFZBo.html",
+    "videos/institute-MWWV3U-Llk4.html",
+    "videos/institute-Me3BitlU6Vs.html",
+    "videos/institute-MlvyehPDQXg.html",
+    "videos/institute-MzYmdBaJIYc.html",
+    "videos/institute-N3WUpVH8-D8.html",
+    "videos/institute-NOj0mB8I6BI.html",
+    "videos/institute-NZnlrI-6mS8.html",
+    "videos/institute-NkJKl_yF274.html",
+    "videos/institute-No0GIVMujik.html",
+    "videos/institute-O4JkF40yvqU.html",
+    "videos/institute-O4u8PRzk1vY.html",
+    "videos/institute-O6adLcDhOYU.html",
+    "videos/institute-OCCIDeeKOMA.html",
+    "videos/institute-OPapscuD05s.html",
+    "videos/institute-Oq2oM55OKzE.html",
+    "videos/institute-OwGNVmQIO9E.html",
+    "videos/institute-P0uVOg81qE8.html",
+    "videos/institute-P3h51-J4g8M.html",
+    "videos/institute-P6LiF4gTfUo.html",
+    "videos/institute-PQGoQYpyqUY.html",
+    "videos/institute-PakWPvu07OM.html",
+    "videos/institute-PgzQrHSu1CU.html",
+    "videos/institute-PyyHd4P8dbs.html",
+    "videos/institute-Q0ySDpKFrPA.html",
+    "videos/institute-QG2gOoX4XdA.html",
+    "videos/institute-R4C_DgP_khY.html",
+    "videos/institute-RB2axUYnE8I.html",
+    "videos/institute-RO3XVXqvAII.html",
+    "videos/institute-RoMCBXy-7E0.html",
+    "videos/institute-RpOrRw4EhTo.html",
+    "videos/institute-S-6qpCNq4uA.html",
+    "videos/institute-S-tFHIqtbSI.html",
+    "videos/institute-S5-jXzhiG18.html",
+    "videos/institute-S5nXqPysU3I.html",
+    "videos/institute-SAc1F1AWRAs.html",
+    "videos/institute-SMQvRspIzpQ.html",
+    "videos/institute-SV0glS6stuA.html",
+    "videos/institute-Sz7ZP2N6DuE.html",
+    "videos/institute-T1mQYCLkQo8.html",
+    "videos/institute-T5nG_5UZ_yk.html",
+    "videos/institute-TKksAVCOUCU.html",
+    "videos/institute-TOZp_XNYijQ.html",
+    "videos/institute-TZNXs5jP9hE.html",
+    "videos/institute-TvZcxUuosh0.html",
+    "videos/institute-U9Z0TIeq1Fc.html",
+    "videos/institute-UAtfOc3Q4_0.html",
+    "videos/institute-UD-VfVJ41WA.html",
+    "videos/institute-UDm0lriAIJw.html",
+    "videos/institute-UUQIVqcI-yw.html",
+    "videos/institute-Uheml5XRCWk.html",
+    "videos/institute-V0l9fOJgbtc.html",
+    "videos/institute-V7yNq_KpHo8.html",
+    "videos/institute-VLTXPOsrg_s.html",
+    "videos/institute-VXLNOfkH5Rg.html",
+    "videos/institute-VsOqIxNYpPQ.html",
+    "videos/institute-W0637hJm_D4.html",
+    "videos/institute-WEfc9X437yY.html",
+    "videos/institute-WKjqw3My_xM.html",
+    "videos/institute-WkWIqpxWRM4.html",
+    "videos/institute-Wp7OebX_k70.html",
+    "videos/institute-X0Q6JLDYWJo.html",
+    "videos/institute-XSYxOt8CRDI.html",
+    "videos/institute-XYRKlh2c-ps.html",
+    "videos/institute-XnOfWFnN2iI.html",
+    "videos/institute-Y6qx6C1tmjs.html",
+    "videos/institute-Y76dco2nAkQ.html",
+    "videos/institute-Y8Y4f-SEcsI.html",
+    "videos/institute-YKn2njZ_ICg.html",
+    "videos/institute-YS2X_oW6NrM.html",
+    "videos/institute-YjTD_Ifw_qA.html",
+    "videos/institute-ZASG-rtkXDk.html",
+    "videos/institute-ZRNQ8ZzMc_c.html",
+    "videos/institute-ZYhrtsyzS_w.html",
+    "videos/institute-Zvwt-98kcFM.html",
+    "videos/institute-_8xNPQEqnKE.html",
+    "videos/institute-_GHJO_bnyrY.html",
+    "videos/institute-_JCaic5Cxms.html",
+    "videos/institute-_MH7E58zKxY.html",
+    "videos/institute-_NfqCpsZPeM.html",
+    "videos/institute-_zW1BrLwACY.html",
+    "videos/institute-a089q9RaI14.html",
+    "videos/institute-aN1GXOZp6xY.html",
+    "videos/institute-aRT9n16N4J8.html",
+    "videos/institute-azwqMjgfY8Y.html",
+    "videos/institute-bNB-7nQDdwM.html",
+    "videos/institute-bSPQ3BkqTh4.html",
+    "videos/institute-bXOAOqJxujs.html",
+    "videos/institute-bjYUbKlfHUo.html",
+    "videos/institute-c0oEqJhXSts.html",
+    "videos/institute-c7ybFyP9KrI.html",
+    "videos/institute-cLe-rBtRXiQ.html",
+    "videos/institute-cOo4juE_zcI.html",
+    "videos/institute-chpbMBgDR84.html",
+    "videos/institute-ciFMH8svne4.html",
+    "videos/institute-dAolShffDWo.html",
+    "videos/institute-dBAx-VDVcPQ.html",
+    "videos/institute-dTcuDE6nUpg.html",
+    "videos/institute-dUW8cD8XUec.html",
+    "videos/institute-dUXfgzKHV1c.html",
+    "videos/institute-e-Ck8sxCME0.html",
+    "videos/institute-eMtgUJl68jg.html",
+    "videos/institute-eUBT37LMlLo.html",
+    "videos/institute-eVbWeWEX9dA.html",
+    "videos/institute-eX5jt3HP27c.html",
+    "videos/institute-ee7P_RFYOFI.html",
+    "videos/institute-epoHxFdzFkw.html",
+    "videos/institute-esn5C4i9Jlc.html",
+    "videos/institute-fJTlecxnGD4.html",
+    "videos/institute-fbz2VUi-MOo.html",
+    "videos/institute-fc-GmNt3sNg.html",
+    "videos/institute-fzFDvJhrn0U.html",
+    "videos/institute-g2n47dPUyNY.html",
+    "videos/institute-gQQyd8Hd3AA.html",
+    "videos/institute-gS_WocoCJvI.html",
+    "videos/institute-geITY8aJJEA.html",
+    "videos/institute-gv8RuRiZTQA.html",
+    "videos/institute-gx9yAF607ko.html",
+    "videos/institute-h-TSZspHRvE.html",
+    "videos/institute-h0Tfm2lw6PQ.html",
+    "videos/institute-hHhIUocRkts.html",
+    "videos/institute-hIIyYu2C-SI.html",
+    "videos/institute-hOto96Q8sYQ.html",
+    "videos/institute-hSj7eOYuZe4.html",
+    "videos/institute-hY_CajLpt9Q.html",
+    "videos/institute-i13aBAWuJxk.html",
+    "videos/institute-i5WwQ4WXGNo.html",
+    "videos/institute-iHgxmn0ockg.html",
+    "videos/institute-iIfDvVRgsjQ.html",
+    "videos/institute-iJp_Tm6Ej68.html",
+    "videos/institute-idO34jucRIw.html",
+    "videos/institute-igY9iyowesc.html",
+    "videos/institute-ijuxHfPDd3U.html",
+    "videos/institute-imPNfqsHbjI.html",
+    "videos/institute-j5FVxPubslo.html",
+    "videos/institute-jHWCQ1dpoK0.html",
+    "videos/institute-jI3wnTbpkNo.html",
+    "videos/institute-jWEcQVcgleM.html",
+    "videos/institute-jXEJO_5g0ho.html",
+    "videos/institute-k55mAFCIQ60.html",
+    "videos/institute-kJUVdt-fN7U.html",
+    "videos/institute-kLLMB91DMPA.html",
+    "videos/institute-kXw1CPRkJCw.html",
+    "videos/institute-knhfxLxyeyQ.html",
+    "videos/institute-kpBrzN8X1ZA.html",
+    "videos/institute-l7r0ISlr-Hc.html",
+    "videos/institute-ldg2An-tEIE.html",
+    "videos/institute-lqxl8w_JGek.html",
+    "videos/institute-lwVIUz7O0jg.html",
+    "videos/institute-m8gUev5aVFs.html",
+    "videos/institute-mEP-E9Q92Es.html",
+    "videos/institute-mXCOz4OOpho.html",
+    "videos/institute-mbEqoCV16q4.html",
+    "videos/institute-mjL3cGYEMNg.html",
+    "videos/institute-mrFZwfYuthk.html",
+    "videos/institute-mz7L4GD5g-E.html",
+    "videos/institute-nWFM5zrdmG8.html",
+    "videos/institute-nss0y1P3nso.html",
+    "videos/institute-o7sJ-5vFJGk.html",
+    "videos/institute-oDneqzXQNJo.html",
+    "videos/institute-onxrJkX5xrY.html",
+    "videos/institute-p1GMPGBJGfw.html",
+    "videos/institute-p77yZJ0Bf38.html",
+    "videos/institute-pJit1ONOYcM.html",
+    "videos/institute-pNfQqKXUdic.html",
+    "videos/institute-pSWRTkmR8eg.html",
+    "videos/institute-pYJUgEqS42U.html",
+    "videos/institute-ps3B2dfmK5Y.html",
+    "videos/institute-pwfJQRN6iIc.html",
+    "videos/institute-q3qBepJf3vA.html",
+    "videos/institute-q8OIuyFXqQ0.html",
+    "videos/institute-qEkW4YsN5PY.html",
+    "videos/institute-qGQljJRCB0g.html",
+    "videos/institute-qf4S9bK5VKQ.html",
+    "videos/institute-qqW975To1rk.html",
+    "videos/institute-qw0SkhnHWWI.html",
+    "videos/institute-rF3zyjv2Drw.html",
+    "videos/institute-rOoTkgLI1Z8.html",
+    "videos/institute-rblchIvoEIY.html",
+    "videos/institute-riJYh87FPx4.html",
+    "videos/institute-sEyNwzUuiII.html",
+    "videos/institute-sQWSkDQvnqk.html",
+    "videos/institute-sSStRTOxuWk.html",
+    "videos/institute-sjdjRJMRVfw.html",
+    "videos/institute-skcKoCcAQJI.html",
+    "videos/institute-szCSh8pVEa4.html",
+    "videos/institute-t2TgSuYH-K8.html",
+    "videos/institute-tGd-mgSdbio.html",
+    "videos/institute-tOFA7FODn8w.html",
+    "videos/institute-tU2PfMNp-OI.html",
+    "videos/institute-tbHZC6D39C4.html",
+    "videos/institute-tmsY1ep8ZF4.html",
+    "videos/institute-u0y-NFl8emU.html",
+    "videos/institute-v0oJvbVuAF0.html",
+    "videos/institute-v60cQUiu1NE.html",
+    "videos/institute-vBk0zZEy59E.html",
+    "videos/institute-vUO6t1pD0Hg.html",
+    "videos/institute-vUraSyZnsDo.html",
+    "videos/institute-veGQUGE0hLI.html",
+    "videos/institute-vh8Q6Bc-TQA.html",
+    "videos/institute-viJt9sFqWdg.html",
+    "videos/institute-vixLMftkUK0.html",
+    "videos/institute-vkZ_vnN0--Y.html",
+    "videos/institute-wiUDw6vk644.html",
+    "videos/institute-wqoeyrW2Yqg.html",
+    "videos/institute-x6rwST67ugU.html",
+    "videos/institute-xBKRLG97cz4.html",
+    "videos/institute-xCqavxpiw44.html",
+    "videos/institute-xXAllRLtyoc.html",
+    "videos/institute-xgMW47d8H2k.html",
+    "videos/institute-xwybWzLFXGY.html",
+    "videos/institute-y1vtKYzVUaY.html",
+    "videos/institute-y4tljwMAWho.html",
+    "videos/institute-yC-hgjv3ANk.html",
+    "videos/institute-yFaRYAvix_Q.html",
+    "videos/institute-yNubOHOJeIQ.html",
+    "videos/institute-ygmAhA18mkQ.html",
+    "videos/institute-yknM6SFlPPc.html",
+    "videos/institute-z9ZCjd2rqGY.html",
+    "videos/institute-zF-EUnA-di4.html",
+    "videos/institute-zG0qP7un91k.html",
+    "videos/institute-zICcGukKbAA.html",
+    "videos/institute-z_hArARMQ20.html",
+    "videos/institute-zqiZjjY9H7M.html",
+    "videos/personal-2H-956CplOs.html",
+    "videos/personal-9qZ4e9V-Qsg.html",
+    "videos/personal-Dd7xNmm3Kw8.html",
+    "videos/personal-Kvum1rF4rgE.html",
+    "videos/personal-geCiuQ5ejto.html",
+    "videos/personal-mdXH4J8dtaI.html",
+    "videos/personal-n4TrckU2XVA.html",
+    "videos/personal-sSknNQFBXS0.html",
+    "videos/personal-uFZpIPdnkN8.html",
+    "works/Friedman2021DefiningEvents2020Hindsight158.html",
+    "works/Friedman2021InnovatorSDigitalPlaybook078.html",
+    "works/Friedman2022CanonicalNeuralNetworksPerform140.html",
+    "works/Friedman2022InteroceptionAsModelingAllostasis141.html",
+    "works/Friedman2022WorkedExampleBayesianMechanics143.html",
+    "works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
+    "works/Friedman2026ObserversAreAllYou235.html",
+    "works/Friedman2026RecognizingMindWanderingComputational260.html",
+    "works/Friedman2026ReproducibleMultiPhaseLiterature261.html",
+    "works/index.html",
+    "papers/2021_DefiningEvents/UNSWorks_DefiningEvents_2020_accepted.pdf",
+    "papers/2021_InnovatorsDigitalPlaybook/Innovators-Digital-Playbook.pdf",
+    "papers/2021_InnovatorsDigitalPlaybook/full_text.md",
+    "papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page12_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page14_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page15_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page16_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page16_img2.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page17_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page19_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page1_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page20_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page21_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page22_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page26_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page27_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page28_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page29_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page30_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page39_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page40_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page41_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page5_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page6_img1.png",
+    "papers/2021_InnovatorsDigitalPlaybook/images/page8_img1.png",
+    "papers/2022_CanonicalNeuralNetworks/2022_CanonicalNeuralNetworks.pdf",
+    "papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp",
+    "papers/2022_CanonicalNeuralNetworks/images/page13_img1.png",
+    "papers/2022_CanonicalNeuralNetworks/images/page3_img1.png",
+    "papers/2022_CanonicalNeuralNetworks/images/page3_img2.png",
+    "papers/2022_CanonicalNeuralNetworks/images/page4_img1.png",
+    "papers/2022_CanonicalNeuralNetworks/images/page6_img1.png",
+    "papers/2022_CanonicalNeuralNetworks/images/page8_img1.png",
+    "papers/2022_CanonicalNeuralNetworks/source_evidence.json",
+    "papers/2022_InteroceptionAsModeling/2022_InteroceptionAsModeling.pdf",
+    "papers/2022_InteroceptionAsModeling/source_evidence.json",
+    "papers/2022_WorkedExampleBayesian/2022_WorkedExampleBayesian.pdf",
+    "papers/2022_WorkedExampleBayesian/source_evidence.json",
+    "papers/2024_NeuronalPacketsThoughtseeds/2024_NeuronalPacketsThoughtseeds.pdf",
+    "papers/2024_NeuronalPacketsThoughtseeds/full_text.md",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/page13_img1.png",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/page31_img1.png",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/page7_img1.png",
+    "papers/2024_NeuronalPacketsThoughtseeds/images/page9_img1.png",
+    "papers/2024_NeuronalPacketsThoughtseeds/source_evidence.json",
+    "papers/2026_ExoplanetReviewPipeline/2026_ExoplanetReviewPipeline.pdf",
+    "papers/2026_ExoplanetReviewPipeline/full_text.md",
+    "papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp",
+    "papers/2026_ExoplanetReviewPipeline/images/page16_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page17_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page18_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page19_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page19_img2.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page20_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page21_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page22_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page23_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page24_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page25_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page25_img2.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page27_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page28_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page29_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page31_img1.png",
+    "papers/2026_ExoplanetReviewPipeline/images/page31_img2.png",
+    "papers/2026_ExoplanetReviewPipeline/source_evidence.json",
+    "papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf",
+    "papers/2026_RecognizingMindWandering/2026_RecognizingMindWandering.pdf",
+    "papers/2026_RecognizingMindWandering/full_text.md",
+    "papers/2026_RecognizingMindWandering/images/page13_img1.png",
+    "papers/2026_RecognizingMindWandering/images/page13_img2.png",
+    "papers/2026_RecognizingMindWandering/images/page13_img3.png",
+    "papers/2026_RecognizingMindWandering/images/page13_img4.png",
+    "papers/2026_RecognizingMindWandering/source_evidence.json",
+    "reports/accessibility_static_2026-12-15.json"
+  ],
+  "summary": {
+    "applied": 90,
+    "categories": {
+      "ambiguous_doi_change": {
+        "applied": 64,
+        "deferred": 0,
+        "rejected": 0
+      },
+      "biographical_claim_change": {
+        "applied": 9,
+        "deferred": 1,
+        "rejected": 0
+      },
+      "public_source_observation": {
+        "applied": 0,
+        "deferred": 5,
+        "rejected": 0
+      },
+      "repository_classification": {
+        "applied": 16,
+        "deferred": 15,
+        "rejected": 0
+      },
+      "scholar_metric_change": {
+        "applied": 1,
+        "deferred": 0,
+        "rejected": 0
+      },
+      "zenodo_candidate": {
+        "applied": 0,
+        "deferred": 1,
+        "rejected": 0
+      }
+    },
+    "deferred": 22,
+    "items": 112,
+    "rejected": 0,
+    "review_required": true
+  }
+}

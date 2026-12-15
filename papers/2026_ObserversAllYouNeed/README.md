@@ -18,14 +18,17 @@
 
 ## Methods
 
-- **Finite observer-patch carrier and consensus-repair formalism** — Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.
-- **Machine-checked conditional theorem chain and interval diagnostics** — Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics.
+- **Finite observer-patch algebra and seven-clause observerhood receipt** — Models each observer as an accessible algebra, state, record algebra, overlap interfaces, repair instruments, and checkpoint data, and inhabits all seven operational observer clauses at one finite cut.
+- **Twelve-port icosahedral carrier and finite response representation (A1)** — Assumes a finite oriented observer-patch federation whose local carriers have twelve boundary ports, thirty seams, and twenty faces, with a faithful finite-dimensional unitary response representation closed under commutators.
+- **Machine-checked conditional theorem chain with displayed premises** — Packages the unconditional finite theorems together with the conditional four-law, closure, and modular-parameter readings, stating each premise where it enters the theorem chain.
+- **Interval-certified closure roots and compound-capacity analysis** — Solves the local closure P = φ + √π/AT(P) by interval-certified fixed points per declared map and reads global closure N = log M0(UN) through public-record capacity as the independence number of a compound confusability graph, with bounded counterfamilies testing uniqueness.
 
 ## Key Findings
 
-- Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.
-- On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.
-- Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises.
+- All seven operational observer clauses are inhabited at one finite cut.
+- On finite matrix algebras, every nonnegative normalized valuation additive on coexisting effects is the Born weight of a unique density operator.
+- Under a registered repair law, a declared clock and energy calibration, and a refinement-uniform gap family, the four laws of thermodynamics, fluctuation relations, and the Landauer bound form one conditional theorem, with mean repair entropy production equal to input-to-repaired relative entropy.
+- Local closure fixed points return inverse couplings 136.9948352 and 137.0356601; the quoted relative residuals, 3.0e-4 and 2.5e-6, are presented as diagnostics of the declared source maps.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
@@ -34,8 +37,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.18288113](https://doi.org/10.5281/zenodo.18288113)
 - Artifact DOI: [10.5281/zenodo.24151588](https://doi.org/10.5281/zenodo.24151588)
 - Zenodo record: [https://zenodo.org/records/18288113](https://zenodo.org/records/18288113)
-- PDF download: [observers_are_all_you_need.pdf](https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content)
-- PDF SHA-256: cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620
+- PDF: [observers_are_all_you_need_r2065.pdf](https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf)
+- PDF SHA-256: 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e
 
 ## Citation
 

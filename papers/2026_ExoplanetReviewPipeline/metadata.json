@@ -35,31 +35,37 @@
   ],
   "methods": [
     {
-      "name": "Configurable multi-phase literature-review pipeline with phase-aware",
-      "description": "Configurable multi-phase literature-review pipeline with phase-aware retrieval and preserved provenance, demonstrated on a tracked synthetic exoplanet-atmosphere corpus.",
-      "evidence": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+      "name": "Three-phase progressive search architecture",
+      "description": "Organizes retrieval into ordered foundation, JWST, and molecular-detection phases that share de-duplication and cross-phase citation validation while progressively narrowing coverage.",
+      "evidence": "This review employs a three-phase search strategy that progressively refines coverage from broad foundational literature through technology-specific studies to targeted molecular detection analyses."
     },
     {
-      "name": "Three search phases—broad foundation (2010 onward), JWST-focused (2020",
-      "description": "Three search phases—broad foundation (2010 onward), JWST-focused (2020 onward), and molecular-detection (2015 onward)—with deterministic year, venue, and citation filters plus optional LLM-based abstract filtering and cross-phase validation.",
-      "evidence": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+      "name": "Multi-engine retrieval with canonical identifier de-duplication",
+      "description": "Dispatches configured queries to arXiv, OpenAlex, Semantic Scholar, and Crossref adapters, then reconciles records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > normalized-title digest.",
+      "evidence": "Heterogeneous records are reconciled by a canonical identifier hierarchy — DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > a stable digest of the normalized title."
     },
     {
-      "name": "Downstream stages for deduplication, bibliometrics, text analytics",
-      "description": "Downstream stages for deduplication, bibliometrics, text analytics, embeddings and topics, knowledge-graph extraction, and reproducibility scoring, followed by manuscript generation.",
-      "evidence": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+      "name": "Deterministic relevance and year screening with optional LLM filters",
+      "description": "Drops records whose title and abstract contain none of the configured relevance keywords, treats an empty keyword list as no filter, applies configured year bounds, and allows optional LLM classification by phase.",
+      "evidence": "After de-duplication, a relevance filter drops papers whose title and abstract contain none of the configured relevance keywords (exoplanet, atmosphere, transit spectroscopy, JWST, molecular detection, atmospheric composition)."
     },
     {
-      "name": "Offline replay regenerates the analysis, figures, and paper",
-      "description": "Offline replay regenerates the analysis, figures, and paper from the committed corpus without retrieval or model providers; a pinned verifier checks retained outputs.",
-      "evidence": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0"
+      "name": "Offline deterministic fixture replay",
+      "description": "Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.",
+      "evidence": "The offline path uses a deterministic synthetic fixture with reserved identifiers and generated authors. It is useful for CI and structural testing only; it is never a substitute for a representative live review."
     }
   ],
   "key_findings": [
-    "The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.",
-    "All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage.",
-    "The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.",
-    "Phase provenance is preserved across search, filtering, and analysis, allowing later phases to validate or extend earlier-phase findings."
+    "The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.",
+    "Phase 3 retained 29 records under five configured molecule-oriented query groups (H2O, CO2, CH4, H2S, Na/K), a retrieval design that does not assert species prevalence or a scientific trend.",
+    "Observational Methods is the largest configured subfield at 51.4% of the classified corpus.",
+    "The retained corpus forms a citation network of 132 relationships across 70 papers, with 2.73% density."
+  ],
+  "key_findings_evidence": [
+    "The de-duplicated corpus for Exoplanet Atmospheres contains 𝑁= 46 records spanning 2000–2023 (23 years). Publication volume grows at a compound annual rate of 6.76% (mean year-over-year growth 38.9%, doubling time 2.1 years), peaking in 2023 with 9 records that year.",
+    "Phase 3 retained 29 records under five configured molecule-oriented query groups: H2O, CO2, CH4, H2S, and Na/K. The query groups operationalize the review question; they do not assert that these are the most commonly detected species or that the fixture establishes a scientific trend.",
+    "The largest bucket is Observational Methods at 51.4%.",
+    "The combined corpus contains 132 citation relationships across 70 papers, with a network density of 2.73%."
   ],
   "github_repo": "docxology/template_advanced_literature_review",
   "github_release_url": "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0",
@@ -90,23 +96,27 @@
       "url": "https://github.com/docxology/template_advanced_literature_review/tree/9c291fdddd8fef5b01bf624f8fb6774432a14779"
     }
   ],
-  "pdf_sha256": "33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f",
   "license_spdx": "CC-BY-4.0",
   "summary_provenance": {
-    "source": "public v0.1.0 reader and title page",
-    "date": "2026-12-12",
-    "notes": "The example corpus is synthetic. The evidence note binds the title page to the verified archive and PDF."
+    "source": "full_text.md",
+    "date": "2026-12-14",
+    "work_kind": "methods manuscript",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized).",
+    "notes": "Grounded in the extracted 43-page v0.1.0 manuscript; results describe the synthetic fixture corpus and are not empirical exoplanet claims."
   },
   "checked_at": "2026-12-12T00:00:00Z",
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work.",
+  "pdf_status": "current",
+  "pdf_file": "2026_ExoplanetReviewPipeline.pdf",
+  "pages": 43,
+  "pdf_sha256": "33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f",
+  "pdf_access_note": "Downloaded 2026-12-14 from the pinned release asset https://raw.githubusercontent.com/docxology/template_advanced_literature_review/e3357b313b13b1a52c7d1b1af04a1d47a58cf513/template_advanced_literature_review-v0.1.0-readers.tar.gz (archive SHA-256 c137a364b7124faaa0d4bd3d0cbcf5ca757ddea963831e4ba142c84b4c777d93 matches the published SHA256SUMS), extracting output/pdf/template_advanced_literature_review_combined.pdf. Page 1 title and author Daniel Ari Friedman match; no DOI is assigned yet. License: folder metadata declares CC-BY-4.0, but the pinned commit has no LICENSE file and GitHub reports NOASSERTION; the release is publicly published by the author.",
   "content_completion": {
     "status": "verified",
-    "source": "external",
+    "source": "full_text",
     "evidence": [
-      "https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0",
-      "https://raw.githubusercontent.com/docxology/template_advanced_literature_review/e3357b313b13b1a52c7d1b1af04a1d47a58cf513/template_advanced_literature_review-v0.1.0-readers.tar.gz"
+      "papers/2026_ExoplanetReviewPipeline/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "license": "CC-BY-4.0"
 }
