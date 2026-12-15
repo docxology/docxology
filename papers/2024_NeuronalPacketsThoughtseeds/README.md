@@ -18,21 +18,25 @@
 
 ## Methods
 
-- **Theoretical framework integrating evolutionary theory, neuronal** — Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.
-- **Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains** — Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.
-- **Formalizes thoughtseed dynamics with a mathematical framework grounded** — Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,.
+- **Four-level hierarchical/heterarchical thoughtseed model** — Defines Neuronal Packet Domains, Knowledge Domains, the Thoughtseed Network, and meta-cognition as nested Markov-blanketed levels whose interplay generates thoughtseeds.
+- **Nested Markov blankets with reciprocal message passing** — Treats NPs and superordinate ensembles as Markov-blanketed units, with lower-level blankets nested inside higher-level ones and top-down predictions balanced against bottom-up prediction errors.
+- **Generative-model and free-energy formalism across levels** — Formalizes state representations, generative models, and complexity/accuracy decompositions for NPs, SEs, KDs, and thoughtseeds, including agent-level GFE, VFE, and EFE.
+- **Winner-take-all workspace selection with activation threshold** — Models active thoughtseeds competing through cumulative expected-free-energy minimization, with a global activation threshold gating the active pool and a dominant thoughtseed shaping conscious content.
 
 ## Key Findings
 
-- Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.
-- Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.
-- Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.
-- Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms.
+- The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.
+- A dominant thoughtseed is selected by cumulative expected-free-energy minimization and then shapes unitary conscious experience.
+- Thoughtseeds are proposed to revisit the cognitive landscape even when not required, contributing to mind-wandering.
+- Thoughtseed dynamics are inherently metastable, with rapid transitions that make core attractors representing stable knowledge or behaviors difficult to isolate empirically.
+
+_Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
 - DOI: [10.48550/arXiv.2408.15982](https://doi.org/10.48550/arXiv.2408.15982)
-- PDF SHA-256: Not recorded
+- PDF: [2024_NeuronalPacketsThoughtseeds.pdf](https://docxology.github.io/media/papers/2024_NeuronalPacketsThoughtseeds/2024_NeuronalPacketsThoughtseeds.pdf)
+- PDF SHA-256: b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b
 
 ## Citation
 

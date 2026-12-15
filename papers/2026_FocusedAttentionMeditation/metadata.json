@@ -85,5 +85,8 @@
     "resource_type": "book-chapter"
   },
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record."
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "No legal PDF found. Checked https://link.springer.com/chapter/10.1007/978-3-032-16955-6_11, https://link.springer.com/content/pdf/10.1007/978-3-032-16955-6_11.pdf (bot challenge), https://api.crossref.org/works/10.1007/978-3-032-16955-6_11 (TDM terms only), OpenAlex and Semantic Scholar (closed), plus arXiv, OSF and Zenodo title searches. docxology/aif_iwai2025_thoughtseeds is not public and https://github.com/prakash-kavi/aif_iwai2025_thoughtseeds contains no manuscript PDF."
 }

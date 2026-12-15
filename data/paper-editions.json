@@ -1,12 +1,12 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-14T19:25:56Z",
+  "generated_at": "2026-12-15T00:10:17Z",
   "total": 257,
   "counts": {
-    "current": 232,
+    "current": 241,
     "checksum_mismatch": 0,
-    "missing_remote": 1,
-    "no_source": 24
+    "missing_remote": 0,
+    "no_source": 16
   },
   "entries": {
     "2015_CryptoJews": {
@@ -71,7 +71,7 @@
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2016_ForagingGene": {
@@ -97,7 +97,7 @@
       "remote_url": null,
       "doi": "10.1126/science.aag1520",
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2016_LessonsFromColony": {
@@ -110,7 +110,7 @@
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2016_NuclearStructure": {
@@ -149,7 +149,7 @@
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2017_TwoLineages": {
@@ -305,7 +305,7 @@
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2020_DistributedPhysiology": {
@@ -409,7 +409,7 @@
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2020_NeuroscienceDecision": {
@@ -478,16 +478,16 @@
       "error": null
     },
     "2021_DefiningEvents": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2021_DefiningEvents/UNSWorks_DefiningEvents_2020_accepted.pdf",
+      "sha256": "2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60",
+      "bytes": 727619,
+      "expected_sha256": "2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60",
+      "expected_checksum": "sha256:2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60",
       "remote_url": null,
       "doi": "10.1126/science.abg0904",
       "version": "accepted manuscript",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2021_DigitalRhetorical": {
@@ -513,7 +513,7 @@
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2021_FacilitatorsCatechismPlaybook": {
@@ -526,20 +526,20 @@
       "remote_url": "https://zenodo.org/api/records/4579414/files/FaciliatorsCatechismPlaybook.pdf/content",
       "doi": "10.5281/zenodo.4579413",
       "version": "1.0",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2021_InnovatorsDigitalPlaybook": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2021_InnovatorsDigitalPlaybook/Innovators-Digital-Playbook.pdf",
+      "sha256": "b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8",
+      "bytes": 5442995,
+      "expected_sha256": "b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8",
+      "expected_checksum": "sha256:b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8",
       "remote_url": null,
       "doi": null,
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2021_KnowledgeManagementArchipelago": {
@@ -634,12 +634,12 @@
       "error": null
     },
     "2022_CanonicalNeuralNetworks": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2022_CanonicalNeuralNetworks/2022_CanonicalNeuralNetworks.pdf",
+      "sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
+      "bytes": 1705238,
+      "expected_sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
+      "expected_checksum": "sha256:950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
       "remote_url": null,
       "doi": "10.5281/zenodo.7400525",
       "version": "v1",
@@ -686,12 +686,12 @@
       "error": null
     },
     "2022_InteroceptionAsModeling": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2022_InteroceptionAsModeling/2022_InteroceptionAsModeling.pdf",
+      "sha256": "981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d",
+      "bytes": 3288861,
+      "expected_sha256": "981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d",
+      "expected_checksum": "sha256:981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d",
       "remote_url": null,
       "doi": "10.5281/zenodo.7400708",
       "version": "v1",
@@ -790,12 +790,12 @@
       "error": null
     },
     "2022_WorkedExampleBayesian": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2022_WorkedExampleBayesian/2022_WorkedExampleBayesian.pdf",
+      "sha256": "bb3aafcacf35a173f2b8817044592c219b047980e82c8d55c51fe30cd9c47ddb",
+      "bytes": 340174,
+      "expected_sha256": "bb3aafcacf35a173f2b8817044592c219b047980e82c8d55c51fe30cd9c47ddb",
+      "expected_checksum": "sha256:bb3aafcacf35a173f2b8817044592c219b047980e82c8d55c51fe30cd9c47ddb",
       "remote_url": null,
       "doi": "10.5281/zenodo.7400785",
       "version": "v1",
@@ -864,7 +864,7 @@
       "remote_url": null,
       "doi": "10.1007/978-3-031-28719-0_10",
       "version": null,
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-10T00:00:00Z",
       "error": null
     },
     "2023_AntsAging": {
@@ -1258,12 +1258,12 @@
       "error": null
     },
     "2024_NeuronalPacketsThoughtseeds": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2024_NeuronalPacketsThoughtseeds/2024_NeuronalPacketsThoughtseeds.pdf",
+      "sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
+      "bytes": 1432392,
+      "expected_sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
+      "expected_checksum": "sha256:b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
       "remote_url": null,
       "doi": "10.48550/arXiv.2408.15982",
       "version": "arXiv v2",
@@ -1904,7 +1904,7 @@
       "remote_url": "https://zenodo.org/api/records/25024886/files/energy_ledger_combined.pdf/content",
       "doi": "10.5281/zenodo.25024885",
       "version": "0.1.0",
-      "checked_at": null,
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_AgenticSecurityOperating": {
@@ -2021,7 +2021,7 @@
       "remote_url": "https://zenodo.org/api/records/22833503/files/black_line_combined.pdf/content",
       "doi": "10.5281/zenodo.24069414",
       "version": "0.4.1",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_BlakeJiang": {
@@ -2164,7 +2164,7 @@
       "remote_url": "https://zenodo.org/api/records/22774403/files/cognitive_case_diagrams-2.7.0.pdf/content",
       "doi": "10.5281/zenodo.19695259",
       "version": "2.7.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_CognitiveIntegrity": {
@@ -2177,7 +2177,7 @@
       "remote_url": "https://zenodo.org/api/records/22134544/files/cogsec_multiagent_1_theory_combined.pdf/content",
       "doi": "10.5281/zenodo.18364118",
       "version": "2.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_CognitiveIntegrityFramework": {
@@ -2411,7 +2411,7 @@
       "remote_url": "https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content",
       "doi": "10.5281/zenodo.25130682",
       "version": "0.1.0",
-      "checked_at": null,
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_EntomologicalLaw": {
@@ -2441,16 +2441,16 @@
       "error": null
     },
     "2026_ExoplanetReviewPipeline": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2026_ExoplanetReviewPipeline/2026_ExoplanetReviewPipeline.pdf",
+      "sha256": "33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f",
+      "bytes": 5745656,
+      "expected_sha256": "33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f",
+      "expected_checksum": "sha256:33315b3323227691506c1b6370f1ee7449f104e460bf6d9189681d395e06f27f",
       "remote_url": null,
       "doi": null,
       "version": "0.1.0",
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-12T00:00:00Z",
       "error": null
     },
     "2026_ExploratoryDataAnalysis": {
@@ -2580,7 +2580,7 @@
       "remote_url": "https://zenodo.org/api/records/23676081/files/active_inference_battleship_combined.pdf/content",
       "doi": "10.5281/zenodo.23670187",
       "version": "0.5.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_GeneralizedNotationNotationGNN": {
@@ -2606,7 +2606,7 @@
       "remote_url": "https://zenodo.org/api/records/22833506/files/golden_line_combined.pdf/content",
       "doi": "10.5281/zenodo.24069423",
       "version": "0.4.1",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_GreenLine": {
@@ -2710,7 +2710,7 @@
       "remote_url": "https://zenodo.org/api/records/22833507/files/line_set_combined.pdf/content",
       "doi": "10.5281/zenodo.24069474",
       "version": "0.2.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_LivingMetaAnalysis": {
@@ -2749,7 +2749,7 @@
       "remote_url": "https://zenodo.org/api/records/23921364/files/Blake.pdf/content",
       "doi": "10.5281/zenodo.21047573",
       "version": "0.5.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_MillenniumAudit": {
@@ -2762,7 +2762,7 @@
       "remote_url": "https://zenodo.org/api/records/22243473/files/Millennium_Audit_combined.pdf/content",
       "doi": "10.5281/zenodo.22243472",
       "version": "1.0.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_MusicNeverStopped": {
@@ -2775,7 +2775,7 @@
       "remote_url": null,
       "doi": "10.5281/zenodo.20482025",
       "version": "1.0.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_OPHFEP_Synergetics": {
@@ -2788,20 +2788,20 @@
       "remote_url": "https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content",
       "doi": "10.5281/zenodo.25072948",
       "version": "0.2.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_ObserversAllYouNeed": {
-      "status": "missing_remote",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": "md5:1fb60cdcc96e896911a649f9fa2dc909",
-      "remote_url": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
+      "status": "current",
+      "local_pdf": "papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf",
+      "sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+      "bytes": 449384,
+      "expected_sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+      "expected_checksum": "sha256:21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+      "remote_url": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf",
       "doi": "10.5281/zenodo.18288113",
       "version": "r2065",
-      "checked_at": "2026-11-16T02:46:19Z",
+      "checked_at": "2026-12-14T23:52:12Z",
       "error": null
     },
     "2026_ObserversReadUniverse": {
@@ -2961,16 +2961,16 @@
       "error": null
     },
     "2026_RecognizingMindWandering": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2026_RecognizingMindWandering/2026_RecognizingMindWandering.pdf",
+      "sha256": "106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
+      "bytes": 2902113,
+      "expected_sha256": "106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
+      "expected_checksum": "sha256:106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
       "remote_url": null,
       "doi": "10.48550/arXiv.2607.14833",
       "version": "arXiv v2",
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-12T00:00:00Z",
       "error": null
     },
     "2026_RecoveringLLMPersona": {
@@ -3009,7 +3009,7 @@
       "remote_url": "https://zenodo.org/api/records/20938523/files/Friedman_2026_Refinement_946c484b.pdf/content",
       "doi": "10.5281/zenodo.20931955",
       "version": "0.1.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_RegisteredReportTemplate": {
@@ -3074,7 +3074,7 @@
       "remote_url": "https://zenodo.org/api/records/22149133/files/active_fedference_combined.pdf/content",
       "doi": "10.5281/zenodo.21864003",
       "version": "1.1.0",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_SEMWEFT": {
@@ -3139,7 +3139,7 @@
       "remote_url": "https://zenodo.org/api/records/23271010/files/Skillarum_combined.pdf/content",
       "doi": "10.5281/zenodo.22663906",
       "version": "0.3.1",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     },
     "2026_SortitionUpstreamNTQR": {
@@ -3347,7 +3347,7 @@
       "remote_url": "https://zenodo.org/api/records/22833511/files/witness_register_combined.pdf/content",
       "doi": "10.5281/zenodo.24069487",
       "version": "0.1.1",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-14T00:00:00Z",
       "error": null
     }
   },

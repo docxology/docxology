@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "2022_WorkedExampleBayesian.pdf",
+    "url": "https://arxiv.org/pdf/2206.12996",
+    "bytes": 340174,
+    "sha256": "bb3aafcacf35a173f2b8817044592c219b047980e82c8d55c51fe30cd9c47ddb",
+    "pages": 34,
+    "text_sha256": "df91bfa094cc1d0643c7a17f94d60dc3e331b44255101b4022d55037d0ac0d13",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2206.12996 (arXiv v2, CC BY-NC-SA 4.0; 34 pages). Zenodo record 7400786 holds only the livestream transcript ODT, no PDF. Page 1 title and author Dalton A. R. Sakthivadivel match; arXiv DOI 10.48550/arXiv.2206.12996 corresponds to the published Springer chapter DOI 10.1007/978-3-031-28719-0_21, which is closed access."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "df91bfa094cc1d0643c7a17f94d60dc3e331b44255101b4022d55037d0ac0d13",
+    "source_pdf_sha256": "bb3aafcacf35a173f2b8817044592c219b047980e82c8d55c51fe30cd9c47ddb",
+    "tool": "PyMuPDF",
+    "method": "All 34 pages extracted in order with page markers."
+  },
+  "registry_observation": {
+    "doi": "10.5281/zenodo.7400785",
+    "title": "A Worked Example of the Bayesian Mechanics of Classical Objects",
+    "license": "CC-BY-NC-SA-4.0",
+    "observed": "2026-12-14"
+  },
+  "rights_observation": {
+    "status": "verified_public_copy",
+    "license": "CC-BY-NC-SA-4.0",
+    "note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2206.12996 (arXiv v2, CC BY-NC-SA 4.0; 34 pages). Zenodo record 7400786 holds only the livestream transcript ODT, no PDF. Page 1 title and author Dalton A. R. Sakthivadivel match; arXiv DOI 10.48550/arXiv.2206.12996 corresponds to the published Springer chapter DOI 10.1007/978-3-031-28719-0_21, which is closed access.",
+    "observed": "2026-12-14"
+  }
+}

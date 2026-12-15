@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | — | [Code](https://github.com/docxology/template_advanced_literature_review) | — |
+| [Work page](https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | [PDF](https://docxology.github.io/media/papers/2026_ExoplanetReviewPipeline/2026_ExoplanetReviewPipeline.pdf) | [Code](https://github.com/docxology/template_advanced_literature_review) | — |
 
 ## Post
 
@@ -13,7 +13,7 @@ A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
 
 The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
 
-Implication: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.
+Implication: The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
 
@@ -23,16 +23,18 @@ Code: https://github.com/docxology/template_advanced_literature_review
 ## Alt text
 
 - `papers/2026_ExoplanetReviewPipeline/images/cover.webp` — Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 16
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 17
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 18
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp` — Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 19
 
 ## Images
 
 - `papers/2026_ExoplanetReviewPipeline/images/cover.webp` — Cover page
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Highlight figure
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Highlight figure
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Highlight figure
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Highlight figure · page 16
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Highlight figure · page 17
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Highlight figure · page 18
+- `papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp` — Highlight figure · page 19
 
 ## Structured
 
@@ -41,6 +43,6 @@ Code: https://github.com/docxology/template_advanced_literature_review
 | Domain | Computational |
 | Type | Paper |
 | Keywords | literature review; evidence provenance; exoplanet atmospheres; reproducible research; synthetic data |
-| Findings | The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.; All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage.; The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.; Phase provenance is preserved across search, filtering, and analysis, allowing later phases to validate or extend earlier-phase findings. |
-| Methods | Configurable multi-phase literature-review pipeline with phase-aware — Configurable multi-phase literature-review pipeline with phase-aware retrieval and preserved provenance, demonstrated on a tracked synthetic exoplanet-atmosphere corpus.; Three search phases—broad foundation (2010 onward), JWST-focused (2020 — Three search phases—broad foundation (2010 onward), JWST-focused (2020 onward), and molecular-detection (2015 onward)—with deterministic year, venue, and citation filters plus optional LLM-based abstract filtering and cross-phase validation.; Downstream stages for deduplication, bibliometrics, text analytics — Downstream stages for deduplication, bibliometrics, text analytics, embeddings and topics, knowledge-graph extraction, and reproducibility scoring, followed by manuscript generation.; Offline replay regenerates the analysis, figures, and paper — Offline replay regenerates the analysis, figures, and paper from the committed corpus without retrieval or model providers; a pinned verifier checks retained outputs. |
+| Findings | The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.; Phase 3 retained 29 records under five configured molecule-oriented query groups (H2O, CO2, CH4, H2S, Na/K), a retrieval design that does not assert species prevalence or a scientific trend.; Observational Methods is the largest configured subfield at 51.4% of the classified corpus.; The retained corpus forms a citation network of 132 relationships across 70 papers, with 2.73% density. |
+| Methods | Three-phase progressive search architecture — Organizes retrieval into ordered foundation, JWST, and molecular-detection phases that share de-duplication and cross-phase citation validation while progressively narrowing coverage.; Multi-engine retrieval with canonical identifier de-duplication — Dispatches configured queries to arXiv, OpenAlex, Semantic Scholar, and Crossref adapters, then reconciles records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > normalized-title digest.; Deterministic relevance and year screening with optional LLM filters — Drops records whose title and abstract contain none of the configured relevance keywords, treats an empty keyword list as no filter, applies configured year bounds, and allows optional LLM classification by phase.; Offline deterministic fixture replay — Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers. |
 | Related software | template_advanced_literature_review |

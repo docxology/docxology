@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "2024_NeuronalPacketsThoughtseeds.pdf",
+    "url": "https://arxiv.org/pdf/2408.15982",
+    "bytes": 1432392,
+    "sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
+    "pages": 48,
+    "text_sha256": "a760eeb07f60c82c727c25c59c2bc8bd7799f75a70d6d983ef35e6a5f9bc1aac",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the catalogued DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "a760eeb07f60c82c727c25c59c2bc8bd7799f75a70d6d983ef35e6a5f9bc1aac",
+    "source_pdf_sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
+    "tool": "PyMuPDF",
+    "method": "All 48 pages extracted in order with page markers."
+  },
+  "registry_observation": {
+    "doi": "10.48550/arXiv.2408.15982",
+    "title": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
+    "license": "arXiv nonexclusive-distrib 1.0",
+    "observed": "2026-12-14"
+  },
+  "rights_observation": {
+    "status": "verified_public_copy",
+    "license": "arXiv nonexclusive-distrib 1.0",
+    "note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the catalogued DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed.",
+    "observed": "2026-12-14"
+  }
+}

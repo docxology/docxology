@@ -5780,11 +5780,11 @@
       "status": "doi_document_verified",
       "source_authority": "deposited_pdf_title_page",
       "source": "papers/2026_ObserversAllYouNeed/full_text.md",
-      "source_sha256": "0e588a7706b155ae3e7cd4d503c10dcd8be9f81290a51143c01f56d0efd2945c",
-      "evidence": "Bernhard Mueller 1∗ Mario Poneder Alexander Osika 2 Kai Xue Ben Cassie\nPeter Nguyen Daniel Ari Friedman 3,4",
-      "source_pdf_sha256": "d88de3b37c7686d894a7a4e4ed731358f310888c00e9f4a33e6db824889dde68",
+      "source_sha256": "b105a28cad1d09044102ff3c161d7bee5b349784a4ecc9506ba4d7e0b47dfda0",
+      "evidence": "Bernhard Mueller1∗\nMario Poneder\nAlexander Osika2\nKai Xue\nBen Cassie\nPeter Nguyen\nDaniel Ari Friedman3,4",
+      "source_pdf_sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
       "source_evidence": "papers/2026_ObserversAllYouNeed/source_evidence.json",
-      "source_evidence_sha256": "80c92c32b572df8c0d322c22e9f61233fe6a6d20919462980fcb091e1d10a6f9",
+      "source_evidence_sha256": "e2d64132c178559968482a8e708e15c6efe77f48e23c65c61f86e7141a97de12",
       "source_record_id": "23719196",
       "registry_baseline": {
         "record_id": "23719196",
@@ -5831,8 +5831,8 @@
         "record_json_sha256": "f44d68e5a9fde6f481bec81a8ea8f5c6372d61a46bd138185f7e22a3b8874f62"
       },
       "document_baseline": {
-        "release": "r2054",
-        "date": "2026-10-26",
+        "release": "r2065",
+        "date": "2026-11-11",
         "byline": [
           "Mueller, Bernhard",
           "Poneder, Mario",
@@ -5842,7 +5842,8 @@
           "Nguyen, Peter",
           "Friedman, Daniel Ari"
         ],
-        "note": "Deposited PDF title-page byline in document order. The registry puts Friedman fourth and abbreviates his given names; the PDF puts Daniel Ari Friedman seventh. Raw registry creators and discrepancy are retained in source_evidence.json."
+        "license": "CC-BY-NC-SA-4.0",
+        "note": "Recovered r2065 GitHub release title-page byline in document order; Friedman is seventh. Bound to the work record after the retired Zenodo duplicate."
       },
       "authors": [
         {
@@ -5879,7 +5880,7 @@
       "review": {
         "reviewed_at": "2026-11-05T03:21:46Z",
         "reviewed_by": "Codex docs_review",
-        "reason": "Use the exact deposited r2054 PDF title-page byline in document order for this catalogued manuscript. The retained registry places Friedman fourth and calls him Daniel; the PDF places Daniel Ari Friedman seventh. Preserve both observations, the document date 2026-10-26 and deposit date 2026-10-28, the unspecified deposit version, the version/concept DOI relationship, and the observed ORCIDs. This override does not establish authorship for any other record, version or paper."
+        "reason": "Bind the current bibliography title and recovered r2065 release title page to the work record; preserve the retired r2054/r2065 Zenodo history in source_evidence.json."
       },
       "source_evidence_projection": {
         "policy": "public-owned-repositories-v1",

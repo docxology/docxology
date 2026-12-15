@@ -130,7 +130,7 @@
   "license_evidence": {
     "accepted_manuscript_license": "CC-BY-NC-ND-4.0",
     "publisher_article": "Publisher copyright; no redistribution permission inferred.",
-    "decision": "Link the green open-access accepted manuscript; do not commit a local PDF or extracted text."
+    "decision": "Host the green open-access accepted manuscript with attribution; it preserves only Kirshner’s entry, not the full publisher feature."
   },
   "source": "Publisher DOI and UNSW green open-access accepted manuscript; remote link only",
   "checked_at": "2026-12-10T00:00:00Z",
@@ -151,8 +151,11 @@
       "evidence": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/146cee92-e7f6-4112-8994-1efd48a49b94/content"
     }
   ],
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "pdf_status": "partial_open_pdf",
+  "pdf_file": "UNSWorks_DefiningEvents_2020_accepted.pdf",
+  "pages": 2,
+  "pdf_sha256": "2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60",
+  "pdf_access_note": "Downloaded 2026-12-14 from the UNSW Sydney UNSWorks green OA bitstream https://unsworks.unsw.edu.au/server/api/core/bitstreams/146cee92-e7f6-4112-8994-1efd48a49b94/content (record https://hdl.handle.net/1959.4/unsworks_73889), the location Unpaywall and OpenAlex report as CC BY-NC-ND 4.0. The 2-page accepted manuscript carries the article title, DOI 10.1126/science.abg0904, Science 371(6524) pp. 22-24, and the CC BY-NC-ND 4.0 license URL, with title and DOI match confirmed; it preserves only Samuel Nathan Kirshner's tourbivalence contribution, not the complete three-page multi-author feature. 2 pages; SHA-256 2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60.",
   "content_completion": {
     "status": "verified",
     "source": "external",
@@ -161,5 +164,6 @@
       "https://doi.org/10.1126/science.abg0904"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "license": "CC-BY-NC-ND-4.0 (accepted manuscript)"
 }

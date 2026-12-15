@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T00:17:08Z",
   "links": {
     "codebase": null,
-    "full_text": null,
+    "full_text": "https://docxology.github.io/media/papers/2026_RecognizingMindWandering/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_RecognizingMindWandering",
-    "pdf": null,
-    "pdf_source": null,
+    "pdf": "https://docxology.github.io/media/papers/2026_RecognizingMindWandering/2026_RecognizingMindWandering.pdf",
+    "pdf_source": "local",
     "software_page": null,
     "work_page": "https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html"
   },
@@ -13,8 +13,7 @@
     "attachments": [
       "papers/2026_RecognizingMindWandering/images/cover.webp",
       "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
-      "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
-      "papers/2026_RecognizingMindWandering/images/highlight-3.webp"
+      "papers/2026_RecognizingMindWandering/images/highlight-2.webp"
     ],
     "cover": {
       "alt": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
@@ -23,22 +22,16 @@
     },
     "highlights": [
       {
-        "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-        "caption": "Highlight figure",
+        "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13",
+        "caption": "Highlight figure · page 13",
         "path": "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
-        "source_page": null
+        "source_page": 13
       },
       {
-        "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-        "caption": "Highlight figure",
+        "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13",
+        "caption": "Highlight figure · page 13",
         "path": "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-        "caption": "Highlight figure",
-        "path": "papers/2026_RecognizingMindWandering/images/highlight-3.webp",
-        "source_page": null
+        "source_page": 13
       }
     ]
   },
@@ -46,9 +39,8 @@
   "social": {
     "alt_text": {
       "papers/2026_RecognizingMindWandering/images/cover.webp": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-      "papers/2026_RecognizingMindWandering/images/highlight-1.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-      "papers/2026_RecognizingMindWandering/images/highlight-2.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-      "papers/2026_RecognizingMindWandering/images/highlight-3.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation"
+      "papers/2026_RecognizingMindWandering/images/highlight-1.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13",
+      "papers/2026_RecognizingMindWandering/images/highlight-2.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13"
     },
     "hashtags": [
       "#ActiveInference",
@@ -56,7 +48,7 @@
       "#MindWandering",
       "#MetaAwareness"
     ],
-    "implications": "Implication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.",
+    "implications": "Implication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Recognizing%20Mind%20Wandering%3A%20A%20Computational%20Phenomenology%20of%20Focused-Attention%20Meditation%0A%0AThis%20preprint%20models%20how%20attention%20can%20recover%20from%20mind%20wandering%20during%20focused-attention%20meditation.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html",
@@ -64,21 +56,21 @@
     },
     "platforms": {
       "bluesky": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation.\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
-      "linkedin": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+      "linkedin": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
       "mastodon": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
       "x": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention…\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html"
     },
-    "post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+    "post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
     "short_post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation.\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
     "summary": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath."
   },
   "structured": {
     "domain_name": "Active Inference",
     "findings": [
-      "Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.",
-      "Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.",
-      "Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.",
-      "Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse."
+      "Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.",
+      "Recognition during established mind wandering remained intermittent: the share of complete episodes with no recognition onset after the first 3 s was 0.59 (expert) and 0.44 (novice), and the 90th-percentile longest unrecognized stretch was 19.2 and 31.4 s.",
+      "Recognition releases stabilization of the current regime and lets the Meta Awareness policy depart from the learned return habit.",
+      "The model separates access to distracting content, monitoring of attention, and recognition of a lapse, showing that awareness of wandering can change its regulation without immediately ending it."
     ],
     "keywords": [
       "Active Inference",
@@ -87,9 +79,10 @@
       "meta-awareness"
     ],
     "methods": [
-      "Computational phenomenology combining Buddhist analyses of mind and — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.",
-      "Three-layer architecture in which thoughtseeds are inferred from — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.",
-      "A separate graded monitor supports discrete recognition of — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks."
+      "Three-layer active-inference-inspired simulation architecture — Combines a physiological generative process over seven large-scale brain networks, inference of thoughtseed contents, and a capacity-limited workspace with monitoring, detection, and a return policy.",
+      "Semi-Markov regimes and switching Ornstein–Uhlenbeck network dynamics — Treats Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention as controlled explicit-duration regimes with Gamma dwell times and phenotype-specific transition tables, while seven network activations follow a switching multivariate OU process.",
+      "Switching Kalman filter for thoughtseed and regime inference — L2 infers the regime belief and five thoughtseed activations from network activity with a switching Kalman filter and a learned linear decoder, passing corrected activations to the workspace.",
+      "Graded monitoring, discrete detection, and precision-weighted return policy — A graded monitoring-clarity signal and lapse belief feed a detection rule with a departure-evidence flag; recognition then releases broadcast stabilization and weights a habit-versus-score return policy."
     ],
     "related_software": [],
     "type": "Paper"

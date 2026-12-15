@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html) | — | — | [DOI](https://doi.org/10.1126/science.abg0904) |
+| [Work page](https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html) | [PDF](https://docxology.github.io/media/papers/2021_DefiningEvents/UNSWorks_DefiningEvents_2020_accepted.pdf) | — | [DOI](https://doi.org/10.1126/science.abg0904) |
 
 ## Post
 
@@ -21,16 +21,10 @@ Paper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsig
 ## Alt text
 
 - `papers/2021_DefiningEvents/images/cover.webp` — Cover page of Defining events: 2020 in hindsight
-- `papers/2021_DefiningEvents/images/highlight-1.webp` — Figure from Defining events: 2020 in hindsight
-- `papers/2021_DefiningEvents/images/highlight-2.webp` — Figure from Defining events: 2020 in hindsight
-- `papers/2021_DefiningEvents/images/highlight-3.webp` — Figure from Defining events: 2020 in hindsight
 
 ## Images
 
 - `papers/2021_DefiningEvents/images/cover.webp` — Cover page
-- `papers/2021_DefiningEvents/images/highlight-1.webp` — Highlight figure
-- `papers/2021_DefiningEvents/images/highlight-2.webp` — Highlight figure
-- `papers/2021_DefiningEvents/images/highlight-3.webp` — Highlight figure
 
 ## Structured
 

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T00:17:08Z",
   "links": {
     "codebase": null,
-    "full_text": null,
+    "full_text": "https://docxology.github.io/media/papers/2024_NeuronalPacketsThoughtseeds/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_NeuronalPacketsThoughtseeds",
-    "pdf": null,
-    "pdf_source": null,
+    "pdf": "https://docxology.github.io/media/papers/2024_NeuronalPacketsThoughtseeds/2024_NeuronalPacketsThoughtseeds.pdf",
+    "pdf_source": "local",
     "software_page": null,
     "work_page": "https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html"
   },
@@ -14,7 +14,8 @@
       "papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp",
       "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp",
       "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp",
-      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp"
+      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp",
+      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp"
     ],
     "cover": {
       "alt": "Cover page of From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
@@ -23,22 +24,28 @@
     },
     "highlights": [
       {
-        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-        "caption": "Highlight figure",
+        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 7",
+        "caption": "Highlight figure · page 7",
         "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp",
-        "source_page": null
+        "source_page": 7
       },
       {
-        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-        "caption": "Highlight figure",
+        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 9",
+        "caption": "Highlight figure · page 9",
         "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp",
-        "source_page": null
+        "source_page": 9
       },
       {
-        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-        "caption": "Highlight figure",
+        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 13",
+        "caption": "Highlight figure · page 13",
         "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp",
-        "source_page": null
+        "source_page": 13
+      },
+      {
+        "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 31",
+        "caption": "Highlight figure · page 31",
+        "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp",
+        "source_page": 31
       }
     ]
   },
@@ -46,9 +53,10 @@
   "social": {
     "alt_text": {
       "papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp": "Cover page of From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace"
+      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 7",
+      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 9",
+      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 13",
+      "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 31"
     },
     "hashtags": [
       "#ActiveInference",
@@ -56,7 +64,7 @@
       "#NeuronalPackets",
       "#GlobalWorkspace"
     ],
-    "implications": "Implication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.",
+    "implications": "Implication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=From%20Neuronal%20Packets%20to%20Thoughtseeds%3A%20A%20Hierarchical%20Model%20of%20Embodied%20Cognition%20in%20the%20Global%20Workspace%0A%0ALink-only%20catalog%20record%20for%20the%202024%20arXiv%20preprint%20%28arXiv%3A2408.15982%2C%20v2%20dated%202024-10-17%29%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FromNeuronalPacketsThoughtseeds160.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FromNeuronalPacketsThoughtseeds160.html",
@@ -64,21 +72,21 @@
     },
     "platforms": {
       "bluesky": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17)…\n\nhttps://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
-      "linkedin": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
+      "linkedin": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
       "mastodon": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
       "x": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated…\n\nhttps://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html"
     },
-    "post": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
+    "post": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
     "short_post": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17)…\n\nhttps://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
     "summary": "Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework."
   },
   "structured": {
     "domain_name": "Active Inference",
     "findings": [
-      "Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.",
-      "Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.",
-      "Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.",
-      "Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms."
+      "The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.",
+      "A dominant thoughtseed is selected by cumulative expected-free-energy minimization and then shapes unitary conscious experience.",
+      "Thoughtseeds are proposed to revisit the cognitive landscape even when not required, contributing to mind-wandering.",
+      "Thoughtseed dynamics are inherently metastable, with rapid transitions that make core attractors representing stable knowledge or behaviors difficult to isolate empirically."
     ],
     "keywords": [
       "thoughtseeds",
@@ -87,9 +95,10 @@
       "Global Workspace"
     ],
     "methods": [
-      "Theoretical framework integrating evolutionary theory, neuronal — Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.",
-      "Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains — Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.",
-      "Formalizes thoughtseed dynamics with a mathematical framework grounded — Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,."
+      "Four-level hierarchical/heterarchical thoughtseed model — Defines Neuronal Packet Domains, Knowledge Domains, the Thoughtseed Network, and meta-cognition as nested Markov-blanketed levels whose interplay generates thoughtseeds.",
+      "Nested Markov blankets with reciprocal message passing — Treats NPs and superordinate ensembles as Markov-blanketed units, with lower-level blankets nested inside higher-level ones and top-down predictions balanced against bottom-up prediction errors.",
+      "Generative-model and free-energy formalism across levels — Formalizes state representations, generative models, and complexity/accuracy decompositions for NPs, SEs, KDs, and thoughtseeds, including agent-level GFE, VFE, and EFE.",
+      "Winner-take-all workspace selection with activation threshold — Models active thoughtseeds competing through cumulative expected-free-energy minimization, with a global activation threshold gating the active pool and a dominant thoughtseed shaping conscious content."
     ],
     "related_software": [],
     "type": "Paper"

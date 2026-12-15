@@ -47,26 +47,31 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Three-session Active Inference livestream (#051) on Isomura et",
-      "description": "The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.",
-      "evidence": "LS #051.0: Background and context. https://www.youtube.com/watch?v=ZASG-rtkXDk"
+      "name": "Analytical reverse-engineering of canonical network cost functions",
+      "description": "Derives a class of biologically plausible cost functions for two-layer recurrent rate-coding networks under three assumptions about activity, plasticity and delayed modulation.",
+      "evidence": "this work identifies a class of biologically plausible cost functions for two-layer recurrent neural networks, under an assumption that neural activity and plasticity minimise a common cost function (referred to as assumption 1)."
     },
     {
-      "name": "Solo slide walkthrough by Daniel Friedman with colour-coded",
-      "description": "In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.",
-      "evidence": "The black quotes are the direct quotes from the paper Bleu quotes quotes are related to perception, orange for action, complete class theorems and neural networks together in purple."
+      "name": "One-to-one correspondence between network cost and variational free energy",
+      "description": "Transforms variational free energy under a POMDP generative model into a form that matches the network cost function component by component.",
+      "evidence": "Figure 3 depicts the formal equivalence between the neural network cost function (Fig. 3, bottom) and variational free energy (Fig. 3, top)"
     },
     {
-      "name": "Discussion of the complete class theorem via external online resources",
-      "description": "Friedman introduces the complete class theorem using external blog/LessWrong posts, inviting others with more expertise to contribute.",
-      "evidence": "One eformalism that I had no familiarity with before this paper and associated readings and conversations with Ali was the Complete Class Theorem."
+      "name": "Maze-task simulations of delayed-reward learning",
+      "description": "Runs canonical networks as agents in discrete mazes with action and learning phases, in which risk-dependent modulation updates policy synapses.",
+      "evidence": "Here, we demonstrate the performance of canonical neural networks using maze tasks—as an example of a delayed reward task."
+    },
+    {
+      "name": "Bayesian estimation of implicit priors and network reconstruction",
+      "description": "Estimates threshold-encoded priors from simulated neural activity, then reconstructs the network to predict learning in previously unseen mazes.",
+      "evidence": "Using this approach, we estimated implicit prior E—which is encoded by ψ—from sequences of neural activity generated from the synthetic neural networks used in the simulations reported in Fig. 4."
     }
   ],
   "key_findings": [
-    "As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.",
-    "Friedman relays the paper's corollary of the complete class theorem: any neural network minimizing a cost function can be viewed as variational Bayesian inference under some priors.",
-    "Quoted from the paper: a network of rate coding models with sigmoid activation formally corresponds to a class of POMDP models.",
-    "The paper's maze-task simulations are described as supporting the proposition, and the implicit prior was estimated from simulated neural activity as a good approximation to the true value."
+    "A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
+    "Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.",
+    "Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.",
+    "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour."
   ],
   "related_papers": [
     "2018_WoodliceAndMen",
@@ -76,21 +81,24 @@
   "artifact_doi": "10.5281/zenodo.7400536",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.7400536",
   "key_findings_evidence": [
-    "The present work addresses these issues by demonstrating that a class of canonical neural networks of rate coding models is functioning as and thus universally characterized in terms of variational bayesian inference under a particular but generic form of the generative model.",
-    "Any neural network minimizing a class function can be viewed as performing variational Bayesian inference under some prior beliefs.",
-    "Remarkably, a network of rate coding models with sigmoid activation function formally corresponds to a class of POMDP models, which provide an analytically trackable example of the present equivalents.",
-    "we estimated implicit prior E, which is encoded by PSI from sequences of neural activity generated from the synthetic neural networks used in the simulations reported in figure four. We confirmed that this estimator was a good approximation to the true e."
+    "The present work addresses these issues by demonstrating that a class of canonical neural networks of rate coding models is functioning as—and thus universally characterised in terms of—variational Bayesian inference, under a particular but generic form of the generative model.",
+    "This equivalence indicates that the delayed modulation of Hebbian plasticity—accompanied with adaptation of firing thresholds —is a sufficient neuronal substrate to attain Bayes optimal inference and control.",
+    "These results indicate that delayed modulation is essential to enable canonical neural networks to solve delayed reward tasks.",
+    "The resulting cost function could predict subsequent learning of behaviours within previously unexperienced, randomly generated mazes—without observing neural activity and behaviour (Fig. 5b)."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
-    "work_kind": "presentation/transcript",
+    "date": "2026-12-14",
+    "work_kind": "journal article",
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "Livestream transcript (auto-transcribed, with errors). Only session #051.0 (Friedman solo) has transcript text; #051.1 and #051.2 appear only as chapter lists. Findings are the Isomura, Shimazaki & Friston paper's claims as read/relayed by Friedman, not original results of this work.",
-    "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
+    "notes": "full_text.md is the 15-page published Communications Biology article (DOI 10.1038/s42003-021-02994-2) extracted from 2022_CanonicalNeuralNetworks.pdf; methods and findings describe this edition, not the Zenodo livestream transcript.",
+    "reviewed": "2026-12-14 rewrite against the PDF edition; every quote verified as an exact normalized substring of full_text.md"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "pdf_status": "current",
+  "pdf_file": "2022_CanonicalNeuralNetworks.pdf",
+  "pages": 15,
+  "pdf_sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
+  "pdf_access_note": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the catalogued title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2.",
   "content_completion": {
     "status": "verified",
     "source": "full_text",
@@ -98,5 +106,6 @@
       "papers/2022_CanonicalNeuralNetworks/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "license": "CC-BY-4.0"
 }

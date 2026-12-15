@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "2026_RecognizingMindWandering.pdf",
+    "url": "https://arxiv.org/pdf/2607.14833",
+    "bytes": 2902113,
+    "sha256": "106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
+    "pages": 47,
+    "text_sha256": "f3285a78742acc9ba5dfa1eaca0557e0d08d1943d6538ff1b3e6fb40487abf71",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2607.14833 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 47 pages). Page 1 title and authors Kavi, Friedman and Patow match the catalogued DOI 10.48550/arXiv.2607.14833; no separate journal version was identified."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "f3285a78742acc9ba5dfa1eaca0557e0d08d1943d6538ff1b3e6fb40487abf71",
+    "source_pdf_sha256": "106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
+    "tool": "PyMuPDF",
+    "method": "All 47 pages extracted in order with page markers."
+  },
+  "registry_observation": {
+    "doi": "10.48550/arXiv.2607.14833",
+    "title": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
+    "license": "arXiv nonexclusive-distrib 1.0",
+    "observed": "2026-12-14"
+  },
+  "rights_observation": {
+    "status": "verified_public_copy",
+    "license": "arXiv nonexclusive-distrib 1.0",
+    "note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2607.14833 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 47 pages). Page 1 title and authors Kavi, Friedman and Patow match the catalogued DOI 10.48550/arXiv.2607.14833; no separate journal version was identified.",
+    "observed": "2026-12-14"
+  }
+}

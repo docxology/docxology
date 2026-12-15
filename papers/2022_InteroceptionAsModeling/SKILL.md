@@ -21,19 +21,19 @@ This work addresses topics in **Active Inference**: interoception, allostasis, s
 
 Primary methods and techniques applied in this work:
 
-- **Transcripts of ActInf Livestream #050 sessions (50.0, 50.1, 50.2)** — Records three Active Inference Institute livestream discussions (Oct-Nov 2022) of the Biological Psychology paper 'Interoception as modeling, allostasis as control'.
-- **Background walkthrough by Friedman and Tickles (50.0)** — In 50.0 the hosts reviewed the paper's big questions, aims, abstract and roadmap before later sessions with authors.
-- **Author slide presentation by Eli Sennesh with Jordan Theriault (50.1)** — Paper co-authors presented the model (Section 4: allostasis as stochastic optimal control) and took questions from participants.
+- **Control-theoretic synthesis across physiology, motor control and decision making** — Reviews control theory's applications to physiology, motor control and decision making, and relates them to allostatic regulation as a control problem.
+- **Capacity curves formalised as probability densities** — Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.
+- **Log-density objective functions for allostatic control** — Uses the logarithm of the capacity-curve density as an objective function, with maxima at operating points and slopes set by tolerance.
+- **Trajectory-tracking stochastic optimal control (APIC)** — Sketches the Allostatic Path-Integral Control model as a path-integral stochastic optimal control problem over a hierarchical generative model.
 
 ## Key Findings
 
 Core contributions and results:
 
-- As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.
-- Sennesh says the motivation was that real biological prior preferences cannot be fixed, raising how much must be learned over development rather than built in.
-- Sennesh summarizes that the model yields a notion of affordance competition via forward simulations of trajectories evaluated over time.
-- Sennesh states that normalizing to probability densities gives a common currency, so the model needs no separate reward currency.
-- Sennesh notes whether interoception is predictively coded below the neck remains an open empirical question.
+- Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.
+- Physiological responsiveness is optimal at the operating point of a capacity curve, where the tangent line has maximal slope.
+- A capacity curve can be read as a probability density whose height represents relative responsiveness to perturbation, not the frequency of events.
+- The APIC model uses a hierarchical generative model that captures multiple timescales and reference distributions at each level.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
@@ -48,7 +48,7 @@ Methods and findings are summarized from the full text; each item is backed by a
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.7400708
-- PDF SHA-256: Not recorded
+- PDF SHA-256: 981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d
 - Pairing confidence: unknown
 - Last checked: 2026-05-30T18:56:25Z
 - Artifact DOI: 10.5281/zenodo.7400709

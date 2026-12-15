@@ -64,7 +64,10 @@
     }
   ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work.",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "No legally open copy found. The essay has no standalone DOI: Crossref lists only 10.1126/science.aag1520 for Science 352(6288) pp. 886-889, and title searches in Crossref, OpenAlex and Semantic Scholar return no separate record. It is one titled response within that compiled Science Letter, which Unpaywall reports as closed (https://api.unpaywall.org/v2/10.1126/science.aag1520). Checked the publisher digital-issue page https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24 (page-flip reader, no PDF), the author works page https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html (no PDF or full-text link), and Europe PMC (no record). Nothing was committed.",
   "content_completion": {
     "status": "verified",
     "source": "metadata",
