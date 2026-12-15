@@ -6,6 +6,7 @@ tags: ["methods-paper", "domain-specific-language", "controlled-methods", "deter
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *A Domain Language for Specifying Controlled Methods*. Zenodo."
 doi: "10.5281/zenodo.21086548"
+artifact_doi: "10.5281/zenodo.24987655"
 ---
 
 # A Domain Language for Specifying Controlled Methods
@@ -24,7 +25,7 @@ Primary methods and techniques applied in this work:
 - **Dimensional-safety unit system (Quantity/Dimension)** — Each quantity resolves to a controlled unit table and combining quantities of different dimensions raises an error at construction rather than at the bench.
 - **Four staged validation gates with short-circuit** — Structural, semantic, plan (acyclicity) and target-compatibility gates run in fixed order, returning early if the first two fail.
 - **Deterministic compilation via Kahn's algorithm and SHA-256 plan hash** — Validated steps are topologically scheduled with an explicit ascending step_id tie-break and the canonical JSON plan is hashed with SHA-256.
-- **Two worked example methods and zero-mock test suite** — Demonstrates the DSL on a wet-lab PBS preparation and an automated sensor-calibration sweep, tested without mocks under a 90% coverage gate.
+- **Two worked procedures** — Compares a manual bench preparation with a sensor calibration that combines automation and human sign-off.
 
 ## Key Findings
 
@@ -34,7 +35,7 @@ Core contributions and results:
 - Live recompilation of each example method produced identical plan hashes, and a 3-record demonstration provenance hash-chain verified.
 - The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.
 - Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.
-- The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain.
+- Sensor calibration used the existing vocabulary without introducing a new step kind or execution target.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
@@ -52,6 +53,7 @@ Verification points for this work:
 - PDF SHA-256: 692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667
 - Pairing confidence: strong
 - Last checked: 2026-12-15T13:39:36Z
+- Artifact DOI: 10.5281/zenodo.24987655
 
 ## Prerequisites
 

@@ -1,8 +1,8 @@
 <!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
 
-# AGENTS.md — The Violet Line: A Consent Ledger of Affected Parties
+# AGENTS.md — Violet Line: Reviewing Records of Affected-Party Consent
 
-**Paper**: The Violet Line: A Consent Ledger of Affected Parties (2026)
+**Paper**: Violet Line: Reviewing Records of Affected-Party Consent (2026)
 **Domain**: Active Inference
 **Authors**: Daniel Ari Friedman
 
@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Per-project consent ledger with four recorded states, Staged, fail-closed intake with set-aside codes, Tag-matched rule registry producing three verdicts
-- Identifies findings: In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred., Empty, fully set-aside, or unscorable inputs return UNACCOUNTED with a note rather than raising an exception or a fabricated value., No verdict, including ACCOUNTED, grants or implies permission; it describes ledger coverage only.
+- Extracts methods: Dated review of a project dossier, Worked comparisons
+- Identifies findings: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED., In the October 19 review, the evaluator sets aside a withdrawal dated October 20 and returns ACCOUNTED., The verdict describes documentation coverage. It cannot grant permission.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
@@ -26,7 +26,7 @@
 - Maintains prerequisite knowledge mapping
 
 ### 🔗 INTEGRATOR
-- Connects The Violet Line: A Consent Ledger of Affected Parties to related works in the bibliography
+- Connects Violet Line: Reviewing Records of Affected-Party Consent to related works in the bibliography
 - Maps paper-to-software relationships
 - Updates cross-domain connections
 

@@ -397,7 +397,7 @@ def test_summary_prefers_short_complete_description_then_abstract():
     assert "Fifth sentence" not in summary
 
     neutral = build_summary("Bare Work", "Other", {}, {})
-    assert neutral == "Bare Work is catalogued in the Other domain."
+    assert neutral == "Bare Work is cataloged in the Other domain."
 
 
 def test_summary_drops_an_incomplete_abstract_tail():

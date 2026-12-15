@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 258. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 259. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -14,7 +14,7 @@ Audited works: 258. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 55 |
+| no_selected_local_pdf | 56 |
 | pdf_directory_differs_from_abstract | 198 |
 | pdf_exceeds_byte_limit | 43 |
 
@@ -130,7 +130,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Commentary: Portuguese crypto-Jews: the genetic heritage of a complex history](../works/Friedman2015CommentaryPortugueseCryptoJews106.html) | individual work | 167379 | pdf_directory_differs_from_abstract |
 | [Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?](../works/Friedman2015CouldEhrlichialInfectionCause107.html) | individual work | 224816 | pdf_directory_differs_from_abstract |
 | [Large-Scale Coding Sequence Change Underlies the Evolution of Postdevelopmental Novelty in Honey Bees](../works/Friedman2015LargeScaleCodingSequence108.html) | individual work | 537373 | pdf_directory_differs_from_abstract |
-| [Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology](../works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html) | individual work | 5889924 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
+| [Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology](../works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html) | individual work | 11550347 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring](../works/Friedman2026LivingMetaAnalysisArchitecture110.html) | individual work | 3137760 | pdf_directory_differs_from_abstract |
 | [Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences](../works/Friedman2026DynamicAttentionalAgentsFocused111.html) | individual work | — | no_selected_local_pdf |
 | [Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case](../works/Friedman2026CognitiveDiagramsReviewingCategorical112.html) | individual work | — | no_selected_local_pdf |
@@ -220,7 +220,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer](../works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html) | individual work | 2985331 | pdf_directory_differs_from_abstract |
 | [Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings](../works/Friedman2026ActiveInferencePowerSuite199.html) | individual work | 11205677 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [The Witness Register: Co-Registration Without Aggregation](../works/Friedman2026WitnessRegisterCoRegistration200.html) | individual work | — | no_selected_local_pdf |
-| [The Line Set: Holding Instruments Apart](../works/Friedman2026LineSetHoldingInstruments201.html) | individual work | — | no_selected_local_pdf |
+| [The Line Set: The Collected Volume](../works/Friedman2026LineSetHoldingInstruments201.html) | individual work | — | no_selected_local_pdf |
 | [White Line: A Typed Ledger for the Edge of the Claim](../works/Friedman2026WhiteLineTypedLedger202.html) | individual work | 4173908 | pdf_directory_differs_from_abstract |
 | [Personal Red Lines for Development](../works/Friedman2026PersonalRedLinesDevelopment203.html) | individual work | 6211544 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Golden Line: Toward What Matters](../works/Friedman2026GoldenLineTowardWhat204.html) | individual work | — | no_selected_local_pdf |
@@ -241,7 +241,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation](../works/Friedman2026JevPracticeComposablePython219.html) | individual work | 1829991 | pdf_directory_differs_from_abstract |
 | [Green Line: a capacity-under-development instrument](../works/Friedman2026GreenLineCapacityUnder220.html) | individual work | 102039 | pdf_directory_differs_from_abstract |
 | [The Blue Line: A Stewardship Instrument for Maintained Commitments](../works/Friedman2026BlueLineStewardshipInstrument221.html) | individual work | 82677 | pdf_directory_differs_from_abstract |
-| [The Violet Line: A Consent Ledger of Affected Parties](../works/Friedman2026VioletLineConsentLedger222.html) | individual work | 405688 | pdf_directory_differs_from_abstract |
+| [Violet Line: Reviewing Records of Affected-Party Consent](../works/Friedman2026VioletLineConsentLedger222.html) | individual work | 405688 | pdf_directory_differs_from_abstract |
 | [The Silver Line: A Memory-and-Succession Instrument](../works/Friedman2026SilverLineMemorySuccession223.html) | individual work | 83420 | pdf_directory_differs_from_abstract |
 | [Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference](../works/Friedman2026CoordinatingFieldCaseEcosystem224.html) | individual work | 1071578 | pdf_directory_differs_from_abstract |
 | [Active Inference -- A Synthetic Overview](../works/Friedman2026ActiveInferenceSyntheticOverview225.html) | individual work | 3776345 | pdf_directory_differs_from_abstract |
@@ -282,3 +282,4 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](../works/Friedman2026RecognizingMindWanderingComputational260.html) | individual work | 2902113 | pdf_directory_differs_from_abstract |
 | [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](../works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | individual work | 5745656 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions](../works/Friedman2026LeanScriptureFiveLayer262.html) | individual work | — | no_selected_local_pdf |
+| [Active Inference Skills](../works/Friedman2026ActiveInferenceSkills263.html) | individual work | — | no_selected_local_pdf |

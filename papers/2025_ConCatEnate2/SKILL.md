@@ -30,7 +30,7 @@ Primary methods and techniques applied in this work:
 
 Core contributions and results:
 
-- The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.
+- The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.
 - The authors state the methods are currently handwritten and optimization is still in progress.
 - The authors state they lack a consistent automated formula but believe they can produce a full behavior table for any requested video or activity.
 

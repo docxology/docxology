@@ -160,7 +160,7 @@ DOMAINS = [
             "OPH-FEP-Synergetics",
         ),
         learning_path=(
-            "Browse the curated visual archive on the <a href='art.html'>Visual Art Gallery</a> (940+ catalogued pen-and-ink drawings).",
+            "Browse the curated visual archive on the <a href='art.html'>Visual Art Gallery</a> (940+ cataloged pen-and-ink drawings).",
             "Follow the <a href='blake-pathway.html'>William Blake reading pathway</a> through the source texts and related studies.",
             "Browse the themed drawing collections: <a href='art-collections/sacred-geometry-kabbalistic-triangles.html'>Sacred Geometry &amp; Kabbalistic Triangles</a> and <a href='art-collections/americana-seals.html'>Americana &amp; Seals</a>, each with one page per artwork.",
             "Explore early blockchain history with <a href='art.html#curio-cards'>Curio Cards (Cards 24, 25, 26 — Complexity, Passion, Education; 2017)</a>.",

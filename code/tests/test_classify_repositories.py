@@ -64,7 +64,7 @@ def test_repository_classification_exposes_description_quality_and_review_contra
                 assert row["exclusion_reason"] == "fork_not_curated"
                 assert row["acknowledged_reason"] == "fork_not_curated"
             else:
-                assert row["exclusion_reason"] == "acknowledged_not_catalogued"
+                assert row["exclusion_reason"] == "acknowledged_not_cataloged"
     approved_forks = [
         row for row in rows if row["fork"] and row["review_status"] == "acknowledged"
     ]
@@ -73,7 +73,8 @@ def test_repository_classification_exposes_description_quality_and_review_contra
     assert payload["summary"]["primary_requires_review"] + payload["summary"][
         "acknowledged_excluded"
     ] + payload["summary"]["forks"] == len(rows)
-    assert payload["summary"]["uncatalogued"] == len(rows)
+    assert payload["schema_version"] == "1.5"
+    assert payload["summary"]["uncataloged"] == len(rows)
     assert payload["summary"]["missing_description"] + payload["summary"][
         "short_description"
     ] + payload["summary"]["substantive_description"] == len(rows)
@@ -135,7 +136,7 @@ def test_malformed_primary_exclusion_cannot_clear_the_review_queue():
     payload = {
         "schema_version": "1.4",
         "reasons": {
-            "profile_repo": "The profile repository is deliberately not catalogued."
+            "profile_repo": "The profile repository is deliberately not cataloged."
         },
         "exclusions": [
             {
@@ -248,7 +249,7 @@ def test_standing_policy_cannot_clear_a_primary_repository():
     """Forks are a policy class; a primary repository is always an individual call."""
     payload = {
         "schema_version": "1.4",
-        "reasons": {"profile_repo": "The profile repository is not catalogued."},
+        "reasons": {"profile_repo": "The profile repository is not cataloged."},
         "exclusions": [
             {
                 "full_name": "example/profile",
@@ -270,7 +271,7 @@ def test_standing_policy_cannot_clear_a_primary_repository():
         raise AssertionError("a primary repository was retired by standing policy")
 
 
-def test_a_catalogued_repository_never_asks_for_a_decision_again(
+def test_a_cataloged_repository_never_asks_for_a_decision_again(
     tmp_path: Path, monkeypatch
 ):
     """A promotion must clear the queue row without waiting for a network refresh.
@@ -296,7 +297,7 @@ def test_a_catalogued_repository_never_asks_for_a_decision_again(
                         "fork": False,
                         "archived": False,
                         "private": False,
-                        "description": "Catalogued after the inventory snapshot was taken.",
+                        "description": "Cataloged after the inventory snapshot was taken.",
                         "topics": [],
                         # Stale: the snapshot predates the catalog promotion.
                         "curated": False,

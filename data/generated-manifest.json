@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:29:42Z",
+  "generated_at": "2026-12-15T22:57:05Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -522,7 +522,7 @@
       "sources": [
         "Zenodo Records API",
         "docs/operations/publication-sync.md",
-        "code/orchestrators/check_zenodo_uncatalogued.py"
+        "code/orchestrators/check_zenodo_uncataloged.py"
       ],
       "command": "manual curation; follow docs/operations/publication-sync.md#zenodo-only-publications"
     },
@@ -594,6 +594,7 @@
         "papers/*/source_evidence.json",
         "papers/*/*.[pP][dD][fF]",
         "papers/*/images/*",
+        "papers/*/social/images/manifest.json",
         ".gitignore",
         "code/orchestrators/build_work_pages.py",
         "code/src/paper_artifacts.py",
@@ -814,6 +815,7 @@
         "papers/*/source_evidence.json",
         "papers/*/*.[pP][dD][fF]",
         "papers/*/images/*",
+        "papers/*/social/images/manifest.json",
         ".gitignore",
         "code/orchestrators/build_paper_pages.py",
         "code/src/paper_artifacts.py",
@@ -946,7 +948,7 @@
     {
       "name": "Public source snapshot",
       "outputs": [
-        "reports/public_source_snapshot_2026-12-13.json"
+        "reports/public_source_snapshot_2026-12-15.json"
       ],
       "sources": [
         "GitHub, ORCID, PubMed, Europe PMC, Crossref, Zenodo public APIs"
@@ -956,7 +958,7 @@
     {
       "name": "Public source inventory",
       "outputs": [
-        "reports/public_source_inventory_2026-12-11.json"
+        "reports/public_source_inventory_2026-12-15.json"
       ],
       "sources": [
         "ORCID, Crossref, PubMed, Europe PMC, Zenodo, Wikidata, Semantic Scholar, GitHub, AII pages"

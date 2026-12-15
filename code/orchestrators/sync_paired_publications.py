@@ -44,6 +44,8 @@ from docxology_tools.publication_pairing import (  # noqa: E402
     SyncAction,
     ZenodoRecord,
     canonical_pair_candidate_fingerprint,
+    decision_pair_candidate_fingerprint,
+    reviewed_pair_decision_index,
     find_publication_pairs,
     generated_timestamp,
     infer_domain,
@@ -62,6 +64,7 @@ from docxology_tools.publication_pairing import (  # noqa: E402
 )
 
 from docxology_tools.publication_pairing import is_software_record  # noqa: E402
+from docxology_tools.publication_pairing import current_pairing_report  # noqa: E402
 from docxology_tools.software_table import software_catalog_dois  # noqa: E402
 from docxology_tools.zenodo_pagination import fetch_zenodo_search  # noqa: E402
 from docxology_tools.biblio_table import bibliography_rows_from_lines  # noqa: E402
@@ -714,10 +717,19 @@ def classification_inputs(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         ledger = json.loads(
             (repo_root / PAIRED_PUBLICATION_DECISIONS).read_text(encoding="utf-8")
         )
+        # A superseded decision can refer to the very same dated report
+        # being rebuilt. Hash only sources still used by an active decision.
+        # The complete ledger (including the supersession) stays in the key.
+        active = reviewed_pair_decision_index(ledger)
         for group in ledger.get("groups", []):
-            for raw in (
-                group.get("raw_candidates", []) if isinstance(group, dict) else []
-            ):
+            if not isinstance(group, dict):
+                continue
+            for raw in group.get("raw_candidates", []):
+                fingerprint = decision_pair_candidate_fingerprint(raw, group)
+                if fingerprint is None or active.get(fingerprint, {}).get(
+                    "group_id"
+                ) != group.get("id"):
+                    continue
                 source = (
                     raw.get("source_report")
                     if isinstance(raw, dict) and not raw.get("edition_evidence")
@@ -926,7 +938,7 @@ def build_sync_actions(
                 else durable
             )
         if reviewed is not None:
-            folder = reviewed.get("folder") or resolved_folder(pair)[0]
+            folder = reviewed.get("folder", "")
         else:
             folder, release_title_folder, repo_title_folder = resolved_folder(pair)
             reviewed = (
@@ -944,7 +956,9 @@ def build_sync_actions(
             representation = reviewed.get("representation") or "manual decision"
             group_id = reviewed.get("group_id") or "decision log"
             reason = f"{group_id} records this pair as {representation}; do not create a duplicate bibliography row"
-            folder = reviewed.get("folder") or folder
+            # A reviewed archive may have no paper. Never publish a proposed
+            # intake name as an existing folder or cache it as a decision.
+            folder = reviewed.get("folder", "")
             if (
                 already_reviewed_entries is not None
                 and candidate_fingerprint is not None
@@ -970,7 +984,7 @@ def build_sync_actions(
             reason = (
                 "repository exclusion policy marks "
                 f"{pair.github_repo} as {excluded_repositories[pair.github_repo.casefold()]}; "
-                "review any new publication evidence before cataloguing"
+                "review any new publication evidence before cataloging"
             )
         elif pair.confidence != "strong":
             action_type = "needs_review"
@@ -985,7 +999,7 @@ def build_sync_actions(
             action_type = "update_existing"
             reason = "same title and GitHub repository already exist; update Zenodo version metadata"
         elif is_software_record(pair.record) and pair.doi.casefold() in software_dois:
-            action_type = "software_catalogued"
+            action_type = "software_cataloged"
             catalog = software_dois[pair.doi.casefold()]
             folder = catalog["paper_folder"]
             reason = (
@@ -1799,8 +1813,8 @@ def write_report(
             "zenodo_records": len(records),
             "pairs": len(pairs),
             "strong_pairs": sum(1 for pair in pairs if pair.confidence == "strong"),
-            "software_catalogued": sum(
-                1 for action in actions if action.action_type == "software_catalogued"
+            "software_cataloged": sum(
+                1 for action in actions if action.action_type == "software_cataloged"
             ),
             "already_reviewed": sum(
                 1 for action in actions if action.action_type == "already_reviewed"
@@ -1863,7 +1877,7 @@ def check_report(repo_root: Path = REPO_ROOT) -> None:
     path = latest_report(repo_root)
     if path is None:
         raise SystemExit("Missing paired publication report")
-    payload = json.loads(path.read_text(encoding="utf-8"))
+    payload = current_pairing_report(json.loads(path.read_text(encoding="utf-8")))
     if payload.get("source") != "GitHub Releases API + Zenodo Records API":
         raise SystemExit("Paired publication report has unexpected source")
     if "actions" not in payload or "pairs" not in payload or "counts" not in payload:
@@ -1897,7 +1911,7 @@ def check_report(repo_root: Path = REPO_ROOT) -> None:
         "update_existing",
         "needs_review",
         "already_reviewed",
-        "software_catalogued",
+        "software_cataloged",
     ):
         actual = sum(
             1
@@ -2254,7 +2268,7 @@ def main(argv: list[str] | None = None) -> int:
         f"{sum(1 for action in actions if action.action_type == 'update_existing')} updates, "
         f"{sum(1 for action in actions if action.action_type == 'needs_review')} needs review, "
         f"{sum(1 for action in actions if action.action_type == 'already_reviewed')} already reviewed, "
-        f"{sum(1 for action in actions if action.action_type == 'software_catalogued')} software catalogued"
+        f"{sum(1 for action in actions if action.action_type == 'software_cataloged')} software cataloged"
     )
     return 0
 

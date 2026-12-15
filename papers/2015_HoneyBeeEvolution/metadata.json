@@ -54,7 +54,7 @@
     },
     {
       "name": "Positive selection calls from published MK-test selection coefficients",
-      "description": "Genes were labelled positively selected or not using a population genomic study's MK-test estimates comparing A. mellifera and A. cerana.",
+      "description": "Genes were labeled positively selected or not using a population genomic study's MK-test estimates comparing A. mellifera and A. cerana.",
       "evidence": "We use the list of genes identified as having experienced pos- itiveselectionforthetestingofmanyhypothesesinthisarticle."
     },
     {

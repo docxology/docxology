@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (257)
+## Papers (258)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -272,6 +272,7 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 255 | [2026_ActiveInferenceJournal](2026_ActiveInferenceJournal/) | — | 2026 | ActiveInferenceJournal |
 | 256 | [2026_PersonalYouTube](2026_PersonalYouTube/) | — | 2026 | PersonalYouTube |
 | 257 | [2026_LeanScripture](2026_LeanScripture/) | — | 2026 | LeanScripture |
+| 258 | [2026_ActiveInferenceSkills](2026_ActiveInferenceSkills/) | [Zenodo PDF](https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content) | 2026 | ActiveInferenceSkills |
 
 ## Scripts
 

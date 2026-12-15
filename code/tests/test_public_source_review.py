@@ -1246,7 +1246,7 @@ def test_cli_exact_source_revision_mode_is_separately_checkable(tmp_path: Path):
     assert checked.returncode == 0, checked.stderr
 
 
-def test_software_catalogued_pair_review_rechecks_current_sources(tmp_path: Path):
+def test_software_cataloged_pair_review_rechecks_current_sources(tmp_path: Path):
     paths = _inputs(tmp_path)
     pages = tmp_path / "pages"
     pages.mkdir()
@@ -1258,7 +1258,7 @@ def test_software_catalogued_pair_review_rechecks_current_sources(tmp_path: Path
         "## 🧬 Repositories Owned by docxology\n| [demo](https://github.com/docxology/demo) | [Zenodo](https://doi.org/10.5281/zenodo.500) · [📄](../papers/2026_Existing/) | Python | 0 | 2026 |\n"
     )
     action = {
-        "action_type": "software_catalogued",
+        "action_type": "software_cataloged",
         "title": "Demo software archive",
         "zenodo_record_url": "https://zenodo.org/records/500",
         "doi": "10.5281/zenodo.500",

@@ -2778,7 +2778,7 @@ ER  -
 TY  - JOUR
 AU  - Friedman, Daniel Ari
 PY  - 2026
-TI  - The Line Set: Holding Instruments Apart
+TI  - The Line Set: The Collected Volume
 T2  - Zenodo
 DO  - 10.5281/zenodo.24069474
 UR  - https://doi.org/10.5281/zenodo.24069474
@@ -3033,7 +3033,7 @@ ER  -
 TY  - JOUR
 AU  - Friedman, Daniel Ari
 PY  - 2026
-TI  - The Violet Line: A Consent Ledger of Affected Parties
+TI  - Violet Line: Reviewing Records of Affected-Party Consent
 T2  - Zenodo
 DO  - 10.5281/zenodo.22833487
 UR  - https://doi.org/10.5281/zenodo.22833487
@@ -3605,4 +3605,16 @@ UR  - https://doi.org/10.5281/zenodo.25168404
 KW  - Computational
 KW  - Paper
 N1  - Catalog row 262; docs: papers/2026_LeanScripture/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Active Inference Skills
+T2  - Zenodo
+DO  - 10.5281/zenodo.25216383
+UR  - https://doi.org/10.5281/zenodo.25216383
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 263; docs: papers/2026_ActiveInferenceSkills/
 ER  -

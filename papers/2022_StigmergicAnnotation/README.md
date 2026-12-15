@@ -18,7 +18,7 @@
 
 ## Methods
 
-- **Stigmergic-cognition lens: sematectonic stigmergy vs stigmergic markers** — Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signalling stigmergic markers such as likes, annotations and links.
+- **Stigmergic-cognition lens: sematectonic stigmergy vs stigmergic markers** — Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signaling stigmergic markers such as likes, annotations and links.
 - **Three-element architecture for a maker-centered ecology** — Specifies the proposed ecosystem as annotation tools, self-sovereign storage, and content discovery services, contrasted with a platform-centric loop (Fig. 1).
 - **Comparison with the Solid ecosystem and dokieli annotation client** — Positions the proposal against Solid and dokieli as the closest existing decentralization efforts and notes their limitations.
 

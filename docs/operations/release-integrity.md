@@ -127,7 +127,7 @@ chase that historically accompanied ordinary regeneration is therefore a
 release-gate-only phenomenon now: a routine re-render in payload-anchored
 mode never rewrites committed review history just because `HEAD` moved.
 
-The footer build stamp carries two labelled facts: the payload-anchored build
+The footer build stamp carries two labeled facts: the payload-anchored build
 (`build <short-sha> <YYYY-MM-DD>` — the payload commit and that commit's
 committer date) and the rendering instant (`generated <UTC>`). The build prefix
 stays contiguous and first because `code/src/deploy_freshness.py:STAMP_RE`
@@ -137,10 +137,10 @@ render. Unchanged pages keep their previous stamp; a changed page gets the
 current payload-anchor stamp. Stamp-only differences never rewrite a page,
 while differences elsewhere cannot inherit an older footer. Reuse forgives a
 differing stamp *value* but never a differing stamp *format*: a label missing
-the labelled second fact is re-rendered, so a format change propagates to every
+the labeled second fact is re-rendered, so a format change propagates to every
 stamped page instead of leaking out only as pages happen to be edited.
 `validate_repo.py` fails on a footer stamp that is not a current, parseable
-labelled anchor (`find_stamp_label_problems`): a pre-suffix label is reported,
+labeled anchor (`find_stamp_label_problems`): a pre-suffix label is reported,
 and so is an anchor whose label lost the fixed `build ` prefix, or a marker that
 is not a parseable anchor at all — a stamp cannot hide as an unstamped page.
 Regression tests prove both negative controls fail, so a half-migrated site

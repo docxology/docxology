@@ -1,6 +1,6 @@
 # Paper bundles, media, and social delivery
 
-Every catalogued work has a paper folder under `papers/` and a generated posting bundle. The bundle is the template-composable contract between the archived paper, the public work page, and the delivery tools. Hand-authored paper material remains authoritative; generated files are projections.
+Every cataloged work has a paper folder under `papers/` and a generated posting bundle. The bundle is the template-composable contract between the archived paper, the public work page, and the delivery tools. Hand-authored paper material remains authoritative; generated files are projections.
 
 ## Per-folder contract
 
@@ -14,9 +14,9 @@ Every catalogued work has a paper folder under `papers/` and a generated posting
 | `social/images/manifest.json` | `build_paper_media.py` | `PaperMedia.v1` manifest binding every generated image to source, hash, dimensions, alt text, and page |
 | `bundle.json` | `build_paper_bundles.py` | `PaperBundle.v1` structured identity, links, media, and social copy |
 | `SOCIAL.md`, `social/post.txt` | `build_paper_bundles.py` | Human-ready posting view and plain-text post |
-| `social/<citation_key>.json` | `build_paper_bundles.py` | Secondary bundle when two catalogued works share one folder |
+| `social/<citation_key>.json` | `build_paper_bundles.py` | Secondary bundle when two cataloged works share one folder |
 
-The aggregate `data/social-bundles.json` contains every catalogued work, including the rare rows without a folder; totals live in [`reports/current_counts.md`](../../reports/current_counts.md), backed by [`data/current-counts.json`](../../data/current-counts.json). `social/README.md` is the cross-work index. Generated image names are reserved; extraction and media writers never overwrite `pageN_imgM.*` files.
+The aggregate `data/social-bundles.json` contains every cataloged work, including the rare rows without a folder; totals live in [`reports/current_counts.md`](../../reports/current_counts.md), backed by [`data/current-counts.json`](../../data/current-counts.json). `social/README.md` is the cross-work index. Generated image names are reserved; extraction and media writers never overwrite `pageN_imgM.*` files.
 
 ## Documentation contract
 

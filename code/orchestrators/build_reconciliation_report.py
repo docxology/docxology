@@ -86,16 +86,16 @@ def build_payload() -> dict:
             "interpretation": "Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table.",
         },
         {
-            "name": "Catalogued docxology software vs GitHub public repository count",
+            "name": "Cataloged docxology software vs GitHub public repository count",
             "local_value": len(owned),
             "public_value": snapshot_value(
                 snapshot, "GitHub user docxology", "public_repos"
             ),
             "relationship": "curated subset",
-            "interpretation": "SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncatalogued experiments.",
+            "interpretation": "SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncataloged experiments.",
         },
         {
-            "name": "Catalogued AII contributions vs AII GitHub public repository count",
+            "name": "Cataloged AII contributions vs AII GitHub public repository count",
             "local_value": len(aii),
             "public_value": snapshot_value(
                 snapshot, "GitHub user ActiveInferenceInstitute", "public_repos"

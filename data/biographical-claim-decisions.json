@@ -38,17 +38,16 @@
     {
       "id": "biographical-claim:aii-scientific-advisory-board-count",
       "claim_id": "aii-scientific-advisory-board-count",
-      "claim_sha256": "3a583ac25ec5f9337a25b0f218e54367b9ff6247509aefa75f7a3acc49dcf007",
-      "evidence_sha256": "5f72f83f7325f79ecc4c4b9b4185a7d105540af43c599096acc361f45c94da97",
+      "claim_sha256": "02e89f285fdd52815c2449453543fb2bdec378cc50301d6493fcb81eb75b509e",
+      "evidence_sha256": "696082534953d1f42556b5f9fb09a05bca0d4ab0e332cd731d25c00c2e86be17",
       "decision": "acknowledged",
-      "decided_by": "user",
-      "decided_at": "2026-11-08T21:06:59Z",
-      "rationale": "The maintainer approved the dated correction. A fresh direct read of the official roster counted 31 distinct directory entries and 30 additional public-page links. The earlier count remains in the dated verification history.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-15T22:26:25.353707+00:00",
+      "rationale": "On December 15 the Institute directory contained 26 current entries with 25 individual links. Its announcement of 82 members refers to 2027. The November 8 count of 31 remains a historical observation.",
       "curated_targets": [
-        "code/orchestrators/export_agent_data.py",
-        "pages/WIKIPEDIA.md",
-        "pages/VERIFICATION_LOG.md",
-        "data/verification-log.json"
+        "pages/LINKS.md",
+        "pages/DISCOVERY.md",
+        "code/orchestrators/export_agent_data.py"
       ]
     },
     {

@@ -124,3 +124,19 @@ def test_apply_requires_a_separate_attributed_approval_record(tmp_path):
         reconcile.validate_review_approval(approval_path, proposal_path, approved)
         == approval
     )
+
+
+def test_citation_dois_follow_first_folder_row_and_resolver_links(tmp_path, monkeypatch):
+    bibliography = tmp_path / "BIBLIOGRAPHY.md"
+    bibliography.write_text(
+        "| 1 | 2024 | X | Paper | Comments | Zenodo | [concept](https://doi.org/10.5281/zenodo.1) | [docs](../papers/2024_Comments/) |\n"
+        "| 2 | 2024 | X | Paper | Comments | Zenodo | [edition](https://doi.org/10.5281/zenodo.2) | [docs](../papers/2024_Comments/) |\n"
+        "| 3 | 2021 | X | Paper | Essay | Science | [containing feature](https://www.science.org/doi/10.1126/feature) | [docs](../papers/2021_Essay/) |\n"
+        "| 4 | 2021 | X | Paper | Feature | Science | [DOI](https://doi.org/10.1126/feature?ref=1) | [docs](../papers/2021_Feature/) |\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(reconcile, "BIBLIOGRAPHY", bibliography)
+    assert reconcile.canonical_dois() == {
+        "2024_Comments": "10.5281/zenodo.1",
+        "2021_Feature": "10.1126/feature",
+    }

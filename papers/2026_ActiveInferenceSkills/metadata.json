@@ -1,0 +1,226 @@
+{
+  "title": "Active Inference Skills",
+  "version": "0.4.0",
+  "doi": "10.5281/zenodo.25216383",
+  "doi_url": "https://doi.org/10.5281/zenodo.25216383",
+  "zenodo_record": "https://zenodo.org/records/25216384",
+  "record_id": "25216384",
+  "artifact_doi": "10.5281/zenodo.25216384",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25216384",
+  "publication_date": "2026-12-15",
+  "resource_type": {
+    "title": "Journal article",
+    "type": "publication",
+    "subtype": "article"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute, Crescent City, California, USA",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.",
+  "abstract": "How can someone tell whether a model was parsed correctly, whether two inference engines agree, or whether a result can be reproduced? The paper organizes these questions into reusable skills with declared prerequisites. It shows how a reader can select a task, recover its inputs, run a comparison, and trace a claim to its supporting observation. Version 0.4.0 includes 43 skills, 56 reference modules, and 113 task profiles. The author reports that all 38 retained checks met their stated criteria. Those checks cover 31 skills and describe behavior under particular conditions. Evaluating whether the library improves learning or task completion would require separate studies.",
+  "keywords": [
+    "active inference",
+    "agent skills",
+    "scientific reproducibility",
+    "model audit"
+  ],
+  "files": [
+    {
+      "name": "aii-active-inference-skills-0.4.0-codex.zip",
+      "size_bytes": 198954,
+      "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+    },
+    {
+      "name": "active-inference-skills.pdf",
+      "size_bytes": 1867960,
+      "checksum": "md5:03ac83b36ed275400b22d7c4fa08fe85",
+      "download_url": "https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content"
+    },
+    {
+      "name": "aii_active_inference_skills-0.4.0.tar.gz",
+      "size_bytes": 905164,
+      "checksum": "md5:28671cd77049ea8252a9f9d874d6d906",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii_active_inference_skills-0.4.0.tar.gz/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-claude.zip",
+      "size_bytes": 198954,
+      "checksum": "md5:a8157da98814dad96227022d4f56d50c",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude.zip/content"
+    },
+    {
+      "name": "zenodo-manifest.json",
+      "size_bytes": 3513,
+      "checksum": "md5:660b73e899c85c4df8a15275cd3e229d",
+      "download_url": "https://zenodo.org/api/records/25216384/files/zenodo-manifest.json/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-claude-applications.zip",
+      "size_bytes": 50435,
+      "checksum": "md5:0f57b41236c141bfb97aede0cf3d6a7b",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-applications.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-portable-cogsec-evidence.zip",
+      "size_bytes": 40787,
+      "checksum": "md5:fdbd371d53bed97bf61671e6dfd207e6",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-portable-cogsec-evidence.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+      "size_bytes": 41075,
+      "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size_bytes": 2074,
+      "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+      "download_url": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+      "size_bytes": 41075,
+      "checksum": "md5:782179f95d578445f65e33d4079a350e",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-codex-research-audit.zip",
+      "size_bytes": 82362,
+      "checksum": "md5:d20b89bfb75c2667b00f8190d70cc878",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-research-audit.zip/content"
+    },
+    {
+      "name": "aii_active_inference_skills-0.4.0-py3-none-any.whl",
+      "size_bytes": 282155,
+      "checksum": "md5:9b5282ae27fcc1573151368b560d9329",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii_active_inference_skills-0.4.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "active-inference-skills-manuscript.zip",
+      "size_bytes": 10754690,
+      "checksum": "md5:d97edc2f79d4d70143c7163476fd0f1d",
+      "download_url": "https://zenodo.org/api/records/25216384/files/active-inference-skills-manuscript.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-portable-applications.zip",
+      "size_bytes": 50083,
+      "checksum": "md5:99f62ed1803706cfecf31dfe9b1ddee6",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-portable-applications.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
+      "size_bytes": 82362,
+      "checksum": "md5:77e69546f1d3526518ad3ff42dfc4c87",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-research-audit.zip/content"
+    },
+    {
+      "name": "active-inference-skills-explorer.html",
+      "size_bytes": 282068,
+      "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
+      "download_url": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-portable-research-audit.zip",
+      "size_bytes": 81738,
+      "checksum": "md5:74d8d17ad6d2b7ab2f7177cf27d8d9f6",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-portable-research-audit.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-portable.zip",
+      "size_bytes": 197498,
+      "checksum": "md5:41172960644d186c4da7dc66bfd0720f",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-portable.zip/content"
+    },
+    {
+      "name": "aii-active-inference-skills-0.4.0-codex-applications.zip",
+      "size_bytes": 50435,
+      "checksum": "md5:bae9f110e29c4d67d2d3abfed7a1cebe",
+      "download_url": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-applications.zip/content"
+    },
+    {
+      "name": "release.json",
+      "size_bytes": 74135,
+      "checksum": "md5:54849b85b3263021994defa11cff64d0",
+      "download_url": "https://zenodo.org/api/records/25216384/files/release.json/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills"
+    },
+    {
+      "type": "source",
+      "label": "Source revision cited by Zenodo",
+      "url": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/aii-active-inference-skills",
+  "source": "zenodo-only",
+  "checked_at": "2026-12-15T22:12:57Z",
+  "remote_primary_pdf": {
+    "name": "active-inference-skills.pdf",
+    "url": "https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content",
+    "version": "0.4.0",
+    "record_id": "25216384",
+    "bytes": 1867960,
+    "sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600"
+  },
+  "pages": 28,
+  "pdf_sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+  "domain": "Active Inference",
+  "document_title": "Active Inference Skills: A portable library for learning, modeling, application, and audit",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "The versioned Zenodo record declares Apache-2.0. Upstream projects retain their own licenses.",
+  "type": "Paper",
+  "venue": "Zenodo",
+  "methods": [
+    {
+      "name": "Skill selection and prerequisites",
+      "description": "The finder ranks task descriptions and aliases against a query. Exporting a skill also includes its prerequisites, such as validating a model before comparing inference engines.",
+      "evidence": "Export follows prerequisites transitively."
+    },
+    {
+      "name": "Replaying a recorded check",
+      "description": "A reviewer recovers a specific input and source revision, checks the input digest, and compares the output and a control against the original criterion.",
+      "evidence": "Locate the reviewed source revision and recover the named inputs. Verify the fixture digest."
+    },
+    {
+      "name": "Comparing success rates",
+      "description": "A worked example compares equal weights per maze with equal weights per trial, then repeats the calculation with equal trial counts.",
+      "evidence": "The difference of 1/10 arises because the mazes contributed unequal numbers of trials."
+    }
+  ],
+  "key_findings": [
+    "The four packs contain 43 skills and 56 reference modules.",
+    "The author reports that all 38 retained checks passed their stated criteria. Those checks covered 31 of the 43 skills.",
+    "In the maze example, averaging by maze gives a success rate of 65%. Pooling the individual trials gives 75% because some mazes contributed more trials."
+  ],
+  "key_findings_evidence": [
+    "Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs.",
+    "The ledger contains 38 checks owned by 31 unique skills.",
+    "Averaging the success rate across mazes gives 13/20, while pooling all trials gives 3/4."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-15",
+    "work_kind": "Software methods paper",
+    "method": "Checked each supporting passage against the extracted text. Pages 5, 7, 11, and 14 describe the inventory, skill dependencies, recorded outcomes, and replay protocol. Pages 15–16 distinguish proposed evaluations from observed checks."
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_ActiveInferenceSkills/full_text.md"
+    ],
+    "completed_at": "2026-12-15"
+  }
+}

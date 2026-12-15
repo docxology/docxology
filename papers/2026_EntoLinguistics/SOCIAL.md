@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html) | [PDF](https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf) | [Code](https://github.com/docxology/ento_linguistics) | [DOI](https://doi.org/10.5281/zenodo.19574117) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html) | [PDF](https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_manuscript.pdf) | [Code](https://github.com/docxology/ento_linguistics) | [DOI](https://doi.org/10.5281/zenodo.19574117) |
 
 ## Post
 
@@ -13,7 +13,7 @@ Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomolog
 
 Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports.
 
-Implication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.
+Implication: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.
 
 Paper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html
 
@@ -43,6 +43,6 @@ Code: https://github.com/docxology/ento_linguistics
 | Domain | Entomology |
 | Type | Paper |
 | Keywords | entomology; scientific terminology; language analysis; discourse analysis; ant biology; eusociality; conceptual frameworks; active inference; terminology networks; computational linguistics; complex systems; complexity; representation sensitivity |
-| Findings | The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.; Terminology networks are strongly modular with cross-domain bridging, most prominently in Power and Labor, which has 43 bridging terms.; 16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.; Economics terms have the highest mean semantic entropy (1.21 bits) of all domains despite having zero bridging terms.; CACE scoring of the "slave" to "host worker" reform shows aggregate scores rising from 0.38 to 0.81. |
-| Methods | Corpus of 369 entomology publications mined from PubMed and arXiv — Literature-mining classes queried PubMed (ants/eusocial/colony terms) and arXiv q-bio, then deduplicated and quality-filtered the records.; Seed-expansion term extraction into six Ento-Linguistic domains — Tokens matched to domain seed lexicons (e.g. Power & Labor, Kin & Relatedness, Economics) are extended to co-occurring tokens in a 3-token window.; Semantic entropy of terms via k-means over TF-IDF usage contexts — Ambiguity of each sufficiently attested term is scored as Shannon entropy (bits) over clustered usage contexts.; Six-layer deterministic analysis pipeline including networks and CACE — Layers cover extraction, entropy, domain statistics, conceptual networks/centrality, rhetorical scoring, and CACE meta-standard evaluation. |
+| Findings | The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.; The six predefined concept categories shared vocabulary across fifteen relationships.; Multiple labels applied to 11.9% of assigned terms. This percentage measures overlap in classification.; The selected-term graph had fewer edges and lower clustering than the randomized reference.; The proposed CACE scores still need validation against independent human judgments. |
+| Methods | Identification of the abstract corpus — The main analysis uses the 7,599 abstracts that could be linked to their sources. Ten unmatched strings were excluded.; Separate document and concept networks — Distinguishes term co-occurrence in documents from vocabulary overlap among six predefined categories.; Sentence-context analysis — Uses TF-IDF clustering and Shannon entropy to describe how terms appear across sentence contexts.; Fixed-margin network comparison — Compares the selected-term network with a randomized reference that preserves the incidence margins. |
 | Related software | — |

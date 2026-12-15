@@ -254,7 +254,7 @@ def test_render_video_page_defers_the_player_behind_a_click_to_load_facade():
     # The static accessibility audit requires a non-empty alt on every image.
     assert 'alt="Video thumbnail: pymdp Active Inference ModelStream with GNN"' in html
     assert 'class="video-facade-play" aria-hidden="true"' in html
-    # The click behaviour lives in the shared module every generated page loads.
+    # The click behavior lives in the shared module every generated page loads.
     assert "/js/interactive.js" in html
 
 

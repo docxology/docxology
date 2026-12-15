@@ -8,7 +8,7 @@ Each item has a stable ID, priority, owner, trigger, deliverable, acceptance
 criteria, and dependencies. Re-review this file before each public release.
 
 - Status: active backlog
-- Last reviewed: 2026-12-11; only unfinished work and recurring checks remain.
+- Last reviewed on December 15, 2026.
   Completed implementation and source-review history lives in CHANGELOG.md and
   the linked dated reports. Effort estimates below are separate from priority.
 
@@ -55,13 +55,13 @@ Recurring checks below are operating obligations, not unfinished feature work.
 
 ## P1 — Evidence, intake, and agent navigation
 
-### DOC-005 — Classify uncatalogued repositories
+### DOC-005 — Classify uncataloged repositories
 
 - Priority: P1
 - Owner: INTEGRATOR
 - Trigger: GitHub inventory refresh
 - Deliverable: update `data/repository-classification.json` and promote only manually reviewed repositories into `pages/SOFTWARE.md`
-- Acceptance: all uncatalogued repositories have ownership, fork/archive state, catalog role, exclusion reason, and review status
+- Acceptance: all uncataloged repositories have ownership, fork/archive state, catalog role, exclusion reason, and review status
 - Dependencies: `data/github-repositories.json`
 - Review rule: standing-policy fork exclusions name their policy source;
   a human must [confirm each primary repository](repository-classification.md#manual-catalog-decision) before promotion.
@@ -84,31 +84,20 @@ Recurring checks below are operating obligations, not unfinished feature work.
   when their unavailable or incomplete responses permit; repeat source refreshes on their declared triggers.
   Refresh Scholar only after a direct authenticated observation. A live Flickr
   refresh needs its approved API-key workflow.
-- Latest dated evidence (2026-12-11): the
-  [public-source snapshot](../../reports/public_source_snapshot_2026-12-11.json),
-  [source inventory](../../reports/public_source_inventory_2026-12-11.json),
-  and [public-source review](../../reports/public_source_review_2026-12-11.md)
-  are recorded. All 21 snapshot checks ran; 17 passed and four remain advisory
-  because DBLP, ResearchGate, PhilPeople, and Semantic Scholar public responses
-  are incomplete or bot-protected.
-- Latest intake (2026-12-11): live GitHub/Zenodo scans are recorded in the
-  [paired-publication report](../../reports/paired_publications_2026-12-11.json)
-  and [uncatalogued-Zenodo report](../../reports/zenodo_uncatalogued_2026-12-11.json).
-  Applied three new works (#254 LocalFirstVisual, #255 ReadingDeclaredResource,
-  #256 IronLine) plus the independently curated #257 ActiveComputeference.
-  Added six curated software rows, including docxology-art, copper_line,
-  iron_line, violet_line_public, docxology, and agentic-energy-ledger. The four
-  remaining software/supplemental records were reviewed on 2026-12-11 and are
-  retained as known non-actionable archives rather than duplicated rows: Active
-  Computeference software (paper #257 is canonical; no public code repository),
-  Journal_Utilities (software row and concept DOI already exist),
-  GNN-based Battleship (a version archive with a file-set mismatch; retain the
-  existing paper/software rows pending an edition review), and Agentic Energy
-  (software row already exists). The uncatalogued-Zenodo count is now zero; the
-  exact review is encoded in `code/orchestrators/check_zenodo_uncatalogued.py`.
-  The 2026-12-11 strong-pairing apply recorded 13 provenance-safe updates with
-  exact receipts and converted nine provenance-bound abstract changes to
-  `needs_review`; no partial or unreceipted metadata update was committed.
+- The [December 15 review](../../reports/public_source_review_2026-12-15.md)
+  resolves the prior publication, profile, and observation decisions.
+  All 21 [snapshot checks](../../reports/public_source_snapshot_2026-12-15.json)
+  passed. The separate [inventory](../../reports/public_source_inventory_2026-12-15.json)
+  records incomplete access to DBLP, ResearchGate, PhilPeople, and Semantic Scholar.
+- The [December 15 pairing scan](../../reports/paired_publications_2026-12-15.json)
+  and [Zenodo check](../../reports/zenodo_uncataloged_2026-12-15.json)
+  cover 238 records. The [evidence review](../../reports/publication_evidence_2026-12-15.md)
+  documents the publication and software decisions, including the public
+  [Active Computeference repository](https://github.com/ActiveInferenceInstitute/active-computeference)
+  for paper #257 and the Active Inference Skills article (#263).
+- The [December 11 review](../../reports/public_source_review_2026-12-11.md)
+  records the original intake of #254 through #257, the approvals in force
+  that day, and the edition questions that triggered later review.
 - Earlier reviewed refresh (2026-11-06): the complete 21-check snapshot,
   20-section source inventory, public repository/release inventories and
   exact-edition decisions are recorded in the
@@ -167,10 +156,10 @@ Recurring checks below are operating obligations, not unfinished feature work.
   record's CC BY 4.0 metadata; **#158** links the UNSW green OA accepted
   manuscript as a partial contribution. **#162** now shares
   `papers/2024_DigitalTwins/` with concept record **#33** while retaining its
-  canonical override. #43/#63 remain closed-access; #83/#87 have no stable
-  public course description; #157 has no standalone source; #163/#164 remain
-  author-held with no verified public deposit.
-  retain Scott Ryan Maybell in the registered SUMO creators and R.J. Cordes
+  canonical override. #43 and #63 remain closed-access. The [course archive links](../../pages/MEDIA.md)
+  for #83 and #87 now provide public descriptions. #157 has no standalone source.
+  #163 and #164 remain author-held with no verified public deposit.
+  Retain Scott Ryan Maybell in the registered SUMO creators and R.J. Cordes
   as Digital Twins first author. The representative list is not inferred to
   be a byline. Current source-backed decisions are recorded in
   [the consistency review](../../reports/publication_consistency_review_2026-10-13.json);
@@ -296,7 +285,7 @@ Recurring checks below are operating obligations, not unfinished feature work.
     permanent 404s.
   - Editorial: work pages without in-repository full text (tracked in
     `reports/source_coverage_*.md`) remain thin when only bibliography metadata is
-    present (domain-page "Selected Works" order currently favours lower identifiers
+    present (domain-page "Selected Works" order currently favors lower identifiers
     within a year).
   - Continue selective **Request indexing** for indexable canonical work and
     video pages, spread across days for the quota; never the noindex `videos/`

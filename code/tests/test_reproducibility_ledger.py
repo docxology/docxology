@@ -38,7 +38,7 @@ def ledger() -> dict:
     return ledger_mod.build_ledger()
 
 
-def test_every_catalogued_work_is_scored(ledger: dict) -> None:
+def test_every_cataloged_work_is_scored(ledger: dict) -> None:
     works = json.loads((REPO_ROOT / "data" / "works.json").read_text(encoding="utf-8"))[
         "works"
     ]

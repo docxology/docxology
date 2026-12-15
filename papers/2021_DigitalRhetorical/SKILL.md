@@ -21,9 +21,9 @@ This work addresses topics in **Cognitive Security**: Rhetoric, Ecology, Memes, 
 Primary methods and techniques applied in this work:
 
 - **Mapping concepts between rhetorical studies and ecology** — The authors extend existing links between rhetoric and ecology, proposing ecological-rhetorical mappings (e.g., predator-prey style relations between communities) for digital discourse.
-- **Three-phase DRE3 analysis: entity, rhetorical, hidden-state** — Image memes are analysed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.
+- **Three-phase DRE3 analysis: entity, rhetorical, hidden-state** — Image memes are analyzed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.
 - **Qualitative 'boutique' case analyses of two image memes** — The DRE3 model is applied to one meme without text (Bob Ross / G.W. Bush) and one with text (Bill Murray) to show the three tiers.
-- **Blueprint of a meme-analysis pipeline styled as a SCADA system** — The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analysing, and disseminating image memes at scale.
+- **Blueprint of a meme-analysis pipeline styled as a SCADA system** — The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analyzing, and disseminating image memes at scale.
 
 ## Key Findings
 

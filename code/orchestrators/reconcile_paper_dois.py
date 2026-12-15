@@ -25,6 +25,8 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.biblio_table import iter_bibliography_rows  # noqa: E402
+from docxology_tools.bibliography_links import canonical_link_url  # noqa: E402
+from export_bibliography import doi_from_url  # noqa: E402
 from regenerate_docs import DOI_TRAILING, DOI_RE  # noqa: E402
 
 BIBLIOGRAPHY = REPO_ROOT / "pages" / "BIBLIOGRAPHY.md"
@@ -46,11 +48,17 @@ def resolver(doi: str) -> str:
 def canonical_dois() -> dict[str, str]:
     """Map bibliography folder IDs to their canonical citation DOI."""
     result: dict[str, str] = {}
+    seen: set[str] = set()
     for row in iter_bibliography_rows(BIBLIOGRAPHY):
-        if row.folder:
-            doi = extract_doi(row.link_cell)
-            if doi:
-                result[row.folder] = doi
+        folder = row.folder
+        if not folder or folder in seen:
+            continue
+        # As in regenerate_docs, the first row owns a shared paper folder.
+        # A publisher URL may contain another work's DOI (e.g. an anthology).
+        seen.add(folder)
+        doi = doi_from_url(canonical_link_url(row.link_cell, row.venue))
+        if doi:
+            result[folder] = doi
     return result
 
 

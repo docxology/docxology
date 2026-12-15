@@ -179,7 +179,7 @@
       },
       {
         "name": "Positive selection calls from published MK-test selection coefficients",
-        "description": "Genes were labelled positively selected or not using a population genomic study's MK-test estimates comparing A. mellifera and A. cerana.",
+        "description": "Genes were labeled positively selected or not using a population genomic study's MK-test estimates comparing A. mellifera and A. cerana.",
         "evidence": "We use the list of genes identified as having experienced pos- itiveselectionforthetestingofmanyhypothesesinthisarticle."
       },
       {
@@ -491,7 +491,7 @@
       },
       {
         "name": "Synthesis of the authors' long-term Pogonomyrmex population data",
-        "description": "Synthesis of the authors' long-term Pogonomyrmex population data (survival, mortality, nest mound size, foraging behaviour) to weigh ecological explanations against lineage differences in male production for asymmetric lineage ratios.",
+        "description": "Synthesis of the authors' long-term Pogonomyrmex population data (survival, mortality, nest mound size, foraging behavior) to weigh ecological explanations against lineage differences in male production for asymmetric lineage ratios.",
         "evidence": "survival, mortality, nest mound size"
       },
       {
@@ -578,7 +578,7 @@
       },
       {
         "name": "Linear vs quadratic mixed effects models of foraging and speed",
-        "description": "Log-transformed foraging rate and walking speed were modelled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.",
+        "description": "Log-transformed foraging rate and walking speed were modeled against environmental predictors with colony and day random effects, comparing linear and quadratic fits.",
         "evidence": "we performed both linear and quadratic mixed effects analyses with foraging rate or walking speed as dependent vari- ables and ambient temperature, relative humidity, light level, and P. imparis abundance as independent variables."
       },
       {
@@ -890,7 +890,7 @@
     "methods": [
       {
         "name": "Forward vs reverse tests, framed as Kuhnian normal",
-        "description": "Theories of consciousness are classed as forward tests (classifying arbitrary systems) needing calibration by a reverse test, analogised to normal vs revolutionary science.",
+        "description": "Theories of consciousness are classed as forward tests (classifying arbitrary systems) needing calibration by a reverse test, analogized to normal vs revolutionary science.",
         "evidence": "we first discuss the notion of a forward test versus a reverse test, analogous to the nor- mal and revolutionary phases of the scientific process."
       },
       {
@@ -912,7 +912,7 @@
     "key_findings": [
       "Neuroanatomical theories exclude colony consciousness a priori, so the ACT suggests they have limited carryover to other species or architectures.",
       "Under IIT, the authors tentatively argue that the colony seems to have a higher Φmax than aggregate individual workers and thus would represent a conscious entity, while noting it is too early for firm claims.",
-      "Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modelling might support rudimentary colony self-awareness, though few experiments exist.",
+      "Under the Free Energy Principle, long-term planning, possible counterfactuals and self/non-self modeling might support rudimentary colony self-awareness, though few experiments exist.",
       "Since several frameworks predict colony-level awareness, either colonies are aware or current approaches are individually inadequate and collectively inconsistent.",
       "Unlike brains, social insect colonies can be ethically manipulated, divided, or drugged, which the authors present as making the ant colony a tractable model system for consciousness experiments."
     ],
@@ -1762,7 +1762,7 @@
     "methods": [
       {
         "name": "Per-forager MDP formulation of active inference",
-        "description": "Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modelled as one agent.",
+        "description": "Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modeled as one agent.",
         "evidence": "it is important to understand that the MDP corresponds to the decision process of a single simulated ant forager, not the colony as an entity."
       },
       {
@@ -1772,7 +1772,7 @@
       },
       {
         "name": "Inbound-only trail pheromone deposition rule",
-        "description": "Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modelled on Formica red wood ants.",
+        "description": "Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modeled on Formica red wood ants.",
         "evidence": "Once a forager discovers the food resource (detects the scent of food), it begins depositing trail pheromone as it navigates back to the nest entrance."
       },
       {
@@ -1829,7 +1829,7 @@
       },
       {
         "name": "Three-phase DRE3 analysis: entity, rhetorical, hidden-state",
-        "description": "Image memes are analysed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.",
+        "description": "Image memes are analyzed in three phases: identifying visual entities, tracing their relationships into claims and warrants, and inferring deeper hidden states of the ecosystem.",
         "evidence": "Phase 1. Entity Identification. The first phase of analyzing the rhetorical function of a meme entails recognizing visual entities embedded in the meme."
       },
       {
@@ -1839,7 +1839,7 @@
       },
       {
         "name": "Blueprint of a meme-analysis pipeline styled as a SCADA system",
-        "description": "The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analysing, and disseminating image memes at scale.",
+        "description": "The authors sketch a Supervisory, Control, and Data Acquisition style pipeline for collecting, annotating, analyzing, and disseminating image memes at scale.",
         "evidence": "Here we present the rough blueprint of a meme analysis pipeline built in the style of an ecological or industrial SCADA system"
       }
     ],
@@ -1956,7 +1956,7 @@
       },
       {
         "name": "Rhetorical plus ecological analysis of image memes (DRE3 model)",
-        "description": "Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloguing and studying digital image memes.",
+        "description": "Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloging and studying digital image memes.",
         "evidence": "Drawing from concepts in rhetoric, ecology, and complex systems analysis we introduce a Digital Rhetorical Ecosystem three-tiered model (DRE3) to explain how memes impact public narratives and beliefs."
       },
       {
@@ -2440,7 +2440,7 @@
     "methods": [
       {
         "name": "Stigmergic-cognition lens: sematectonic stigmergy vs stigmergic markers",
-        "description": "Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signalling stigmergic markers such as likes, annotations and links.",
+        "description": "Frames online sensemaking using the distinction between content-altering sematectonic stigmergy and signaling stigmergic markers such as likes, annotations and links.",
         "evidence": "sematectonic stigmergy, which directly alters the environment state (in the digital case: creating new content, such as publishing a blog post), and stigmergic markers, which do not directly modify content, but rather serve as signalling cues"
       },
       {
@@ -2980,7 +2980,7 @@
     ],
     "key_findings": [
       "The authors claim science can be described as a higher-level ensemble of Markov-blanketed systems that constrains and is constrained by its parts.",
-      "They argue the approach naturalises science as distributed self-evidencing, foregrounding inference to the best explanation over truth-pointing.",
+      "They argue the approach naturalizes science as distributed self-evidencing, foregrounding inference to the best explanation over truth-pointing.",
       "They propose scientific practice as collective inference on shared generative models, yielding persistent entities: the scientific community and cultural technologies.",
       "They argue framing science as nested active inference implies a shift from falsificationism to evidence-based model comparison.",
       "As future work, they claim an FEP-based computational model of scientific cognition could be used to predict via simulation which interactions and constraints promote higher-level intelligence."
@@ -3690,13 +3690,13 @@
         "evidence": "We use the Bayesian mechanics of particular partitions to understand how slow phylogenetic processes constrain—and are constrained by—fast, phenotypic processes."
       },
       {
-        "name": "Two coupled random dynamical systems linked by a renormalisation group",
-        "description": "Phylogenetic and phenotypic processes are modelled as two random dynamical systems coupled via renormalisation-group reduction and grouping operators.",
+        "name": "Two coupled random dynamical systems linked by a renormalization group",
+        "description": "Phylogenetic and phenotypic processes are modeled as two random dynamical systems coupled via renormalization-group reduction and grouping operators.",
         "evidence": "We assume that evolution can be described with two random dynamical systems, describing phylogenetic (evolutionary) and phenotypic (particular) processes, respec- tively."
       },
       {
         "name": "Variational recipe: Bayesian filtering plus stochastic gradient descent",
-        "description": "A four-step protocol samples particles, finds least-action paths by generalised Bayesian filtering, scores the free-energy path integral, and updates parameters.",
+        "description": "A four-step protocol samples particles, finds least-action paths by generalized Bayesian filtering, scores the free-energy path integral, and updates parameters.",
         "evidence": "For each particle, find the path of least action using a generalised Bayesian filter (i.e., active inference)."
       },
       {
@@ -3707,8 +3707,8 @@
     ],
     "key_findings": [
       "The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).",
-      "The synthesis implies that a population of conspecifics cannot be modelled per se; one must consider populations of distinct natural kinds that influence each other.",
-      "Genotype and phenotype fitness are both selected through minimisation of the same free energy functional (Bayesian model evidence).",
+      "The synthesis implies that a population of conspecifics cannot be modeled per se; one must consider populations of distinct natural kinds that influence each other.",
+      "Genotype and phenotype fitness are both selected through minimization of the same free energy functional (Bayesian model evidence).",
       "In the synaptic-selection simulation, free energy progressively decreased at the slow timescale as synapses enabling the cell to predict its inputs were selected.",
       "The authors caution that the account is limited to mathematical apparatus, is not a process theory, and did not examine when the variational fitness lemma holds."
     ],
@@ -3944,7 +3944,7 @@
     "venue": "Taschen",
     "methods": [
       {
-        "name": "Catalogue table of all 30 Curio Cards with on-chain metadata",
+        "name": "Catalog table of all 30 Curio Cards with on-chain metadata",
         "description": "Lists each card's artist, title, timestamp, medium, chain, contract address, token ID and edition size.",
         "evidence": "ARTIST NAME TITLE TIMESTAMP MEDIUM CHAIN CONTRACT ADDRESS TOKEN ID EDITION SIZE"
       },
@@ -4134,7 +4134,7 @@
     "methods": [
       {
         "name": "Numerical simulations of language generation, acquisition and emergence",
-        "description": "Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimising variational free energy over states, parameters and structure.",
+        "description": "Synthetic agents are simulated to study belief-sharing, with inference, learning and selection cast as minimizing variational free energy over states, parameters and structure.",
         "evidence": "We use numerical studies to simulate the generation, acquisition and emergence of language in synthetic agents."
       },
       {
@@ -4144,7 +4144,7 @@
       },
       {
         "name": "With/without-communication comparison via zero-precision auditory",
-        "description": "Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognise auditory cues.",
+        "description": "Communication is ablated by reducing auditory likelihood precision so agents can neither generate nor recognize auditory cues.",
         "evidence": "we compare belief updating with and without communication, where communication is suppressed by reducing the precision of the auditory likelihood mappings to zero."
       },
       {
@@ -4883,7 +4883,7 @@
     "key_findings": [
       "The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.",
       "It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate.",
-      "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems."
+      "It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modeling systems."
     ],
     "domain": "Art & Synergetics",
     "type": "Paper",
@@ -5008,8 +5008,8 @@
       "In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.",
       "In the energy model, biological sparsity allowed 16× sensory scaling (64 to 1024 channels) with constant energy consumption.",
       "AntMind energy grew steeply with planning horizon, and real-time operation was reported infeasible beyond a horizon of 15.",
-      "Modelled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity.",
-      "The modelled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
+      "Modeled neural processing sits about 4.2 × 10^8 times above the Landauer minimum, which the author identifies as the largest optimization opportunity.",
+      "The modeled locomotion cost of transport (≈1.93) falls within robotic platform ranges but is 2-6× higher than biological ants (0.1-0.3)."
     ],
     "domain": "Entomology",
     "type": "Paper",
@@ -5398,7 +5398,7 @@
     "methods": [
       {
         "name": "Cross-sectional 'laser plane' view of ontogeny as a stochastic process",
-        "description": "Development is conceptualised as stochastic trajectories examined through phenotype distributions at successive timepoints.",
+        "description": "Development is conceptualized as stochastic trajectories examined through phenotype distributions at successive timepoints.",
         "evidence": "We conceptualize ontogeny as a stochastic process analyzed through cross-sectional views of pheno- typic distributions—a “laser plane” sweeping through developmental time"
       },
       {
@@ -5736,7 +5736,7 @@
       },
       {
         "name": "Assumptions and harms/risks/amelioration tables",
-        "description": "Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalisation of less-cited research) with proposed mitigations.",
+        "description": "Tabulates nine usage assumptions and a set of potential harms (e.g. algorithmic misrepresentation, marginalization of less-cited research) with proposed mitigations.",
         "evidence": "Citation count is a tunable parameter, not a ranking default."
       },
       {
@@ -5860,7 +5860,7 @@
       }
     ],
     "key_findings": [
-      "The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
+      "The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.",
       "The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view."
     ],
     "domain": "Presentations & Media",
@@ -5903,7 +5903,7 @@
         "evidence": "This framework combines a first-principles-based perspective with nonlinear dynamical systems, clinical, and neurobiological perspectives."
       },
       {
-        "name": "Self modelled as a hierarchical component of the",
+        "name": "Self modeled as a hierarchical component of the",
         "description": "Using TAME and the Free Energy Principle, the Self is defined as part of a generative model with a Core Self and peripheral layers bounded by informational Markov blankets.",
         "evidence": "We see the Self as a component of a system’s generative model that"
       },
@@ -6272,51 +6272,54 @@
     "venue": "Zenodo",
     "methods": [
       {
-        "name": "Corpus of 369 entomology publications mined from PubMed and arXiv",
-        "description": "Literature-mining classes queried PubMed (ants/eusocial/colony terms) and arXiv q-bio, then deduplicated and quality-filtered the records.",
-        "evidence": "The primary corpus was assembled by querying two open-access databases — PubMed (NCBI) and arXiv — using the PubMedMiner and ArXivMiner classes implemented in src/data/literature_mining.py ."
+        "name": "Identification of the abstract corpus",
+        "description": "The main analysis uses the 7,599 abstracts that could be linked to their sources. Ten unmatched strings were excluded.",
+        "evidence": "The headline layer contains 7599 source-identified abstracts from 7609 stored strings; 10 unreconciled strings are re- tained but excluded."
       },
       {
-        "name": "Seed-expansion term extraction into six Ento-Linguistic domains",
-        "description": "Tokens matched to domain seed lexicons (e.g. Power & Labor, Kin & Relatedness, Economics) are extended to co-occurring tokens in a 3-token window.",
-        "evidence": "tokens are first matched against a domain seed lexicon, then extended to co-occurring tokens within a 3-token sliding window."
+        "name": "Separate document and concept networks",
+        "description": "Distinguishes term co-occurrence in documents from vocabulary overlap among six predefined categories.",
+        "evidence": "The pipeline separates observed document-level term co-occurrence from a map of 6 predefined concept categories with 15 vocabulary-overlap relationships."
       },
       {
-        "name": "Semantic entropy of terms via k-means over TF-IDF usage contexts",
-        "description": "Ambiguity of each sufficiently attested term is scored as Shannon entropy (bits) over clustered usage contexts.",
-        "evidence": "To quantify terminological ambiguity, we compute Semantic Entropy 𝐻(𝑡) for each term 𝑡with suﬀicient attestation (≥5 valid contexts):"
+        "name": "Sentence-context analysis",
+        "description": "Uses TF-IDF clustering and Shannon entropy to describe how terms appear across sentence contexts.",
+        "evidence": "TF-IDF clustering and Shannon entropy summarize sentence-context distributions"
       },
       {
-        "name": "Six-layer deterministic analysis pipeline including networks and CACE",
-        "description": "Layers cover extraction, entropy, domain statistics, conceptual networks/centrality, rhetorical scoring, and CACE meta-standard evaluation.",
-        "evidence": "(4) conceptual network construction and centrality analysis, (5) rhetorical and discourse pattern scoring, and (6) CACE meta-standard evaluation."
+        "name": "Fixed-margin network comparison",
+        "description": "Compares the selected-term network with a randomized reference that preserves the incidence margins.",
+        "evidence": "A separately receipted fixed-margin comparison finds fewer edges and lower clustering in the selected-term graph than in its finite-chain randomized reference"
       }
     ],
     "key_findings": [
-      "The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.",
-      "Terminology networks are strongly modular with cross-domain bridging, most prominently in Power and Labor, which has 43 bridging terms.",
-      "16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.",
-      "Economics terms have the highest mean semantic entropy (1.21 bits) of all domains despite having zero bridging terms.",
-      "CACE scoring of the \"slave\" to \"host worker\" reform shows aggregate scores rising from 0.38 to 0.81."
+      "The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.",
+      "The six predefined concept categories shared vocabulary across fifteen relationships.",
+      "Multiple labels applied to 11.9% of assigned terms. This percentage measures overlap in classification.",
+      "The selected-term graph had fewer edges and lower clustering than the randomized reference.",
+      "The proposed CACE scores still need validation against independent human judgments."
     ],
     "domain": "Entomology",
     "type": "Paper",
-    "pdf_sha256": "",
+    "pdf_sha256": "5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
     "key_findings_evidence": [
-      "extracts 888 candidate terms (with 261 assigned to specific semantic domains across 6 conceptual clusters linked by 9 weighted relationships).",
-      "The resulting terminology networks display strong modularity alongside systematic cross-domain bridging—most prominently in the Power and Labor domain, where 43 bridging terms generate extensive semantic bleed-over into adjacent domains.",
-      "Across all 261 domain-assigned terms, 16.9% exhibit context-dependent semantic drift",
-      "Notably, Economics terms exhibit the highest mean semantic entropy (1.21 bits) of all domains despite zero",
-      "Aggregate scores rise from 0.38 (“slave”) to 0.81 (“host worker”)"
+      "This headline layer contains 998,645 processed tokens and 11,700 candidate terms, of which 1330 receive rule-based domain assignments.",
+      "a map of 6 predefined concept categories with 15 vocabulary-overlap relationships",
+      "Among assigned terms, 11.9% receive multiple labels; this measures classification overlap rather than semantic drift.",
+      "fewer edges and lower clustering in the selected-term graph than in its finite-chain randomized reference",
+      "CACE scores have not been validated against independent human judgments."
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-15",
       "work_kind": "empirical",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "Computational corpus analysis plus a proposed CACE (Clarity, Appropriateness, Consistency, Evolvability) framework. The semantic-entropy quote preserves an 'ff' ligature (U+FB00) and math-italic characters from extraction. Corpus is English-only, per the paper's stated limitations.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-    }
+      "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+      "notes": "The headline analysis uses source-identified abstracts. The other text collections remain separate, and the study does not infer reader effects from vocabulary overlap.",
+      "source_pdf_sha256": "5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
+      "source_text_sha256": "fe24efd21912c393fcfefc9608a5bff1e4b2a5d071e227c21063c726829255ac",
+      "selected_record_id": "23287623"
+    },
+    "pages": 53
   },
   "2026_ReproducibleResearch": {
     "year": "2026",
@@ -6430,7 +6433,7 @@
         "evidence": "producing structured nanopublications—each encoding directionality, a confidence score, and natural-language reasoning—that populate an RDF-compatible knowledge graph scored by a citation-weighted evidence function."
       },
       {
-        "name": "NMF topic modelling and intra-corpus citation network analysis",
+        "name": "NMF topic modeling and intra-corpus citation network analysis",
         "description": "Non-negative matrix factorization was used to find latent topics, and citation edges among corpus papers were analyzed for network topology.",
         "evidence": "We apply non-negative matrix factorization (NMF) to discover latent topics using multiplicative up-"
       }
@@ -6500,7 +6503,7 @@
         "evidence": "We develop a three-level hierarchical framework to model the attentional dynamics of focused attention (FA) meditation"
       },
       {
-        "name": "Thoughtseed agents as transient Markov blankets coupled to",
+        "name": "Thoughtseed agents coupled to attentional networks",
         "description": "Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.",
         "evidence": "'thoughtseeds'—transient, agent-like entities forming Markov blankets—minimize variational free energy via bidirectional coupling with attentional networks (DMN, VAN, DAN, FPN)."
       },
@@ -6524,9 +6527,9 @@
     "pdf_sha256": null,
     "pdf_access_note": "No legal PDF found. Checked https://link.springer.com/chapter/10.1007/978-3-032-16955-6_11, https://link.springer.com/content/pdf/10.1007/978-3-032-16955-6_11.pdf (bot challenge), https://api.crossref.org/works/10.1007/978-3-032-16955-6_11 (TDM terms only), OpenAlex and Semantic Scholar (closed), plus arXiv, OSF and Zenodo title searches. docxology/aif_iwai2025_thoughtseeds is not public and https://github.com/prakash-kavi/aif_iwai2025_thoughtseeds contains no manuscript PDF.",
     "summary_provenance": {
-      "source": "none",
-      "date": "2026-10-01",
-      "notes": "No licensed full text is archived; domain-template methods and ungrounded findings have been cleared."
+      "source": "abstract",
+      "date": "2026-12-15",
+      "notes": "Methods and findings paraphrase the publisher abstract. The reported differences are simulation results. No licensed full text is archived."
     },
     "content_completion": {
       "status": "verified",
@@ -6881,13 +6884,13 @@
         "evidence": "Whether we examine Michaelis–Menten enzyme kinetics, Lotka–Volterra predator–prey dynamics, or Hodgkin–Huxley action potentials, the underlying math- ematical model exists as a working module in the accompanying codebase."
       },
       {
-        "name": "Manifest-driven organisation from manuscript/config.yaml",
+        "name": "Manifest-driven organization from manuscript/config.yaml",
         "description": "Navigation, scope tables and appendix ordering are generated from a single config.yaml manifest so they stay aligned with the rendered table of contents.",
         "evidence": "The entries below are generated from manuscript/config.yaml so navigation stays aligned with the rendered table of contents."
       },
       {
         "name": "Five Big Ideas mapped to AAAS Vision and Change core concepts",
-        "description": "The book organises recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts.",
+        "description": "The book organizes recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts.",
         "evidence": "They map pedagogically to the five core concepts in AAAS Vision and Change in Undergraduate Biology Education [vis, 2011]"
       }
     ],
@@ -7094,9 +7097,9 @@
         "evidence": "with 𝐴= [(1.0, )] and 𝑏= [1.0], yielding the analytical optimum at 𝑥∗= 1.0 with 𝑓(𝑥∗) = −0.5."
       },
       {
-        "name": "Six-point step-size grid from α=0.01 to α=2.5",
-        "description": "Sweeps six fixed step sizes spanning conservative, near-optimal, aggressive and divergent regimes, with a gradient-norm tolerance and iteration cap.",
-        "evidence": "We evaluate 6 step sizes from 𝛼= 0.01 to 𝛼= 2.5, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model."
+        "name": "Four fixed step sizes from α = 0.25 to α = 2.5",
+        "description": "Tests four step sizes spanning the contracting and divergent regimes of the unit-Hessian example.",
+        "evidence": "We evaluate 4 step sizes from 𝛼= 0.25 to 𝛼= 2.5, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model."
       },
       {
         "name": "Comparison to scalar contraction factor ρ(α)=|1−α|",
@@ -7104,41 +7107,44 @@
         "evidence": "so the distance to the minimizer contracts by 𝜌(𝛼) = |1 −𝛼| per iteration whenever 𝜌< 1."
       },
       {
-        "name": "Stability grid (8 starts × 6 step sizes)",
-        "description": "Evaluates accuracy over 48 start/step-size combinations and separately times gradient_descent() on identity-Hessian quadratics of increasing dimension.",
-        "evidence": "To validate robustness, the optimizer is exercised across a grid of 8 starting points and 6 step sizes, producing 48 total evaluations."
+        "name": "Nine stability evaluations",
+        "description": "Crosses three starting points with three step sizes to measure sensitivity to initial conditions.",
+        "evidence": "To validate robustness, the optimizer is exercised across a grid of 3 starting points and 3 step sizes, producing 9 total evaluations."
       },
       {
-        "name": "Zero-mock test suite with ≥90% coverage gate and",
-        "description": "Tests src/ without mocks under a CI coverage gate; results are injected into the manuscript from the analysis CSV via placeholders.",
-        "evidence": "The GitHub Actions CI workflow enforces a mandatory >=90% statement coverage gate on projects/temp lates/template_code_project/src/ prior to treating the project as build-green."
+        "name": "Statement coverage gate",
+        "description": "Requires at least 90% statement coverage for the project source in continuous integration.",
+        "evidence": "The GitHub Actions CI workflow enforces a mandatory ≥90% statement coverage gate on projects/ templates/template_code_project/src/ prior to treating the project as build-green."
       }
     ],
     "key_findings": [
-      "Four of the six grid step sizes converged; the non-converged runs either hit the iteration cap at small α or were unstable when |1−α| ≥ 1.",
-      "α=1.0 reached the optimum in one iteration for this unit-Hessian problem, the fastest configuration.",
-      "The paper reports a stability boundary at α=2: α<2 converges and α≥2 diverges for the unit-Hessian problem.",
-      "In the dimensional benchmark, iterations to convergence rose only modestly (219 to 238) across two decades of dimension.",
-      "The author states the scientific claims are textbook material and the non-standard contribution is procedural (config-driven figures, CSV and manuscript numbers)."
+      "Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.",
+      "At α = 1.0 the optimizer reached the minimum in one update.",
+      "A nonzero error contracts for 0 < α < 2, oscillates without decay at α = 2, and grows for α > 2.",
+      "The similar iteration counts across dimensions reflect a contraction factor of 0.9 for the identity-Hessian benchmark.",
+      "A shared configuration drives the experiment, figures, CSV exports, and manuscript values."
     ],
     "domain": "Computational",
     "type": "Paper",
     "pdf_sha256": "fe79c270d3c484b77fcf201322400e48ef167a8cce6aa400fdd6288ddeac9755",
     "key_findings_evidence": [
-      "Results (this configuration): 4 of 6 grid points report converged=True in the CSV; non-convergent rows flag either slow progress at small 𝛼under the iteration cap or instability when |1 −𝛼| ≥1.",
-      "Fastest configuration in this experiment: 𝛼= 1.0 converges in 1 iteration(s).",
-      "Stability boundary: The critical threshold is 𝛼= 2 for this unit-Hessian problem; 𝛼< 2 converges, 𝛼≥2 diverges",
-      "iterations-to-convergence rises only modestly across two decades of 𝑑(219 →238).",
-      "The scientific claims through sec. 2, sec. 3, and sec. 4 are standard textbook material. The non-standard contribution is procedural:"
+      "0.25 1.0000 -0.5000 65 Yes converged 1.00 1.0000 -0.5000 1 Yes converged 1.50 1.0000 -0.5000 27 Yes converged 2.50 -1.2226e+14 7.4743e+27 80 No max_iterations",
+      "The exact step 𝛼= 1 makes the error zero in one update.",
+      "On the unit Hessian, 0 < 𝛼< 2 contracts. At 𝛼= 2 a nonzero error oscillates without decay, and for 𝛼> 2 it grows.",
+      "The similar iteration counts are expected because 𝜅(𝐼𝑑) = 1 and the contraction factor 𝜌= |1 −𝛼| = 0.9 is dimension-independent.",
+      "configuration in manuscript/config.yaml drives run_convergence_experiment(), figures, CSV exports, and RESULT_* token substitution"
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-15",
       "work_kind": "software/methods",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "Template exemplar; limitations (d=1 emphasis, identity Hessians, constant α only) are stated in sec. 8.4. Internal inconsistencies a reviewer may want to check: the Discussion claims 'uniform solution accuracy across all step sizes' and a 'monotonic relationship between step size and iteration count', and sec. 7.3.2 claims 'uniform convergence across the entire parameter space', but Table 1 shows α=2.5 diverging (inf objective) and α=0.01 capped at 1000, with iterations non-monotonic (1.5→27, 2.5→1000). Release block lists Version 2.5.2 but GitHub tag v2.5.1; README links v2.5.2.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-    }
+      "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+      "notes": "The four-step-size sweep and the separate nine-case stability grid answer different questions. Results apply to the specified quadratic models.",
+      "source_pdf_sha256": "fe79c270d3c484b77fcf201322400e48ef167a8cce6aa400fdd6288ddeac9755",
+      "source_text_sha256": "b32416904acaaa88a4751eddf431f839f692e24c7c3c5e2836251a5118195124",
+      "selected_record_id": "24987624"
+    },
+    "pages": 25
   },
   "2026_EditorialQualityAt": {
     "year": "2026",
@@ -7159,7 +7165,7 @@
     "venue": "Zenodo",
     "methods": [
       {
-        "name": "Five-stage pure-function pipeline: read, analyse, cross-check",
+        "name": "Five-stage pure-function pipeline: read, analyze, cross-check",
         "description": "template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.",
         "evidence": "The pipeline runs in five stages, each a pure function in the project’s src/ modules; the orchestrator script in scripts/ does only argument parsing and filesystem I/O."
       },
@@ -7186,7 +7192,7 @@
     ],
     "key_findings": [
       "The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.",
-      "On the bundled manuscript, the run analysed 8 files totalling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
+      "On the bundled manuscript, the run analyzed 8 files totaling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
       "Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).",
       "The stated contribution is architectural: a reusable prose-quality module any template project can opt into, plus a minimal configurable exemplar."
     ],
@@ -7239,14 +7245,14 @@
         "evidence": "A formal description of the Two-Layer Architecture and Standalone Project Paradigm that enables N independent research projects to share infrastructure without coupling."
       },
       {
-        "name": "YAML-declared 12-stage build DAG from tests through Pandoc/XeLaTeX",
-        "description": "Specifies the pipeline in pipeline.yaml; default full runs use 10 stages and --core-only runs 8.",
-        "evidence": "A detailed specification of the 12-stage DAG in infrastructure/core/pipeline/pipeline.yaml:"
+        "name": "Build graph with 17 stages",
+        "description": "The YAML configuration selects ten stages for default runs and eight for core runs.",
+        "evidence": "A detailed specification of the 17-stage DAG in infrastructure/core/pipeline/pipeline.yaml: default full runs use 10 stages; --mode core runs 8"
       },
       {
-        "name": "Zero-Mock testing policy with 90% project and 60%",
-        "description": "Tests use real filesystem operations and subprocess calls rather than mocks, with coverage thresholds enforced by the pipeline.",
-        "evidence": "with a Zero-Mock testing policy enforcing 90% project-level and 60% infrastructure-level coverage via real filesystem operations and subprocess invocations"
+        "name": "Coverage thresholds and checks for mocks",
+        "description": "The pipeline sets a 90% project coverage floor and a 60% infrastructure floor. It checks imports for prohibited mocking frameworks.",
+        "evidence": "coverage floors are 60% for infrastructure and 90% for each project. The static gate rejects prohibited mock-framework imports"
       },
       {
         "name": "Feature comparison against nine peer tools across fourteen dimensions",
@@ -7254,15 +7260,15 @@
         "evidence": "A comparative analysis positioning template/ against nine peer tools—Snakemake, Nextflow, CWL, Quarto, Jupyter Book, R Markdown, DVC, Overleaf, OpenAI Prism"
       },
       {
-        "name": "Multi-project pipeline runs measuring coverage, timing, integrity and",
-        "description": "Exemplar projects were run through the core pipeline on an Apple Silicon workstation, recording tests passed, durations and steganography timings.",
-        "evidence": "template/ was evaluated through multi-project pipeline execution, measuring test coverage, pipeline timing, output integrity, and steganographic performance across the canonical exemplars under projects/."
+        "name": "Comparison of the project configurations",
+        "description": "Inspects the repository for stage and test counts and records the declared coverage floor for each example.",
+        "evidence": "counts come from repository introspection, and the coverage column states each exemplar’s declared policy floor rather than an unversioned observed percentage."
       }
     ],
     "key_findings": [
-      "Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.",
+      "The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.",
       "The manuscript was itself produced by the pipeline it describes, with metrics injected from repository introspection.",
-      "The comparative analysis positions template/ as integrating fourteen distinctive enforcement capabilities in one repository.",
+      "The comparison identifies eleven capabilities in the template across fourteen surveyed dimensions.",
       "States that the provenance layer offers SHA-256 tamper detection but not cryptographic non-repudiation, since it lacks private-key signatures.",
       "Acknowledges the pipeline is single-machine, without native distributed execution, where Snakemake, Nextflow and CWL are superior."
     ],
@@ -7270,20 +7276,23 @@
     "type": "Paper",
     "pdf_sha256": "ca30ec301ff7026bde57f88b384f7483774520e092039cf83208b360113eebe0",
     "key_findings_evidence": [
-      "Overall success: 100 % pipeline completion for sampled runs.",
+      "A fresh run must be used to establish completion status or wall-clock performance for a particular machine and dependency set.",
       "This paper is itself a product of the template it describes.",
-      "A comparative analysis against nine peer tools across fourteen dimensions positions template/ as integrating fourteen distinctive enforcement capabilities",
+      "the eleven capabilities it supports (testing, provenance, documentation, and orchestration enforcement) of the fourteen surveyed dimensions",
       "The current system provides tamper detection (via SHA-256 hashing) but not non-repudiation in the cryptographic sense—it lacks private-key digital signatures.",
       "Distributed execution (e.g., across a compute cluster) is not natively supported, a gap where Snakemake, Nextflow, and CWL have clear superiority."
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-15",
       "work_kind": "software/methods",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "Software/infrastructure paper evaluated on its own exemplar projects. Internal inconsistency: abstract and Results cite fourteen distinctive capabilities, while the Conclusion says 'all eleven distinctive capabilities'.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-    }
+      "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+      "notes": "The paper distinguishes configured thresholds from measured coverage. The project table alone cannot establish a run’s success or timing.",
+      "source_pdf_sha256": "ca30ec301ff7026bde57f88b384f7483774520e092039cf83208b360113eebe0",
+      "source_text_sha256": "06d1bd77a4d374539e3b60b992f6b778595b7ca189679f745ed12b1e28dc6087",
+      "selected_record_id": "24987671"
+    },
+    "pages": 58
   },
   "2026_ActiveInferenceMulti": {
     "year": "2026",
@@ -7410,7 +7419,7 @@
     ],
     "key_findings": [
       "The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.",
-      "All module contract self-tests pass (rate 1.000) alongside 11 catalogued open gaps; the authors stress this is contract conformance, not biological validation.",
+      "All module contract self-tests pass (rate 1.000) alongside 11 cataloged open gaps; the authors stress this is contract conformance, not biological validation.",
       "BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.",
       "Strict swarm scenes are small scripted-pose contact scenes (3 scenes, 15 unique contact pairs); colony dynamics use reduced kernels with 50 agents representing 20,000 workers.",
       "The authors state the results do not show BeeStack can yet predict colony survival, pesticide response, full dance-language use, or field foraging success."
@@ -7968,7 +7977,7 @@
       }
     ],
     "key_findings": [
-      "The authors summarise the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
+      "The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.",
       "The authors state the methods are currently handwritten and optimization is still in progress.",
       "The authors state they lack a consistent automated formula but believe they can produce a full behavior table for any requested video or activity."
     ],
@@ -8322,7 +8331,7 @@
     "methods": [
       {
         "name": "Active Inference generative model drawn as a Bayesian graph",
-        "description": "The slides open with a labelled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.",
+        "description": "The slides open with a labeled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.",
         "evidence": "Here is an Active Inference Generative Model, expressed as a Bayesian Graph"
       },
       {
@@ -8337,7 +8346,7 @@
       },
       {
         "name": "Renormalization-group model of nested attention (Friston et al. 2023)",
-        "description": "A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modelled as nested attention.",
+        "description": "A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modeled as nested attention.",
         "evidence": "using the renormalization group approach towards modeling collective behavior from Friston et al. 2023"
       }
     ],
@@ -8405,7 +8414,7 @@
       "A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
       "Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.",
       "Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.",
-      "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour."
+      "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behavior."
     ],
     "domain": "Active Inference",
     "type": "Paper",
@@ -8413,7 +8422,7 @@
     "pdf_file": "2022_CanonicalNeuralNetworks.pdf",
     "pages": 15,
     "pdf_sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
-    "pdf_access_note": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the catalogued title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2.",
+    "pdf_access_note": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the cataloged title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2.",
     "license": "CC-BY-4.0",
     "key_findings_evidence": [
       "The present work addresses these issues by demonstrating that a class of canonical neural networks of rate coding models is functioning as—and thus universally characterised in terms of—variational Bayesian inference, under a particular but generic form of the generative model.",
@@ -8462,8 +8471,8 @@
         "evidence": "We suggest studying allostasis in terms of control theory, reviewing control theory’s applications to related issues in physiology, motor control, and decision making."
       },
       {
-        "name": "Capacity curves formalised as probability densities",
-        "description": "Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
+        "name": "Capacity curves formalized as probability densities",
+        "description": "Normalizes physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
         "evidence": "The probability density function (PDF) corresponding to the capacity curve shown in Figure 1, with the tick-marks delineating threshold (left) and saturation (right) values."
       },
       {
@@ -9094,7 +9103,7 @@
     ],
     "key_findings": [
       "The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.",
-      "Completeness is referential only: 282 of the 3341 catalogued shows have an empty setlist in gdshowsdb.",
+      "Completeness is referential only: 282 of the 3341 cataloged shows have an empty setlist in gdshowsdb.",
       "Repertoire is highly skewed: the song-performance Gini coefficient is 0.74 and the top decile of songs accounts for 50.61% of non-segment performances.",
       "The most frequent explicit segue in the corpus is the structural \"drums\" -> \"space\" passage, with 1197 occurrences.",
       "Wide pullbacks over a show recover its setlist and over a song recover its performance history, while the active roster is a non-monotone presheaf on the date poset."
@@ -9231,7 +9240,7 @@
       },
       {
         "name": "Schema-constrained JSON vote collection",
-        "description": "Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analysed.",
+        "description": "Uses Ollama structured output with a JSON Schema so parsing is a measured interface check before the binary vote matrix is analyzed.",
         "evidence": "First, a schema-constrained collection interface makes parsing a measured engineering boundary rather than a hidden source of invented labels."
       },
       {
@@ -9942,7 +9951,7 @@
     "methods": [
       {
         "name": "Plan/Build/Teach architecture: registry, definitions, skills tree",
-        "description": "Separates a catalogue registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
+        "description": "Separates a catalog registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.",
         "evidence": "A description of the Plan/Build/Teach architecture that keeps registry/, skills/, and docs/ageint/ coherent."
       },
       {
@@ -9967,7 +9976,7 @@
       }
     ],
     "key_findings": [
-      "The generated catalogue reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+      "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
       "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
       "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
       "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
@@ -9975,7 +9984,7 @@
     ],
     "domain": "Computational",
     "type": "Paper",
-    "pdf_sha256": "",
+    "pdf_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
     "key_findings_evidence": [
       "The live generated catalogue reports one hundred implemented skills across seven taxonomy groups",
       "This is a local quality gate, not a safety proof. It can show that all 100 skills include group-aware defensive boundaries,",
@@ -9990,7 +9999,8 @@
       "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
       "notes": "Software/skills-library manuscript; all reported results are repository-local conformance checks, explicitly not empirical validation. Large supplemental catalogue (S10-S11) not used.",
       "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-    }
+    },
+    "pages": 72
   },
   "2026_TemplateMadlib": {
     "year": "2026",
@@ -10596,9 +10606,9 @@
         "evidence": "topological_order schedules the validated steps with Kahn’s algorithm [Kahn, 1962]: repeatedly remove a step whose dependencies are all already scheduled, breaking ties by ascending step_id so the same method always yields the same order"
       },
       {
-        "name": "Two worked example methods and zero-mock test suite",
-        "description": "Demonstrates the DSL on a wet-lab PBS preparation and an automated sensor-calibration sweep, tested without mocks under a 90% coverage gate.",
-        "evidence": "We specify two methods with all_example_methods() (src/methods_dsl/examples_methods.py): PBSPreparation, an original — not copied from BPL’s shipped examples — manual bench preparation in BPL’s own domain, and SensorCalibrationSweep"
+        "name": "Two worked procedures",
+        "description": "Compares a manual bench preparation with a sensor calibration that combines automation and human sign-off.",
+        "evidence": "PBSPreparation, an original — not copied from BPL’s shipped examples — manual bench preparation in BPL’s own domain, and SensorCalibrationSweep, a non-biology controlled procedure mixing automated measurement with a human sign-off step."
       }
     ],
     "key_findings": [
@@ -10606,7 +10616,7 @@
       "Live recompilation of each example method produced identical plan hashes, and a 3-record demonstration provenance hash-chain verified.",
       "The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.",
       "Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.",
-      "The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain."
+      "Sensor calibration used the existing vocabulary without introducing a new step kind or execution target."
     ],
     "domain": "Computational",
     "type": "Paper",
@@ -10616,16 +10626,19 @@
       "Recompiling each example method twice and comparing plan_hash values yields: determinism check = Yes.",
       "a controlled vocabulary expressed as typed, validated dataclasses — not a parsed text grammar — is suﬀicient to reproduce BPL’s core safety properties at a scope appropriate for a template exemplar.",
       "Kahn’s algorithm [Kahn, 1962] alone does not guarantee a stable schedule across runs — the ascending-step_id tie-break is what makes plan_hash reproducible",
-      "SensorCalibrationSweep reuses every StepKind and Target the wet-lab-flavored PBSPreparation example uses; nothing was added to support a second domain."
+      "SensorCalibrationSweep introduces no new StepKind or Target"
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-15",
       "work_kind": "software/methods",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "Methods-paper template exemplar; only two worked examples (not a corpus). The abstract says units span six dimensions while the methodology and setup tables list seven.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
-    }
+      "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+      "notes": "The author evaluates two deliberately valid examples. The gate counts describe those examples.",
+      "source_pdf_sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667",
+      "source_text_sha256": "40e894bad50a824555aa79b81ebe1ea15a2c03db6c4921d19aa73deeeaa26e48",
+      "selected_record_id": "24987655"
+    },
+    "pages": 16
   },
   "2026_CaliforniaPublicRecords": {
     "year": "2026",
@@ -11360,7 +11373,7 @@
     ],
     "key_findings": [
       "The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.",
-      "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised.",
+      "For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalized.",
       "The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.",
       "The work explicitly makes no scientific claim about the synthetic data; claims are limited to how to describe and release a dataset."
     ],
@@ -11478,7 +11491,7 @@
       },
       {
         "name": "Discrete POMDP generative model over grid cells with",
-        "description": "Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
+        "description": "Waypoints are discretized into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
         "evidence": "The default configuration uses the grid spatial discretizer with 4 bins per axis, 4 time-of-day bins, speed thresholds 10, 50, 150 km/day"
       },
       {
@@ -11895,10 +11908,10 @@
   "2026_LineSet": {
     "year": "2026",
     "topic": "LineSet",
-    "name": "The Line Set: Holding Instruments Apart",
-    "description": "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.",
+    "name": "The Line Set: The Collected Volume",
+    "description": "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose. The manuscript comes from the September 2026 deposit. The December 2026 Zenodo record archives the project source.",
     "authors": "Daniel Ari Friedman",
-    "abstract": "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.",
+    "abstract": "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose. The manuscript comes from the September 2026 deposit. The December 2026 Zenodo record archives the project source.",
     "keywords": [
       "modularity",
       "information hiding",
@@ -11946,10 +11959,10 @@
       "source": "full_text.md",
       "source_text_sha256": "de1e5f5fc75320eae3b52c951d051ceb1a296e6cf56fa4675d813a929da5e2c2",
       "source_pdf_sha256": "deaac4ed4bb747b4fd7c97fe67535ff28fd65764b4ae9a45e2225ab589b69f25",
-      "date": "2026-11-06",
+      "date": "2026-12-15",
       "kind": "curated_summary",
       "reviewed_by": "Codex AI-assisted public-source curator",
-      "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
+      "scope": "Summary of the selected manuscript and its relationship to the December source archive. The manuscript supplies the methods and findings."
     },
     "venue": "Zenodo",
     "domain": "Computational",
@@ -13213,14 +13226,14 @@
     "venue": "Zenodo",
     "methods": [
       {
-        "name": "daf-jev layered Python client for the System One endpoint",
-        "description": "Implements typed builders (noul, choice, score), sync/async clients with a pure retry policy, and a typed exception hierarchy over one HTTP endpoint.",
-        "evidence": "daf-jev is organized as a strict layering: an ergonomic surface (CLI, MCP server, scripts, benchmarks) on top of pure-logic composition, on top of primitives and wire types, on top of a single transport and client layer that owns all I/O."
+        "name": "Typed decision clients and provider adapters",
+        "description": "Combines typed clients and pure composition with adapters for local models, hosted endpoints, constrained generation, and supervised references.",
+        "evidence": "daf-jev provides typed native decision clients and pure composition, extended by provider adapters and a frozen benchmarking protocol for local models, hosted decision endpoints, constrained generation and supervised references."
       },
       {
-        "name": "Pure-function decision patterns and a concurrent batch Evaluator",
-        "description": "composite_score, confidence_gate, and route/pick turn typed answers into decisions locally; the Evaluator runs a fixed question set over many states without aborting on failures.",
-        "evidence": "Per-state failures never abort the batch; they are captured into the evaluation record alongside the answers and the measured latency, so one malformed state cannot cost the run."
+        "name": "Grouped evaluation and decision policies",
+        "description": "Supports grouped evaluation, policy selection on validation data, cost-aware cascade replay, and per-attempt accounting.",
+        "evidence": "It supports grouped evaluation, validation-selected selective policies, cost-aware cascade replay, exact Bayes inference under supplied factors, and immutable per-attempt accounting."
       },
       {
         "name": "Live-API batching benchmark at batch widths 5, 10, and 20",
@@ -13233,36 +13246,39 @@
         "evidence": "benchmarks/bench_calibration.py runs 6 short states 5 times each against the jev-latest model and scores choice answers under a self-consistency proxy"
       },
       {
-        "name": "No-mock test suite and hash-manifested documentation snapshot",
-        "description": "Unit tests drive the real transport against a local HTTP server; model claims are grounded in a 108-page hashed snapshot of the vendor documentation.",
-        "evidence": "The test suite follows the no-mock convention: unit tests drive the real transport against a real local HTTP server fixture, and live tests hit the real API only when a key is present in the environment"
+        "name": "Scoring against independent labels",
+        "description": "Distinguishes scores based on independent labels from the concentration of predictions and agreement across repeated responses.",
+        "evidence": "The study distinguishes proper scoring against independent labels from distribution concentration and modal self-agreement."
       }
     ],
     "key_findings": [
       "Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.",
-      "At the widest batch width the sequential strategy used 4.22 times the tokens of the batched call, so batching was both faster and cheaper.",
+      "At the widest batch width, sequential calls used 4.22 times as many tokens as the batched call. The ratio measures token use.",
       "End-to-end decision pipelines had median wall times of 0.133 s (composite scoring) and 0.129 s (intent routing).",
-      "Under a self-consistency proxy, the calibration benchmark reported ECE 0.0730 and Brier 0.0252; the author notes this shows consistency with proxy labels, not correctness about the world.",
-      "The unit test suite reached 93.08 measured coverage."
+      "Against proxy labels, the choice benchmark reported an expected calibration error of 0.0730 and a Brier score of 0.0252.",
+      "The paper reports software coverage of 92.95% for the retained verification inputs."
     ],
     "domain": "Computational",
     "type": "Paper",
-    "pdf_sha256": "",
+    "pdf_sha256": "c5b3f5d21eee2a0b4ef7d44378eed85eb3e2af5a2c64888081ea9823bde4c7b6",
     "key_findings_evidence": [
-      "Batching a batch’s worth of questions into one call yields wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths",
-      "the sequential strategy consumes 4.22 times the tokens of the batched call at the widest setting — batching is simultaneously faster and cheaper.",
-      "End-to-end decision pipelines complete at a median wall time of 0.133 for composite scoring and 0.129 for intent routing, so confidence-gated decisions can sit inline on interactive request paths.",
-      "The expected calibration error of 0.0730 and the Brier score of 0.0252 indicate that reported choice confidence is broadly consistent with the proxy labels",
-      "The unit test suite stands at 93.08 measured coverage"
+      "Questions per batch Wall-time speedup vs sequential 5 3.98 10 8.77 20 18.55",
+      "at the widest configured batch width the sequential strategy consumes 4.22 times the tokens of the batched call. This ratio measures total tokens, not reported USD.",
+      "composite_score 0.133 0.242 intent_routing 0.129 0.152",
+      "Expected calibration error (choice, proxy) 0.0730 Brier score (choice, proxy) 0.0252",
+      "Current software coverage is 92.95%, bound to retained verification inputs."
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-15",
       "work_kind": "software/methods",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "All benchmarks are single-model (jev-latest) live-API measurements from one session (2026-09-16); the paper flags live-API variance, early-access documentation, and the self-referential calibration proxy as limitations. One method quote contains a Greek question mark (U+037E) from extraction in place of a semicolon.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-    }
+      "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+      "notes": "The live API timing and calibration values come from an earlier benchmark session. Self-consistency alone cannot establish correctness against independent labels.",
+      "source_pdf_sha256": "c5b3f5d21eee2a0b4ef7d44378eed85eb3e2af5a2c64888081ea9823bde4c7b6",
+      "source_text_sha256": "c38923c836eb41dc5e0cce132de650f1f2eeeadc11f7c436548edeb68d371d1e",
+      "selected_record_id": "23270982"
+    },
+    "pages": 30
   },
   "2026_GreenLine": {
     "year": "2026",
@@ -13361,7 +13377,7 @@
       },
       {
         "name": "Formal definition of readings, commitments and fresh sets",
-        "description": "A reading is formalised as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
+        "description": "A reading is formalized as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
         "evidence": "A reading is a tuple 𝑅= (𝑣, 𝐹, 𝑁, 𝑑, 𝑔) where 𝑣is the file verdict, 𝐹is a tuple of commitment findings, 𝑁is a tuple of intake notes, 𝑑is the review date, and 𝑔is the registry digest."
       },
       {
@@ -13411,54 +13427,41 @@
     "venue": "Zenodo",
     "methods": [
       {
-        "name": "Per-project consent ledger with four recorded states",
-        "description": "Defines a ledger of (party, state, scope, date) records where absence of consent is represented only by an explicit UNRECORDED state.",
-        "evidence": "The ledger records four states: CONSENTED, DECLINED, WITHDRAWN, and UNRECORDED Definition 1."
+        "name": "Dated review of a project dossier",
+        "description": "The reviewer supplies a project file and a review date. The evaluator checks the declared parties, statements and uses against a versioned set of rules.",
+        "evidence": "The evaluator checks intake, applicability, coverage, statement history, and use against a versioned rule registry."
       },
       {
-        "name": "Staged, fail-closed intake with set-aside codes",
-        "description": "Intake dispositions every submitted record as KEPT or one of four set-aside codes with a preserving note, never dropping or inventing states.",
-        "evidence": "Intake first dispositions every submitted record: KEPT, or one of four set-aside codes (malformed, unreadable date, future date, unknown state), each carrying a note that preserves the submission Definition 3."
-      },
-      {
-        "name": "Tag-matched rule registry producing three verdicts",
-        "description": "Versioned consent rules are matched to projects by declared tags and scored against the kept ledger to yield ACCOUNTED, UNACCOUNTED, or OUT_OF_SCOPE.",
-        "evidence": "Rules are then matched to the project by declared tags and scored against the kept ledger Definition 2. A rule is ACCOUNTED only when the kept ledger holds the states it requires"
-      },
-      {
-        "name": "Formal definitions and propositions bound to tests",
-        "description": "States the instrument's behaviour as definitions and propositions (non-permission, fail-closed, declines persist, scope travels) linked to a claim-ledger test.",
-        "evidence": "All formalism references in this manuscript resolve to blocks declared in 03b_formalism.md and are bound by tests/test_form alism_claim_ledger.py through data/formalism_claim_ledger.json."
-      },
-      {
-        "name": "Worked example reviews",
-        "description": "Illustrates behaviour with a community interview study, a fully set-aside submission, and an out-of-scope project.",
-        "evidence": "A community interview study declares tags research and community and submits two records: interviewees CONSENTED with scope “quoted, named”, and a moderator UNRECORDED."
+        "name": "Worked comparisons",
+        "description": "The study varies one type of evidence or the review date while holding the project description, tags and roster fixed.",
+        "evidence": "The checked cases below vary one kind of evidence or the review day."
       }
     ],
     "key_findings": [
-      "In the worked interview example, one UNRECORDED moderator entry causes the review to return UNACCOUNTED, with absence recorded rather than inferred.",
-      "Empty, fully set-aside, or unscorable inputs return UNACCOUNTED with a note rather than raising an exception or a fabricated value.",
-      "No verdict, including ACCOUNTED, grants or implies permission; it describes ledger coverage only.",
-      "The author notes the instrument cannot verify that a recorded state was given honestly, freely, or recently, and that ACCOUNTED is coverage, not safety."
+      "Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.",
+      "In the October 19 review, the evaluator sets aside a withdrawal dated October 20 and returns ACCOUNTED.",
+      "The verdict describes documentation coverage. It cannot grant permission."
     ],
     "domain": "Active Inference",
     "type": "Paper",
-    "pdf_sha256": "",
+    "pdf_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
     "key_findings_evidence": [
-      "The review keeps both records, applies the naming, recording, and decline rules, and returns UNACCOUNTED with reasons naming the UNRECORDED entry. Absence is recorded; nothing is inferred.",
-      "For every empty or fully set-aside scan set, and for every unscorable registry, the review returns UNACCOUNTED with an explanatory note and zero findings; no path raises an exception or returns a fabricated value.",
-      "No verdict grants, implies, or encodes permission.",
-      "It cannot verify that a recorded state was given honestly, freely, or recently. • ACCOUNTED is coverage, not safety: a complete ledger of coerced consent is still complete."
+      "Remove B’s statement UNACCOUNTED The reviewer sees a missing party record in the declared roster.",
+      "Add an A withdrawal dated 2026-10-20 and review on 2026-10-19 ACCOUNTED Intake sets aside the future statement and records the disposition.",
+      "No verdict grants, implies, or encodes permission."
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-15",
       "work_kind": "software/methods",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "Short software/instrument specification with formal definitions; no empirical data.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-    }
+      "selected_record_id": "25069476",
+      "source_pdf_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+      "source_text_sha256": "bf2d83dd7b035e07be24a2df2456a6f1a29bc9627e534de3ee2d2ea557d231a6",
+      "method": "Codex checked the quoted passages against the extracted manuscript after normalizing whitespace. The two methods cite pages 3 and 8. The three findings cite pages 8, 8 and 7.",
+      "notes": "These examples describe the manuscript. The software tests were not independently reproduced."
+    },
+    "pages": 12,
+    "license": "CC-BY-4.0"
   },
   "2026_SilverLine": {
     "year": "2026",
@@ -14203,7 +14206,7 @@
     "pdf_file": "observers_are_all_you_need_r2065.pdf",
     "pages": 71,
     "pdf_sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
-    "pdf_access_note": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the catalogued title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
+    "pdf_access_note": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the cataloged title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
     "license": "CC-BY-NC-SA-4.0",
     "key_findings_evidence": [
       "Thus all seven operational clauses are inhabited at one finite cut.",
@@ -14375,35 +14378,40 @@
     "venue": "Zenodo",
     "methods": [
       {
-        "name": "Registry of 109 scoped, executable cross-programme claims",
-        "description": "Pairs each claim across OPH, the Free Energy Principle and Synergetics with a probe that reports the computed values and a verdict (identification, obstruction or complementarity), plus source pins so every comparison can be rerun.",
-        "evidence": "A registry records 109 scoped claims: 51 identifications, 45 obstructions and 13 complementarities. Each claim has a probe that reports the values behind its verdict."
+        "name": "Executable claim registry",
+        "description": "The authors specify the object, assumptions and observable for each comparison. A probe computes the values used to decide the claim.",
+        "evidence": "Each registry entry names a mathematical object and the observation that can decide a claim about it."
       },
       {
-        "name": "Finite icosahedral carrier treated as a simplicial complex",
-        "description": "Models OPH's carrier with ports as vertices and seams as edges, carries integer load configurations and a native seam event, and reuses one graph Laplacian as free-exchange Hamiltonian, mean repair update and Gaussian precision.",
-        "evidence": "Its vertices are ports, and its edges are seams."
+        "name": "Icosahedral graph construction",
+        "description": "The authors reconstruct the 12-port graph from oriented faces and compare the resulting 30 seams with the independent seam list.",
+        "evidence": "We derive the adjacency from that rule and compare the vertex sets of the resulting graph triangles with the supplied face vertex sets."
       },
       {
-        "name": "Exact arithmetic and closed-form spectra on the carrier",
-        "description": "Derives the port chart, spectra, symmetry group and cohomology of the icosahedral carrier exactly, and separates exact results from numerical corroboration at a stated tolerance.",
-        "evidence": "The results distinguish exact arithmetic from numerical corroboration at a stated tolerance."
+        "name": "Journal arrival times",
+        "description": "With fixed enrollment, the authors compare the origins reached at each journal update with an independent calculation of shortest paths.",
+        "evidence": "the journal’s origin set at each tested home and version matched an independent shortest-path calculation."
       },
       {
-        "name": "Gaussian-inference and stability-transfer probes on graphs and lattices",
-        "description": "Compares harmonic extension with the predictive-coding fixed point, tests area-weighted field steps on trivalent charts and cuboctahedra, and runs journal/reader experiments on Goldberg duals reconstructed from the carrier’s twenty faces.",
-        "evidence": "each journal version on our Goldberg graphs agrees with a graph-distance ball"
+        "name": "Classification on fresh copies",
+        "description": "The authors compare link and phase measurements on separately prepared copies and enumerate the decision rules for distinguishing a coherent pair from its dephased control.",
+        "evidence": "The probe checks the decision by enumerating deterministic rules."
+      },
+      {
+        "name": "Bridge and face controls",
+        "description": "The authors perturb a bridge between two hexagonal loops and compare local and distant readings. A second perturbation on the receiver’s own face tests its response.",
+        "evidence": "Add the same flux on a seam of the receiver’s face."
       }
     ],
     "key_findings": [
-      "Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.",
-      "The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there.",
-      "Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.",
-      "A post-release control shows a bridge flux visible locally while a distant face-driven receiver returns the same trace for both preparations."
+      "The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.",
+      "With equal prior odds, the lowest classification error for a coherent pair and its dephased control was 1/2 for the link reader and 1/4 for the phase reader.",
+      "The area-weighted field step preserved a centered Gaussian on the trivalent charts tested. A face mode on the cuboctahedron grew at a step size within the trivalent stability interval.",
+      "In the synthetic bridge test, the local meter changed by one unit while receivers on either loop saw the same trace as before."
     ],
     "type": "Paper",
-    "pages": 103,
-    "pdf_sha256": "a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a",
+    "pages": 100,
+    "pdf_sha256": "39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b",
     "license": "mit-license",
     "content_completion": {
       "status": "verified",
@@ -14411,7 +14419,21 @@
       "evidence": [
         "papers/2026_OPHFEP_Synergetics/full_text.md"
       ],
-      "completed_at": "2026-12-14"
+      "completed_at": "2026-12-15"
+    },
+    "key_findings_evidence": [
+      "Each of the 101 entries in our executable registry states an identification, an obstruction or a complementarity (47, 42 and 12, respectively), together with its assumptions and computed evidence.",
+      "For a coherent pair and its dephased control with equal prior odds, the link reader has minimum classification error 1/2. The phase reader reduces that error to 1/4.",
+      "An area-weighted field step preserves a centred Gaussian on the tested trivalent charts. A cuboctahedral face mode grows at a step size inside the trivalent stability interval.",
+      "The local bridge reading changes by 1. The recurrence leaves the perturbation on the bridge at every step, hence a receiver on either loop sees exactly the unperturbed trace."
+    ],
+    "summary_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-15",
+      "work_kind": "preprint",
+      "source_pdf_sha256": "39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b",
+      "method": "Each quotation was matched to the specified PDF page after whitespace normalization.",
+      "notes": "These summaries describe the results reported in the 0.3.0 manuscript. No independent replication was performed."
     }
   },
   "2026_CrossTalk_on_the_Page": {
@@ -15408,7 +15430,7 @@
     "pdf_file": "2024_NeuronalPacketsThoughtseeds.pdf",
     "pages": 48,
     "pdf_sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
-    "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the catalogued DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed.",
+    "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the cataloged DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed.",
     "license": "arXiv nonexclusive-distrib 1.0",
     "key_findings_evidence": [
       "This hierarchical interplay, mediated by nested Markov blankets and reciprocal message passing, facilitates the emergence of thoughtseeds as coherent patterns of activity that guide perception, action, and learning.",
@@ -15864,7 +15886,7 @@
     "methods": [
       {
         "name": "Question-driven guidance for online teams",
-        "description": "Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.",
+        "description": "Organizes trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.",
         "evidence": "Here are a set of questions to reflect on and review with your team to start building that trust."
       },
       {
@@ -16332,7 +16354,7 @@
     "pdf_file": null,
     "pages": null,
     "pdf_sha256": null,
-    "pdf_access_note": "Not applicable: this is a catalogued contribution title within the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904), with no standalone article, DOI, byline, abstract or PDF artifact. Checked https://doi.org/10.1126/science.abg0904 and https://api.crossref.org/works/10.1126/science.abg0904, which expose only the containing feature. The only open deposit is a different contributor's accepted manuscript, recorded in 2021_DefiningEvents; there is no Disinforge artifact to acquire.",
+    "pdf_access_note": "Not applicable: this is a cataloged contribution title within the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904), with no standalone article, DOI, byline, abstract or PDF artifact. Checked https://doi.org/10.1126/science.abg0904 and https://api.crossref.org/works/10.1126/science.abg0904, which expose only the containing feature. The only open deposit is a different contributor's accepted manuscript, recorded in 2021_DefiningEvents; there is no Disinforge artifact to acquire.",
     "content_completion": {
       "status": "verified",
       "source": "metadata",
@@ -16529,35 +16551,35 @@
     "venue": "Zenodo (preprint)",
     "methods": [
       {
-        "name": "Source admission and audit of a declared GNN portfolio",
-        "description": "Source admission and audit of a declared GNN portfolio: 30 ComputingStackComponentModel bundles, each pairing a GNN document, exact sidecar, supported family adapter, observation contract and parameter axes, with five evidence classes (native semantics, source notation, projection/composition, retained assessment, execution custody) kept separate.",
-        "evidence": " computingstackcomponentmodel "
+        "name": "Observation contracts across the computer stack",
+        "description": "Links observations to executable GNN models in 30 bundles covering hardware, operating systems, runtimes, and services.",
+        "evidence": "Active Computeference links those contracts to executable Generalized Notation Notation (GNN) models in 30 bundles spanning hardware, operating systems, runtimes and services."
       },
       {
-        "name": "Executable analytic evaluation of the admitted laws ",
-        "description": "Executable analytic evaluation of the admitted laws - scalar and contextual Beta-Bernoulli rates, Gaussian mean, categorical HMM, scalar linear-Gaussian state space, and controlled categorical policy scoring - against independent references (exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning, bounded policy sums).",
-        "evidence": "exact rational beta conditioning, finite hmm path enumeration, gaussian joint conditioning"
+        "name": "Independent analytic references",
+        "description": "Uses exact Beta conditioning, enumeration of hidden Markov model paths, and Gaussian conditioning as independent checks.",
+        "evidence": "Independent references use exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning"
       },
       {
-        "name": "Joint composition through a versioned frontend",
-        "description": "Joint composition through a versioned frontend: a 60-rate independent product at two observation indices, a finite shared-regime selector with posterior weights, canonical max-centred log-weight probabilities, and separate Float64 projection-availability checks.",
-        "evidence": " projection-availability checks"
+        "name": "Joint specifications",
+        "description": "Compares two dependence structures, including a product with 60 rates and 120 observation slots.",
+        "evidence": "The 2 joint specifications encode distinct dependence structures. The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots."
       },
       {
-        "name": "Witnessed validation and qualification",
-        "description": "Witnessed validation and qualification: 496 calls with 393 completed results and 103 expected refusals against 5,071 scalar entries, a dedicated-VM assessment of 30 profiles and 5 cross-layer compositions, and a TCP-retransmission replication with fixed forecast, Brier score and per-topology error limits.",
-        "evidence": " with 393 completed results and 103 expected refusals"
+        "name": "Validation against mathematical references",
+        "description": "Checks production responses against independent calculations on the specified inputs.",
+        "evidence": "We compare production responses against independent mathematical references for stated inputs"
       }
     ],
     "key_findings": [
       "The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.",
-      "The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.",
+      "Integrating over each shared rate in the 60-rate product makes the pair of observations at that coordinate dependent.",
       "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
       "In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748."
     ],
     "domain": "Computational",
     "type": "Paper",
-    "pdf_sha256": "08b569b65d7711a9066d8d68167cf6d1d3dadb903283878e3d7251723b3f4a05",
+    "pdf_sha256": "8bdcac10eb0d3388ba849b527d1f7960a1abbd0abcf9a2823563ad9ac901331e",
     "license": "CC BY 4.0 for the author's original manuscript and figures; per-file notices apply.",
     "content_completion": {
       "status": "verified",
@@ -16567,7 +16589,24 @@
       ],
       "completed_at": "2026-12-14"
     },
-    "github_release_url": "https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2"
+    "github_release_url": "https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2",
+    "key_findings_evidence": [
+      "The witness recorded 496 calls, with 393 completed results and 103 expected refusals. It checked 5,071 scalar entries against independent references. Every exe- cutable source passed the comparisons for its declared valid cases.",
+      "The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots. Integrating out each rate shared across indices 0 and 1 gives a dependent pair of observations at that coordinate.",
+      "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
+      "a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted a probability of 0.69377. Across newly instantiated held-out topologies, 419 of 576 connections were positive and the largest topology- rate error was 0.08748."
+    ],
+    "summary_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-15",
+      "work_kind": "software/methods",
+      "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+      "notes": "The dedicated virtual machine assessment used an earlier execution source. The comparisons cover the declared cases.",
+      "source_pdf_sha256": "8bdcac10eb0d3388ba849b527d1f7960a1abbd0abcf9a2823563ad9ac901331e",
+      "source_text_sha256": "a1e7b62680192e663e43201797d272d811ba95c89cdbd20e04c810fdcad84623",
+      "selected_record_id": "25091625"
+    },
+    "pages": 151
   },
   "2026_EntoTech": {
     "year": "2026",
@@ -16737,7 +16776,7 @@
     "pdf_file": "2026_RecognizingMindWandering.pdf",
     "pages": 47,
     "pdf_sha256": "106bb94ab4526723443aeda0ca1bc39f030e511d2f225658d36854cde92c059e",
-    "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2607.14833 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 47 pages). Page 1 title and authors Kavi, Friedman and Patow match the catalogued DOI 10.48550/arXiv.2607.14833; no separate journal version was identified.",
+    "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2607.14833 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 47 pages). Page 1 title and authors Kavi, Friedman and Patow match the cataloged DOI 10.48550/arXiv.2607.14833; no separate journal version was identified.",
     "license": "arXiv nonexclusive-distrib 1.0",
     "key_findings_evidence": [
       "Recognition and the same distraction overlapped briefly in both phenotypes, with medians under a second (Table 2).",
@@ -16795,7 +16834,7 @@
       },
       {
         "name": "Offline deterministic fixture replay",
-        "description": "Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.",
+        "description": "Replays a labeled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.",
         "evidence": "The offline path uses a deterministic synthetic fixture with reserved identifiers and generated authors. It is useful for CI and structural testing only; it is never a substitute for a representative live review."
       }
     ],
@@ -17018,5 +17057,74 @@
       ],
       "completed_at": "2026-12-14"
     }
+  },
+  "2026_ActiveInferenceSkills": {
+    "year": "2026",
+    "topic": "ActiveInferenceSkills",
+    "name": "Active Inference Skills",
+    "authors": "Daniel Ari Friedman",
+    "tags": [
+      "active inference",
+      "agent skills",
+      "scientific reproducibility",
+      "model audit"
+    ],
+    "description": "Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.",
+    "abstract": "How can someone tell whether a model was parsed correctly, whether two inference engines agree, or whether a result can be reproduced? The paper organizes these questions into reusable skills with declared prerequisites. It shows how a reader can select a task, recover its inputs, run a comparison, and trace a claim to its supporting observation. Version 0.4.0 includes 43 skills, 56 reference modules, and 113 task profiles. The author reports that all 38 retained checks met their stated criteria. Those checks cover 31 skills and describe behavior under particular conditions. Evaluating whether the library improves learning or task completion would require separate studies.",
+    "keywords": [
+      "active inference",
+      "agent skills",
+      "scientific reproducibility",
+      "model audit"
+    ],
+    "doi": "10.5281/zenodo.25216383",
+    "venue": "Zenodo",
+    "domain": "Active Inference",
+    "type": "Paper",
+    "pages": 28,
+    "pdf_sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+    "license": "Apache-2.0",
+    "methods": [
+      {
+        "name": "Skill selection and prerequisites",
+        "description": "The finder ranks task descriptions and aliases against a query. Exporting a skill also includes its prerequisites, such as validating a model before comparing inference engines.",
+        "evidence": "Export follows prerequisites transitively."
+      },
+      {
+        "name": "Replaying a recorded check",
+        "description": "A reviewer recovers a specific input and source revision, checks the input digest, and compares the output and a control against the original criterion.",
+        "evidence": "Locate the reviewed source revision and recover the named inputs. Verify the fixture digest."
+      },
+      {
+        "name": "Comparing success rates",
+        "description": "A worked example compares equal weights per maze with equal weights per trial, then repeats the calculation with equal trial counts.",
+        "evidence": "The difference of 1/10 arises because the mazes contributed unequal numbers of trials."
+      }
+    ],
+    "key_findings": [
+      "The four packs contain 43 skills and 56 reference modules.",
+      "The author reports that all 38 retained checks passed their stated criteria. Those checks covered 31 of the 43 skills.",
+      "In the maze example, averaging by maze gives a success rate of 65%. Pooling the individual trials gives 75% because some mazes contributed more trials."
+    ],
+    "key_findings_evidence": [
+      "Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs.",
+      "The ledger contains 38 checks owned by 31 unique skills.",
+      "Averaging the success rate across mazes gives 13/20, while pooling all trials gives 3/4."
+    ],
+    "summary_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-15",
+      "work_kind": "Software methods paper",
+      "method": "Checked each supporting passage against the extracted text. Pages 5, 7, 11, and 14 describe the inventory, skill dependencies, recorded outcomes, and replay protocol. Pages 15–16 distinguish proposed evaluations from observed checks."
+    },
+    "content_completion": {
+      "status": "verified",
+      "source": "full_text",
+      "evidence": [
+        "papers/2026_ActiveInferenceSkills/full_text.md"
+      ],
+      "completed_at": "2026-12-15"
+    },
+    "github_repo": "ActiveInferenceInstitute/aii-active-inference-skills"
   }
 }

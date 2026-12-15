@@ -3,7 +3,7 @@
 
 The Evidence Ledger (``evidence.html``) records *site-level* claims — aggregate
 statements such as "the curated bibliography contains N works". This orchestrator
-records the complementary *work-level* posture: for each catalogued work, which
+records the complementary *work-level* posture: for each cataloged work, which
 independently checkable artifacts exist.
 
 The ledger deliberately scores **availability**, not correctness. A work can hold
@@ -20,7 +20,7 @@ Signals (each binary, each derived from an existing generated export):
                      with a Zenodo record) rather than only a live web page.
 ``open_full_text``   Full text was extracted and is served from this site.
 ``source_documents`` A paper folder with a README accompanies the entry.
-``executable_code``  A catalogued repository declares this work as its paper.
+``executable_code``  A cataloged repository declares this work as its paper.
 ``agent_readable``   Structured agent guidance (AGENTS.md or SKILL.md) exists.
 ===================  =============================================================
 
@@ -270,7 +270,7 @@ def render_html(ledger: dict) -> str:
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reproducibility Ledger — Daniel Ari Friedman</title>
-    <meta name="description" content="Per-work reproducibility ledger: which of {total} catalogued works carry a persistent identifier, an archived copy, open full text, source documents, executable code, and agent-readable guidance.">
+    <meta name="description" content="Per-work reproducibility ledger: which of {total} cataloged works carry a persistent identifier, an archived copy, open full text, source documents, executable code, and agent-readable guidance.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/reproducibility.html">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -282,7 +282,7 @@ def render_html(ledger: dict) -> str:
     {HEAD_EXTRAS}
     <meta property="og:type" content="website">
     <meta property="og:title" content="Reproducibility Ledger — Daniel Ari Friedman">
-    <meta property="og:description" content="What a third party can check without asking the author: per-work reproducibility signals across {total} catalogued works.">
+    <meta property="og:description" content="What a third party can check without asking the author: per-work reproducibility signals across {total} cataloged works.">
     <meta property="og:url" content="https://danielarifriedman.com/reproducibility.html">
     <meta property="og:image" content="https://danielarifriedman.com/og-cite-verify.jpg">
     <meta property="og:image:width" content="1200">
@@ -327,7 +327,7 @@ def render_html(ledger: dict) -> str:
 {render_breadcrumb(_BREADCRUMB)}
     <header class="page-hero">
         <h1>Reproducibility Ledger</h1>
-        <p class="sub">What a third party can check about each of {total} catalogued works without asking me for anything.</p>
+        <p class="sub">What a third party can check about each of {total} cataloged works without asking me for anything.</p>
     </header>
     <main id="main" class="main">
         <section class="section">
@@ -404,7 +404,7 @@ def render_md(ledger: dict) -> str:
         "",
         "---",
         "",
-        f"What a third party can check about each of {total} catalogued works without asking the author for anything.",
+        f"What a third party can check about each of {total} cataloged works without asking the author for anything.",
         "",
         "This ledger scores **artifact availability, not correctness**. A work can hold a perfect",
         "score and still be wrong; an important result published before persistent identifiers",

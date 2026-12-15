@@ -6,7 +6,7 @@ which stores the Flickr-hosted image URLs and per-work metadata; this folder hol
 in-repository copies and their metadata.
 
 - Mirror content, read by tooling that resolves artwork metadata. Do not rename or
-  reorganise files: check `data/artworks.json` before assuming a file is still
+  reorganize files: check `data/artworks.json` before assuming a file is still
   referenced.
 - Nothing in CI verifies an image or its metadata. `validate_repo.py` checks the
   generated layer and its links, not artwork content, so a wrong or missing image is a

@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "record_id": "24987655",
+    "concept_doi": "10.5281/zenodo.21086548",
+    "artifact_doi": "10.5281/zenodo.24987655",
+    "version": "2.0.0",
+    "name": "Friedman_2026_Domain_692cfd4a.pdf",
+    "url": "https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content",
+    "bytes": 143286,
+    "sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667",
+    "md5": "f20d74b6d63ea5b7df3e8fca6d9df360",
+    "pages": 16,
+    "storage": "Retained local PDF in this paper folder."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "40e894bad50a824555aa79b81ebe1ea15a2c03db6c4921d19aa73deeeaa26e48",
+    "source_pdf_sha256": "692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667",
+    "tool": "PyMuPDF 1.28.2",
+    "extractor": "code/orchestrators/extract_paper_texts.py",
+    "extractor_sha256": "1fd7990a7ec2ece01a686ec4d721999318566bf6a082b3fd0f356dafc15a8b15",
+    "method": "All 16 pages extracted in order with page markers. No OCR or new image extraction."
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-15.md",
+      "sha256": "7be04cb518a3b939dfae1bae18e68656a453cc924c6b41c08be0e57193ad8803",
+      "source_pdf": "Friedman_2026_Domain_ecd8519f.pdf",
+      "source_pdf_bytes": 144305,
+      "source_pdf_sha256": "ecd8519fc2a9a674bd8a4cf89f96122af76529c913e32bf880a7c842da08771a",
+      "edition": "June 30, 2026",
+      "images": "images/",
+      "figure_sha256": {
+        "page7_img1.png": "817c096205780d206a9df178cf658971198375da2500979d198b2c9c27198a4e"
+      },
+      "binding_basis": "The retained extraction names the prior PDF. Re-extraction from that PDF reproduced every archived page figure byte for byte. This check excludes cover and highlight artwork."
+    }
+  ],
+  "historical_curation": {
+    "file": "full_text_before_2026-12-15.md",
+    "folder_metadata": {
+      "methods": [
+        {
+          "name": "Controlled vocabulary of 9 step intents and 3 execution targets",
+          "description": "Steps name one of nine intents (TRANSFER, ADD, MIX, etc.) and run on HUMAN, AUTOMATED or SIMULATION targets, generalizing BPL's protocol verbs.",
+          "evidence": "A StepKind is one of 9 controlled intents — TRANSFER, ADD, MIX, INCUBATE, MEASURE, WAIT, COMPUTE, VALIDATE, ANNOTATE — and a Target is one of 3 execution backends — HUMAN, AUTOMATED, SIMULATION."
+        },
+        {
+          "name": "Dimensional-safety unit system (Quantity/Dimension)",
+          "description": "Each quantity resolves to a controlled unit table and combining quantities of different dimensions raises an error at construction rather than at the bench.",
+          "evidence": "check_compatible raises DimensionError the moment two quantities with different dimensions are combined"
+        },
+        {
+          "name": "Four staged validation gates with short-circuit",
+          "description": "Structural, semantic, plan (acyclicity) and target-compatibility gates run in fixed order, returning early if the first two fail.",
+          "evidence": "run_all_gates runs exactly 4 gates in fixed order, mirroring BPL’s staged short-circuit (a syntax failure never reaches the plan gate):"
+        },
+        {
+          "name": "Deterministic compilation via Kahn's algorithm and SHA-256 plan hash",
+          "description": "Validated steps are topologically scheduled with an explicit ascending step_id tie-break and the canonical JSON plan is hashed with SHA-256.",
+          "evidence": "topological_order schedules the validated steps with Kahn’s algorithm [Kahn, 1962]: repeatedly remove a step whose dependencies are all already scheduled, breaking ties by ascending step_id so the same method always yields the same order"
+        },
+        {
+          "name": "Two worked example methods and zero-mock test suite",
+          "description": "Demonstrates the DSL on a wet-lab PBS preparation and an automated sensor-calibration sweep, tested without mocks under a 90% coverage gate.",
+          "evidence": "We specify two methods with all_example_methods() (src/methods_dsl/examples_methods.py): PBSPreparation, an original — not copied from BPL’s shipped examples — manual bench preparation in BPL’s own domain, and SensorCalibrationSweep"
+        }
+      ],
+      "key_findings": [
+        "Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).",
+        "Live recompilation of each example method produced identical plan hashes, and a 3-record demonstration provenance hash-chain verified.",
+        "The author concludes that a controlled vocabulary expressed as typed, validated dataclasses rather than a parsed grammar suffices to reproduce BPL's core safety properties at template-exemplar scope.",
+        "Stable scheduling depends on the explicit tie-break: Kahn's algorithm alone does not guarantee a reproducible plan hash.",
+        "The calibration example reused every step kind and target of the wet-lab example, with nothing added to support the second domain."
+      ],
+      "key_findings_evidence": [
+        "Across both methods, the analysis script tallies 8 of 8 staged-gate evaluations passing (run_all_gates × 2 methods × 4 gates each).",
+        "Recompiling each example method twice and comparing plan_hash values yields: determinism check = Yes.",
+        "a controlled vocabulary expressed as typed, validated dataclasses — not a parsed text grammar — is suﬀicient to reproduce BPL’s core safety properties at a scope appropriate for a template exemplar.",
+        "Kahn’s algorithm [Kahn, 1962] alone does not guarantee a stable schedule across runs — the ascending-step_id tie-break is what makes plan_hash reproducible",
+        "SensorCalibrationSweep reuses every StepKind and Target the wet-lab-flavored PBSPreparation example uses; nothing was added to support a second domain."
+      ],
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-10-01",
+        "work_kind": "software/methods",
+        "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
+        "notes": "Methods-paper template exemplar; only two worked examples (not a corpus). The abstract says units span six dimensions while the methodology and setup tables list seven.",
+        "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
+      }
+    },
+    "scope": "Prior values of replaced metadata fields. The prior methods, findings, and summary provenance were identical in both metadata files when present."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ]
+    ]
+  },
+  "reviewed_at": "2026-12-15T22:25:15Z",
+  "reviewed_by": "Codex AI-assisted source review",
+  "review_scope": "Selected PDF byte integrity, all-page extraction and evidence quotations. No independent replication of reported results."
+}

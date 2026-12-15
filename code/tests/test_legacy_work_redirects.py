@@ -43,7 +43,7 @@ def catalog_keys() -> dict[int, str]:
 
 
 @pytest.mark.parametrize("legacy,num", LEGACY_WORKS.items())
-def test_old_work_url_reaches_its_catalogued_identity(legacy: str, num: int):
+def test_old_work_url_reaches_its_cataloged_identity(legacy: str, num: int):
     key = catalog_keys()[num]
     target = f"https://danielarifriedman.com/works/{key}.html"
     stub = declared_stubs()[f"works/{legacy}.html"]

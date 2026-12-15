@@ -121,7 +121,7 @@ def test_linked_paper_artifact_does_not_make_its_citation_a_software_identity():
     assert software_archive_url(description) == ""
 
 
-def test_unlabelled_linked_paper_keeps_legacy_software_identity_fallback():
+def test_unlabeled_linked_paper_keeps_legacy_software_identity_fallback():
     description = (
         "[📄](../papers/2026_Example/) · "
         "[Zenodo](https://doi.org/10.5281/zenodo.100)"

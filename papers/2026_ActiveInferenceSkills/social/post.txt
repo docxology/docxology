@@ -1,0 +1,9 @@
+Active Inference Skills
+
+Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.
+
+Implication: The four packs contain 43 skills and 56 reference modules.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html
+
+Code: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills

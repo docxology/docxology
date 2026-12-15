@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Five typed Python modules (Body, Brain, Mind, Swarm, BeeBody: FlyBody walking/flight tasks on a generated honeybee, BeeBrain ingestion of curated public Apis mellifera datasets
-- Identifies findings: The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800., All module contract self-tests pass (rate 1.000) alongside 11 catalogued open gaps; the authors stress this is contract conformance, not biological validation., BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.
+- Identifies findings: The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800., All module contract self-tests pass (rate 1.000) alongside 11 cataloged open gaps; the authors stress this is contract conformance, not biological validation., BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

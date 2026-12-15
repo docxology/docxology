@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Section-by-section dialogue between Blake's text, Paraphrastic rewriting of Blake's lines in information-theoretic, Self-declared speculative epistemic status
-- Identifies findings: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion., It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate., It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modelling systems.
+- Identifies findings: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion., It casts organisms as active inference engines that construct the niches and possibility spaces they then navigate., It concludes by framing 'everything that lives is holy' as a recognition of negentropy and self-modeling systems.
 - Maps contributions to Art & Synergetics literature
 
 ### 🎓 EDUCATOR

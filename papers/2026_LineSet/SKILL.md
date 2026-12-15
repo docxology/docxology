@@ -1,15 +1,15 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
-name: "The Line Set: Holding Instruments Apart"
-description: "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared..."
+name: "The Line Set: The Collected Volume"
+description: "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in ..."
 tags: ["modularity", "information-hiding", "separation-of-concerns", "boundary-objects", "namespace-collision", "declarative-registry", "reproducible-review", "open-science"]
 domain: "Computational"
-citation: "Daniel Ari Friedman (2026). *The Line Set: Holding Instruments Apart*. Zenodo."
+citation: "Daniel Ari Friedman (2026). *The Line Set: The Collected Volume*. Zenodo."
 doi: "10.5281/zenodo.24069474"
 artifact_doi: "10.5281/zenodo.22833507"
 ---
 
-# The Line Set: Holding Instruments Apart
+# The Line Set: The Collected Volume
 
 **Daniel Ari Friedman** (2026) · Computational
 

@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Corpus of 369 entomology publications mined from PubMed and arXiv, Seed-expansion term extraction into six Ento-Linguistic domains, Semantic entropy of terms via k-means over TF-IDF usage contexts
-- Identifies findings: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships., Terminology networks are strongly modular with cross-domain bridging, most prominently in Power and Labor, which has 43 bridging terms., 16.9% of the 261 domain-assigned terms exhibit context-dependent semantic drift.
+- Extracts methods: Identification of the abstract corpus, Separate document and concept networks, Sentence-context analysis
+- Identifies findings: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains., The six predefined concept categories shared vocabulary across fifteen relationships., Multiple labels applied to 11.9% of assigned terms. This percentage measures overlap in classification.
 - Maps contributions to Entomology literature
 
 ### 🎓 EDUCATOR

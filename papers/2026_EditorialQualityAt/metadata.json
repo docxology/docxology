@@ -241,7 +241,7 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Five-stage pure-function pipeline: read, analyse, cross-check",
+      "name": "Five-stage pure-function pipeline: read, analyze, cross-check",
       "description": "template_prose_project implements editorial review as five pure-function stages in src/, with scripts limited to argument parsing and I/O.",
       "evidence": "The pipeline runs in five stages, each a pure function in the project’s src/ modules; the orchestrator script in scripts/ does only argument parsing and filesystem I/O."
     },
@@ -268,7 +268,7 @@
   ],
   "key_findings": [
     "The paper reports that editorial review can be expressed as a configurable, deterministic pipeline with no novel domain algorithm of its own.",
-    "On the bundled manuscript, the run analysed 8 files totalling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
+    "On the bundled manuscript, the run analyzed 8 files totaling 1731 words, with average Flesch-Kincaid grade 15.87 and Gunning Fog 16.67.",
     "Because no external service is consulted, a second run on the same inputs produces byte-identical JSON (modulo timestamp metadata).",
     "The stated contribution is architectural: a reusable prose-quality module any template project can opt into, plus a minimal configurable exemplar."
   ],

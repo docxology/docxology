@@ -49,8 +49,8 @@
       "url": "https://zenodo.org/records/25071355"
     }
   ],
-  "artifact_doi": "10.5281/zenodo.25071354",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25071354",
+  "artifact_doi": "10.5281/zenodo.25091625",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25091625",
   "source": "Public Zenodo preprint and software records and the ActiveInferenceInstitute/active-computeference GitHub repository.",
   "license": "CC BY 4.0 for the author's original manuscript and figures; per-file notices apply.",
   "primary_pdf": "active-computeference.pdf",
@@ -58,29 +58,29 @@
   "checked_at": "2026-12-15T13:39:43Z",
   "methods": [
     {
-      "name": "Source admission and audit of a declared GNN portfolio",
-      "description": "Source admission and audit of a declared GNN portfolio: 30 ComputingStackComponentModel bundles, each pairing a GNN document, exact sidecar, supported family adapter, observation contract and parameter axes, with five evidence classes (native semantics, source notation, projection/composition, retained assessment, execution custody) kept separate.",
-      "evidence": " computingstackcomponentmodel "
+      "name": "Observation contracts across the computer stack",
+      "description": "Links observations to executable GNN models in 30 bundles covering hardware, operating systems, runtimes, and services.",
+      "evidence": "Active Computeference links those contracts to executable Generalized Notation Notation (GNN) models in 30 bundles spanning hardware, operating systems, runtimes and services."
     },
     {
-      "name": "Executable analytic evaluation of the admitted laws ",
-      "description": "Executable analytic evaluation of the admitted laws - scalar and contextual Beta-Bernoulli rates, Gaussian mean, categorical HMM, scalar linear-Gaussian state space, and controlled categorical policy scoring - against independent references (exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning, bounded policy sums).",
-      "evidence": "exact rational beta conditioning, finite hmm path enumeration, gaussian joint conditioning"
+      "name": "Independent analytic references",
+      "description": "Uses exact Beta conditioning, enumeration of hidden Markov model paths, and Gaussian conditioning as independent checks.",
+      "evidence": "Independent references use exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning"
     },
     {
-      "name": "Joint composition through a versioned frontend",
-      "description": "Joint composition through a versioned frontend: a 60-rate independent product at two observation indices, a finite shared-regime selector with posterior weights, canonical max-centred log-weight probabilities, and separate Float64 projection-availability checks.",
-      "evidence": " projection-availability checks"
+      "name": "Joint specifications",
+      "description": "Compares two dependence structures, including a product with 60 rates and 120 observation slots.",
+      "evidence": "The 2 joint specifications encode distinct dependence structures. The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots."
     },
     {
-      "name": "Witnessed validation and qualification",
-      "description": "Witnessed validation and qualification: 496 calls with 393 completed results and 103 expected refusals against 5,071 scalar entries, a dedicated-VM assessment of 30 profiles and 5 cross-layer compositions, and a TCP-retransmission replication with fixed forecast, Brier score and per-topology error limits.",
-      "evidence": " with 393 completed results and 103 expected refusals"
+      "name": "Validation against mathematical references",
+      "description": "Checks production responses against independent calculations on the specified inputs.",
+      "evidence": "We compare production responses against independent mathematical references for stated inputs"
     }
   ],
   "key_findings": [
     "The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.",
-    "The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.",
+    "Integrating over each shared rate in the 60-rate product makes the pair of observations at that coordinate dependent.",
     "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
     "In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748."
   ],
@@ -102,5 +102,22 @@
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
-  ]
+  ],
+  "key_findings_evidence": [
+    "The witness recorded 496 calls, with 393 completed results and 103 expected refusals. It checked 5,071 scalar entries against independent references. Every exe- cutable source passed the comparisons for its declared valid cases.",
+    "The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots. Integrating out each rate shared across indices 0 and 1 gives a dependent pair of observations at that coordinate.",
+    "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
+    "a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted a probability of 0.69377. Across newly instantiated held-out topologies, 419 of 576 connections were positive and the largest topology- rate error was 0.08748."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-15",
+    "work_kind": "software/methods",
+    "method": "Checked each method and finding against the selected PDF extraction. All evidence quotations match after whitespace and ligature normalization.",
+    "notes": "The dedicated virtual machine assessment used an earlier execution source. The comparisons cover the declared cases.",
+    "source_pdf_sha256": "8bdcac10eb0d3388ba849b527d1f7960a1abbd0abcf9a2823563ad9ac901331e",
+    "source_text_sha256": "a1e7b62680192e663e43201797d272d811ba95c89cdbd20e04c810fdcad84623",
+    "selected_record_id": "25091625"
+  },
+  "pages": 151
 }

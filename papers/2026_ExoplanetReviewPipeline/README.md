@@ -19,7 +19,7 @@
 - **Three-phase progressive search architecture** — Organizes retrieval into ordered foundation, JWST, and molecular-detection phases that share de-duplication and cross-phase citation validation while progressively narrowing coverage.
 - **Multi-engine retrieval with canonical identifier de-duplication** — Dispatches configured queries to arXiv, OpenAlex, Semantic Scholar, and Crossref adapters, then reconciles records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > normalized-title digest.
 - **Deterministic relevance and year screening with optional LLM filters** — Drops records whose title and abstract contain none of the configured relevance keywords, treats an empty keyword list as no filter, applies configured year bounds, and allows optional LLM classification by phase.
-- **Offline deterministic fixture replay** — Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.
+- **Offline deterministic fixture replay** — Replays a labeled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.
 
 ## Key Findings
 

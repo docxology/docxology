@@ -75,6 +75,7 @@ def test_page_manifest_discloses_resource_selection_and_citation_sources():
         "papers/*/full_text.md",
         "papers/*/*.[pP][dD][fF]",
         "papers/*/images/*",
+        "papers/*/social/images/manifest.json",
         ".gitignore",
         "code/src/paper_artifacts.py",
         "code/src/metadata_templates.py",

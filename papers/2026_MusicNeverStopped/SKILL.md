@@ -31,7 +31,7 @@ Primary methods and techniques applied in this work:
 Core contributions and results:
 
 - The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.
-- Completeness is referential only: 282 of the 3341 catalogued shows have an empty setlist in gdshowsdb.
+- Completeness is referential only: 282 of the 3341 cataloged shows have an empty setlist in gdshowsdb.
 - Repertoire is highly skewed: the song-performance Gini coefficient is 0.74 and the top decile of songs accounts for 50.61% of non-segment performances.
 - The most frequent explicit segue in the corpus is the structural "drums" -> "space" passage, with 1197 occurrences.
 - Wide pullbacks over a show recover its setlist and over a song recover its performance history, while the active roster is a non-monotone presheaf on the date poset.

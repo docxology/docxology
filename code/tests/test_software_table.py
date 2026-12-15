@@ -147,8 +147,8 @@ def test_doi_role_labels_require_explicit_citation_and_artifact_terms(tmp_path: 
     )
     errors = doi_role_label_errors([ambiguous], tmp_path)
     assert errors == [
-        "example: canonical DOI link 10.5281/zenodo.100 must be labelled citation or canonical",
-        "example: artifact DOI link 10.5281/zenodo.101 must be labelled artifact, version, or download",
+        "example: canonical DOI link 10.5281/zenodo.100 must be labeled citation or canonical",
+        "example: artifact DOI link 10.5281/zenodo.101 must be labeled artifact, version, or download",
     ]
 
 

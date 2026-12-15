@@ -34,12 +34,12 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 |----------|------|-------------|
 | Google Scholar | [scholar.google.com/citations?user=DXjPFtYAAAAJ](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) | 835 citations, h-index 14, i10-index 16 (as of 2026-11-01) |
 | ORCID | [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) | Persistent researcher identifier; 20 public work groups (ORCID API, 2026-11-30) |
-| ResearchGate | [researchgate.net/profile/Daniel-Friedman-2](https://www.researchgate.net/profile/Daniel-Friedman-2) | 54+ publications, metrics, full-text access |
-| DBLP | [dblp.org/pid/346/2173](https://dblp.org/pid/346/2173.html) | Computer science bibliography |
+| ResearchGate | [researchgate.net/profile/Daniel-Friedman-2](https://www.researchgate.net/profile/Daniel-Friedman-2) | Research profile and publications. Access varies by item. |
+| DBLP | [dblp.org/pid/346/2173](https://dblp.org/pid/346/2173.html) · [XML export](https://api.dblp.org/v1/pid/346/2173.xml) | Computer science bibliography. DBLP marks the ORCID as inferred. |
 | Frontiers Loop | [loop.frontiersin.org/people/220679](https://loop.frontiersin.org/people/220679/overview) | Frontiers author profile |
-| PhilPeople | [philpeople.org/profiles/daniel-ari-friedman](https://philpeople.org/profiles/daniel-ari-friedman) | Philosophy research profile |
+| PhilPeople | [philpeople.org/profiles/daniel-ari-friedman](https://philpeople.org/profiles/daniel-ari-friedman) · [Publications](https://philpeople.org/profiles/daniel-ari-friedman/publications) | Philosophy research profile |
 | Wikidata | [Q138781444](https://www.wikidata.org/wiki/Q138781444) | Structured knowledge base entry |
-| Stanford Profile | [dfri.people.stanford.edu](https://dfri.people.stanford.edu/) | Stanford University page |
+| Stanford commencement record | [2020 program, PDF page 61](https://commencement.stanford.edu/sites/g/files/sbiybj17666/files/media/file/celebration2020.pdf#page=61) | Daniel Ari Friedman, Biology, and dissertation title |
 | Semantic Scholar | [semanticscholar.org search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | AI-curated citation graph; verify candidate author merges before using as profile evidence |
 | SciProfiles | [sciprofiles.com/profile/447575](https://sciprofiles.com/profile/447575) | MDPI author profile |
 | ArXiv | [arxiv.org (search)](https://arxiv.org/search/?query=daniel+ari+friedman&searchtype=author) | Preprints |
@@ -47,7 +47,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | PubMed | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records (NCBI E-utilities, 2026-11-30) |
 | Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (2026-11-30) |
 | Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (2026-11-30) |
-| Zenodo | [zenodo.org](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | 117 exact-name records; ORCID-linked API query returns 205 versioned records and software archives (2026-11-30) |
+| Zenodo | [zenodo.org](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | [Dated creator and ORCID query results](DISCOVERY.md) include versioned deposits and software archives. |
 | Santa Fe Institute | [Archived SFI events wiki page](https://web.archive.org/web/20201127180615/https://wiki.santafe.edu/index.php/Daniel_Ari_Friedman) | SFI events wiki (Wayback snapshot, 2020-11-27; live host unreachable) |
 | ISSS Wiki | [wiki.isss.org](https://wiki.isss.org/index.php/Daniel_Friedman) | International Society for the Systems Sciences (member since 2022) |
 | ALIUS Research Group | [aliusresearch.org](https://www.aliusresearch.org/) | Alterations of Consciousness research group — published 4 interviews/papers in ALIUS Bulletin |
@@ -64,7 +64,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Active Inference Institute Governance Site | Officers, board, history, programs | [activeinference.institute](https://www.activeinference.institute/) |
 | Active Inference Institute Officers | Officer page | [activeinference.institute/structure/officers](https://activeinference.institute/structure/officers/) |
 | Active Inference Institute Board | Board of Directors (11 current members listed August 2026) | [activeinference.institute/structure/board-of-directors](https://activeinference.institute/structure/board-of-directors/) |
-| AII Scientific Advisory Board | 2026 SAB cohort and prior advisory cohorts | [activeinference.institute/structure/scientific-advisory-board](https://activeinference.institute/structure/scientific-advisory-board/) |
+| AII Scientific Advisory Board | Current directory and separately announced 2027 membership | [activeinference.institute/structure/scientific-advisory-board](https://activeinference.institute/structure/scientific-advisory-board/) |
 | AII Wikidata | Knowledge-graph entity anchor | [Q139600792](https://www.wikidata.org/wiki/Q139600792) |
 | AII History | Founding timeline (2019– ) | [activeinference.institute/history](https://www.activeinference.institute/history) |
 | AII Strategy | Mission, programs, operational plan | [activeinference.institute/strategy](https://www.activeinference.institute/strategy) |
@@ -171,8 +171,8 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 
 | Course | Platform | Link |
 |--------|----------|------|
-| Communication for Remote Teams | Udemy | [udemy.com](https://www.udemy.com/course/communication-for-remote-teams/) |
-| How to use Keybase for Remote Teams | Udemy | [udemy.com](https://www.udemy.com/course/keybase-for-remote-teams/) |
+| Communication for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/communication-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/) |
+| How to use Keybase for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/keybase-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/) |
 | Physics as Information Processing (transcript) | Zenodo | [10.5281/zenodo.10447642](https://doi.org/10.5281/zenodo.10447642) |
 | Innovator's Digital Playbook | Web | [innovatorsdigitalplaybook.com](https://innovatorsdigitalplaybook.com/) |
 | BIOL-1 General Biology | GitHub | [docxology/biol-1](https://github.com/docxology/biol-1) |

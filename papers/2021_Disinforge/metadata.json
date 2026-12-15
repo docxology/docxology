@@ -68,7 +68,7 @@
   "pdf_file": null,
   "pages": null,
   "pdf_sha256": null,
-  "pdf_access_note": "Not applicable: this is a catalogued contribution title within the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904), with no standalone article, DOI, byline, abstract or PDF artifact. Checked https://doi.org/10.1126/science.abg0904 and https://api.crossref.org/works/10.1126/science.abg0904, which expose only the containing feature. The only open deposit is a different contributor's accepted manuscript, recorded in 2021_DefiningEvents; there is no Disinforge artifact to acquire.",
+  "pdf_access_note": "Not applicable: this is a cataloged contribution title within the Science feature Defining events: 2020 in hindsight (DOI 10.1126/science.abg0904), with no standalone article, DOI, byline, abstract or PDF artifact. Checked https://doi.org/10.1126/science.abg0904 and https://api.crossref.org/works/10.1126/science.abg0904, which expose only the containing feature. The only open deposit is a different contributor's accepted manuscript, recorded in 2021_DefiningEvents; there is no Disinforge artifact to acquire.",
   "content_completion": {
     "status": "verified",
     "source": "metadata",

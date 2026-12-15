@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus"
-version: "0.1.0"
-date-released: 2026-08-10
+version: "1.1.0"
+date-released: 2026-09-19
 doi: 10.5281/zenodo.21864003
 url: "https://doi.org/10.5281/zenodo.21864003"
 authors:

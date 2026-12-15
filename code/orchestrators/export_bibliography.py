@@ -107,7 +107,7 @@ class Work:
     has_agents_md: bool = False
     has_readme: bool = False
     full_text_url: str = ""
-    # Display names ("Family, Given", or a literal organisation name) taken from
+    # Display names ("Family, Given", or a literal organization name) taken from
     # the Authors column, which fetch_work_authors.py fills from the DOI's own
     # registration agency. Empty where no registry record confirmed the list.
     authors: list[str] = field(default_factory=list)
@@ -279,7 +279,7 @@ def author_names(work: Work) -> list[str]:
 def split_author(name: str) -> dict:
     """Turn a "Family, Given" display name into CSL name parts."""
     if "," not in name:
-        # An organisation ("Active Inference Institute") is one literal name.
+        # An organization ("Active Inference Institute") is one literal name.
         return {"literal": name}
     family, _, given = name.partition(",")
     return {"family": family.strip(), "given": given.strip()}

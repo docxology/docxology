@@ -135,7 +135,7 @@ def check_worker_count() -> int:
     rejects a check command carrying a write flag — so the plan's ordering
     constrains *writes*, not verification. Running them one at a time was
     costing wall-clock for nothing. ``DOCXOLOGY_CHECK_WORKERS`` pins the pool
-    for a memory-constrained machine; 1 restores the old serial behaviour.
+    for a memory-constrained machine; 1 restores the old serial behavior.
     """
     override = os.environ.get("DOCXOLOGY_CHECK_WORKERS", "").strip()
     if override.isdigit() and int(override) >= 1:
@@ -581,9 +581,9 @@ def validate_seo_invariants() -> None:
 
 
 def validate_build_stamp_labels() -> None:
-    """Fail when a footer stamp is not a current, parseable labelled anchor.
+    """Fail when a footer stamp is not a current, parseable labeled anchor.
 
-    Every page that carries a build stamp must carry the current labelled
+    Every page that carries a build stamp must carry the current labeled
     shape. A page with no stamp is exempt, but an anchor whose label does not
     parse is a problem rather than an absence, so a label that lost the fixed
     ``build `` prefix cannot hide as an unstamped page. This check exists

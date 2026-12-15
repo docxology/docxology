@@ -375,7 +375,7 @@ def test_default_verified_at_is_a_timezone_qualified_now(tmp_path: Path):
     assert validate_scholar_snapshot_receipt(tmp_path) == []
 
 
-def test_non_utc_verified_at_is_normalised_to_utc(tmp_path: Path):
+def test_non_utc_verified_at_is_normalized_to_utc(tmp_path: Path):
     checkout = _checkout(tmp_path)
 
     result = checkout.run(*_record_args("--verified-at", "2026-10-04T17:30:00-07:00"))
