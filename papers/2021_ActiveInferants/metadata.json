@@ -34,7 +34,7 @@
   "methods": [
     {
       "name": "Per-forager MDP formulation of active inference",
-      "description": "Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modelled as one agent.",
+      "description": "Each simulated ant forager runs its own Markov decision process with A (likelihood), B (transition), and C (pheromone preference) components; the colony is not modeled as one agent.",
       "evidence": "it is important to understand that the MDP corresponds to the decision process of a single simulated ant forager, not the colony as an entity."
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "name": "Inbound-only trail pheromone deposition rule",
-      "description": "Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modelled on Formica red wood ants.",
+      "description": "Foragers lay attractant pheromone only after finding food and returning to the nest, a strategy modeled on Formica red wood ants.",
       "evidence": "Once a forager discovers the food resource (detects the scent of food), it begins depositing trail pheromone as it navigates back to the nest entrance."
     },
     {

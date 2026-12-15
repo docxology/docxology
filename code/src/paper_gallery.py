@@ -12,8 +12,8 @@ from pathlib import Path
 
 from PIL import Image
 
-from docxology_tools.paper_artifacts import PaperResources, encoded_path
-from docxology_tools.work_visuals import natural_image_sort_key
+from docxology_tools.paper_artifacts import PaperResources, encoded_path, read_source_text
+from docxology_tools.work_visuals import is_generated_work_media, natural_image_sort_key
 
 RAW_ARCHIVE = "https://raw.githubusercontent.com/docxology/docxology/main/"
 WORK_PREVIEW_LIMIT = 3
@@ -122,6 +122,44 @@ def work_figure_preview(
     return None
 
 
+def _historical_images(resources: PaperResources, images: tuple[Path, ...]) -> set[Path]:
+    """An extraction binds its originals and verified previews made from them."""
+    originals = {image for image in images if not is_generated_work_media(image)}
+    manifest = resources.file("social/images/manifest.json")
+    if not manifest or not originals or len(originals) == len(images):
+        return originals
+    media = json.loads(read_source_text(manifest, limit=65536))
+    if (
+        not isinstance(media, dict)
+        or media.get("schema_version") != "PaperMedia.v1"
+        or media.get("folder") != resources.docs_path
+        or not isinstance(media.get("images"), list)
+    ):
+        raise ValueError("Invalid historical gallery media manifest")
+    sources = {path.relative_to(resources.repo_root).as_posix() for path in originals}
+    generated = {
+        path.relative_to(resources.repo_root).as_posix(): path
+        for path in images if path not in originals
+    }
+    bound = originals.copy()
+    seen = set()
+    for entry in media["images"]:
+        if (
+            not isinstance(entry, dict)
+            or not isinstance(entry.get("path"), str)
+            or not isinstance(entry.get("source"), str)
+            or entry["path"] in seen
+        ):
+            raise ValueError("Invalid historical gallery media entry")
+        seen.add(entry["path"])
+        preview = generated.get(entry["path"])
+        if preview and entry.get("source") in sources:
+            with preview.open("rb") as stream:
+                if hashlib.file_digest(stream, "sha256").hexdigest() == entry.get("sha256"):
+                    bound.add(preview)
+    return bound
+
+
 def figure_gallery_html(
     resources: PaperResources,
     work_title: str,
@@ -138,6 +176,8 @@ def figure_gallery_html(
     if not images:
         return ""
     historical = resources.historical_image_source
+    bound = _historical_images(resources, images) if historical else set()
+    mixed = bool(bound) and len(bound) != len(images)
     tree_url = resources.github_url + "/images"
     title = work_title.strip() or resources.folder.name
     ordered = sorted(images, key=natural_image_sort_key)
@@ -148,7 +188,7 @@ def figure_gallery_html(
     thumbnails = []
     for image in thumbs:
         page = re.search(r"(page|slide)(\d+)", image.name)
-        if historical:
+        if historical and image in bound:
             alt = (
                 f"Historical figure from {title}, edition {historical['edition']}, "
                 f"source {historical['source_pdf']}"
@@ -157,6 +197,8 @@ def figure_gallery_html(
             alt = f"Figure from {title}"
         alt += f", {page.group(1)} {page.group(2)}" if page else f" ({image.stem})"
         caption_txt = f"{page.group(1).title()} {page.group(2)}" if page else image.stem
+        if mixed and historical and image in bound:
+            caption_txt += f" · edition {historical['edition']}"
         raw_url = RAW_ARCHIVE + encoded_path(
             image.relative_to(resources.repo_root).as_posix()
         )
@@ -189,7 +231,7 @@ def figure_gallery_html(
     )
     label = "Extracted Images"
     source_note = ""
-    if historical:
+    if historical and bound:
         label = f"Historical figures (edition {historical['edition']})"
         extraction = resources.file(historical["file"])
         extraction_url = (
@@ -209,8 +251,11 @@ def figure_gallery_html(
                 f'extraction: <a href="{html.escape(extraction_url)}">'
                 f"{html.escape(historical['file'])}</a>.</span>"
             )
+        if mixed:
+            source_note = f' <span class="muted">{html.escape(label)}</span>' + source_note
+            label = "Figures and previews"
     if work_page:
-        archive_label = f"{label} on GitHub" if historical else "Figures on GitHub"
+        archive_label = f"{label} on GitHub" if bound else "Figures on GitHub"
     else:
         archive_label = f"{label} ({len(images)}) — GitHub"
     return (

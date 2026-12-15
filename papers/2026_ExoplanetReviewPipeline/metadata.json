@@ -51,7 +51,7 @@
     },
     {
       "name": "Offline deterministic fixture replay",
-      "description": "Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.",
+      "description": "Replays a labeled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers.",
       "evidence": "The offline path uses a deterministic synthetic fixture with reserved identifiers and generated authors. It is useful for CI and structural testing only; it is never a substitute for a representative live review."
     }
   ],

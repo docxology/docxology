@@ -43,7 +43,7 @@
   "methods": [
     {
       "name": "Active Inference generative model drawn as a Bayesian graph",
-      "description": "The slides open with a labelled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.",
+      "description": "The slides open with a labeled graph of the A, B, C, D, E, G and policy terms of an Active Inference generative model as the reference frame.",
       "evidence": "Here is an Active Inference Generative Model, expressed as a Bayesian Graph"
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "name": "Renormalization-group model of nested attention (Friston et al. 2023)",
-      "description": "A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modelled as nested attention.",
+      "description": "A figure from Friston, Friedman et al. 2023 is reused to sketch how speakers, groups and sets of groups could be modeled as nested attention.",
       "evidence": "using the renormalization group approach towards modeling collective behavior from Friston et al. 2023"
     }
   ],

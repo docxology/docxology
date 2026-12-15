@@ -55,7 +55,7 @@
     },
     {
       "name": "Formal definition of readings, commitments and fresh sets",
-      "description": "A reading is formalised as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
+      "description": "A reading is formalized as a tuple and properties (fail-closed, staleness monotonicity, digest pinning) are stated.",
       "evidence": "A reading is a tuple 𝑅= (𝑣, 𝐹, 𝑁, 𝑑, 𝑔) where 𝑣is the file verdict, 𝐹is a tuple of commitment findings, 𝑁is a tuple of intake notes, 𝑑is the review date, and 𝑔is the registry digest."
     },
     {

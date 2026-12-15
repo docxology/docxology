@@ -33,15 +33,15 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal",
       "label": "GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal",
-      "previous_sha256": "432e6b36496134c1968e8c138a28f7abf7ca447d852946800a39446f6b4068db",
-      "current_sha256": "737e35a371deff49b939b87e5afd379f37f327c7da81d803deb72c43efc9ebff",
+      "previous_sha256": "88f2efb04fe917cf7e66e01ea62006b4630441a0a3886869b787570284e3e760",
+      "current_sha256": "6a6a661f2fe2d6cf4ee66816f840c3b58725e1b426d24ec390d6e42e80cfa1da",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer, owner-authorized public-source review",
-      "decided_at": "2026-11-17T00:39:18.811699+00:00",
-      "rationale": "Fresh primary API facts differ only in repository/account activity timestamps or star telemetry. Public identity, account type where present, repository URL and language remain unchanged. This acknowledgement establishes no new publication, software edition or biographical claim.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-15T22:26:25.353707+00:00",
+      "rationale": "The public journal repository gained one star. The HTML language and repository identity agree with the inventory. A star count measures activity at the observation date.",
       "curated_targets": [
-        "reports/public_source_drift_review_2026-11-17.md",
-        "data/github-repositories.json"
+        "data/github-repositories.json",
+        "pages/SOFTWARE.md"
       ]
     },
     {
@@ -75,14 +75,15 @@
     {
       "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
       "label": "GitHub user ActiveInferenceInstitute",
-      "previous_sha256": "ed5dcb6f04e9646e956312d2735f2af053fb981d73b5ab89699da306de1e9bf1",
-      "current_sha256": "1a9e41de7cd250d28a926d8f05167ff962c6d812172e44781b4fee9a15ee826e",
+      "previous_sha256": "44cc723917244ebc39fb054c5f4daebfea7250e0d478deaeb4c99513ecd74370",
+      "current_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
       "decision": "acknowledged",
-      "decided_by": "Docxology Reviewer, owner-authorized Wave 4 public-source review",
-      "decided_at": "2026-11-17T19:54:02.696776+00:00",
-      "rationale": "Only the organization profile updated_at changed (2026-11-06T14:12:07Z to 2026-11-17T01:40:38Z). The fresh complete inventory still contains 47 ActiveInferenceInstitute repositories. This is account activity, not publication or biographical evidence; no curated change.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-15T22:26:25.353707+00:00",
+      "rationale": "The GitHub profile rose from 52 public repositories to 61 on December 13 and 66 on December 15. The paginated inventory confirms the current total including forks. Curated software has a separate selection policy.",
       "curated_targets": [
-        "data/github-repositories.json"
+        "data/github-repositories.json",
+        "pages/SOFTWARE.md"
       ]
     },
     {
@@ -152,46 +153,45 @@
     {
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
-      "previous_sha256": "66c6092ba06f94ac139bb2f7db8d285b3ef28bcd27db13fc571b53dde9f08c13",
-      "current_sha256": "4c29882d03986cd6ed249cc1cc27282a7dc004bf4fa1b05c7e62a1985c5b93de",
+      "previous_sha256": "bba56f640c79969866debbe4f46cea5218ca7d34205ba5b53d3070a709e12862",
+      "current_sha256": "74049b6728775de272718991ba760a01803574c5b9dc8ce69d5deea550b61e01",
       "decision": "acknowledged",
-      "decided_by": "Docxology Reviewer, owner-authorized Wave 4 public-source review",
-      "decided_at": "2026-11-17T19:54:02.696776+00:00",
-      "rationale": "The fresh complete public GitHub inventory contains 270 docxology repositories, matching public_repos. Relative to the earlier November 17 review (269), the addition is docxology/CrossTalk-study (created 2026-11-17, Apache-2.0), the source repository of the newly catalogued CrossTalk on the Page preprint; it receives a reviewed software row linking the paper folder. updated_at is account activity, not publication or biographical evidence.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-15T22:26:25.353707+00:00",
+      "rationale": "The profile count rose from 196 to 200 on December 13 and 202 on December 15. The full repository listing confirms the latest observation. The curated catalog includes the separately approved FourCast workspace.",
       "curated_targets": [
         "data/github-repositories.json",
-        "pages/SOFTWARE.md",
-        "reports/public_source_drift_review_2026-11-17.md"
+        "pages/SOFTWARE.md"
       ]
     },
     {
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
-      "previous_sha256": "c1a6b2989ac313741567aa0b4c7ddacb52173d2faa66a8bd991a522eb6feed30",
-      "current_sha256": "00d0b3aff1839cc31c7bb17fca4c87a106e9d8d720231c8709a4abedd6ad5d0e",
+      "previous_sha256": "1e220af85d22a489c224e3f518886ccf8ba1b6772851abce83af2d704fe09a48",
+      "current_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
       "decision": "acknowledged",
-      "decided_by": "Docxology Reviewer, owner-authorized Wave 4 public-source review",
-      "decided_at": "2026-11-17T19:54:02.696776+00:00",
-      "rationale": "The 2026-11-17T19:52:45.563718+00:00 public-source refresh adds exactly one record relative to the earlier November 17 review: version record 24297224 (DOI 10.5281/zenodo.24297224, concept 10.5281/zenodo.24297223), \"CrossTalk on the Page\", a CC-BY-4.0 preprint by Friedman, Daniel Ari published 2026-11-17 and supplemented by https://github.com/docxology/CrossTalk-study/tree/v0.1.0. It is a new distinct work with no GitHub release, catalogued through the Zenodo-only path as bibliography row 239 citing the concept DOI, with a checksum-verified remote primary PDF. All other changes since the November 6 baseline remain as reviewed in reports/public_source_drift_review_2026-11-17.md. Query totals include software and editions and are not bibliography work counts.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-15T22:26:25.353707+00:00",
+      "rationale": "The ORCID query returned 231 records on December 13 and 233 on December 15. The leading result changed from the GNN release to the Active Inference Skills article, which is now bibliography entry 263. Counts include software and versions.",
       "curated_targets": [
         "pages/BIBLIOGRAPHY.md",
-        "papers/2026_CrossTalk_on_the_Page/metadata.json",
-        "reports/public_source_drift_review_2026-11-17.md"
+        "papers/2026_ActiveInferenceSkills/metadata.json",
+        "reports/zenodo_uncataloged_2026-12-15.json"
       ]
     },
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
-      "previous_sha256": "2596414e6604884b775f5e275ca9cbbf4a2804f4a29c9f4ba9927aa359211457",
-      "current_sha256": "dd056ec1f3156de43d69cd74fbedc108b8d698f63a1362e5b6c0737128637630",
+      "previous_sha256": "ee1102849ac50abf882bb2bacdc0a0e87578906c051cc803e67bb1e8c2e07b7b",
+      "current_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
       "decision": "acknowledged",
-      "decided_by": "Docxology Reviewer, owner-authorized Wave 4 public-source review",
-      "decided_at": "2026-11-17T19:54:02.696776+00:00",
-      "rationale": "The 2026-11-17T19:52:45.563718+00:00 public-source refresh adds exactly one record relative to the earlier November 17 review: version record 24297224 (DOI 10.5281/zenodo.24297224, concept 10.5281/zenodo.24297223), \"CrossTalk on the Page\", a CC-BY-4.0 preprint by Friedman, Daniel Ari published 2026-11-17 and supplemented by https://github.com/docxology/CrossTalk-study/tree/v0.1.0. It is a new distinct work with no GitHub release, catalogued through the Zenodo-only path as bibliography row 239 citing the concept DOI, with a checksum-verified remote primary PDF. All other changes since the November 6 baseline remain as reviewed in reports/public_source_drift_review_2026-11-17.md. Query totals include software and editions and are not bibliography work counts.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-15T22:26:25.353707+00:00",
+      "rationale": "The exact-name query rose to 141 on December 13 and 143 on December 15. Its newest record 25216384 is the same Active Inference Skills deposit returned by the ORCID query. Both point to one citation using concept 25216383.",
       "curated_targets": [
         "pages/BIBLIOGRAPHY.md",
-        "papers/2026_CrossTalk_on_the_Page/metadata.json",
-        "reports/public_source_drift_review_2026-11-17.md"
+        "papers/2026_ActiveInferenceSkills/metadata.json",
+        "reports/zenodo_uncataloged_2026-12-15.json"
       ]
     }
   ],

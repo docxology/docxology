@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:31:52Z",
+  "generated_at": "2026-12-15T22:47:15Z",
   "links": {
     "codebase": "https://github.com/docxology/line_set",
     "full_text": "https://docxology.github.io/media/papers/2026_LineSet/full_text.md",
@@ -17,25 +17,25 @@
       "papers/2026_LineSet/images/highlight-3.webp"
     ],
     "cover": {
-      "alt": "Cover page of The Line Set: Holding Instruments Apart",
+      "alt": "Cover page of The Line Set: The Collected Volume",
       "caption": "Cover page",
       "path": "papers/2026_LineSet/images/cover.webp"
     },
     "highlights": [
       {
-        "alt": "Page 2 of The Line Set: Holding Instruments Apart",
+        "alt": "Page 2 of The Line Set: The Collected Volume",
         "caption": "Page screenshot · page 2",
         "path": "papers/2026_LineSet/images/highlight-1.webp",
         "source_page": 2
       },
       {
-        "alt": "Page 124 of The Line Set: Holding Instruments Apart",
+        "alt": "Page 124 of The Line Set: The Collected Volume",
         "caption": "Page screenshot · page 124",
         "path": "papers/2026_LineSet/images/highlight-2.webp",
         "source_page": 124
       },
       {
-        "alt": "Page 248 of The Line Set: Holding Instruments Apart",
+        "alt": "Page 248 of The Line Set: The Collected Volume",
         "caption": "Page screenshot · page 248",
         "path": "papers/2026_LineSet/images/highlight-3.webp",
         "source_page": 248
@@ -45,10 +45,10 @@
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2026_LineSet/images/cover.webp": "Cover page of The Line Set: Holding Instruments Apart",
-      "papers/2026_LineSet/images/highlight-1.webp": "Page 2 of The Line Set: Holding Instruments Apart",
-      "papers/2026_LineSet/images/highlight-2.webp": "Page 124 of The Line Set: Holding Instruments Apart",
-      "papers/2026_LineSet/images/highlight-3.webp": "Page 248 of The Line Set: Holding Instruments Apart"
+      "papers/2026_LineSet/images/cover.webp": "Cover page of The Line Set: The Collected Volume",
+      "papers/2026_LineSet/images/highlight-1.webp": "Page 2 of The Line Set: The Collected Volume",
+      "papers/2026_LineSet/images/highlight-2.webp": "Page 124 of The Line Set: The Collected Volume",
+      "papers/2026_LineSet/images/highlight-3.webp": "Page 248 of The Line Set: The Collected Volume"
     },
     "hashtags": [
       "#Computational",
@@ -58,19 +58,19 @@
     ],
     "implications": "Implication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=The%20Line%20Set%3A%20Holding%20Instruments%20Apart%0A%0AThe%20selected%20deposit%20is%20a%20248-page%20collected%20volume%20whose%20cover%20names%20nine%20works%3B%20the%20canonical%20registry%20citation%20remains%20The%20Line%20Set%3A%20Holding%20Instruments%20Apart.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html",
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Line%20Set%3A%20The%20Collected%20Volume%0A%0AThe%20selected%20248-page%20manuscript%20collects%20nine%20works.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fline_set",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html",
-      "x": "https://twitter.com/intent/tweet?text=The%20Line%20Set%3A%20Holding%20Instruments%20Apart%0A%0AThe%20selected%20deposit%20is%20a%20248-page%20collected%20volume%20whose%20cover%20names%20nine%20works%3B%20the%20canonical%20registry%20citation%20remains%20The%20Line%20Set%3A%20Holding%20Instruments%20Apart.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html"
+      "x": "https://twitter.com/intent/tweet?text=The%20Line%20Set%3A%20The%20Collected%20Volume%0A%0AThe%20selected%20248-page%20manuscript%20collects%20nine%20works.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LineSetHoldingInstruments201.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fline_set"
     },
     "platforms": {
-      "bluesky": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html",
-      "linkedin": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
-      "mastodon": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
-      "x": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding…\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html"
+      "bluesky": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nhttps://github.com/docxology/line_set",
+      "linkedin": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
+      "mastodon": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
+      "x": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nhttps://github.com/docxology/line_set"
     },
-    "post": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
-    "short_post": "The Line Set: Holding Instruments Apart\n\nThe selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html",
-    "summary": "The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries."
+    "post": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose.\n\nImplication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nCode: https://github.com/docxology/line_set",
+    "short_post": "The Line Set: The Collected Volume\n\nThe selected 248-page manuscript collects nine works.\n\nhttps://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html\n\nhttps://github.com/docxology/line_set",
+    "summary": "The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose."
   },
   "structured": {
     "domain_name": "Computational",
@@ -104,7 +104,7 @@
     "doi_url": "https://doi.org/10.5281/zenodo.24069474",
     "domain_name": "Computational",
     "num": 201,
-    "title": "The Line Set: Holding Instruments Apart",
+    "title": "The Line Set: The Collected Volume",
     "type": "Paper",
     "venue": "Zenodo",
     "year": 2026

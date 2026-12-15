@@ -2,7 +2,7 @@ Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomolog
 
 Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports.
 
-Implication: The corpus (48787 tokens) yields 888 candidate terms, 261 of them assigned to domains, across 6 conceptual clusters linked by 9 weighted relationships.
+Implication: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.
 
 Paper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html
 

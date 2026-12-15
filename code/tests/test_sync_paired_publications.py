@@ -335,6 +335,23 @@ def test_build_sync_actions_honors_reviewed_noncanonical_versions(tmp_path: Path
     assert "do not create a duplicate bibliography row" in actions[0].reason
 
 
+def test_reviewed_archive_keeps_empty_folder_with_and_without_cache(tmp_path: Path):
+    _write_minimal_repo(tmp_path)
+    pair = _pair()
+    _write_review_decision(tmp_path, pair, folder="")
+    entries: list = []
+    actions = build_sync_actions(
+        [pair], repo_root=tmp_path, already_reviewed_entries=entries
+    )
+    assert actions[0].action_type == "already_reviewed"
+    assert actions[0].folder == entries[0][1]["folder"] == ""
+    cache = classification_cache_from_payload(
+        {"classification_cache": classification_cache_payload(entries, repo_root=tmp_path)}
+    )
+    assert cache is not None
+    assert build_sync_actions([pair], repo_root=tmp_path, cache=cache) == actions
+
+
 def test_reviewed_decision_takes_precedence_over_existing_doi(tmp_path: Path):
     _write_minimal_repo(tmp_path)
     pair = _pair()
@@ -1835,6 +1852,23 @@ def test_new_edition_explicit_supersession_preserves_history_without_old_ack_tra
     assert old_action.action_type != "already_reviewed"
     assert new_action.action_type == "already_reviewed"
     assert json.loads(path.read_text())["groups"][0] == original
+
+    # A superseded local report may share the scan's output filename.
+    # Rewriting it must not invalidate the successor's inline binding.
+    prior = original["raw_candidates"][0]
+    prior.pop("edition_evidence")
+    report = "reports/paired_publications_2026-06-18.json"
+    prior["source_report"] = report
+    path.write_text(json.dumps(ledger) + "\n")
+    before = classification_inputs(tmp_path)
+    assert "edition_source:" + report not in before
+    (tmp_path / report).write_text("{}\n")
+    assert classification_inputs(tmp_path) == before
+    assert build_sync_actions([newer], repo_root=tmp_path)[0].action_type == "already_reviewed"
+
+    ledger["groups"].pop()
+    path.write_text(json.dumps(ledger) + "\n")
+    assert "edition_source:" + report in classification_inputs(tmp_path)
 
 
 def test_cached_edition_binding_is_never_authority_over_durable_ledger(tmp_path):

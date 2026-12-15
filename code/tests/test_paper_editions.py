@@ -361,3 +361,10 @@ def test_write_outputs_separates_stable_from_action_report(
     assert stable["downloads"] is None
     assert report["downloads"] == {"2026_Test": action}
     assert stable["entries"] == report["entries"]
+
+
+def test_local_edition_version_is_scoped_to_the_selected_pdf():
+    metadata = {"primary_pdf": "paper.pdf", "version": "1.8.0", "edition_version": "1.0.0"}
+    assert sync_paper_editions._version_for(metadata, None, "paper.pdf") == "1.0.0"
+    assert sync_paper_editions._version_for(metadata, None, "other.pdf") == "1.8.0"
+    assert sync_paper_editions._version_for(metadata, None, None) == "1.8.0"

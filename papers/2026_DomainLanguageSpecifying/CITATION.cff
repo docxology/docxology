@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "A Domain Language for Specifying Controlled Methods"
-version: "1.0.0"
-date-released: 2026
+version: "2.0.0"
+date-released: 2026-12-08
 doi: 10.5281/zenodo.21086548
 url: "https://doi.org/10.5281/zenodo.21086548"
 repository-code: "https://github.com/docxology/template_methods_paper"
@@ -18,6 +18,15 @@ identifiers:
   - type: url
     value: "https://doi.org/10.5281/zenodo.21086548"
     description: "Canonical citation DOI resolver"
+  - type: doi
+    value: "10.5281/zenodo.24987655"
+    description: "Version/download DOI (Zenodo artifact)"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.24987655"
+    description: "Version/download DOI resolver (Zenodo artifact)"
+  - type: url
+    value: "https://zenodo.org/records/24987655"
+    description: "Version/download landing page (Zenodo artifact)"
   - type: url
     value: "https://github.com/docxology/template_methods_paper/releases/tag/v1.0.0"
     description: "GitHub release"

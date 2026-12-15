@@ -75,13 +75,13 @@
       "evidence": "Whether we examine Michaelis–Menten enzyme kinetics, Lotka–Volterra predator–prey dynamics, or Hodgkin–Huxley action potentials, the underlying math- ematical model exists as a working module in the accompanying codebase."
     },
     {
-      "name": "Manifest-driven organisation from manuscript/config.yaml",
+      "name": "Manifest-driven organization from manuscript/config.yaml",
       "description": "Navigation, scope tables and appendix ordering are generated from a single config.yaml manifest so they stay aligned with the rendered table of contents.",
       "evidence": "The entries below are generated from manuscript/config.yaml so navigation stays aligned with the rendered table of contents."
     },
     {
       "name": "Five Big Ideas mapped to AAAS Vision and Change core concepts",
-      "description": "The book organises recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts.",
+      "description": "The book organizes recurring themes as Five Big Ideas aligned pedagogically to the Vision and Change report's five core concepts.",
       "evidence": "They map pedagogically to the five core concepts in AAAS Vision and Change in Undergraduate Biology Education [vis, 2011]"
     }
   ],

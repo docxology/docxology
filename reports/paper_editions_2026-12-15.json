@@ -1,9 +1,9 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-15T13:43:06Z",
-  "total": 257,
+  "generated_at": "2026-12-15T22:27:10Z",
+  "total": 258,
   "counts": {
-    "current": 241,
+    "current": 242,
     "checksum_mismatch": 0,
     "missing_remote": 0,
     "no_source": 16
@@ -1868,6 +1868,19 @@
       "checked_at": "2026-09-24T18:29:58Z",
       "error": null
     },
+    "2026_ActiveInferenceSkills": {
+      "status": "current",
+      "local_pdf": "papers/2026_ActiveInferenceSkills/active-inference-skills.pdf",
+      "sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+      "bytes": 1867960,
+      "expected_sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+      "expected_checksum": "sha256:ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+      "remote_url": "https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content",
+      "doi": "10.5281/zenodo.25216383",
+      "version": "0.4.0",
+      "checked_at": "2026-12-15T22:12:57Z",
+      "error": null
+    },
     "2026_ActiveInferenceSynthetic": {
       "status": "current",
       "local_pdf": "papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_Revised.pdf",
@@ -2146,11 +2159,11 @@
       "local_pdf": "papers/2026_CogSecSkills/Friedman_2026_Cogsecskills_1a99a2e4.pdf",
       "sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
       "bytes": 3379139,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "expected_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
+      "expected_checksum": "sha256:1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
       "remote_url": null,
       "doi": "10.5281/zenodo.21513316",
-      "version": "1.8.0",
+      "version": "1.0.0",
       "checked_at": "2026-10-12T18:48:29Z",
       "error": null
     },
@@ -2390,12 +2403,12 @@
     },
     "2026_EntoLinguistics": {
       "status": "current",
-      "local_pdf": "papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf",
-      "sha256": "51e7e62ef9146ca31b115d2ba15d32f44f36b9e64456bca20489e4a9312670c3",
-      "bytes": 5889924,
-      "expected_sha256": null,
-      "expected_checksum": null,
-      "remote_url": null,
+      "local_pdf": "papers/2026_EntoLinguistics/Ento_Linguistics_manuscript.pdf",
+      "sha256": "5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
+      "bytes": 11550347,
+      "expected_sha256": "5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
+      "expected_checksum": "sha256:5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9",
+      "remote_url": "https://zenodo.org/api/records/23287623/files/Ento_Linguistics_manuscript.pdf/content",
       "doi": "10.5281/zenodo.19574117",
       "version": "1.3.1",
       "checked_at": "2026-10-12T18:48:29Z",
@@ -3303,8 +3316,8 @@
       "local_pdf": "papers/2026_VioletLine/violet_line_combined.pdf",
       "sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
       "bytes": 405688,
-      "expected_sha256": null,
-      "expected_checksum": "md5:e2419b7bad78c66f74219c210a8739f1",
+      "expected_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+      "expected_checksum": "sha256:e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
       "remote_url": "https://zenodo.org/api/records/25069476/files/violet_line_combined.pdf/content",
       "doi": "10.5281/zenodo.22833487",
       "version": "0.5.0",
@@ -3351,6 +3364,11 @@
       "error": null
     }
   },
-  "downloads": null,
+  "downloads": {
+    "2026_ActiveInferenceSkills": {
+      "outcome": "downloaded",
+      "local_pdf": "papers/2026_ActiveInferenceSkills/active-inference-skills.pdf"
+    }
+  },
   "online": null
 }

@@ -44,6 +44,8 @@ from docxology_tools.publication_pairing import (  # noqa: E402
     SyncAction,
     ZenodoRecord,
     canonical_pair_candidate_fingerprint,
+    decision_pair_candidate_fingerprint,
+    reviewed_pair_decision_index,
     find_publication_pairs,
     generated_timestamp,
     infer_domain,
@@ -715,10 +717,19 @@ def classification_inputs(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         ledger = json.loads(
             (repo_root / PAIRED_PUBLICATION_DECISIONS).read_text(encoding="utf-8")
         )
+        # A superseded decision can refer to the very same dated report
+        # being rebuilt. Hash only sources still used by an active decision.
+        # The complete ledger (including the supersession) stays in the key.
+        active = reviewed_pair_decision_index(ledger)
         for group in ledger.get("groups", []):
-            for raw in (
-                group.get("raw_candidates", []) if isinstance(group, dict) else []
-            ):
+            if not isinstance(group, dict):
+                continue
+            for raw in group.get("raw_candidates", []):
+                fingerprint = decision_pair_candidate_fingerprint(raw, group)
+                if fingerprint is None or active.get(fingerprint, {}).get(
+                    "group_id"
+                ) != group.get("id"):
+                    continue
                 source = (
                     raw.get("source_report")
                     if isinstance(raw, dict) and not raw.get("edition_evidence")
@@ -927,7 +938,7 @@ def build_sync_actions(
                 else durable
             )
         if reviewed is not None:
-            folder = reviewed.get("folder") or resolved_folder(pair)[0]
+            folder = reviewed.get("folder", "")
         else:
             folder, release_title_folder, repo_title_folder = resolved_folder(pair)
             reviewed = (
@@ -945,7 +956,9 @@ def build_sync_actions(
             representation = reviewed.get("representation") or "manual decision"
             group_id = reviewed.get("group_id") or "decision log"
             reason = f"{group_id} records this pair as {representation}; do not create a duplicate bibliography row"
-            folder = reviewed.get("folder") or folder
+            # A reviewed archive may have no paper. Never publish a proposed
+            # intake name as an existing folder or cache it as a decision.
+            folder = reviewed.get("folder", "")
             if (
                 already_reviewed_entries is not None
                 and candidate_fingerprint is not None

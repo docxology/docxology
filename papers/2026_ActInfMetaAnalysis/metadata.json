@@ -59,7 +59,7 @@
       "evidence": "producing structured nanopublications—each encoding directionality, a confidence score, and natural-language reasoning—that populate an RDF-compatible knowledge graph scored by a citation-weighted evidence function."
     },
     {
-      "name": "NMF topic modelling and intra-corpus citation network analysis",
+      "name": "NMF topic modeling and intra-corpus citation network analysis",
       "description": "Non-negative matrix factorization was used to find latent topics, and citation edges among corpus papers were analyzed for network topology.",
       "evidence": "We apply non-negative matrix factorization (NMF) to discover latent topics using multiplicative up-"
     }

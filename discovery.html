@@ -82,7 +82,7 @@
                 { "@type": "ListItem", "position": 22, "name": "Per-work pages", "url": "https://danielarifriedman.com/works/" },
                 { "@type": "ListItem", "position": 23, "name": "Repository inventory", "url": "https://danielarifriedman.com/repositories.html" },
                 { "@type": "ListItem", "position": 24, "name": "GitHub repositories JSON", "url": "https://danielarifriedman.com/data/github-repositories.json" },
-                { "@type": "ListItem", "position": 25, "name": "Public-source inventory", "url": "https://danielarifriedman.com/reports/public_source_inventory_2026-12-11.json" },
+                { "@type": "ListItem", "position": 25, "name": "Public-source inventory", "url": "https://danielarifriedman.com/reports/public_source_inventory_2026-12-15.json" },
                 { "@type": "ListItem", "position": 26, "name": "Static accessibility report", "url": "https://danielarifriedman.com/reports/accessibility_static_2026-12-15.json" },
                 { "@type": "ListItem", "position": 27, "name": "Visual QA manifest", "url": "https://danielarifriedman.com/reports/visual-qa/2026-10-05/manifest.json" }
             ]
@@ -177,7 +177,7 @@
             <div class="stat"><div class="num">8</div><div class="lbl">PubMed exact records</div></div>
             <div class="stat"><div class="num">10</div><div class="lbl">Europe PMC results</div></div>
             <div class="stat"><div class="num">15</div><div class="lbl">Crossref DOI records</div></div>
-            <div class="stat"><div class="num">141/231</div><div class="lbl">Zenodo exact / ORCID</div></div>
+            <div class="stat"><div class="num">143/233</div><div class="lbl">Zenodo exact / ORCID</div></div>
             <div class="stat"><div class="num">359</div><div class="lbl">GitHub repos</div></div>
         </div>
     </div>
@@ -231,7 +231,7 @@
         <section class="section">
             <div class="section-header">
                 <h2>Research Indexes</h2>
-                <p>Public snapshots from source indexes, checked on 2026-12-13.</p>
+                <p>Public snapshots from source indexes, checked on 2026-12-15.</p>
                 <div class="section-divider"></div>
             </div>
             <div class="discovery-table-wrap">
@@ -241,10 +241,10 @@
                         <tr><td>PubMed</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D">Exact author search</a></td><td>NCBI E-utilities returned 8 records.</td></tr>
                         <tr><td>Europe PMC</td><td><a href="https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22">Exact author search</a></td><td>Returned 10 exact-author results, including preprints.</td></tr>
                         <tr><td>Crossref API</td><td><a href="https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096">ORCID DOI records</a></td><td>Returned 15 DOI records attached to the ORCID.</td></tr>
-                        <tr><td>Zenodo</td><td><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22">Exact-name creator search</a></td><td>Returned 141 exact-name records.</td></tr>
-                        <tr><td>Zenodo API</td><td><a href="https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22">ORCID-linked records</a></td><td>Returned 231 records, including versioned deposits and software archives.</td></tr>
+                        <tr><td>Zenodo</td><td><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22">Exact-name creator search</a></td><td>Returned 143 exact-name records.</td></tr>
+                        <tr><td>Zenodo API</td><td><a href="https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22">ORCID-linked records</a></td><td>Returned 233 records, including versioned deposits and software archives.</td></tr>
                         <tr><td>Semantic Scholar</td><td><a href="https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&amp;sort=relevance">Exact-name search</a></td><td>AI-curated citation graph; verify candidate author merges before using as profile evidence.</td></tr>
-                        <tr><td>DBLP</td><td><a href="https://dblp.org/pid/346/2173.html">Author page</a></td><td>Computer-science bibliography mirror.</td></tr>
+                        <tr><td>DBLP</td><td><a href="https://dblp.org/pid/346/2173.html">Author page</a> · <a href="https://api.dblp.org/v1/pid/346/2173.xml">XML export</a></td><td>DBLP marks the ORCID as inferred.</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -260,8 +260,8 @@
                 <table>
                     <thead><tr><th>Source</th><th>Link</th><th>Notes</th></tr></thead>
                     <tbody>
-                        <tr><td>GitHub API — docxology</td><td><a href="https://api.github.com/users/docxology">api.github.com/users/docxology</a></td><td>Returned 200 public repositories on 2026-12-13; profile timestamps and profile metadata are included in the API response.</td></tr>
-                        <tr><td>GitHub API — AII</td><td><a href="https://api.github.com/users/ActiveInferenceInstitute">api.github.com/users/ActiveInferenceInstitute</a></td><td>Returned 61 public repositories on 2026-12-13; curated AII catalog totals in <a href="reports/current_counts.md">current totals</a>.</td></tr>
+                        <tr><td>GitHub API — docxology</td><td><a href="https://api.github.com/users/docxology">api.github.com/users/docxology</a></td><td>Returned 202 public repositories on 2026-12-15; profile timestamps and profile metadata are included in the API response.</td></tr>
+                        <tr><td>GitHub API — AII</td><td><a href="https://api.github.com/users/ActiveInferenceInstitute">api.github.com/users/ActiveInferenceInstitute</a></td><td>Returned 66 public repositories on 2026-12-15; curated AII catalog totals in <a href="reports/current_counts.md">current totals</a>.</td></tr>
                         <tr><td>AII public landing page</td><td><a href="https://activeinference.org/">activeinference.org</a></td><td>Current public landing page; governance/source pages remain on activeinference.institute.</td></tr>
                         <tr><td>AII Wikidata</td><td><a href="https://www.wikidata.org/wiki/Q139600792">Q139600792</a></td><td>Organization knowledge-graph anchor; useful for reconciliation, but currently lightly referenced.</td></tr>
                         <tr><td>LLMs.txt</td><td><a href="llms.txt">llms.txt</a></td><td>Compact agent-facing map of canonical pages and source-of-truth rules.</td></tr>
@@ -271,7 +271,7 @@
                         <tr><td>Data catalog</td><td><a href="catalog.html">catalog.html</a> · <a href="data/catalog.json">data/catalog.json</a></td><td>Schema.org DataCatalog for public JSON, citation, and report exports.</td></tr>
                         <tr><td>Agent route manifest</td><td><a href="data/agent-index.json">data/agent-index.json</a></td><td>Stable route families, dataset schemas, current counts, freshness policy, hashes, fallbacks, and query recipes.</td></tr>
                         <tr><td>Coverage exceptions</td><td><a href="data/coverage-exceptions.json">data/coverage-exceptions.json</a> · <a href="reports/source_coverage_2026-12-15.md">source coverage report</a></td><td>Explicit paper-folder, full-text, DOI, canonical-URL, and non-paper coverage gaps; review queue rather than automatic rejection.</td></tr>
-                        <tr><td>Repository classification</td><td><a href="data/repository-classification.json">data/repository-classification.json</a></td><td>Review queue for uncatalogued public repositories, preserving fork/archive/privacy state, description-quality triage, and manual catalog decisions.</td></tr>
+                        <tr><td>Repository classification</td><td><a href="data/repository-classification.json">data/repository-classification.json</a></td><td>Review queue for uncataloged public repositories, preserving fork/archive/privacy state, description-quality triage, and manual catalog decisions.</td></tr>
                         <tr><td>Video timeline index</td><td><a href="data/videos-index.json">data/videos-index.json</a></td><td>Compact initial-load projection for the interactive video timeline; complete metadata remains in <a href="data/videos.json">data/videos.json</a>.</td></tr>
                         <tr><td>Pages artifact</td><td><a href="data/pages-artifact-manifest.json">data/pages-artifact-manifest.json</a></td><td>Published file list, SHA-256 values, bounded byte budget, omitted-image policy, and GitHub fallback templates.</td></tr>
                         <tr><td>Release integrity</td><td><a href="data/release-integrity.json">data/release-integrity.json</a></td><td>Source/generator hashes, Pages artifact summary, deployment metadata, live verification, and public CV privacy status.</td></tr>
@@ -291,9 +291,9 @@
                         <tr><td>Generated manifest</td><td><a href="GENERATED.md">GENERATED.md</a> · <a href="data/generated-manifest.json">data/generated-manifest.json</a></td><td>Source-to-output mapping and rebuild commands for generated artifacts.</td></tr>
                         <tr><td>Agent start guide</td><td><a href="AGENT_START.md">AGENT_START.md</a></td><td>Task recipes for agents using this repository.</td></tr>
                         <tr><td>Humans / security</td><td><a href="humans.txt">humans.txt</a> · <a href=".well-known/security.txt">security.txt</a></td><td>Contact, credits, and responsible disclosure metadata.</td></tr>
-                        <tr><td>Public-source snapshot</td><td><a href="reports/public_source_snapshot_2026-12-13.json">reports/public_source_snapshot_2026-12-13.json</a></td><td>Latest public API freshness report.</td></tr>
-                        <tr><td>Public-source inventory</td><td><a href="reports/public_source_inventory_2026-12-11.json">reports/public_source_inventory_2026-12-11.json</a></td><td>Paginated public-source inventory for source discovery and claim auditing.</td></tr>
-                        <tr><td>Reconciliation report</td><td><a href="reports/reconciliation_2026-12-13.md">reports/reconciliation_2026-12-13.md</a></td><td>Human-readable explanation of count differences.</td></tr>
+                        <tr><td>Public-source snapshot</td><td><a href="reports/public_source_snapshot_2026-12-15.json">reports/public_source_snapshot_2026-12-15.json</a></td><td>Latest public API freshness report.</td></tr>
+                        <tr><td>Public-source inventory</td><td><a href="reports/public_source_inventory_2026-12-15.json">reports/public_source_inventory_2026-12-15.json</a></td><td>Paginated public-source inventory for source discovery and claim auditing.</td></tr>
+                        <tr><td>Reconciliation report</td><td><a href="reports/reconciliation_2026-12-15.md">reports/reconciliation_2026-12-15.md</a></td><td>Human-readable explanation of count differences.</td></tr>
                         <tr><td>External-link report</td><td><a href="reports/external_links_2026-12-15.json">reports/external_links_2026-12-15.json</a></td><td>Cached scoped network check for site-critical outbound links.</td></tr>
                         <tr><td>External-link triage</td><td><a href="reports/external_links_triage_2026-12-15.md">reports/external_links_triage_2026-12-15.md</a></td><td>Categorized warning report for scoped external links.</td></tr>
                         <tr><td>Live-site verification</td><td><a href="reports/live_site_verification_2026-12-14.json">reports/live_site_verification_2026-12-14.json</a></td><td>Deployed-site checks for expected markers, JSON contracts/counts, cache headers, deployment metadata, and GitHub Pages status.</td></tr>
@@ -303,7 +303,7 @@
                         <tr><td>Visual QA</td><td><a href="reports/visual-qa/2026-10-05/manifest.json">reports/visual-qa/2026-10-05/manifest.json</a></td><td>Playwright screenshot manifest for key pages and mobile/desktop viewports.</td></tr>
                         <tr><td>Citation exports</td><td><a href="bibliography.bib">BibTeX</a> · <a href="bibliography.csl.json">CSL JSON</a> · <a href="bibliography.ris">RIS</a></td><td>Citation-manager exports generated from the unified bibliography.</td></tr>
                         <tr><td>AII Officers</td><td><a href="https://activeinference.institute/structure/officers/">activeinference.institute/structure/officers</a></td><td>Confirms current officer context.</td></tr>
-                        <tr><td>AII Scientific Advisory Board</td><td><a href="https://activeinference.institute/structure/scientific-advisory-board/">Scientific Advisory Board</a></td><td>2026 SAB cohort and prior advisory-board context.</td></tr>
+                        <tr><td>AII Scientific Advisory Board</td><td><a href="https://activeinference.institute/structure/scientific-advisory-board/">Scientific Advisory Board</a></td><td>Current directory and separately announced 2027 membership.</td></tr>
                     </tbody>
                 </table>
             </div>

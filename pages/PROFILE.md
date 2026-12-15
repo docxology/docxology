@@ -87,7 +87,7 @@ Friedman develops open-source tools spanning Python, Rust, Go, TypeScript, and J
 
 The Active Inference Institute emerged from foundational team meetings in 2019–2020 (initially as the Active Inference Lab). The organization transitioned to a non-profit in mid-2022, registered in **Delaware, USA**, and received official **501(c)(3) recognition in 2024** (supported pro bono by Fried Frank law firm). Co-founded by Friedman, Alexander Vyatkin, and Yvonne, the Institute is an educational and open science organization supporting diverse projects and infrastructure for learning, teaching, and applying Active Inference. Under Friedman's leadership, the Institute has produced 500+ educational videos, organized five annual Applied Active Inference Symposia (2021–2025), developed open-source tools (GNN, CEREBRUM, ActiveInferAnts), built a global community, and publishes a monthly newsletter via [Substack](https://activeinferenceinstitute.substack.com/).
 
-**Programs**: Textbook Group (nine completed 2022-textbook cohorts plus a live first 2026 Fundamentals cohort; [Parr, Pezzulo & Friston, 2022](https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind) · [Namjoshi, 2026](https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/)), Internship Program (since 2022), Fellows Program (5 Research Fellows by Nov 2024), Mentorship Program (launched 2024).
+**Programs**: Textbook Group (nine completed 2022-textbook cohorts plus a live first 2026 Fundamentals cohort; [Parr, Pezzulo & Friston, 2022](https://doi.org/10.7551/mitpress/12441.001.0001) · [Namjoshi, 2026](https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/)), Internship Program (since 2022), Fellows Program (5 Research Fellows by Nov 2024), Mentorship Program (launched 2024).
 
 **Current Officers (2025)**:
 
@@ -189,7 +189,7 @@ The curated bibliography remains the source of truth for this repository. Public
 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records |
 | [Europe PMC](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints |
 | [Crossref](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID |
-| [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | 40 exact-name records; 98 ORCID-linked versioned records and software archives |
+| [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | [Dated creator and ORCID query results](DISCOVERY.md) include versioned deposits and software archives. |
 | [GitHub](https://github.com/docxology) | Current public repository totals are recorded in [current counts](../reports/current_counts.md), with primary repositories in the [generated inventory](../repositories.html) and forks in the [fork archive](../repositories-forks.html) |
 
 See [DISCOVERY.md](DISCOVERY.md) for canonical IDs, API endpoints, query recipes, and verification notes.

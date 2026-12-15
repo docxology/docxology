@@ -4,6 +4,8 @@ import copy
 import sys
 from pathlib import Path
 
+import pytest
+
 # docxology_tools owns the canonical bootstrap; this locate makes the package importable.
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
@@ -45,3 +47,10 @@ def test_current_report_passes_through_unchanged():
 
 def test_every_legacy_name_maps_to_a_distinct_current_name():
     assert set(LEGACY_ACTION_TYPES.values()).isdisjoint(LEGACY_ACTION_TYPES)
+
+
+def test_conflicting_legacy_and_current_counts_are_not_silently_overwritten():
+    report = _legacy_report()
+    report["counts"]["software_cataloged"] = 3
+    with pytest.raises(ValueError, match="Ambiguous pairing counts"):
+        current_pairing_report(report)

@@ -1,6 +1,6 @@
 <!-- docxology:generated-document README.md; ownership=explicit-manifest -->
 
-# 💻 The Line Set: Holding Instruments Apart
+# 💻 The Line Set: The Collected Volume
 
 **Daniel Ari Friedman** (2026) · *Zenodo*
 
@@ -10,7 +10,7 @@
 
 ## Abstract
 
-> The selected deposit is a 248-page collected volume whose cover names nine works; the canonical registry citation remains The Line Set: Holding Instruments Apart. Its opening Line Set work describes eight instruments and a reader that checks declared vocabulary collisions through resolve, bind, collide, declare and status stages. SET_LEGIBLE concerns non-overlapping declared names under exemptions, not conceptual independence, correctness, completeness or behavioral efficacy. The other collected works retain their own scopes; this catalog refresh does not reclassify the volume as nine new bibliography entries.
+> The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose. The manuscript comes from the September 2026 deposit. The December 2026 Zenodo record archives the project source.
 
 ## Keywords
 
@@ -41,7 +41,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Citation
 
-> Daniel Ari Friedman (2026). *The Line Set: Holding Instruments Apart*. Zenodo. DOI: 10.5281/zenodo.24069474. URL: https://doi.org/10.5281/zenodo.24069474.
+> Daniel Ari Friedman (2026). *The Line Set: The Collected Volume*. Zenodo. DOI: 10.5281/zenodo.24069474. URL: https://doi.org/10.5281/zenodo.24069474.
 
 ## Related
 

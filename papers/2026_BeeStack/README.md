@@ -27,7 +27,7 @@
 ## Key Findings
 
 - The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.
-- All module contract self-tests pass (rate 1.000) alongside 11 catalogued open gaps; the authors stress this is contract conformance, not biological validation.
+- All module contract self-tests pass (rate 1.000) alongside 11 cataloged open gaps; the authors stress this is contract conformance, not biological validation.
 - BeeBody visual scores (0.980 visual, 1.000 silhouette) certify that renders look like a bee, not that kinetics match; masses, adhesion and aerodynamics are FlyBody defaults.
 - Strict swarm scenes are small scripted-pose contact scenes (3 scenes, 15 unique contact pairs); colony dynamics use reduced kernels with 50 agents representing 20,000 workers.
 - The authors state the results do not show BeeStack can yet predict colony survival, pesticide response, full dance-language use, or field foraging success.

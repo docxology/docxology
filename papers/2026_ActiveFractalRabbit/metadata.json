@@ -64,7 +64,7 @@
     },
     {
       "name": "Discrete POMDP generative model over grid cells with",
-      "description": "Waypoints are discretised into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
+      "description": "Waypoints are discretized into a 4x4 grid of hidden cells with location, time-of-day, speed and reporting-burst observation tensors.",
       "evidence": "The default configuration uses the grid spatial discretizer with 4 bins per axis, 4 time-of-day bins, speed thresholds 10, 50, 150 km/day"
     },
     {

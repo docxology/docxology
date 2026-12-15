@@ -32,7 +32,7 @@
   "source": "Zenodo record and GitHub release with matching PDF bytes.",
   "document_title": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
   "pdf_sha256": "39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b",
-  "pages": 103,
+  "pages": 100,
   "files": [
     {
       "name": "OPH-FEP-Synergetics_combined.pdf",
@@ -67,8 +67,8 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "artifact_doi": "10.5281/zenodo.25072949",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25072949",
+  "artifact_doi": "10.5281/zenodo.25090846",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25090846",
   "historical_edition": {
     "version": "0.1.0",
     "publication_date": "2026-11-15",
@@ -82,7 +82,7 @@
     "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.1.0"
   },
   "primary_pdf": "OPH-FEP-Synergetics_v0.3.0.pdf",
-  "edition_version": "0.2.0",
+  "edition_version": "0.3.0",
   "preserved_editions": [
     {
       "path": "papers/2026_OPHFEP_Synergetics/editions/OPH-FEP-Synergetics_combined.pdf",
@@ -94,31 +94,36 @@
   ],
   "methods": [
     {
-      "name": "Registry of 109 scoped, executable cross-programme claims",
-      "description": "Pairs each claim across OPH, the Free Energy Principle and Synergetics with a probe that reports the computed values and a verdict (identification, obstruction or complementarity), plus source pins so every comparison can be rerun.",
-      "evidence": "A registry records 109 scoped claims: 51 identifications, 45 obstructions and 13 complementarities. Each claim has a probe that reports the values behind its verdict."
+      "name": "Executable claim registry",
+      "description": "The authors specify the object, assumptions and observable for each comparison. A probe computes the values used to decide the claim.",
+      "evidence": "Each registry entry names a mathematical object and the observation that can decide a claim about it."
     },
     {
-      "name": "Finite icosahedral carrier treated as a simplicial complex",
-      "description": "Models OPH's carrier with ports as vertices and seams as edges, carries integer load configurations and a native seam event, and reuses one graph Laplacian as free-exchange Hamiltonian, mean repair update and Gaussian precision.",
-      "evidence": "Its vertices are ports, and its edges are seams."
+      "name": "Icosahedral graph construction",
+      "description": "The authors reconstruct the 12-port graph from oriented faces and compare the resulting 30 seams with the independent seam list.",
+      "evidence": "We derive the adjacency from that rule and compare the vertex sets of the resulting graph triangles with the supplied face vertex sets."
     },
     {
-      "name": "Exact arithmetic and closed-form spectra on the carrier",
-      "description": "Derives the port chart, spectra, symmetry group and cohomology of the icosahedral carrier exactly, and separates exact results from numerical corroboration at a stated tolerance.",
-      "evidence": "The results distinguish exact arithmetic from numerical corroboration at a stated tolerance."
+      "name": "Journal arrival times",
+      "description": "With fixed enrollment, the authors compare the origins reached at each journal update with an independent calculation of shortest paths.",
+      "evidence": "the journal’s origin set at each tested home and version matched an independent shortest-path calculation."
     },
     {
-      "name": "Gaussian-inference and stability-transfer probes on graphs and lattices",
-      "description": "Compares harmonic extension with the predictive-coding fixed point, tests area-weighted field steps on trivalent charts and cuboctahedra, and runs journal/reader experiments on Goldberg duals reconstructed from the carrier’s twenty faces.",
-      "evidence": "each journal version on our Goldberg graphs agrees with a graph-distance ball"
+      "name": "Classification on fresh copies",
+      "description": "The authors compare link and phase measurements on separately prepared copies and enumerate the decision rules for distinguishing a coherent pair from its dephased control.",
+      "evidence": "The probe checks the decision by enumerating deterministic rules."
+    },
+    {
+      "name": "Bridge and face controls",
+      "description": "The authors perturb a bridge between two hexagonal loops and compare local and distant readings. A second perturbation on the receiver’s own face tests its response.",
+      "evidence": "Add the same flux on a seam of the receiver’s face."
     }
   ],
   "key_findings": [
-    "Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.",
-    "The area-weighted field step preserves a quadratic energy and its Gaussian on the tested trivalent charts, but on a cuboctahedron alternating triangle and square amplitudes grow inside the trivalent stability interval, so stability transfer fails there.",
-    "Across the 109 claims the registry reports 51 identifications, 45 obstructions and 13 complementarities, including harmonic extension matching Gaussian inference on the carrier and fair native repair acting as Bayesian conditioning on the binary load shell.",
-    "A post-release control shows a bridge flux visible locally while a distant face-driven receiver returns the same trace for both preparations."
+    "The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.",
+    "With equal prior odds, the lowest classification error for a coherent pair and its dephased control was 1/2 for the link reader and 1/4 for the phase reader.",
+    "The area-weighted field step preserved a centered Gaussian on the trivalent charts tested. A face mode on the cuboctahedron grew at a step size within the trivalent stability interval.",
+    "In the synthetic bridge test, the local meter changed by one unit while receivers on either loop saw the same trace as before."
   ],
   "content_completion": {
     "status": "verified",
@@ -126,6 +131,20 @@
     "evidence": [
       "papers/2026_OPHFEP_Synergetics/full_text.md"
     ],
-    "completed_at": "2026-12-14"
+    "completed_at": "2026-12-15"
+  },
+  "key_findings_evidence": [
+    "Each of the 101 entries in our executable registry states an identification, an obstruction or a complementarity (47, 42 and 12, respectively), together with its assumptions and computed evidence.",
+    "For a coherent pair and its dephased control with equal prior odds, the link reader has minimum classification error 1/2. The phase reader reduces that error to 1/4.",
+    "An area-weighted field step preserves a centred Gaussian on the tested trivalent charts. A cuboctahedral face mode grows at a step size inside the trivalent stability interval.",
+    "The local bridge reading changes by 1. The recurrence leaves the perturbation on the bridge at every step, hence a receiver on either loop sees exactly the unperturbed trace."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-15",
+    "work_kind": "preprint",
+    "source_pdf_sha256": "39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b",
+    "method": "Each quotation was matched to the specified PDF page after whitespace normalization.",
+    "notes": "These summaries describe the results reported in the 0.3.0 manuscript. No independent replication was performed."
   }
 }

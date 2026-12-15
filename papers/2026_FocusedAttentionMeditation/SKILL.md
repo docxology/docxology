@@ -21,7 +21,7 @@ This work addresses topics in **Active Inference**: Active Inference, focused at
 Primary methods and techniques applied in this work:
 
 - **Three-level hierarchical Active Inference model of focused attention** — Models FA meditation as a predictive-processing system grounded in the Free Energy Principle and the Neuronal Packet Hypothesis.
-- **Thoughtseed agents as transient Markov blankets coupled to** — Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.
+- **Thoughtseed agents coupled to attentional networks** — Treats 'thoughtseeds'—transient, agent-like entities forming Markov blankets—as minimizing variational free energy through bidirectional coupling with the DMN, VAN, DAN, and FPN.
 - **Simulation sweep over biologically plausible parameters** — Runs simulations across biologically plausible parameter ranges to compare expert and novice meditators.
 
 ## Key Findings

@@ -423,3 +423,37 @@ def test_excluded_profile_software_concept_is_ignored(tmp_path: Path):
     pub_record = _record("99999998", "10.5281/zenodo.24948910", "Paper")
     pub_report = build_report(root, records=[pub_record], records_source="cached")
     assert pub_report["uncataloged_count"] == 1
+
+
+def test_latest_legacy_report_keeps_missing_records(tmp_path: Path):
+    reports = tmp_path / "reports"
+    reports.mkdir()
+    current = json.dumps({"uncataloged_count": 0, "uncataloged": []})
+    (reports / "zenodo_uncataloged_2026-12-09.json").write_text(current)
+    legacy = reports / "zenodo_uncatalogued_2026-12-10.json"
+    original = json.dumps({
+        "uncatalogued_count": 8,
+        "uncatalogued": [{"title": str(i)} for i in range(8)],
+    })
+    legacy.write_text(original)
+    assert check_report(repo_root=tmp_path) == [
+        "8 Zenodo record(s) not in the bibliography: 0, 1, 2, 3, 4"
+    ]
+    assert legacy.read_text() == original
+    (reports / "zenodo_uncataloged_2026-12-10.json").write_text(current)
+    assert not check_report(repo_root=tmp_path)
+
+
+@pytest.mark.parametrize("payload", [
+    {},
+    {"uncatalogued_count": 1, "uncatalogued": []},
+    {"uncatalogued_count": False, "uncatalogued": []},
+    {"uncataloged_count": 0, "uncataloged": [], "uncatalogued_count": 1,
+     "uncatalogued": [{"title": "Earlier"}]},
+    {"uncataloged_count": 1, "uncataloged": [{"title": "Later"}],
+     "uncatalogued_count": 1, "uncatalogued": [{"title": "Earlier"}]},
+])
+def test_missing_malformed_or_conflicting_counts_cannot_pass(tmp_path: Path, payload):
+    path = tmp_path / "report.json"
+    path.write_text(json.dumps(payload))
+    assert check_report(path)

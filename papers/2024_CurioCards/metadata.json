@@ -18,7 +18,7 @@
   ],
   "methods": [
     {
-      "name": "Catalogue table of all 30 Curio Cards with on-chain metadata",
+      "name": "Catalog table of all 30 Curio Cards with on-chain metadata",
       "description": "Lists each card's artist, title, timestamp, medium, chain, contract address, token ID and edition size.",
       "evidence": "ARTIST NAME TITLE TIMESTAMP MEDIUM CHAIN CONTRACT ADDRESS TOKEN ID EDITION SIZE"
     },

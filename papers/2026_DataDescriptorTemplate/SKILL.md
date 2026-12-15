@@ -31,7 +31,7 @@ Primary methods and techniques applied in this work:
 Core contributions and results:
 
 - The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.
-- For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised.
+- For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalized.
 - The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.
 - The work explicitly makes no scientific claim about the synthetic data; claims are limited to how to describe and release a dataset.
 

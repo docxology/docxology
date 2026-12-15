@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "active-inference-skills.pdf",
+    "url": "https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content",
+    "version": "0.4.0",
+    "record_id": "25216384",
+    "bytes": 1867960,
+    "sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+    "concept_doi": "10.5281/zenodo.25216383",
+    "artifact_doi": "10.5281/zenodo.25216384",
+    "md5": "03ac83b36ed275400b22d7c4fa08fe85",
+    "pages": 28,
+    "storage": "The versioned PDF is hosted by Zenodo.",
+    "review_scope": "Compared the versioned PDF with the Zenodo byte count and MD5 and the deposit’s SHA256SUMS. Checked the title page, byline, concept DOI and supporting passages. The reported software results have not been independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "27acf55dc9a4a80c9c8f70b9b30c9c9eb13d6d0c49ff6dce0c9568bb124a67c3",
+    "source_pdf_sha256": "ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF)",
+    "method": "Extracted embedded text from all 28 pages in document order with page markers. Figures and image-only text were not transcribed."
+  },
+  "registry_observation": {
+    "record_id": "25216384",
+    "doi": "10.5281/zenodo.25216384",
+    "conceptdoi": "10.5281/zenodo.25216383",
+    "title": "Active Inference Skills",
+    "publication_date": "2026-12-15",
+    "version": "0.4.0",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute, Crescent City, California, USA",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55",
+        "relation": "references",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "aii-active-inference-skills-0.4.0-codex.zip",
+        "size": 198954,
+        "checksum": "md5:7f1788b6328369843b484b161f90e79c"
+      },
+      {
+        "key": "active-inference-skills.pdf",
+        "size": 1867960,
+        "checksum": "md5:03ac83b36ed275400b22d7c4fa08fe85"
+      },
+      {
+        "key": "aii_active_inference_skills-0.4.0.tar.gz",
+        "size": 905164,
+        "checksum": "md5:28671cd77049ea8252a9f9d874d6d906"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-claude.zip",
+        "size": 198954,
+        "checksum": "md5:a8157da98814dad96227022d4f56d50c"
+      },
+      {
+        "key": "zenodo-manifest.json",
+        "size": 3513,
+        "checksum": "md5:660b73e899c85c4df8a15275cd3e229d"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-claude-applications.zip",
+        "size": 50435,
+        "checksum": "md5:0f57b41236c141bfb97aede0cf3d6a7b"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-portable-cogsec-evidence.zip",
+        "size": 40787,
+        "checksum": "md5:fdbd371d53bed97bf61671e6dfd207e6"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+        "size": 41075,
+        "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf"
+      },
+      {
+        "key": "SHA256SUMS",
+        "size": 2074,
+        "checksum": "md5:19c100444ac806139df88a274f5d85ed"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+        "size": 41075,
+        "checksum": "md5:782179f95d578445f65e33d4079a350e"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-codex-research-audit.zip",
+        "size": 82362,
+        "checksum": "md5:d20b89bfb75c2667b00f8190d70cc878"
+      },
+      {
+        "key": "aii_active_inference_skills-0.4.0-py3-none-any.whl",
+        "size": 282155,
+        "checksum": "md5:9b5282ae27fcc1573151368b560d9329"
+      },
+      {
+        "key": "active-inference-skills-manuscript.zip",
+        "size": 10754690,
+        "checksum": "md5:d97edc2f79d4d70143c7163476fd0f1d"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-portable-applications.zip",
+        "size": 50083,
+        "checksum": "md5:99f62ed1803706cfecf31dfe9b1ddee6"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
+        "size": 82362,
+        "checksum": "md5:77e69546f1d3526518ad3ff42dfc4c87"
+      },
+      {
+        "key": "active-inference-skills-explorer.html",
+        "size": 282068,
+        "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-portable-research-audit.zip",
+        "size": 81738,
+        "checksum": "md5:74d8d17ad6d2b7ab2f7177cf27d8d9f6"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-portable.zip",
+        "size": 197498,
+        "checksum": "md5:41172960644d186c4da7dc66bfd0720f"
+      },
+      {
+        "key": "aii-active-inference-skills-0.4.0-codex-applications.zip",
+        "size": 50435,
+        "checksum": "md5:bae9f110e29c4d67d2d3abfed7a1cebe"
+      },
+      {
+        "key": "release.json",
+        "size": 74135,
+        "checksum": "md5:54849b85b3263021994defa11cff64d0"
+      }
+    ],
+    "record_json_sha256": "895e106de423691307f03c20696c6b507b9f339f55fc70eb963f041dfe112ccc",
+    "record_json_serialization": "Response body bytes of GET https://zenodo.org/api/records/25216384, decoded by curl.",
+    "observed": "2026-12-15",
+    "checksum_url": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content",
+    "checksum_file_sha256": "0e2fe6b1f24788617e32172db3c4fe01b577917547150414cbacb48178106263"
+  },
+  "document_observation": {
+    "title": "Active Inference Skills",
+    "subtitle": "A portable library for learning, modeling, application, and audit",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "affiliation": "Active Inference Institute, Crescent City, California, USA",
+    "orcid": "0000-0001-6232-9096",
+    "printed_doi": "10.5281/zenodo.25216383",
+    "review_scope": "Compared the rendered first page with the archived record. The manuscript uses the concept DOI."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "The versioned Zenodo record declares Apache-2.0. Upstream projects retain their own licenses.",
+    "observed": "2026-12-15"
+  }
+}

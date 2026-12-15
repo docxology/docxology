@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "Active Computeference: Bayesian Generative Models of the Computer Stack"
-version: "1.0.0"
-date-released: 2026-12-10
+version: "1.0.2"
+date-released: 2026-12-11
 doi: 10.5281/zenodo.25071358
 url: "https://doi.org/10.5281/zenodo.25071358"
 authors:
@@ -18,13 +18,13 @@ identifiers:
     value: "https://doi.org/10.5281/zenodo.25071358"
     description: "Canonical citation DOI resolver"
   - type: doi
-    value: "10.5281/zenodo.25071354"
+    value: "10.5281/zenodo.25091625"
     description: "Version/download DOI (Zenodo artifact)"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.25071354"
+    value: "https://doi.org/10.5281/zenodo.25091625"
     description: "Version/download DOI resolver (Zenodo artifact)"
   - type: url
-    value: "https://zenodo.org/records/25071354"
+    value: "https://zenodo.org/records/25091625"
     description: "Version/download landing page (Zenodo artifact)"
   - type: url
     value: "https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2"

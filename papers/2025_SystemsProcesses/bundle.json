@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T22:47:15Z",
   "links": {
     "codebase": null,
     "full_text": "https://docxology.github.io/media/papers/2025_SystemsProcesses/full_text.md",
@@ -61,7 +61,7 @@
     "hashtags": [
       "#MediaTeaching"
     ],
-    "implications": "Implication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
+    "implications": "Implication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.",
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Systems%20Processes%2C%20Active%20Inference%2C%20and%20Beyond%0A%0ASlides%20for%20a%20session%20at%20%22Enduring%20Patterns%2C%20Emerging%20Futures%3A%20Celebrating%20Dr%20Len%20Troncale%22%2C%20an%20online%20event%20in%20September%202025.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SystemsProcessesActiveInference022.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025SystemsProcessesActiveInference022.html",
@@ -69,18 +69,18 @@
     },
     "platforms": {
       "bluesky": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nhttps://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
-      "linkedin": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
+      "linkedin": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
       "mastodon": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
       "x": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nhttps://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html"
     },
-    "post": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
+    "post": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nImplication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.\n\nPaper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
     "short_post": "Systems Processes, Active Inference, and Beyond\n\nSlides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025.\n\nhttps://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html",
     "summary": "Slides for a session at \"Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale\", an online event in September 2025."
   },
   "structured": {
     "domain_name": "Media & Teaching",
     "findings": [
-      "The talk presents the Free Energy Principle's Markov blankets as a formalisation of the systems process of Boundaries.",
+      "The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.",
       "The slides claim applied Active Inference adds computable, typable translations plus open-source education and software to the systems-processes view."
     ],
     "keywords": [],

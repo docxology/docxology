@@ -20,7 +20,7 @@ This work addresses topics in **Cognitive Security**: narrative ecosystems, Acti
 Primary methods and techniques applied in this work:
 
 - **Cross-field survey of information challenges (finance, ancestry** — Chapter I synthesizes features of information systems from knowledge-management literature and examines ad hoc solutions in several applied fields.
-- **Rhetorical plus ecological analysis of image memes (DRE3 model)** — Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloguing and studying digital image memes.
+- **Rhetorical plus ecological analysis of image memes (DRE3 model)** — Chapter II combines rhetorical studies and ecosystem concepts into a three-tier model for cataloging and studying digital image memes.
 - **Exploratory bibliometric co-occurrence analysis via Google Scholar** — Chapter III queried Google Scholar with combined search strings for knowledge-management-related fields, then quantified and visualized co-occurrence.
 - **Survey of conflict models and Active Inference Conflict** — Chapter IV surveys prior war/conflict models (OODA, generations of warfare, Rumsfeld Matrix) and recasts conflict using Active Inference.
 

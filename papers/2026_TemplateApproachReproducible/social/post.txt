@@ -2,7 +2,7 @@ A template/ approach to Reproducible Generative Research
 
 The reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.
 
-Implication: Reports 100% pipeline completion for the sampled multi-project runs, with timings described as illustrative.
+Implication: The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.
 
 Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html
 

@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
 title: "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics"
-date-released: 2026-04-24
+version: "2.1.0"
+date-released: 2026-10-24
 doi: 10.5281/zenodo.19699233
 url: "https://doi.org/10.5281/zenodo.19699233"
 authors:

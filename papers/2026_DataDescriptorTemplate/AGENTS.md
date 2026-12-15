@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Synthetic demo dataset: two CSV fixtures plus JSON descriptor, Six-field data dictionary with typed constraints, Order-independent sha256 schema fingerprint
-- Identifies findings: The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings., For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalised., The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.
+- Identifies findings: The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings., For the shipped fixture, both files verify: declared and actual row counts agree and each recomputed checksum matches, leaving the readiness score unpenalized., The paper reports that its zero-mock test suite exceeds the 90% project coverage gate.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
