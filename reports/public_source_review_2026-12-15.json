@@ -2209,8 +2209,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "740efba17741ff90e27947e68355dd224c4111de",
-  "source_tree_sha": "a3921c5fdb2463119a7de9da8552439604c7e9e8",
+  "source_commit": "966986f48023e2a710927131180655f3f4ff2f76",
+  "source_tree_sha": "2273953756eb128e23b806c97b6720621dce34ee",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
