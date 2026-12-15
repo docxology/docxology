@@ -2211,8 +2211,13 @@
   "schema_version": "1.0",
   "source_commit": "a83dab3b21e7091eb23bd8a17e3ed64a6e5dbf52",
   "source_tree_sha": "c76e211d5c182c7cc9fec444b9f55dad55d78c13",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "code/orchestrators/build_pages_artifact.py",
+    "code/tests/test_pages_artifact.py",
+    "data/media-plane.json",
+    "docs/operations/pdf-media-plane.md"
+  ],
   "summary": {
     "applied": 90,
     "categories": {

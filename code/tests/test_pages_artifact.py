@@ -1570,3 +1570,48 @@ def test_manifest_records_current_full_text_on_the_media_plane(root_bound_pages)
     assert "papers/2026_Example/full_text.md" not in included
     assert "papers/2026_Example/full_text_before_2026-11-06.md" not in included
     assert payload["omitted_full_text_variants"]["count"] == 1
+
+
+def test_media_plane_only_publishes_current_reviewed_editions(root_bound_pages):
+    module, repo, _ = root_bound_pages
+    data = repo / "data"
+    data.mkdir(exist_ok=True)
+    (data / "media-plane.json").write_text(
+        json.dumps({"base_url": "https://media.example.test"}),
+        encoding="utf-8",
+    )
+    paper = repo / "papers" / "2026_Example"
+    paper.mkdir(parents=True)
+    current = paper / "current.pdf"
+    historical = paper / "superseded.pdf"
+    current.write_bytes(b"%PDF-1.7 current\n")
+    historical.write_bytes(b"%PDF-1.7 superseded\n")
+    (data / "paper-editions.json").write_text(
+        json.dumps(
+            {
+                "entries": {
+                    "2026_Example": {
+                        "status": "current",
+                        "local_pdf": "papers/2026_Example/current.pdf",
+                    }
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    _git(repo, "add", "papers", "data")
+    _git(repo, "commit", "-qm", "media PDF fixture")
+
+    payload = module._manifest_payload()
+
+    assert payload["media_plane"]["files"] == [
+        {
+            "path": "papers/2026_Example/current.pdf",
+            "bytes": len(b"%PDF-1.7 current\n"),
+            "sha256": hashlib.sha256(b"%PDF-1.7 current\n").hexdigest(),
+        }
+    ]
+    included = {row["path"] for row in payload["included_files"]}
+    assert "papers/2026_Example/current.pdf" not in included
+    assert "papers/2026_Example/superseded.pdf" not in included
+    assert payload["omitted_paper_pdfs"]["count"] == 2
