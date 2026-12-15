@@ -13396,7 +13396,7 @@
   "2026_VioletLine": {
     "year": "2026",
     "topic": "VioletLine",
-    "name": "The Violet Line: A Consent Ledger of Affected Parties",
+    "name": "Violet Line: Reviewing Records of Affected-Party Consent",
     "description": "<p>Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage. Permission remains a decision for the affected parties and governing process.</p><p>This edition updates the earlier working paper (DOI 10.5281/zenodo.22833488). The manuscript and original prose are licensed CC BY 4.0. Software in the tagged source carries Apache-2.0, with the separate MIT notice retained for the vendored Witness test fixture.</p>",
     "authors": "Daniel Ari Friedman",
     "abstract": "<p>Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage. Permission remains a decision for the affected parties and governing process.</p><p>This edition updates the earlier working paper (DOI 10.5281/zenodo.22833488). The manuscript and original prose are licensed CC BY 4.0. Software in the tagged source carries Apache-2.0, with the separate MIT notice retained for the vendored Witness test fixture.</p>",
@@ -13806,7 +13806,7 @@
       "generalized notation notation",
       "reproducible research"
     ],
-    "doi": "10.5281/zenodo.23402516",
+    "doi": "10.5281/zenodo.24638641",
     "github_release_url": "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0",
     "venue": "Zenodo",
     "methods": [
@@ -14352,8 +14352,8 @@
     "year": "2026",
     "topic": "OPHFEP_Synergetics",
     "name": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-    "description": "<p>An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.</p>",
-    "abstract": "<p>An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.</p>",
+    "description": "<p>Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times. Signed field observations and a synthetic bridge control show how receiver placement limits detection. The comparison specifies the Gaussian precisions, chart geometry, readouts and calibration assumptions for each claim.</p>",
+    "abstract": "<p>Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times. Signed field observations and a synthetic bridge control show how receiver placement limits detection. The comparison specifies the Gaussian precisions, chart geometry, readouts and calibration assumptions for each claim.</p>",
     "tags": [
       "active inference",
       "synergetics",
@@ -14371,7 +14371,7 @@
       "icosahedral geometry",
       "executable research"
     ],
-    "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0",
+    "github_release_url": "https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.3.0",
     "venue": "Zenodo",
     "methods": [
       {
@@ -16359,6 +16359,7 @@
       "t-SNE",
       "k-means clustering",
       "reproducible research",
+      "digital humanities",
       "FAIR data",
       "active inference"
     ],
@@ -16416,9 +16417,7 @@
       "finite resources",
       "interval arithmetic",
       "burden attribution",
-      "line set",
-      "exposure completeness",
-      "declared commitments"
+      "line set"
     ],
     "doi": "10.5281/zenodo.25069690",
     "github_release_url": "https://github.com/docxology/copper_line/releases/tag/v0.3.0",
@@ -16473,10 +16472,7 @@
     "keywords": [
       "documented recovery",
       "scenario-bound exercises",
-      "recorded target comparisons",
-      "restoration time",
-      "recovery-point gap",
-      "replayable reports"
+      "recorded target comparisons"
     ],
     "doi": "10.5281/zenodo.25069692",
     "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
@@ -16525,16 +16521,10 @@
     "year": "2026",
     "topic": "ActiveComputeference",
     "name": "Active Computeference: Bayesian Generative Models of the Computer Stack",
-    "description": "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.",
+    "description": "<p>A completion reported by a CPU, storage device or network service answers a question about a particular interface. To use that event in Bayesian inference, the observation contract must specify which operation completed, which trials were eligible and how the returned evidence was coded. Active Computeference links those contracts to executable Generalized Notation Notation (GNN) models in 30 bundles spanning hardware, operating systems, runtimes and services.</p><p>The stack and model diagrams connect native interface routes to GNN identifiers, literal and compiled arrays, named axes and model relations. Exact entry rules expose the large operators, and the matrix register exposes the stored values by model. The 2 joint specifications encode distinct dependence structures. The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots. Integrating out each rate shared across indices 0 and 1 gives a dependent pair of observations at that coordinate. The finite latent regime in the second specification can couple distinct components.</p><p>We compare production responses against independent mathematical references for stated inputs, including missing observations, structural zeros and positive mass near the limits of floating-point representation. The witness recorded 496 calls, with 393 completed results and 103 expected refusals. It checked 5,071 scalar entries against independent references. Every executable source passed the comparisons for its declared valid cases. In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria. In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted a probability of 0.69377. Across newly instantiated held-out topologies, 419 of 576 connections were positive and the largest topology-rate error was 0.08748. The numerical comparisons assess the implemented probability laws. The operational qualification concerns the admitted virtual and emulated targets, workloads and observation rules. A separate crossed collector-by-heap experiment on one 8 GiB VM boot found that increasing the heap reduced total contained garbage-collection pause time for both collectors under the registered workload. The reduction was larger for G1 than for Serial.</p>",
     "authors": "Daniel Ari Friedman",
-    "abstract": "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation (GNN) models across 30 bundles spanning hardware, operating systems, runtimes, and services. Exact entry rules expose large operators, while the matrix register keeps stored values by model. Two joint specifications encode distinct dependence structures; the selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots, and integrating out each shared rate yields a dependent observation pair. An independent witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and in the dedicated-VM assessment 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria. The numerical comparisons assess implemented probability laws; operational qualification applies only to admitted virtual and emulated targets, workloads, and observation rules.",
-    "keywords": [
-      "active inference",
-      "Generalized Notation Notation",
-      "computer systems",
-      "Bayesian modeling",
-      "reproducibility"
-    ],
+    "abstract": "<p>A completion reported by a CPU, storage device or network service answers a question about a particular interface. To use that event in Bayesian inference, the observation contract must specify which operation completed, which trials were eligible and how the returned evidence was coded. Active Computeference links those contracts to executable Generalized Notation Notation (GNN) models in 30 bundles spanning hardware, operating systems, runtimes and services.</p><p>The stack and model diagrams connect native interface routes to GNN identifiers, literal and compiled arrays, named axes and model relations. Exact entry rules expose the large operators, and the matrix register exposes the stored values by model. The 2 joint specifications encode distinct dependence structures. The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots. Integrating out each rate shared across indices 0 and 1 gives a dependent pair of observations at that coordinate. The finite latent regime in the second specification can couple distinct components.</p><p>We compare production responses against independent mathematical references for stated inputs, including missing observations, structural zeros and positive mass near the limits of floating-point representation. The witness recorded 496 calls, with 393 completed results and 103 expected refusals. It checked 5,071 scalar entries against independent references. Every executable source passed the comparisons for its declared valid cases. In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria. In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted a probability of 0.69377. Across newly instantiated held-out topologies, 419 of 576 connections were positive and the largest topology-rate error was 0.08748. The numerical comparisons assess the implemented probability laws. The operational qualification concerns the admitted virtual and emulated targets, workloads and observation rules. A separate crossed collector-by-heap experiment on one 8 GiB VM boot found that increasing the heap reduced total contained garbage-collection pause time for both collectors under the registered workload. The reduction was larger for G1 than for Serial.</p>",
+    "keywords": [],
     "doi": "10.5281/zenodo.25071358",
     "venue": "Zenodo (preprint)",
     "methods": [
@@ -16576,7 +16566,8 @@
         "papers/2026_ActiveComputeference/full_text.md"
       ],
       "completed_at": "2026-12-14"
-    }
+    },
+    "github_release_url": "https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2"
   },
   "2026_EntoTech": {
     "year": "2026",
@@ -16978,7 +16969,11 @@
       "comparative philosophy of logic",
       "textual criticism",
       "hadith authentication",
-      "deontic logic"
+      "deontic logic",
+      "paraconsistent logic",
+      "Navya-Nyaya",
+      "cognitive security",
+      "active inference"
     ],
     "doi": "10.5281/zenodo.25168404",
     "github_release_url": "https://github.com/docxology/Lean_Scripture/releases/tag/v0.3.0",

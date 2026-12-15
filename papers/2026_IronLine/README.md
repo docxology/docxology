@@ -16,7 +16,7 @@
 
 ## Keywords
 
-`documented recovery` · `scenario-bound exercises` · `recorded target comparisons` · `restoration time` · `recovery-point gap` · `replayable reports`
+`documented recovery` · `scenario-bound exercises` · `recorded target comparisons`
 
 ## Methods
 

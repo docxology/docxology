@@ -42,7 +42,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - Zenodo record: [https://zenodo.org/records/22816187](https://zenodo.org/records/22816187)
 - PDF: [daf-jev-0.7.2-manuscript.pdf](https://docxology.github.io/media/papers/2026_JevPractice/daf-jev-0.7.2-manuscript.pdf)
 - PDF: [daf-jev_combined.pdf](https://docxology.github.io/media/papers/2026_JevPractice/daf-jev_combined.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/22816187)
+- PDF SHA-256: c5b3f5d21eee2a0b4ef7d44378eed85eb3e2af5a2c64888081ea9823bde4c7b6
 
 ## Citation
 

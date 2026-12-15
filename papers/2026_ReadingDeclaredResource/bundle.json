@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T13:52:22Z",
   "links": {
     "codebase": "https://github.com/docxology/copper_line",
     "full_text": "https://docxology.github.io/media/papers/2026_ReadingDeclaredResource/full_text.md",
@@ -76,9 +76,7 @@
       "finite resources",
       "interval arithmetic",
       "burden attribution",
-      "line set",
-      "exposure completeness",
-      "declared commitments"
+      "line set"
     ],
     "methods": [
       "Deterministic Python evaluator (copper-line CLI) with staged strict-JSON — Deterministic Python evaluator (copper-line CLI) with staged strict-JSON intake: exact object shapes, duplicate-field and non-finite rejection, and typed rejection of booleans, floats, negative values, reversed bounds and unequal measured bands.",

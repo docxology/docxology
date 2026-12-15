@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: teaching-service
-Generated: 2026-12-15T13:23:28Z
+Generated: 2026-12-15T18:44:30Z
 
-Current public metrics: 258 curated works; 249 catalogued software repositories (188 owned + 61 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 201 docxology + 65 AII public repositories (256 primary, 10 forks).
+Current public metrics: 258 curated works; 251 catalogued software repositories (189 owned + 62 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 202 docxology + 66 AII public repositories (258 primary, 10 forks).
 
 SUMMARY
 -------
@@ -214,8 +214,8 @@ docxology/template_textbook | HTML | https://github.com/docxology/template_textb
 docxology/OmniLatticeTextbook | HTML | https://github.com/docxology/OmniLatticeTextbook | Modular textbook project with computational models, deterministic figure generation, and manuscript validation; no publication DOI assigned at the source review
 ActiveInferenceInstitute/ActiveInferenceJournal | HTML | https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal | Content hub for the Active Inference Journal — 500+ video transcripts, stream archives, and multimedia publishing infrastructure for the Institute's primary educational output · Software DOI · Site · Software DOI · GitHub release v2.0.0 | zenodo: https://doi.org/10.5281/zenodo.21074926
 ActiveInferenceInstitute/courses | HTML | https://github.com/ActiveInferenceInstitute/courses | Structured Active Inference learning courses — cohort-based curriculum materials, exercises, and collaborative learning artifacts
-ActiveInferenceInstitute/Journal_Utilities | HTML | https://github.com/ActiveInferenceInstitute/Journal_Utilities | Transcription, processing, and publishing pipelines for the Active Inference Journal — Whisper-based download, transcription, RAG/knowledge-graph, and export utilities · Zenodo release · Software DOI · GitHub release v1.1.0 | zenodo: https://doi.org/10.5281/zenodo.18686966
-ActiveInferenceInstitute/Parr_et_al_2022_ActInf_Textbook | Julia | https://github.com/ActiveInferenceInstitute/Parr_et_al_2022_ActInf_Textbook | Active Inference Textbook Study Group — code, exercises, and reading notes accompanying Parr, Pezzulo & Friston (2022)
+ActiveInferenceInstitute/Journal_Utilities | Python | https://github.com/ActiveInferenceInstitute/Journal_Utilities | Transcription, processing, and publishing pipelines for the Active Inference Journal — Whisper-based download, transcription, RAG/knowledge-graph, and export utilities · Zenodo release · Software DOI · GitHub release v1.1.0 | zenodo: https://doi.org/10.5281/zenodo.18686966
+ActiveInferenceInstitute/Parr_et_al_2022_ActInf_Textbook | Python | https://github.com/ActiveInferenceInstitute/Parr_et_al_2022_ActInf_Textbook | Active Inference Textbook Study Group — code, exercises, and reading notes accompanying Parr, Pezzulo & Friston (2022)
 ActiveInferenceInstitute/ISSS | Python | https://github.com/ActiveInferenceInstitute/ISSS | International Society for the Systems Sciences collaboration — joint research and educational materials bridging Active Inference and systems science
 ActiveInferenceInstitute/Step_By_Step_Active_Inference | Python | https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference | Step-by-Step Active Inference: a runnable modular course in Generalized Notation Notation · Release v1.0.0 · Citation DOI · Course edition artifact v1.0.0 | paper: papers/2026_StepByStepActiveInference/ | zenodo: https://doi.org/10.5281/zenodo.24664984
 

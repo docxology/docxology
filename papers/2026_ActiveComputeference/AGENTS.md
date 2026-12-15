@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Source admission and audit of a declared GNN portfolio, Executable analytic evaluation of the admitted laws, Joint composition through a versioned frontend
-- Identifies findings: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases., The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60., In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.
+- Identifies findings: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases., The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60., In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR

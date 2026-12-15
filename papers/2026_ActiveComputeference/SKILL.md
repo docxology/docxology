@@ -1,8 +1,8 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Active Computeference: Bayesian Generative Models of the Computer Stack"
-description: "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation (GNN) models across 30 bundles spanning hardware, operating systems, runtimes, and services. Exact entry rules expose large operators, while..."
-tags: ["active-inference", "generalized-notation-notation", "computer-systems", "bayesian-modeling", "reproducibility"]
+description: "A completion reported by a CPU, storage device or network service answers a question about a particular interface. To use that event in Bayesian inference, the observation contract must specify which operation completed, which trials were eligible an..."
+tags: ["activecomputeference"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Active Computeference: Bayesian Generative Models of the Computer Stack*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25071358"
@@ -15,7 +15,7 @@ artifact_doi: "10.5281/zenodo.25071354"
 
 ## Context
 
-This work addresses topics in **Computational**: active inference, Generalized Notation Notation, computer systems, Bayesian modeling.
+This work addresses topics in **Computational**: ActiveComputeference.
 
 ## Methods
 
@@ -32,7 +32,6 @@ Core contributions and results:
 
 - The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.
 - The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.
-- In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.
 - In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748.
 
 ## Related Works
@@ -44,16 +43,16 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25071358
-- PDF SHA-256: 08b569b65d7711a9066d8d68167cf6d1d3dadb903283878e3d7251723b3f4a05
-- Pairing confidence: unknown
-- Last checked: 2026-12-11T03:30:00Z
+- PDF SHA-256: 8bdcac10eb0d3388ba849b527d1f7960a1abbd0abcf9a2823563ad9ac901331e
+- Pairing confidence: strong
+- Last checked: 2026-12-15T13:39:43Z
 - Artifact DOI: 10.5281/zenodo.25071354
 
 ## Prerequisites
 
-- Familiarity with active inference, Generalized Notation Notation, computer systems
+- Familiarity with ActiveComputeference
 - Background in Computational fundamentals
-- Access to source repository: N/A
+- Access to source repository: ActiveInferenceInstitute/active-computeference
 
 ## Instructions
 

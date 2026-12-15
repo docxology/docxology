@@ -3,8 +3,8 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-15.json`
-- Checked URLs: 1301
-- OK: 1272
+- Checked URLs: 1308
+- OK: 1279
 - Warnings: 29
 
 ## Categories
@@ -12,9 +12,9 @@ Scoped network-link triage for public-facing repository hubs.
 | Category | Count | Meaning |
 | --- | ---: | --- |
 | `bot-protected-or-rate-limited` | 15 | Likely blocks automated checks; verify manually before replacing. |
-| `ok` | 1272 | Returned a 2xx/3xx response. |
-| `timeout` | 3 | Timed out under the bounded checker timeout. |
-| `upstream-transient` | 2 | Server-side outage or temporary upstream failure. |
+| `ok` | 1279 | Returned a 2xx/3xx response. |
+| `timeout` | 4 | Timed out under the bounded checker timeout. |
+| `upstream-transient` | 1 | Server-side outage or temporary upstream failure. |
 | `verified-via-doi-registry` | 9 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 
 ## bot-protected-or-rate-limited
@@ -44,13 +44,13 @@ Scoped network-link triage for public-facing repository hubs.
 | 0 | <https://grantome.com/grant/NSF/DBI-2010290> | pages/EVIDENCE.md, pages/EVIDENCE.md |
 | 0 | <https://www.christies.com/en/lot/lot-6337619> | art.html, media.html, pages/EVIDENCE.md |
 | 0 | <https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd> | pages/EVIDENCE.md, pages/EVIDENCE.md |
+| 0 | <https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22> | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
 
 ## upstream-transient
 
 | Status | URL | Sources |
 | ---: | --- | --- |
 | 503 | <https://dfri.people.stanford.edu/> | pages/LINKS.md |
-| 503 | <https://innovatorsdigitalplaybook.com/> | pages/LINKS.md |
 
 ## verified-via-doi-registry
 

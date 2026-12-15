@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T13:52:22Z",
   "links": {
     "codebase": "https://github.com/docxology/Lean_Scripture",
     "full_text": "https://docxology.github.io/media/papers/2026_LeanScripture/full_text.md",
@@ -86,7 +86,11 @@
       "comparative philosophy of logic",
       "textual criticism",
       "hadith authentication",
-      "deontic logic"
+      "deontic logic",
+      "paraconsistent logic",
+      "Navya-Nyaya",
+      "cognitive security",
+      "active inference"
     ],
     "methods": [
       "Five-layer Lean 4 library (canon-parametric corpora, grammars and — Five-layer Lean 4 library (canon-parametric corpora, grammars and recitation, transmission graphs, executable deontic/ritual/legal semantics, non-classical logics) with one-way dependencies across 175 registered modules.",

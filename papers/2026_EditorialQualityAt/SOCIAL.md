@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html) | [PDF](https://docxology.github.io/media/papers/2026_EditorialQualityAt/Friedman_2026_Editorial_b59313ea.pdf) | [Code](https://github.com/docxology/template_prose_project) | [DOI](https://doi.org/10.5281/zenodo.20417104) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html) | [PDF](https://docxology.github.io/media/papers/2026_EditorialQualityAt/Friedman_2026_Editorial_290d21b1.pdf) | [Code](https://github.com/docxology/template_prose_project) | [DOI](https://doi.org/10.5281/zenodo.20417104) |
 
 ## Post
 
