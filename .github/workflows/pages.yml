@@ -152,6 +152,12 @@ jobs:
           path: _site
           include-hidden-files: true
 
+      # deploy-pages lists artifacts once. In run 49632566267 the list
+      # missed a finalized upload twice when queried within one second.
+      # Allow time for indexing before making the single deployment request.
+      - name: Allow Pages artifact metadata to propagate
+        run: sleep 10
+
       - name: Deploy Pages artifact
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # actions/deploy-pages@v5.0.1
