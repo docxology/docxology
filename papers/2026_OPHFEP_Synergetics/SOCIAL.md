@@ -4,14 +4,14 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html) | [PDF](https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content) | [Code](https://github.com/docxology/OPH-FEP-Synergetics) | [DOI](https://doi.org/10.5281/zenodo.25072948) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html) | [PDF](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_v0.3.0.pdf) | [Code](https://github.com/docxology/OPH-FEP-Synergetics) | [DOI](https://doi.org/10.5281/zenodo.25072948) |
 
 ## Post
 
 ```text
 Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
 
-An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter.
+Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.
 
 Implication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.
 
@@ -24,15 +24,15 @@ Code: https://github.com/docxology/OPH-FEP-Synergetics
 
 - `papers/2026_OPHFEP_Synergetics/images/cover.webp` — Cover page of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
 - `papers/2026_OPHFEP_Synergetics/images/highlight-1.webp` — Page 2 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
-- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
-- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page 100 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
 
 ## Images
 
 - `papers/2026_OPHFEP_Synergetics/images/cover.webp` — Cover page
 - `papers/2026_OPHFEP_Synergetics/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page screenshot · page 52
-- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page screenshot · page 103
+- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page screenshot · page 50
+- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page screenshot · page 100
 
 ## Structured
 

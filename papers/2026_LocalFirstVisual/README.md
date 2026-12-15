@@ -14,7 +14,7 @@
 
 ## Keywords
 
-`pen-and-ink art` · `science art` · `visual archive` · `data descriptor` · `Apple Vision FeaturePrint` · `image embeddings` · `t-SNE` · `k-means clustering` · `reproducible research` · `FAIR data` · `active inference`
+`pen-and-ink art` · `science art` · `visual archive` · `data descriptor` · `Apple Vision FeaturePrint` · `image embeddings` · `t-SNE` · `k-means clustering` · `reproducible research` · `digital humanities` · `FAIR data` · `active inference`
 
 ## Methods
 

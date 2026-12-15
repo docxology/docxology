@@ -113,7 +113,7 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 - [Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) — Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2
 - [Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) — GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 2026.12.12 · GitHub release v2026.12.12 · Earlier software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive
 - [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.1.0 · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive · Software artifact v2.1.0
-- [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.2.0 · Canonical paper citation DOI
+- [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.3.0 · Canonical paper citation DOI
 
 ## 🛡️ [Cognitive Security](../domain-cognitive-security.html)
 
@@ -201,7 +201,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 - [ivm-xyz](https://github.com/docxology/ivm-xyz) — Python library for 3D and 4D Quadray/IVM (Isotropic Vector Matrix) geometry — coordinate conversion, volume calculations, and polyhedral operations
 - [godel_ivm](https://github.com/docxology/godel_ivm) — Gödel numbering meets the IVM (Isotropic Vector Matrix) — formal encoding of geometric objects as prime products
 - [symergetics](https://github.com/docxology/symergetics) — Computational synergetics for Quadray and IVM coordinates, with exact polyhedral metrics, solid mass centroids, and computed scientific visualizations · Release 1.4.0 · Software DOI · Software artifact v1.4.0
-- [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.2.0 · Canonical paper citation DOI
+- [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.3.0 · Canonical paper citation DOI
 
 ## 💻 [Computational Methods & Open Science](../domain-computational.html)
 

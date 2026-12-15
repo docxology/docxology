@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html) | [PDF](https://docxology.github.io/media/papers/2026_JevPractice/daf-jev_combined.pdf) | [Code](https://github.com/docxology/daf-jev) | [DOI](https://doi.org/10.5281/zenodo.22816187) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html) | [PDF](https://docxology.github.io/media/papers/2026_JevPractice/daf-jev-0.7.2-manuscript.pdf) | [Code](https://github.com/docxology/daf-jev) | [DOI](https://doi.org/10.5281/zenodo.22816187) |
 
 ## Post
 

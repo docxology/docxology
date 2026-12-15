@@ -15,6 +15,7 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
 
 from docxology_tools.count_consistency import (  # noqa: E402
     _require_software_hero,
+    _software_prose_counts,
     canonical_bibliography_snapshot,
     canonical_software_snapshot,
     collect_count_drift,
@@ -52,6 +53,29 @@ def test_repository_count_prose_does_not_stand_in_for_the_software_hero():
     errors = []
     _require_software_hero(errors, "*167 owned repositories · current totals*\n")
     assert errors == ["pages/SOFTWARE.md software hero: missing repository heading"]
+
+
+@pytest.mark.parametrize(
+    ("row", "expected"),
+    [
+        ("", "pages/SOFTWARE.md: missing AII subtotal"),
+        ("| AII Contributions (non-fork) | 4 |", "pages/SOFTWARE.md AII subtotal: 4 (expected 3)"),
+    ],
+)
+def test_software_summary_requires_both_owners(tmp_path, monkeypatch, row, expected):
+    catalog = tmp_path / "SOFTWARE.md"
+    catalog.write_text(
+        "*2 owned repositories · 3 cataloged Active Inference Institute contributions*\n"
+        "../reports/current_counts.md\n"
+        "| **docxology subtotal** | **2** |\n"
+        f"{row}\n"
+        "| **Grand Total** | **5** |\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr("docxology_tools.count_consistency.SOFTWARE_PATH", catalog)
+    errors = []
+    _software_prose_counts(errors, 2, 3)
+    assert errors == [expected]
 
 
 def test_current_canonical_source_counts():

@@ -1,7 +1,7 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
-description: "An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and F..."
+description: "Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched ..."
 tags: ["active-inference", "synergetics", "observer-patch-holography"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman, Bernhard Mueller (2026). *Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics*. Zenodo."
@@ -44,9 +44,9 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25072948
-- PDF SHA-256: a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a
+- PDF SHA-256: 39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b
 - Pairing confidence: strong
-- Last checked: 2026-12-14T00:00:00Z
+- Last checked: 2026-12-15T14:10:00Z
 - Artifact DOI: 10.5281/zenodo.25072949
 
 ## Prerequisites

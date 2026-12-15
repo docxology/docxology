@@ -40,7 +40,7 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.21176000
-- PDF SHA-256: Not recorded
+- PDF SHA-256: 7207a569c1fef768f1342bf2301eb9a80f6b557ba71ff87e968c3b01e72438f4
 - Pairing confidence: strong
 - Last checked: 2026-09-24T18:29:57Z
 

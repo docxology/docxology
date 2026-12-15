@@ -83,5 +83,9 @@
     ],
     "completed_at": "2026-12-14"
   },
-  "checked_at": "2026-12-14T00:00:00Z"
+  "checked_at": "2026-12-14T00:00:00Z",
+  "github_repo": "docxology/EntoTech",
+  "github_release_url": "https://github.com/docxology/EntoTech/releases/tag/v0.1.0",
+  "release_tag": "v0.1.0",
+  "release_name": "EntoTech 0.1.0"
 }

@@ -1,5 +1,5 @@
 {
-  "title": "The Violet Line: A Consent Ledger of Affected Parties",
+  "title": "Violet Line: Reviewing Records of Affected-Party Consent",
   "version": "0.5.0",
   "doi": "10.5281/zenodo.22833487",
   "doi_url": "https://doi.org/10.5281/zenodo.22833487",
@@ -95,7 +95,7 @@
   ],
   "github_repo": "docxology/violet_line_public",
   "source": "zenodo-only",
-  "checked_at": "2026-12-11T21:11:00Z",
+  "checked_at": "2026-12-15T13:39:36Z",
   "methods": [
     {
       "name": "Per-project consent ledger with four recorded states",

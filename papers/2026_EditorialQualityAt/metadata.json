@@ -293,5 +293,6 @@
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
     "notes": "Paper explicitly states it carries no novel research contribution; run-snapshot numbers are auto-substituted per run and may differ across versions.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
-  }
+  },
+  "primary_pdf": "Friedman_2026_Editorial_290d21b1.pdf"
 }

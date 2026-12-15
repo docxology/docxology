@@ -1,10 +1,13 @@
 # Changelog
 
-## 2026-12-15 — Software catalog intake
+## 2026-12-15 — Software catalog and publication links
 
-- Add *Lean Scripture*, a five-layer, axiom-audited Lean 4 formalization (work #262, DOI 10.5281/zenodo.25168404), with its paper page and software row.
-- Catalog 14 newly public repositories: EntoTech and 13 Active Inference Institute repositories, among them the GNN pipeline modules, the Active Inference skills collection and the Active Computeference manuscript repository. Record the media repository as site infrastructure rather than a catalog entry.
-- Use American spelling across the catalog's own pages, data fields and tools ("cataloged", "labeled", "normalize"). Quoted publication text, earlier changelog entries and dated reports keep their original wording.
+- Add [Lean Scripture](https://doi.org/10.5281/zenodo.25168404), a five-layer Lean 4 formalization, to the bibliography and software catalog.
+- Use American English in the catalog, guides, and tools. Keep published titles and historical evidence intact, and read both spellings of the software archive action in pairing reports.
+- Add EntoTech, Active Computeference, the Institute's scientific tools and skills, and seven GNN projects. Link the two manuscripts to their catalog entries and distinguish the software archive from the paper DOI.
+- Include [FourCast](https://github.com/docxology/fourcast/tree/f48a5cc9f0d8d917702d94f74bb8838343ba3a49) as an owned OBS Studio project and [aii-evidence](https://github.com/ActiveInferenceInstitute/aii-evidence/tree/58020f74425ef6517b3fc01fb55a1c30c1cb24b5) as an Institute contribution. Both repositories document runnable tools and include contributions by docxology.
+- Record the media repository as site infrastructure. Separate selected examples from full catalog totals and refresh GitHub metadata.
+- Rebuild work covers when their catalog, video inputs, or work-page renderer change.
 
 ## 2026-12-13 — Publication archive
 
@@ -38,9 +41,16 @@
 - Add six curated software rows and update the Cascadian, Convergence, Domain Language, Entomological Law, OPH, Template, and Violet editions.
 - Raise the ordinary Pages artifact budget and release ceiling to 960 MiB while retaining the 930 MiB review warning; the projection remains below GitHub's documented 1 GB limit.
 
+## 2026-12-10 (`2026.12.09.6`) — Full Speed Ahead dossier and containing-work boundaries
+
+- Add `papers/2016_FullSpeedAheadCity/` for #156 *Full Speed Ahead*: Letter, *Ingenuity: NextGen's Vision*, 20 May 2016, volume 352 issue 6288, pages 886–889, with Crossref and *Science* metadata. No author list or abstract is exposed and the full text is access-controlled, so no individual responses are attributed.
+- Add `papers/2021_Disinforge/` for #157 as an explicit containing-work boundary: Crossref identifies the linked DOI as #158 *Defining events: 2020 in hindsight*, and the folder records that no standalone DOI, byline, abstract, or text was located rather than inventing one.
+- Prevent generated folder docs from defaulting no-byline works to a personal author; #156, #163, and #164 now state *No individual byline*. The README DOI contract skips folders whose metadata records `no_standalone_doi`, matching the generator behavior.
+- Refresh work covers, bibliography exports, work pages, discovery/catalog surfaces, and release receipts. Align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, and `uv.lock` to `2026.12.09.6` / `0.5.6`.
+
 ## 2026-12-10 (`2026.12.09.5`) — Release metadata and changelog completion
 
-- Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`.
+- Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`. The `.4` archived-source release shares the `2026.12.09.3` / `0.5.3` package metadata, so no `0.5.4` project version exists.
 - No work-page, bibliography, or source-record content changes.
 
 ## 2026-12-10 (`2026.12.09.4`) — Archived course sources and Cranial Letter records
@@ -91,14 +101,14 @@
 - Catalog new Zenodo and GitHub releases across Active Inference, computational geometry, and provenance tooling: works #242 (`2026_EvolutionaryEcology`), #243 (`2026_StepByStepActiveInference`), #248 (`2026_CallSigner`), #249 (`2026_ActiveChessference`), #250 (`2026_ActiveCardference`), #251 (`2026_SEMWEFT`), and #252 (`2026_FieldShifter`), expanding the bibliography to 248 works, curated software to 228 entries, and indexed paper folders to 233.
 - Integrate and verify thin works #161 (`2021_KnowledgeManagementArchipelago`) and #64 (`2023_TranscriptPhysicsInformationProcessing`) from PDF primary sources (superseding PR #114) and add literal page-indexed `full_text.md` and `source_evidence.json` for #240 (`2026_PyCIPro`), #244 (`2026_FrontierStudio`), #245 (`2026_FrontierHandbook`), and #246 (`2026_H3Dymaxion`).
 - Add the `exact-provenance-and-geometry` guided research trail, register permanent work identifiers and verified DataCite/document authors (`data/work-authors.json`), resolve 2026 William Blake text reviews (`data/blake-review.json`), and refresh `public_source_snapshot_2026-12-07.json`, `reconciliation_2026-12-07.md`, and `external_links_triage_2026-12-07.*`.
-- Compact generated JSON/JSON-LD outputs (`separators=(",", ":")`) across work/video/artwork/software/external-link exporters to hold the Pages projection at `929.6 MiB` (`928.47 MiB` artifact budget) below the `930 MiB` threshold, and update release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`).
+- Compact generated JSON/JSON-LD outputs (`separators=(",", ":")`) across work/video/artwork/software/external-link exporters to hold the Pages projection at `929.6 MiB` (`928.47 MiB` artifact budget) below the `930 MiB` threshold, and update release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.07.1` / `0.3.0`.
 
-## 2026-12-07 — 2026 full-text extraction, schema parity, and discovery updates
+## 2026-12-07 (`2026.12.07`) — 2026 full-text extraction, schema parity, and discovery updates
 
 - Extract literal page-indexed full text and verified methods, findings, and domain classifications for 2026 papers (`2026_ActiveInferenceLanguage` and `2026_CoordinatingField` `full_text.md`, plus updated `metadata.json` across 2026 works), bringing local full-text coverage to 216 of 243 works.
 - Align `PaperMetadata` schema validation (`Report` work type and `manually_reviewed` pairing confidence), `count_consistency` Report prose pluralization, `domain_inference` emoji mapping, and `pages/` documentation (`BLAKE.md`, `CITE_VERIFY.md`, `DISCOVERY.md`, `EVIDENCE.md`, `LINKS.md`, `REPRODUCIBILITY.md`, `docs/operations/backlog.md`).
 - Expand public discovery and agent interfaces: expose `data/reproducibility.json`, `data/work-identifiers.json`, `data/coverage-exceptions.json`, `data/repository-classification.json`, `data/pages-artifact-manifest.json`, and `data/release-integrity.json` across `catalog.html`, `exports.html`, `llms.txt`, and `data/agent-index.json` (while trimming the full per-work array from the embedded agent-index summary), stabilize `export_agent_data.py` timestamps, and add regression tests for the new contracts.
-- Refresh static accessibility, asset-size, growth, external-link, and source-coverage reports and update citation/release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`).
+- Refresh static accessibility, asset-size, growth, external-link, and source-coverage reports and update citation/release metadata (`CITATION.cff`, `codemeta.json`, `pyproject.toml`) to `2026.12.07` / `0.2.0`.
 
 ## 2026-12-04 — Leanpub editions
 

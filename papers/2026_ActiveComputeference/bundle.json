@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T18:46:47Z",
   "links": {
-    "codebase": null,
+    "codebase": "https://github.com/ActiveInferenceInstitute/active-computeference",
     "full_text": "https://docxology.github.io/media/papers/2026_ActiveComputeference/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveComputeference",
-    "pdf": "https://docxology.github.io/media/papers/2026_ActiveComputeference/main.pdf",
+    "pdf": "https://docxology.github.io/media/papers/2026_ActiveComputeference/active-computeference.pdf",
     "pdf_source": "local",
-    "software_page": null,
+    "software_page": "software/activeinferenceinstitute--active-computeference.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html"
   },
   "media": {
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 32 of Active Computeference: Bayesian Generative Models of the Computer Stack",
-        "caption": "Page screenshot · page 32",
+        "alt": "Page 76 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+        "caption": "Page screenshot · page 76",
         "path": "papers/2026_ActiveComputeference/images/highlight-2.webp",
-        "source_page": 32
+        "source_page": 76
       },
       {
-        "alt": "Page 64 of Active Computeference: Bayesian Generative Models of the Computer Stack",
-        "caption": "Page screenshot · page 64",
+        "alt": "Page 151 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+        "caption": "Page screenshot · page 151",
         "path": "papers/2026_ActiveComputeference/images/highlight-3.webp",
-        "source_page": 64
+        "source_page": 151
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_ActiveComputeference/images/cover.webp": "Cover page of Active Computeference: Bayesian Generative Models of the Computer Stack",
       "papers/2026_ActiveComputeference/images/highlight-1.webp": "Page 2 of Active Computeference: Bayesian Generative Models of the Computer Stack",
-      "papers/2026_ActiveComputeference/images/highlight-2.webp": "Page 32 of Active Computeference: Bayesian Generative Models of the Computer Stack",
-      "papers/2026_ActiveComputeference/images/highlight-3.webp": "Page 64 of Active Computeference: Bayesian Generative Models of the Computer Stack"
+      "papers/2026_ActiveComputeference/images/highlight-2.webp": "Page 76 of Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "papers/2026_ActiveComputeference/images/highlight-3.webp": "Page 151 of Active Computeference: Bayesian Generative Models of the Computer Stack"
     },
     "hashtags": [
       "#Computational",
@@ -64,11 +64,11 @@
     },
     "platforms": {
       "bluesky": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
-      "linkedin": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nImplication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
-      "mastodon": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+      "linkedin": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nImplication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html\n\nCode: https://github.com/ActiveInferenceInstitute/active-computeference",
+      "mastodon": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html\n\nCode: https://github.com/ActiveInferenceInstitute/active-computeference",
       "x": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html"
     },
-    "post": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nImplication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
+    "post": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.\n\nImplication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html\n\nCode: https://github.com/ActiveInferenceInstitute/active-computeference",
     "short_post": "Active Computeference: Bayesian Generative Models of the Computer Stack\n\nActive Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack…\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html",
     "summary": "Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services."
   },
@@ -77,7 +77,6 @@
     "findings": [
       "The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.",
       "The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.",
-      "In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.",
       "In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748."
     ],
     "keywords": [

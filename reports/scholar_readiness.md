@@ -14,8 +14,8 @@ Audited works: 258. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 56 |
-| pdf_directory_differs_from_abstract | 197 |
+| no_selected_local_pdf | 55 |
+| pdf_directory_differs_from_abstract | 198 |
 | pdf_exceeds_byte_limit | 43 |
 
 ## Work-level findings
@@ -142,7 +142,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary](../works/Friedman2026PolicyEntanglementActiveInference119.html) | individual work | 14419275 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task](../works/Friedman2026BoundedAutoResearchTinyReproducible120.html) | individual work | 1344238 | pdf_directory_differs_from_abstract |
 | [Convergence Analysis of Gradient Descent Optimization](../works/Friedman2026ConvergenceAnalysisGradientDescent121.html) | individual work | — | no_selected_local_pdf |
-| [Editorial Quality at Scale: A Reproducible Prose-Review Pipeline](../works/Friedman2026EditorialQualityAtScale122.html) | individual work | 270739 | pdf_directory_differs_from_abstract |
+| [Editorial Quality at Scale: A Reproducible Prose-Review Pipeline](../works/Friedman2026EditorialQualityAtScale122.html) | individual work | 132373 | pdf_directory_differs_from_abstract |
 | [A template/ approach to Reproducible Generative Research](../works/Friedman2026TemplateApproachReproducibleGenerative123.html) | individual work | — | no_selected_local_pdf |
 | [Active Inference Multi-Track Exemplar](../works/Friedman2026ActiveInferenceMultiTrack124.html) | individual work | 4101185 | pdf_directory_differs_from_abstract |
 | [BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation](../works/Friedman2026BeeStackEvidenceTypedScaffold125.html) | individual work | 8059701 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
@@ -171,10 +171,10 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Reimagining Maps](../works/Friedman2020ReimaginingMaps148.html) | individual work | 725370 | pdf_directory_differs_from_abstract |
 | [Infinite Games for Infinite Teams](../works/Friedman2020InfiniteGamesInfiniteTeams149.html) | individual work | 381535 | pdf_directory_differs_from_abstract |
 | [The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation](../works/Friedman2026MusicNeverStoppedGrateful150.html) | individual work | 4142817 | pdf_directory_differs_from_abstract |
-| [A Deterministic Testbed for Self-Organizing Agent-Team Coordination](../works/Friedman2026DeterministicTestbedSelfOrganizing151.html) | individual work | 272080 | pdf_directory_differs_from_abstract |
+| [A Deterministic Testbed for Self-Organizing Agent-Team Coordination](../works/Friedman2026DeterministicTestbedSelfOrganizing151.html) | individual work | 272072 | pdf_directory_differs_from_abstract |
 | [Recovering LLM-Persona Accuracies from Unlabeled Votes](../works/Friedman2026RecoveringLLMPersonaAccuracies152.html) | individual work | 2270020 | pdf_directory_differs_from_abstract |
 | [The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine](../works/Friedman2026TriplicateDataDrivenLarge153.html) | individual work | 58491 | pdf_directory_differs_from_abstract |
-| [The Template Textbook](../works/Friedman2026TemplateTextbook154.html) | individual work | 1122785 | pdf_directory_differs_from_abstract |
+| [The Template Textbook](../works/Friedman2026TemplateTextbook154.html) | individual work | 939766 | pdf_directory_differs_from_abstract |
 | [Lessons from the colony](../works/Friedman2016LessonsFromColony155.html) | individual work | — | no_selected_local_pdf |
 | [Full speed ahead to the City on the Hill](../works/Friedman2016FullSpeedAheadCity156.html) | individual work | — | missing_citation_author, no_selected_local_pdf |
 | [Disinforge](../works/Friedman2021Disinforge157.html) | individual work | — | citation_source_evidence_unverified, missing_citation_title, missing_citation_author, missing_citation_publication_date, no_selected_local_pdf. The linked Science feature is the containing work (#158); no standalone DOI, byline, or abstract is exposed. |
@@ -238,7 +238,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation](../works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html) | individual work | — | no_selected_local_pdf |
 | [FractiSkills: One Portable Agent Skill per Page](../works/Friedman2026FractiSkillsOnePortableAgent217.html) | individual work | 1862198 | pdf_directory_differs_from_abstract |
 | [Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security](../works/Friedman2026AgenticSecurityOperatingSystems218.html) | individual work | 4174222 | pdf_directory_differs_from_abstract |
-| [daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation](../works/Friedman2026JevPracticeComposablePython219.html) | individual work | 742862 | pdf_directory_differs_from_abstract |
+| [daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation](../works/Friedman2026JevPracticeComposablePython219.html) | individual work | 1829991 | pdf_directory_differs_from_abstract |
 | [Green Line: a capacity-under-development instrument](../works/Friedman2026GreenLineCapacityUnder220.html) | individual work | 102039 | pdf_directory_differs_from_abstract |
 | [The Blue Line: A Stewardship Instrument for Maintained Commitments](../works/Friedman2026BlueLineStewardshipInstrument221.html) | individual work | 82677 | pdf_directory_differs_from_abstract |
 | [The Violet Line: A Consent Ledger of Affected Parties](../works/Friedman2026VioletLineConsentLedger222.html) | individual work | 405688 | pdf_directory_differs_from_abstract |
@@ -257,7 +257,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Observers are all you need](../works/Friedman2026ObserversAreAllYou235.html) | individual work | 449384 | pdf_directory_differs_from_abstract |
 | [Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology](../works/Friedman2026RikishiReproducibleOperationAnalysis236.html) | individual work | — | no_selected_local_pdf |
 | [2026 Active Inference Symposium — Presenter Program](../works/Friedman20262026ActiveInferenceSymposium237.html) | individual work | — | no_selected_local_pdf |
-| [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics](../works/Friedman2026OPHFEPSynergeticsExecutable238.html) | individual work | — | no_selected_local_pdf |
+| [Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics](../works/Friedman2026OPHFEPSynergeticsExecutable238.html) | individual work | 2926721 | pdf_directory_differs_from_abstract |
 | [CrossTalk on the Page](../works/Friedman2026CrossTalkPage239.html) | individual work | — | no_selected_local_pdf |
 | [py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds](../works/Friedman2026PyCIProExactGeometry240.html) | individual work | — | no_selected_local_pdf |
 | [Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games](../works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html) | individual work | — | no_selected_local_pdf |
@@ -276,7 +276,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis](../works/Friedman2026LocalFirstVisualArchive254.html) | individual work | 672203 | pdf_directory_differs_from_abstract |
 | [Reading Declared Resource Use and Commitments with Copper Line](../works/Friedman2026ReadingDeclaredResourceUse255.html) | individual work | 274736 | pdf_directory_differs_from_abstract |
 | [The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets](../works/Friedman2026IronLineComparingRecorded256.html) | individual work | 398602 | pdf_directory_differs_from_abstract |
-| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | 875768 | pdf_directory_differs_from_abstract |
+| [Active Computeference: Bayesian Generative Models of the Computer Stack](../works/Friedman2026ActiveComputeference257.html) | individual work | 2192456 | pdf_directory_differs_from_abstract |
 | [Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework](../works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html) | individual work | — | no_selected_local_pdf |
 | [An Agentic Energy and Information Ledger](../works/Friedman2026AgenticEnergyInformationLedger259.html) | individual work | — | no_selected_local_pdf |
 | [Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation](../works/Friedman2026RecognizingMindWanderingComputational260.html) | individual work | 2902113 | pdf_directory_differs_from_abstract |
