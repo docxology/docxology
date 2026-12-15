@@ -2209,12 +2209,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "3d73d3919af95cd65e278be50c737c76631dac34",
-  "source_tree_sha": "1fb63b94f653cef63b55f9b8da17d3c5076e634c",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "reports/paper_editions_2026-12-15.json"
-  ],
+  "source_commit": "740efba17741ff90e27947e68355dd224c4111de",
+  "source_tree_sha": "a3921c5fdb2463119a7de9da8552439604c7e9e8",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 90,
     "categories": {
