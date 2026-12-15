@@ -32,6 +32,8 @@
 
 ## Artifacts
 
+- GitHub repository: [docxology/EntoTech](https://github.com/docxology/EntoTech)
+- GitHub release: [v0.1.0](https://github.com/docxology/EntoTech/releases/tag/v0.1.0)
 - DOI: [10.5281/zenodo.25130682](https://doi.org/10.5281/zenodo.25130682)
 - Artifact DOI: [10.5281/zenodo.25130683](https://doi.org/10.5281/zenodo.25130683)
 - Zenodo record: [https://zenodo.org/records/25130683](https://zenodo.org/records/25130683)

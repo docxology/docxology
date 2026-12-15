@@ -87,7 +87,7 @@ def test_generated_software_surfaces():
     expected_docx, expected_aii = parse_software_catalog_counts()
     html = SOFTWARE_HTML.read_text(encoding="utf-8")
     assert f"{expected_docx} owned repositories" in html
-    assert f"{expected_aii} catalogued" in html
+    assert f"{expected_aii} cataloged" in html
     assert 'src="/data/software-ld.json"' not in html
     assert '<script type="application/ld+json">' in html
     og_match = re.search(r'<meta property="og:description" content="([^"]*)">', html)
