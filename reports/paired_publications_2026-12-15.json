@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:39:48Z",
+  "generated_at": "2026-12-15T22:12:15Z",
   "source": "GitHub Releases API + Zenodo Records API",
   "owners": [
     "docxology",
@@ -10,9 +10,9 @@
     "zenodo_records": 238,
     "pairs": 1202,
     "strong_pairs": 102,
-    "software_catalogued": 2,
-    "already_reviewed": 517,
-    "needs_review": 667,
+    "software_cataloged": 2,
+    "already_reviewed": 516,
+    "needs_review": 668,
     "create_new": 0,
     "update_existing": 16
   },
@@ -883,7 +883,7 @@
       "folder": "2026_FEPLean"
     },
     {
-      "action_type": "software_catalogued",
+      "action_type": "software_cataloged",
       "doi": "10.5281/zenodo.23196891",
       "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
       "confidence": "strong",
@@ -943,7 +943,7 @@
       "folder": "2026_Rikishi"
     },
     {
-      "action_type": "software_catalogued",
+      "action_type": "software_cataloged",
       "doi": "10.5281/zenodo.24061758",
       "title": "THALIA: Typed Harness with Analytical Lexical-Integrated Architecture",
       "confidence": "strong",
@@ -1079,7 +1079,7 @@
       "doi": "10.5281/zenodo.24688362",
       "title": "Persistence-linkage model: code and results",
       "confidence": "strong",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "zenodo_record_url": "https://zenodo.org/records/24688362",
@@ -1135,16 +1135,16 @@
       "folder": "2026_LocalFirstVisual"
     },
     {
-      "action_type": "already_reviewed",
+      "action_type": "needs_review",
       "doi": "10.5281/zenodo.25071354",
       "title": "Active Computeference: Bayesian Generative Models of the Computer Stack (Software)",
       "confidence": "strong",
-      "reason": "R90 records this pair as bibliography-folder version-specific artifact metadata; do not create a duplicate bibliography row",
+      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
       "github_repo": "ActiveInferenceInstitute/active-computeference",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2",
       "zenodo_record_url": "https://zenodo.org/records/25071354",
       "release_tag": "manuscript-v1.0.2",
-      "folder": "2026_ActiveComputeference"
+      "folder": "2026_ActiveComputeference2"
     },
     {
       "action_type": "update_existing",
@@ -1163,7 +1163,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "strong",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -11831,7 +11831,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11843,7 +11843,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11855,7 +11855,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11867,7 +11867,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11879,7 +11879,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11891,7 +11891,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11903,7 +11903,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11915,7 +11915,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.08",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11927,7 +11927,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -11939,7 +11939,7 @@
       "doi": "10.5281/zenodo.25024929",
       "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07",
       "zenodo_record_url": "https://zenodo.org/records/25024929",
@@ -12083,7 +12083,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.6",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12095,7 +12095,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.5",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12107,7 +12107,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.4",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12119,7 +12119,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.3",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12131,7 +12131,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.2",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12143,7 +12143,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09.1",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12155,7 +12155,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.09",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12167,7 +12167,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07.1",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -12179,7 +12179,7 @@
       "doi": "10.5281/zenodo.24948910",
       "title": "docxology: Daniel Ari Friedman public research and software index",
       "confidence": "needs_review",
-      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloguing",
+      "reason": "repository exclusion policy marks docxology/docxology as profile_repo; review any new publication evidence before cataloging",
       "github_repo": "docxology/docxology",
       "github_release_url": "https://github.com/docxology/docxology/releases/tag/v2026.12.07",
       "zenodo_record_url": "https://zenodo.org/records/24948910",
@@ -28750,11 +28750,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20931907",
@@ -29979,11 +29979,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20932047",
@@ -31191,11 +31191,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20932066",
@@ -32406,11 +32406,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20932112",
@@ -33628,11 +33628,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20932039",
@@ -34990,11 +34990,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20931965",
@@ -36320,11 +36320,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21086293",
@@ -38149,11 +38149,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21176001",
@@ -41458,11 +41458,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20938523",
@@ -42821,11 +42821,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20931870",
@@ -44123,11 +44123,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "24987624",
@@ -45411,11 +45411,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20931927",
@@ -46700,11 +46700,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "20932025",
@@ -49154,11 +49154,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "24987671",
@@ -50940,11 +50940,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21229620",
@@ -52469,11 +52469,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21281510",
@@ -53891,11 +53891,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21298884",
@@ -55096,11 +55096,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21298891",
@@ -56301,11 +56301,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "21298893",
@@ -57555,11 +57555,11 @@
         "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v1.2.0",
         "published_at": "2026-03-12T23:00:39Z",
         "assets": [],
+        "full_name": "docxology/codomyrmex",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "86da8e36c2830d20a36f5aa5659e382d09e3918b95a15170ebafdaf904322b6d"
-        },
-        "full_name": "docxology/codomyrmex"
+        }
       },
       "record": {
         "record_id": "21750801",
@@ -59390,11 +59390,11 @@
         "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v0.1.6",
         "published_at": "2026-02-17T20:37:24Z",
         "assets": [],
+        "full_name": "docxology/codomyrmex",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "0783016756c3f438ce6bacbd26a17f0ad44750760b6a27bf33aa50fb054f962a"
-        },
-        "full_name": "docxology/codomyrmex"
+        }
       },
       "record": {
         "record_id": "21750801",
@@ -65720,11 +65720,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "21754240",
@@ -66465,11 +66465,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "21754242",
@@ -79612,11 +79612,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "23955189",
@@ -101454,11 +101454,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124420",
@@ -102245,11 +102245,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124416",
@@ -103152,11 +103152,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124417",
@@ -103973,11 +103973,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124429",
@@ -104593,11 +104593,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124425",
@@ -105206,11 +105206,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124418",
@@ -105876,11 +105876,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "24124419",
@@ -109466,11 +109466,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "24625811",
@@ -110680,11 +110680,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "24636916",
@@ -113629,11 +113629,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
+        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        },
-        "full_name": "docxology/template"
+        }
       },
       "record": {
         "record_id": "24987655",
@@ -147100,11 +147100,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "25069476",
@@ -148074,11 +148074,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "25071244",
@@ -149085,11 +149085,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "25069691",
@@ -150175,11 +150175,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "25069693",
@@ -157152,11 +157152,11 @@
             "size": 745617
           }
         ],
+        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        },
-        "full_name": "docxology/witness_register"
+        }
       },
       "record": {
         "record_id": "25084249",
@@ -162927,7 +162927,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -162943,6 +162943,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -162998,12 +163007,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163043,24 +163070,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -163076,15 +163085,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163183,7 +163183,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -163199,6 +163199,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -163254,12 +163263,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163299,24 +163326,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -163332,15 +163341,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163423,7 +163423,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -163439,6 +163439,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -163494,12 +163503,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163539,24 +163566,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -163572,15 +163581,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163663,7 +163663,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -163679,6 +163679,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -163734,12 +163743,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163779,24 +163806,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -163812,15 +163821,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -163914,7 +163914,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -163930,6 +163930,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -163985,12 +163994,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164030,24 +164057,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -164063,15 +164072,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164180,7 +164180,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -164196,6 +164196,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -164251,12 +164260,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164296,24 +164323,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -164329,15 +164338,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164526,7 +164526,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -164542,6 +164542,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -164597,12 +164606,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164642,24 +164669,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -164675,15 +164684,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164812,7 +164812,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -164828,6 +164828,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -164883,12 +164892,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -164928,24 +164955,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -164961,15 +164970,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165078,7 +165078,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -165094,6 +165094,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -165149,12 +165158,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165194,24 +165221,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -165227,15 +165236,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165409,7 +165409,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -165425,6 +165425,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -165480,12 +165489,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165525,24 +165552,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -165558,15 +165567,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165695,7 +165695,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -165711,6 +165711,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -165766,12 +165775,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165811,24 +165838,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -165844,15 +165853,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -165941,7 +165941,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -165957,6 +165957,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -166012,12 +166021,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166057,24 +166084,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -166090,15 +166099,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166187,7 +166187,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -166203,6 +166203,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -166258,12 +166267,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166303,24 +166330,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -166336,15 +166345,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166433,7 +166433,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -166449,6 +166449,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -166504,12 +166513,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166549,24 +166576,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -166582,15 +166591,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166679,7 +166679,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -166695,6 +166695,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -166750,12 +166759,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166795,24 +166822,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -166828,15 +166837,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -166975,7 +166975,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -166991,6 +166991,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -167046,12 +167055,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167091,24 +167118,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -167124,15 +167133,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167256,7 +167256,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -167272,6 +167272,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -167327,12 +167336,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167372,24 +167399,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -167405,15 +167414,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167496,7 +167496,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -167512,6 +167512,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -167567,12 +167576,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167612,24 +167639,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -167645,15 +167654,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167782,7 +167782,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -167798,6 +167798,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -167853,12 +167862,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -167898,24 +167925,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -167931,15 +167940,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168028,7 +168028,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -168044,6 +168044,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -168099,12 +168108,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168144,24 +168171,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -168177,15 +168186,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168274,7 +168274,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -168290,6 +168290,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -168345,12 +168354,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168390,24 +168417,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -168423,15 +168432,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168520,7 +168520,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -168536,6 +168536,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -168591,12 +168600,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168636,24 +168663,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -168669,15 +168678,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168766,7 +168766,7 @@
             "orcid": "0000-0001-6232-9096"
           }
         ],
-        "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+        "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
         "keywords": [
           "active inference",
           "agent skills",
@@ -168782,6 +168782,15 @@
           }
         ],
         "files": [
+          {
+            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+            "key": "aii-active-inference-skills-0.4.0-codex.zip",
+            "size": 198954,
+            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            }
+          },
           {
             "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
             "key": "active-inference-skills.pdf",
@@ -168837,12 +168846,30 @@
             }
           },
           {
-            "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-            "key": "aii-active-inference-skills-0.4.0-codex.zip",
-            "size": 198954,
-            "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
             "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+            }
+          },
+          {
+            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+            "key": "SHA256SUMS",
+            "size": 2074,
+            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+            }
+          },
+          {
+            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+            "size": 41075,
+            "checksum": "md5:782179f95d578445f65e33d4079a350e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -168882,24 +168909,6 @@
             }
           },
           {
-            "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-            "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-            }
-          },
-          {
-            "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-            "key": "SHA256SUMS",
-            "size": 2074,
-            "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-            }
-          },
-          {
             "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
             "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
             "size": 82362,
@@ -168915,15 +168924,6 @@
             "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
             "links": {
               "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-            }
-          },
-          {
-            "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-            "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-            "size": 41075,
-            "checksum": "md5:782179f95d578445f65e33d4079a350e",
-            "links": {
-              "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
             }
           },
           {
@@ -170732,11 +170732,11 @@
           "size": 745617
         }
       ],
+      "full_name": "docxology/witness_register",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-      },
-      "full_name": "docxology/witness_register"
+      }
     },
     {
       "owner": "docxology",
@@ -171190,11 +171190,11 @@
       "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
       "published_at": "2026-06-05T00:06:45Z",
       "assets": [],
+      "full_name": "docxology/template",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-      },
-      "full_name": "docxology/template"
+      }
     },
     {
       "owner": "docxology",
@@ -178389,11 +178389,11 @@
       "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v1.2.0",
       "published_at": "2026-03-12T23:00:39Z",
       "assets": [],
+      "full_name": "docxology/codomyrmex",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "86da8e36c2830d20a36f5aa5659e382d09e3918b95a15170ebafdaf904322b6d"
-      },
-      "full_name": "docxology/codomyrmex"
+      }
     },
     {
       "owner": "docxology",
@@ -178585,11 +178585,11 @@
       "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v0.1.6",
       "published_at": "2026-02-17T20:37:24Z",
       "assets": [],
+      "full_name": "docxology/codomyrmex",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "0783016756c3f438ce6bacbd26a17f0ad44750760b6a27bf33aa50fb054f962a"
-      },
-      "full_name": "docxology/codomyrmex"
+      }
     },
     {
       "owner": "docxology",
@@ -207898,10 +207898,106 @@
       "repo": "courses",
       "tag": "published-2026-12-12",
       "name": "Rendered course corpus, 2026-12-12",
-      "body": "## Corrected offline course corpus\n\nThis December 12 snapshot includes the corrected College 101 Action lab in PDF, Word, HTML, Markdown, plain text, and the module website. A perfectly revealing cue about a uniform binary context provides `ln(2)` nats. Comparing both policy costs explains the switch between the 70% and 50% food-probability cases. The course dashboards link to the files provided by the snapshot and label unavailable resources.\n\nThe 19 archives contain 14,967 members and total 116,442,955 compressed bytes. Of the retained members, 13,861 have the same SHA-256 as the previous edition. The changes cover 1,100 dashboards and six Action lab outputs. The [previous edition](https://github.com/ActiveInferenceInstitute/courses/releases/tag/published-2026-12) remains available under its original public tag.\n\nThe publisher used the authored source and dashboard implementation at `d8f374c68282a91245c6c67c496bbafb36968195`. The publication commit contains `published/release-manifest.tsv` and the per-archive member inventories. The manifest SHA-256 is `c7c9a2162505f67897f6c8608840774afcb29fd48c16db5d339c250a18950ee8`.\n\nFrom a checkout at this tag, restore and verify the complete corpus.\n\n```bash\nsoftware/scripts/fetch_release_assets.sh published\n```\n\n[Action lab correction #62](https://github.com/ActiveInferenceInstitute/courses/issues/62) · [Dashboard navigation #63](https://github.com/ActiveInferenceInstitute/courses/issues/63) · [Manifest and verification PR #65](https://github.com/ActiveInferenceInstitute/courses/pull/65)\n",
-      "html_url": "https://github.com/ActiveInferenceInstitute/courses/releases/tag/untagged-19f89e7b2a54bbc5d765",
-      "published_at": "2026-12-12T20:14:05Z",
-      "assets": [],
+      "body": "## College 101 Action lab and offline course navigation\n\nThis December 12 edition corrects the expected free energy exercise in six formats. A perfect cue for a fair binary context gives `ln(2)` nats. The exploratory policy costs about −1.693. The familiar source wins at 70% and exploration wins at 50%. The [authored lesson](https://github.com/ActiveInferenceInstitute/courses/blob/9893b254ec6024e41271d319488baebe2d0c785e/course_development/active_inference_101/03_mathematical_frameworks/05_action/lab.md) and its six reviewed outputs match the signed publication source.\n\nThe 19 course archives contain 14,967 members and total 116,443,730 compressed bytes. Compared with the [December 9 edition](https://github.com/ActiveInferenceInstitute/courses/releases/tag/published-2026-12), 1,100 dashboards and six lab outputs changed. The other 13,861 files retain their original digests. The [release manifest](https://github.com/ActiveInferenceInstitute/courses/blob/a810e9f983b2338ee45d6abceba624358951532b/published/release-manifest.tsv) has SHA-256 `9cce999165c5e7d52c6a21af2704bb6fbf990672d7364bcfc2a319b264131b06`.\n\n## Restore and read offline\n\nUse an empty checkout of this release tag with the [course environment](https://github.com/ActiveInferenceInstitute/courses/blob/a810e9f983b2338ee45d6abceba624358951532b/software/docs/PIPELINE.md#checking-offline-navigation). The first command restores and verifies every archive and member. The second checks all 1,132 dashboards. Each local dashboard link resolves and unavailable resources have disabled labels.\n\n```sh\nsoftware/scripts/fetch_release_assets.sh published\npython software/scripts/check_published_restore.py\n```\n\nNested lesson pages still contain 434 relative paths that refer to authoring files. The following command creates a separate reading copy with those paths repaired, using five additional guides from the checkout. Choose a new directory. The copy keeps the original dashboards and leaves the downloaded edition intact. The path check excludes external sites, fragments and embedded assets.\n\n```sh\npython software/scripts/check_published_restore.py --link-lessons --recover-to ../course-reading\n```\n\n[Action lab correction #62](https://github.com/ActiveInferenceInstitute/courses/issues/62) · [Dashboard navigation #63](https://github.com/ActiveInferenceInstitute/courses/issues/63)",
+      "html_url": "https://github.com/ActiveInferenceInstitute/courses/releases/tag/published-2026-12-12",
+      "published_at": "2026-12-15T16:18:42Z",
+      "assets": [
+        {
+          "name": "published-01_philosophy.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-01_philosophy.tar.zst",
+          "size": 735250
+        },
+        {
+          "name": "published-active-inference.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-active-inference.tar.zst",
+          "size": 4889779
+        },
+        {
+          "name": "published-ai-101.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-101.tar.zst",
+          "size": 3487774
+        },
+        {
+          "name": "published-ai-401.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-401.tar.zst",
+          "size": 5224117
+        },
+        {
+          "name": "published-ai-cognitive-science.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-cognitive-science.tar.zst",
+          "size": 744175
+        },
+        {
+          "name": "published-ai-computer-science.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-computer-science.tar.zst",
+          "size": 1079421
+        },
+        {
+          "name": "published-ai-crochet.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-crochet.tar.zst",
+          "size": 4191437
+        },
+        {
+          "name": "published-ai-embodied.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-embodied.tar.zst",
+          "size": 1807996
+        },
+        {
+          "name": "published-ai-es.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-es.tar.zst",
+          "size": 2680314
+        },
+        {
+          "name": "published-ai-family.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-family.tar.zst",
+          "size": 3009299
+        },
+        {
+          "name": "published-ai-hs.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-hs.tar.zst",
+          "size": 2337751
+        },
+        {
+          "name": "published-ai-inventions.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-inventions.tar.zst",
+          "size": 4658452
+        },
+        {
+          "name": "published-ai-math.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-math.tar.zst",
+          "size": 2522571
+        },
+        {
+          "name": "published-ai-metallurgy.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-metallurgy.tar.zst",
+          "size": 1329330
+        },
+        {
+          "name": "published-ai-ms.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-ms.tar.zst",
+          "size": 3738634
+        },
+        {
+          "name": "published-ai-organizations.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-organizations.tar.zst",
+          "size": 3367553
+        },
+        {
+          "name": "published-ai-philosophy.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-philosophy.tar.zst",
+          "size": 738172
+        },
+        {
+          "name": "published-ai-robotics.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-ai-robotics.tar.zst",
+          "size": 2258006
+        },
+        {
+          "name": "published-youtube.tar.zst",
+          "download_url": "https://github.com/ActiveInferenceInstitute/courses/releases/download/published-2026-12-12/published-youtube.tar.zst",
+          "size": 67643699
+        }
+      ],
       "full_name": "ActiveInferenceInstitute/courses"
     },
     {
@@ -215896,7 +215992,7 @@
           "orcid": "0000-0001-6232-9096"
         }
       ],
-      "description": "<p>A portable library for learning, modeling, application, and audit. The manuscript describes how 43 modular skills link task selection, executable workflows, and source-bound evidence. It documents the limits of its local checks and provides worked examples, an offline explorer, skill bundles, a Python distribution, and verification manifests.</p><p><a href=\"https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/tree/472c77a40b751349e09583bae328e5879249ee55\">Source repository</a>.</p>",
+      "description": "<p>Active inference connects belief updating and action selection through a generative model. The practical work includes specifying conventions, finding a suitable procedure, and checking what an observed output supports. Active Inference Skills is an open collection of portable task protocols, upstream profiles, and revision-bound checks for learning, modeling, application, and audit. We give a finite-state filtering reference, describe the catalogue's retrieval and evidence model, and show how procedures compose through declared prerequisites.</p><p>Version 0.4.0 inventories 43 skills and 56 reference modules across 4 packs. It indexes 66 public repository entries and 113 task profiles. 38 of 38 retained checks met their stated expectations. Worked cases show how to test parser acceptance, posterior agreement, execution admission, belief routing, trace lineage, game replay, and numerical recomputation. A claim-index exercise follows a changed predictive probability through a surprisal comparison and its dependent figure. The linked inventory gives every skill's inputs, outputs, prerequisites, example profiles, and owned checks. The observations support claims about the recorded procedures and fixtures. We propose matched evaluations for route selection, task completion, learner transfer, and computational reproduction.</p>",
       "keywords": [
         "active inference",
         "agent skills",
@@ -215912,6 +216008,15 @@
         }
       ],
       "files": [
+        {
+          "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
+          "key": "aii-active-inference-skills-0.4.0-codex.zip",
+          "size": 198954,
+          "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+          "links": {
+            "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+          }
+        },
         {
           "id": "d388bd73-07b1-447b-aa3f-fc309111ad7c",
           "key": "active-inference-skills.pdf",
@@ -215967,12 +216072,30 @@
           }
         },
         {
-          "id": "fca6a273-fd39-4b4a-945e-b1c4b6ae63ca",
-          "key": "aii-active-inference-skills-0.4.0-codex.zip",
-          "size": 198954,
-          "checksum": "md5:7f1788b6328369843b484b161f90e79c",
+          "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
+          "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
+          "size": 41075,
+          "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
           "links": {
-            "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex.zip/content"
+            "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
+          }
+        },
+        {
+          "id": "b531e630-e401-4530-9e6a-b08389ecf817",
+          "key": "SHA256SUMS",
+          "size": 2074,
+          "checksum": "md5:19c100444ac806139df88a274f5d85ed",
+          "links": {
+            "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
+          }
+        },
+        {
+          "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
+          "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
+          "size": 41075,
+          "checksum": "md5:782179f95d578445f65e33d4079a350e",
+          "links": {
+            "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
           }
         },
         {
@@ -216012,24 +216135,6 @@
           }
         },
         {
-          "id": "7fa9d48f-7429-477f-a8b2-7766412ff108",
-          "key": "aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip",
-          "size": 41075,
-          "checksum": "md5:bd2fe5ff73aefd169ef3e25f4d946bbf",
-          "links": {
-            "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-claude-cogsec-evidence.zip/content"
-          }
-        },
-        {
-          "id": "b531e630-e401-4530-9e6a-b08389ecf817",
-          "key": "SHA256SUMS",
-          "size": 2074,
-          "checksum": "md5:19c100444ac806139df88a274f5d85ed",
-          "links": {
-            "self": "https://zenodo.org/api/records/25216384/files/SHA256SUMS/content"
-          }
-        },
-        {
           "id": "7901d653-5d1b-4c76-8aa2-045d60218a41",
           "key": "aii-active-inference-skills-0.4.0-claude-research-audit.zip",
           "size": 82362,
@@ -216045,15 +216150,6 @@
           "checksum": "md5:f62b8a099e3c853e996b7b1ed9f84b10",
           "links": {
             "self": "https://zenodo.org/api/records/25216384/files/active-inference-skills-explorer.html/content"
-          }
-        },
-        {
-          "id": "aab0d8b9-36aa-40d5-a0c4-c4b88ca50d7d",
-          "key": "aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip",
-          "size": 41075,
-          "checksum": "md5:782179f95d578445f65e33d4079a350e",
-          "links": {
-            "self": "https://zenodo.org/api/records/25216384/files/aii-active-inference-skills-0.4.0-codex-cogsec-evidence.zip/content"
           }
         },
         {
@@ -232636,10 +232732,10 @@
   ],
   "classification_cache": {
     "inputs": {
-      "bibliography_sha256": "87e0ae1657112092428d825d911a50ea72b3bf0aace005c93d1872c2709354af",
+      "bibliography_sha256": "e763676fcfab7053e9ed1ddf2ada8a07c429a3c9dac59fef4a37d3081788e109",
       "decisions_sha256": "05431ef2d42fdbf3d740d79383d1f8e6ffb7cc85dd0beee9052644ba38a5df09",
       "edition_source:reports/paired_publications_2026-12-11.json": "3545fb83773f971da1b4032b45e2fb214e6a971535f04a159f9d6c2fcaa57f19",
-      "edition_source:reports/paired_publications_2026-12-15.json": "9cd9e3ccbda9e1d2f66fdb5bdcd35a1f0bfb230348cadfaa26a248e126d376a1"
+      "edition_source:reports/paired_publications_2026-12-15.json": "6ae56d328fdd52b2465374caab9d142f84add2876b6d91db70fc1129ce6ece58"
     },
     "already_reviewed": [
       [
@@ -233917,24 +234013,6 @@
           "folder": "2026_Rikishi",
           "edition_record_id": "23987671",
           "edition_record_sha256": "afaacb237796cd5826f6db9a707372d186e13937c9acb4398970d81a97397596",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25071354",
-          "https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2",
-          "https://zenodo.org/records/25071354",
-          "activeinferenceinstitute/active-computeference",
-          "active computeference: bayesian generative models of the computer stack (software)",
-          "manuscript-v1.0.2"
-        ],
-        {
-          "group_id": "R90",
-          "representation": "bibliography-folder version-specific artifact metadata",
-          "folder": "2026_ActiveComputeference",
-          "edition_record_id": "25071355",
-          "edition_record_sha256": "33a3e9e640b381917213d5e9390c9d2ab172a650602f27cd2ea4367b2325d970",
           "edition_binding_state": "bound"
         }
       ],
@@ -241949,5 +242027,10 @@
         }
       ]
     ]
+  },
+  "public_link_projection": {
+    "policy": "public-owned-repositories-v1",
+    "original_observation_sha256": "bbe26173807c774d0c88c784bcf01d4ef6f093fa035490e01372178c85470ac4",
+    "scope": "Public projection only; does not refresh or approve upstream observations."
   }
 }
