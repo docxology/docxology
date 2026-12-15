@@ -33463,13 +33463,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "5dba43aadf511b1660d37fd4a5248ad18f7a19be",
-  "source_tree_sha": "a45d9370a931e6b64c8f97fb986a8c7bcd2b63d9",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "CHANGELOG.md",
-    "updates.html"
-  ],
+  "source_commit": "3fc3ede2960161db901ccb3afc5ba85a3e6366cd",
+  "source_tree_sha": "f877564662c79f22a64d3d878465a59b9341ab43",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 343,
     "categories": {
