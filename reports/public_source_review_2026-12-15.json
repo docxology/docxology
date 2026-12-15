@@ -33463,14 +33463,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "090d6478c83b01400118234ec9bc6d974830b8cc",
-  "source_tree_sha": "2c2bf1fe713cf14b1d55aea6220425557c891078",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    "discovery.html",
-    "llms.txt",
-    "pages/DISCOVERY.md"
-  ],
+  "source_commit": "74c269f7e7015e8b383ec5cea69ee2b041d0ccbc",
+  "source_tree_sha": "d7d60efebc6632df59a4ccb4942f9f8392c71202",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 343,
     "categories": {
