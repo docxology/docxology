@@ -17,8 +17,9 @@ omitted. Historical paper full-text variants (``full_text_before_*``,
 where the same paper folder retains ``full_text.md``. When the media plane
 declares both a base URL and ``full_text: true``, that current
 ``papers/<folder>/full_text.md`` is routed to the media plane and recorded in
-``media_plane.text_files``; otherwise it stays in the Pages projection. Reviewed
-supporting Office sources also remain in Git and use pinned
+``media_plane.text_files``; otherwise it stays in the Pages projection. Only
+reviewed current paper PDFs are routed to the media plane; historical editions
+stay in Git source custody. Reviewed supporting Office sources also remain in Git and use pinned
 archive links after exact byte and local-reference checks. Assembly and size
 projection use the same selected paths. This keeps the site below GitHub's documented 1 GB published-site cap
 without removing source data from the repository.
@@ -358,6 +359,43 @@ def is_paper_pdf(path: Path) -> bool:
         and path.parts[0] == "papers"
         and path.suffix.lower() == ".pdf"
     )
+
+
+def current_media_plane_pdf_paths() -> frozenset[Path] | None:
+    """Return current local paper PDFs, or None when the registry is absent.
+
+    Only the reviewed current edition of each paper belongs on the public media
+    plane. Historical editions and superseded versions stay in Git for source
+    custody but are not deployed; otherwise the media artifact can exceed the
+    1 GB Pages ceiling even though the main artifact is small.
+    """
+    registry = REPO_ROOT / "data" / "paper-editions.json"
+    if not registry.is_file():
+        return None
+    try:
+        payload = json.loads(registry.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    entries = payload.get("entries")
+    if not isinstance(entries, dict):
+        return None
+    current = {
+        Path(entry["local_pdf"])
+        for entry in entries.values()
+        if isinstance(entry, dict)
+        and entry.get("status") == "current"
+        and isinstance(entry.get("local_pdf"), str)
+        and entry["local_pdf"]
+    }
+    return frozenset(current) if current else None
+
+
+def is_current_media_plane_pdf(path: Path) -> bool:
+    """Return whether *path* is the reviewed current edition for the media plane."""
+    if not is_paper_pdf(path):
+        return False
+    current = current_media_plane_pdf_paths()
+    return current is None or path in current
 
 
 def paper_pdf_media_plane_enabled() -> bool:
@@ -875,19 +913,20 @@ def _manifest_payload(
         path for path in omitted if is_historical_full_text_variant(path)
     ]
     paper_pdfs = [path for path in omitted if is_paper_pdf(path)]
+    current_paper_pdfs = [path for path in paper_pdfs if is_current_media_plane_pdf(path)]
     full_text_files = [
         path for path in omitted if is_current_paper_full_text(path)
     ]
     media_plane = {
         "base_url": media_plane_base(REPO_ROOT),
-        "policy": "Canonical paper PDFs and, when data/media-plane.json declares a valid base_url and full_text: true, current papers/<folder>/full_text.md files are served by the separate media deployment; the source repository retains their bytes and SHA-256 provenance.",
+        "policy": "Reviewed current paper PDFs only, plus, when data/media-plane.json declares a valid base_url and full_text: true, current papers/<folder>/full_text.md files, are served by the separate media deployment. Historical editions remain in Git source custody but are not deployed. The source repository retains their bytes and SHA-256 provenance.",
         "files": [
             {
                 "path": path.as_posix(),
                 "bytes": omitted_sources[path].stat().st_size,
                 "sha256": _sha256(omitted_sources[path]),
             }
-            for path in paper_pdfs
+            for path in current_paper_pdfs
         ],
         "text_files": [
             {
