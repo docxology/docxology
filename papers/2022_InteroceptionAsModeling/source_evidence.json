@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "2022_InteroceptionAsModeling.pdf",
+    "url": "https://psyarxiv.com/2ymuj/download",
+    "bytes": 3288861,
+    "sha256": "981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d",
+    "pages": 97,
+    "text_sha256": "0822ceafb8b8ca23f30843ad41f6a753c30932cfceea7874aaa49ea6dfc640f3",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Downloaded 2026-12-14 from https://psyarxiv.com/2ymuj/download (PsyArXiv preprint, CC BY 4.0 per the OSF license record; 97 pages). Zenodo record 7400709 holds only the livestream transcript ODT, no PDF. Page 1 title and authors Sennesh, Theriault, Brooks, van de Meent, Barrett and Quigley match; this is the submitted version of the article published as DOI 10.1016/j.biopsycho.2021.108242 (Biological Psychology, Elsevier, closed access)."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "0822ceafb8b8ca23f30843ad41f6a753c30932cfceea7874aaa49ea6dfc640f3",
+    "source_pdf_sha256": "981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d",
+    "tool": "PyMuPDF",
+    "method": "All 97 pages extracted in order with page markers."
+  },
+  "registry_observation": {
+    "doi": "10.5281/zenodo.7400708",
+    "title": "Interoception as modeling, allostasis as control",
+    "license": "CC-BY-4.0",
+    "observed": "2026-12-14"
+  },
+  "rights_observation": {
+    "status": "verified_public_copy",
+    "license": "CC-BY-4.0",
+    "note": "Downloaded 2026-12-14 from https://psyarxiv.com/2ymuj/download (PsyArXiv preprint, CC BY 4.0 per the OSF license record; 97 pages). Zenodo record 7400709 holds only the livestream transcript ODT, no PDF. Page 1 title and authors Sennesh, Theriault, Brooks, van de Meent, Barrett and Quigley match; this is the submitted version of the article published as DOI 10.1016/j.biopsycho.2021.108242 (Biological Psychology, Elsevier, closed access).",
+    "observed": "2026-12-14"
+  }
+}

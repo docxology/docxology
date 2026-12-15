@@ -32,7 +32,8 @@
 ## Artifacts
 
 - DOI: [10.1126/science.abg0904](https://doi.org/10.1126/science.abg0904)
-- PDF SHA-256: Not recorded
+- PDF: [UNSWorks_DefiningEvents_2020_accepted.pdf](https://docxology.github.io/media/papers/2021_DefiningEvents/UNSWorks_DefiningEvents_2020_accepted.pdf)
+- PDF SHA-256: 2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60
 
 ## Citation
 

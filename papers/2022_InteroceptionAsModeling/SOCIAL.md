@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html) | — | — | [DOI](https://doi.org/10.5281/zenodo.7400708) |
+| [Work page](https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html) | [PDF](https://docxology.github.io/media/papers/2022_InteroceptionAsModeling/2022_InteroceptionAsModeling.pdf) | — | [DOI](https://doi.org/10.5281/zenodo.7400708) |
 
 ## Post
 
@@ -13,7 +13,7 @@ Interoception as modeling, allostasis as control
 
 Transcript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.
 
-Implication: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.
+Implication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.
 
 Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html
 ```
@@ -21,16 +21,16 @@ Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAl
 ## Alt text
 
 - `papers/2022_InteroceptionAsModeling/images/cover.webp` — Cover page of Interoception as modeling, allostasis as control
-- `papers/2022_InteroceptionAsModeling/images/highlight-1.webp` — Figure from Interoception as modeling, allostasis as control
-- `papers/2022_InteroceptionAsModeling/images/highlight-2.webp` — Figure from Interoception as modeling, allostasis as control
-- `papers/2022_InteroceptionAsModeling/images/highlight-3.webp` — Figure from Interoception as modeling, allostasis as control
+- `papers/2022_InteroceptionAsModeling/images/highlight-1.webp` — Page 2 of Interoception as modeling, allostasis as control
+- `papers/2022_InteroceptionAsModeling/images/highlight-2.webp` — Page 49 of Interoception as modeling, allostasis as control
+- `papers/2022_InteroceptionAsModeling/images/highlight-3.webp` — Page 97 of Interoception as modeling, allostasis as control
 
 ## Images
 
 - `papers/2022_InteroceptionAsModeling/images/cover.webp` — Cover page
-- `papers/2022_InteroceptionAsModeling/images/highlight-1.webp` — Highlight figure
-- `papers/2022_InteroceptionAsModeling/images/highlight-2.webp` — Highlight figure
-- `papers/2022_InteroceptionAsModeling/images/highlight-3.webp` — Highlight figure
+- `papers/2022_InteroceptionAsModeling/images/highlight-1.webp` — Page screenshot · page 2
+- `papers/2022_InteroceptionAsModeling/images/highlight-2.webp` — Page screenshot · page 49
+- `papers/2022_InteroceptionAsModeling/images/highlight-3.webp` — Page screenshot · page 97
 
 ## Structured
 
@@ -39,6 +39,6 @@ Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAl
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | interoception; allostasis; stochastic optimal control; active inference; affordance competition; predictive coding |
-| Findings | As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.; Sennesh says the motivation was that real biological prior preferences cannot be fixed, raising how much must be learned over development rather than built in.; Sennesh summarizes that the model yields a notion of affordance competition via forward simulations of trajectories evaluated over time.; Sennesh states that normalizing to probability densities gives a common currency, so the model needs no separate reward currency.; Sennesh notes whether interoception is predictively coded below the neck remains an open empirical question. |
-| Methods | Transcripts of ActInf Livestream #050 sessions (50.0, 50.1, 50.2) — Records three Active Inference Institute livestream discussions (Oct-Nov 2022) of the Biological Psychology paper 'Interoception as modeling, allostasis as control'.; Background walkthrough by Friedman and Tickles (50.0) — In 50.0 the hosts reviewed the paper's big questions, aims, abstract and roadmap before later sessions with authors.; Author slide presentation by Eli Sennesh with Jordan Theriault (50.1) — Paper co-authors presented the model (Section 4: allostasis as stochastic optimal control) and took questions from participants. |
+| Findings | Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.; Physiological responsiveness is optimal at the operating point of a capacity curve, where the tangent line has maximal slope.; A capacity curve can be read as a probability density whose height represents relative responsiveness to perturbation, not the frequency of events.; The APIC model uses a hierarchical generative model that captures multiple timescales and reference distributions at each level. |
+| Methods | Control-theoretic synthesis across physiology, motor control and decision making — Reviews control theory's applications to physiology, motor control and decision making, and relates them to allostatic regulation as a control problem.; Capacity curves formalised as probability densities — Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.; Log-density objective functions for allostatic control — Uses the logarithm of the capacity-curve density as an objective function, with maxima at operating points and slopes set by tolerance.; Trajectory-tracking stochastic optimal control (APIC) — Sketches the Allostatic Path-Integral Control model as a path-integral stochastic optimal control problem over a hierarchical generative model. |
 | Related software | — |

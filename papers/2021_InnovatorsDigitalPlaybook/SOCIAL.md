@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html) | — | — | — |
+| [Work page](https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html) | [PDF](https://docxology.github.io/media/papers/2021_InnovatorsDigitalPlaybook/Innovators-Digital-Playbook.pdf) | — | — |
 
 ## Post
 
@@ -13,7 +13,7 @@ Innovator's Digital Playbook
 
 A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
 
-Implication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.
+Implication: Collaboration, whether online or in person, is built on trust, accountability and psychological safety.
 
 Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html
 ```
@@ -21,16 +21,18 @@ Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook
 ## Alt text
 
 - `papers/2021_InnovatorsDigitalPlaybook/images/cover.webp` — Cover page of Innovator's Digital Playbook
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp` — Figure from Innovator's Digital Playbook
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp` — Figure from Innovator's Digital Playbook
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp` — Figure from Innovator's Digital Playbook
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp` — Figure from Innovator's Digital Playbook, page 1
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp` — Figure from Innovator's Digital Playbook, page 5
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp` — Figure from Innovator's Digital Playbook, page 6
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp` — Figure from Innovator's Digital Playbook, page 8
 
 ## Images
 
 - `papers/2021_InnovatorsDigitalPlaybook/images/cover.webp` — Cover page
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp` — Highlight figure
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp` — Highlight figure
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp` — Highlight figure
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp` — Highlight figure · page 1
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp` — Highlight figure · page 5
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp` — Highlight figure · page 6
+- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp` — Highlight figure · page 8
 
 ## Structured
 
@@ -39,6 +41,6 @@ Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook
 | Domain | Media & Teaching |
 | Type | Playbook |
 | Keywords | remote teams; online collaboration; trust; roles; asynchronous work; Innovator's Catechism; playbook |
-| Findings | The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.; It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.; It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism. |
-| Methods | Web-native playbook structured as a sequence of ideas and questions — Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.; Three-concept curriculum for online work — Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.; Innovator's Catechism as a customizable interactive project document — Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context. |
+| Findings | Collaboration, whether online or in person, is built on trust, accountability and psychological safety.; Project documentation is necessary for reliable productivity and innovation, yet it is frequently overlooked.; The ICAT turns documentation from work about work into part of the work itself, intended to make the work more likely to succeed.; Question-to-answer mapping in catechisms supports comparability across projects and post-mortem analysis. |
+| Methods | Question-driven guidance for online teams — Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.; Three-part curriculum for digital collaboration — Moves from mindset and approach, through igniting innovation as a group, to the Innovator's Catechism.; Divergent and convergent thinking cycle — Frames group innovation as repeated divergence and convergence, from generating many options to narrowing them by cost and feasibility.; Innovator's Catechism (ICAT) project documentation — Presents a staged, question-based documentation system that carries team alignment from ideation through curation to pitch. |
 | Related software | — |

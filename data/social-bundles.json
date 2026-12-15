@@ -4396,56 +4396,31 @@
       }
     },
     "Friedman2021DefiningEvents2020Hindsight158": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
         "full_text": null,
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_DefiningEvents",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2021_DefiningEvents/UNSWorks_DefiningEvents_2020_accepted.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html"
       },
       "media": {
         "attachments": [
-          "papers/2021_DefiningEvents/images/cover.webp",
-          "papers/2021_DefiningEvents/images/highlight-1.webp",
-          "papers/2021_DefiningEvents/images/highlight-2.webp",
-          "papers/2021_DefiningEvents/images/highlight-3.webp"
+          "papers/2021_DefiningEvents/images/cover.webp"
         ],
         "cover": {
           "alt": "Cover page of Defining events: 2020 in hindsight",
           "caption": "Cover page",
           "path": "papers/2021_DefiningEvents/images/cover.webp"
         },
-        "highlights": [
-          {
-            "alt": "Figure from Defining events: 2020 in hindsight",
-            "caption": "Highlight figure",
-            "path": "papers/2021_DefiningEvents/images/highlight-1.webp",
-            "source_page": null
-          },
-          {
-            "alt": "Figure from Defining events: 2020 in hindsight",
-            "caption": "Highlight figure",
-            "path": "papers/2021_DefiningEvents/images/highlight-2.webp",
-            "source_page": null
-          },
-          {
-            "alt": "Figure from Defining events: 2020 in hindsight",
-            "caption": "Highlight figure",
-            "path": "papers/2021_DefiningEvents/images/highlight-3.webp",
-            "source_page": null
-          }
-        ]
+        "highlights": []
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2021_DefiningEvents/images/cover.webp": "Cover page of Defining events: 2020 in hindsight",
-          "papers/2021_DefiningEvents/images/highlight-1.webp": "Figure from Defining events: 2020 in hindsight",
-          "papers/2021_DefiningEvents/images/highlight-2.webp": "Figure from Defining events: 2020 in hindsight",
-          "papers/2021_DefiningEvents/images/highlight-3.webp": "Figure from Defining events: 2020 in hindsight"
+          "papers/2021_DefiningEvents/images/cover.webp": "Cover page of Defining events: 2020 in hindsight"
         },
         "hashtags": [
           "#CognitiveSecurity",
@@ -4890,13 +4865,13 @@
       }
     },
     "Friedman2021InnovatorSDigitalPlaybook078": {
-      "generated_at": "2026-12-14T22:10:09Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
-        "full_text": null,
+        "full_text": "https://docxology.github.io/media/papers/2021_InnovatorsDigitalPlaybook/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2021_InnovatorsDigitalPlaybook",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2021_InnovatorsDigitalPlaybook/Innovators-Digital-Playbook.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html"
       },
@@ -4905,7 +4880,8 @@
           "papers/2021_InnovatorsDigitalPlaybook/images/cover.webp",
           "papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp",
           "papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp",
-          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp"
+          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp",
+          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp"
         ],
         "cover": {
           "alt": "Cover page of Innovator's Digital Playbook",
@@ -4914,22 +4890,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Innovator's Digital Playbook",
-            "caption": "Highlight figure",
+            "alt": "Figure from Innovator's Digital Playbook, page 1",
+            "caption": "Highlight figure · page 1",
             "path": "papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 1
           },
           {
-            "alt": "Figure from Innovator's Digital Playbook",
-            "caption": "Highlight figure",
+            "alt": "Figure from Innovator's Digital Playbook, page 5",
+            "caption": "Highlight figure · page 5",
             "path": "papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 5
           },
           {
-            "alt": "Figure from Innovator's Digital Playbook",
-            "caption": "Highlight figure",
+            "alt": "Figure from Innovator's Digital Playbook, page 6",
+            "caption": "Highlight figure · page 6",
             "path": "papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 6
+          },
+          {
+            "alt": "Figure from Innovator's Digital Playbook, page 8",
+            "caption": "Highlight figure · page 8",
+            "path": "papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp",
+            "source_page": 8
           }
         ]
       },
@@ -4937,9 +4919,10 @@
       "social": {
         "alt_text": {
           "papers/2021_InnovatorsDigitalPlaybook/images/cover.webp": "Cover page of Innovator's Digital Playbook",
-          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp": "Figure from Innovator's Digital Playbook",
-          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp": "Figure from Innovator's Digital Playbook",
-          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp": "Figure from Innovator's Digital Playbook"
+          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp": "Figure from Innovator's Digital Playbook, page 1",
+          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp": "Figure from Innovator's Digital Playbook, page 5",
+          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp": "Figure from Innovator's Digital Playbook, page 6",
+          "papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp": "Figure from Innovator's Digital Playbook, page 8"
         },
         "hashtags": [
           "#MediaTeaching",
@@ -4947,7 +4930,7 @@
           "#OnlineCollaboration",
           "#Trust"
         ],
-        "implications": "Implication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.",
+        "implications": "Implication: Collaboration, whether online or in person, is built on trust, accountability and psychological safety.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Innovator%27s%20Digital%20Playbook%0A%0AA%20public%20web%20playbook%20for%20modern%20online%20teams%2C%20covering%20trust%2C%20roles%2C%20and%20the%20integration%20of%20synchronous%20meetings%20with%20asynchronous%20workflows.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021InnovatorSDigitalPlaybook078.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021InnovatorSDigitalPlaybook078.html",
@@ -4955,20 +4938,21 @@
         },
         "platforms": {
           "bluesky": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nhttps://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
-          "linkedin": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
+          "linkedin": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: Collaboration, whether online or in person, is built on trust, accountability and psychological safety.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
           "mastodon": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
           "x": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nhttps://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html"
         },
-        "post": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
+        "post": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nImplication: Collaboration, whether online or in person, is built on trust, accountability and psychological safety.\n\nPaper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
         "short_post": "Innovator's Digital Playbook\n\nA public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.\n\nhttps://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html",
         "summary": "A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows."
       },
       "structured": {
         "domain_name": "Media & Teaching",
         "findings": [
-          "The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.",
-          "It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.",
-          "It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism."
+          "Collaboration, whether online or in person, is built on trust, accountability and psychological safety.",
+          "Project documentation is necessary for reliable productivity and innovation, yet it is frequently overlooked.",
+          "The ICAT turns documentation from work about work into part of the work itself, intended to make the work more likely to succeed.",
+          "Question-to-answer mapping in catechisms supports comparability across projects and post-mortem analysis."
         ],
         "keywords": [
           "remote teams",
@@ -4980,9 +4964,10 @@
           "playbook"
         ],
         "methods": [
-          "Web-native playbook structured as a sequence of ideas and questions — Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.",
-          "Three-concept curriculum for online work — Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.",
-          "Innovator's Catechism as a customizable interactive project document — Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context."
+          "Question-driven guidance for online teams — Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.",
+          "Three-part curriculum for digital collaboration — Moves from mindset and approach, through igniting innovation as a group, to the Innovator's Catechism.",
+          "Divergent and convergent thinking cycle — Frames group innovation as repeated divergence and convergence, from generating many options to narrowing them by cost and feasibility.",
+          "Innovator's Catechism (ICAT) project documentation — Presents a staged, question-based documentation system that carries team alignment from ideation through curation to pitch."
         ],
         "related_software": [],
         "type": "Playbook"
@@ -5751,13 +5736,13 @@
       }
     },
     "Friedman2022CanonicalNeuralNetworksPerform140": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_CanonicalNeuralNetworks/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_CanonicalNeuralNetworks",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2022_CanonicalNeuralNetworks/2022_CanonicalNeuralNetworks.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
       },
@@ -5766,7 +5751,8 @@
           "papers/2022_CanonicalNeuralNetworks/images/cover.webp",
           "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp",
           "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp",
-          "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp"
+          "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp",
+          "papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp"
         ],
         "cover": {
           "alt": "Cover page of Canonical neural networks perform active inference",
@@ -5775,22 +5761,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Canonical neural networks perform active inference",
-            "caption": "Highlight figure",
+            "alt": "Figure from Canonical neural networks perform active inference, page 3",
+            "caption": "Highlight figure · page 3",
             "path": "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 3
           },
           {
-            "alt": "Figure from Canonical neural networks perform active inference",
-            "caption": "Highlight figure",
+            "alt": "Figure from Canonical neural networks perform active inference, page 3",
+            "caption": "Highlight figure · page 3",
             "path": "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 3
           },
           {
-            "alt": "Figure from Canonical neural networks perform active inference",
-            "caption": "Highlight figure",
+            "alt": "Figure from Canonical neural networks perform active inference, page 4",
+            "caption": "Highlight figure · page 4",
             "path": "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 4
+          },
+          {
+            "alt": "Figure from Canonical neural networks perform active inference, page 8",
+            "caption": "Highlight figure · page 8",
+            "path": "papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp",
+            "source_page": 8
           }
         ]
       },
@@ -5798,9 +5790,10 @@
       "social": {
         "alt_text": {
           "papers/2022_CanonicalNeuralNetworks/images/cover.webp": "Cover page of Canonical neural networks perform active inference",
-          "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp": "Figure from Canonical neural networks perform active inference",
-          "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp": "Figure from Canonical neural networks perform active inference",
-          "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp": "Figure from Canonical neural networks perform active inference"
+          "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp": "Figure from Canonical neural networks perform active inference, page 3",
+          "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp": "Figure from Canonical neural networks perform active inference, page 3",
+          "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp": "Figure from Canonical neural networks perform active inference, page 4",
+          "papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp": "Figure from Canonical neural networks perform active inference, page 8"
         },
         "hashtags": [
           "#ActiveInference",
@@ -5808,7 +5801,7 @@
           "#VariationalBayesianInference",
           "#CompleteClassTheorem"
         ],
-        "implications": "Implication: As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.",
+        "implications": "Implication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Canonical%20neural%20networks%20perform%20active%20inference%0A%0ACanonical%20neural%20networks%20perform%20active%20inference%20is%20a%20Paper%20in%20the%20Active%20Inference%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html",
@@ -5816,21 +5809,21 @@
         },
         "platforms": {
           "bluesky": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
-          "linkedin": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
+          "linkedin": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
           "mastodon": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
           "x": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
         },
-        "post": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
+        "post": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
         "short_post": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
         "summary": "Canonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "As read in the stream, the paper claims a class of canonical rate-coding neural networks is universally characterised as variational Bayesian inference under a particular but generic generative model.",
-          "Friedman relays the paper's corollary of the complete class theorem: any neural network minimizing a cost function can be viewed as variational Bayesian inference under some priors.",
-          "Quoted from the paper: a network of rate coding models with sigmoid activation formally corresponds to a class of POMDP models.",
-          "The paper's maze-task simulations are described as supporting the proposition, and the implicit prior was estimated from simulated neural activity as a good approximation to the true value."
+          "A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
+          "Delayed modulation of Hebbian plasticity, accompanied by adaptive firing thresholds, is argued to be a sufficient neuronal substrate for Bayes-optimal inference and control.",
+          "Maze-task simulations indicate that delayed modulation is essential for canonical networks to solve delayed-reward tasks.",
+          "A cost function reconstructed from estimated implicit priors predicts subsequent learning in previously unexperienced mazes without observed neural activity or behaviour."
         ],
         "keywords": [
           "canonical neural networks",
@@ -5841,9 +5834,10 @@
           "free energy principle"
         ],
         "methods": [
-          "Three-session Active Inference livestream (#051) on Isomura et — The work is a transcript of livestream #051: a solo background session (#051.0) plus two participatory discussions with Takuya Isomura.",
-          "Solo slide walkthrough by Daniel Friedman with colour-coded — In #051.0 Friedman walks through the paper's structure on slides, colour-coding direct quotes by perception, action, and complete class theorem themes.",
-          "Discussion of the complete class theorem via external online resources — Friedman introduces the complete class theorem using external blog/LessWrong posts, inviting others with more expertise to contribute."
+          "Analytical reverse-engineering of canonical network cost functions — Derives a class of biologically plausible cost functions for two-layer recurrent rate-coding networks under three assumptions about activity, plasticity and delayed modulation.",
+          "One-to-one correspondence between network cost and variational free energy — Transforms variational free energy under a POMDP generative model into a form that matches the network cost function component by component.",
+          "Maze-task simulations of delayed-reward learning — Runs canonical networks as agents in discrete mazes with action and learning phases, in which risk-dependent modulation updates policy synapses.",
+          "Bayesian estimation of implicit priors and network reconstruction — Estimates threshold-encoded priors from simulated neural activity, then reconstructs the network to predict learning in previously unseen mazes."
         ],
         "related_software": [],
         "type": "Paper"
@@ -6324,13 +6318,13 @@
       }
     },
     "Friedman2022InteroceptionAsModelingAllostasis141": {
-      "generated_at": "2026-12-14T21:53:26Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_InteroceptionAsModeling/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_InteroceptionAsModeling",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2022_InteroceptionAsModeling/2022_InteroceptionAsModeling.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
       },
@@ -6348,22 +6342,22 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Interoception as modeling, allostasis as control",
-            "caption": "Highlight figure",
+            "alt": "Page 2 of Interoception as modeling, allostasis as control",
+            "caption": "Page screenshot · page 2",
             "path": "papers/2022_InteroceptionAsModeling/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 2
           },
           {
-            "alt": "Figure from Interoception as modeling, allostasis as control",
-            "caption": "Highlight figure",
+            "alt": "Page 49 of Interoception as modeling, allostasis as control",
+            "caption": "Page screenshot · page 49",
             "path": "papers/2022_InteroceptionAsModeling/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 49
           },
           {
-            "alt": "Figure from Interoception as modeling, allostasis as control",
-            "caption": "Highlight figure",
+            "alt": "Page 97 of Interoception as modeling, allostasis as control",
+            "caption": "Page screenshot · page 97",
             "path": "papers/2022_InteroceptionAsModeling/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 97
           }
         ]
       },
@@ -6371,9 +6365,9 @@
       "social": {
         "alt_text": {
           "papers/2022_InteroceptionAsModeling/images/cover.webp": "Cover page of Interoception as modeling, allostasis as control",
-          "papers/2022_InteroceptionAsModeling/images/highlight-1.webp": "Figure from Interoception as modeling, allostasis as control",
-          "papers/2022_InteroceptionAsModeling/images/highlight-2.webp": "Figure from Interoception as modeling, allostasis as control",
-          "papers/2022_InteroceptionAsModeling/images/highlight-3.webp": "Figure from Interoception as modeling, allostasis as control"
+          "papers/2022_InteroceptionAsModeling/images/highlight-1.webp": "Page 2 of Interoception as modeling, allostasis as control",
+          "papers/2022_InteroceptionAsModeling/images/highlight-2.webp": "Page 49 of Interoception as modeling, allostasis as control",
+          "papers/2022_InteroceptionAsModeling/images/highlight-3.webp": "Page 97 of Interoception as modeling, allostasis as control"
         },
         "hashtags": [
           "#ActiveInference",
@@ -6381,7 +6375,7 @@
           "#Allostasis",
           "#StochasticOptimalControl"
         ],
-        "implications": "Implication: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.",
+        "implications": "Implication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Interoception%20as%20modeling%2C%20allostasis%20as%20control%0A%0ATranscript%20of%20discussions%20of%20the%202022%20paper%20%E2%80%9CInteroception%20as%20modeling%2C%20allostasis%20as%20control%E2%80%9D%20by%20Eli%20Sennesh%2C%20Jordan%20Theriault%2C%20Dana%20Brooks%2C%20Jan-Willemvan%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html",
@@ -6389,22 +6383,21 @@
         },
         "platforms": {
           "bluesky": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan…\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
-          "linkedin": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nImplication: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
+          "linkedin": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nImplication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
           "mastodon": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
           "x": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana…\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
         },
-        "post": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nImplication: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
+        "post": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nImplication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
         "short_post": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan…\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
         "summary": "Transcript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.",
-          "Sennesh says the motivation was that real biological prior preferences cannot be fixed, raising how much must be learned over development rather than built in.",
-          "Sennesh summarizes that the model yields a notion of affordance competition via forward simulations of trajectories evaluated over time.",
-          "Sennesh states that normalizing to probability densities gives a common currency, so the model needs no separate reward currency.",
-          "Sennesh notes whether interoception is predictively coded below the neck remains an open empirical question."
+          "Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.",
+          "Physiological responsiveness is optimal at the operating point of a capacity curve, where the tangent line has maximal slope.",
+          "A capacity curve can be read as a probability density whose height represents relative responsiveness to perturbation, not the frequency of events.",
+          "The APIC model uses a hierarchical generative model that captures multiple timescales and reference distributions at each level."
         ],
         "keywords": [
           "interoception",
@@ -6415,9 +6408,10 @@
           "predictive coding"
         ],
         "methods": [
-          "Transcripts of ActInf Livestream #050 sessions (50.0, 50.1, 50.2) — Records three Active Inference Institute livestream discussions (Oct-Nov 2022) of the Biological Psychology paper 'Interoception as modeling, allostasis as control'.",
-          "Background walkthrough by Friedman and Tickles (50.0) — In 50.0 the hosts reviewed the paper's big questions, aims, abstract and roadmap before later sessions with authors.",
-          "Author slide presentation by Eli Sennesh with Jordan Theriault (50.1) — Paper co-authors presented the model (Section 4: allostasis as stochastic optimal control) and took questions from participants."
+          "Control-theoretic synthesis across physiology, motor control and decision making — Reviews control theory's applications to physiology, motor control and decision making, and relates them to allostatic regulation as a control problem.",
+          "Capacity curves formalised as probability densities — Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
+          "Log-density objective functions for allostatic control — Uses the logarithm of the capacity-curve density as an objective function, with maxima at operating points and slopes set by tolerance.",
+          "Trajectory-tracking stochastic optimal control (APIC) — Sketches the Allostatic Path-Integral Control model as a path-integral stochastic optimal control problem over a hierarchical generative model."
         ],
         "related_software": [],
         "type": "Paper"
@@ -7299,13 +7293,13 @@
       }
     },
     "Friedman2022WorkedExampleBayesianMechanics143": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2022_WorkedExampleBayesian/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2022_WorkedExampleBayesian",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2022_WorkedExampleBayesian/2022_WorkedExampleBayesian.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html"
       },
@@ -7323,22 +7317,22 @@
         },
         "highlights": [
           {
-            "alt": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects",
-            "caption": "Highlight figure",
+            "alt": "Page 2 of A Worked Example of the Bayesian Mechanics of Classical Objects",
+            "caption": "Page screenshot · page 2",
             "path": "papers/2022_WorkedExampleBayesian/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 2
           },
           {
-            "alt": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects",
-            "caption": "Highlight figure",
+            "alt": "Page 17 of A Worked Example of the Bayesian Mechanics of Classical Objects",
+            "caption": "Page screenshot · page 17",
             "path": "papers/2022_WorkedExampleBayesian/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 17
           },
           {
-            "alt": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects",
-            "caption": "Highlight figure",
+            "alt": "Page 34 of A Worked Example of the Bayesian Mechanics of Classical Objects",
+            "caption": "Page screenshot · page 34",
             "path": "papers/2022_WorkedExampleBayesian/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 34
           }
         ]
       },
@@ -7346,9 +7340,9 @@
       "social": {
         "alt_text": {
           "papers/2022_WorkedExampleBayesian/images/cover.webp": "Cover page of A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "papers/2022_WorkedExampleBayesian/images/highlight-1.webp": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "papers/2022_WorkedExampleBayesian/images/highlight-2.webp": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects",
-          "papers/2022_WorkedExampleBayesian/images/highlight-3.webp": "Figure from A Worked Example of the Bayesian Mechanics of Classical Objects"
+          "papers/2022_WorkedExampleBayesian/images/highlight-1.webp": "Page 2 of A Worked Example of the Bayesian Mechanics of Classical Objects",
+          "papers/2022_WorkedExampleBayesian/images/highlight-2.webp": "Page 17 of A Worked Example of the Bayesian Mechanics of Classical Objects",
+          "papers/2022_WorkedExampleBayesian/images/highlight-3.webp": "Page 34 of A Worked Example of the Bayesian Mechanics of Classical Objects"
         },
         "hashtags": [
           "#ActiveInference",
@@ -7356,7 +7350,7 @@
           "#ClassicalMechanics",
           "#FreeEnergyPrinciple"
         ],
-        "implications": "Implication: Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.",
+        "implications": "Implication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=A%20Worked%20Example%20of%20the%20Bayesian%20Mechanics%20of%20Classical%20Objects%0A%0AA%20Worked%20Example%20of%20the%20Bayesian%20Mechanics%20of%20Classical%20Objects%20is%20a%20Paper%20in%20the%20Active%20Inference%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022WorkedExampleBayesianMechanics143.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022WorkedExampleBayesianMechanics143.html",
@@ -7364,21 +7358,21 @@
         },
         "platforms": {
           "bluesky": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
-          "linkedin": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel.\n\nImplication: Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.\n\nPaper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
+          "linkedin": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel.\n\nImplication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.\n\nPaper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
           "mastodon": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel.\n\nPaper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
           "x": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html"
         },
-        "post": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel.\n\nImplication: Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.\n\nPaper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
+        "post": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel.\n\nImplication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.\n\nPaper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
         "short_post": "A Worked Example of the Bayesian Mechanics of Classical Objects\n\nA Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html",
         "summary": "A Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint \"A Worked Example of the Bayesian Mechanics of Classical Objects\" by Dalton A R Sakthivadivel."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.",
-          "Rahmjoo highlights as new results the derivation of classical physics from constrained maximum entropy and the reintroduction of supersymmetry to explain classical chaos.",
-          "Sakthivadivel explains that the path minimizing classical action is the mode (most likely path), so classical mechanics can be structured as a least-surprisal problem leading to equation 15.",
-          "Sakthivadivel describes path tracking as handling nonstationary systems by relating the FEP over paths to the principle of maximum caliber."
+          "The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.",
+          "For stationary modes, consistency requires Bayesian mechanics to imply Newton's first law: every applied force has an equal and opposite force.",
+          "In the supersymmetric path-integral formulation, ghost fields encode the sensitivity of motion to initial conditions.",
+          "Path-tracking, expressed as a functional gradient descent on surprisal, reproduces the Euler-Lagrange equation, i.e. classical mechanics."
         ],
         "keywords": [
           "Bayesian mechanics",
@@ -7389,9 +7383,10 @@
           "supersymmetry"
         ],
         "methods": [
-          "Transcripts of ActInf Livestream #049.0–049.2 discussing — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.",
-          "Background/context session (49.0) by facilitators before author sessions — The 49.0 session by Friedman, Rahmjoo and Smékal gives background and a preliminary discussion rather than a review or synthesis.",
-          "Section-by-section walk-through of the paper in 49.2 — In 49.2 the participants go through the paper's sections, building toward its equation 15 for Bayesian classical mechanics."
+          "Constrained maximum-entropy derivation of Bayesian classical mechanics — Derives a general equation for Bayesian classical mechanics by constraining expected position to applied force and path variance to zero, then solving the constrained maximum-entropy problem.",
+          "Worked examples of mode-matching, mode-tracking and path-tracking — Applies the Bayesian-mechanics typology to a stationary stone, a tossed stone, an orbiting satellite and a circular path.",
+          "BRST path-integral construction with ghost fields — Rewrites the on-shell path integral using ghost fields and BRST transformations, obtaining an N = 2 supersymmetry and a candidate account of classical chaos.",
+          "Semiclassical path-integral argument for classical paths — Takes the ℏ → 0 limit of the path probability measure to show that the most likely path obeys a classical equation of motion."
         ],
         "related_software": [],
         "type": "Paper"
@@ -11571,13 +11566,13 @@
       }
     },
     "Friedman2024FromNeuronalPacketsThoughtseeds160": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
-        "full_text": null,
+        "full_text": "https://docxology.github.io/media/papers/2024_NeuronalPacketsThoughtseeds/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_NeuronalPacketsThoughtseeds",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2024_NeuronalPacketsThoughtseeds/2024_NeuronalPacketsThoughtseeds.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html"
       },
@@ -11586,7 +11581,8 @@
           "papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp",
           "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp",
           "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp",
-          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp"
+          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp",
+          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp"
         ],
         "cover": {
           "alt": "Cover page of From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
@@ -11595,22 +11591,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-            "caption": "Highlight figure",
+            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 7",
+            "caption": "Highlight figure · page 7",
             "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 7
           },
           {
-            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-            "caption": "Highlight figure",
+            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 9",
+            "caption": "Highlight figure · page 9",
             "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 9
           },
           {
-            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-            "caption": "Highlight figure",
+            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 13",
+            "caption": "Highlight figure · page 13",
             "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 13
+          },
+          {
+            "alt": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 31",
+            "caption": "Highlight figure · page 31",
+            "path": "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp",
+            "source_page": 31
           }
         ]
       },
@@ -11618,9 +11620,10 @@
       "social": {
         "alt_text": {
           "papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp": "Cover page of From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace"
+          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 7",
+          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 9",
+          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 13",
+          "papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp": "Figure from From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace, page 31"
         },
         "hashtags": [
           "#ActiveInference",
@@ -11628,7 +11631,7 @@
           "#NeuronalPackets",
           "#GlobalWorkspace"
         ],
-        "implications": "Implication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.",
+        "implications": "Implication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=From%20Neuronal%20Packets%20to%20Thoughtseeds%3A%20A%20Hierarchical%20Model%20of%20Embodied%20Cognition%20in%20the%20Global%20Workspace%0A%0ALink-only%20catalog%20record%20for%20the%202024%20arXiv%20preprint%20%28arXiv%3A2408.15982%2C%20v2%20dated%202024-10-17%29%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FromNeuronalPacketsThoughtseeds160.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024FromNeuronalPacketsThoughtseeds160.html",
@@ -11636,21 +11639,21 @@
         },
         "platforms": {
           "bluesky": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17)…\n\nhttps://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
-          "linkedin": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
+          "linkedin": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
           "mastodon": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
           "x": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated…\n\nhttps://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html"
         },
-        "post": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
+        "post": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.\n\nImplication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.\n\nPaper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
         "short_post": "From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace\n\nLink-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17)…\n\nhttps://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html",
         "summary": "Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.",
-          "Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.",
-          "Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.",
-          "Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms."
+          "The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.",
+          "A dominant thoughtseed is selected by cumulative expected-free-energy minimization and then shapes unitary conscious experience.",
+          "Thoughtseeds are proposed to revisit the cognitive landscape even when not required, contributing to mind-wandering.",
+          "Thoughtseed dynamics are inherently metastable, with rapid transitions that make core attractors representing stable knowledge or behaviors difficult to isolate empirically."
         ],
         "keywords": [
           "thoughtseeds",
@@ -11659,9 +11662,10 @@
           "Global Workspace"
         ],
         "methods": [
-          "Theoretical framework integrating evolutionary theory, neuronal — Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.",
-          "Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains — Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.",
-          "Formalizes thoughtseed dynamics with a mathematical framework grounded — Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,."
+          "Four-level hierarchical/heterarchical thoughtseed model — Defines Neuronal Packet Domains, Knowledge Domains, the Thoughtseed Network, and meta-cognition as nested Markov-blanketed levels whose interplay generates thoughtseeds.",
+          "Nested Markov blankets with reciprocal message passing — Treats NPs and superordinate ensembles as Markov-blanketed units, with lower-level blankets nested inside higher-level ones and top-down predictions balanced against bottom-up prediction errors.",
+          "Generative-model and free-energy formalism across levels — Formalizes state representations, generative models, and complexity/accuracy decompositions for NPs, SEs, KDs, and thoughtseeds, including agent-level GFE, VFE, and EFE.",
+          "Winner-take-all workspace selection with activation threshold — Models active thoughtseeds competing through cumulative expected-free-energy minimization, with a global activation threshold gating the active pool and a dominant thoughtseed shaping conscious content."
         ],
         "related_software": [],
         "type": "Paper"
@@ -25160,13 +25164,13 @@
       }
     },
     "Friedman2026ObserversAreAllYou235": {
-      "generated_at": "2026-12-13T23:57:06Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
         "full_text": "https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ObserversAllYouNeed",
-        "pdf": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
-        "pdf_source": "remote",
+        "pdf": "https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html"
       },
@@ -25184,22 +25188,22 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Observers are all you need",
-            "caption": "Highlight figure",
+            "alt": "Page 2 of Observers are all you need",
+            "caption": "Page screenshot · page 2",
             "path": "papers/2026_ObserversAllYouNeed/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 2
           },
           {
-            "alt": "Figure from Observers are all you need",
-            "caption": "Highlight figure",
+            "alt": "Page 36 of Observers are all you need",
+            "caption": "Page screenshot · page 36",
             "path": "papers/2026_ObserversAllYouNeed/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 36
           },
           {
-            "alt": "Figure from Observers are all you need",
-            "caption": "Highlight figure",
+            "alt": "Page 71 of Observers are all you need",
+            "caption": "Page screenshot · page 71",
             "path": "papers/2026_ObserversAllYouNeed/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 71
           }
         ]
       },
@@ -25207,9 +25211,9 @@
       "social": {
         "alt_text": {
           "papers/2026_ObserversAllYouNeed/images/cover.webp": "Cover page of Observers are all you need",
-          "papers/2026_ObserversAllYouNeed/images/highlight-1.webp": "Figure from Observers are all you need",
-          "papers/2026_ObserversAllYouNeed/images/highlight-2.webp": "Figure from Observers are all you need",
-          "papers/2026_ObserversAllYouNeed/images/highlight-3.webp": "Figure from Observers are all you need"
+          "papers/2026_ObserversAllYouNeed/images/highlight-1.webp": "Page 2 of Observers are all you need",
+          "papers/2026_ObserversAllYouNeed/images/highlight-2.webp": "Page 36 of Observers are all you need",
+          "papers/2026_ObserversAllYouNeed/images/highlight-3.webp": "Page 71 of Observers are all you need"
         },
         "hashtags": [
           "#Computational",
@@ -25217,7 +25221,7 @@
           "#QuantumGravity",
           "#HolographicPrinciple"
         ],
-        "implications": "Implication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
+        "implications": "Implication: All seven operational observer clauses are inhabited at one finite cut.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Observers%20are%20all%20you%20need%0A%0AObserver%20Patch%20Holography%20models%20finite%20observer%20patches%20that%20retain%20records%2C%20compare%20overlap%20readbacks%20and%20repair%20disagreement.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ObserversAreAllYou235.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ObserversAreAllYou235.html",
@@ -25225,20 +25229,21 @@
         },
         "platforms": {
           "bluesky": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.\n\nhttps://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
-          "linkedin": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.\n\nImplication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+          "linkedin": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.\n\nImplication: All seven operational observer clauses are inhabited at one finite cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
           "mastodon": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
           "x": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.\n\nhttps://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html"
         },
-        "post": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.\n\nImplication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
+        "post": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.\n\nImplication: All seven operational observer clauses are inhabited at one finite cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
         "short_post": "Observers are all you need\n\nObserver Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.\n\nhttps://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html",
         "summary": "Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe."
       },
       "structured": {
         "domain_name": "Computational",
         "findings": [
-          "Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
-          "On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.",
-          "Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises."
+          "All seven operational observer clauses are inhabited at one finite cut.",
+          "On finite matrix algebras, every nonnegative normalized valuation additive on coexisting effects is the Born weight of a unique density operator.",
+          "Under a registered repair law, a declared clock and energy calibration, and a refinement-uniform gap family, the four laws of thermodynamics, fluctuation relations, and the Landauer bound form one conditional theorem, with mean repair entropy production equal to input-to-repaired relative entropy.",
+          "Local closure fixed points return inverse couplings 136.9948352 and 137.0356601; the quoted relative residuals, 3.0e-4 and 2.5e-6, are presented as diagnostics of the declared source maps."
         ],
         "keywords": [
           "Emergent spacetime",
@@ -25289,8 +25294,10 @@
           "Information and consciousness"
         ],
         "methods": [
-          "Finite observer-patch carrier and consensus-repair formalism — Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.",
-          "Machine-checked conditional theorem chain and interval diagnostics — Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics."
+          "Finite observer-patch algebra and seven-clause observerhood receipt — Models each observer as an accessible algebra, state, record algebra, overlap interfaces, repair instruments, and checkpoint data, and inhabits all seven operational observer clauses at one finite cut.",
+          "Twelve-port icosahedral carrier and finite response representation (A1) — Assumes a finite oriented observer-patch federation whose local carriers have twelve boundary ports, thirty seams, and twenty faces, with a faithful finite-dimensional unitary response representation closed under commutators.",
+          "Machine-checked conditional theorem chain with displayed premises — Packages the unconditional finite theorems together with the conditional four-law, closure, and modular-parameter readings, stating each premise where it enters the theorem chain.",
+          "Interval-certified closure roots and compound-capacity analysis — Solves the local closure P = φ + √π/AT(P) by interval-certified fixed points per declared map and reads global closure N = log M0(UN) through public-record capacity as the independence number of a compound confusability graph, with bounded counterfamilies testing uniqueness."
         ],
         "related_software": [],
         "type": "Paper"
@@ -26870,13 +26877,13 @@
       }
     },
     "Friedman2026RecognizingMindWanderingComputational260": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": null,
-        "full_text": null,
+        "full_text": "https://docxology.github.io/media/papers/2026_RecognizingMindWandering/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_RecognizingMindWandering",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2026_RecognizingMindWandering/2026_RecognizingMindWandering.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html"
       },
@@ -26884,8 +26891,7 @@
         "attachments": [
           "papers/2026_RecognizingMindWandering/images/cover.webp",
           "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
-          "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
-          "papers/2026_RecognizingMindWandering/images/highlight-3.webp"
+          "papers/2026_RecognizingMindWandering/images/highlight-2.webp"
         ],
         "cover": {
           "alt": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
@@ -26894,22 +26900,16 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-            "caption": "Highlight figure",
+            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13",
+            "caption": "Highlight figure · page 13",
             "path": "papers/2026_RecognizingMindWandering/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 13
           },
           {
-            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-            "caption": "Highlight figure",
+            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13",
+            "caption": "Highlight figure · page 13",
             "path": "papers/2026_RecognizingMindWandering/images/highlight-2.webp",
-            "source_page": null
-          },
-          {
-            "alt": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-            "caption": "Highlight figure",
-            "path": "papers/2026_RecognizingMindWandering/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 13
           }
         ]
       },
@@ -26917,9 +26917,8 @@
       "social": {
         "alt_text": {
           "papers/2026_RecognizingMindWandering/images/cover.webp": "Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-          "papers/2026_RecognizingMindWandering/images/highlight-1.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-          "papers/2026_RecognizingMindWandering/images/highlight-2.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation",
-          "papers/2026_RecognizingMindWandering/images/highlight-3.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation"
+          "papers/2026_RecognizingMindWandering/images/highlight-1.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13",
+          "papers/2026_RecognizingMindWandering/images/highlight-2.webp": "Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13"
         },
         "hashtags": [
           "#ActiveInference",
@@ -26927,7 +26926,7 @@
           "#MindWandering",
           "#MetaAwareness"
         ],
-        "implications": "Implication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.",
+        "implications": "Implication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Recognizing%20Mind%20Wandering%3A%20A%20Computational%20Phenomenology%20of%20Focused-Attention%20Meditation%0A%0AThis%20preprint%20models%20how%20attention%20can%20recover%20from%20mind%20wandering%20during%20focused-attention%20meditation.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RecognizingMindWanderingComputational260.html",
@@ -26935,21 +26934,21 @@
         },
         "platforms": {
           "bluesky": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation.\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
-          "linkedin": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+          "linkedin": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
           "mastodon": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
           "x": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention…\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html"
         },
-        "post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
+        "post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.\n\nImplication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
         "short_post": "Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation\n\nThis preprint models how attention can recover from mind wandering during focused-attention meditation.\n\nhttps://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html",
         "summary": "This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief.",
-          "Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized.",
-          "Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.",
-          "Breath re-entry, recognition, and redirection need not coincide, so the model separates access to distracting content, monitoring of attention, and recognition of a lapse."
+          "Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.",
+          "Recognition during established mind wandering remained intermittent: the share of complete episodes with no recognition onset after the first 3 s was 0.59 (expert) and 0.44 (novice), and the 90th-percentile longest unrecognized stretch was 19.2 and 31.4 s.",
+          "Recognition releases stabilization of the current regime and lets the Meta Awareness policy depart from the learned return habit.",
+          "The model separates access to distracting content, monitoring of attention, and recognition of a lapse, showing that awareness of wandering can change its regulation without immediately ending it."
         ],
         "keywords": [
           "Active Inference",
@@ -26958,9 +26957,10 @@
           "meta-awareness"
         ],
         "methods": [
-          "Computational phenomenology combining Buddhist analyses of mind and — Computational phenomenology combining Buddhist analyses of mind and meditation neuroscience with an active-inference-inspired model.",
-          "Three-layer architecture in which thoughtseeds are inferred from — Three-layer architecture in which thoughtseeds are inferred from simulated large-scale brain network activity and compete for a capacity-limited Global Workspace, with selection paralleling Bengio's consciousness prior.",
-          "A separate graded monitor supports discrete recognition of — A separate graded monitor supports discrete recognition of attention lapses within a specified Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention cycle, including stochastic monitoring checks."
+          "Three-layer active-inference-inspired simulation architecture — Combines a physiological generative process over seven large-scale brain networks, inference of thoughtseed contents, and a capacity-limited workspace with monitoring, detection, and a return policy.",
+          "Semi-Markov regimes and switching Ornstein–Uhlenbeck network dynamics — Treats Breath Focus, Mind Wandering, Meta Awareness, and Redirect Attention as controlled explicit-duration regimes with Gamma dwell times and phenotype-specific transition tables, while seven network activations follow a switching multivariate OU process.",
+          "Switching Kalman filter for thoughtseed and regime inference — L2 infers the regime belief and five thoughtseed activations from network activity with a switching Kalman filter and a learned linear decoder, passing corrected activations to the workspace.",
+          "Graded monitoring, discrete detection, and precision-weighted return policy — A graded monitoring-clarity signal and lapse belief feed a detection rule with a departure-evidence flag; recognition then releases broadcast stabilization and weights a habit-versus-score return policy."
         ],
         "related_software": [],
         "type": "Paper"
@@ -27821,13 +27821,13 @@
       }
     },
     "Friedman2026ReproducibleMultiPhaseLiterature261": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T00:17:08Z",
       "links": {
         "codebase": "https://github.com/docxology/template_advanced_literature_review",
-        "full_text": null,
+        "full_text": "https://docxology.github.io/media/papers/2026_ExoplanetReviewPipeline/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ExoplanetReviewPipeline",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://docxology.github.io/media/papers/2026_ExoplanetReviewPipeline/2026_ExoplanetReviewPipeline.pdf",
+        "pdf_source": "local",
         "software_page": "software/docxology--template_advanced_literature_review.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html"
       },
@@ -27836,7 +27836,8 @@
           "papers/2026_ExoplanetReviewPipeline/images/cover.webp",
           "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
           "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
-          "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp"
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp"
         ],
         "cover": {
           "alt": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
@@ -27845,22 +27846,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
-            "caption": "Highlight figure",
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 16",
+            "caption": "Highlight figure · page 16",
             "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp",
-            "source_page": null
+            "source_page": 16
           },
           {
-            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
-            "caption": "Highlight figure",
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 17",
+            "caption": "Highlight figure · page 17",
             "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp",
-            "source_page": null
+            "source_page": 17
           },
           {
-            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
-            "caption": "Highlight figure",
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 18",
+            "caption": "Highlight figure · page 18",
             "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp",
-            "source_page": null
+            "source_page": 18
+          },
+          {
+            "alt": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 19",
+            "caption": "Highlight figure · page 19",
+            "path": "papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp",
+            "source_page": 19
           }
         ]
       },
@@ -27868,9 +27875,10 @@
       "social": {
         "alt_text": {
           "papers/2026_ExoplanetReviewPipeline/images/cover.webp": "Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
-          "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
-          "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres",
-          "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres"
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 16",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 17",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 18",
+          "papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp": "Figure from A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres, page 19"
         },
         "hashtags": [
           "#Computational",
@@ -27878,7 +27886,7 @@
           "#EvidenceProvenance",
           "#ExoplanetAtmospheres"
         ],
-        "implications": "Implication: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.",
+        "implications": "Implication: The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=A%20Reproducible%20Multi-Phase%20Literature-Review%20Pipeline%20for%20Exoplanet%20Atmospheres%0A%0AThe%20methods%20manuscript%20presents%20a%20configurable%20literature-review%20pipeline%20using%20a%20synthetic%20exoplanet-atmosphere%20corpus.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleMultiPhaseLiterature261.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleMultiPhaseLiterature261.html",
@@ -27886,21 +27894,21 @@
         },
         "platforms": {
           "bluesky": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus.\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html",
-          "linkedin": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nImplication: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
+          "linkedin": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nImplication: The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
           "mastodon": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
           "x": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic…\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html"
         },
-        "post": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nImplication: The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
+        "post": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.\n\nImplication: The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html\n\nCode: https://github.com/docxology/template_advanced_literature_review",
         "short_post": "A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres\n\nThe methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus.\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html",
         "summary": "The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis."
       },
       "structured": {
         "domain_name": "Computational",
         "findings": [
-          "The v0.1.0 release verified all 100 retained output records against the pinned source, including its 43-page PDF and HTML reader.",
-          "All eight Stage 04 checks passed, and the qualification run passed 93 tests at 91.58% coverage.",
-          "The offline workflow reproduces the analysis and manuscript from the synthetic corpus without live retrieval or model providers, keeping demonstration results distinct from empirical exoplanet claims.",
-          "Phase provenance is preserved across search, filtering, and analysis, allowing later phases to validate or extend earlier-phase findings."
+          "The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.",
+          "Phase 3 retained 29 records under five configured molecule-oriented query groups (H2O, CO2, CH4, H2S, Na/K), a retrieval design that does not assert species prevalence or a scientific trend.",
+          "Observational Methods is the largest configured subfield at 51.4% of the classified corpus.",
+          "The retained corpus forms a citation network of 132 relationships across 70 papers, with 2.73% density."
         ],
         "keywords": [
           "literature review",
@@ -27910,10 +27918,10 @@
           "synthetic data"
         ],
         "methods": [
-          "Configurable multi-phase literature-review pipeline with phase-aware — Configurable multi-phase literature-review pipeline with phase-aware retrieval and preserved provenance, demonstrated on a tracked synthetic exoplanet-atmosphere corpus.",
-          "Three search phases—broad foundation (2010 onward), JWST-focused (2020 — Three search phases—broad foundation (2010 onward), JWST-focused (2020 onward), and molecular-detection (2015 onward)—with deterministic year, venue, and citation filters plus optional LLM-based abstract filtering and cross-phase validation.",
-          "Downstream stages for deduplication, bibliometrics, text analytics — Downstream stages for deduplication, bibliometrics, text analytics, embeddings and topics, knowledge-graph extraction, and reproducibility scoring, followed by manuscript generation.",
-          "Offline replay regenerates the analysis, figures, and paper — Offline replay regenerates the analysis, figures, and paper from the committed corpus without retrieval or model providers; a pinned verifier checks retained outputs."
+          "Three-phase progressive search architecture — Organizes retrieval into ordered foundation, JWST, and molecular-detection phases that share de-duplication and cross-phase citation validation while progressively narrowing coverage.",
+          "Multi-engine retrieval with canonical identifier de-duplication — Dispatches configured queries to arXiv, OpenAlex, Semantic Scholar, and Crossref adapters, then reconciles records by DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID > normalized-title digest.",
+          "Deterministic relevance and year screening with optional LLM filters — Drops records whose title and abstract contain none of the configured relevance keywords, treats an empty keyword list as no filter, applies configured year bounds, and allows optional LLM classification by phase.",
+          "Offline deterministic fixture replay — Replays a labelled synthetic corpus with reserved identifiers and generated authors through the phase-provenance contract, enabling CI and structural testing without network access or model providers."
         ],
         "related_software": [
           "template_advanced_literature_review"
@@ -30787,6 +30795,6 @@
     }
   },
   "count": 258,
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T00:17:08Z",
   "schema_version": "SocialBundles.v1"
 }

@@ -121,8 +121,11 @@
     "date": "2026-12-08",
     "notes": "Catalog overview written directly from the 11 extracted slides in full_text.md."
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "pdf_status": "not_applicable",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "Not applicable: Zenodo 14861596 is a presentation (CC BY 4.0) with two PPTX decks and three workshop MP4 videos; no paper or slide PDF exists.",
   "content_completion": {
     "status": "verified",
     "source": "full_text",
@@ -130,5 +133,6 @@
       "papers/2025_BiofirmDevelopmentWith/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "artifact_format": "PPTX, MP4"
 }

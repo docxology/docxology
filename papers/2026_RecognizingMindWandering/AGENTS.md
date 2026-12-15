@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Computational phenomenology combining Buddhist analyses of mind and, Three-layer architecture in which thoughtseeds are inferred from, A separate graded monitor supports discrete recognition of
-- Identifies findings: Recognition can begin while a distraction still holds the workspace, although this overlap was usually brief., Stochastic monitoring checks allowed intermittent recognition during ongoing mind wandering, with long intervals going unrecognized., Recognition releases stabilization of the current regime and modulates the return policy during Meta Awareness, while return to the breath remains possible without recognition.
+- Extracts methods: Three-layer active-inference-inspired simulation architecture, Semi-Markov regimes and switching Ornstein–Uhlenbeck network dynamics, Switching Kalman filter for thoughtseed and regime inference
+- Identifies findings: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second., Recognition during established mind wandering remained intermittent: the share of complete episodes with no recognition onset after the first 3 s was 0.59 (expert) and 0.44 (novice), and the 90th-percentile longest unrecognized stretch was 19.2 and 31.4 s., Recognition releases stabilization of the current regime and lets the Meta Awareness policy depart from the learned return habit.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR

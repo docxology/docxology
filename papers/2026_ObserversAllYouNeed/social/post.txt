@@ -2,6 +2,6 @@ Observers are all you need
 
 Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.
 
-Implication: Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.
+Implication: All seven operational observer clauses are inhabited at one finite cut.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html

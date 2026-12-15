@@ -38,26 +38,37 @@
   ],
   "methods": [
     {
-      "name": "Theoretical framework integrating evolutionary theory, neuronal",
-      "description": "Theoretical framework integrating evolutionary theory, neuronal packets, and the free energy principle into a hierarchical model of cognitive states.",
-      "evidence": "https://arxiv.org/abs/2408.15982"
+      "name": "Four-level hierarchical/heterarchical thoughtseed model",
+      "description": "Defines Neuronal Packet Domains, Knowledge Domains, the Thoughtseed Network, and meta-cognition as nested Markov-blanketed levels whose interplay generates thoughtseeds.",
+      "evidence": "The framework proposes a four-level hierarchical/heterarchical model of the cognitive agent's internal states: Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the Thoughtseed Network (TN), and meta-cognition."
     },
     {
-      "name": "Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains",
-      "description": "Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition—linked by nested Markov blankets and reciprocal message passing.",
-      "evidence": "https://arxiv.org/abs/2408.15982"
+      "name": "Nested Markov blankets with reciprocal message passing",
+      "description": "Treats NPs and superordinate ensembles as Markov-blanketed units, with lower-level blankets nested inside higher-level ones and top-down predictions balanced against bottom-up prediction errors.",
+      "evidence": "Nested SEs interact via reciprocal message passing, where top-down predictions from higher-level SEs modulate lower-level SEs and NPs, while bottom-up sensory evidence or prediction errors update higher-level representations."
     },
     {
-      "name": "Formalizes thoughtseed dynamics with a mathematical framework grounded",
-      "description": "Formalizes thoughtseed dynamics with a mathematical framework grounded in active inference and dynamical systems theory,.",
-      "evidence": "https://arxiv.org/abs/2408.15982"
+      "name": "Generative-model and free-energy formalism across levels",
+      "description": "Formalizes state representations, generative models, and complexity/accuracy decompositions for NPs, SEs, KDs, and thoughtseeds, including agent-level GFE, VFE, and EFE.",
+      "evidence": "Agent-level GFE is calculated as the sum of the current Variational Free Energy (VFE) and the expected value of the Expected Free Energy (EFE) under the agent’s current policy."
+    },
+    {
+      "name": "Winner-take-all workspace selection with activation threshold",
+      "description": "Models active thoughtseeds competing through cumulative expected-free-energy minimization, with a global activation threshold gating the active pool and a dominant thoughtseed shaping conscious content.",
+      "evidence": "Thoughtseeds compete in a winner-take-all dynamic, where the one that minimizes cumulative expected free energy (EFE)—balancing both epistemic (uncertainty reduction) and pragmatic (goal achievement) considerations (Parr & Friston, 2019)—gains access to the Global Workspace."
     }
   ],
   "key_findings": [
-    "Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition.",
-    "Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity.",
-    "Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.",
-    "Offers a unified account of consciousness, attention, and decision-making intended to bridge evolutionary principles with neurocomputational mechanisms."
+    "The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.",
+    "A dominant thoughtseed is selected by cumulative expected-free-energy minimization and then shapes unitary conscious experience.",
+    "Thoughtseeds are proposed to revisit the cognitive landscape even when not required, contributing to mind-wandering.",
+    "Thoughtseed dynamics are inherently metastable, with rapid transitions that make core attractors representing stable knowledge or behaviors difficult to isolate empirically."
+  ],
+  "key_findings_evidence": [
+    "This hierarchical interplay, mediated by nested Markov blankets and reciprocal message passing, facilitates the emergence of thoughtseeds as coherent patterns of activity that guide perception, action, and learning.",
+    "The thoughtseed that minimizes cumulative EFE over time gains dominance, enters the Global Workspace, and shapes the unitary conscious experience.",
+    "Thoughtseeds exhibit a repetitive behavior, revisiting the brain's cognitive landscape even when not explicitly required, contributing to phenomena such as mind-wandering.",
+    "Thoughtseed dynamics are inherently metastable, with rapid transitions between states. This makes it difficult to isolate core attractors representing stable knowledge or behaviors, posing challenges in capturing and measuring the dynamic properties of thoughtseeds empirically"
   ],
   "related_papers": [
     "2025_Thoughtseeds",
@@ -69,21 +80,26 @@
       "url": "https://arxiv.org/abs/2408.15982"
     }
   ],
-  "license": "arXiv non-exclusive distribution license 1.0",
+  "license": "arXiv nonexclusive-distrib 1.0",
   "rights_note": "arXiv:2408.15982 is distributed under the non-exclusive arXiv distribution license; full_text.md is omitted while the canonical DOI and arXiv landing page remain linked.",
   "summary_provenance": {
-    "source": "none",
-    "date": "2026-12-08",
-    "notes": "Link-only catalog record; full text is hosted at arXiv under non-exclusive distribution terms."
+    "source": "full_text.md",
+    "date": "2026-12-14",
+    "work_kind": "preprint",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized).",
+    "notes": "Grounded in the extracted 48-page arXiv v2 text; the summary describes the theoretical framework and its stated limitations."
   },
   "checked_at": "2026-12-08T16:45:00Z",
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "pdf_status": "current",
+  "pdf_file": "2024_NeuronalPacketsThoughtseeds.pdf",
+  "pages": 48,
+  "pdf_sha256": "b851c491fcf687f113b120e2abf2b0b207a072b26c791aa5a271e933e4d7d95b",
+  "pdf_access_note": "Downloaded 2026-12-14 from https://arxiv.org/pdf/2408.15982 (arXiv v2, arXiv nonexclusive-distrib 1.0 license; 48 pages). Page 1 title and authors Kavi, Zamora-Lopez and Friedman match the catalogued DOI 10.48550/arXiv.2408.15982. The arXiv abstract page carries a journal DOI 10.1371/journal.pcbi.1012973 that Crossref resolves to an unrelated PLOS article, so no published version of this title was confirmed.",
   "content_completion": {
     "status": "verified",
-    "source": "abstract",
+    "source": "full_text",
     "evidence": [
-      "https://arxiv.org/abs/2408.15982"
+      "papers/2024_NeuronalPacketsThoughtseeds/full_text.md"
     ],
     "completed_at": "2026-12-14"
   }

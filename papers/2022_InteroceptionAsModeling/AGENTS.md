@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Transcripts of ActInf Livestream #050 sessions (50.0, 50.1, 50.2), Background walkthrough by Friedman and Tickles (50.0), Author slide presentation by Eli Sennesh with Jordan Theriault (50.1)
-- Identifies findings: As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis., Sennesh says the motivation was that real biological prior preferences cannot be fixed, raising how much must be learned over development rather than built in., Sennesh summarizes that the model yields a notion of affordance competition via forward simulations of trajectories evaluated over time.
+- Extracts methods: Control-theoretic synthesis across physiology, motor control and decision making, Capacity curves formalised as probability densities, Log-density objective functions for allostatic control
+- Identifies findings: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem., Physiological responsiveness is optimal at the operating point of a capacity curve, where the tangent line has maximal slope., A capacity curve can be read as a probability density whose height represents relative responsiveness to perturbation, not the frequency of events.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR

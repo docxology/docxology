@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "2022_CanonicalNeuralNetworks.pdf",
+    "url": "https://www.nature.com/articles/s42003-021-02994-2.pdf",
+    "bytes": 1705238,
+    "sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
+    "pages": 15,
+    "text_sha256": "19af87d473c274965e77b0999d7758e88ef05a465455a968a4193ec382e60ffd",
+    "extractor": "PyMuPDF",
+    "storage": "local repository PDF; public bytes linked in metadata",
+    "review_scope": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the catalogued title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "19af87d473c274965e77b0999d7758e88ef05a465455a968a4193ec382e60ffd",
+    "source_pdf_sha256": "950fa58d244027187f8c48efa8531f0d87213d7a536669440cec3d15fbee74d4",
+    "tool": "PyMuPDF",
+    "method": "All 15 pages extracted in order with page markers."
+  },
+  "registry_observation": {
+    "doi": "10.5281/zenodo.7400525",
+    "title": "Canonical neural networks perform active inference",
+    "license": "CC-BY-4.0",
+    "observed": "2026-12-14"
+  },
+  "rights_observation": {
+    "status": "verified_public_copy",
+    "license": "CC-BY-4.0",
+    "note": "Downloaded 2026-12-14 from https://www.nature.com/articles/s42003-021-02994-2.pdf (published-version PDF, CC BY 4.0; 15 pages). Zenodo record 7400536 contains only the livestream transcript ODT, no PDF. Page 1 carries the catalogued title, authors Isomura, Shimazaki and Friston, and DOI 10.1038/s42003-021-02994-2.",
+    "observed": "2026-12-14"
+  }
+}

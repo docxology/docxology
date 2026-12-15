@@ -6,13 +6,14 @@
     "item_uuid": "84db05b1-f3e4-4d4f-b76a-eeef584d3091",
     "bitstream_uuid": "146cee92-e7f6-4112-8994-1efd48a49b94",
     "url": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/146cee92-e7f6-4112-8994-1efd48a49b94/content",
-    "name": "Tourbivalence.pdf",
+    "name": "UNSWorks_DefiningEvents_2020_accepted.pdf",
     "bytes": 727619,
-    "sha256": "c9cc84a286c9c1fde63e0b106130ee45ce0fbc8b407a315feb05a261d299ee1c",
+    "sha256": "2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60",
     "pages": 2,
     "edition": "Accepted version (post print); partial contributor submission, not the complete Science feature",
-    "storage": "remote accepted manuscript; no local PDF, extraction, or images are committed",
-    "review_scope": "Downloaded the DSpace bitstream, verified PDF header, page count, and SHA-256; read both pages. The manuscript contains the contributor's term and definition, not the full multi-author article."
+    "storage": "local partial accepted manuscript committed; publisher article remains closed",
+    "review_scope": "Downloaded the DSpace bitstream, verified PDF header, page count, and SHA-256; read both pages. The manuscript contains the contributor's term and definition, not the full multi-author article.",
+    "license": "CC-BY-NC-ND-4.0"
   },
   "registry_observation": {
     "doi": "10.1126/science.abg0904",
@@ -58,12 +59,10 @@
     ]
   },
   "rights_observation": {
-    "status": "green_open_access_accepted_version",
+    "status": "partial_green_oa",
     "license": "CC-BY-NC-ND-4.0",
-    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "publisher_article_license": "Publisher copyright; no redistribution permission inferred.",
-    "decision": "Link the accepted manuscript only; do not commit the PDF or extracted text.",
-    "observed": "2026-12-10"
+    "note": "Accepted manuscript preserves only Kirshner’s entry, not the full Science feature.",
+    "observed": "2026-12-14"
   },
   "summary_review": {
     "status": "owner_authorized_curated_summary",

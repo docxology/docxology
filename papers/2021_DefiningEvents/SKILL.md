@@ -42,7 +42,7 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.1126/science.abg0904
-- PDF SHA-256: Not recorded
+- PDF SHA-256: 2fe7f39824fd0875811eb09c625ab6d5112b3de936f9519a6816e0dd3700ce60
 - Pairing confidence: unknown
 - Last checked: 2026-12-10T00:00:00Z
 

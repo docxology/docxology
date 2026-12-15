@@ -21,18 +21,19 @@ This work addresses topics in **Active Inference**: Bayesian mechanics, classica
 
 Primary methods and techniques applied in this work:
 
-- **Transcripts of ActInf Livestream #049.0–049.2 discussing** — Records three Active Inference Institute livestream discussions of the 2022 arXiv preprint, with the author Dalton Sakthivadivel joining 49.1 and 49.2.
-- **Background/context session (49.0) by facilitators before author sessions** — The 49.0 session by Friedman, Rahmjoo and Smékal gives background and a preliminary discussion rather than a review or synthesis.
-- **Section-by-section walk-through of the paper in 49.2** — In 49.2 the participants go through the paper's sections, building toward its equation 15 for Bayesian classical mechanics.
+- **Constrained maximum-entropy derivation of Bayesian classical mechanics** — Derives a general equation for Bayesian classical mechanics by constraining expected position to applied force and path variance to zero, then solving the constrained maximum-entropy problem.
+- **Worked examples of mode-matching, mode-tracking and path-tracking** — Applies the Bayesian-mechanics typology to a stationary stone, a tossed stone, an orbiting satellite and a circular path.
+- **BRST path-integral construction with ghost fields** — Rewrites the on-shell path integral using ghost fields and BRST transformations, obtaining an N = 2 supersymmetry and a candidate account of classical chaos.
+- **Semiclassical path-integral argument for classical paths** — Takes the ℏ → 0 limit of the path probability measure to show that the most likely path obeys a classical equation of motion.
 
 ## Key Findings
 
 Core contributions and results:
 
-- Sakthivadivel distinguishes dynamics (observed trajectories) from mechanics (the laws generating those trajectories), arguing this is often conflated in the FEP literature.
-- Rahmjoo highlights as new results the derivation of classical physics from constrained maximum entropy and the reintroduction of supersymmetry to explain classical chaos.
-- Sakthivadivel explains that the path minimizing classical action is the mode (most likely path), so classical mechanics can be structured as a least-surprisal problem leading to equation 15.
-- Sakthivadivel describes path tracking as handling nonstationary systems by relating the FEP over paths to the principle of maximum caliber.
+- The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.
+- For stationary modes, consistency requires Bayesian mechanics to imply Newton's first law: every applied force has an equal and opposite force.
+- In the supersymmetric path-integral formulation, ghost fields encode the sensitivity of motion to initial conditions.
+- Path-tracking, expressed as a functional gradient descent on surprisal, reproduces the Euler-Lagrange equation, i.e. classical mechanics.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
@@ -47,7 +48,7 @@ Methods and findings are summarized from the full text; each item is backed by a
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.7400785
-- PDF SHA-256: Not recorded
+- PDF SHA-256: bb3aafcacf35a173f2b8817044592c219b047980e82c8d55c51fe30cd9c47ddb
 - Pairing confidence: unknown
 - Last checked: 2026-05-30T18:56:26Z
 - Artifact DOI: 10.5281/zenodo.7400786

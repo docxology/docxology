@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Theoretical framework integrating evolutionary theory, neuronal, Defines four levels—Neuronal Packet Domains (NPDs), Knowledge Domains, Formalizes thoughtseed dynamics with a mathematical framework grounded
-- Identifies findings: Proposes thoughtseeds as self-organizing units of embodied knowledge whose dynamic interaction generates cognition., Describes a hierarchy—NPDs, KDs, the thoughtseed network, and meta-cognition—whose nested Markov blankets and reciprocal message passing produce coherent thoughtseed activity., Proposes that the dominant thoughtseed in the Global Workspace shapes conscious experience and guides perception, action, and learning.
+- Extracts methods: Four-level hierarchical/heterarchical thoughtseed model, Nested Markov blankets with reciprocal message passing, Generative-model and free-energy formalism across levels
+- Identifies findings: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning., A dominant thoughtseed is selected by cumulative expected-free-energy minimization and then shapes unitary conscious experience., Thoughtseeds are proposed to revisit the cognitive landscape even when not required, contributing to mind-wandering.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
