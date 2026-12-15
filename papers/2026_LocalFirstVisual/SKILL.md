@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis"
 description: "docxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a depend..."
-tags: ["pen-and-ink-art", "science-art", "visual-archive", "data-descriptor", "apple-vision-featureprint", "image-embeddings", "t-sne", "k-means-clustering", "reproducible-research", "fair-data"]
+tags: ["pen-and-ink-art", "science-art", "visual-archive", "data-descriptor", "apple-vision-featureprint", "image-embeddings", "t-sne", "k-means-clustering", "reproducible-research", "digital-humanities"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis*. Zenodo."
 doi: "10.5281/zenodo.25024929"
@@ -45,7 +45,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25024929
 - PDF SHA-256: Not recorded
 - Pairing confidence: strong
-- Last checked: 2026-12-11T21:11:00Z
+- Last checked: 2026-12-15T13:39:37Z
 
 ## Prerequisites
 

@@ -10,11 +10,15 @@
 
 ## Abstract
 
-> Active Computeference links interface-level observation contracts to executable Generalized Notation Notation (GNN) models across 30 bundles spanning hardware, operating systems, runtimes, and services. Exact entry rules expose large operators, while the matrix register keeps stored values by model. Two joint specifications encode distinct dependence structures; the selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots, and integrating out each shared rate yields a dependent observation pair. An independent witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and in the dedicated-VM assessment 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria. The numerical comparisons assess implemented probability laws; operational qualification applies only to admitted virtual and emulated targets, workloads, and observation rules.
+> A completion reported by a CPU, storage device or network service answers a question about a particular interface. To use that event in Bayesian inference, the observation contract must specify which operation completed, which trials were eligible and how the returned evidence was coded. Active Computeference links those contracts to executable Generalized Notation Notation (GNN) models in 30 bundles spanning hardware, operating systems, runtimes and services.
+>
+> The stack and model diagrams connect native interface routes to GNN identifiers, literal and compiled arrays, named axes and model relations. Exact entry rules expose the large operators, and the matrix register exposes the stored values by model. The 2 joint specifications encode distinct dependence structures. The selected product has 60 Beta-prior Bernoulli rate coordinates and 120 supplied observation slots. Integrating out each rate shared across indices 0 and 1 gives a dependent pair of observations at that coordinate. The finite latent regime in the second specification can couple distinct components.
+>
+> We compare production responses against independent mathematical references for stated inputs, including missing observations, structural zeros and positive mass near the limits of floating-point representation. The witness recorded 496 calls, with 393 completed results and 103 expected refusals. It checked 5,071 scalar entries against independent references. Every executable source passed the comparisons for its declared valid cases. In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria. In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted a probability of 0.69377. Across newly instantiated held-out topologies, 419 of 576 connections were positive and the largest topology-rate error was 0.08748. The numerical comparisons assess the implemented probability laws. The operational qualification concerns the admitted virtual and emulated targets, workloads and observation rules. A separate crossed collector-by-heap experiment on one 8 GiB VM boot found that increasing the heap reduced total contained garbage-collection pause time for both collectors under the registered workload. The reduction was larger for G1 than for Serial.
 
 ## Keywords
 
-`active inference` · `Generalized Notation Notation` · `computer systems` · `Bayesian modeling` · `reproducibility`
+_No keywords recorded for this work._
 
 ## Methods
 
@@ -27,17 +31,19 @@
 
 - The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.
 - The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.
-- In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.
 - In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748.
 
 ## Artifacts
 
+- GitHub repository: [ActiveInferenceInstitute/active-computeference](https://github.com/ActiveInferenceInstitute/active-computeference)
+- GitHub release: [manuscript-v1.0.2](https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2)
 - DOI: [10.5281/zenodo.25071358](https://doi.org/10.5281/zenodo.25071358)
 - Artifact DOI: [10.5281/zenodo.25071354](https://doi.org/10.5281/zenodo.25071354)
-- Zenodo record: [https://zenodo.org/records/25071359](https://zenodo.org/records/25071359)
+- Zenodo record: [https://zenodo.org/records/25071358](https://zenodo.org/records/25071358)
+- PDF: [active-computeference.pdf](https://docxology.github.io/media/papers/2026_ActiveComputeference/active-computeference.pdf)
 - PDF: [companion.pdf](https://docxology.github.io/media/papers/2026_ActiveComputeference/companion.pdf)
 - PDF: [main.pdf](https://docxology.github.io/media/papers/2026_ActiveComputeference/main.pdf)
-- PDF SHA-256: 08b569b65d7711a9066d8d68167cf6d1d3dadb903283878e3d7251723b3f4a05
+- PDF SHA-256: 8bdcac10eb0d3388ba849b527d1f7960a1abbd0abcf9a2823563ad9ac901331e
 
 ## Citation
 

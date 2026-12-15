@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T13:52:22Z",
   "links": {
     "codebase": "https://github.com/docxology/iron_line",
     "full_text": "https://docxology.github.io/media/papers/2026_IronLine/full_text.md",
@@ -75,10 +75,7 @@
     "keywords": [
       "documented recovery",
       "scenario-bound exercises",
-      "recorded target comparisons",
-      "restoration time",
-      "recovery-point gap",
-      "replayable reports"
+      "recorded target comparisons"
     ],
     "methods": [
       "Deterministic Python evaluator (iron-line CLI) over strict typed — Deterministic Python evaluator (iron-line CLI) over strict typed JSON scenario and exercise records: integer seconds, exact top-level keys, duplicate-field and non-finite rejection, and nullable measurements or targets that never become zero.",

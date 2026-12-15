@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T13:52:22Z",
   "links": {
     "codebase": "https://github.com/docxology/docxology-art",
     "full_text": "https://docxology.github.io/media/papers/2026_LocalFirstVisual/full_text.md",
@@ -90,6 +90,7 @@
       "t-SNE",
       "k-means clustering",
       "reproducible research",
+      "digital humanities",
       "FAIR data",
       "active inference"
     ],

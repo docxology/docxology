@@ -80,7 +80,7 @@
   "github_release_url": "https://github.com/docxology/template_storybook/releases/tag/v0.1.0",
   "release_tag": "v0.1.0",
   "release_name": "The Shape Between v0.1.0",
-  "pdf_sha256": "",
+  "pdf_sha256": "7207a569c1fef768f1342bf2301eb9a80f6b557ba71ff87e968c3b01e72438f4",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi",
@@ -126,5 +126,6 @@
       "papers/2026_ShapeBetween/metadata.json"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "primary_pdf": "the-shape-between.pdf"
 }

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets"
 description: "A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environme..."
-tags: ["documented-recovery", "scenario-bound-exercises", "recorded-target-comparisons", "restoration-time", "recovery-point-gap", "replayable-reports"]
+tags: ["documented-recovery", "scenario-bound-exercises", "recorded-target-comparisons"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets*. Zenodo."
 doi: "10.5281/zenodo.25069692"
@@ -14,7 +14,7 @@ doi: "10.5281/zenodo.25069692"
 
 ## Context
 
-This work addresses topics in **Computational**: documented recovery, scenario-bound exercises, recorded target comparisons, restoration time.
+This work addresses topics in **Computational**: documented recovery, scenario-bound exercises, recorded target comparisons.
 
 ## Methods
 
@@ -45,7 +45,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25069692
 - PDF SHA-256: Not recorded
 - Pairing confidence: strong
-- Last checked: 2026-12-11T21:11:00Z
+- Last checked: 2026-12-15T13:39:37Z
 
 ## Prerequisites
 

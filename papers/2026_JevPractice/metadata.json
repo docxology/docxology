@@ -80,7 +80,7 @@
   "github_release_url": "https://github.com/docxology/daf-jev/releases/tag/v0.7.0",
   "release_tag": "v0.7.0",
   "release_name": "daf-jev v0.7.0 — Modular decision benchmarks and reproducible manuscript",
-  "pdf_sha256": "",
+  "pdf_sha256": "c5b3f5d21eee2a0b4ef7d44378eed85eb3e2af5a2c64888081ea9823bde4c7b6",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_release_mentions_doi"
@@ -136,5 +136,6 @@
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
   "domain": "Computational",
-  "type": "Paper"
+  "type": "Paper",
+  "primary_pdf": "daf-jev-0.7.2-manuscript.pdf"
 }

@@ -16,7 +16,7 @@
 
 ## Keywords
 
-`finite resources` · `interval arithmetic` · `burden attribution` · `line set` · `exposure completeness` · `declared commitments`
+`finite resources` · `interval arithmetic` · `burden attribution` · `line set`
 
 ## Methods
 

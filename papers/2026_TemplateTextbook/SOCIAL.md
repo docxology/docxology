@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html) | [PDF](https://docxology.github.io/media/papers/2026_TemplateTextbook/Friedman_2026_Template_c6c97f24.pdf) | [Code](https://github.com/docxology/template_textbook) | [DOI](https://doi.org/10.5281/zenodo.20533125) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html) | [PDF](https://docxology.github.io/media/papers/2026_TemplateTextbook/Friedman_2026_Template_7b67cb2d.pdf) | [Code](https://github.com/docxology/template_textbook) | [DOI](https://doi.org/10.5281/zenodo.20533125) |
 
 ## Post
 

@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions"
 description: "We describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiq..."
-tags: ["lean-4", "formal-verification", "comparative-philosophy-of-logic", "textual-criticism", "hadith-authentication", "deontic-logic"]
+tags: ["lean-4", "formal-verification", "comparative-philosophy-of-logic", "textual-criticism", "hadith-authentication", "deontic-logic", "paraconsistent-logic", "navya-nyaya", "cognitive-security", "active-inference"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions*. Zenodo."
 doi: "10.5281/zenodo.25168404"
@@ -46,7 +46,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25168404
 - PDF SHA-256: 9a78768641a66a42db8fab42c1df76481cf5cb806c8bf7f975af641fcd1105d3
 - Pairing confidence: strong
-- Last checked: 2026-12-14T07:50:52Z
+- Last checked: 2026-12-15T13:39:44Z
 - Artifact DOI: 10.5281/zenodo.25168405
 
 ## Prerequisites

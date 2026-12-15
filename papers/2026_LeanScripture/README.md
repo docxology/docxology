@@ -74,7 +74,7 @@
 
 ## Keywords
 
-`Lean 4` · `formal verification` · `comparative philosophy of logic` · `textual criticism` · `hadith authentication` · `deontic logic`
+`Lean 4` · `formal verification` · `comparative philosophy of logic` · `textual criticism` · `hadith authentication` · `deontic logic` · `paraconsistent logic` · `Navya-Nyaya` · `cognitive security` · `active inference`
 
 ## Methods
 

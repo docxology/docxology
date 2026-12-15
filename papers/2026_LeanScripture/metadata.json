@@ -28,7 +28,11 @@
     "comparative philosophy of logic",
     "textual criticism",
     "hadith authentication",
-    "deontic logic"
+    "deontic logic",
+    "paraconsistent logic",
+    "Navya-Nyaya",
+    "cognitive security",
+    "active inference"
   ],
   "files": [
     {
@@ -69,7 +73,7 @@
     "github_release_mentions_doi",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-14T07:50:52Z",
+  "checked_at": "2026-12-15T13:39:44Z",
   "license": "Apache-2.0",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
   "related_software": [
