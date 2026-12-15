@@ -29,7 +29,7 @@ navigation aids, not research findings or measured completion times.
 `research_connections.py` ranks exact recorded method/keyword phrases,
 distinguishing contributors with their recorded roles and explicit software associations. Contributors appearing
 on more than half of the catalog do not distinguish recommendations. Domain-only
-fallbacks are labelled; known canonical aliases and equal DOIs cannot recommend
+fallbacks are labeled; known canonical aliases and equal DOIs cannot recommend
 one another. Metadata overlap is not a citation or scientific equivalence.
 
 The map records work/domain, byline and explicit associated-software edges with

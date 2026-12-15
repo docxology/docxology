@@ -59,7 +59,7 @@ def _porcelain_paths(repo_root: Path) -> list[str] | None:
     """Return every changed path from NUL-delimited porcelain output.
 
     Human-readable porcelain output quotes unusual filenames and changes the
-    shape of rename records.  Release evidence must not turn either behaviour
+    shape of rename records.  Release evidence must not turn either behavior
     into an accidental allow-list bypass, so use the documented NUL form and
     retain both sides of a rename/copy.
     """

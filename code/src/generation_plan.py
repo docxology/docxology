@@ -637,7 +637,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
     ),
     # DERIVED (always-run): start-here.html is hand-authored; the chain only
     # re-stamps its three generated counts (bibliography works, paper folders
-    # and catalogued artworks; ``--sync-counts``, idempotent and date-free) so
+    # and cataloged artworks; ``--sync-counts``, idempotent and date-free) so
     # a bibliography add, retirement or artwork resync no longer halts the
     # rebuild. The page is now written by the step, so it is not an input.
     GenerationStep(
@@ -1077,7 +1077,7 @@ EXCLUDED_OPERATIONS: tuple[ExcludedOperation, ...] = (
         "Review records applied, deferred, and rejected findings without automatically changing curated source.",
     ),
     ExcludedOperation(
-        "check_zenodo_uncatalogued.py",
+        "check_zenodo_uncataloged.py",
         "network/manual-review",
         "Live Zenodo discovery produces curation candidates requiring review.",
     ),

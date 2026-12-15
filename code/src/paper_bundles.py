@@ -1,4 +1,4 @@
-"""Compose deterministic social posting bundles for every catalogued work.
+"""Compose deterministic social posting bundles for every cataloged work.
 
 Each work with a paper folder gets a :class:`PaperBundle.v1` document beside
 its folder (or below ``social/`` when a folder is shared), a human-readable
@@ -621,11 +621,11 @@ def _neutral_sentence(title: str, work_type: str, domain_name: str) -> str:
     if type_label:
         sentence = f"{title_text} is a {type_label}{where}."
     else:
-        sentence = f"{title_text} is catalogued{where}."
+        sentence = f"{title_text} is cataloged{where}."
     cleaned = _sanitize_sentence(sentence)
     if cleaned:
         return cleaned
-    return f"This work is catalogued{where}."
+    return f"This work is cataloged{where}."
 
 
 def _word_boundary_excerpt(value: object, limit: int = 400) -> str:

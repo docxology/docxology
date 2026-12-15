@@ -75,9 +75,9 @@ this generated-page rule in
   and restore it on close. Single-video tiles retain native links. Mobile year
   jumps target visible filtered list entries and respect reduced motion; custom
   dialog surfaces and focus outlines also support forced colors.
-- Heading hierarchy: one `<h1>` per page, no skipped levels; all form controls labelled
+- Heading hierarchy: one `<h1>` per page, no skipped levels; all form controls labeled
 - Enforced by [`code/orchestrators/accessibility_audit.py`](../../code/orchestrators/accessibility_audit.py)
-  (`single_h1`, `no_heading_skips`, `form_controls_labelled`, skip-link, focus-visible,
+  (`single_h1`, `no_heading_skips`, `form_controls_labeled`, skip-link, focus-visible,
   reduced-motion, img-alt, button labels) — runs inside `validate_repo.py`
 
 ## Layout components
@@ -86,7 +86,7 @@ this generated-page rule in
   [`research-tools.css`](../../css/research-tools.css). The
   [research design contract](research-exploration.md) defines ordered reading rows,
   trail steps, bounded graph neighborhoods with complete list alternatives,
-  and labelled numerical controls. Native focus, 44px controls, wrapping and
+  and labeled numerical controls. Native focus, 44px controls, wrapping and
   document-owned scrolling apply at every breakpoint. See the
   [operation and source contract](../operations/research-tools.md).
 

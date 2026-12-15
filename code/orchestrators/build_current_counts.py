@@ -25,6 +25,7 @@ from docxology_tools.count_consistency import (  # noqa: E402
     parse_software_catalog_counts,
 )
 from docxology_tools.report_paths import latest_source_report, stable_generated_at  # noqa: E402
+from publication_pairing import current_pairing_report  # noqa: E402
 
 
 def _json(path: str) -> dict:
@@ -74,7 +75,9 @@ def collect_counts() -> dict:
         else {}
     )
     paired_payload = (
-        _json(str(paired_report.relative_to(REPO_ROOT))) if paired_report else {}
+        current_pairing_report(_json(str(paired_report.relative_to(REPO_ROOT))))
+        if paired_report
+        else {}
     )
     decision_payload = (
         json.loads(decision_path.read_text(encoding="utf-8"))

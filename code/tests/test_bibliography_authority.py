@@ -157,7 +157,7 @@ def test_bibliography_authors_are_inverted_person_names_for_the_owner(
     assert not bad, f"owner name not in 'Friedman, Given' form: {bad[:10]}"
 
 
-# ── Helper behaviour ────────────────────────────────────────────────────────
+# ── Helper behavior ────────────────────────────────────────────────────────
 
 
 def test_specific_methods_drops_domain_templates_and_keeps_curated_methods():

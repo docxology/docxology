@@ -212,7 +212,7 @@ def test_duplicate_singleton_metadata_is_blocked(tmp_path, field):
     assert f"duplicate_{field}" in build_report(tmp_path)["works"][0]["blockers"]
 
 
-def test_catalogued_doi_requires_nonempty_doi_tag(tmp_path):
+def test_cataloged_doi_requires_nonempty_doi_tag(tmp_path):
     fixture(tmp_path)
     dataset = tmp_path / "data/works.json"
     works = json.loads(dataset.read_text())

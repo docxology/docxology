@@ -406,7 +406,7 @@ def _claims() -> list[dict]:
             "confidence": "high",
             "verification_method": "GitHub REST API user profile response.",
             "maintenance_owner": "INTEGRATOR",
-            "caveat": "GitHub profile count includes forks and repositories not catalogued in SOFTWARE.md.",
+            "caveat": "GitHub profile count includes forks and repositories not cataloged in SOFTWARE.md.",
         },
         {
             "id": "aii-github-public-repos",
@@ -629,7 +629,7 @@ def _hydrate_claim_checks(*, enforce_stale_checks: bool = True) -> list[dict]:
     folder_count = payload_counts.get(
         "paper_folder_docs", _current_paper_folder_count()
     )
-    _, catalogued_aii = parse_software_catalog_counts()
+    _, cataloged_aii = parse_software_catalog_counts()
     counts_payload = (
         _current_counts_payload().get("counts", {}).get("github_inventory", {})
     )
@@ -695,7 +695,7 @@ def _hydrate_claim_checks(*, enforce_stale_checks: bool = True) -> list[dict]:
             claim_copy["verification_method"] = aii_texts["verification_method"]
             claim_copy["caveat"] = (
                 f"{aii_texts['caveat']} "
-                f"Local software catalog tracks {catalogued_aii} AII repositories with docxology contributions."
+                f"Local software catalog tracks {cataloged_aii} AII repositories with docxology contributions."
             )
         # Do not stamp claim_copy["checked_at"] with the export run's timestamp here:
         # every claim in _claims() already carries its own checked_at, set from when it

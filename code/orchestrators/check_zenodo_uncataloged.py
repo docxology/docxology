@@ -12,16 +12,16 @@ pairing scan's records instead (``--force`` lifts the same-day requirement).
 
 Two independent findings, not one:
 
-- ``uncatalogued``: neither the record's concept DOI nor its version-specific
+- ``uncataloged``: neither the record's concept DOI nor its version-specific
   DOI (``10.5281/zenodo.<record_id>``) appears anywhere in the bibliography --
   a candidate for review. Use the Zenodo-only path in
   docs/operations/publication-sync.md to decide how to represent the record.
   A software-type record (a GitHub-release archive) whose concept DOI is
   linked from the ``pages/SOFTWARE.md`` row of a repository whose ``[📄]``
   paper folder the bibliography already cites is that work's software
-  supplement: it is listed under ``software_catalogued`` and later releases
+  supplement: it is listed under ``software_cataloged`` and later releases
   under the same concept need no new entry. Any other record, including a
-  software-typed one from a row without a catalogued paper, stays uncatalogued.
+  software-typed one from a row without a cataloged paper, stays uncataloged.
   An exact accepted ``software-catalog`` review may instead classify one
   version as a supplemental source archive. Its upstream type is retained;
   frozen report bytes, the complete record and current catalog links must match.
@@ -82,10 +82,10 @@ from sync_paired_publications import (  # noqa: E402
     zenodo_records_from_payload,
 )
 
-OUT = dated_report_path("zenodo_uncatalogued", "json")
+OUT = dated_report_path("zenodo_uncataloged", "json")
 
 # Superseded Zenodo versions retained by the source registry but deliberately
-# not catalogued as new works. The current bibliography cites the replacement
+# not cataloged as new works. The current bibliography cites the replacement
 # concept/version for each; software-only and software-supplement records are
 # instead curated on pages/SOFTWARE.md (catalog row citing the concept DOI)
 # with no bibliography row. Keep this explicit so the freshness gate measures
@@ -96,13 +96,13 @@ KNOWN_STALE_RECORD_IDS = {
     "20804586",  # CogSecSkills v1; current row cites concept 21513316
     "19139090",  # Template/Reproducible duplicate of kept row #1
     "22666981",  # Software-only supplement to the CCD paper; paper row cites concept 10.5281/zenodo.19695259
-    "22817425",  # daf-jev software release archive; catalogued in SOFTWARE.md citing concept 10.5281/zenodo.22816187; no bibliography row (software-only record)
+    "22817425",  # daf-jev software release archive; cataloged in SOFTWARE.md citing concept 10.5281/zenodo.22816187; no bibliography row (software-only record)
     "22667290",  # EvoJump v0.5.2 canonical curated deposit per R80 (software-catalog acceptance); work represented by the software row and paper row #12 (concept 10.5281/zenodo.17229924)
     "22667291",  # EvoJump v0.5.2 GitHub-Zenodo automated integration archive per R81 (superseded); kept record is 22667290
-    "22760881",  # CCD software revision archive v2.6.0 (supplement to paper row #112, concept 10.5281/zenodo.19695259); code catalogued as cognitive_case_diagrams — same class as 22666981
+    "22760881",  # CCD software revision archive v2.6.0 (supplement to paper row #112, concept 10.5281/zenodo.19695259); code cataloged as cognitive_case_diagrams — same class as 22666981
     "24948911",  # docxology v2026.12.07 self-archive software release; excluded profile repo, intentionally no bibliography row.
-    "24636916",  # template_advanced_literature_review v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
-    "24625811",  # template_bioinformatics_project v0.1.0 software release archive; catalogued in SOFTWARE.md without a separate bibliography paper row.
+    "24636916",  # template_advanced_literature_review v0.1.0 software release archive; cataloged in SOFTWARE.md without a separate bibliography paper row.
+    "24625811",  # template_bioinformatics_project v0.1.0 software release archive; cataloged in SOFTWARE.md without a separate bibliography paper row.
     "24638642",  # thanks_for_nothing v0.11.1 GitHub-Zenodo automated integration archive duplicating kept paper row #229 (concept 10.5281/zenodo.23402516).
     "25024480",  # Journal_Utilities "export-plaintext" software archive; SOFTWARE.md cites concept 10.5281/zenodo.7752714; standalone software with no bibliography paper row.
     "25071355",  # Active Computeference 1.0.0 software archive for paper #257; the source repository is private, so the public paper row remains canonical and no software-catalog row is inferred.
@@ -170,39 +170,39 @@ def bibliography_doi_set(repo_root: Path = REPO_ROOT) -> set[str]:
     return cited
 
 
-def _in_bibliography(record: ZenodoRecord, catalogued_dois: set[str]) -> bool:
-    return record.doi in catalogued_dois or version_doi(record) in catalogued_dois
+def _in_bibliography(record: ZenodoRecord, cataloged_dois: set[str]) -> bool:
+    return record.doi in cataloged_dois or version_doi(record) in cataloged_dois
 
 
-def software_catalogued_records(
+def software_cataloged_records(
     records: list[ZenodoRecord],
-    catalogued_dois: set[str],
+    cataloged_dois: set[str],
     software_dois: dict[str, dict[str, str]],
 ) -> list[ZenodoRecord]:
-    """Software records outside the bibliography that supplement a catalogued work's software row."""
+    """Software records outside the bibliography that supplement a cataloged work's software row."""
     return [
         record
         for record in records
         if record.record_id not in KNOWN_STALE_RECORD_IDS
         and not is_excluded_profile_software(record)
-        and not _in_bibliography(record, catalogued_dois)
+        and not _in_bibliography(record, cataloged_dois)
         and is_software_record(record)
         and record.doi.casefold() in software_dois
     ]
 
 
-def uncatalogued_records(
+def uncataloged_records(
     records: list[ZenodoRecord],
-    catalogued_dois: set[str],
+    cataloged_dois: set[str],
     software_dois: dict[str, dict[str, str]] | None = None,
     *,
     reviewed_archive_ids: set[str] | None = None,
 ) -> list[ZenodoRecord]:
-    """Records cited nowhere: not in the bibliography and not a software-catalogued archive."""
+    """Records cited nowhere: not in the bibliography and not a software-cataloged archive."""
     software_ids = {
         record.record_id
-        for record in software_catalogued_records(
-            records, catalogued_dois, software_dois or {}
+        for record in software_cataloged_records(
+            records, cataloged_dois, software_dois or {}
         )
     }
     return [
@@ -210,7 +210,7 @@ def uncatalogued_records(
         for record in records
         if record.record_id not in KNOWN_STALE_RECORD_IDS
         and not is_excluded_profile_software(record)
-        and not _in_bibliography(record, catalogued_dois)
+        and not _in_bibliography(record, cataloged_dois)
         and record.record_id not in software_ids
         and record.record_id not in (reviewed_archive_ids or set())
     ]
@@ -287,7 +287,7 @@ def reviewed_source_archives(
     records: list[ZenodoRecord],
     software_dois: dict[str, dict[str, str]],
     *,
-    catalogued_dois: set[str] | None = None,
+    cataloged_dois: set[str] | None = None,
 ) -> tuple[list[dict], list[dict]]:
     """Resolve only exact accepted source-archive reviews, preserving API types.
 
@@ -297,8 +297,8 @@ def reviewed_source_archives(
     Historical decisions outside this observation, and records already covered
     by ordinary catalog rules, do not require an exception or create drift.
     """
-    catalogued = bibliography_doi_set(repo_root) if catalogued_dois is None else catalogued_dois
-    active = uncatalogued_records(records, catalogued, software_dois)
+    cataloged = bibliography_doi_set(repo_root) if cataloged_dois is None else cataloged_dois
+    active = uncataloged_records(records, cataloged, software_dois)
     if not active:
         return [], []
     ledger_path = repo_root / "data/paired-publication-decisions.json"
@@ -346,7 +346,7 @@ def reviewed_source_archives(
                 record = by_id[record_id]
                 catalog = software_dois.get(record.doi.casefold())
                 if not catalog or group.get("folder") != catalog["paper_folder"]:
-                    raise ValueError("review no longer matches a catalogued paper/software link")
+                    raise ValueError("review no longer matches a cataloged paper/software link")
                 repository, tag = release_identity_from_url(fingerprint[1])
                 if repository.casefold() != fingerprint[3] or tag != fingerprint[5]:
                     raise ValueError("reviewed repository/tag differs from its release URL")
@@ -417,7 +417,7 @@ def reviewed_source_archives(
 
 
 def non_canonical_doi_records(
-    records: list[ZenodoRecord], catalogued_dois: set[str]
+    records: list[ZenodoRecord], cataloged_dois: set[str]
 ) -> list[ZenodoRecord]:
     """All records cited only by their version DOI, not their concept DOI.
 
@@ -431,13 +431,13 @@ def non_canonical_doi_records(
         if record.doi
         and version_doi(record)
         and record.doi != version_doi(record)
-        and record.doi not in catalogued_dois
-        and version_doi(record) in catalogued_dois
+        and record.doi not in cataloged_dois
+        and version_doi(record) in cataloged_dois
     ]
 
 
 def approved_version_specific_doi_exceptions(
-    records: list[ZenodoRecord], catalogued_dois: set[str]
+    records: list[ZenodoRecord], cataloged_dois: set[str]
 ) -> tuple[list[dict[str, str]], list[dict[str, object]]]:
     """Return explicitly approved exception rows and any identity drift.
 
@@ -464,7 +464,7 @@ def approved_version_specific_doi_exceptions(
             continue
 
         observed_version_doi = version_doi(record)
-        version_only = record in non_canonical_doi_records([record], catalogued_dois)
+        version_only = record in non_canonical_doi_records([record], cataloged_dois)
         observed = {
             "record_id": record.record_id,
             "title": record.title,
@@ -515,22 +515,22 @@ def build_report(
         records, warnings = fetch_zenodo_records()
     else:
         warnings = []
-    catalogued = bibliography_doi_set(repo_root)
+    cataloged = bibliography_doi_set(repo_root)
     software_dois = software_catalog_dois(repo_root)
-    software_catalogued = software_catalogued_records(
-        records, catalogued, software_dois
+    software_cataloged = software_cataloged_records(
+        records, cataloged, software_dois
     )
-    archive_observations = uncatalogued_records(records, catalogued, software_dois)
+    archive_observations = uncataloged_records(records, cataloged, software_dois)
     reviewed_archives, archive_drift = reviewed_source_archives(
-        repo_root, archive_observations, software_dois, catalogued_dois=catalogued
+        repo_root, archive_observations, software_dois, cataloged_dois=cataloged
     )
-    missing = uncatalogued_records(
-        records, catalogued, software_dois,
+    missing = uncataloged_records(
+        records, cataloged, software_dois,
         reviewed_archive_ids={item["record_id"] for item in reviewed_archives},
     )
-    version_only = non_canonical_doi_records(records, catalogued)
+    version_only = non_canonical_doi_records(records, cataloged)
     approved_exceptions, exception_drift = approved_version_specific_doi_exceptions(
-        records, catalogued
+        records, cataloged
     )
     approved_record_ids = {item["record_id"] for item in approved_exceptions}
     non_canonical = [
@@ -543,9 +543,9 @@ def build_report(
             "mode": records_source,
             "source_report": records_source_report,
         },
-        "bibliography_dois": len(catalogued),
-        "uncatalogued_count": len(missing),
-        "software_catalogued_count": len(software_catalogued),
+        "bibliography_dois": len(cataloged),
+        "uncataloged_count": len(missing),
+        "software_cataloged_count": len(software_cataloged),
         "reviewed_source_archive_count": len(reviewed_archives),
         "reviewed_source_archive_context": {
             "schema_version": 1,
@@ -558,7 +558,7 @@ def build_report(
         "approved_version_specific_doi_exception_count": len(approved_exceptions),
         "version_specific_doi_exception_drift_count": len(exception_drift),
         "warnings": warnings,
-        "uncatalogued": [
+        "uncataloged": [
             {
                 "record_id": record.record_id,
                 "doi": record.doi,
@@ -568,14 +568,14 @@ def build_report(
             }
             for record in missing
         ],
-        "software_catalogued": [
+        "software_cataloged": [
             {
                 "record_id": record.record_id,
                 "concept_doi": record.doi,
                 "title": record.title,
                 **software_dois[record.doi.casefold()],
             }
-            for record in software_catalogued
+            for record in software_cataloged
         ],
         "non_canonical_doi": [
             {
@@ -614,19 +614,19 @@ def check_report(
     report_path: Path | None = None, *, repo_root: Path = REPO_ROOT
 ) -> list[str]:
     """Check reports; new manual grants re-resolve their saved observation context."""
-    path = report_path or latest_report("zenodo_uncatalogued_*.json", required=False)
+    path = report_path or latest_report("zenodo_uncataloged_*.json", required=False)
     if path is None:
         return [
-            "no zenodo_uncatalogued report found -- run this script without --check first"
+            "no zenodo_uncataloged report found -- run this script without --check first"
         ]
     payload = json.loads(path.read_text(encoding="utf-8"))
     problems = []
     if payload.get("warnings"):
         problems.append(f"API warnings present: {payload['warnings']}")
-    count = payload.get("uncatalogued_count", 0)
+    count = payload.get("uncataloged_count", 0)
     if count:
         titles = ", ".join(
-            item["title"] for item in payload.get("uncatalogued", [])[:5]
+            item["title"] for item in payload.get("uncataloged", [])[:5]
         )
         problems.append(f"{count} Zenodo record(s) not in the bibliography: {titles}")
     non_canonical_count = payload.get("non_canonical_doi_count", 0)
@@ -692,15 +692,15 @@ def check_report(
                 if not isinstance(item, dict):
                     raise ValueError("malformed saved archive observation")
                 records.append(zenodo_record_from_payload(item))
-            catalogued = bibliography_doi_set(repo_root)
+            cataloged = bibliography_doi_set(repo_root)
             software_dois = software_catalog_dois(repo_root)
             current, drift = reviewed_source_archives(
-                repo_root, records, software_dois, catalogued_dois=catalogued
+                repo_root, records, software_dois, cataloged_dois=cataloged
             )
             if drift or current != archived:
                 problems.append("Reviewed source archive evidence no longer matches its approval/source/catalog")
-            if uncatalogued_records(
-                records, catalogued, software_dois,
+            if uncataloged_records(
+                records, cataloged, software_dois,
                 reviewed_archive_ids={item["record_id"] for item in current},
             ):
                 problems.append("Reviewed source archive observation context contains unrepresented records")
@@ -755,7 +755,7 @@ def main() -> int:
         action="store_true",
         help=(
             "Validate the latest report only (no network call); exit 1 for API warnings, "
-            "uncatalogued records, unresolved DOI-role drift, or changed approved exceptions"
+            "uncataloged records, unresolved DOI-role drift, or changed approved exceptions"
         ),
     )
     parser.add_argument(
@@ -779,7 +779,7 @@ def main() -> int:
             for problem in problems:
                 print(problem)
             return 1
-        print("checked zenodo_uncatalogued report: 0 uncatalogued records")
+        print("checked zenodo_uncataloged report: 0 uncataloged records")
         return 0
 
     if args.records_from:
@@ -794,7 +794,7 @@ def main() -> int:
     else:
         out = write_report()
     report = json.loads(out.read_text(encoding="utf-8"))
-    count = report["uncatalogued_count"]
+    count = report["uncataloged_count"]
     non_canonical_count = report["non_canonical_doi_count"]
     approved_exception_count = report["approved_version_specific_doi_exception_count"]
     exception_drift_count = report["version_specific_doi_exception_drift_count"]
@@ -802,23 +802,23 @@ def main() -> int:
         print(
             f"wrote {out.relative_to(REPO_ROOT)}: {count} record(s) not yet in the bibliography"
         )
-        for item in report["uncatalogued"]:
+        for item in report["uncataloged"]:
             print(f"  {item['record_id']}  {item['doi']}  {item['title']}")
         print(
             "Review candidates using docs/operations/publication-sync.md#zenodo-only-publications."
         )
     elif report["reviewed_source_archive_drift_count"]:
         print(
-            f"wrote {out.relative_to(REPO_ROOT)}: 0 uncatalogued records; "
+            f"wrote {out.relative_to(REPO_ROOT)}: 0 uncataloged records; "
             "reviewed source archive evidence requires attention"
         )
     else:
         print(
-            f"wrote {out.relative_to(REPO_ROOT)}: 0 uncatalogued records (bibliography is caught up)"
+            f"wrote {out.relative_to(REPO_ROOT)}: 0 uncataloged records (bibliography is caught up)"
         )
-    for item in report["software_catalogued"]:
+    for item in report["software_cataloged"]:
         print(
-            f"  software-catalogued: {item['record_id']}  {item['concept_doi']}  via the {item['software_row']} row (supplements {item['paper_folder']})  {item['title']}"
+            f"  software-cataloged: {item['record_id']}  {item['concept_doi']}  via the {item['software_row']} row (supplements {item['paper_folder']})  {item['title']}"
         )
     for item in report["reviewed_source_archives"]:
         print(

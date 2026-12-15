@@ -91,7 +91,7 @@ def _is_zenodo_url(url: str) -> bool:
 
 
 def zenodo_url(description_raw: str) -> str:
-    """Return a catalog's canonical Zenodo citation link when one is labelled.
+    """Return a catalog's canonical Zenodo citation link when one is labeled.
 
     A software row can intentionally contain both a citation DOI and a
     version-specific artifact DOI.  The generic exported ``zenodo_url`` field represents the citation identity, so an explicit
@@ -115,10 +115,10 @@ def zenodo_url(description_raw: str) -> str:
 
 
 def software_archive_url(description_raw: str) -> str:
-    """Select explicitly labelled software identity for SoftwareSourceCode.
+    """Select explicitly labeled software identity for SoftwareSourceCode.
 
     Citation consumers keep zenodo_url's established paper-citation priority.
-    A labelled linked-paper citation is not software identity. Otherwise,
+    A labeled linked-paper citation is not software identity. Otherwise,
     without an explicit software archive/DOI label, retain the legacy fallback.
     """
     for label, url in MARKDOWN_LINK_RE.findall(description_raw):
@@ -197,13 +197,13 @@ def _doi_role_label_errors_for_row(row: SoftwareRow, repo_root: Path) -> list[st
             label
         ):
             errors.append(
-                f"{row.name}: canonical DOI link {canonical} must be labelled citation or canonical"
+                f"{row.name}: canonical DOI link {canonical} must be labeled citation or canonical"
             )
         if doi.casefold() == artifact.casefold() and not ARTIFACT_DOI_LABEL_RE.search(
             label
         ):
             errors.append(
-                f"{row.name}: artifact DOI link {artifact} must be labelled artifact, version, or download"
+                f"{row.name}: artifact DOI link {artifact} must be labeled artifact, version, or download"
             )
     if zenodo_links and not canonical_links:
         errors.append(
@@ -346,7 +346,7 @@ def software_rows_to_dict(row: SoftwareRow) -> dict:
 def software_catalog_dois(
     repo_root: Path = DEFAULT_SOFTWARE_PATH.parents[1],
 ) -> dict[str, dict[str, str]]:
-    """Map Zenodo DOIs linked from software rows that supplement a catalogued work.
+    """Map Zenodo DOIs linked from software rows that supplement a cataloged work.
 
     Keys are casefolded DOIs; values name the row and its paper folder. Only a
     row whose ``[📄]`` paper folder a bibliography row cites qualifies: Zenodo

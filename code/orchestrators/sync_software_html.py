@@ -271,7 +271,7 @@ def render_docx_footer(docx_count: int) -> str:
     return (
         f'        <p class="text-center mt-2">'
         f'<a href="https://github.com/docxology" class="filter-btn">'
-        f"View {docx_count} catalogued owned repositories on GitHub</a> "
+        f"View {docx_count} cataloged owned repositories on GitHub</a> "
         f'<a href="repositories.html" class="filter-btn">Search full generated inventory</a></p>'
     )
 
@@ -382,7 +382,7 @@ def replace_head_meta(
     )
     hero = (
         f"Open-Source Repositories • Python, Rust, Go, TypeScript, Julia<br>"
-        f"{docx_count} owned repositories, {aii_count} catalogued AII contributions, "
+        f"{docx_count} owned repositories, {aii_count} cataloged AII contributions, "
         f"and {public_phrase}."
     )
     html_text = re.sub(
@@ -401,7 +401,7 @@ def _assert_html_summary(
         raise SystemExit(
             f"software.html missing owned repository summary for {docx_count}"
         )
-    if f"{aii_count} catalogued" not in html_text:
+    if f"{aii_count} cataloged" not in html_text:
         raise SystemExit(f"software.html missing AII catalog summary for {aii_count}")
     if f"{docx_count + aii_count} repos" in html_text:
         raise SystemExit("software.html contains unexpected hardcoded summary format")

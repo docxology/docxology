@@ -28,7 +28,7 @@ def terms(enrichment: dict, field: str) -> dict[str, str]:
 def related_catalog(
     works: list[dict], enrichments: dict[str, dict], repositories: dict[str, str]
 ) -> dict[str, list[dict]]:
-    """Rank metadata overlap, with a labelled domain-only fallback.
+    """Rank metadata overlap, with a labeled domain-only fallback.
 
     Very common authors do not distinguish recommendations. Exact recorded
     phrases are used instead of fuzzy semantic or scientific inference.

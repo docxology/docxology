@@ -1312,7 +1312,7 @@ def test_load_cached_scan_payload_refuses_payload_without_records(tmp_path: Path
 
 
 @pytest.mark.parametrize("resource_type", [{"type": "software"}, {"id": "software"}])
-def test_catalogued_software_supplement_is_not_applied_as_new_work(
+def test_cataloged_software_supplement_is_not_applied_as_new_work(
     tmp_path: Path, resource_type
 ):
     _write_minimal_repo(tmp_path)
@@ -1333,7 +1333,7 @@ def test_catalogued_software_supplement_is_not_applied_as_new_work(
         {"classification_cache": classification_cache_payload([], repo_root=tmp_path)}
     )
     actions = build_sync_actions([pair], repo_root=tmp_path, cache=cache)
-    assert actions[0].action_type == "software_catalogued"
+    assert actions[0].action_type == "software_cataloged"
     assert actions[0].folder == "2026_Existing"
     assert ordered_apply_pairs(actions, [pair]) == []
     # New versions share the linked concept DOI and remain supplements.
@@ -1342,7 +1342,7 @@ def test_catalogued_software_supplement_is_not_applied_as_new_work(
     )
     assert (
         build_sync_actions([newer], repo_root=tmp_path)[0].action_type
-        == "software_catalogued"
+        == "software_cataloged"
     )
     # A paper cannot disappear because its DOI is also linked by a software row.
     publication = replace(
@@ -1372,7 +1372,7 @@ def test_catalogued_software_supplement_is_not_applied_as_new_work(
         "[Zenodo](https://doi.org/10.5281/zenodo.20990001) · [📄](../papers/2026_Uncited/)",
     ],
 )
-def test_software_methods_pdf_without_catalogued_supplement_stays_new(
+def test_software_methods_pdf_without_cataloged_supplement_stays_new(
     tmp_path: Path, description
 ):
     _write_minimal_repo(tmp_path)

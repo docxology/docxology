@@ -1,4 +1,4 @@
-"""Tests for the Zenodo-uncatalogued diff check."""
+"""Tests for the Zenodo-uncataloged diff check."""
 
 from __future__ import annotations
 
@@ -17,13 +17,13 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
 from docxology_tools.publication_pairing import ZenodoRecord  # noqa: E402
 from docxology_tools.report_paths import generated_timestamp  # noqa: E402
 from sync_paired_publications import zenodo_record_from_payload  # noqa: E402
-from check_zenodo_uncatalogued import (  # noqa: E402
+from check_zenodo_uncataloged import (  # noqa: E402
     approved_version_specific_doi_exceptions,
     build_report,
     check_report,
     load_cached_records,
     non_canonical_doi_records,
-    uncatalogued_records,
+    uncataloged_records,
     version_doi,
 )
 
@@ -55,31 +55,31 @@ def test_version_doi_derives_from_record_id():
     assert version_doi(record) == "10.5281/zenodo.21298895"
 
 
-def test_uncatalogued_records_returns_empty_when_concept_doi_present():
-    records = [_record("111", "10.5281/zenodo.111", "Catalogued Paper")]
-    catalogued = {"10.5281/zenodo.111"}
-    assert uncatalogued_records(records, catalogued) == []
+def test_uncataloged_records_returns_empty_when_concept_doi_present():
+    records = [_record("111", "10.5281/zenodo.111", "Cataloged Paper")]
+    cataloged = {"10.5281/zenodo.111"}
+    assert uncataloged_records(records, cataloged) == []
 
 
-def test_uncatalogued_records_returns_empty_when_only_version_doi_present():
+def test_uncataloged_records_returns_empty_when_only_version_doi_present():
     # add_zenodo_only.py's known drift: bibliography stores the version DOI
-    # (record_id-derived), not the concept DOI -- still catalogued, just non-canonical.
+    # (record_id-derived), not the concept DOI -- still cataloged, just non-canonical.
     records = [
         _record(
             "21298895", "10.5281/zenodo.21298894", "Reproducible Literature Synthesis"
         )
     ]
-    catalogued = {"10.5281/zenodo.21298895"}
-    assert uncatalogued_records(records, catalogued) == []
+    cataloged = {"10.5281/zenodo.21298895"}
+    assert uncataloged_records(records, cataloged) == []
 
 
-def test_uncatalogued_records_surfaces_record_with_neither_doi_cited():
+def test_uncataloged_records_surfaces_record_with_neither_doi_cited():
     records = [
-        _record("111", "10.5281/zenodo.111", "Catalogued Paper"),
-        _record("999", "10.5281/zenodo.999", "Brand New Uncatalogued Paper"),
+        _record("111", "10.5281/zenodo.111", "Cataloged Paper"),
+        _record("999", "10.5281/zenodo.999", "Brand New Uncataloged Paper"),
     ]
-    catalogued = {"10.5281/zenodo.111"}
-    missing = uncatalogued_records(records, catalogued)
+    cataloged = {"10.5281/zenodo.111"}
+    missing = uncataloged_records(records, cataloged)
     assert len(missing) == 1
     assert missing[0].record_id == "999"
 
@@ -90,23 +90,23 @@ def test_non_canonical_doi_records_flags_version_only_citation():
             "21298895", "10.5281/zenodo.21298894", "Reproducible Literature Synthesis"
         )
     ]
-    catalogued = {"10.5281/zenodo.21298895"}
-    flagged = non_canonical_doi_records(records, catalogued)
+    cataloged = {"10.5281/zenodo.21298895"}
+    flagged = non_canonical_doi_records(records, cataloged)
     assert len(flagged) == 1
     assert flagged[0].record_id == "21298895"
 
 
 def test_non_canonical_doi_records_empty_when_concept_doi_is_canonical():
-    records = [_record("111", "10.5281/zenodo.111", "Catalogued Paper")]
-    catalogued = {"10.5281/zenodo.111"}
-    assert non_canonical_doi_records(records, catalogued) == []
+    records = [_record("111", "10.5281/zenodo.111", "Cataloged Paper")]
+    cataloged = {"10.5281/zenodo.111"}
+    assert non_canonical_doi_records(records, cataloged) == []
 
 
 def test_non_canonical_doi_records_surfaces_distinct_aii_yearly_snapshot_for_review():
     records = [_record("17982447", "10.5281/zenodo.14108991", "AII Ecosystem v3")]
-    catalogued = {"10.5281/zenodo.17982447"}
+    cataloged = {"10.5281/zenodo.17982447"}
 
-    flagged = non_canonical_doi_records(records, catalogued)
+    flagged = non_canonical_doi_records(records, cataloged)
     assert [record.record_id for record in flagged] == ["17982447"]
 
 
@@ -123,9 +123,9 @@ def test_approved_version_specific_doi_exception_is_emitted_with_asserted_identi
             "On Time",
         ),
     ]
-    catalogued = {"10.5281/zenodo.17982447", "10.5281/zenodo.15168382"}
+    cataloged = {"10.5281/zenodo.17982447", "10.5281/zenodo.15168382"}
 
-    approved, drift = approved_version_specific_doi_exceptions(records, catalogued)
+    approved, drift = approved_version_specific_doi_exceptions(records, cataloged)
 
     assert drift == []
     assert approved == [
@@ -161,9 +161,9 @@ def test_approved_version_specific_doi_exception_fails_closed_on_identity_drift(
             "The Active Inference Institute & Active Inference Ecosystem",
         )
     ]
-    catalogued = {"10.5281/zenodo.17982447"}
+    cataloged = {"10.5281/zenodo.17982447"}
 
-    approved, drift = approved_version_specific_doi_exceptions(records, catalogued)
+    approved, drift = approved_version_specific_doi_exceptions(records, cataloged)
 
     assert approved == []
     assert drift[0]["record_id"] == "17982447"
@@ -173,13 +173,13 @@ def test_approved_version_specific_doi_exception_fails_closed_on_identity_drift(
 def test_check_report_fails_closed_for_unreviewed_version_doi_and_exception_drift(
     tmp_path: Path,
 ):
-    report = tmp_path / "zenodo_uncatalogued_2026-08-26.json"
+    report = tmp_path / "zenodo_uncataloged_2026-08-26.json"
     report.write_text(
         json.dumps(
             {
                 "warnings": [],
-                "uncatalogued_count": 0,
-                "uncatalogued": [],
+                "uncataloged_count": 0,
+                "uncataloged": [],
                 "non_canonical_doi_count": 1,
                 "non_canonical_doi": [{"title": "Unexpected version DOI"}],
                 "version_specific_doi_exception_drift_count": 1,
@@ -197,10 +197,10 @@ def test_check_report_fails_closed_for_unreviewed_version_doi_and_exception_drif
     ]
 
 
-def test_non_canonical_doi_records_empty_when_totally_uncatalogued():
+def test_non_canonical_doi_records_empty_when_totally_uncataloged():
     records = [_record("999", "10.5281/zenodo.999", "Brand New Paper")]
-    catalogued: set[str] = set()
-    assert non_canonical_doi_records(records, catalogued) == []
+    cataloged: set[str] = set()
+    assert non_canonical_doi_records(records, cataloged) == []
 
 
 def _pairing_report_payload(
@@ -263,10 +263,10 @@ def test_build_report_uses_injected_records_without_network(
     def _explode():
         raise AssertionError("live fetch must not run when records are injected")
 
-    monkeypatch.setattr("check_zenodo_uncatalogued.fetch_zenodo_records", _explode)
+    monkeypatch.setattr("check_zenodo_uncataloged.fetch_zenodo_records", _explode)
     record = _record("999", "10.5281/zenodo.999", "Brand New Paper")
     report = build_report(tmp_path, records=[record], records_source="cached")
-    assert report["uncatalogued_count"] == 1
+    assert report["uncataloged_count"] == 1
     assert report["zenodo_records_fetched"] == 1
     assert report["warnings"] == []
     assert report["zenodo_records_source"] == {"mode": "cached", "source_report": None}
@@ -276,12 +276,12 @@ _SOFTWARE = {"type": "software", "title": "Software"}
 
 
 def _software_repo(
-    tmp_path: Path, description: str, *, paper_catalogued: bool = True
+    tmp_path: Path, description: str, *, paper_cataloged: bool = True
 ) -> Path:
     """A minimal checkout: one software row linking paper folder 2026_Demo plus ``description``.
 
-    With ``paper_catalogued`` the bibliography cites that folder, so the row
-    belongs to an already catalogued work.
+    With ``paper_cataloged`` the bibliography cites that folder, so the row
+    belongs to an already cataloged work.
     """
     pages = tmp_path / "pages"
     pages.mkdir()
@@ -292,7 +292,7 @@ def _software_repo(
         f"| [demo](https://github.com/docxology/demo) | Demo · [📄](../papers/2026_Demo/) · {description} | Python | 0 | 2026 |\n",
         encoding="utf-8",
     )
-    folder = "2026_Demo" if paper_catalogued else "2026_Other"
+    folder = "2026_Demo" if paper_cataloged else "2026_Other"
     (pages / "BIBLIOGRAPHY.md").write_text(
         "| # | Year | D | Type | Title | Venue | Link | Docs | Authors |\n"
         "|---|---|---|---|---|---|---|---|---|\n"
@@ -303,9 +303,9 @@ def _software_repo(
     return tmp_path
 
 
-def _uncatalogued_problems(tmp_path: Path, report: dict) -> list[str]:
-    """``check_report``'s uncatalogued finding only; toy records also trip exception drift."""
-    path = tmp_path / "zenodo_uncatalogued_2026-10-07.json"
+def _uncataloged_problems(tmp_path: Path, report: dict) -> list[str]:
+    """``check_report``'s uncataloged finding only; toy records also trip exception drift."""
+    path = tmp_path / "zenodo_uncataloged_2026-10-07.json"
     path.write_text(json.dumps(report), encoding="utf-8")
     return [
         problem
@@ -314,7 +314,7 @@ def _uncatalogued_problems(tmp_path: Path, report: dict) -> list[str]:
     ]
 
 
-def test_software_archive_linked_by_concept_doi_is_software_catalogued(tmp_path: Path):
+def test_software_archive_linked_by_concept_doi_is_software_cataloged(tmp_path: Path):
     # A later release under the same concept (record 502) needs no new entry.
     root = _software_repo(
         tmp_path, "Demo · [Zenodo software archive](https://doi.org/10.5281/zenodo.500)"
@@ -324,24 +324,24 @@ def test_software_archive_linked_by_concept_doi_is_software_catalogued(tmp_path:
         _record("502", "10.5281/zenodo.500", "demo v2", _SOFTWARE),
     ]
     report = build_report(root, records=records, records_source="cached")
-    assert report["uncatalogued_count"] == 0
-    assert report["software_catalogued_count"] == 2
+    assert report["uncataloged_count"] == 0
+    assert report["software_cataloged_count"] == 2
     assert {
         (item["software_row"], item["paper_folder"])
-        for item in report["software_catalogued"]
+        for item in report["software_cataloged"]
     } == {("demo", "2026_Demo")}
-    assert _uncatalogued_problems(tmp_path, report) == []
+    assert _uncataloged_problems(tmp_path, report) == []
 
 
 def test_record_url_link_counts_like_a_resolver_link(tmp_path: Path):
     root = _software_repo(tmp_path, "Demo · [Zenodo](https://zenodo.org/records/500)")
     record = _record("501", "10.5281/zenodo.500", "demo", {"id": "software"})
     report = build_report(root, records=[record], records_source="cached")
-    assert report["uncatalogued_count"] == 0
-    assert report["software_catalogued_count"] == 1
+    assert report["uncataloged_count"] == 0
+    assert report["software_cataloged_count"] == 1
 
 
-def test_publication_linked_only_from_the_software_table_stays_uncatalogued(
+def test_publication_linked_only_from_the_software_table_stays_uncataloged(
     tmp_path: Path,
 ):
     # A paper needs a bibliography row; a software-catalog link cannot stand in for it.
@@ -353,14 +353,14 @@ def test_publication_linked_only_from_the_software_table_stays_uncatalogued(
         records=[_record("501", "10.5281/zenodo.500", "A Paper")],
         records_source="cached",
     )
-    assert report["uncatalogued_count"] == 1
-    assert report["software_catalogued_count"] == 0
-    assert _uncatalogued_problems(tmp_path, report) == [
+    assert report["uncataloged_count"] == 1
+    assert report["software_cataloged_count"] == 0
+    assert _uncataloged_problems(tmp_path, report) == [
         "1 Zenodo record(s) not in the bibliography: A Paper"
     ]
 
 
-def test_software_archive_of_an_unlinked_concept_stays_uncatalogued(tmp_path: Path):
+def test_software_archive_of_an_unlinked_concept_stays_uncataloged(tmp_path: Path):
     # The concept DOI identifies the archive; a link to some other record does not.
     root = _software_repo(
         tmp_path, "Demo · [Zenodo](https://doi.org/10.5281/zenodo.501)"
@@ -370,28 +370,28 @@ def test_software_archive_of_an_unlinked_concept_stays_uncatalogued(tmp_path: Pa
         records=[_record("777", "10.5281/zenodo.776", "other", _SOFTWARE)],
         records_source="cached",
     )
-    assert report["uncatalogued_count"] == 1
-    assert report["software_catalogued"] == []
+    assert report["uncataloged_count"] == 1
+    assert report["software_cataloged"] == []
 
 
-def test_software_typed_archive_of_an_uncatalogued_paper_stays_uncatalogued(
+def test_software_typed_archive_of_an_uncataloged_paper_stays_uncataloged(
     tmp_path: Path,
 ):
     # Zenodo types many paper repositories' release archives as software; a
     # software link must not hide one whose paper the bibliography lacks.
     root = _software_repo(
-        tmp_path, "[Zenodo](https://doi.org/10.5281/zenodo.500)", paper_catalogued=False
+        tmp_path, "[Zenodo](https://doi.org/10.5281/zenodo.500)", paper_cataloged=False
     )
     report = build_report(
         root,
         records=[_record("501", "10.5281/zenodo.500", "A New Paper", _SOFTWARE)],
         records_source="cached",
     )
-    assert report["uncatalogued_count"] == 1
-    assert report["software_catalogued"] == []
+    assert report["uncataloged_count"] == 1
+    assert report["software_cataloged"] == []
 
 
-def test_software_row_without_a_paper_folder_does_not_catalogue_archives(
+def test_software_row_without_a_paper_folder_does_not_catalog_archives(
     tmp_path: Path,
 ):
     root = _software_repo(tmp_path, "unused")
@@ -405,21 +405,21 @@ def test_software_row_without_a_paper_folder_does_not_catalogue_archives(
         records=[_record("501", "10.5281/zenodo.500", "tool", _SOFTWARE)],
         records_source="cached",
     )
-    assert report["uncatalogued_count"] == 1
+    assert report["uncataloged_count"] == 1
 
 
-def test_uncatalogued_records_without_a_software_catalog_is_unchanged():
+def test_uncataloged_records_without_a_software_catalog_is_unchanged():
     record = _record("501", "10.5281/zenodo.500", "demo", _SOFTWARE)
-    assert uncatalogued_records([record], set()) == [record]
+    assert uncataloged_records([record], set()) == [record]
 
 
 def test_excluded_profile_software_concept_is_ignored(tmp_path: Path):
     root = _software_repo(tmp_path, "unused")
     record = _record("99999999", "10.5281/zenodo.24948910", "docxology", _SOFTWARE)
     report = build_report(root, records=[record], records_source="cached")
-    assert report["uncatalogued_count"] == 0
-    assert report["software_catalogued"] == []
+    assert report["uncataloged_count"] == 0
+    assert report["software_cataloged"] == []
     # A non-software publication record under an unexpected concept stays visible.
     pub_record = _record("99999998", "10.5281/zenodo.24948910", "Paper")
     pub_report = build_report(root, records=[pub_record], records_source="cached")
-    assert pub_report["uncatalogued_count"] == 1
+    assert pub_report["uncataloged_count"] == 1

@@ -15,7 +15,7 @@ font download, framework, icon library, or animation runtime. Tool spacing is
 ## Layout and components
 
 The document owns scrolling. A constrained editorial introduction precedes
-labelled controls and the working area. Responsive grids use `minmax(0, 1fr)`;
+labeled controls and the working area. Responsive grids use `minmax(0, 1fr)`;
 at narrow widths they become one column. Long identifiers and titles wrap.
 Collections use numbered reading-order rows, explicit move buttons, and a
 neutral surface for selection. Trails use ordered steps with learning goals,

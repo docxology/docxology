@@ -62,6 +62,7 @@ from docxology_tools.publication_pairing import (  # noqa: E402
 )
 
 from docxology_tools.publication_pairing import is_software_record  # noqa: E402
+from docxology_tools.publication_pairing import current_pairing_report  # noqa: E402
 from docxology_tools.software_table import software_catalog_dois  # noqa: E402
 from docxology_tools.zenodo_pagination import fetch_zenodo_search  # noqa: E402
 from docxology_tools.biblio_table import bibliography_rows_from_lines  # noqa: E402
@@ -970,7 +971,7 @@ def build_sync_actions(
             reason = (
                 "repository exclusion policy marks "
                 f"{pair.github_repo} as {excluded_repositories[pair.github_repo.casefold()]}; "
-                "review any new publication evidence before cataloguing"
+                "review any new publication evidence before cataloging"
             )
         elif pair.confidence != "strong":
             action_type = "needs_review"
@@ -985,7 +986,7 @@ def build_sync_actions(
             action_type = "update_existing"
             reason = "same title and GitHub repository already exist; update Zenodo version metadata"
         elif is_software_record(pair.record) and pair.doi.casefold() in software_dois:
-            action_type = "software_catalogued"
+            action_type = "software_cataloged"
             catalog = software_dois[pair.doi.casefold()]
             folder = catalog["paper_folder"]
             reason = (
@@ -1799,8 +1800,8 @@ def write_report(
             "zenodo_records": len(records),
             "pairs": len(pairs),
             "strong_pairs": sum(1 for pair in pairs if pair.confidence == "strong"),
-            "software_catalogued": sum(
-                1 for action in actions if action.action_type == "software_catalogued"
+            "software_cataloged": sum(
+                1 for action in actions if action.action_type == "software_cataloged"
             ),
             "already_reviewed": sum(
                 1 for action in actions if action.action_type == "already_reviewed"
@@ -1863,7 +1864,7 @@ def check_report(repo_root: Path = REPO_ROOT) -> None:
     path = latest_report(repo_root)
     if path is None:
         raise SystemExit("Missing paired publication report")
-    payload = json.loads(path.read_text(encoding="utf-8"))
+    payload = current_pairing_report(json.loads(path.read_text(encoding="utf-8")))
     if payload.get("source") != "GitHub Releases API + Zenodo Records API":
         raise SystemExit("Paired publication report has unexpected source")
     if "actions" not in payload or "pairs" not in payload or "counts" not in payload:
@@ -1897,7 +1898,7 @@ def check_report(repo_root: Path = REPO_ROOT) -> None:
         "update_existing",
         "needs_review",
         "already_reviewed",
-        "software_catalogued",
+        "software_cataloged",
     ):
         actual = sum(
             1
@@ -2254,7 +2255,7 @@ def main(argv: list[str] | None = None) -> int:
         f"{sum(1 for action in actions if action.action_type == 'update_existing')} updates, "
         f"{sum(1 for action in actions if action.action_type == 'needs_review')} needs review, "
         f"{sum(1 for action in actions if action.action_type == 'already_reviewed')} already reviewed, "
-        f"{sum(1 for action in actions if action.action_type == 'software_catalogued')} software catalogued"
+        f"{sum(1 for action in actions if action.action_type == 'software_cataloged')} software cataloged"
     )
     return 0
 

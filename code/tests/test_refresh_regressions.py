@@ -67,8 +67,8 @@ def test_indexnow_direct_execution_from_other_cwd(tmp_path):
     assert any((url.scheme, url.netloc, url.path) == ("https", "danielarifriedman.com", "/") for url in parsed)
 
 
-def test_prior_deposit_is_catalogued_without_adopting_related_citations(tmp_path):
-    from check_zenodo_uncatalogued import bibliography_doi_set
+def test_prior_deposit_is_cataloged_without_adopting_related_citations(tmp_path):
+    from check_zenodo_uncataloged import bibliography_doi_set
 
     pages = tmp_path / "pages"
     pages.mkdir()

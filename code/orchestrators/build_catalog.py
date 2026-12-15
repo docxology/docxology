@@ -149,7 +149,7 @@ def datasets() -> list[tuple[str, str, str, str]]:
             "software",
             "Software Catalog",
             "data/software.json",
-            f"{software_count} catalogued software repositories across docxology and AII contributions.",
+            f"{software_count} cataloged software repositories across docxology and AII contributions.",
         ),
         (
             "github-repositories",
@@ -299,7 +299,7 @@ def datasets() -> list[tuple[str, str, str, str]]:
             "repository-classification",
             "Repository Classification Queue",
             "data/repository-classification.json",
-            "Uncatalogued public GitHub repositories with fork/archive states and manual review provenance.",
+            "Uncataloged public GitHub repositories with fork/archive states and manual review provenance.",
         ),
         (
             "pages-artifact-manifest",

@@ -18,7 +18,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools import build_stamp  # noqa: E402
 
-# The label carries two labelled facts: the payload-anchored build (short SHA
+# The label carries two labeled facts: the payload-anchored build (short SHA
 # plus that commit's committer date) and the UTC instant this run generated the
 # page. The build prefix stays contiguous and first because
 # code/src/deploy_freshness.py:STAMP_RE parses the payload SHA from it.
@@ -50,7 +50,7 @@ def test_footer_build_stamp_html_shape():
     assert match, f"bad footer stamp html: {html!r}"
     sha, label = match.groups()
     build_part, separator, generated = label.partition(LABEL_SPLIT)
-    assert separator, f"label missing the labelled second fact: {label!r}"
+    assert separator, f"label missing the labeled second fact: {label!r}"
     # The binding is unchanged: the label embeds its own sha and committer date.
     _sha, stamp_date = build_stamp.build_stamp_info(REPO_ROOT)
     assert build_part == f"build {sha} {stamp_date}", label
@@ -62,8 +62,8 @@ def test_stamp_label_names_both_facts():
     label = build_stamp.build_stamp_text(REPO_ROOT)
     build_part, separator, generated = label.partition(LABEL_SPLIT)
     # Which payload the page describes, and when it was generated, are separate
-    # labelled values rather than one value standing in for the other.
-    assert separator, f"label missing the labelled second fact: {label!r}"
+    # labeled values rather than one value standing in for the other.
+    assert separator, f"label missing the labeled second fact: {label!r}"
     assert re.fullmatch(r"build [0-9a-f]{7,40} \d{4}-\d{2}-\d{2}", build_part), label
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", generated), label
     # The generated instant is a rendering fact, not the payload commit's date.
@@ -139,7 +139,7 @@ def _stamped_page(body: str, sha: str, generated: str = "2026-01-02T03:04:05Z") 
 
 
 def _legacy_stamped_page(body: str, sha: str) -> str:
-    """A page stamped before the label carried its second, labelled fact."""
+    """A page stamped before the label carried its second, labeled fact."""
     return f'<html><main>{body}</main><footer><p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/{sha}">build {sha} 2026-01-02</a></p></footer></html>'
 
 
@@ -150,7 +150,7 @@ def test_stamp_reuse_requires_complete_equal_content_and_preserves_href():
 
 
 def test_old_format_on_disk_stamp_is_not_reused():
-    """A label without the labelled second fact is upgraded, not preserved.
+    """A label without the labeled second fact is upgraded, not preserved.
 
     Reuse forgives a differing stamp *value*; it must not forgive a differing
     stamp *format*. Otherwise the new footer would converge only as pages

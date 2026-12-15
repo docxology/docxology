@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — Software catalog intake
+
+- Add *Lean Scripture*, a five-layer, axiom-audited Lean 4 formalization (work #262, DOI 10.5281/zenodo.25168404), with its paper page and software row.
+- Catalog 14 newly public repositories: EntoTech and 13 Active Inference Institute repositories, among them the GNN pipeline modules, the Active Inference skills collection and the Active Computeference manuscript repository. Record the media repository as site infrastructure rather than a catalog entry.
+- Use American spelling across the catalog's own pages, data fields and tools ("cataloged", "labeled", "normalize"). Quoted publication text, earlier changelog entries and dated reports keep their original wording.
+
 ## 2026-12-13 — Publication archive
 
 - Add EntoTech, An Agentic Energy and Information Ledger, Recognizing Mind Wandering, and the released exoplanet literature-review manuscript.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch authoritative co-author lists for every catalogued DOI.
+"""Fetch authoritative co-author lists for every cataloged DOI.
 
 `pages/BIBLIOGRAPHY.md` records one author per work (Daniel), so every derived
 surface — BibTeX, CSL-JSON, RIS, work pages, JSON-LD — understates authorship on
@@ -8,7 +8,7 @@ DOI's own registration agency and writes `data/work-authors.json`.
 
 Author lists are *never* inferred. Each DOI is resolved to its registration
 agency (https://doi.org/doiRA/<doi>), queried at that agency's API, and the
-returned record's title is compared against the catalogued title. A record whose
+returned record's title is compared against the cataloged title. A record whose
 title does not match is recorded as `title_mismatch` and contributes no authors:
 a mistyped or recycled DOI resolves to a real but unrelated paper, and silently
 adopting its author list would corrupt the bibliography in a way no downstream
@@ -75,9 +75,9 @@ USER_AGENT = (
     f"docxology-bibliography/1.0 (https://danielarifriedman.com/; mailto:{CONTACT})"
 )
 
-# A resolved record must look like the catalogued work before its authors are
+# A resolved record must look like the cataloged work before its authors are
 # trusted. Titles legitimately differ in punctuation, casing, subtitle handling
-# and trailing venue text, so compare normalised forms with a similarity floor
+# and trailing venue text, so compare normalized forms with a similarity floor
 # rather than demanding equality.
 TITLE_SIMILARITY_FLOOR = 0.80
 REQUEST_PAUSE_SECONDS = 0.2
@@ -103,7 +103,7 @@ def _get(url: str, accept: str = "application/json") -> tuple[int, bytes]:
 # genuine matches.
 _TAG = re.compile(r"<[^>]+>")
 
-# Ignored when measuring coverage: catalogued titles routinely drop these while
+# Ignored when measuring coverage: cataloged titles routinely drop these while
 # publisher titles keep them.
 _STOPWORDS = frozenset(
     "a an and as at by for from in into of on or the to with is are it its"
@@ -111,7 +111,7 @@ _STOPWORDS = frozenset(
 )
 
 
-def normalise_title(title: str) -> str:
+def normalize_title(title: str) -> str:
     text = html.unescape(_TAG.sub(" ", title or ""))
     folded = unicodedata.normalize("NFKD", text).casefold()
     return re.sub(r"[^a-z0-9]+", " ", folded).strip()
@@ -120,7 +120,7 @@ def normalise_title(title: str) -> str:
 def _stem(token: str) -> str:
     """Trim only unambiguous inflectional endings.
 
-    Catalogued and published titles differ by simple morphology ("trust
+    Cataloged and published titles differ by simple morphology ("trust
     systems" vs "trusted system"). Deliberately conservative — anything more
     aggressive starts collapsing distinct technical terms, which would weaken
     the guard this comparator exists to provide.
@@ -131,32 +131,32 @@ def _stem(token: str) -> str:
     return token
 
 
-def _significant_tokens(normalised: str) -> set[str]:
-    return {_stem(token) for token in normalised.split() if token not in _STOPWORDS}
+def _significant_tokens(normalized: str) -> set[str]:
+    return {_stem(token) for token in normalized.split() if token not in _STOPWORDS}
 
 
-def title_similarity(catalogued: str, resolved: str) -> float:
-    """Similarity in [0, 1] between a catalogued and a resolved title.
+def title_similarity(cataloged: str, resolved: str) -> float:
+    """Similarity in [0, 1] between a cataloged and a resolved title.
 
-    Catalogued titles are frequently shortened or reordered versions of the
+    Cataloged titles are frequently shortened or reordered versions of the
     published title ("The P3IF: Properties, Processes, and Perspectives
     Inter-Framework" for "The Properties, Processes, and Perspectives
     Inter-Framework (P3IF): Multiplexing…"). Sequence ratio punishes that
-    heavily, so also measure how much of the catalogued title the resolved title
+    heavily, so also measure how much of the cataloged title the resolved title
     actually covers, and take the stronger signal. An unrelated record still
     scores near zero on both.
     """
-    left, right = normalise_title(catalogued), normalise_title(resolved)
+    left, right = normalize_title(cataloged), normalize_title(resolved)
     if not left or not right:
         return 0.0
     if left in right or right in left:
         return 1.0
     ratio = SequenceMatcher(None, left, right).ratio()
-    catalogued_tokens = _significant_tokens(left)
-    if not catalogued_tokens:
+    cataloged_tokens = _significant_tokens(left)
+    if not cataloged_tokens:
         return ratio
-    covered = len(catalogued_tokens & _significant_tokens(right)) / len(
-        catalogued_tokens
+    covered = len(cataloged_tokens & _significant_tokens(right)) / len(
+        cataloged_tokens
     )
     return max(ratio, covered)
 
@@ -205,7 +205,7 @@ def fetch_crossref(doi: str) -> dict | None:
         given = (entry.get("given") or "").strip()
         record: dict[str, str]
         if not family and not given:
-            # Consortium/organisation authorship carries a literal `name`.
+            # Consortium/organization authorship carries a literal `name`.
             name = (entry.get("name") or "").strip()
             if not name:
                 continue
@@ -260,7 +260,7 @@ def fetch_datacite(doi: str, *, preserve_creator_labels: bool = False) -> dict |
 
 
 def resolve(
-    doi: str, catalogued_title: str, *, preserve_creator_labels: bool = False
+    doi: str, cataloged_title: str, *, preserve_creator_labels: bool = False
 ) -> dict:
     agency = registration_agency(doi)
     record: dict = {"registration_agency": agency}
@@ -283,7 +283,7 @@ def resolve(
         record["status"] = "not_found"
         return record
 
-    similarity = title_similarity(catalogued_title, resolved["title"])
+    similarity = title_similarity(cataloged_title, resolved["title"])
     record["resolved_title"] = resolved["title"]
     record["title_similarity"] = round(similarity, 4)
     if similarity < TITLE_SIMILARITY_FLOOR:
@@ -305,15 +305,15 @@ def load_works() -> list[dict]:
     return json.loads(WORKS.read_text(encoding="utf-8"))["works"]
 
 
-def normalise_person(author: dict) -> tuple[str, str]:
+def normalize_person(author: dict) -> tuple[str, str]:
     """Return (family, given), correcting only audited registry name aliases.
 
     Zenodo frequently deposits a creator as ``familyName: "Daniel Ari Friedman"``
     with no ``givenName``. Rendered verbatim that becomes an uninvertible
     "Daniel Ari Friedman" cell, which every export then treats as an
-    organisation (CSL ``literal``). ORCID establishes personhood, but does not
+    organization (CSL ``literal``). ORCID establishes personhood, but does not
     establish name order or whether a surname has several words. Only the
-    exact display-name/ORCID pairs audited in this catalogue are inverted;
+    exact display-name/ORCID pairs audited in this catalog are inverted;
     unknown names remain exactly as the registry recorded them.
     """
     family = (author.get("family") or "").strip()
@@ -338,7 +338,7 @@ AUDITED_DISPLAY_NAME_ALIASES: dict[tuple[str, str], tuple[str, str]] = {
 }
 
 
-# Registry records that mis-split the catalogue owner's own name, mapped to the
+# Registry records that mis-split the catalog owner's own name, mapped to the
 # correct (family, given). Explicit pairs only: the owner's name structure is
 # known, so this is a correction rather than an inference about anyone else.
 # Crossref 10.1016/j.cogsys.2023.02.005 (#46) deposits family "Ari Friedman".
@@ -350,7 +350,7 @@ OWNER_NAME_CORRECTIONS: dict[tuple[str, str], tuple[str, str]] = {
 def format_author(author: dict) -> str:
     if author.get("literal"):
         return author["literal"]
-    family, given = normalise_person(author)
+    family, given = normalize_person(author)
     return f"{family}, {given}".strip(", ") if given else family
 
 
@@ -950,7 +950,7 @@ def main() -> int:
     if args.only:
         target = [w for w in works if (w.get("doi") or "") == args.only]
         if not target:
-            print(f"no catalogued work with doi {args.only}", file=sys.stderr)
+            print(f"no cataloged work with doi {args.only}", file=sys.stderr)
             return 1
         print(
             json.dumps(
@@ -1065,7 +1065,7 @@ def main() -> int:
             ],
             "agency_lookup": "https://doi.org/doiRA/{doi}",
             "title_similarity_floor": TITLE_SIMILARITY_FLOOR,
-            "note": "Authors are adopted only from a record whose title matches the catalogued title; never inferred.",
+            "note": "Authors are adopted only from a record whose title matches the cataloged title; never inferred.",
         },
         "works": dict(sorted(resolved.items(), key=lambda item: item[1]["num"])),
     }
