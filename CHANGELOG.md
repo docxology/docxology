@@ -32,6 +32,13 @@
 - Add six curated software rows and update the Cascadian, Convergence, Domain Language, Entomological Law, OPH, Template, and Violet editions.
 - Raise the ordinary Pages artifact budget and release ceiling to 960 MiB while retaining the 930 MiB review warning; the projection remains below GitHub's documented 1 GB limit.
 
+## 2026-12-10 (`2026.12.09.6`) — Full Speed Ahead dossier and containing-work boundaries
+
+- Add `papers/2016_FullSpeedAheadCity/` for #156 *Full Speed Ahead*: Letter, *Ingenuity: NextGen's Vision*, 20 May 2016, volume 352 issue 6288, pages 886–889, with Crossref and *Science* metadata. No author list or abstract is exposed and the full text is access-controlled, so no individual responses are attributed.
+- Add `papers/2021_Disinforge/` for #157 as an explicit containing-work boundary: Crossref identifies the linked DOI as #158 *Defining events: 2020 in hindsight*, and the folder records that no standalone DOI, byline, abstract, or text was located rather than inventing one.
+- Prevent generated folder docs from defaulting no-byline works to a personal author; #156, #163, and #164 now state *No individual byline*. The README DOI contract skips folders whose metadata records `no_standalone_doi`, matching the generator behavior.
+- Refresh work covers, bibliography exports, work pages, discovery/catalog surfaces, and release receipts. Align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, and `uv.lock` to `2026.12.09.6` / `0.5.6`.
+
 ## 2026-12-10 (`2026.12.09.5`) — Release metadata and changelog completion
 
 - Record the `.4` archived-source release in this changelog and align `CITATION.cff`, `codemeta.json`, `pyproject.toml`, `uv.lock`, and generated release receipts to `2026.12.09.5` / `0.5.5`.

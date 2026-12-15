@@ -33465,8 +33465,16 @@
   "schema_version": "1.0",
   "source_commit": "74c269f7e7015e8b383ec5cea69ee2b041d0ccbc",
   "source_tree_sha": "d7d60efebc6632df59a4ccb4942f9f8392c71202",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "codemeta.json",
+    "pyproject.toml",
+    "sitemap.xml",
+    "updates.html",
+    "uv.lock"
+  ],
   "summary": {
     "applied": 343,
     "categories": {
