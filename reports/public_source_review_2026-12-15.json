@@ -33465,8 +33465,11 @@
   "schema_version": "1.0",
   "source_commit": "5dba43aadf511b1660d37fd4a5248ad18f7a19be",
   "source_tree_sha": "a45d9370a931e6b64c8f97fb986a8c7bcd2b63d9",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "CHANGELOG.md",
+    "updates.html"
+  ],
   "summary": {
     "applied": 343,
     "categories": {
