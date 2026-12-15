@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html) | [PDF](https://docxology.github.io/media/papers/2026_ActiveComputeference/main.pdf) | — | [DOI](https://doi.org/10.5281/zenodo.25071358) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html) | [PDF](https://docxology.github.io/media/papers/2026_ActiveComputeference/active-computeference.pdf) | [Code](https://github.com/ActiveInferenceInstitute/active-computeference) | [DOI](https://doi.org/10.5281/zenodo.25071358) |
 
 ## Post
 
@@ -16,21 +16,23 @@ Active Computeference links interface-level observation contracts to executable 
 Implication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
+
+Code: https://github.com/ActiveInferenceInstitute/active-computeference
 ```
 
 ## Alt text
 
 - `papers/2026_ActiveComputeference/images/cover.webp` — Cover page of Active Computeference: Bayesian Generative Models of the Computer Stack
 - `papers/2026_ActiveComputeference/images/highlight-1.webp` — Page 2 of Active Computeference: Bayesian Generative Models of the Computer Stack
-- `papers/2026_ActiveComputeference/images/highlight-2.webp` — Page 32 of Active Computeference: Bayesian Generative Models of the Computer Stack
-- `papers/2026_ActiveComputeference/images/highlight-3.webp` — Page 64 of Active Computeference: Bayesian Generative Models of the Computer Stack
+- `papers/2026_ActiveComputeference/images/highlight-2.webp` — Page 76 of Active Computeference: Bayesian Generative Models of the Computer Stack
+- `papers/2026_ActiveComputeference/images/highlight-3.webp` — Page 151 of Active Computeference: Bayesian Generative Models of the Computer Stack
 
 ## Images
 
 - `papers/2026_ActiveComputeference/images/cover.webp` — Cover page
 - `papers/2026_ActiveComputeference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveComputeference/images/highlight-2.webp` — Page screenshot · page 32
-- `papers/2026_ActiveComputeference/images/highlight-3.webp` — Page screenshot · page 64
+- `papers/2026_ActiveComputeference/images/highlight-2.webp` — Page screenshot · page 76
+- `papers/2026_ActiveComputeference/images/highlight-3.webp` — Page screenshot · page 151
 
 ## Structured
 
@@ -39,6 +41,6 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.h
 | Domain | Computational |
 | Type | Paper |
 | Keywords | active inference; Generalized Notation Notation; computer systems; Bayesian modeling; reproducibility |
-| Findings | The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.; The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.; In the earlier dedicated-VM assessment on execution source 9833e9a7e6c3 and boot 6bea6c0a, 30/30 profiles and 5/5 cross-layer compositions met the qualification criteria.; In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748. |
+| Findings | The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.; The 60-rate selected product uses Beta(1,1) priors and 120 supplied observation slots; integrating out each rate shared across indices 0 and 1 yields a dependent observation pair, and the prior covariance has rank 60.; In the transport task, a forecast fitted to 400 positive retransmission indicators among 576 completed connections predicted 0.69377, while held-out topologies showed 419/576 positive with a largest topology-rate error of 0.08748. |
 | Methods | Source admission and audit of a declared GNN portfolio — Source admission and audit of a declared GNN portfolio: 30 ComputingStackComponentModel bundles, each pairing a GNN document, exact sidecar, supported family adapter, observation contract and parameter axes, with five evidence classes (native semantics, source notation, projection/composition, retained assessment, execution custody) kept separate.; Executable analytic evaluation of the admitted laws — Executable analytic evaluation of the admitted laws - scalar and contextual Beta-Bernoulli rates, Gaussian mean, categorical HMM, scalar linear-Gaussian state space, and controlled categorical policy scoring - against independent references (exact rational Beta conditioning, finite HMM path enumeration, Gaussian joint conditioning, bounded policy sums).; Joint composition through a versioned frontend — Joint composition through a versioned frontend: a 60-rate independent product at two observation indices, a finite shared-regime selector with posterior weights, canonical max-centred log-weight probabilities, and separate Float64 projection-availability checks.; Witnessed validation and qualification — Witnessed validation and qualification: 496 calls with 393 completed results and 103 expected refusals against 5,071 scalar entries, a dedicated-VM assessment of 30 profiles and 5 cross-layer compositions, and a TCP-retransmission replication with fixed forecast, Brier score and per-topology error limits. |
 | Related software | — |

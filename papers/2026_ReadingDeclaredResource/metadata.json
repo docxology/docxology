@@ -23,9 +23,7 @@
     "finite resources",
     "interval arithmetic",
     "burden attribution",
-    "line set",
-    "exposure completeness",
-    "declared commitments"
+    "line set"
   ],
   "files": [
     {
@@ -112,7 +110,7 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-11T21:11:00Z",
+  "checked_at": "2026-12-15T13:39:37Z",
   "methods": [
     {
       "name": "Deterministic Python evaluator (copper-line CLI) with staged strict-JSON",

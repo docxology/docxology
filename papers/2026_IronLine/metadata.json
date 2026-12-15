@@ -22,10 +22,7 @@
   "keywords": [
     "documented recovery",
     "scenario-bound exercises",
-    "recorded target comparisons",
-    "restoration time",
-    "recovery-point gap",
-    "replayable reports"
+    "recorded target comparisons"
   ],
   "files": [
     {
@@ -124,7 +121,7 @@
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-11T21:11:00Z",
+  "checked_at": "2026-12-15T13:39:37Z",
   "methods": [
     {
       "name": "Deterministic Python evaluator (iron-line CLI) over strict typed",

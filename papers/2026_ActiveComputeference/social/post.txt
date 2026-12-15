@@ -5,3 +5,5 @@ Active Computeference links interface-level observation contracts to executable 
 Implication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.
 
 Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
+
+Code: https://github.com/ActiveInferenceInstitute/active-computeference

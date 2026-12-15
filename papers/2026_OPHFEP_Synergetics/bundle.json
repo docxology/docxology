@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-15T13:52:22Z",
   "links": {
     "codebase": "https://github.com/docxology/OPH-FEP-Synergetics",
     "full_text": "https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_OPHFEP_Synergetics",
-    "pdf": "https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content",
-    "pdf_source": "remote",
+    "pdf": "https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_v0.3.0.pdf",
+    "pdf_source": "local",
     "software_page": "software/docxology--oph-fep-synergetics.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html"
   },
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "caption": "Page screenshot · page 52",
+        "alt": "Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+        "caption": "Page screenshot · page 50",
         "path": "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp",
-        "source_page": 52
+        "source_page": 50
       },
       {
-        "alt": "Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-        "caption": "Page screenshot · page 103",
+        "alt": "Page 100 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+        "caption": "Page screenshot · page 100",
         "path": "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp",
-        "source_page": 103
+        "source_page": 100
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_OPHFEP_Synergetics/images/cover.webp": "Cover page of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
       "papers/2026_OPHFEP_Synergetics/images/highlight-1.webp": "Page 2 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-      "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp": "Page 52 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
-      "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp": "Page 103 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
+      "papers/2026_OPHFEP_Synergetics/images/highlight-2.webp": "Page 50 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics",
+      "papers/2026_OPHFEP_Synergetics/images/highlight-3.webp": "Page 100 of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics"
     },
     "hashtags": [
       "#ActiveInference",
@@ -58,19 +58,19 @@
     ],
     "implications": "Implication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Observers%2C%20Blankets%2C%20and%20Screens%3A%20Executable%20Correspondences%2C%20Obstructions%2C%20and%20Complementarities%20across%20Observer%20Patch%20Holography%2C%20the%20Free%20Energy%20Principle%2C%20and%20Fuller%27s%20Synergetics%0A%0AAn%20observer%20can%20receive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Observers%2C%20Blankets%2C%20and%20Screens%3A%20Executable%20Correspondences%2C%20Obstructions%2C%20and%20Complementarities%20across%20Observer%20Patch%20Holography%2C%20the%20Free%20Energy%20Principle%2C%20and%20Fuller%27s%20Synergetics%0A%0AObservers%20working%20on%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html",
-      "x": "https://twitter.com/intent/tweet?text=Observers%2C%20Blankets%2C%20and%20Screens%3A%20Executable%20Correspondences%2C%20Obstructions%2C%20and%20Complementarities%20across%20Observer%20Patch%20Holography%2C%20the%20Free%20Energy%20Principle%2C%20and%20Fuller%27s%20Synergetics%0A%0AAn%20observer%20can%20receive%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html"
+      "x": "https://twitter.com/intent/tweet?text=Observers%2C%20Blankets%2C%20and%20Screens%3A%20Executable%20Correspondences%2C%20Obstructions%2C%20and%20Complementarities%20across%20Observer%20Patch%20Holography%2C%20the%20Free%20Energy%20Principle%2C%20and%20Fuller%27s%20Synergetics%0A%0AObservers%20working%20on%20the%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OPHFEPSynergeticsExecutable238.html"
     },
     "platforms": {
-      "bluesky": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nAn observer can receive…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
-      "linkedin": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nAn observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter.\n\nImplication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
-      "mastodon": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nAn observer can receive every record in its connected component while still being unable to distinguish two preparations.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
-      "x": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nAn…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html"
+      "bluesky": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
+      "linkedin": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.\n\nImplication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
+      "mastodon": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
+      "x": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html"
     },
-    "post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nAn observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter.\n\nImplication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
-    "short_post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nAn observer can receive…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
-    "summary": "An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter."
+    "post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.\n\nImplication: Identical records can leave the preparation ambiguous: on the Goldberg graphs each journal version tracks graph distance, yet with equal prior odds the optimal error is 1/2 for a link reader and 1/4 for a phase reader.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html\n\nCode: https://github.com/docxology/OPH-FEP-Synergetics",
+    "short_post": "Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics\n\nObservers working on the…\n\nhttps://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html",
+    "summary": "Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times."
   },
   "structured": {
     "domain_name": "Active Inference",

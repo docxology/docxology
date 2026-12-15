@@ -2,7 +2,7 @@
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Reading Declared Resource Use and Commitments with Copper Line"
 description: "Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit ..."
-tags: ["finite-resources", "interval-arithmetic", "burden-attribution", "line-set", "exposure-completeness", "declared-commitments"]
+tags: ["finite-resources", "interval-arithmetic", "burden-attribution", "line-set"]
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Reading Declared Resource Use and Commitments with Copper Line*. Zenodo."
 doi: "10.5281/zenodo.25069690"
@@ -45,7 +45,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25069690
 - PDF SHA-256: Not recorded
 - Pairing confidence: strong
-- Last checked: 2026-12-11T21:11:00Z
+- Last checked: 2026-12-15T13:39:37Z
 
 ## Prerequisites
 

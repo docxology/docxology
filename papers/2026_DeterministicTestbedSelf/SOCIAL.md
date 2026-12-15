@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html) | [PDF](https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_972bc4e0.pdf) | [Code](https://github.com/docxology/template_autoscientists) | [DOI](https://doi.org/10.5281/zenodo.20533669) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html) | [PDF](https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_0af39137.pdf) | [Code](https://github.com/docxology/template_autoscientists) | [DOI](https://doi.org/10.5281/zenodo.20533669) |
 
 ## Post
 

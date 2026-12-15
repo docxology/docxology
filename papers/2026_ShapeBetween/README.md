@@ -52,7 +52,7 @@
 - Zenodo record: [https://zenodo.org/records/21176000](https://zenodo.org/records/21176000)
 - PDF: [Friedman_2026_Shape_7fb0ed77.pdf](https://docxology.github.io/media/papers/2026_ShapeBetween/Friedman_2026_Shape_7fb0ed77.pdf)
 - PDF: [the-shape-between.pdf](https://docxology.github.io/media/papers/2026_ShapeBetween/the-shape-between.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/21176000)
+- PDF SHA-256: 7207a569c1fef768f1342bf2301eb9a80f6b557ba71ff87e968c3b01e72438f4
 
 ## Citation
 

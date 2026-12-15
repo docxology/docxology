@@ -10,7 +10,7 @@
 
 ## Abstract
 
-> An observer can receive every record in its connected component while still being unable to distinguish two preparations. We compare this distinction across Observer Patch Holography's Reciprocal Seam candidate, finite Bayesian decision theory, and Fuller's geometry. On independently generated Goldberg graphs, journal updates agree with shortest-path arrival times. For coherent and dephased preparations, changing the reader reduces the optimal error under equal prior odds from one-half to one-quarter. An area-weighted field step preserves a Gaussian on trivalent charts, while an alternating cuboctahedral mode exhibits a failure of stability transfer. A separate post-release control localizes a bridge flux invisible to a distant receiver. Code, source readings and counterexamples accompany the manuscript.
+> Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times. Signed field observations and a synthetic bridge control show how receiver placement limits detection. The comparison specifies the Gaussian precisions, chart geometry, readouts and calibration assumptions for each claim.
 
 ## Keywords
 
@@ -33,15 +33,13 @@
 ## Artifacts
 
 - GitHub repository: [docxology/OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics)
-- GitHub release: [v0.2.0](https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0)
+- GitHub release: [v0.3.0](https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.3.0)
 - DOI: [10.5281/zenodo.25072948](https://doi.org/10.5281/zenodo.25072948)
 - Artifact DOI: [10.5281/zenodo.25072949](https://doi.org/10.5281/zenodo.25072949)
 - Zenodo record: [https://zenodo.org/records/25072948](https://zenodo.org/records/25072948)
-- Historical local PDF: [OPH-FEP-Synergetics_combined.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_combined.pdf)
-- Current PDF (Zenodo, version 0.2.0): [OPH-FEP-Synergetics_combined.pdf](https://zenodo.org/api/records/25072949/files/OPH-FEP-Synergetics_combined.pdf/content)
-- Local PDFs remain preserved historical archives.
-- Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: a0e6518a80bb91b681c81d0198e45f5134c064ea58d091a9b78e64ca90abe57a
+- PDF: [OPH-FEP-Synergetics_combined.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_combined.pdf)
+- PDF: [OPH-FEP-Synergetics_v0.3.0.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_v0.3.0.pdf)
+- PDF SHA-256: 39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b
 
 ## Citation
 
