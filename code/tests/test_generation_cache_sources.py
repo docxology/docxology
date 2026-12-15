@@ -29,6 +29,7 @@ from docxology_tools.generation_plan import (  # noqa: E402
 REPO_ROOT = Path(__file__).resolve().parents[2]
 CACHED_STEPS = tuple(step for step in LOCAL_GENERATION_STEPS if step.inputs)
 IMPORTED_RENDERERS = (
+    ("work-covers", "build_work_pages.py"),
     ("sync-publications", "export_bibliography.py"),
     ("sync-publications", "build_work_pages.py"),
     ("sync-publications-final", "export_bibliography.py"),
@@ -93,6 +94,23 @@ def test_every_cached_writer_reruns_after_own_or_shared_source_change(tmp_path, 
         assert _run(step, tmp_path, calls) == (1, 0)
         assert _run(step, tmp_path, calls) == (0, 1)
     assert calls == [step.script] * 6
+
+
+@pytest.mark.parametrize(
+    "relative",
+    ("pages/SOFTWARE.md", "code/data/youtube_institute.json", "code/data/youtube_personal.json"),
+)
+def test_work_cover_cache_observes_catalog_and_video_sources(tmp_path, relative):
+    step = next(s for s in LOCAL_GENERATION_STEPS if s.identifier == "work-covers")
+    _seed_sources(tmp_path, step)
+    calls: list[str] = []
+    assert _run(step, tmp_path, calls) == (1, 0)
+    assert _run(step, tmp_path, calls) == (0, 1)
+    source = tmp_path / relative
+    assert source.is_file()
+    source.write_text("changed catalog source\n", encoding="utf-8")
+    assert _run(step, tmp_path, calls) == (1, 0)
+    assert calls == [step.script, step.script]
 
 
 @pytest.mark.parametrize("identifier,script", IMPORTED_RENDERERS)

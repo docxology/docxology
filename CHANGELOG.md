@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-15 — Software catalog and publication links
+
+- Add EntoTech, Active Computeference, the Institute's scientific tools and skills, and seven GNN projects. Link the two manuscripts to their catalog entries and distinguish the software archive from the paper DOI.
+- Include [FourCast](https://github.com/docxology/fourcast/tree/f48a5cc9f0d8d917702d94f74bb8838343ba3a49) as an owned OBS Studio project and [aii-evidence](https://github.com/ActiveInferenceInstitute/aii-evidence/tree/58020f74425ef6517b3fc01fb55a1c30c1cb24b5) as an Institute contribution. Both repositories document runnable tools and include contributions by docxology.
+- Record the media repository as site infrastructure. Separate selected examples from full catalog totals and refresh GitHub metadata.
+- Rebuild work covers when their catalog, video inputs, or work-page renderer change.
+
 ## 2026-12-13 — Publication archive
 
 - Add EntoTech, An Agentic Energy and Information Ledger, Recognizing Mind Wandering, and the released exoplanet literature-review manuscript.

@@ -369,7 +369,7 @@ def _software_prose_counts(
 ) -> None:
     text = SOFTWARE_PATH.read_text(encoding="utf-8")
     hero_match = re.search(
-        r"\*(\d+)\s+(?:owned|original) repositories · (\d+)\s+catalogued Active Inference Institute contributions",
+        r"\*(\d+)\s+(?:owned|original) repositories · (\d+)\s+cataloged Active Inference Institute contributions",
         text,
     )
     if hero_match:
@@ -390,24 +390,17 @@ def _software_prose_counts(
     docx_summary = re.search(r"\| \*\*docxology subtotal\*\* \| \*\*(\d+)\*\*", text)
     aii_summary = re.search(r"\| AII Contributions \(non-fork\) \| (\d+) \|", text)
     grand_summary = re.search(r"\| \*\*Grand Total\*\* \| \*\*(\d+)\*\*", text)
-    _append_if_mismatch(
-        errors,
-        "pages/SOFTWARE.md docxology subtotal",
-        int(docx_summary.group(1)) if docx_summary else None,
-        software_docx,
-    )
-    _append_if_mismatch(
-        errors,
-        "pages/SOFTWARE.md AII subtotal",
-        int(aii_summary.group(1)) if aii_summary else None,
-        software_aii,
-    )
-    _append_if_mismatch(
-        errors,
-        "pages/SOFTWARE.md grand total",
-        int(grand_summary.group(1)) if grand_summary else None,
-        software_docx + software_aii,
-    )
+    for label, match, expected in (
+        ("docxology subtotal", docx_summary, software_docx),
+        ("AII subtotal", aii_summary, software_aii),
+        ("grand total", grand_summary, software_docx + software_aii),
+    ):
+        if match is None:
+            errors.append(f"pages/SOFTWARE.md: missing {label}")
+        else:
+            _append_if_mismatch(
+                errors, f"pages/SOFTWARE.md {label}", int(match.group(1)), expected
+            )
     _require_contains(
         errors,
         "pages/SOFTWARE.md current-count signpost",

@@ -1196,6 +1196,15 @@
       "note": "Experiment Tree exemplar mirror from the curated docxology/template project; not a separate software project.",
       "github_id": 1487705798,
       "github_node_id": "R_kgDOWKyWxg"
+    },
+    {
+      "full_name": "docxology/media",
+      "reason": "profile_infrastructure",
+      "reviewed_by": "principal",
+      "reviewed_at": "2026-12-14",
+      "note": "Static media plane for the public catalog site (paper PDFs and their full text); site infrastructure, not a software project.",
+      "github_id": 1492654755,
+      "github_node_id": "R_kgDOWPgaow"
     }
   ]
 }

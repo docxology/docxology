@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html) | [PDF](https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content) | — | [DOI](https://doi.org/10.5281/zenodo.25130682) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html) | [PDF](https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content) | [Code](https://github.com/docxology/EntoTech) | [DOI](https://doi.org/10.5281/zenodo.25130682) |
 
 ## Post
 
@@ -16,6 +16,8 @@ A cross-sector report on entomology technology. It organizes applications by sec
 Implication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.
 
 Paper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html
+
+Code: https://github.com/docxology/EntoTech
 ```
 
 ## Alt text

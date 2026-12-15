@@ -53,7 +53,7 @@ Verification points for this work:
 
 - Familiarity with entomology, technology, market-scenarios
 - Background in Entomology fundamentals
-- Access to source repository: N/A
+- Access to source repository: docxology/EntoTech
 
 ## Instructions
 
