@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-14T08:00:24Z
+Generated: 2026-12-15T00:27:55Z
 
-Current public metrics: 258 curated works; 235 catalogued software repositories (187 owned + 48 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 201 docxology + 65 AII public repositories (256 primary, 10 forks).
+Current public metrics: 258 curated works; 249 catalogued software repositories (188 owned + 61 AII); 835 Google Scholar citations, h-index 14, i10-index 16 as of 2026-11-01; GitHub inventory 201 docxology + 65 AII public repositories (256 primary, 10 forks).
 
 SUMMARY
 -------
@@ -398,8 +398,9 @@ WORKS AND PUBLICATIONS (258)
 [261] 2026 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | GitHub Releases | https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0
 [262] 2026 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | Zenodo | 10.5281/zenodo.25168404
 
-SOFTWARE (140)
+SOFTWARE (141)
 --------------
+docxology/EntoTech | Python | https://github.com/docxology/EntoTech | Entomology Technology — configurable, provenance-first cross-sector analysis framework and 112-page report on entomology technology · Citation DOI · Release v0.1.0 | paper: papers/2026_EntoTech/ | zenodo: https://doi.org/10.5281/zenodo.25130682
 docxology/Lean_Scripture | Lean | https://github.com/docxology/Lean_Scripture | Five-layer, axiom-audited Lean 4 formalization of scriptural and philosophical-logical traditions, with a kernel-checked premise ledger, pinned corpora and a reproducible paper · Citation DOI · Software artifact v0.3.0 · Release v0.3.0 | paper: papers/2026_LeanScripture/ | zenodo: https://doi.org/10.5281/zenodo.25168404
 docxology/SEMWEFT | HTML | https://github.com/docxology/SEMWEFT | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · Citation DOI · Software artifact v0.20.0 · Release v0.20.0 | paper: papers/2026_SEMWEFT/ | zenodo: https://doi.org/10.5281/zenodo.24910333
 docxology/CallSigner | Python | https://github.com/docxology/CallSigner | Python package and CLI for HMAC-SHA-256 scoped record references, offline SHA-256 registry lookup, and portfolio comparisons · Citation DOI · Software artifact v1.0.1 · Release v1.0.1 | paper: papers/2026_CallSigner/ | zenodo: https://doi.org/10.5281/zenodo.24908939

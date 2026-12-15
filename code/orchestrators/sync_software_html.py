@@ -192,7 +192,7 @@ def main_entity_object(
 
 def collection_page_description(docx_count: int, aii_count: int) -> str:
     return (
-        f"{docx_count} owned repositories and {aii_count} catalogued Active Inference Institute "
+        f"{docx_count} owned repositories and {aii_count} cataloged Active Inference Institute "
         "contributions spanning Active Inference, cognitive security, computational biology, and research tools."
     )
 
