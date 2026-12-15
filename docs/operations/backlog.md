@@ -64,20 +64,14 @@ Recurring checks below are operating obligations, not unfinished feature work.
 - Acceptance: all uncatalogued repositories have ownership, fork/archive state, catalog role, exclusion reason, and review status
 - Dependencies: `data/github-repositories.json`
 - Review rule: standing-policy fork exclusions name their policy source;
-  primary-repository promotion requires an individual source-backed decision.
+  a human must [confirm each primary repository](repository-classification.md#manual-catalog-decision) before promotion.
   Review the current classification queue rather than relying on historical
   queue counts.
-- Open work: none. The two primary repositories that remained deferred after
-  the November 6 inventory now carry individual principal-reviewed exclusions
-  in `data/repository-exclusions.json` dated 2026-12-11:
-  `docxology/.github` as `profile_infrastructure` and
-  `docxology/template_experiment_tree` as a `rename_duplicate` exemplar mirror
-  of the curated `docxology/template` project. `data/repository-classification.json`
-  now reports `primary_requires_review: 0` and eight acknowledged exclusions.
-  The [current refresh](../../reports/publication_software_refresh_2026-11-06.md) records
-  discovery; [the prior identity/classification review](../../reports/public_projection_github_inventory_review_2026-11-05.json)
-  retains the fork-policy and individually approved organization-infrastructure
-  decisions. Repeat when the inventory changes.
+- On each refresh, check the [classification queue](../../data/repository-classification.json)
+  and review any primary repository awaiting a decision. Match exclusions against
+  the immutable GitHub identities in the [review ledger](../../data/repository-exclusions.json).
+  The [November inventory review](../../reports/public_projection_github_inventory_review_2026-11-05.json)
+  records the original fork policy and organization infrastructure decisions.
 
 ### DOC-006 — Refresh external evidence and coverage exceptions
 

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T13:52:22Z",
+  "generated_at": "2026-12-15T18:46:47Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/active-computeference",
     "full_text": "https://docxology.github.io/media/papers/2026_ActiveComputeference/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveComputeference",
     "pdf": "https://docxology.github.io/media/papers/2026_ActiveComputeference/active-computeference.pdf",
     "pdf_source": "local",
-    "software_page": null,
+    "software_page": "software/activeinferenceinstitute--active-computeference.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html"
   },
   "media": {

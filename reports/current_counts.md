@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-15T14:18:26+00:00`
+Generated: `2026-12-15T18:44:27+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -60,32 +60,32 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Software
 
-- docxology_owned: `187`
-- active_inference_institute: `48`
-- curated_total: `235`
+- docxology_owned: `189`
+- active_inference_institute: `62`
+- curated_total: `251`
 
 ### Generated Exports
 
 - data_works_json: `258`
-- data_software_json: `235`
+- data_software_json: `251`
 - data_publications_ld_main_entity: `258`
-- data_software_ld_main_entity: `235`
+- data_software_ld_main_entity: `251`
 
 ### GitHub Inventory
 
-- total: `266`
-- docxology: `201`
-- ActiveInferenceInstitute: `65`
-- curated: `235`
-- uncataloged: `31`
+- total: `268`
+- docxology: `202`
+- ActiveInferenceInstitute: `66`
+- curated: `251`
+- uncataloged: `17`
 - forks: `10`
 - archived: `9`
-- public: `266`
+- public: `268`
 - private: `0`
-- recently_updated: `266`
-- primary_total: `256`
-- primary_docxology: `193`
-- primary_ActiveInferenceInstitute: `63`
+- recently_updated: `268`
+- primary_total: `258`
+- primary_docxology: `194`
+- primary_ActiveInferenceInstitute: `64`
 - fork_docxology: `8`
 - fork_ActiveInferenceInstitute: `2`
 

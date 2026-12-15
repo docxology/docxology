@@ -175,6 +175,10 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Work cover thumbnails and manifest",
         (
+            "pages/SOFTWARE.md",
+            "code/data/youtube_institute.json",
+            "code/data/youtube_personal.json",
+            "code/orchestrators/build_work_pages.py",
             "data/works.json",
             "data/software-project-media.json",
             "papers/paper_metadata.json",

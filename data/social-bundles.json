@@ -16081,14 +16081,14 @@
       }
     },
     "Friedman2026ActiveComputeference257": {
-      "generated_at": "2026-12-15T13:52:22Z",
+      "generated_at": "2026-12-15T18:46:47Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/active-computeference",
         "full_text": "https://docxology.github.io/media/papers/2026_ActiveComputeference/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_ActiveComputeference",
         "pdf": "https://docxology.github.io/media/papers/2026_ActiveComputeference/active-computeference.pdf",
         "pdf_source": "local",
-        "software_page": null,
+        "software_page": "software/activeinferenceinstitute--active-computeference.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html"
       },
       "media": {
@@ -21987,14 +21987,14 @@
       }
     },
     "Friedman2026EntomologyTechnologyEntoTechQuantitative258": {
-      "generated_at": "2026-12-14T22:14:27Z",
+      "generated_at": "2026-12-15T13:15:46Z",
       "links": {
-        "codebase": null,
+        "codebase": "https://github.com/docxology/EntoTech",
         "full_text": "https://docxology.github.io/media/papers/2026_EntoTech/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_EntoTech",
         "pdf": "https://zenodo.org/api/records/25130683/files/EntoTech-manuscript.pdf/content",
         "pdf_source": "remote",
-        "software_page": null,
+        "software_page": "software/docxology--entotech.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html"
       },
       "media": {
@@ -22054,18 +22054,18 @@
         ],
         "implications": "Implication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.",
         "intents": {
-          "bluesky": "https://bsky.app/intent/compose?text=Entomology%20Technology%20%28EntoTech%29%3A%20A%20Quantitative%20Cross-Sector%20Analysis%20and%20Business-Diligence%20Framework%0A%0AA%20cross-sector%20report%20on%20entomology%20technology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "bluesky": "https://bsky.app/intent/compose?text=Entomology%20Technology%20%28EntoTech%29%3A%20A%20Quantitative%20Cross-Sector%20Analysis%20and%20Business-Diligence%20Framework%0A%0AA%20cross-sector%20report%20on%20entomology%20technology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FEntoTech",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html",
-          "x": "https://twitter.com/intent/tweet?text=Entomology%20Technology%20%28EntoTech%29%3A%20A%20Quantitative%20Cross-Sector%20Analysis%20and%20Business-Diligence%20Framework%0A%0AA%20cross-sector%20report%20on%20entomology%20technology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html"
+          "x": "https://twitter.com/intent/tweet?text=Entomology%20Technology%20%28EntoTech%29%3A%20A%20Quantitative%20Cross-Sector%20Analysis%20and%20Business-Diligence%20Framework%0A%0AA%20cross-sector%20report%20on%20entomology%20technology.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EntomologyTechnologyEntoTechQuantitative258.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FEntoTech"
         },
         "platforms": {
-          "bluesky": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
-          "linkedin": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nImplication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
-          "mastodon": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+          "bluesky": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html\n\nhttps://github.com/docxology/EntoTech",
+          "linkedin": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nImplication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html\n\nCode: https://github.com/docxology/EntoTech",
+          "mastodon": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html\n\nCode: https://github.com/docxology/EntoTech",
           "x": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html"
         },
-        "post": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nImplication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
-        "short_post": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html",
+        "post": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.\n\nImplication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html\n\nCode: https://github.com/docxology/EntoTech",
+        "short_post": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework\n\nA cross-sector report on entomology technology.\n\nhttps://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html\n\nhttps://github.com/docxology/EntoTech",
         "summary": "A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence."
       },
       "structured": {
@@ -30794,6 +30794,6 @@
     }
   },
   "count": 258,
-  "generated_at": "2026-12-15T13:52:22Z",
+  "generated_at": "2026-12-15T18:46:47Z",
   "schema_version": "SocialBundles.v1"
 }

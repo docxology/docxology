@@ -73,7 +73,7 @@ def test_load_dynamic_checks_uses_current_counts(tmp_path):
 
     assert any("168 Research Works" in marker for marker in pubs["markers"])
     assert any("58 owned" in marker for marker in software["markers"])
-    assert any("33 catalogued" in marker for marker in software["markers"])
+    assert any("33 cataloged" in marker for marker in software["markers"])
     assert any(
         f"{payload['counts']['github_inventory']['public']} public repositories"
         in marker
