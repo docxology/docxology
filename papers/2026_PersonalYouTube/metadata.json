@@ -50,8 +50,11 @@
     ],
     "completed_at": "2026-12-14"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work.",
+  "pdf_status": "not_applicable",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "Not applicable: this is a personal YouTube livestream series (200+ videos on pen drawing, Synergetics, myrmecology and research software) rather than a text work, and no PDF artifact is published for the series. Media are hosted at https://www.youtube.com/@danielarifriedman; the catalog's transcripts and episode pages are local derivatives, and no series PDF exists to download.",
   "summary_provenance": {
     "source": "metadata",
     "date": "2026-12-14",

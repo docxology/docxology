@@ -50,41 +50,65 @@
   ],
   "license_spdx": null,
   "license_evidence": {
-    "status": "public_web_resource",
-    "decision": "Link the public site and development notes; do not copy page text or media."
+    "status": "cc-by-nc-nd-2.0",
+    "decision": "Host the official PDF with attribution under CC BY-NC-ND 2.0; do not modify."
   },
   "source": "Public web playbook; no local copy",
   "checked_at": "2026-12-10T00:00:00Z",
   "methods": [
     {
-      "name": "Web-native playbook structured as a sequence of ideas and questions",
-      "description": "Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.",
-      "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
+      "name": "Question-driven guidance for online teams",
+      "description": "Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.",
+      "evidence": "Here are a set of questions to reflect on and review with your team to start building that trust."
     },
     {
-      "name": "Three-concept curriculum for online work",
-      "description": "Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.",
-      "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
+      "name": "Three-part curriculum for digital collaboration",
+      "description": "Moves from mindset and approach, through igniting innovation as a group, to the Innovator's Catechism.",
+      "evidence": "one’s mindset and approach when collaborating online (Section 1), igniting innovation as a group (Section 2), and the use of a tool called the Innovator’s Catechism (Section 3)."
     },
     {
-      "name": "Innovator's Catechism as a customizable interactive project document",
-      "description": "Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context.",
-      "evidence": "Inside, you’ll also learn about the Innovator’s Catechism. The Innovator’s Catechism is a fully customizable, interactive way to structure a project."
+      "name": "Divergent and convergent thinking cycle",
+      "description": "Frames group innovation as repeated divergence and convergence, from generating many options to narrowing them by cost and feasibility.",
+      "evidence": "Innovation occurs through the process of repeating and recombining divergent and convergent thinking."
+    },
+    {
+      "name": "Innovator's Catechism (ICAT) project documentation",
+      "description": "Presents a staged, question-based documentation system that carries team alignment from ideation through curation to pitch.",
+      "evidence": "The ICAT is a series of question-based documents that facilitate team alignment and productive discussion, from the early moments of team formation and divergent thinking to the innovation process toward the convergent processes required for the successful delivery of target products."
     }
   ],
   "key_findings": [
-    "The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.",
-    "It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.",
-    "It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism."
+    "Collaboration, whether online or in person, is built on trust, accountability and psychological safety.",
+    "Project documentation is necessary for reliable productivity and innovation, yet it is frequently overlooked.",
+    "The ICAT turns documentation from work about work into part of the work itself, intended to make the work more likely to succeed.",
+    "Question-to-answer mapping in catechisms supports comparability across projects and post-mortem analysis."
   ],
+  "key_findings_evidence": [
+    "Whether working online or in person, collaboration is built on trust, accountability, and psychological safety.",
+    "The ICAT arose from an acknowledgment that project documentation is a necessary part of reliable productivity and innovation yet is frequently overlooked.",
+    "Instead of project documentation that often feels like work about work, the ICAT sought to make that project documentation part of the work—and thus part of a process that makes the work more likely to succeed.",
+    "The clean mapping of questions to answers across projects also allows for comparability of those projects and post-mortem analysis."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-14",
+    "work_kind": "web playbook",
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the playbook text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
+    "notes": "full_text.md is the official 41-page PDF edition (ISBN 978-0-578-31739-7) extracted from Innovators-Digital-Playbook.pdf; methods and findings describe this edition.",
+    "reviewed": "2026-12-14 rewrite against the PDF edition; every quote verified as an exact normalized substring of full_text.md"
+  },
   "content_completion": {
     "status": "verified",
-    "source": "external",
+    "source": "full_text",
     "evidence": [
-      "https://www.innovatorsdigitalplaybook.com/"
+      "papers/2021_InnovatorsDigitalPlaybook/full_text.md"
     ],
     "completed_at": "2026-12-14"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_status": "current",
+  "pdf_file": "Innovators-Digital-Playbook.pdf",
+  "pages": 41,
+  "pdf_sha256": "b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8",
+  "pdf_access_note": "Downloaded 2026-12-14 from the official Download the Innovator's Digital Playbook link on https://www.innovatorsdigitalplaybook.com/ (Google Drive file 1hIoG2-Mq5LcYoYzh4cP7RPqShsnfM8Qk, https://drive.google.com/file/d/1hIoG2-Mq5LcYoYzh4cP7RPqShsnfM8Qk/view). PDF page 1 states the title, authors Monica H Kang, RJ Cordes and Daniel Ari Friedman, publication date 5 November 2021, ISBN 978-0-578-31739-7, and CC BY-NC-ND 2.0; title and authors match the catalog metadata. 41 pages; SHA-256 b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8. License: CC-BY-NC-ND-2.0.",
+  "license": "CC-BY-NC-ND-2.0"
 }

@@ -30,20 +30,20 @@ from that computation.
 | --- | --- | --- | --- |
 | Persistent identifier | 241 / 258 | 93% | Resolve a DOI instead of trusting a live URL. |
 | Public archive | 199 / 258 | 77% | Fetch a deposited copy from a third-party archive. |
-| Open full text | 239 / 258 | 93% | Read the full text without a paywall or request. |
+| Open full text | 243 / 258 | 94% | Read the full text without a paywall or request. |
 | Source documents | 258 / 258 | 100% | Inspect the working folder behind the entry. |
 | Executable code | 118 / 258 | 46% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 258 / 258 | 100% | Parse structured guidance without scraping prose. |
 
-Mean score 5.089 of 6.
+Mean score 5.105 of 6.
 
 ## Bands
 
 | Band | Works | Share | Meaning |
 | --- | --- | --- | --- |
-| independently reproducible | 199 | 77% | Code, archive, and text are all reachable without contacting the author. |
+| independently reproducible | 200 | 78% | Code, archive, and text are all reachable without contacting the author. |
 | independently checkable | 50 | 19% | Enough is public to confirm the record and read the argument. |
-| citable only | 9 | 3% | The record resolves, but little beyond it is machine-checkable. |
+| citable only | 8 | 3% | The record resolves, but little beyond it is machine-checkable. |
 | unverified | 0 | 0% | Nothing here is independently checkable from this site alone. |
 
 ## Weakest entries
@@ -55,7 +55,6 @@ evidence of anything.
 | --- | --- | --- | --- |
 | [Active Inference Journal — 500+ videos on Active Inference with transcripts](../works/Friedman2026ActiveInferenceJournal500002.html) | 2026 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions](../works/Friedman2026PersonalYouTube200Livestreams006.html) | 2026 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
-| [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | 2021 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Communication for Remote Teams](../works/Friedman2020CommunicationRemoteTeams083.html) | 2020 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [How to use Keybase for remote teams](../works/Friedman2020HowUseKeybaseRemote087.html) | 2020 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Lessons from the colony](../works/Friedman2016LessonsFromColony155.html) | 2016 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
@@ -65,6 +64,7 @@ evidence of anything.
 | [Towards a Science of Consciousness and Social Complexity... For Ants](../works/Friedman2025TowardsScienceConsciousnessSocial028.html) | 2025 | 3 / 6 | Persistent identifier, Public archive, Executable code |
 | [Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago](../works/Friedman2024WhyPaleolithicRockstarsWere043.html) | 2024 | 3 / 6 | Public archive, Open full text, Executable code |
 | [Writing on Curio Cards for the "On NFT" book](../works/Friedman2024WritingCurioCardsNFT044.html) | 2024 | 3 / 6 | Persistent identifier, Public archive, Executable code |
+| [To comment or not to comment, that is the question!](../works/Friedman2023CommentOrNotComment063.html) | 2023 | 3 / 6 | Public archive, Open full text, Executable code |
 
 ## Maintenance
 

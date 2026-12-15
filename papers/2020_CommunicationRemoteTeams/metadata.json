@@ -78,6 +78,9 @@
     ],
     "completed_at": "2026-12-14"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work."
+  "pdf_status": "not_applicable",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "Not applicable: this is a Udemy video course (3 sections, 8 lectures, 1h55m) rather than a text work, and no PDF artifact is published. Checked the current page https://www.udemy.com/course/communication-for-remote-teams/ (bot-protected) and the archived page https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/. Course videos and slides are not redistributable."
 }

@@ -19,17 +19,21 @@ This work addresses topics in **Presentations & Media**: remote teams, online co
 
 Primary methods and techniques applied in this work:
 
-- **Web-native playbook structured as a sequence of ideas and questions** — Organized to be read, discussed, and used by modern teams, moving through concepts and prompts rather than presenting a single narrative.
-- **Three-concept curriculum for online work** — Covers building trust, assigning roles, and integrating synchronous meetings with asynchronous workflows.
-- **Innovator's Catechism as a customizable interactive project document** — Introduces the Innovator's Catechism, a customizable interactive project document teams can adapt to their own context.
+- **Question-driven guidance for online teams** — Organises trust-building, communication and role-setting guidance as reflective questions teams can use asynchronously or in meetings.
+- **Three-part curriculum for digital collaboration** — Moves from mindset and approach, through igniting innovation as a group, to the Innovator's Catechism.
+- **Divergent and convergent thinking cycle** — Frames group innovation as repeated divergence and convergence, from generating many options to narrowing them by cost and feasibility.
+- **Innovator's Catechism (ICAT) project documentation** — Presents a staged, question-based documentation system that carries team alignment from ideation through curation to pitch.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.
-- It identifies trust-building, role assignment, and synchronous/asynchronous integration as the critical concepts of online work.
-- It treats a playbook as something teams read, discuss, and use—not merely reference—through the customizable Catechism.
+- Collaboration, whether online or in person, is built on trust, accountability and psychological safety.
+- Project documentation is necessary for reliable productivity and innovation, yet it is frequently overlooked.
+- The ICAT turns documentation from work about work into part of the work itself, intended to make the work more likely to succeed.
+- Question-to-answer mapping in catechisms supports comparability across projects and post-mortem analysis.
+
+Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
 ## Related Works
 
@@ -40,7 +44,7 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: Not assigned
-- PDF SHA-256: Not recorded
+- PDF SHA-256: b416229d0d2c5bcacd42d6ecac84676035088315a389d569ef0abf939a3084b8
 - Pairing confidence: unknown
 - Last checked: 2026-12-10T00:00:00Z
 

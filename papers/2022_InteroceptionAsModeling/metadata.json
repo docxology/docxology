@@ -64,27 +64,31 @@
   "type": "Paper",
   "methods": [
     {
-      "name": "Transcripts of ActInf Livestream #050 sessions (50.0, 50.1, 50.2)",
-      "description": "Records three Active Inference Institute livestream discussions (Oct-Nov 2022) of the Biological Psychology paper 'Interoception as modeling, allostasis as control'.",
-      "evidence": "Hello and welcome. This is ActInf Livestream number 50.2. It's November 3, 2022, and it's it's our third discussion on this paper."
+      "name": "Control-theoretic synthesis across physiology, motor control and decision making",
+      "description": "Reviews control theory's applications to physiology, motor control and decision making, and relates them to allostatic regulation as a control problem.",
+      "evidence": "We suggest studying allostasis in terms of control theory, reviewing control theory’s applications to related issues in physiology, motor control, and decision making."
     },
     {
-      "name": "Background walkthrough by Friedman and Tickles (50.0)",
-      "description": "In 50.0 the hosts reviewed the paper's big questions, aims, abstract and roadmap before later sessions with authors.",
-      "evidence": "We're going to go over some big questions, basic aims and abstract roadmap of the paper, then go into the paper, touch on a few key points and images and themes"
+      "name": "Capacity curves formalised as probability densities",
+      "description": "Normalises physiological capacity curves and differentiates them into probability density functions that represent responsiveness to perturbation.",
+      "evidence": "The probability density function (PDF) corresponding to the capacity curve shown in Figure 1, with the tick-marks delineating threshold (left) and saturation (right) values."
     },
     {
-      "name": "Author slide presentation by Eli Sennesh with Jordan Theriault (50.1)",
-      "description": "Paper co-authors presented the model (Section 4: allostasis as stochastic optimal control) and took questions from participants.",
-      "evidence": "So now we start getting into really what scant visual material is available for section four, which I think we'll have to go over in detail in a more Q and A format a little bit."
+      "name": "Log-density objective functions for allostatic control",
+      "description": "Uses the logarithm of the capacity-curve density as an objective function, with maxima at operating points and slopes set by tolerance.",
+      "evidence": "Logarithm of the probability density shown in Figure 7, with the operating point shown as a diamond marker and tick-marks delineating threshold (left) and saturation (right) values."
+    },
+    {
+      "name": "Trajectory-tracking stochastic optimal control (APIC)",
+      "description": "Sketches the Allostatic Path-Integral Control model as a path-integral stochastic optimal control problem over a hierarchical generative model.",
+      "evidence": "Since the value function in APIC can be expressed in terms of a path integral, APIC falls within the class of SOC methods known as path-integral control [150]."
     }
   ],
   "key_findings": [
-    "As read in the session, the paper proposes studying allostasis in terms of control theory, with interoception providing performance feedback for allostasis.",
-    "Sennesh says the motivation was that real biological prior preferences cannot be fixed, raising how much must be learned over development rather than built in.",
-    "Sennesh summarizes that the model yields a notion of affordance competition via forward simulations of trajectories evaluated over time.",
-    "Sennesh states that normalizing to probability densities gives a common currency, so the model needs no separate reward currency.",
-    "Sennesh notes whether interoception is predictively coded below the neck remains an open empirical question."
+    "Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.",
+    "Physiological responsiveness is optimal at the operating point of a capacity curve, where the tangent line has maximal slope.",
+    "A capacity curve can be read as a probability density whose height represents relative responsiveness to perturbation, not the frequency of events.",
+    "The APIC model uses a hierarchical generative model that captures multiple timescales and reference distributions at each level."
   ],
   "related_papers": [
     "2018_WoodliceAndMen",
@@ -94,28 +98,24 @@
   "artifact_doi": "10.5281/zenodo.7400709",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.7400709",
   "key_findings_evidence": [
-    "In this paper, we examine how interception may provide performance feedback for allostasis. We suggest studying allostasis in terms of control theory, reviewing control theory's applications to related issues in biology, motor control, and decision making.",
-    "And so that's really the motivation we're coming from in this paper, is what if you have to acquire or learn prior preferences throughout development? How little can you bake in?",
-    "So as a few summary points, our computational model gives us a useful notion of affordance competition. Basically run a bunch of forward simulations.",
-    "We don't need any more notion of a reward currency in this model.",
-    "So if you ask very basic questions like is interception predictably coded below the neck? That's still an open question."
+    "In this paper, we examine how interoception may provide performance feedback for allostasis. We suggest studying allostasis in terms of control theory, reviewing control theory’s applications to related issues in physiology, motor control, and decision making.",
+    "Responsiveness is optimal when the tangent line has maximal slope around the current blood pressure.",
+    "Probability density here corresponds to responsiveness to perturbation, not to an empirical frequency of events.",
+    "A hierarchical generative model capturing multiple timescales and reference distributions at each level."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
-    "work_kind": "presentation/transcript",
+    "date": "2026-12-14",
+    "work_kind": "preprint (submitted journal article)",
     "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "WORK-TYPE MISMATCH: this is a machine-transcribed livestream transcript (many ASR errors, e.g. 'interception' for 'interoception'), not the original paper. The original Biological Psychology paper is by Sennesh, Theriault, Brooks, van de Meent, Barrett & Quigley; the bibliography authors here are livestream participants. metadata.json lists resource_type 'Journal article' and generic filler methods ('Free energy minimization', 'Bayesian modeling and inference') and key_findings that just echo the description; these do not reflect the text.",
-    "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
+    "notes": "full_text.md is the 97-page PsyArXiv preprint (submitted version of DOI 10.1016/j.biopsycho.2021.108242) extracted from 2022_InteroceptionAsModeling.pdf; methods and findings describe the article, not the Zenodo livestream transcript.",
+    "reviewed": "2026-12-14 rewrite against the PDF edition; every quote verified as an exact normalized substring of full_text.md"
   },
-  "abstract": "Transcript of discussions of the 2022 paper &ldquo;Interoception as modeling, allostasis as control&rdquo; by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, &amp; Karen S. Quigley&nbsp; https://www.sciencedirect.com/science/article/abs/pii/S0301051121002350 Session 050.0, October 17, 2022&nbsp; https://www.youtube.com/watch?v=l7r0ISlr-Hc &nbsp; Session 050.1, October 20, 2022&nbsp; https://www.youtube.com/watch?v=tGd-mgSdbio Session 050.2, November 3, 2022&nbsp; https://www.youtube.com/watch?v=4o-LmkycAC0 &nbsp;",
-  "abstract_provenance": {
-    "source": "papers/paper_metadata.json",
-    "date": "2026-10-01",
-    "basis": "Retained source-grounded summary"
-  },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "pdf_status": "current",
+  "pdf_file": "2022_InteroceptionAsModeling.pdf",
+  "pages": 97,
+  "pdf_sha256": "981251a3d404f4f8f922af9071aafd7d1dee1c5c91385ba2795ae821bfc8ea3d",
+  "pdf_access_note": "Downloaded 2026-12-14 from https://psyarxiv.com/2ymuj/download (PsyArXiv preprint, CC BY 4.0 per the OSF license record; 97 pages). Zenodo record 7400709 holds only the livestream transcript ODT, no PDF. Page 1 title and authors Sennesh, Theriault, Brooks, van de Meent, Barrett and Quigley match; this is the submitted version of the article published as DOI 10.1016/j.biopsycho.2021.108242 (Biological Psychology, Elsevier, closed access).",
   "content_completion": {
     "status": "verified",
     "source": "full_text",
@@ -123,5 +123,6 @@
       "papers/2022_InteroceptionAsModeling/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "license": "CC-BY-4.0"
 }

@@ -84,7 +84,10 @@
     }
   ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Publisher or preprint record has no open PDF copy in the archive; use the DOI record.",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "No legal PDF found. Checked https://link.springer.com/chapter/10.1007/978-3-031-28719-0_10, https://link.springer.com/content/pdf/10.1007/978-3-031-28719-0_10.pdf (bot challenge), https://api.crossref.org/works/10.1007/978-3-031-28719-0_10 (TDM terms only), OpenAlex and Semantic Scholar (no OA location), arXiv title search, https://github.com/ActiveInferenceLab/ActiveBlockference, https://github.com/ActiveInferenceInstitute/ActiveBlockference (no manuscript PDF), and https://zenodo.org/records/7114729 (software snapshot ZIP only).",
   "content_completion": {
     "status": "verified",
     "source": "abstract",

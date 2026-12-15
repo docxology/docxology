@@ -99,8 +99,11 @@
     "notes": "Automatic speech transcript with many recognition errors (e.g., 'inactive' for enactive, 'Philadelphia of mind'); speaker labels (Speaker B/C/D, even 'Daniel') are unreliable, so author attributions are inferred from self-introductions and content. The 48.1 session text appears twice in the file. Paper's second author name is transcribed as 'Pierre Pouyer'/'Kia Pouri'.",
     "reviewed": "2026-10-01 independent review of every item against its quote and context; no corrections needed"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_access_note": "Zenodo record has no downloadable PDF in the archive; use the DOI record.",
+  "pdf_status": "not_applicable",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "Not applicable: this work is a livestream transcript distributed as an ODT file (Zenodo 7401875, CC BY 4.0). The discussed Tison and Poirier article is a separate, closed work.",
   "content_completion": {
     "status": "verified",
     "source": "full_text",
@@ -108,5 +111,6 @@
       "papers/2022_TranscriptDiscussions/full_text.md"
     ],
     "completed_at": "2026-12-14"
-  }
+  },
+  "artifact_format": "ODT"
 }

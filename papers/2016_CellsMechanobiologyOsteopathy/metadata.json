@@ -57,7 +57,10 @@
     }
   ],
   "pdf_status": "no_open_pdf",
-  "pdf_access_note": "No public PDF identified for this work.",
+  "pdf_file": null,
+  "pages": null,
+  "pdf_sha256": null,
+  "pdf_access_note": "No legally open PDF found. The article has no DOI and is not indexed with a full text by Crossref, Unpaywall or OpenAlex. The Museum of Osteopathic Medicine record (https://momicoh.pastperfectonline.com/library/178D84FC-FDF6-4259-AD77-001624055308) is issue-level only. The publisher page https://cranialacademy.org/cranial-letter/ states that The Cranial Letter is a member publication and that past issues are archived in the Members-Only section, requiring sign-in; https://cranialacademy.org/membership/cranial-letter-archives/ exposes no public links. A legacy direct file URL for the February 2016 issue (https://cranialacademy.org/wp-content/uploads/2016/01/CL-February2016.pdf) still returns HTTP 200, and its OCR confirms the article Cells, Mechanobiology and Osteopathy by Daniel Friedman and Melvin R. Friedman DO FCA at page 8, but the publisher designates past issues members-only, so it was not treated as an authorized open copy and nothing was committed.",
   "content_completion": {
     "status": "verified",
     "source": "metadata",

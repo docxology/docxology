@@ -2,6 +2,6 @@ Innovator's Digital Playbook
 
 A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
 
-Implication: The playbook starts from the premise that online teams get lost, distracted, or fail because they lack a playbook for common situations.
+Implication: Collaboration, whether online or in person, is built on trust, accountability and psychological safety.
 
 Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html

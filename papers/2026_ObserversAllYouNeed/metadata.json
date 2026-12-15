@@ -94,32 +94,35 @@
   ],
   "files": [
     {
-      "name": "observers_are_all_you_need.pdf",
-      "size_bytes": 449348,
-      "checksum": "md5:1fb60cdcc96e896911a649f9fa2dc909",
-      "download_url": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content"
+      "name": "observers_are_all_you_need_r2065.pdf",
+      "size_bytes": 449384,
+      "checksum": "sha256:21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+      "download_url": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf"
     }
   ],
   "related_resources": [],
   "github_repo": "",
   "source": "zenodo-only",
-  "checked_at": "2026-11-16T02:46:19Z",
+  "checked_at": "2026-12-14T23:52:12Z",
   "artifact_doi": "10.5281/zenodo.24151588",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.24151588",
   "pages": 71,
-  "pdf_sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
+  "pdf_file": "observers_are_all_you_need_r2065.pdf",
+  "primary_pdf": "observers_are_all_you_need_r2065.pdf",
+  "pdf_sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
   "domain": "Computational",
   "related_papers": [
     "2026_ObserversReadUniverse"
   ],
-  "license": "CC-BY-4.0",
+  "license": "CC-BY-NC-SA-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "rights_note": "The exact deposited record declares CC BY 4.0. Later repository manuscripts may have different terms; do not transfer those terms to this deposit.",
+  "rights_note": "The deleted Zenodo record 24151588 and the live concept record 23719196 declare CC BY 4.0. The recovered r2065 PDF is the authors' repository release, whose LICENSE assigns papers to CC BY-NC-SA 4.0; repository terms apply to the local copy. Do not transfer either license to a different edition.",
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-12-06",
+    "date": "2026-12-14",
     "work_kind": "preprint",
-    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized)."
+    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, verified to occur in full_text.md (whitespace/ligature-normalized).",
+    "notes": "Grounded in the recovered 71-page r2065 release text; the earlier r2054-derived methods and findings were replaced and every quote re-verified against this edition."
   },
   "source_provenance": {
     "record_url": "https://zenodo.org/records/23719196",
@@ -176,36 +179,51 @@
       ]
     }
   ],
-  "refresh_scope": "Registry metadata and checksum-verified current PDF. Existing extracted text, previews and summaries remain attributed to their retained earlier source edition; no new scientific verification. Deposited PDF title page states r2065, released November 11, 2026; registry publication date is November 12. The requested r2066 label is not asserted without source evidence.",
+  "refresh_scope": "Registry metadata refresh, recovery of the r2065 release PDF from the authors' GitHub release after Zenodo record 24151588 was deleted as a duplicate, and checksum/title-page verification. Existing extracted text, previews and summaries remain attributed to their retained earlier r2054 source edition; no new scientific verification. The recovered title page states r2065, released November 11, 2026; the retired Zenodo record was published November 12. The requested r2066 label is not asserted.",
   "primary_pdf_observation": {
+    "file": "observers_are_all_you_need_r2065.pdf",
     "pages": 71,
     "printed_version": "r2065",
     "printed_date": "2026-11-11",
-    "sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
-    "scope": "Current PDF title page and page count checked; the older extracted text and its frozen author-verification receipt remain unchanged."
+    "bytes": 449384,
+    "sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+    "source": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf",
+    "scope": "Recovered author release r2065 title page and page count checked; the retired Zenodo upload's checksum is retained in retired_remote_pdfs. The older extracted text and its frozen author-verification receipt remain unchanged."
   },
   "type": "Paper",
   "methods": [
     {
-      "name": "Finite observer-patch carrier and consensus-repair formalism",
-      "description": "Defines observer patches via port incidence, record algebras, repair interfaces, and authenticated read-from causal posets on a 12-port, 30-seam oriented icosahedral nerve.",
-      "evidence": "Observer Patch Holography (OPH) models observers as finite patches that retain records, compare overlap readbacks, and repair disagreement."
+      "name": "Finite observer-patch algebra and seven-clause observerhood receipt",
+      "description": "Models each observer as an accessible algebra, state, record algebra, overlap interfaces, repair instruments, and checkpoint data, and inhabits all seven operational observer clauses at one finite cut.",
+      "evidence": "The observer named in the title has a theorem-level bounded receipt."
     },
     {
-      "name": "Machine-checked conditional theorem chain and interval diagnostics",
-      "description": "Establishes finite thermodynamic, geometric quotient, gauge-Lie, and conditional field/Einstein constructions under declared premise packets, alongside interval-certified coupling diagnostics.",
-      "evidence": "The finite carrier-to-support leg is constructed from one oriented icosahedral incidence nerve: twelve carrier charts, thirty seam algebras, and twenty"
+      "name": "Twelve-port icosahedral carrier and finite response representation (A1)",
+      "description": "Assumes a finite oriented observer-patch federation whose local carriers have twelve boundary ports, thirty seams, and twenty faces, with a faithful finite-dimensional unitary response representation closed under commutators.",
+      "evidence": "at every finite resolution each local carrier has twelve primitive boundary ports forming the vertices of an oriented triangular boundary with 30 edges and 20 faces, combinatorially the boundary of an icosahedron"
+    },
+    {
+      "name": "Machine-checked conditional theorem chain with displayed premises",
+      "description": "Packages the unconditional finite theorems together with the conditional four-law, closure, and modular-parameter readings, stating each premise where it enters the theorem chain.",
+      "evidence": "The four-law package, the closure readings of P and N and every physical reading of a modular parameter are conditional implications whose premises are displayed where they enter."
+    },
+    {
+      "name": "Interval-certified closure roots and compound-capacity analysis",
+      "description": "Solves the local closure P = φ + √π/AT(P) by interval-certified fixed points per declared map and reads global closure N = log M0(UN) through public-record capacity as the independence number of a compound confusability graph, with bounded counterfamilies testing uniqueness.",
+      "evidence": "The local closure P = φ + √π/AT (P) has interval-certified unique roots for each declared map, and the global closure N = log M0(UN) reads exact public-record capacity as the independence number of a compound confusability graph; a bounded counterfamily shows that its finite base structure does not fix a unique zero."
     }
   ],
   "key_findings": [
-    "Under declared repair-law and calibration premises on one finite regulator stage, the four laws of thermodynamics, fluctuation relations, and the Landauer bound follow as conditional theorems with repair entropy production equaling input-to-repaired relative entropy.",
-    "On the declared twelve-port carrier branch, normalized response metrics yield an exact rank-three Euclidean completion, authenticated read-from provenance generates finite causal posets, and reversible port response yields the local Standard Model Lie type with maximal faithful matter image (SU(3) x SU(2) x U(1))/Z6 under stated contracts.",
-    "Interval-certified fixed points for declared screen-cell fine-structure maps give inverse couplings near 136.994835 and 137.035660 (and 136.3827548 with hadronic spectral data), framed as model diagnostics contingent on physical realization premises."
+    "All seven operational observer clauses are inhabited at one finite cut.",
+    "On finite matrix algebras, every nonnegative normalized valuation additive on coexisting effects is the Born weight of a unique density operator.",
+    "Under a registered repair law, a declared clock and energy calibration, and a refinement-uniform gap family, the four laws of thermodynamics, fluctuation relations, and the Landauer bound form one conditional theorem, with mean repair entropy production equal to input-to-repaired relative entropy.",
+    "Local closure fixed points return inverse couplings 136.9948352 and 137.0356601; the quoted relative residuals, 3.0e-4 and 2.5e-6, are presented as diagnostics of the declared source maps."
   ],
   "key_findings_evidence": [
-    "On one finite regulator stage, a registered repair law, a declared clock-and-energy calibration and a refinement-uniform gap family give the four laws of thermodynamics, fluctuation relations and the Landauer bound as one machine- checked conditional theorem, and the mean entropy production of one repair step equals the relative entropy from its input state to the repaired image.",
-    "Under complete reversible port response and endogenous observer transport, the response has the local Standard Model gauge Lie type, and under a specified matrix-current and fermionic matter contract anomaly balance and tensor descent determine the charges and maximal faith- ful matter image (SU(3) × SU(2) × U(1))/Z6.",
-    "Declared screen-cell maps for the fine-structure constant have interval-certified fixed points at inverse couplings 136.994835... and 137.035660... ; an executed closure with mea- sured hadronic spectral data gives 136.3827548 on an interval that excludes the measured value; these endpoint comparisons are diagnostics."
+    "Thus all seven operational clauses are inhabited at one finite cut.",
+    "On finite matrix algebras, every nonnegative normalized valuation additive on coexisting effects is the Born weight of a unique density operator",
+    "Given a registered repair law, a declared clock and energy calibration and a refinement-uniform gap family, the four laws of thermodynamics, fluctuation relations and the Landauer bound form one conditional theorem, and the mean entropy production of one repair step equals the relative entropy from its input to the repaired image.",
+    "The displayed map’s certified fixed point sits at P = 1.6309720959 and returns AT = 136.9948352; the certified gauge-width variant’s fixed point sits at P = 1.6309682414 and returns 137.0356601. Through the same outer equation the measured 2022 CODATA coupling α−1 = 137.035999177(21) reads back the grain value P = 1.6309682094. The comparisons stand at 3.0 × 10−4 relative for the displayed map and at 2.5 × 10−6 for the gauge-width variant, as diagnostics of the declared source maps."
   ],
   "retired_remote_pdfs": [
     {
@@ -213,13 +231,153 @@
       "url": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
       "bytes": 449348,
       "sha256": "cb10f71191c5b4cb217a264b4137bc77b800293a94bdccd63ac4b8de5e235620",
+      "md5": "1fb60cdcc96e896911a649f9fa2dc909",
       "record_id": "24151588",
       "version": "r2065",
       "status": "http_410",
       "retired_at": "2026-12-14",
-      "note": "Upstream record 24151588 returns HTTP 410."
+      "tombstone_removal_date": "2026-11-21T07:01:49.273797+00:00",
+      "tombstone_reason": "duplicate",
+      "note": "Zenodo record 24151588 was deleted as a duplicate; the API, record page and file URL return HTTP 410. Its bytes are retained here as registry history; the recovered r2065 release is not byte-identical."
     }
   ],
-  "pdf_status": "upstream_gone",
-  "pdf_access_note": "Zenodo record 24151588 returns HTTP 410; the upstream file is no longer available."
+  "pdf_status": "current",
+  "pdf_access_note": "Zenodo record 24151588 was deleted as a duplicate on 2026-11-21 and its file returns HTTP 410; the concept DOI now resolves to the earlier r2054 record 23719196. Downloaded 2026-12-14 from https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf: a 71-page r2065 release with SHA-256 21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e, byte-identical to the repository source PDF and a public object-storage copy. Page 1 carries the catalogued title and seven-author byline; the PDF prints no DOI, but its title, release r2065 and 2026-11-11 date match concept DOI 10.5281/zenodo.18288113 and retired record 24151588. The release is governed by the repository LICENSE (papers: CC BY-NC-SA 4.0), not the retired Zenodo deposit's CC BY 4.0.",
+  "pdf_source": {
+    "name": "observers_are_all_you_need_r2065.pdf",
+    "kind": "author_repository_release",
+    "version": "r2065",
+    "direct_url": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf",
+    "public_mirror_url": "https://wkaxfdgxoqmghwgshymt.supabase.co/storage/v1/object/public/papers/observers_are_all_you_need.pdf",
+    "source_tree_url": "https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/r2065/paper/observers_are_all_you_need.pdf",
+    "release_url": "https://github.com/FloatingPragma/observer-patch-holography/releases/tag/r2065",
+    "release_commit": "bf5a413bb3aa95fe6801f5e078e8eec642670ead",
+    "manifest_url": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/paper_release_manifest.json",
+    "manifest_sha256": "5c2721f06a8a45880ef2303df283ecea72f96835909001aab550b0f9017b488d",
+    "bytes": 449384,
+    "sha256": "21b6d7c378f11ffc853e9c8e0e2581dc3e56a19cb3859ef7b97730f153c1f19e",
+    "md5": "7a065cc56d75d8649a77d967a4013bf6",
+    "pages": 71,
+    "license": "CC-BY-NC-SA-4.0",
+    "license_url": "https://github.com/FloatingPragma/observer-patch-holography/blob/r2065/LICENSE",
+    "license_note": "The repository LICENSE at r2065 assigns papers, book and documentation to CC BY-NC-SA 4.0; the retired Zenodo deposit declared CC BY 4.0. Repository terms apply to this recovered release file.",
+    "title_match": true,
+    "doi_match": "concept",
+    "doi_match_note": "The PDF prints no DOI. Its title and seven-author byline match Zenodo concept DOI 10.5281/zenodo.18288113; its title page prints release r2065 dated 2026-11-11, matching retired record 24151588 (published 2026-11-12), whose tombstone cites the same title.",
+    "byte_identity_with_retired_upload": false,
+    "byte_identity_note": "The recovered release is 449384 bytes with MD5 7a065cc56d75d8649a77d967a4013bf6, versus the retired Zenodo upload's 449348 bytes and MD5 1fb60cdcc96e896911a649f9fa2dc909; both print release r2065 and contain 71 pages.",
+    "retrieved_at": "2026-12-14T23:52:12Z",
+    "verification": "GitHub release asset downloaded with HTTP 200; SHA-256 matches the release manifest entry 21b6d7...; the repository source PDF at tag r2065 and the separate public object-storage copy are byte-identical. pdfinfo reports 71 pages and the title page states 'Paper release: r2065 Released: November 11, 2026'."
+  },
+  "upstream_search": {
+    "checked_at": "2026-12-14T23:52:12Z",
+    "result": "open_copy_found",
+    "search_scope": [
+      "Zenodo concept and records",
+      "DataCite",
+      "Crossref",
+      "OpenAlex",
+      "OSF preprints and nodes",
+      "GitHub releases",
+      "author-hosted and public object-storage URLs",
+      "arXiv",
+      "PhilPapers"
+    ],
+    "conclusion": "Zenodo record 24151588 was deleted as a duplicate and returns HTTP 410; the concept DOI now resolves to the live r2054 record 23719196. No r2065 file remains on Zenodo, DataCite, Crossref, OpenAlex or OSF. The exact r2065 release is still published in the authors' GitHub release and at a byte-identical public URL, so an open copy was downloaded and verified rather than recording absence.",
+    "attempts": [
+      {
+        "url": "https://zenodo.org/api/records/18288113",
+        "status": 200,
+        "result": "Redirects to record 23719196 (r2054, 191-page PDF); no r2065 file."
+      },
+      {
+        "url": "https://zenodo.org/api/records/24151588",
+        "status": 410,
+        "result": "Tombstone: record deleted 2026-11-21T07:01:49Z, reason duplicate."
+      },
+      {
+        "url": "https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content",
+        "status": 410,
+        "result": "Retired r2065 file unavailable."
+      },
+      {
+        "url": "https://zenodo.org/api/records/23719196",
+        "status": 200,
+        "result": "Live r2054 PDF, 1017315 bytes, MD5 c28482248292ff6727f9515f0c530c13."
+      },
+      {
+        "url": "https://zenodo.org/api/records/23719196/versions?size=25",
+        "status": 200,
+        "result": "Four live versions (18288114, 18814582, 23357494, 23719196); none is r2065."
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18288113",
+        "status": 200,
+        "result": "Concept metadata; CC BY 4.0; four HasVersion relations; no r2065 artifact."
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.24151588",
+        "status": 404,
+        "result": "Deleted record metadata is no longer served."
+      },
+      {
+        "url": "https://api.crossref.org/works/10.5281/zenodo.18288113",
+        "status": 404,
+        "result": "Zenodo DOI is not registered with Crossref."
+      },
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.18288113",
+        "status": 200,
+        "result": "W7124527970; six Zenodo locations; primary PDF pointer is the r2054 record 23719196."
+      },
+      {
+        "url": "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Observers%20are%20all%20you%20need",
+        "status": 200,
+        "result": "0 results."
+      },
+      {
+        "url": "https://api.osf.io/v2/nodes/?filter%5Btitle%5D=Observers%20are%20all%20you%20need",
+        "status": 200,
+        "result": "0 results."
+      },
+      {
+        "url": "https://api.github.com/repos/FloatingPragma/observer-patch-holography/releases/tags/r2065",
+        "status": 200,
+        "result": "Release asset observers_are_all_you_need.pdf, 449384 bytes, sha256 21b6d7..., release commit bf5a413."
+      },
+      {
+        "url": "https://github.com/FloatingPragma/observer-patch-holography/releases/download/r2065/observers_are_all_you_need.pdf",
+        "status": 200,
+        "result": "Downloaded; 71 pages; SHA-256 21b6d7...; title page r2065 dated 2026-11-11."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/r2065/paper/observers_are_all_you_need.pdf",
+        "status": 200,
+        "result": "Repository source PDF at tag r2065; 449384 bytes; byte-identical SHA-256."
+      },
+      {
+        "url": "https://wkaxfdgxoqmghwgshymt.supabase.co/storage/v1/object/public/papers/observers_are_all_you_need.pdf",
+        "status": 200,
+        "result": "Public object-storage copy; 449384 bytes; byte-identical SHA-256."
+      },
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=ti:%22Observers%20are%20all%20you%20need%22",
+        "status": 200,
+        "result": "0 entries."
+      },
+      {
+        "url": "https://philpapers.org/rec/MUEFOC",
+        "status": 403,
+        "result": "Cloudflare bot block; record linked by DataCite but page not retrievable."
+      }
+    ]
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_ObserversAllYouNeed/full_text.md"
+    ],
+    "completed_at": "2026-12-14"
+  }
 }

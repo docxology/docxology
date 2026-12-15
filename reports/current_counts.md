@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-14T08:00:23+00:00`
+Generated: `2026-12-15T00:14:18+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -32,9 +32,9 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 - Bibliography works: `258`
 - Paper-folder docs: `257`
-- Full-text extractions: `238`
-- Papers with image galleries: `160`
-- Total extracted images: `9144`
+- Full-text extractions: `242`
+- Papers with image galleries: `165`
+- Total extracted images: `9197`
 - Bibliography docs links: `258`
 
 ### Types
