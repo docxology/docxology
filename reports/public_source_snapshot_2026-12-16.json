@@ -1,17 +1,11 @@
 {
-  "generated_at": "2026-12-16T14:57:32.397069+00:00",
-  "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd",
+  "generated_at": "2026-12-16T19:26:45.588498+00:00",
+  "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
   "source_worktree_clean": false,
   "source_worktree_dirty_paths": [
-    "code/orchestrators/build_pages_artifact.py",
-    "code/src/paper_artifacts.py",
-    "code/src/paper_bundles.py",
-    "code/tests/test_pages_artifact.py",
-    "code/tests/test_paper_bundles.py",
-    "data/media-plane.json",
-    "js/publications.js"
+    "papers/2026_FourCast/FourCast-0.7.0.pdf"
   ],
-  "source_tree_sha": "e74726386be64f860a6f98ed0cb1e5ed4ce715df",
+  "source_tree_sha": "551f31d36121ff67917cf96bc02d72e9ca484d79",
   "date": "2026-12-16",
   "note": "Public API freshness report only. Review before updating curated site claims.",
   "facts": {
@@ -25,7 +19,7 @@
     "GitHub user ActiveInferenceInstitute": {
       "login": "ActiveInferenceInstitute",
       "type": "Organization",
-      "public_repos": 66,
+      "public_repos": 78,
       "updated_at": "2026-11-30T23:54:19Z",
       "html_url": "https://github.com/ActiveInferenceInstitute"
     },
@@ -53,13 +47,13 @@
     },
     "Zenodo exact-name creator records": {
       "total": 145,
-      "first_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-      "first_doi": "10.5281/zenodo.25219740"
+      "first_title": "FourCast — What a cut can tell us about a live stream",
+      "first_doi": "10.5281/zenodo.25303666"
     },
     "Zenodo ORCID-linked records": {
       "total": 235,
-      "first_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-      "first_doi": "10.5281/zenodo.25219740"
+      "first_title": "FourCast — What a cut can tell us about a live stream",
+      "first_doi": "10.5281/zenodo.25303666"
     },
     "Zenodo record 18686966": {
       "title": "ActiveInferenceInstitute/Journal_Utilities: v0.1.0: Hardened, Documented, and Feature-Complete",
@@ -248,7 +242,7 @@
       "result": {
         "login": "ActiveInferenceInstitute",
         "type": "Organization",
-        "public_repos": 66,
+        "public_repos": 78,
         "updated_at": "2026-11-30T23:54:19Z",
         "html_url": "https://github.com/ActiveInferenceInstitute"
       }
@@ -301,8 +295,8 @@
       "ok": true,
       "result": {
         "total": 145,
-        "first_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-        "first_doi": "10.5281/zenodo.25219740"
+        "first_title": "FourCast — What a cut can tell us about a live stream",
+        "first_doi": "10.5281/zenodo.25303666"
       }
     },
     {
@@ -311,8 +305,8 @@
       "ok": true,
       "result": {
         "total": 235,
-        "first_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-        "first_doi": "10.5281/zenodo.25219740"
+        "first_title": "FourCast — What a cut can tell us about a live stream",
+        "first_doi": "10.5281/zenodo.25303666"
       }
     },
     {

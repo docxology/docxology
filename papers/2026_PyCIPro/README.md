@@ -36,9 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24352379](https://doi.org/10.5281/zenodo.24352379)
 - Artifact DOI: [10.5281/zenodo.24352380](https://doi.org/10.5281/zenodo.24352380)
 - Zenodo record: [https://zenodo.org/records/24352379](https://zenodo.org/records/24352379)
-- Historical local PDF: [py-CIPro-manuscript.pdf](https://docxology.github.io/media/papers/2026_PyCIPro/py-CIPro-manuscript.pdf)
+- Verified local copy of the current edition: [py-CIPro-manuscript.pdf](https://docxology.github.io/media/papers/2026_PyCIPro/py-CIPro-manuscript.pdf)
 - Current PDF (Zenodo, version 0.9.3): [py-CIPro-manuscript.pdf](https://zenodo.org/api/records/24352380/files/py-CIPro-manuscript.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/24352379)
 

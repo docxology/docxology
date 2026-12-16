@@ -2,33 +2,33 @@
   "schema_version": "1.0",
   "source_pdf": {
     "name": "FourCast.pdf",
-    "url": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
-    "version": "0.6.0",
-    "record_id": "25259003",
-    "bytes": 3161231,
-    "sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+    "url": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content",
+    "version": "0.7.0",
+    "record_id": "25303666",
+    "bytes": 3814299,
+    "sha256": "93c8718dd335a1078de31795aa234a24c50043fb24bb9b89ac360072baf8f066",
     "concept_doi": "10.5281/zenodo.25259002",
-    "artifact_doi": "10.5281/zenodo.25259003",
-    "md5": "0abab85c2dd244394c0766c7608f07c9",
-    "pages": 25,
-    "storage": "Versioned PDF hosted by Zenodo.",
+    "artifact_doi": "10.5281/zenodo.25303666",
+    "md5": "07ee072dc6b1606148e76cd76c08ad9e",
+    "pages": 45,
+    "storage": "Zenodo hosts FourCast.pdf. The verified local copy is FourCast-0.7.0.pdf.",
     "review_scope": "Verified the byte count and MD5 against the deposit. Reviewed the title page and supporting passages. The reported results were not independently reproduced."
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "e68135d61c49c0d1e9b2b3e4068d3c5a36c20ef774a239e5168c39f9d9cfbed8",
-    "source_pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+    "sha256": "e979f29ff957a9d1b97e8dac6c6275263d3768f988c62dc4072310e6685c07a7",
+    "source_pdf_sha256": "93c8718dd335a1078de31795aa234a24c50043fb24bb9b89ac360072baf8f066",
     "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
     "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
   },
   "registry_observation": {
-    "url": "https://zenodo.org/api/records/25259003",
-    "record_id": "25259003",
-    "doi": "10.5281/zenodo.25259003",
+    "url": "https://zenodo.org/api/records/25303666",
+    "record_id": "25303666",
+    "doi": "10.5281/zenodo.25303666",
     "conceptdoi": "10.5281/zenodo.25259002",
-    "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-    "publication_date": "2026-12-15",
-    "version": "0.6.0",
+    "title": "FourCast — What a cut can tell us about a live stream",
+    "publication_date": "2026-12-16",
+    "version": "0.7.0",
     "creators": [
       {
         "name": "Friedman, Daniel Ari",
@@ -51,7 +51,7 @@
         "scheme": "url"
       },
       {
-        "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
+        "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
         "relation": "isSupplementTo",
         "scheme": "url"
       }
@@ -59,19 +59,19 @@
     "files": [
       {
         "key": "FourCast.pdf",
-        "size": 3161231,
-        "checksum": "md5:0abab85c2dd244394c0766c7608f07c9"
+        "size": 3814299,
+        "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e"
       }
     ],
-    "observed": "2026-12-15",
-    "observed_at": "2026-12-15T23:54:09Z",
-    "published_at": "2026-12-15T23:36:37.915239+00:00",
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T19:23:22Z",
+    "published_at": "2026-12-16T18:57:26.198731+00:00",
     "datacite": [
       {
         "url": "https://api.datacite.org/dois/10.5281/zenodo.25259002",
         "doi": "10.5281/zenodo.25259002",
         "state": "findable",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "creators": [
           {
             "name": "Friedman, Daniel Ari",
@@ -99,10 +99,10 @@
         }
       },
       {
-        "url": "https://api.datacite.org/dois/10.5281/zenodo.25259003",
-        "doi": "10.5281/zenodo.25259003",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25303666",
+        "doi": "10.5281/zenodo.25303666",
         "state": "findable",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "creators": [
           {
             "name": "Friedman, Daniel Ari",
@@ -133,21 +133,23 @@
   },
   "document_observation": {
     "title": "FourCast",
-    "subtitle": "Recovering from an uncertain cut in OBS Studio",
+    "subtitle": "What a cut can tell us about a live stream",
     "byline": [
       "Friedman, Daniel Ari"
     ],
     "orcid": "0000-0001-6232-9096",
-    "printed_doi": "10.5281/zenodo.25259003",
+    "printed_doi": "10.5281/zenodo.25303666",
     "review_scope": "The rendered first page shows the title, subtitle, sole author, ORCID, and version DOI.",
     "affiliation": "Active Inference Institute"
   },
   "repository_observation": {
     "repository": "https://github.com/docxology/fourcast",
-    "source_commit": "47e7f8ced9d94841f0abc1981cd793807c80de7f",
-    "citation": "https://github.com/docxology/fourcast/blob/47e7f8ced9d94841f0abc1981cd793807c80de7f/CITATION.cff",
+    "source_commit": "751ada8082453221d0820b5e5aef50e8cf41ef75",
+    "citation": "https://github.com/docxology/fourcast/blob/751ada8082453221d0820b5e5aef50e8cf41ef75/CITATION.cff",
     "historical_reference": "https://github.com/docxology/fourcast/tree/f48a5cc9f0d8d917702d94f74bb8838343ba3a49",
-    "scope": "The December 15 check found no public release or tag. The December 16 scan found seven later demo releases. None distributes the paper. The repository citation file at the Zenodo-linked revision names the working paper and its version DOI. Section 17.1 says the initial revision in the references predates the experiments."
+    "scope": "The Zenodo-linked revision identifies the manuscript and its software revision separately. The publication manifest matches the deposited file size and SHA-256. The seven GitHub demos distribute videos and production bundles. Section 25.1 identifies the initial code revision as predating the experiments.",
+    "publication_manifest": "https://github.com/docxology/fourcast/blob/751ada8082453221d0820b5e5aef50e8cf41ef75/docs/manuscript/publication.json",
+    "software_revision": "191828f0b345db2aaaabad5b68d345ea4838b262"
   },
   "current_summary_review": {
     "method_evidence_pages": [
@@ -155,20 +157,17 @@
         6
       ],
       [
-        16
+        20
       ],
       [
-        16
+        23
       ],
       [
-        17
+        34
       ]
     ],
     "finding_evidence_pages": [
       [
-        15
-      ],
-      [
         6
       ],
       [
@@ -176,12 +175,34 @@
       ],
       [
         6
+      ],
+      [
+        34
       ]
     ]
   },
   "rights_observation": {
     "status": "open_license_verified",
-    "note": "The Zenodo working paper carries a CC BY 4.0 license. Section 17.4 identifies the software license as MIT.",
-    "observed": "2026-12-15"
-  }
+    "note": "The working paper is licensed under CC BY 4.0. The FourCast software uses the MIT license.",
+    "observed": "2026-12-16"
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-16.md",
+      "sha256": "e68135d61c49c0d1e9b2b3e4068d3c5a36c20ef774a239e5168c39f9d9cfbed8",
+      "edition": "0.6.0",
+      "source_pdf": "FourCast.pdf",
+      "source_pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+      "source_pdf_bytes": 3161231,
+      "source_pdf_md5": "0abab85c2dd244394c0766c7608f07c9",
+      "record_id": "25259003",
+      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+      "publication_date": "2026-12-15",
+      "artifact_doi": "10.5281/zenodo.25259003",
+      "source_pdf_url": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
+      "prior_pdf_git": "https://github.com/docxology/docxology/blob/aa9414a6a8d29f024c68b79d5f9a4edae5168375/papers/2026_FourCast/FourCast.pdf",
+      "prior_metadata_git": "https://github.com/docxology/docxology/blob/aa9414a6a8d29f024c68b79d5f9a4edae5168375/papers/2026_FourCast/metadata.json",
+      "prior_evidence_git": "https://github.com/docxology/docxology/blob/aa9414a6a8d29f024c68b79d5f9a4edae5168375/papers/2026_FourCast/source_evidence.json"
+    }
+  ]
 }

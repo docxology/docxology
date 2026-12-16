@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:05:28Z",
-  "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd",
+  "generated_at": "2026-12-16T19:29:44Z",
+  "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
   "date": "2026-12-16",
   "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
   "sections": [
@@ -483,18 +483,18 @@
       "ok": true,
       "items": [
         {
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "doi": "10.5281/zenodo.25303666",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "0.7.0"
+        },
+        {
           "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
           "doi": "10.5281/zenodo.25219740",
           "publication_date": "2026-12-14",
           "resource_type": "publication",
           "version": "2026.12.14"
-        },
-        {
-          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-          "doi": "10.5281/zenodo.25259003",
-          "publication_date": "2026-12-15",
-          "resource_type": "publication",
-          "version": "0.6.0"
         },
         {
           "title": "Active Inference Skills",
@@ -1506,18 +1506,18 @@
       "ok": true,
       "items": [
         {
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "doi": "10.5281/zenodo.25303666",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "0.7.0"
+        },
+        {
           "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
           "doi": "10.5281/zenodo.25219740",
           "publication_date": "2026-12-14",
           "resource_type": "publication",
           "version": "2026.12.14"
-        },
-        {
-          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-          "doi": "10.5281/zenodo.25259003",
-          "publication_date": "2026-12-15",
-          "resource_type": "publication",
-          "version": "0.6.0"
         },
         {
           "title": "Active Inference Skills",
@@ -3245,7 +3245,7 @@
       "items": [
         {
           "login": "ActiveInferenceInstitute",
-          "public_repos": 66,
+          "public_repos": 78,
           "html_url": "https://github.com/ActiveInferenceInstitute",
           "updated_at": "2026-11-30T23:54:19Z"
         }

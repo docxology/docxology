@@ -1,8 +1,8 @@
 <!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
 
-# AGENTS.md — FourCast — Recovering from an uncertain cut in OBS Studio
+# AGENTS.md — FourCast — What a cut can tell us about a live stream
 
-**Paper**: FourCast — Recovering from an uncertain cut in OBS Studio (2026)
+**Paper**: FourCast — What a cut can tell us about a live stream (2026)
 **Domain**: Computational
 **Authors**: Daniel Ari Friedman
 
@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Simulated switching, Paired fault and recovery tests, Recovery criteria
-- Identifies findings: HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut., In the paired recovery trials, checking both scenes first reached the target with one transition under either fault., When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.
+- Extracts methods: Simulated switching, Competing cues, Missing observations
+- Identifies findings: The same error occurred before and after a cut. Retrying without checking reversed one successful cut., In nine schedules, the scene role stayed the same at 108 of 126 paper starts. A scene label alone could miss a change of paper., In the model, independently losing half the Preview readings increased surprise while reducing information about the underlying event.
 - Maps contributions to Computational literature
 
 ### 🎓 EDUCATOR
@@ -26,7 +26,7 @@
 - Maintains prerequisite knowledge mapping
 
 ### 🔗 INTEGRATOR
-- Connects FourCast — Recovering from an uncertain cut in OBS Studio to related works in the bibliography
+- Connects FourCast — What a cut can tell us about a live stream to related works in the bibliography
 - Maps paper-to-software relationships
 - Updates cross-domain connections
 

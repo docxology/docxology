@@ -1,6 +1,6 @@
 <!-- docxology:generated-document README.md; ownership=explicit-manifest -->
 
-# 💻 FourCast — Recovering from an uncertain cut in OBS Studio
+# 💻 FourCast — What a cut can tell us about a live stream
 
 **Daniel Ari Friedman** (2026) · *Zenodo (working paper)*
 
@@ -10,25 +10,25 @@
 
 ## Abstract
 
-> The author tested three recovery policies with a simulated video switcher. A request could return HTTP 503 before or after a cut. In six recovery trials, a client that checked both scenes reached the intended scene with one transition under either fault. A competing cue could change the next scene, so the decision also depended on preserving the original goal. Across nine example schedules, 108 of 126 paper starts reused the preceding scene role. Confirming the scene alone could therefore miss a change in the document on screen. The paper proposes a separate study of human operators.
+> A producer can see “Slides” on the switcher even when viewers see the wrong paper. In 22 scripted trials with a simulated switcher, a cut that failed and a cut that succeeded produced the same error. Retrying reversed a successful cut. The author also examined nine public schedules and found that 108 of 126 paper starts kept the preceding scene role. The expanded edition models missing Preview readings, compares two explanations of sequential judgments and calculates how long a caption and its picture remain available together. Studies with human participants are proposed.
 
 ## Keywords
 
-`OBS Studio` · `live production` · `human-computer interaction` · `video switching` · `fault injection` · `interruption recovery`
+`OBS Studio` · `live production` · `media studies` · `human-computer interaction` · `interruption recovery` · `caption accessibility` · `holographic free energy principle` · `quantum cognition` · `sequential judgments`
 
 ## Methods
 
-- **Simulated switching** — Three deterministic experiments exercised the HTTP bridge against a simulated video switcher.
-- **Paired fault and recovery tests** — Each trial injected a fault during the first action and requested state after removing it.
-- **Recovery criteria** — A successful recovery required both the intended final scene and a single transition.
-- **Competing cues** — A second simulated operator changed Preview immediately before or after the recovery read.
+- **Simulated switching** — The author tested command failures and recovery policies in 22 scripted trials.
+- **Competing cues** — A second simulated operator changed Preview on either side of the state check.
+- **Missing observations** — A model with four equally likely histories varies the chance of losing a Preview reading.
+- **Caption timing** — Worked examples measure when a correct caption and its picture are both available before the reply deadline.
 
 ## Key Findings
 
-- HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut.
-- In the paired recovery trials, checking both scenes first reached the target with one transition under either fault.
-- When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.
-- Across nine example schedules, 108 of 126 paper starts reused the previous scene role.
+- The same error occurred before and after a cut. Retrying without checking reversed one successful cut.
+- In nine schedules, the scene role stayed the same at 108 of 126 paper starts. A scene label alone could miss a change of paper.
+- In the model, independently losing half the Preview readings increased surprise while reducing information about the underlying event.
+- Overlap between the picture and a correct caption gives viewers time to use both. It cannot establish what they understood.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
@@ -36,17 +36,17 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 - GitHub repository: [docxology/fourcast](https://github.com/docxology/fourcast)
 - DOI: [10.5281/zenodo.25259002](https://doi.org/10.5281/zenodo.25259002)
-- Artifact DOI: [10.5281/zenodo.25259003](https://doi.org/10.5281/zenodo.25259003)
-- Zenodo record: [https://zenodo.org/records/25259003](https://zenodo.org/records/25259003)
+- Artifact DOI: [10.5281/zenodo.25303666](https://doi.org/10.5281/zenodo.25303666)
+- Zenodo record: [https://zenodo.org/records/25303666](https://zenodo.org/records/25303666)
+- Verified local copy of the current edition: [FourCast-0.7.0.pdf](FourCast-0.7.0.pdf)
 - Historical local PDF: [FourCast.pdf](https://docxology.github.io/media/papers/2026_FourCast/FourCast.pdf)
-- Current PDF (Zenodo, version 0.6.0): [FourCast.pdf](https://zenodo.org/api/records/25259003/files/FourCast.pdf/content)
-- Local PDFs remain preserved historical archives.
+- Current PDF (Zenodo, version 0.7.0): [FourCast.pdf](https://zenodo.org/api/records/25303666/files/FourCast.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c
+- PDF SHA-256: 93c8718dd335a1078de31795aa234a24c50043fb24bb9b89ac360072baf8f066
 
 ## Citation
 
-> Daniel Ari Friedman (2026). *FourCast — Recovering from an uncertain cut in OBS Studio*. Zenodo (working paper). DOI: 10.5281/zenodo.25259002. URL: https://doi.org/10.5281/zenodo.25259002.
+> Daniel Ari Friedman (2026). *FourCast — What a cut can tell us about a live stream*. Zenodo (working paper). DOI: 10.5281/zenodo.25259002. URL: https://doi.org/10.5281/zenodo.25259002.
 
 ## Related
 

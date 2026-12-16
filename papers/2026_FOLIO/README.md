@@ -35,9 +35,8 @@
 - DOI: [10.5281/zenodo.24803914](https://doi.org/10.5281/zenodo.24803914)
 - Artifact DOI: [10.5281/zenodo.24803915](https://doi.org/10.5281/zenodo.24803915)
 - Zenodo record: [https://zenodo.org/records/24803915](https://zenodo.org/records/24803915)
-- Historical local PDF: [FOLIO-Manuscript.pdf](https://docxology.github.io/media/papers/2026_FOLIO/FOLIO-Manuscript.pdf)
+- Verified local copy of the current edition: [FOLIO-Manuscript.pdf](https://docxology.github.io/media/papers/2026_FOLIO/FOLIO-Manuscript.pdf)
 - Current PDF (Zenodo, version 1): [FOLIO-Manuscript.pdf](https://zenodo.org/api/records/24803915/files/FOLIO-Manuscript.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 5fc76f2196148bce186fc426392eb59d3f60a8a2aa05ec32c9ee98a7d20ea2b8
 

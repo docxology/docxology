@@ -228,7 +228,7 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 211 | [2026_GNNBasedActive](2026_GNNBasedActive/) | ✅ | 2026 | GNNBasedActive |
 | 212 | [2026_BlakeanEntomology](2026_BlakeanEntomology/) | [Zenodo PDF](https://zenodo.org/api/records/23900583/files/Blakean_Entomology.pdf/content) | 2026 | BlakeanEntomology |
 | 213 | [2026_StatesChange](2026_StatesChange/) | [Zenodo PDF](https://zenodo.org/api/records/23900617/files/Blakean_Federalism.pdf/content) | 2026 | StatesChange |
-| 214 | [2026_ObserversAllYouNeed](2026_ObserversAllYouNeed/) | [Zenodo PDF](https://zenodo.org/api/records/24151588/files/observers_are_all_you_need.pdf/content) | 2026 | ObserversAllYouNeed |
+| 214 | [2026_ObserversAllYouNeed](2026_ObserversAllYouNeed/) | [✅](https://docxology.github.io/media/papers/2026_ObserversAllYouNeed/observers_are_all_you_need_r2065.pdf) | 2026 | ObserversAllYouNeed |
 | 215 | [2026_Rikishi](2026_Rikishi/) | [Zenodo PDF](https://zenodo.org/api/records/23987671/files/rikishi-1.1.0-paper.pdf/content) | 2026 | Rikishi |
 | 216 | [2026_SymposiumPresenterProgram](2026_SymposiumPresenterProgram/) | [Zenodo PDF](https://zenodo.org/api/records/23986505/files/Active-Inference-Symposium-2026-Presenter-Program-v3.2.0.pdf/content) | 2026 | SymposiumPresenterProgram |
 | 217 | [2026_OPHFEP_Synergetics](2026_OPHFEP_Synergetics/) | ✅ | 2026 | OPH, FEP and Synergetics |
@@ -274,7 +274,7 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 257 | [2026_LeanScripture](2026_LeanScripture/) | — | 2026 | LeanScripture |
 | 258 | [2026_ActiveInferenceSkills](2026_ActiveInferenceSkills/) | [Zenodo PDF](https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content) | 2026 | ActiveInferenceSkills |
 | 259 | [2026_InferenceCooperative](2026_InferenceCooperative/) | [Zenodo PDF](https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content) | 2026 | InferenceCooperative |
-| 260 | [2026_FourCast](2026_FourCast/) | [Zenodo PDF](https://zenodo.org/api/records/25259003/files/FourCast.pdf/content) | 2026 | FourCast |
+| 260 | [2026_FourCast](2026_FourCast/) | [Zenodo PDF](https://zenodo.org/api/records/25303666/files/FourCast.pdf/content) | 2026 | FourCast |
 
 ## Scripts
 
