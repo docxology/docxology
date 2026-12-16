@@ -36,9 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24837981](https://doi.org/10.5281/zenodo.24837981)
 - Artifact DOI: [10.5281/zenodo.24837982](https://doi.org/10.5281/zenodo.24837982)
 - Zenodo record: [https://zenodo.org/records/24837982](https://zenodo.org/records/24837982)
-- Historical local PDF: [active_cardference_paper_v1.pdf](https://docxology.github.io/media/papers/2026_ActiveCardference/active_cardference_paper_v1.pdf)
+- Verified local copy of the current edition: [active_cardference_paper_v1.pdf](https://docxology.github.io/media/papers/2026_ActiveCardference/active_cardference_paper_v1.pdf)
 - Current PDF (Zenodo, version v1): [active_cardference_paper_v1.pdf](https://zenodo.org/api/records/24837982/files/active_cardference_paper_v1.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: c815b934055f5e3ac1f2e980f431149da0faa4c57063dddec31362981a9fa737
 

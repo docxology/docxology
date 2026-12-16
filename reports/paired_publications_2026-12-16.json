@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:13:16Z",
+  "generated_at": "2026-12-16T19:28:33Z",
   "source": "GitHub Releases API + Zenodo Records API",
   "owners": [
     "docxology",
@@ -11,8 +11,8 @@
     "pairs": 1210,
     "strong_pairs": 102,
     "software_cataloged": 2,
-    "already_reviewed": 1132,
-    "needs_review": 69,
+    "already_reviewed": 1201,
+    "needs_review": 0,
     "create_new": 0,
     "update_existing": 7
   },
@@ -8407,40 +8407,40 @@
       "folder": "2026_BlackLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-108-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/black_line",
       "github_release_url": "https://github.com/docxology/black_line/releases/tag/v0.6.2",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.6.2",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-108-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/black_line",
       "github_release_url": "https://github.com/docxology/black_line/releases/tag/v0.6.1",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.6.1",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-108-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/black_line",
       "github_release_url": "https://github.com/docxology/black_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -8515,76 +8515,76 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-111-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/black_line",
       "github_release_url": "https://github.com/docxology/black_line/releases/tag/v0.6.2",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.6.2",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-111-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/black_line",
       "github_release_url": "https://github.com/docxology/black_line/releases/tag/v0.6.1",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.6.1",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-111-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/black_line",
       "github_release_url": "https://github.com/docxology/black_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-112-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/blue_line",
       "github_release_url": "https://github.com/docxology/blue_line/releases/tag/v0.3.2",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.3.2",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-112-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/blue_line",
       "github_release_url": "https://github.com/docxology/blue_line/releases/tag/v0.3.1",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.3.1",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-112-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/blue_line",
       "github_release_url": "https://github.com/docxology/blue_line/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.2.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -8623,40 +8623,40 @@
       "folder": "2026_BlueLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-115-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/blue_line",
       "github_release_url": "https://github.com/docxology/blue_line/releases/tag/v0.3.2",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.3.2",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-115-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/blue_line",
       "github_release_url": "https://github.com/docxology/blue_line/releases/tag/v0.3.1",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.3.1",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-115-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/blue_line",
       "github_release_url": "https://github.com/docxology/blue_line/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.2.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -8731,11 +8731,11 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-118-24124417 records this pair as source-archive-only; do not create a duplicate bibliography row",
       "github_repo": "docxology/golden_line",
       "github_release_url": "https://github.com/docxology/golden_line/releases/tag/v0.7.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
@@ -8743,11 +8743,11 @@
       "folder": "2026_GoldenLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-119-24124417 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "docxology/golden_line",
       "github_release_url": "https://github.com/docxology/golden_line/releases/tag/v0.6.2",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
@@ -8755,11 +8755,11 @@
       "folder": "2026_GoldenLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-119-24124417 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "docxology/golden_line",
       "github_release_url": "https://github.com/docxology/golden_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
@@ -8839,83 +8839,83 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-122-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/golden_line",
       "github_release_url": "https://github.com/docxology/golden_line/releases/tag/v0.7.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.7.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-122-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/golden_line",
       "github_release_url": "https://github.com/docxology/golden_line/releases/tag/v0.6.2",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.6.2",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-122-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/golden_line",
       "github_release_url": "https://github.com/docxology/golden_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-123-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/green_line",
       "github_release_url": "https://github.com/docxology/green_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-123-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/green_line",
       "github_release_url": "https://github.com/docxology/green_line/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.4.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-123-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/green_line",
       "github_release_url": "https://github.com/docxology/green_line/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.2.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-124-24124419 records this pair as source-archive-only; do not create a duplicate bibliography row",
       "github_repo": "docxology/green_line",
       "github_release_url": "https://github.com/docxology/green_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
@@ -8923,11 +8923,11 @@
       "folder": "2026_GreenLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-125-24124419 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "docxology/green_line",
       "github_release_url": "https://github.com/docxology/green_line/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
@@ -8935,11 +8935,11 @@
       "folder": "2026_GreenLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-125-24124419 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "docxology/green_line",
       "github_release_url": "https://github.com/docxology/green_line/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
@@ -9091,76 +9091,76 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-128-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.9.1",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-128-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.9.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-128-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.8.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.8.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-128-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.7.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.7.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-128-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-128-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.4.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -9171,83 +9171,83 @@
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
       "zenodo_record_url": "https://zenodo.org/records/24069433",
-      "release_tag": "v0.9.1",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.24069433",
-      "title": "White Line: A Typed Ledger for the Edge of the Claim",
-      "confidence": "needs_review",
-      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/line_set",
-      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
-      "zenodo_record_url": "https://zenodo.org/records/24069433",
-      "release_tag": "v0.9.0",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.24069433",
-      "title": "White Line: A Typed Ledger for the Edge of the Claim",
-      "confidence": "needs_review",
-      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/line_set",
-      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.8.0",
-      "zenodo_record_url": "https://zenodo.org/records/24069433",
-      "release_tag": "v0.8.0",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.24069433",
-      "title": "White Line: A Typed Ledger for the Edge of the Claim",
-      "confidence": "needs_review",
-      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/line_set",
-      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.7.0",
-      "zenodo_record_url": "https://zenodo.org/records/24069433",
-      "release_tag": "v0.7.0",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.24069433",
-      "title": "White Line: A Typed Ledger for the Edge of the Claim",
-      "confidence": "needs_review",
-      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/line_set",
-      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.5.0",
-      "zenodo_record_url": "https://zenodo.org/records/24069433",
-      "release_tag": "v0.5.0",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.24069433",
-      "title": "White Line: A Typed Ledger for the Edge of the Claim",
-      "confidence": "needs_review",
-      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/line_set",
-      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.4.0",
-      "zenodo_record_url": "https://zenodo.org/records/24069433",
-      "release_tag": "v0.4.0",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.24069438",
-      "title": "The Silver Line: A Memory-and-Succession Instrument",
-      "confidence": "needs_review",
-      "reason": "P20261215-130-24124425 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/line_set",
-      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
-      "zenodo_record_url": "https://zenodo.org/records/24069438",
       "release_tag": "v0.9.1",
       "folder": ""
     },
     {
       "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.24069433",
+      "title": "White Line: A Typed Ledger for the Edge of the Claim",
+      "confidence": "needs_review",
+      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/line_set",
+      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
+      "zenodo_record_url": "https://zenodo.org/records/24069433",
+      "release_tag": "v0.9.0",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.24069433",
+      "title": "White Line: A Typed Ledger for the Edge of the Claim",
+      "confidence": "needs_review",
+      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/line_set",
+      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.8.0",
+      "zenodo_record_url": "https://zenodo.org/records/24069433",
+      "release_tag": "v0.8.0",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.24069433",
+      "title": "White Line: A Typed Ledger for the Edge of the Claim",
+      "confidence": "needs_review",
+      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/line_set",
+      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.7.0",
+      "zenodo_record_url": "https://zenodo.org/records/24069433",
+      "release_tag": "v0.7.0",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.24069433",
+      "title": "White Line: A Typed Ledger for the Edge of the Claim",
+      "confidence": "needs_review",
+      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/line_set",
+      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.5.0",
+      "zenodo_record_url": "https://zenodo.org/records/24069433",
+      "release_tag": "v0.5.0",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.24069433",
+      "title": "White Line: A Typed Ledger for the Edge of the Claim",
+      "confidence": "needs_review",
+      "reason": "P20261215-129-24124429 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/line_set",
+      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.4.0",
+      "zenodo_record_url": "https://zenodo.org/records/24069433",
+      "release_tag": "v0.4.0",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.24069438",
+      "title": "The Silver Line: A Memory-and-Succession Instrument",
+      "confidence": "needs_review",
+      "reason": "P20261215-130-24124425 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/line_set",
+      "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
+      "zenodo_record_url": "https://zenodo.org/records/24069438",
+      "release_tag": "v0.9.1",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069438",
       "title": "The Silver Line: A Memory-and-Succession Instrument",
       "confidence": "needs_review",
@@ -9379,76 +9379,76 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-132-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.1",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.9.1",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-132-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.9.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.9.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-132-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.8.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.8.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-132-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.7.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.7.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-132-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-132-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/line_set",
       "github_release_url": "https://github.com/docxology/line_set/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.4.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -9499,28 +9499,28 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-136-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/red_line",
       "github_release_url": "https://github.com/docxology/red_line/releases/tag/v0.5.2",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.2",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-136-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/red_line",
       "github_release_url": "https://github.com/docxology/red_line/releases/tag/v0.5.1",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.1",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -9571,64 +9571,64 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-139-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/red_line",
       "github_release_url": "https://github.com/docxology/red_line/releases/tag/v0.5.2",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.2",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-139-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/red_line",
       "github_release_url": "https://github.com/docxology/red_line/releases/tag/v0.5.1",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.1",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-140-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/silver_line",
       "github_release_url": "https://github.com/docxology/silver_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-140-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/silver_line",
       "github_release_url": "https://github.com/docxology/silver_line/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.4.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-140-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/silver_line",
       "github_release_url": "https://github.com/docxology/silver_line/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.2.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -9667,40 +9667,40 @@
       "folder": "2026_SilverLine"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-143-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/silver_line",
       "github_release_url": "https://github.com/docxology/silver_line/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-143-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/silver_line",
       "github_release_url": "https://github.com/docxology/silver_line/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.4.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-143-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/silver_line",
       "github_release_url": "https://github.com/docxology/silver_line/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.2.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -9775,40 +9775,40 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-146-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/white_line",
       "github_release_url": "https://github.com/docxology/white_line/releases/tag/v0.9.2",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.9.2",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-146-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/white_line",
       "github_release_url": "https://github.com/docxology/white_line/releases/tag/v0.9.1",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.9.1",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-146-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/white_line",
       "github_release_url": "https://github.com/docxology/white_line/releases/tag/v0.8.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.8.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -9883,40 +9883,40 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-150-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/white_line",
       "github_release_url": "https://github.com/docxology/white_line/releases/tag/v0.9.2",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.9.2",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-150-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/white_line",
       "github_release_url": "https://github.com/docxology/white_line/releases/tag/v0.9.1",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.9.1",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-150-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/white_line",
       "github_release_url": "https://github.com/docxology/white_line/releases/tag/v0.8.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.8.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -10039,64 +10039,64 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-153-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.6.1",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-153-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.6.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-153-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.5.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-153-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.4.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069423",
       "title": "Golden Line: Toward What Matters",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-153-24124417 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069423",
       "release_tag": "v0.2.0",
-      "folder": "2026_GoldenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -10279,64 +10279,64 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-157-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.6.1",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-157-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.6.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-157-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.5.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.5.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-157-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.4.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.4.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.24069456",
       "title": "Green Line: a capacity-under-development instrument",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261215-157-24124419 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/witness_register",
       "github_release_url": "https://github.com/docxology/witness_register/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/24069456",
       "release_tag": "v0.2.0",
-      "folder": "2026_GreenLine"
+      "folder": ""
     },
     {
       "action_type": "already_reviewed",
@@ -14455,88 +14455,88 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1-studio",
-      "folder": "2026_FourCast"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1-review-3",
-      "folder": "2026_FourCast"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1-review-2",
-      "folder": "2026_FourCast"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1-review-1",
-      "folder": "2026_FourCast"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1-full",
-      "folder": "2026_FourCast"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1-formats",
-      "folder": "2026_FourCast"
+      "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25259002",
       "title": "FourCast — What a cut can tell us about a live stream",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
       "github_repo": "docxology/fourcast",
       "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
       "zenodo_record_url": "https://zenodo.org/records/25259002",
       "release_tag": "demos-2026.1",
-      "folder": "2026_FourCast"
+      "folder": ""
     }
   ],
   "pairs": [
@@ -28846,11 +28846,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931907",
@@ -30075,11 +30075,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932047",
@@ -31287,11 +31287,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932066",
@@ -32502,11 +32502,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932112",
@@ -33724,11 +33724,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932039",
@@ -35086,11 +35086,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931965",
@@ -36416,11 +36416,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21086293",
@@ -38245,11 +38245,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21176001",
@@ -41554,11 +41554,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20938523",
@@ -42917,11 +42917,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931870",
@@ -44219,11 +44219,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24987624",
@@ -45507,11 +45507,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20931927",
@@ -46796,11 +46796,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "20932025",
@@ -49250,11 +49250,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24987671",
@@ -51036,11 +51036,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21229620",
@@ -52565,11 +52565,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21281510",
@@ -53987,11 +53987,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21298884",
@@ -55192,11 +55192,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21298891",
@@ -56397,11 +56397,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "21298893",
@@ -57651,11 +57651,11 @@
         "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v1.2.0",
         "published_at": "2026-03-12T23:00:39Z",
         "assets": [],
-        "full_name": "docxology/codomyrmex",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "86da8e36c2830d20a36f5aa5659e382d09e3918b95a15170ebafdaf904322b6d"
-        }
+        },
+        "full_name": "docxology/codomyrmex"
       },
       "record": {
         "record_id": "21750801",
@@ -59486,11 +59486,11 @@
         "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v0.1.6",
         "published_at": "2026-02-17T20:37:24Z",
         "assets": [],
-        "full_name": "docxology/codomyrmex",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "0783016756c3f438ce6bacbd26a17f0ad44750760b6a27bf33aa50fb054f962a"
-        }
+        },
+        "full_name": "docxology/codomyrmex"
       },
       "record": {
         "record_id": "21750801",
@@ -65816,11 +65816,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "21754240",
@@ -66561,11 +66561,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "21754242",
@@ -79708,11 +79708,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "23955189",
@@ -101550,11 +101550,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124420",
@@ -102341,11 +102341,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124416",
@@ -103248,11 +103248,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124417",
@@ -104069,11 +104069,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124429",
@@ -104689,11 +104689,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124425",
@@ -105302,11 +105302,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124418",
@@ -105972,11 +105972,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "24124419",
@@ -109562,11 +109562,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24625811",
@@ -110776,11 +110776,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24636916",
@@ -113725,11 +113725,11 @@
         "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
         "published_at": "2026-06-05T00:06:45Z",
         "assets": [],
-        "full_name": "docxology/template",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-        }
+        },
+        "full_name": "docxology/template"
       },
       "record": {
         "record_id": "24987655",
@@ -147196,11 +147196,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25069476",
@@ -148170,11 +148170,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25071244",
@@ -149181,11 +149181,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25069691",
@@ -150271,11 +150271,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25069693",
@@ -157248,11 +157248,11 @@
             "size": 745617
           }
         ],
-        "full_name": "docxology/witness_register",
         "body_redaction": {
           "policy": "local-filesystem-paths-v1",
           "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-        }
+        },
+        "full_name": "docxology/witness_register"
       },
       "record": {
         "record_id": "25084249",
@@ -171766,11 +171766,11 @@
           "size": 745617
         }
       ],
-      "full_name": "docxology/witness_register",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "cbe32ea6fb2aca1df412fe076b0bb6ffd2581ecbda42c90ddaf550be8d63b3a9"
-      }
+      },
+      "full_name": "docxology/witness_register"
     },
     {
       "owner": "docxology",
@@ -172224,11 +172224,11 @@
       "html_url": "https://github.com/docxology/template/releases/tag/v3.2.0",
       "published_at": "2026-06-05T00:06:45Z",
       "assets": [],
-      "full_name": "docxology/template",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "6f9b0f471b8bd1fb5be7779c27dbe62993aea74c9c0e6e82552fdd471b61f6fd"
-      }
+      },
+      "full_name": "docxology/template"
     },
     {
       "owner": "docxology",
@@ -179390,11 +179390,11 @@
       "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v1.2.0",
       "published_at": "2026-03-12T23:00:39Z",
       "assets": [],
-      "full_name": "docxology/codomyrmex",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "86da8e36c2830d20a36f5aa5659e382d09e3918b95a15170ebafdaf904322b6d"
-      }
+      },
+      "full_name": "docxology/codomyrmex"
     },
     {
       "owner": "docxology",
@@ -179586,11 +179586,11 @@
       "html_url": "https://github.com/docxology/codomyrmex/releases/tag/v0.1.6",
       "published_at": "2026-02-17T20:37:24Z",
       "assets": [],
-      "full_name": "docxology/codomyrmex",
       "body_redaction": {
         "policy": "local-filesystem-paths-v1",
         "source_sha256": "0783016756c3f438ce6bacbd26a17f0ad44750760b6a27bf33aa50fb054f962a"
-      }
+      },
+      "full_name": "docxology/codomyrmex"
     },
     {
       "owner": "docxology",
@@ -233379,7 +233379,7 @@
   "classification_cache": {
     "inputs": {
       "bibliography_sha256": "5f5c6c5ca3aeb1df5f1131648067106bfdb00e525c0d3b9575a7fdb6df45c552",
-      "decisions_sha256": "326e590143ca06a46994ef940bfda12fc42c924f55c2a0adddbca023510f7cab"
+      "decisions_sha256": "523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07"
     },
     "already_reviewed": [
       [
@@ -245804,6 +245804,60 @@
       ],
       [
         [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/black_line/releases/tag/v0.6.2",
+          "https://zenodo.org/records/24069423",
+          "docxology/black_line",
+          "golden line: toward what matters",
+          "v0.6.2"
+        ],
+        {
+          "group_id": "P20261215-108-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/black_line/releases/tag/v0.6.1",
+          "https://zenodo.org/records/24069423",
+          "docxology/black_line",
+          "golden line: toward what matters",
+          "v0.6.1"
+        ],
+        {
+          "group_id": "P20261215-108-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/black_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/black_line",
+          "golden line: toward what matters",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-108-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069433",
           "https://github.com/docxology/black_line/releases/tag/v0.6.2",
           "https://zenodo.org/records/24069433",
@@ -245907,6 +245961,114 @@
           "folder": "",
           "edition_record_id": "24124418",
           "edition_record_sha256": "72c90b5a5e510bad4408da1ee7056d2751d938d5cffb53795a119eedb5e07b4a",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/black_line/releases/tag/v0.6.2",
+          "https://zenodo.org/records/24069456",
+          "docxology/black_line",
+          "green line: a capacity-under-development instrument",
+          "v0.6.2"
+        ],
+        {
+          "group_id": "P20261215-111-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/black_line/releases/tag/v0.6.1",
+          "https://zenodo.org/records/24069456",
+          "docxology/black_line",
+          "green line: a capacity-under-development instrument",
+          "v0.6.1"
+        ],
+        {
+          "group_id": "P20261215-111-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/black_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/black_line",
+          "green line: a capacity-under-development instrument",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-111-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/blue_line/releases/tag/v0.3.2",
+          "https://zenodo.org/records/24069423",
+          "docxology/blue_line",
+          "golden line: toward what matters",
+          "v0.3.2"
+        ],
+        {
+          "group_id": "P20261215-112-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/blue_line/releases/tag/v0.3.1",
+          "https://zenodo.org/records/24069423",
+          "docxology/blue_line",
+          "golden line: toward what matters",
+          "v0.3.1"
+        ],
+        {
+          "group_id": "P20261215-112-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/blue_line/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/blue_line",
+          "golden line: toward what matters",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-112-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
           "edition_binding_state": "bound"
         }
       ],
@@ -245966,6 +246128,60 @@
       ],
       [
         [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/blue_line/releases/tag/v0.3.2",
+          "https://zenodo.org/records/24069456",
+          "docxology/blue_line",
+          "green line: a capacity-under-development instrument",
+          "v0.3.2"
+        ],
+        {
+          "group_id": "P20261215-115-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/blue_line/releases/tag/v0.3.1",
+          "https://zenodo.org/records/24069456",
+          "docxology/blue_line",
+          "green line: a capacity-under-development instrument",
+          "v0.3.1"
+        ],
+        {
+          "group_id": "P20261215-115-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/blue_line/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/blue_line",
+          "green line: a capacity-under-development instrument",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-115-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069255",
           "https://github.com/docxology/golden_line/releases/tag/v0.7.0",
           "https://zenodo.org/records/24069255",
@@ -246069,6 +246285,60 @@
           "folder": "",
           "edition_record_id": "24124416",
           "edition_record_sha256": "3e446438eaebe5eef37e107d93e8487adac6397825e002f657164ef4ff79e597",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/golden_line/releases/tag/v0.7.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/golden_line",
+          "golden line: toward what matters",
+          "v0.7.0"
+        ],
+        {
+          "group_id": "P20261215-118-24124417",
+          "representation": "source-archive-only",
+          "folder": "2026_GoldenLine",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/golden_line/releases/tag/v0.6.2",
+          "https://zenodo.org/records/24069423",
+          "docxology/golden_line",
+          "golden line: toward what matters",
+          "v0.6.2"
+        ],
+        {
+          "group_id": "P20261215-119-24124417",
+          "representation": "version-history-only",
+          "folder": "2026_GoldenLine",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/golden_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/golden_line",
+          "golden line: toward what matters",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-119-24124417",
+          "representation": "version-history-only",
+          "folder": "2026_GoldenLine",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
           "edition_binding_state": "bound"
         }
       ],
@@ -246182,6 +246452,168 @@
       ],
       [
         [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/golden_line/releases/tag/v0.7.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/golden_line",
+          "green line: a capacity-under-development instrument",
+          "v0.7.0"
+        ],
+        {
+          "group_id": "P20261215-122-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/golden_line/releases/tag/v0.6.2",
+          "https://zenodo.org/records/24069456",
+          "docxology/golden_line",
+          "green line: a capacity-under-development instrument",
+          "v0.6.2"
+        ],
+        {
+          "group_id": "P20261215-122-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/golden_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/golden_line",
+          "green line: a capacity-under-development instrument",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-122-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/green_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/green_line",
+          "golden line: toward what matters",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-123-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/green_line/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/green_line",
+          "golden line: toward what matters",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-123-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/green_line/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/green_line",
+          "golden line: toward what matters",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-123-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/green_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/green_line",
+          "green line: a capacity-under-development instrument",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-124-24124419",
+          "representation": "source-archive-only",
+          "folder": "2026_GreenLine",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/green_line/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/green_line",
+          "green line: a capacity-under-development instrument",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-125-24124419",
+          "representation": "version-history-only",
+          "folder": "2026_GreenLine",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/green_line/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/green_line",
+          "green line: a capacity-under-development instrument",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-125-24124419",
+          "representation": "version-history-only",
+          "folder": "2026_GreenLine",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069255",
           "https://github.com/docxology/line_set/releases/tag/v0.9.1",
           "https://zenodo.org/records/24069255",
@@ -246398,6 +246830,114 @@
       ],
       [
         [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/line_set/releases/tag/v0.9.1",
+          "https://zenodo.org/records/24069423",
+          "docxology/line_set",
+          "golden line: toward what matters",
+          "v0.9.1"
+        ],
+        {
+          "group_id": "P20261215-128-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/line_set/releases/tag/v0.9.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/line_set",
+          "golden line: toward what matters",
+          "v0.9.0"
+        ],
+        {
+          "group_id": "P20261215-128-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/line_set/releases/tag/v0.8.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/line_set",
+          "golden line: toward what matters",
+          "v0.8.0"
+        ],
+        {
+          "group_id": "P20261215-128-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/line_set/releases/tag/v0.7.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/line_set",
+          "golden line: toward what matters",
+          "v0.7.0"
+        ],
+        {
+          "group_id": "P20261215-128-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/line_set/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/line_set",
+          "golden line: toward what matters",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-128-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/line_set/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/line_set",
+          "golden line: toward what matters",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-128-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069433",
           "https://github.com/docxology/line_set/releases/tag/v0.9.1",
           "https://zenodo.org/records/24069433",
@@ -246717,6 +247257,114 @@
           "folder": "",
           "edition_record_id": "24124418",
           "edition_record_sha256": "72c90b5a5e510bad4408da1ee7056d2751d938d5cffb53795a119eedb5e07b4a",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/line_set/releases/tag/v0.9.1",
+          "https://zenodo.org/records/24069456",
+          "docxology/line_set",
+          "green line: a capacity-under-development instrument",
+          "v0.9.1"
+        ],
+        {
+          "group_id": "P20261215-132-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/line_set/releases/tag/v0.9.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/line_set",
+          "green line: a capacity-under-development instrument",
+          "v0.9.0"
+        ],
+        {
+          "group_id": "P20261215-132-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/line_set/releases/tag/v0.8.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/line_set",
+          "green line: a capacity-under-development instrument",
+          "v0.8.0"
+        ],
+        {
+          "group_id": "P20261215-132-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/line_set/releases/tag/v0.7.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/line_set",
+          "green line: a capacity-under-development instrument",
+          "v0.7.0"
+        ],
+        {
+          "group_id": "P20261215-132-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/line_set/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/line_set",
+          "green line: a capacity-under-development instrument",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-132-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/line_set/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/line_set",
+          "green line: a capacity-under-development instrument",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-132-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
           "edition_binding_state": "bound"
         }
       ],
@@ -246794,6 +247442,42 @@
       ],
       [
         [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/red_line/releases/tag/v0.5.2",
+          "https://zenodo.org/records/24069423",
+          "docxology/red_line",
+          "golden line: toward what matters",
+          "v0.5.2"
+        ],
+        {
+          "group_id": "P20261215-136-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/red_line/releases/tag/v0.5.1",
+          "https://zenodo.org/records/24069423",
+          "docxology/red_line",
+          "golden line: toward what matters",
+          "v0.5.1"
+        ],
+        {
+          "group_id": "P20261215-136-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069433",
           "https://github.com/docxology/red_line/releases/tag/v0.5.2",
           "https://zenodo.org/records/24069433",
@@ -246861,6 +247545,96 @@
           "folder": "",
           "edition_record_id": "24124418",
           "edition_record_sha256": "72c90b5a5e510bad4408da1ee7056d2751d938d5cffb53795a119eedb5e07b4a",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/red_line/releases/tag/v0.5.2",
+          "https://zenodo.org/records/24069456",
+          "docxology/red_line",
+          "green line: a capacity-under-development instrument",
+          "v0.5.2"
+        ],
+        {
+          "group_id": "P20261215-139-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/red_line/releases/tag/v0.5.1",
+          "https://zenodo.org/records/24069456",
+          "docxology/red_line",
+          "green line: a capacity-under-development instrument",
+          "v0.5.1"
+        ],
+        {
+          "group_id": "P20261215-139-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/silver_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/silver_line",
+          "golden line: toward what matters",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-140-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/silver_line/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/silver_line",
+          "golden line: toward what matters",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-140-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/silver_line/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/silver_line",
+          "golden line: toward what matters",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-140-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
           "edition_binding_state": "bound"
         }
       ],
@@ -246920,6 +247694,60 @@
       ],
       [
         [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/silver_line/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/silver_line",
+          "green line: a capacity-under-development instrument",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-143-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/silver_line/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/silver_line",
+          "green line: a capacity-under-development instrument",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-143-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/silver_line/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/silver_line",
+          "green line: a capacity-under-development instrument",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-143-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069255",
           "https://github.com/docxology/white_line/releases/tag/v0.9.2",
           "https://zenodo.org/records/24069255",
@@ -247023,6 +247851,60 @@
           "folder": "",
           "edition_record_id": "24124416",
           "edition_record_sha256": "3e446438eaebe5eef37e107d93e8487adac6397825e002f657164ef4ff79e597",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/white_line/releases/tag/v0.9.2",
+          "https://zenodo.org/records/24069423",
+          "docxology/white_line",
+          "golden line: toward what matters",
+          "v0.9.2"
+        ],
+        {
+          "group_id": "P20261215-146-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/white_line/releases/tag/v0.9.1",
+          "https://zenodo.org/records/24069423",
+          "docxology/white_line",
+          "golden line: toward what matters",
+          "v0.9.1"
+        ],
+        {
+          "group_id": "P20261215-146-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/white_line/releases/tag/v0.8.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/white_line",
+          "golden line: toward what matters",
+          "v0.8.0"
+        ],
+        {
+          "group_id": "P20261215-146-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
           "edition_binding_state": "bound"
         }
       ],
@@ -247136,6 +248018,60 @@
       ],
       [
         [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/white_line/releases/tag/v0.9.2",
+          "https://zenodo.org/records/24069456",
+          "docxology/white_line",
+          "green line: a capacity-under-development instrument",
+          "v0.9.2"
+        ],
+        {
+          "group_id": "P20261215-150-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/white_line/releases/tag/v0.9.1",
+          "https://zenodo.org/records/24069456",
+          "docxology/white_line",
+          "green line: a capacity-under-development instrument",
+          "v0.9.1"
+        ],
+        {
+          "group_id": "P20261215-150-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/white_line/releases/tag/v0.8.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/white_line",
+          "green line: a capacity-under-development instrument",
+          "v0.8.0"
+        ],
+        {
+          "group_id": "P20261215-150-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
           "10.5281/zenodo.24069255",
           "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
           "https://zenodo.org/records/24069255",
@@ -247311,6 +248247,96 @@
           "folder": "",
           "edition_record_id": "24124416",
           "edition_record_sha256": "3e446438eaebe5eef37e107d93e8487adac6397825e002f657164ef4ff79e597",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
+          "https://zenodo.org/records/24069423",
+          "docxology/witness_register",
+          "golden line: toward what matters",
+          "v0.6.1"
+        ],
+        {
+          "group_id": "P20261215-153-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/witness_register",
+          "golden line: toward what matters",
+          "v0.6.0"
+        ],
+        {
+          "group_id": "P20261215-153-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/witness_register/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/witness_register",
+          "golden line: toward what matters",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-153-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/witness_register/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/witness_register",
+          "golden line: toward what matters",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-153-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069423",
+          "https://github.com/docxology/witness_register/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069423",
+          "docxology/witness_register",
+          "golden line: toward what matters",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-153-24124417",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124417",
+          "edition_record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
           "edition_binding_state": "bound"
         }
       ],
@@ -247581,6 +248607,96 @@
           "folder": "",
           "edition_record_id": "24124418",
           "edition_record_sha256": "72c90b5a5e510bad4408da1ee7056d2751d938d5cffb53795a119eedb5e07b4a",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/witness_register/releases/tag/v0.6.1",
+          "https://zenodo.org/records/24069456",
+          "docxology/witness_register",
+          "green line: a capacity-under-development instrument",
+          "v0.6.1"
+        ],
+        {
+          "group_id": "P20261215-157-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/witness_register/releases/tag/v0.6.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/witness_register",
+          "green line: a capacity-under-development instrument",
+          "v0.6.0"
+        ],
+        {
+          "group_id": "P20261215-157-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/witness_register/releases/tag/v0.5.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/witness_register",
+          "green line: a capacity-under-development instrument",
+          "v0.5.0"
+        ],
+        {
+          "group_id": "P20261215-157-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/witness_register/releases/tag/v0.4.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/witness_register",
+          "green line: a capacity-under-development instrument",
+          "v0.4.0"
+        ],
+        {
+          "group_id": "P20261215-157-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.24069456",
+          "https://github.com/docxology/witness_register/releases/tag/v0.2.0",
+          "https://zenodo.org/records/24069456",
+          "docxology/witness_register",
+          "green line: a capacity-under-development instrument",
+          "v0.2.0"
+        ],
+        {
+          "group_id": "P20261215-157-24124419",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "24124419",
+          "edition_record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
           "edition_binding_state": "bound"
         }
       ],
@@ -253757,12 +254873,133 @@
           "edition_record_sha256": "e3e2e121781db144132ed9aac5e3a11a49eb97e7f766c46bf9b3503d2ab76616",
           "edition_binding_state": "bound"
         }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-studio"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-review-3"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-review-2"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-review-1"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-full"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-formats"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
       ]
     ]
-  },
-  "public_link_projection": {
-    "policy": "public-owned-repositories-v1",
-    "original_observation_sha256": "82dcd6199a4064a99938ce9d8b7c071b2f84d54bf6f994a0f83c63e26c9e953c",
-    "scope": "Public projection only; does not refresh or approve upstream observations."
   }
 }

@@ -39,9 +39,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.25219739](https://doi.org/10.5281/zenodo.25219739)
 - Artifact DOI: [10.5281/zenodo.25219740](https://doi.org/10.5281/zenodo.25219740)
 - Zenodo record: [https://zenodo.org/records/25219740](https://zenodo.org/records/25219740)
-- Historical local PDF: [inference-coop-study.pdf](https://docxology.github.io/media/papers/2026_InferenceCooperative/inference-coop-study.pdf)
+- Verified local copy of the current edition: [inference-coop-study.pdf](https://docxology.github.io/media/papers/2026_InferenceCooperative/inference-coop-study.pdf)
 - Current PDF (Zenodo, version 2026.12.14): [inference-coop-study.pdf](https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d
 

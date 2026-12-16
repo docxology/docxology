@@ -3,8 +3,8 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-16.json`
-- Checked URLs: 1302
-- OK: 1277
+- Checked URLs: 1316
+- OK: 1291
 - Warnings: 25
 - Same record, work or query: 20
 - Related context only: 5
@@ -19,7 +19,7 @@ Alternatives require a successful GET in this scan. The original warnings remain
 | Category | Count | Meaning |
 | --- | ---: | --- |
 | `bot-protected-or-rate-limited` | 13 | Likely blocks automated checks; verify manually before replacing. |
-| `ok` | 1277 | Returned a 2xx/3xx response. |
+| `ok` | 1291 | Returned a 2xx/3xx response. |
 | `timeout` | 2 | Timed out under the bounded checker timeout. |
 | `verified-via-doi-registry` | 10 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 

@@ -75,15 +75,15 @@
     {
       "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
       "label": "GitHub user ActiveInferenceInstitute",
-      "previous_sha256": "44cc723917244ebc39fb054c5f4daebfea7250e0d478deaeb4c99513ecd74370",
-      "current_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+      "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+      "current_sha256": "026c828639efa7407b6568ca0cbf79ba8b7ae6680b8a466137b052455863c213",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-15T22:26:25.353707+00:00",
-      "rationale": "The GitHub profile rose from 52 public repositories to 61 on December 13 and 66 on December 15. The paginated inventory confirms the current total including forks. Curated software has a separate selection policy.",
+      "decided_at": "2026-12-16T19:28:25.786276+00:00",
+      "rationale": "GitHub reports 78 public repositories for the same ActiveInferenceInstitute organization, up from 66. This updates the account count. Catalog membership is reviewed separately.",
       "curated_targets": [
-        "data/github-repositories.json",
-        "pages/SOFTWARE.md"
+        "pages/EVIDENCE.md",
+        "data/github-repositories.json"
       ]
     },
     {
@@ -168,30 +168,28 @@
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
       "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
-      "current_sha256": "66c6a7b593e9cf05b89ef32e93c219c75b187e3977b403344413e335dfe56452",
+      "current_sha256": "f18e713ce0c667cf98c552716be750bc3df12b96de7fc7a790d3025044644fc1",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T01:18:02.257713+00:00",
-      "rationale": "The two additions are version records 25219740 and 25259003. Each credits the same ORCID. The citations use the concept DOIs while the PDF evidence retains the edition DOIs.",
+      "decided_at": "2026-12-16T19:28:25.786276+00:00",
+      "rationale": "Zenodo ORCID-linked records now total 235. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI.",
       "curated_targets": [
-        "pages/DISCOVERY.md",
-        "pages/BIBLIOGRAPHY.md",
-        "reports/zenodo_uncataloged_2026-12-16.json"
+        "papers/2026_FourCast/metadata.json",
+        "data/work-publication-history.json"
       ]
     },
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
       "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
-      "current_sha256": "2e13645585b6d11c166d0199aa3a09c4a0def21c7c07973bf4d6c30f7d4399d4",
+      "current_sha256": "0b711c80d3f635f78d9c0faa0251cd7595bb084eae1535693857d5f82a24855e",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T01:18:02.257704+00:00",
-      "rationale": "The creator-name query gained two deposits. The Inference Cooperative report and FourCast working paper also appear in the ORCID results and each has a single bibliography entry.",
+      "decided_at": "2026-12-16T19:28:25.786276+00:00",
+      "rationale": "Zenodo exact-name creator records now total 145. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI.",
       "curated_targets": [
-        "pages/DISCOVERY.md",
-        "pages/BIBLIOGRAPHY.md",
-        "reports/zenodo_uncataloged_2026-12-16.json"
+        "papers/2026_FourCast/metadata.json",
+        "data/work-publication-history.json"
       ]
     }
   ],
@@ -447,6 +445,57 @@
             "reports/public_source_drift_review_2026-11-17.md",
             "pages/BIBLIOGRAPHY.md",
             "pages/SOFTWARE.md"
+          ]
+        }
+      ]
+    },
+    {
+      "reviewed_at": "2026-12-16T19:28:25.786276+00:00",
+      "prior_ledger_sha256": "1490418c55647c3bc2ad84b604b4ed5833b5b1d11e7a3fbecdcd4591a0271163",
+      "prior_ledger_url": "https://github.com/docxology/docxology/blob/aa9414a6a8d29f024c68b79d5f9a4edae5168375/data/public-source-observation-decisions.json",
+      "superseded_active_decisions": [
+        {
+          "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
+          "label": "GitHub user ActiveInferenceInstitute",
+          "previous_sha256": "44cc723917244ebc39fb054c5f4daebfea7250e0d478deaeb4c99513ecd74370",
+          "current_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-15T22:26:25.353707+00:00",
+          "rationale": "The GitHub profile rose from 52 public repositories to 61 on December 13 and 66 on December 15. The paginated inventory confirms the current total including forks. Curated software has a separate selection policy.",
+          "curated_targets": [
+            "data/github-repositories.json",
+            "pages/SOFTWARE.md"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo ORCID-linked records",
+          "label": "Zenodo ORCID-linked records",
+          "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
+          "current_sha256": "66c6a7b593e9cf05b89ef32e93c219c75b187e3977b403344413e335dfe56452",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T01:18:02.257713+00:00",
+          "rationale": "The two additions are version records 25219740 and 25259003. Each credits the same ORCID. The citations use the concept DOIs while the PDF evidence retains the edition DOIs.",
+          "curated_targets": [
+            "pages/DISCOVERY.md",
+            "pages/BIBLIOGRAPHY.md",
+            "reports/zenodo_uncataloged_2026-12-16.json"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo exact-name creator records",
+          "label": "Zenodo exact-name creator records",
+          "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
+          "current_sha256": "2e13645585b6d11c166d0199aa3a09c4a0def21c7c07973bf4d6c30f7d4399d4",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T01:18:02.257704+00:00",
+          "rationale": "The creator-name query gained two deposits. The Inference Cooperative report and FourCast working paper also appear in the ORCID results and each has a single bibliography entry.",
+          "curated_targets": [
+            "pages/DISCOVERY.md",
+            "pages/BIBLIOGRAPHY.md",
+            "reports/zenodo_uncataloged_2026-12-16.json"
           ]
         }
       ]

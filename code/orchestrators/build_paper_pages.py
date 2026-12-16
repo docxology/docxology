@@ -114,7 +114,9 @@ def pdf_rows(folder: Path, resources: PaperResources | None = None) -> str:
         )
     for path in resources.pdfs:
         label = ""
-        if resources.remote_primary_pdf:
+        if path in resources.verified_copies:
+            label = " · verified local copy of the current edition"
+        elif resources.remote_primary_pdf:
             label = " · preserved historical archive"
         elif path == resources.primary_pdf:
             label = f" · {resources.primary_basis}"
@@ -208,6 +210,8 @@ def render_page(work: dict) -> str:
     )
     if resources.release_pdfs:
         artifact_description = "Tracked documentation and PDFs identified by their publisher releases."
+    elif resources.verified_copies:
+        artifact_description = "Tracked documentation and the selected Zenodo edition. Verified copies match its size and SHA-256."
     elif resources.remote_primary_pdf:
         artifact_description = "Tracked documentation, preserved local archives, and the selected Zenodo edition."
     else:

@@ -35,10 +35,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20931955](https://doi.org/10.5281/zenodo.20931955)
 - Artifact DOI: [10.5281/zenodo.20938523](https://doi.org/10.5281/zenodo.20938523)
 - Zenodo record: [https://zenodo.org/records/20938523](https://zenodo.org/records/20938523)
+- Verified local copy of the current edition: [Friedman_2026_Refinement_946c484b.pdf](https://docxology.github.io/media/papers/2026_RefinementGold/Friedman_2026_Refinement_946c484b.pdf)
 - Historical local PDF: [Friedman_2026_Refinement_36431789.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_RefinementGold/Friedman_2026_Refinement_36431789.pdf)
-- Historical local PDF: [Friedman_2026_Refinement_946c484b.pdf](https://docxology.github.io/media/papers/2026_RefinementGold/Friedman_2026_Refinement_946c484b.pdf)
 - Current PDF (Zenodo, version 0.1.0): [Friedman_2026_Refinement_946c484b.pdf](https://zenodo.org/api/records/20938523/files/Friedman_2026_Refinement_946c484b.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 946c484b6bc3e0b1d55be00c15eeb09936f4e52bdb2067d2bcde40c2bbea387f
 

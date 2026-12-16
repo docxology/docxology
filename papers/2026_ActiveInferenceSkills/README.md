@@ -36,9 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.25216383](https://doi.org/10.5281/zenodo.25216383)
 - Artifact DOI: [10.5281/zenodo.25216384](https://doi.org/10.5281/zenodo.25216384)
 - Zenodo record: [https://zenodo.org/records/25216384](https://zenodo.org/records/25216384)
-- Historical local PDF: [active-inference-skills.pdf](https://docxology.github.io/media/papers/2026_ActiveInferenceSkills/active-inference-skills.pdf)
+- Verified local copy of the current edition: [active-inference-skills.pdf](https://docxology.github.io/media/papers/2026_ActiveInferenceSkills/active-inference-skills.pdf)
 - Current PDF (Zenodo, version 0.4.0): [active-inference-skills.pdf](https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: ff5a0977349537a26e6d11d3b97605b1b4b1171d96c5196250cbe8bc3fed8600
 

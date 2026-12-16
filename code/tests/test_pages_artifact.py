@@ -733,6 +733,8 @@ def test_reserved_and_new_pdf_routes(tmp_path, monkeypatch):
         "new": {"status": "current", "local_pdf": str(new)}
     }}))
     assert bpa.media_pdf_selection([old, archived]) == [old]
+    assert paper_media_url(root, root / old) == f"{base}/{old}"
+    assert "raw.githubusercontent.com" in paper_media_url(root, root / archived)
     assert bpa.is_published_path(new)
     with pytest.raises(ValueError, match="Missing reserved"):
         bpa.media_pdf_selection([archived])

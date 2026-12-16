@@ -4,8 +4,8 @@
   "source_review_queue": "reports/paired_publications_review_queue_2026-06-04.md",
   "decision_summary": {
     "decision": "mixed",
-    "groups": 647,
-    "raw_candidates": 1486,
+    "groups": 648,
+    "raw_candidates": 1493,
     "note": "Manual review decisions accept represented GitHub release + Zenodo record relations; software-only records remain software/version metadata unless a bibliography folder is explicitly curated. R20-R24 record CEREBRUM, SIA, and On-Policy Distillation supersession/version-history decisions so newer versions do not create duplicate bibliography rows. R26-R27 record CogSecSkills and Codomyrmex version-history decisions under already-cited DOIs. R71 records the untagged Codomyrmex v1.3.0 release as already represented, and R72 records Active Fedference v1.0.4 as a version-specific artifact under its existing concept DOI without a duplicate bibliography row. R73 records the re-fingerprinted untagged Codomyrmex v1.3.0 release from the 2026-09-04 report as superseded under R71 precedent, and R74 records GNN v3.2.0 as a version-specific release of its represented work. R75-R76 record the rotating Codomyrmex draft URLs as superseded under R71/R73 precedent, and R77-R78 record the ActiveInferAnts and CEREBRUM releases as version-specific artifacts under the represented Cognitive Integrity Framework DOI after the principal classified cognitive_integrity as curated. R79 records the Cognitive Diagrams v2.5.0 release (2026-09-10 scan) as version-history-only under the already-cited concept DOI 10.5281/zenodo.19695259. R80 records the six GitHub release pairs (v0.3.0-v1) under the canonical curated EvoJump concept 10.5281/zenodo.22664675 as software-catalog (SOFTWARE.md already lists EvoJump; the citable paper remains bibliography row #12, concept 10.5281/zenodo.17229924), and R81 records the GitHub-Zenodo automated integration archive concept 10.5281/zenodo.22664645 (docxology/EvoJump-v0.5.2.zip, zip-only) as a superseded duplicate deposit. R82-R83 (2026-09-17 scan) record the fep_lean v1.2.0 and GeneralizedNotationNotation v3.4.0 releases as version-history-only under their already-cited citation DOIs (10.5281/zenodo.19699233 row #113 and 10.5281/zenodo.7803313 row #168), both pairs lacking github_release_mentions_doi cross-link evidence, so neither creates a duplicate bibliography row. The 2026-10-23 completion records 11 rejected cross-project archive matches, three acknowledged/superseded version-history relations, and three accepted current/existing work relations. Every outcome retains its individual actor, timestamp and rationale. The 2026-11-05 intake individually reviews 49 new candidates: six accepted source/current-work relations, 36 superseded version/context relations and seven rejected cross-work matches; new PDF editions use explicit verified Zenodo downloads. Five additional exact current work/release candidates were independently acknowledged as already represented without a new source update or apply operation. R90 records the Active Computeference (Software) record 10.5281/zenodo.25071354 as version-specific artifact metadata under the already-declared artifact DOI without a duplicate bibliography row."
   },
   "groups": [
@@ -55191,9 +55191,199 @@
       ],
       "decided_by": "Codex public-source curation (owner-authorized)",
       "decided_at": "2026-12-16T01:20:44.938372+00:00"
+    },
+    {
+      "id": "P20261216-003-25303666",
+      "decision": "reject",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "candidate_github_repo": "docxology/fourcast",
+      "folder": "",
+      "representation": "unrelated-release",
+      "rationale": "The seven demo releases at 7dfe0efe62df7d63d7978c8d83bdc7242d345f5b distribute 17 videos and two production bundles. None distributes the paper. Zenodo links the 0.7.0 manuscript to revision 751ada8082453221d0820b5e5aef50e8cf41ef75. Work 265 retains the concept DOI and the earlier 0.6.0 edition.",
+      "raw_candidate_count": 7,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-studio",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "68385811de73f116002a5301031ea7991285591b1f8d946752f249c88e1dc2e4",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-review-3",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "98f2cb6bcc11e8876fad5eba1086d8de340b31c69cb7de737a9220a5e0c6a3d5",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-review-2",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "f3523df8633c5297891d2715636ffb88e128d0f4aee8bb1f28688be51cba1fcd",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-review-1",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "59a0265548adef198c85b4e21eaf7b104ccded04f456e27461f72c105dea0011",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-full",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "8f78de4ed459645ff2ed0fb350704160fb7a91bfd7ebbcded943915f6ade46db",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-formats",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "3176024021c38036d7c08da69cbfc85d68252a9d68a29e132d65cd41de897302",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25303666",
+            "record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+            "candidate_sha256": "2d51382738a1a1f54c485213b3b1b1363217472ba73226502203cb0e6ae684d5",
+            "source": {
+              "kind": "git_blob",
+              "commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+              "url": "https://github.com/docxology/docxology/blob/3e5eceec3eaf80212a95fae42afe1942cb2dbbd7/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "e1b9daa1a8bcfab8384358b3e4c09f3df7a3d0df",
+              "sha256": "d0e85575f68ff99d3e00a1700a9e7f80709fe481559ddc9fa79515cb153f1e0e"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T19:28:25.786276+00:00"
     }
   ],
-  "updated_at": "2026-12-16T01:20:44.938550+00:00",
+  "updated_at": "2026-12-16T19:28:25.786276+00:00",
   "current_edition_review_2026_11_06": {
     "schema_version": 1,
     "decided_by": "Codex public-source curation (owner-authorized)",
