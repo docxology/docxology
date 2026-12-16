@@ -1,62 +1,52 @@
 # PDF media plane
 
-Status: **active split**, 2026-12-11.
+Updated December 16, 2026.
 
-The main `docxology/docxology` Pages artifact carries the catalog, HTML, metadata,
-covers, search, reports, and Scholar alias PDFs. Reviewed current paper PDFs
-from `data/paper-editions.json` are served by the separate
-[`docxology/media`](https://github.com/docxology/media) Pages site at
-`https://docxology.github.io/media/`. Full-text media routing is active for
-current `papers/<folder>/full_text.md` files. Historical PDF editions,
-superseded versions, and historical full-text variants remain in Git source
-custody but are not deployed.
-
-The canonical PDF and current full-text bytes remain in the source repository
-for provenance and offline validation. The source manifest records every moved
-PDF and current text path, byte count, and SHA-256 in
-`data/pages-artifact-manifest.json` under `media_plane.files` and
-`media_plane.text_files`. Generated work, paper, citation, and README links
-resolve through `data/media-plane.json`. Scholar alias PDFs under `works/`
-remain local because their exact route is part of the Scholar projection
-contract.
+The [main site](https://danielarifriedman.com/) serves the catalog, current
+full text, new local PDF editions and Scholar aliases. The separate
+[media site](https://docxology.github.io/media/) preserves the PDF paths
+reserved in `data/media-plane.json`, even after another edition becomes
+current. Other historical PDFs and older text extractions remain available
+in Git. A versioned Zenodo primary retains its independent download link.
 
 ## Checking PDF routes
 
-Run `uv run python3 code/orchestrators/sync_paper_editions.py` to review
-local editions after intake. Inspect any missing or mismatched sources before
-using `--apply`, which can download missing files. Stage the verified registry
-and dated audit, then regenerate the site. Standard validation runs the
-read-only `--check` to catch a stale selection before deployment.
+Run `uv run python3 code/orchestrators/sync_paper_editions.py` after intake.
+Inspect missing or mismatched sources before using `--apply`, which can
+download missing files. Stage the verified registry and dated audit,
+regenerate the site and run the read-only `--check` before deployment.
 
-The page generators and media manifest read the same registry. Current local
-PDFs use the media site. Links to other archived PDFs use their encoded paths
-in the public GitHub repository. A versioned Zenodo primary retains its
-independent citation and download links.
+Keep the reserved filename and bytes when a new deposit reuses the same
+name. Save the new local copy under a versioned filename, declare it as
+`primary_pdf` and retain the deposit's original filename in
+`remote_primary_pdf`. For example, FourCast 0.6.0 keeps its original
+`FourCast.pdf` media URL. The main site serves `FourCast-0.7.0.pdf`.
+A verified current copy must match the declared length and SHA-256.
 
-## Current boundary
+## Deployment and size checks
 
-- Main artifact: catalog and HTML, no `papers/**/*.pdf`, and no current
-  `papers/<folder>/full_text.md` while full-text routing is enabled.
-- Media artifact: reviewed current paper PDFs plus current
-  `papers/<folder>/full_text.md` files. Historical editions and superseded
-  PDFs stay in Git only.
-- Media deployment source: sparse checkout of `docxology/docxology`, so the
-  media repository does not duplicate PDF or current text bytes in Git.
-- Main page policy: `build_pages_artifact.py` records the omitted PDFs and
-  current text and emits both media manifests; deleted/local files are not
-  silently redirected.
-- Full-text boundary: `data/media-plane.json` must declare both a valid
-  `base_url` and `"full_text": true` before a current `full_text.md` leaves the
-  main artifact. Without that working URL it stays in the Pages projection.
-  Only the exact current `full_text.md` filename is routed. Historical
-  `full_text_before_*`, `full_text_r2052`, `full_text_r2061`, and
-  `full_text_v0.1` variants remain omitted beside their current text under the
-  existing rule and use the GitHub raw fallback; they are never routed to the
-  media plane.
-- Current media URL is a GitHub Pages project URL. A custom domain is deferred.
-- Main artifact budget: 930 MiB CI/release ceiling with an 890 MiB review
-  warning and a separate 1 GiB configured outer bound.
-- Scholar placement: the five reviewed `works/<sha256>.pdf` aliases stay in the
+1. Check `data/pages-artifact-manifest.json`. Its `media_plane.files` lists
+   the reserved paths, sizes and hashes. With `full_text` false,
+   `media_plane.text_files` is empty. The main artifact includes current
+   `full_text.md` files. Historical text variants remain in Git.
+2. Check both artifacts. The main site warns at 890 MiB and stops at
+   930 MiB. The source manifest caps media payloads at 957,000,000 bytes
+   to leave room for the media index and old text links. The complete
+   media artifact must also fit in 930 MiB.
+3. Deploy and verify the main site first. Dispatch the
+   [media workflow](https://github.com/docxology/media/actions/workflows/pages.yml)
+   with the exact deployed source commit as `source_ref`. Its sparse
+   checkout verifies the live canonical text against that revision before
+   replacing a legacy route. The [compatibility list](https://github.com/docxology/media/blob/main/legacy-text.json)
+   stays fixed. Text up to 256 KiB is mirrored. Longer texts get a Markdown
+   link with the original length and digest. New texts use the main site.
+4. Check the media verification receipt against the source commit, declared
+   routes and byte budget. A missing reserved file or a mismatched live text
+   blocks an update. The scheduled job runs daily at 05:17 UTC.
+
+## Scholar aliases
+
+The five reviewed `works/<sha256>.pdf` aliases stay in the
   main artifact beside their `works/<citation_key>.html` pages, because the
   media origin and directory differ from the abstract page. They reserve
   4,471,163 of the 5,242,880-byte (5 MiB) aggregate allowance, with 771,717
@@ -72,8 +62,7 @@ independent citation and download links.
    media plane with a CNAME and certificate. Change only
    `data/media-plane.json` and regenerate links.
 2. **Durable object storage.** Move the media plane to Cloudflare R2 or an
-   equivalent immutable object store before growth approaches GitHub Pages'
-   1 GiB cap and bandwidth limit. Keep the same path layout and manifest hashes.
+   equivalent immutable object store before growth approaches the hosting limit. Keep the same path layout and manifest hashes.
 3. **Canonical deposit pass.** Prefer Zenodo/Internet Archive URLs for PDFs with
    DOI-bearing records; use the media plane for the remainder. This improves
    preservation and citation behavior but requires per-work rights review.
@@ -86,8 +75,7 @@ independent citation and download links.
    move canonical PDF blobs to the durable media archive while retaining hashes,
    provenance, and a checked media manifest. Do not use Git LFS as a substitute
    for the Pages deployment boundary.
-6. **Scholar placement review.** The split does not move the pilot boundary:
-   the five reviewed aliases stay local and budgeted, and any expansion needs
+6. **Scholar placement review.** The five reviewed aliases stay local and budgeted, and any expansion needs
    an owner decision and a new dated review. After deployment, verify selected
    `citation_pdf_url` routes and deployed alias bytes; actual indexing remains
    a separate authenticated check.

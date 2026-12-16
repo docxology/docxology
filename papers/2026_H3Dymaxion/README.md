@@ -36,9 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24796566](https://doi.org/10.5281/zenodo.24796566)
 - Artifact DOI: [10.5281/zenodo.24796567](https://doi.org/10.5281/zenodo.24796567)
 - Zenodo record: [https://zenodo.org/records/24796567](https://zenodo.org/records/24796567)
-- Historical local PDF: [h3-dymaxion.pdf](https://docxology.github.io/media/papers/2026_H3Dymaxion/h3-dymaxion.pdf)
+- Verified local copy of the current edition: [h3-dymaxion.pdf](https://docxology.github.io/media/papers/2026_H3Dymaxion/h3-dymaxion.pdf)
 - Current PDF (Zenodo, version manuscript-v1): [h3-dymaxion.pdf](https://zenodo.org/api/records/24796567/files/h3-dymaxion.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: a83a55a0848cd73087a75f07d3cfe8d127984afe304cc9dc23e725ee10d3d2ff
 

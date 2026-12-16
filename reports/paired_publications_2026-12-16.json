@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:10:23Z",
+  "generated_at": "2026-12-16T19:28:33Z",
   "source": "GitHub Releases API + Zenodo Records API",
   "owners": [
     "docxology",
@@ -14408,90 +14408,6 @@
     },
     {
       "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1-studio",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1-review-3",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1-review-2",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1-review-1",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1-full",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1-formats",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "confidence": "needs_review",
-      "reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release_tag": "demos-2026.1",
-      "folder": ""
-    },
-    {
-      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25216383",
       "title": "Active Inference Skills",
       "confidence": "needs_review",
@@ -14536,6 +14452,90 @@
       "github_release_url": "https://github.com/docxology/template_active_inference/releases/tag/v0.2.0",
       "zenodo_record_url": "https://zenodo.org/records/25216383",
       "release_tag": "v0.2.0",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-studio",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-review-3",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-review-2",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-review-1",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-full",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-formats",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1",
       "folder": ""
     }
   ],
@@ -168177,633 +168177,6 @@
     {
       "confidence": "needs_review",
       "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1-studio",
-        "name": "FourCast in Action • Studio • Demo, interview and lightning talk",
-        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [Product demo](https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/demo.mp4) · Filter one task end to end\n- [Guest interview](https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/interview.mp4) · A guest explains a map\n- [Lightning talk](https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/lightning.mp4) · Show one result clearly\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\nb0faba7b48c40525658bdaeff902ae2f14f1ff0a0f6a712170dbaed121f28fd0  demo.mp4\nfe306bcdcfcae71ebece2ec7d73a89ba8cac7b815fa8ded9ff9bae1bd4148bd0  interview.mp4\n978b129b6a431b9cf8193fc8fac8f5a6f19bfca155723092034b7fec97d27c27  lightning.mp4\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
-        "published_at": "2026-12-16T00:33:31Z",
-        "assets": [
-          {
-            "name": "demo.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/demo.mp4",
-            "size": 3869349
-          },
-          {
-            "name": "interview.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/interview.mp4",
-            "size": 3988801
-          },
-          {
-            "name": "lightning.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/lightning.mp4",
-            "size": 3492484
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1-review-3",
-        "name": "FourCast in Action • DAF ReviewStream • Episodes 07–09",
-        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [DAF ReviewStream 2026 · 07 · Commitments, stewardship and recovery](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-07.mp4) · Register two kinds of evidence\n- [DAF ReviewStream 2026 · 08 · Broadcasts, books and visual storytelling](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-08.mp4) · Find a moment in a talk\n- [DAF ReviewStream 2026 · 09 · Across fields, from geometry to biology](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-09.mp4) · Build a repeatable illusion\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\ne5aa99683a9b1e3b6280584fb34750c548700057248f4ebd1f95e62fe8f05487  daf-07.mp4\n9bafedeb06abefb367ad279a7358b45d3589c7d23602704e55c99fb27c806534  daf-08.mp4\nfb5e11fa634b78002949b28267f03ab735e94c82b8487f2ee9ed8ef46b335957  daf-09.mp4\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
-        "published_at": "2026-12-16T00:54:41Z",
-        "assets": [
-          {
-            "name": "daf-07.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-07.mp4",
-            "size": 4475125
-          },
-          {
-            "name": "daf-08.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-08.mp4",
-            "size": 4213786
-          },
-          {
-            "name": "daf-09.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-09.mp4",
-            "size": 4462502
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1-review-2",
-        "name": "FourCast in Action • DAF ReviewStream • Episodes 04–06",
-        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [DAF ReviewStream 2026 · 04 · From a template to a reproducible review](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-04.mp4) · Make a figure reproducible\n- [DAF ReviewStream 2026 · 05 · Agent tools, skills and software ecologies](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-05.mp4) · Replay a fixed classifier test\n- [DAF ReviewStream 2026 · 06 · Cognitive integrity and public evidence](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-06.mp4) · Claim, evidence, assumptions\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\n514be8caf9f1a2587cdd223a7be7731f2b87c77c5fdf2af827c450f687a09fcb  daf-04.mp4\n99baa0d317fff7a06d05cb089c4369b895899e1982f107c5a5d9d03f83f16556  daf-05.mp4\n057136eb2f56a52ac6b7206e00feb3ed8bccafa24917bd5fd2492d3f6fe348ab  daf-06.mp4\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
-        "published_at": "2026-12-16T00:53:38Z",
-        "assets": [
-          {
-            "name": "daf-04.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-04.mp4",
-            "size": 4363088
-          },
-          {
-            "name": "daf-05.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-05.mp4",
-            "size": 4593854
-          },
-          {
-            "name": "daf-06.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-06.mp4",
-            "size": 4343592
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1-review-1",
-        "name": "FourCast in Action • DAF ReviewStream • Episodes 01–03",
-        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [DAF ReviewStream 2026 · 01 · Blake, vision and the lives of insects](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-01.mp4) · Blakean Entomology\n- [DAF ReviewStream 2026 · 02 · Active inference, learning and attention](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-02.mp4) · Learning by looking\n- [DAF ReviewStream 2026 · 03 · Games, observers and generative models](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-03.mp4) · When policies interact\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\ne0aad8f45243badec04bd34d80e3e3b21eb6debea1a8c74145932c67afe94e74  daf-01.mp4\nc7ba1ad234c49a649d020dd5517efe9e518f0a2f3b35f53a474992e8de961216  daf-02.mp4\n8dcf6401413bab9f2b8d3e40e8e1d53258c198817c802e3fff7c34135bc1fdc4  daf-03.mp4\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
-        "published_at": "2026-12-16T00:38:43Z",
-        "assets": [
-          {
-            "name": "daf-01.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-01.mp4",
-            "size": 4409014
-          },
-          {
-            "name": "daf-02.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-02.mp4",
-            "size": 4577333
-          },
-          {
-            "name": "daf-03.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-03.mp4",
-            "size": 4581103
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1-full",
-        "name": "FourCast in Action • Solar wind • The 18-minute show",
-        "body": "Run an eighteen-minute rehearsal from the opening slate to the credits. Check the recorded solar wind, take the lesson at **05:00**, return to Discussion at **08:00**, hold on standby at **12:00** and bring the chart back at **13:00**.\n\nThe replay uses 61 archived observations from NOAA SWPC on 15 December 2026. Speed is measured. Phase and lock come from SynthOBS. Both editions replace the first 30 seconds of the lesson with the corrected chart and narration. The remaining five chapters use the captured OBS Program feed.\n\n- [SynthOBS · Solar wind](https://github.com/docxology/fourcast/releases/download/demos-2026.1-full/synthobs-full.mp4) · Solar wind through the gateway\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\n9c172ebea7160bdfd6d602de45c972590112498cb4a2ca23000bff69c5b44479  synthobs-full.mp4\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
-        "published_at": "2026-12-16T00:52:37Z",
-        "assets": [
-          {
-            "name": "synthobs-full.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-full/synthobs-full.mp4",
-            "size": 53905361
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1-formats",
-        "name": "FourCast in Action • Formats • Year in review, roundtable and workshop",
-        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [ReviewStream · Year in review](https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/review.mp4) · Make six reviews comparable\n- [Roundtable](https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/roundtable.mp4) · Open the first round\n- [Hands-on workshop](https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/workshop.mp4) · Work a scale example\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\n4a638147d2028b49e52c191a128ba118e067b0dfebc9594a39bf1d5133d191d0  review.mp4\nc8b2989aaccaae347f15c18019b71bf675291402cb6db60e46891637488b50c1  roundtable.mp4\n56028d868c381015bc9ef4cd1bec87836425e408311f74d8036cd8296d63300f  workshop.mp4\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
-        "published_at": "2026-12-16T00:34:34Z",
-        "assets": [
-          {
-            "name": "review.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/review.mp4",
-            "size": 4242592
-          },
-          {
-            "name": "roundtable.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/roundtable.mp4",
-            "size": 4065983
-          },
-          {
-            "name": "workshop.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/workshop.mp4",
-            "size": 4085281
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
-        "github_repo_self_linked"
-      ],
-      "doi": "10.5281/zenodo.25259002",
-      "github_repo": "docxology/fourcast",
-      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
-      "zenodo_record_url": "https://zenodo.org/records/25259002",
-      "release": {
-        "owner": "docxology",
-        "repo": "fourcast",
-        "tag": "demos-2026.1",
-        "name": "FourCast in Action • Solar wind • Walkthrough and complete lesson library",
-        "body": "Start with the **seven-minute walkthrough**. Compare it to the [18-minute show](https://github.com/docxology/fourcast/releases/download/demos-2026.1-full/synthobs-full.mp4) from the same performance. Try the handoff in your browser with the 16 lesson packs, then explore the edit recipes, chapters, English captions, timed transcripts and stock host tracks.\n\nThe replay uses 61 archived observations from NOAA SWPC on 15 December 2026. Speed is measured. Phase and lock come from SynthOBS. Both editions replace the first 30 seconds of the lesson with the corrected chart and narration. The remaining five chapters use the captured OBS Program feed.\n\n[Lesson library](https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-lessons.zip) · [Production files](https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-production.zip)\n\n- [Studio • Demo, interview and lightning talk](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio)\n- [Formats • Year in review, roundtable and workshop](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats)\n- [DAF ReviewStream • Episodes 01–03](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1)\n- [DAF ReviewStream • Episodes 04–06](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2)\n- [DAF ReviewStream • Episodes 07–09](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3)\n- [Solar wind • The 18-minute show](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full)\n\n- [SynthOBS · Solar wind](https://github.com/docxology/fourcast/releases/download/demos-2026.1/synthobs.mp4) · Solar wind through the gateway\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\na5ddb4ff8f8c38ddbf884e3e48d166de22937b3f8c51b201d878813abf790565  synthobs.mp4\n137505b02383529af67629607dac54efa34c869ccddce5844417d9992f9a0fb9  fourcast-lessons.zip\n1629a0cb556d84c0d24361fd11bb8523e9201af9e1a0b41b103a49354a1a1e86  fourcast-production.zip\n```",
-        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
-        "published_at": "2026-12-16T00:56:20Z",
-        "assets": [
-          {
-            "name": "fourcast-lessons.zip",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-lessons.zip",
-            "size": 19360546
-          },
-          {
-            "name": "fourcast-production.zip",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-production.zip",
-            "size": 24049107
-          },
-          {
-            "name": "synthobs.mp4",
-            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1/synthobs.mp4",
-            "size": 20194094
-          }
-        ],
-        "full_name": "docxology/fourcast"
-      },
-      "record": {
-        "record_id": "25259003",
-        "doi": "10.5281/zenodo.25259002",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-        "publication_date": "2026-12-15",
-        "version": "0.6.0",
-        "resource_type": {
-          "title": "Working paper",
-          "type": "publication",
-          "subtype": "workingpaper"
-        },
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "affiliation": "Active Inference Institute",
-            "orcid": "0000-0001-6232-9096"
-          }
-        ],
-        "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-        "keywords": [
-          "OBS Studio",
-          "live production",
-          "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
-        ],
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/docxology/fourcast",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          },
-          {
-            "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-            "relation": "isSupplementTo",
-            "scheme": "url"
-          }
-        ],
-        "files": [
-          {
-            "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-            "key": "FourCast.pdf",
-            "size": 3161231,
-            "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-            "links": {
-              "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-            }
-          }
-        ],
-        "html_url": "https://zenodo.org/records/25259003",
-        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-        "record_url": "https://zenodo.org/records/25259002"
-      }
-    },
-    {
-      "confidence": "needs_review",
-      "evidence": [
         "title_overlap"
       ],
       "doi": "10.5281/zenodo.25216383",
@@ -169783,6 +169156,654 @@
         "html_url": "https://zenodo.org/records/25216384",
         "doi_url": "https://doi.org/10.5281/zenodo.25216383",
         "record_url": "https://zenodo.org/records/25216383"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-studio",
+        "name": "FourCast in Action • Studio • Demo, interview and lightning talk",
+        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [Product demo](https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/demo.mp4) · Filter one task end to end\n- [Guest interview](https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/interview.mp4) · A guest explains a map\n- [Lightning talk](https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/lightning.mp4) · Show one result clearly\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\nb0faba7b48c40525658bdaeff902ae2f14f1ff0a0f6a712170dbaed121f28fd0  demo.mp4\nfe306bcdcfcae71ebece2ec7d73a89ba8cac7b815fa8ded9ff9bae1bd4148bd0  interview.mp4\n978b129b6a431b9cf8193fc8fac8f5a6f19bfca155723092034b7fec97d27c27  lightning.mp4\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+        "published_at": "2026-12-16T00:33:31Z",
+        "assets": [
+          {
+            "name": "demo.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/demo.mp4",
+            "size": 3869349
+          },
+          {
+            "name": "interview.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/interview.mp4",
+            "size": 3988801
+          },
+          {
+            "name": "lightning.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-studio/lightning.mp4",
+            "size": 3492484
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-review-3",
+        "name": "FourCast in Action • DAF ReviewStream • Episodes 07–09",
+        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [DAF ReviewStream 2026 · 07 · Commitments, stewardship and recovery](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-07.mp4) · Register two kinds of evidence\n- [DAF ReviewStream 2026 · 08 · Broadcasts, books and visual storytelling](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-08.mp4) · Find a moment in a talk\n- [DAF ReviewStream 2026 · 09 · Across fields, from geometry to biology](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-09.mp4) · Build a repeatable illusion\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\ne5aa99683a9b1e3b6280584fb34750c548700057248f4ebd1f95e62fe8f05487  daf-07.mp4\n9bafedeb06abefb367ad279a7358b45d3589c7d23602704e55c99fb27c806534  daf-08.mp4\nfb5e11fa634b78002949b28267f03ab735e94c82b8487f2ee9ed8ef46b335957  daf-09.mp4\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+        "published_at": "2026-12-16T00:54:41Z",
+        "assets": [
+          {
+            "name": "daf-07.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-07.mp4",
+            "size": 4475125
+          },
+          {
+            "name": "daf-08.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-08.mp4",
+            "size": 4213786
+          },
+          {
+            "name": "daf-09.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-3/daf-09.mp4",
+            "size": 4462502
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-review-2",
+        "name": "FourCast in Action • DAF ReviewStream • Episodes 04–06",
+        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [DAF ReviewStream 2026 · 04 · From a template to a reproducible review](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-04.mp4) · Make a figure reproducible\n- [DAF ReviewStream 2026 · 05 · Agent tools, skills and software ecologies](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-05.mp4) · Replay a fixed classifier test\n- [DAF ReviewStream 2026 · 06 · Cognitive integrity and public evidence](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-06.mp4) · Claim, evidence, assumptions\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\n514be8caf9f1a2587cdd223a7be7731f2b87c77c5fdf2af827c450f687a09fcb  daf-04.mp4\n99baa0d317fff7a06d05cb089c4369b895899e1982f107c5a5d9d03f83f16556  daf-05.mp4\n057136eb2f56a52ac6b7206e00feb3ed8bccafa24917bd5fd2492d3f6fe348ab  daf-06.mp4\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+        "published_at": "2026-12-16T00:53:38Z",
+        "assets": [
+          {
+            "name": "daf-04.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-04.mp4",
+            "size": 4363088
+          },
+          {
+            "name": "daf-05.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-05.mp4",
+            "size": 4593854
+          },
+          {
+            "name": "daf-06.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-2/daf-06.mp4",
+            "size": 4343592
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-review-1",
+        "name": "FourCast in Action • DAF ReviewStream • Episodes 01–03",
+        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [DAF ReviewStream 2026 · 01 · Blake, vision and the lives of insects](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-01.mp4) · Blakean Entomology\n- [DAF ReviewStream 2026 · 02 · Active inference, learning and attention](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-02.mp4) · Learning by looking\n- [DAF ReviewStream 2026 · 03 · Games, observers and generative models](https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-03.mp4) · When policies interact\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\ne0aad8f45243badec04bd34d80e3e3b21eb6debea1a8c74145932c67afe94e74  daf-01.mp4\nc7ba1ad234c49a649d020dd5517efe9e518f0a2f3b35f53a474992e8de961216  daf-02.mp4\n8dcf6401413bab9f2b8d3e40e8e1d53258c198817c802e3fff7c34135bc1fdc4  daf-03.mp4\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+        "published_at": "2026-12-16T00:38:43Z",
+        "assets": [
+          {
+            "name": "daf-01.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-01.mp4",
+            "size": 4409014
+          },
+          {
+            "name": "daf-02.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-02.mp4",
+            "size": 4577333
+          },
+          {
+            "name": "daf-03.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-review-1/daf-03.mp4",
+            "size": 4581103
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-full",
+        "name": "FourCast in Action • Solar wind • The 18-minute show",
+        "body": "Run an eighteen-minute rehearsal from the opening slate to the credits. Check the recorded solar wind, take the lesson at **05:00**, return to Discussion at **08:00**, hold on standby at **12:00** and bring the chart back at **13:00**.\n\nThe replay uses 61 archived observations from NOAA SWPC on 15 December 2026. Speed is measured. Phase and lock come from SynthOBS. Both editions replace the first 30 seconds of the lesson with the corrected chart and narration. The remaining five chapters use the captured OBS Program feed.\n\n- [SynthOBS · Solar wind](https://github.com/docxology/fourcast/releases/download/demos-2026.1-full/synthobs-full.mp4) · Solar wind through the gateway\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\n9c172ebea7160bdfd6d602de45c972590112498cb4a2ca23000bff69c5b44479  synthobs-full.mp4\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+        "published_at": "2026-12-16T00:52:37Z",
+        "assets": [
+          {
+            "name": "synthobs-full.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-full/synthobs-full.mp4",
+            "size": 53905361
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-formats",
+        "name": "FourCast in Action • Formats • Year in review, roundtable and workshop",
+        "body": "Watch the operator cue a lesson, bring it to Program at **00:20** and return to the next topic. Each 75-second film uses its own agenda and full-resolution lesson.\n\n- [ReviewStream · Year in review](https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/review.mp4) · Make six reviews comparable\n- [Roundtable](https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/roundtable.mp4) · Open the first round\n- [Hands-on workshop](https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/workshop.mp4) · Work a scale example\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\n4a638147d2028b49e52c191a128ba118e067b0dfebc9594a39bf1d5133d191d0  review.mp4\nc8b2989aaccaae347f15c18019b71bf675291402cb6db60e46891637488b50c1  roundtable.mp4\n56028d868c381015bc9ef4cd1bec87836425e408311f74d8036cd8296d63300f  workshop.mp4\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+        "published_at": "2026-12-16T00:34:34Z",
+        "assets": [
+          {
+            "name": "review.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/review.mp4",
+            "size": 4242592
+          },
+          {
+            "name": "roundtable.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/roundtable.mp4",
+            "size": 4065983
+          },
+          {
+            "name": "workshop.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-formats/workshop.mp4",
+            "size": 4085281
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1",
+        "name": "FourCast in Action • Solar wind • Walkthrough and complete lesson library",
+        "body": "Start with the **seven-minute walkthrough**. Compare it to the [18-minute show](https://github.com/docxology/fourcast/releases/download/demos-2026.1-full/synthobs-full.mp4) from the same performance. Try the handoff in your browser with the 16 lesson packs, then explore the edit recipes, chapters, English captions, timed transcripts and stock host tracks.\n\nThe replay uses 61 archived observations from NOAA SWPC on 15 December 2026. Speed is measured. Phase and lock come from SynthOBS. Both editions replace the first 30 seconds of the lesson with the corrected chart and narration. The remaining five chapters use the captured OBS Program feed.\n\n[Lesson library](https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-lessons.zip) · [Production files](https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-production.zip)\n\n- [Studio • Demo, interview and lightning talk](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio)\n- [Formats • Year in review, roundtable and workshop](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats)\n- [DAF ReviewStream • Episodes 01–03](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1)\n- [DAF ReviewStream • Episodes 04–06](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2)\n- [DAF ReviewStream • Episodes 07–09](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3)\n- [Solar wind • The 18-minute show](https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full)\n\n- [SynthOBS · Solar wind](https://github.com/docxology/fourcast/releases/download/demos-2026.1/synthobs.mp4) · Solar wind through the gateway\n\n[All 17 films](https://github.com/docxology/fourcast/blob/main/docs/in-action.md) · [Play a lesson](https://github.com/docxology/fourcast/blob/main/docs/lessons.md) · [Edit with DemoCreate](https://github.com/docxology/democreate/blob/main/docs/fourcast.md)\n\nOffline FourCast browser and isolated libobs rehearsal. 1080p30, stereo AAC, selectable English captions and chapters. Original LectureCreate inserts and stock Kokoro af_heart narration. No live broadcast.\n\n### SHA-256\n\n```text\na5ddb4ff8f8c38ddbf884e3e48d166de22937b3f8c51b201d878813abf790565  synthobs.mp4\n137505b02383529af67629607dac54efa34c869ccddce5844417d9992f9a0fb9  fourcast-lessons.zip\n1629a0cb556d84c0d24361fd11bb8523e9201af9e1a0b41b103a49354a1a1e86  fourcast-production.zip\n```",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+        "published_at": "2026-12-16T00:56:20Z",
+        "assets": [
+          {
+            "name": "fourcast-lessons.zip",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-lessons.zip",
+            "size": 19360546
+          },
+          {
+            "name": "fourcast-production.zip",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1/fourcast-production.zip",
+            "size": 24049107
+          },
+          {
+            "name": "synthobs.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1/synthobs.mp4",
+            "size": 20194094
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
       }
     }
   ],
@@ -216780,6 +216801,63 @@
   ],
   "zenodo_records": [
     {
+      "record_id": "25303666",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "publication_date": "2026-12-16",
+      "version": "0.7.0",
+      "resource_type": {
+        "title": "Working paper",
+        "type": "publication",
+        "subtype": "workingpaper"
+      },
+      "creators": [
+        {
+          "name": "Friedman, Daniel Ari",
+          "affiliation": "Active Inference Institute",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ],
+      "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+      "keywords": [
+        "OBS Studio",
+        "live production",
+        "media studies",
+        "human-computer interaction",
+        "interruption recovery",
+        "caption accessibility",
+        "holographic free energy principle",
+        "quantum cognition",
+        "sequential judgments"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/docxology/fourcast",
+          "relation": "isSupplementTo",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+          "relation": "isSupplementTo",
+          "scheme": "url"
+        }
+      ],
+      "files": [
+        {
+          "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+          "key": "FourCast.pdf",
+          "size": 3814299,
+          "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+          "links": {
+            "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+          }
+        }
+      ],
+      "html_url": "https://zenodo.org/records/25303666",
+      "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+      "record_url": "https://zenodo.org/records/25259002"
+    },
+    {
       "record_id": "25219740",
       "doi": "10.5281/zenodo.25219739",
       "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
@@ -216845,60 +216923,6 @@
       "html_url": "https://zenodo.org/records/25219740",
       "doi_url": "https://doi.org/10.5281/zenodo.25219739",
       "record_url": "https://zenodo.org/records/25219739"
-    },
-    {
-      "record_id": "25259003",
-      "doi": "10.5281/zenodo.25259002",
-      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
-      "publication_date": "2026-12-15",
-      "version": "0.6.0",
-      "resource_type": {
-        "title": "Working paper",
-        "type": "publication",
-        "subtype": "workingpaper"
-      },
-      "creators": [
-        {
-          "name": "Friedman, Daniel Ari",
-          "affiliation": "Active Inference Institute",
-          "orcid": "0000-0001-6232-9096"
-        }
-      ],
-      "description": "<p>When a video switcher reports an error, would a second cut finish the intended change or reverse it? FourCast connects a browser rundown to OBS Studio. Three deterministic experiments exercise its HTTP bridge with a simulated switcher. The 22 scripted trials compare failures before and after a transition, three recovery policies and another operator changing Preview. An up-to-date state can authorize a cut to the wrong scene if the original intention is lost.</p><p>The paper also examines 126 publication handoffs across nine example agendas. It distinguishes scene identity from the content of a frame and proposes a study of producers returning from interruption. No human performance or live delivery outcomes are claimed.</p><p><a href=\"https://github.com/docxology/fourcast\">FourCast source, diagrams, examples and reproduction instructions</a>. The paper is licensed under CC BY 4.0. The software is licensed under MIT.</p>",
-      "keywords": [
-        "OBS Studio",
-        "live production",
-        "human-computer interaction",
-        "video switching",
-        "fault injection",
-        "interruption recovery"
-      ],
-      "related_identifiers": [
-        {
-          "identifier": "https://github.com/docxology/fourcast",
-          "relation": "isSupplementTo",
-          "scheme": "url"
-        },
-        {
-          "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
-          "relation": "isSupplementTo",
-          "scheme": "url"
-        }
-      ],
-      "files": [
-        {
-          "id": "ed9df15c-3792-4c2c-853c-f29db05d0724",
-          "key": "FourCast.pdf",
-          "size": 3161231,
-          "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
-          "links": {
-            "self": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
-          }
-        }
-      ],
-      "html_url": "https://zenodo.org/records/25259003",
-      "doi_url": "https://doi.org/10.5281/zenodo.25259002",
-      "record_url": "https://zenodo.org/records/25259002"
     },
     {
       "record_id": "25216384",
@@ -233354,8 +233378,8 @@
   ],
   "classification_cache": {
     "inputs": {
-      "bibliography_sha256": "ceaa9bbc601e6087be6fcdd5748b75cf06d7b7110ac1f50a078e2ef94c9473e0",
-      "decisions_sha256": "326e590143ca06a46994ef940bfda12fc42c924f55c2a0adddbca023510f7cab"
+      "bibliography_sha256": "5f5c6c5ca3aeb1df5f1131648067106bfdb00e525c0d3b9575a7fdb6df45c552",
+      "decisions_sha256": "523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07"
     },
     "already_reviewed": [
       [
@@ -254780,132 +254804,6 @@
       ],
       [
         [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1-studio"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1-review-3"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1-review-2"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1-review-1"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1-full"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1-formats"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
-          "10.5281/zenodo.25259002",
-          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
-          "https://zenodo.org/records/25259002",
-          "docxology/fourcast",
-          "fourcast — recovering from an uncertain cut in obs studio",
-          "demos-2026.1"
-        ],
-        {
-          "group_id": "P20261216-002-25259003",
-          "representation": "unrelated-release",
-          "folder": "",
-          "edition_record_id": "25259003",
-          "edition_record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
-          "edition_binding_state": "bound"
-        }
-      ],
-      [
-        [
           "10.5281/zenodo.25216383",
           "https://github.com/docxology/template_active_inference/releases/tag/v0.3.2",
           "https://zenodo.org/records/25216383",
@@ -254973,6 +254871,132 @@
           "folder": "",
           "edition_record_id": "25216384",
           "edition_record_sha256": "e3e2e121781db144132ed9aac5e3a11a49eb97e7f766c46bf9b3503d2ab76616",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-studio"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-review-3"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-review-2"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-review-1"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-full"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1-formats"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25259002",
+          "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+          "https://zenodo.org/records/25259002",
+          "docxology/fourcast",
+          "fourcast — what a cut can tell us about a live stream",
+          "demos-2026.1"
+        ],
+        {
+          "group_id": "P20261216-003-25303666",
+          "representation": "unrelated-release",
+          "folder": "",
+          "edition_record_id": "25303666",
+          "edition_record_sha256": "4743da07134bc1d8a81bb354f01e8525063252b5cf2cdf9157fa7bc7b09520c5",
           "edition_binding_state": "bound"
         }
       ]

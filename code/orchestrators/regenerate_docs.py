@@ -1207,8 +1207,13 @@ def generate_readme(
         if meta.get("remote_primary_pdf") is not None
         else None
     )
+    copies = remote.verified_copies(local_pdfs) if remote else frozenset()
+    if copies:
+        local_pdfs.sort(key=lambda pdf: pdf not in copies)
     for pdf in local_pdfs[:3]:
         label = "Historical local PDF" if remote else "PDF"
+        if pdf in copies:
+            label = "Verified local copy of the current edition"
         lines.append(
             f"- {label}: "
             f"{markdown_link(pdf.name, paper_media_url(paths.papers_dir.parent, pdf) or pdf.name)}"
@@ -1219,7 +1224,7 @@ def generate_readme(
             f"- Current PDF (Zenodo, version {remote.version}): "
             f"{markdown_link(remote.name, remote.url)}"
         )
-        if local_pdfs:
+        if local_pdfs and not copies:
             lines.append("- Local PDFs remain preserved historical archives.")
         if (paths.papers_dir / folder / "full_text.md").is_file():
             lines.append(

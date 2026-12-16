@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
-title: "FourCast — Recovering from an uncertain cut in OBS Studio"
-version: "0.6.0"
-date-released: 2026-12-15
+title: "FourCast — What a cut can tell us about a live stream"
+version: "0.7.0"
+date-released: 2026-12-16
 doi: 10.5281/zenodo.25259002
 url: "https://doi.org/10.5281/zenodo.25259002"
 repository-code: "https://github.com/docxology/fourcast"
@@ -19,11 +19,11 @@ identifiers:
     value: "https://doi.org/10.5281/zenodo.25259002"
     description: "Canonical citation DOI resolver"
   - type: doi
-    value: "10.5281/zenodo.25259003"
+    value: "10.5281/zenodo.25303666"
     description: "Version/download DOI (Zenodo artifact)"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.25259003"
+    value: "https://doi.org/10.5281/zenodo.25303666"
     description: "Version/download DOI resolver (Zenodo artifact)"
   - type: url
-    value: "https://zenodo.org/records/25259003"
+    value: "https://zenodo.org/records/25303666"
     description: "Version/download landing page (Zenodo artifact)"

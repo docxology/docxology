@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -113,6 +114,45 @@ def test_remote_edition_keeps_same_named_local_pdf_and_text_historical(tmp_path,
     assert any(row["contentUrl"].endswith("/papers/2026_Example/paper.pdf") for row in historical)
     assert any(row.get("contentUrl", "").endswith("/full_text.md") for row in historical)
     assert (folder / "paper.pdf").read_bytes() == original
+
+
+def test_verified_copy_is_distinct_from_same_size_historical_archive(tmp_path):
+    current = b"%PDF-1.7\ncurrent"
+    remote = {**REMOTE, "bytes": len(current), "sha256": hashlib.sha256(current).hexdigest()}
+    folder, _ = _fixture(tmp_path, remote=remote)
+    old = folder / remote["name"]
+    old.write_bytes(b"%PDF-1.7\nearlier")
+    mirror = folder / "versioned.pdf"
+    mirror.write_bytes(current)
+    visible = frozenset(path.relative_to(tmp_path).as_posix() for path in folder.iterdir())
+    resources = PaperResources.load(tmp_path, "papers/2026_Example/", visible)
+    assert resources.verified_copies == {mirror}
+    assert resources.primary_pdf is None
+    assert resources.primary_pdf_url == remote["url"]
+    assert "Local PDFs remain" not in resources.selection_issue
+    for html in (paper_pages.pdf_rows(folder, resources), work_pages.pdf_downloads_html(resources)):
+        assert remote["url"] in html
+        assert "verified local copy of the current edition" in html.split(">versioned.pdf</a>")[1].split("</li>")[0]
+        assert "preserved historical archive" in html.split('download="paper.pdf"')[1].split("</li>")[0]
+    paths = docs.DocumentPaths(tmp_path / "papers", tmp_path / "BIBLIOGRAPHY.md")
+    readme = docs.generate_readme("2026_Example", resources.metadata, paths=paths)
+    assert "Verified local copy of the current edition: [versioned.pdf](versioned.pdf)" in readme
+    assert "Historical local PDF: [paper.pdf](paper.pdf)" in readme
+    assert "Local PDFs remain" not in readme
+
+
+@pytest.mark.parametrize("wrong_field", ["bytes", "sha256"])
+def test_current_filename_alone_cannot_verify_a_local_copy(tmp_path, wrong_field):
+    pdf = b"%PDF-1.7\ncurrent"
+    remote = {**REMOTE, "bytes": len(pdf), "sha256": hashlib.sha256(pdf).hexdigest()}
+    remote[wrong_field] = REMOTE[wrong_field]
+    folder, _ = _fixture(tmp_path, remote=remote)
+    (folder / remote["name"]).write_bytes(pdf)
+    visible = frozenset(path.relative_to(tmp_path).as_posix() for path in folder.iterdir())
+    resources = PaperResources.load(tmp_path, "papers/2026_Example/", visible)
+    assert not resources.verified_copies
+    assert "preserved historical archive" in paper_pages.pdf_rows(folder, resources)
+    assert "preserved historical archive" in work_pages.pdf_downloads_html(resources)
 
 
 def test_local_default_selection_and_urls_are_preserved(tmp_path):

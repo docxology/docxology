@@ -1311,7 +1311,9 @@ def pdf_downloads_html(resources: PaperResources) -> str:
     for pdf in resources.pdfs:
         size = pdf.stat().st_size / (1024 * 1024)
         basis = ""
-        if resources.remote_primary_pdf:
+        if pdf in resources.verified_copies:
+            basis = " · verified local copy of the current edition"
+        elif resources.remote_primary_pdf:
             basis = " · preserved historical archive"
         elif pdf == resources.primary_pdf:
             basis = f" · {resources.primary_basis}"
@@ -1325,7 +1327,7 @@ def pdf_downloads_html(resources: PaperResources) -> str:
             f'<li><a href="{h(item["url"])}">Original {h(Path(item["path"]).suffix[1:].upper())} source (pinned GitHub archive)</a></li>'
         )
     note = resources.selection_issue
-    if len(resources.pdfs) > 1:
+    if len(resources.pdfs) > 1 and not resources.verified_copies:
         note = (note + " " if note else "") + (
             "Local files may be different historical versions or companion documents."
             if resources.remote_primary_pdf
@@ -1336,6 +1338,8 @@ def pdf_downloads_html(resources: PaperResources) -> str:
         description = (
             "PDF editions are identified by their publication source and release."
         )
+    elif resources.verified_copies:
+        description = "Zenodo hosts the selected PDF. Verified copies match its size and SHA-256."
     elif resources.remote_primary_pdf:
         description = "The selected PDF is hosted at Zenodo; local files remain preserved archives."
     else:

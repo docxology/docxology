@@ -90,10 +90,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.21086548](https://doi.org/10.5281/zenodo.21086548)
 - Artifact DOI: [10.5281/zenodo.24987655](https://doi.org/10.5281/zenodo.24987655)
 - Zenodo record: [https://zenodo.org/records/21086548](https://zenodo.org/records/21086548)
-- Historical local PDF: [Friedman_2026_Domain_692cfd4a.pdf](https://docxology.github.io/media/papers/2026_DomainLanguageSpecifying/Friedman_2026_Domain_692cfd4a.pdf)
+- Verified local copy of the current edition: [Friedman_2026_Domain_692cfd4a.pdf](https://docxology.github.io/media/papers/2026_DomainLanguageSpecifying/Friedman_2026_Domain_692cfd4a.pdf)
 - Historical local PDF: [Friedman_2026_Domain_ecd8519f.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DomainLanguageSpecifying/Friedman_2026_Domain_ecd8519f.pdf)
 - Current PDF (Zenodo, version 2.0.0): [Friedman_2026_Domain_692cfd4a.pdf](https://zenodo.org/api/records/24987655/files/Friedman_2026_Domain_692cfd4a.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 692cfd4a9e7fb9fd45e987e98c274777840c30413e2a80881f5c95c2753f0667
 

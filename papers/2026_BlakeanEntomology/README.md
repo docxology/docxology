@@ -35,9 +35,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.23900582](https://doi.org/10.5281/zenodo.23900582)
 - Artifact DOI: [10.5281/zenodo.23900583](https://doi.org/10.5281/zenodo.23900583)
 - Zenodo record: [https://zenodo.org/records/23900582](https://zenodo.org/records/23900582)
-- Historical local PDF: [Blakean_Entomology.pdf](https://docxology.github.io/media/papers/2026_BlakeanEntomology/Blakean_Entomology.pdf)
+- Verified local copy of the current edition: [Blakean_Entomology.pdf](https://docxology.github.io/media/papers/2026_BlakeanEntomology/Blakean_Entomology.pdf)
 - Current PDF (Zenodo, version 1.0.0): [Blakean_Entomology.pdf](https://zenodo.org/api/records/23900583/files/Blakean_Entomology.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: fc99a3dd629646a6e7cb1b41e0b6290388cbb4a09d7c0f91526e0c413dddf73a
 

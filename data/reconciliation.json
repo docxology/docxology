@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:54:24.345046+00:00",
+  "generated_at": "2026-12-16T19:26:45.588498+00:00",
   "snapshot": "reports/public_source_snapshot_2026-12-16.json",
   "claims_count": 15,
   "comparisons": [
@@ -41,7 +41,7 @@
     {
       "name": "Cataloged AII contributions vs AII GitHub public repository count",
       "local_value": 62,
-      "public_value": 66,
+      "public_value": 78,
       "relationship": "curated subset",
       "interpretation": "SOFTWARE.md lists AII repositories with docxology contributions, not every public AII repository."
     }

@@ -33,10 +33,9 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.18364118](https://doi.org/10.5281/zenodo.18364118)
 - Artifact DOI: [10.5281/zenodo.22134544](https://doi.org/10.5281/zenodo.22134544)
 - Zenodo record: [https://zenodo.org/records/22134544](https://zenodo.org/records/22134544)
+- Verified local copy of the current edition: [cogsec_multiagent_1_theory_combined.pdf](https://docxology.github.io/media/papers/2026_CognitiveIntegrity/cogsec_multiagent_1_theory_combined.pdf)
 - Historical local PDF: [2026_CognitiveIntegrity.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_CognitiveIntegrity/2026_CognitiveIntegrity.pdf)
-- Historical local PDF: [cogsec_multiagent_1_theory_combined.pdf](https://docxology.github.io/media/papers/2026_CognitiveIntegrity/cogsec_multiagent_1_theory_combined.pdf)
 - Current PDF (Zenodo, version 2.0): [cogsec_multiagent_1_theory_combined.pdf](https://zenodo.org/api/records/22134544/files/cogsec_multiagent_1_theory_combined.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF download: [CogSec_MultiAgent_1_theory_DAF_Jan-28-2026.pdf](https://zenodo.org/api/records/22134544/files/CogSec_MultiAgent_1_theory_DAF_Jan-28-2026.pdf/content)
 - PDF SHA-256: a97b33c3c41784f706276f714659a777d939cd07d3a07a03c52c3cd3fd5f222d

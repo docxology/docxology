@@ -284,4 +284,4 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions](../works/Friedman2026LeanScriptureFiveLayer262.html) | individual work | — | no_selected_local_pdf |
 | [Active Inference Skills](../works/Friedman2026ActiveInferenceSkills263.html) | individual work | — | no_selected_local_pdf |
 | [Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes](../works/Friedman2026InferenceCooperativeOpenRouterPrice264.html) | individual work | — | no_selected_local_pdf |
-| [FourCast — Recovering from an uncertain cut in OBS Studio](../works/Friedman2026FourCastRecoveringFromUncertain265.html) | individual work | — | no_selected_local_pdf |
+| [FourCast — What a cut can tell us about a live stream](../works/Friedman2026FourCastRecoveringFromUncertain265.html) | individual work | — | no_selected_local_pdf |

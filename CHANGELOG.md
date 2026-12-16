@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — FourCast 0.7.0
+
+- Update [FourCast](papers/2026_FourCast/) to the [expanded working paper](https://doi.org/10.5281/zenodo.25303666). Preserve the original citation key, concept DOI, [0.6.0 PDF](https://docxology.github.io/media/papers/2026_FourCast/FourCast.pdf) and its [extracted text](https://github.com/docxology/docxology/blob/aa9414a6a8d29f024c68b79d5f9a4edae5168375/papers/2026_FourCast/full_text.md).
+- Distinguish verified copies of the current edition from older PDFs using file size and SHA-256.
+- Review the seven demo releases separately from the paper and refresh the two Zenodo searches and the Institute’s repository count. The [public inventory](repositories.html) includes twelve new Institute repositories awaiting a catalog decision.
+
 ## 2026-12-16 — Paper downloads and citations
 
 - Serve full text on the main site and reserve established media PDF paths. New local editions use the main site's spare capacity. Both deployments check their size before upload.

@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-16T15:05:02Z",
+      "generated_at": "2026-12-16T19:47:28Z",
       "path": "data/claims.json",
-      "sha256": "905ca82d5c203f13eaf2d64276bc3120f76735a88f02135b97390becff3441d8",
+      "sha256": "38f4d03f84341d5a0d9c6b4324c035e2ba8c4b5e5f9a7d8f7267f10151ee4469",
       "source_commit": null
     },
     "doi_role_review": {
@@ -23,13 +23,13 @@
     "paired_publication_decisions": {
       "generated_at": "2026-09-24T18:45:00Z",
       "path": "data/paired-publication-decisions.json",
-      "sha256": "326e590143ca06a46994ef940bfda12fc42c924f55c2a0adddbca023510f7cab",
+      "sha256": "523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07",
       "source_commit": null
     },
     "paired_publications": {
-      "generated_at": "2026-12-16T15:10:23Z",
+      "generated_at": "2026-12-16T19:28:33Z",
       "path": "reports/paired_publications_2026-12-16.json",
-      "sha256": "1424c10791f92abf1f43b83aed1c035558479c8d4c517fb7110ef2bf90777ae3",
+      "sha256": "e412bed7c0d681bdb8258f23a66f5d4c705e83ac5ee3ec3c03244d41a66b5a3c",
       "source_commit": null
     },
     "previous_public_source_snapshot": {
@@ -39,27 +39,27 @@
       "source_commit": "1b000d9ae85f128d3cde6520b49b8d6118a2ebde"
     },
     "public_source_inventory": {
-      "generated_at": "2026-12-16T15:05:28Z",
+      "generated_at": "2026-12-16T19:29:44Z",
       "path": "reports/public_source_inventory_2026-12-16.json",
-      "sha256": "5ae4f00c97f55a9701c024da552ac7cc474f537eb4d79599d686506a9ad12190",
-      "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd"
+      "sha256": "ee50abf0d934f3b0246b068eee0f274a66b545c7bdd41d8d9764932cce2a4166",
+      "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7"
     },
     "public_source_observation_decisions": {
       "generated_at": null,
       "path": "data/public-source-observation-decisions.json",
-      "sha256": "1490418c55647c3bc2ad84b604b4ed5833b5b1d11e7a3fbecdcd4591a0271163",
+      "sha256": "efe6268b8a2125eeb18fbca1bc673aa22215952ce27037f21b118052715ecd2f",
       "source_commit": null
     },
     "public_source_snapshot": {
-      "generated_at": "2026-12-16T14:57:32.397069+00:00",
+      "generated_at": "2026-12-16T19:26:45.588498+00:00",
       "path": "reports/public_source_snapshot_2026-12-16.json",
-      "sha256": "ef3417c59d4d4ca7460ab381da3e112402873a82a3f1bf76c06c99da81c1630c",
-      "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd"
+      "sha256": "b9d1a4699edd3c682f61f12e246e725bbd5493fc125ac3c6e818141a3f2cdc56",
+      "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7"
     },
     "repository_classification": {
-      "generated_at": "2026-12-16T02:04:24Z",
+      "generated_at": "2026-12-16T19:29:44Z",
       "path": "data/repository-classification.json",
-      "sha256": "1e145d461c1d2793c79350fea630a6b4ac6495bd00c03249db42d750cdfe32fd",
+      "sha256": "64d0230af2e30c80fcf59ac237b14118cbdaacef6b3c0389af0add8d403dbcc0",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1407,6 +1407,42 @@
     {
       "candidate": {
         "curated_targets": [
+          "pages/EVIDENCE.md",
+          "data/github-repositories.json"
+        ],
+        "current": {
+          "html_url": "https://github.com/ActiveInferenceInstitute",
+          "login": "ActiveInferenceInstitute",
+          "public_repos": 78,
+          "type": "Organization",
+          "updated_at": "2026-11-30T23:54:19Z"
+        },
+        "current_sha256": "026c828639efa7407b6568ca0cbf79ba8b7ae6680b8a466137b052455863c213",
+        "label": "GitHub user ActiveInferenceInstitute",
+        "previous": {
+          "html_url": "https://github.com/ActiveInferenceInstitute",
+          "login": "ActiveInferenceInstitute",
+          "public_repos": 66,
+          "type": "Organization",
+          "updated_at": "2026-11-30T23:54:19Z"
+        },
+        "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+        "review_decision": "acknowledged",
+        "review_rationale": "GitHub reports 78 public repositories for the same ActiveInferenceInstitute organization, up from 66. This updates the account count. Catalog membership is reviewed separately."
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
+      "reason": "A durable review decision matches the exact before/after public-source observation.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-15.json",
+        "reports/public_source_snapshot_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "curated_targets": [
           "data/github-repositories.json",
           "pages/SOFTWARE.md"
         ],
@@ -1443,16 +1479,15 @@
     {
       "candidate": {
         "curated_targets": [
-          "pages/DISCOVERY.md",
-          "pages/BIBLIOGRAPHY.md",
-          "reports/zenodo_uncataloged_2026-12-16.json"
+          "papers/2026_FourCast/metadata.json",
+          "data/work-publication-history.json"
         ],
         "current": {
-          "first_doi": "10.5281/zenodo.25219740",
-          "first_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "first_doi": "10.5281/zenodo.25303666",
+          "first_title": "FourCast — What a cut can tell us about a live stream",
           "total": 235
         },
-        "current_sha256": "66c6a7b593e9cf05b89ef32e93c219c75b187e3977b403344413e335dfe56452",
+        "current_sha256": "f18e713ce0c667cf98c552716be750bc3df12b96de7fc7a790d3025044644fc1",
         "label": "Zenodo ORCID-linked records",
         "previous": {
           "first_doi": "10.5281/zenodo.25216384",
@@ -1461,7 +1496,7 @@
         },
         "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
         "review_decision": "acknowledged",
-        "review_rationale": "The two additions are version records 25219740 and 25259003. Each credits the same ORCID. The citations use the concept DOIs while the PDF evidence retains the edition DOIs."
+        "review_rationale": "Zenodo ORCID-linked records now total 235. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI."
       },
       "category": "public_source_observation",
       "id": "public-source-observation:Zenodo ORCID-linked records",
@@ -1476,16 +1511,15 @@
     {
       "candidate": {
         "curated_targets": [
-          "pages/DISCOVERY.md",
-          "pages/BIBLIOGRAPHY.md",
-          "reports/zenodo_uncataloged_2026-12-16.json"
+          "papers/2026_FourCast/metadata.json",
+          "data/work-publication-history.json"
         ],
         "current": {
-          "first_doi": "10.5281/zenodo.25219740",
-          "first_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "first_doi": "10.5281/zenodo.25303666",
+          "first_title": "FourCast — What a cut can tell us about a live stream",
           "total": 145
         },
-        "current_sha256": "2e13645585b6d11c166d0199aa3a09c4a0def21c7c07973bf4d6c30f7d4399d4",
+        "current_sha256": "0b711c80d3f635f78d9c0faa0251cd7595bb084eae1535693857d5f82a24855e",
         "label": "Zenodo exact-name creator records",
         "previous": {
           "first_doi": "10.5281/zenodo.25216384",
@@ -1494,7 +1528,7 @@
         },
         "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
         "review_decision": "acknowledged",
-        "review_rationale": "The creator-name query gained two deposits. The Inference Cooperative report and FourCast working paper also appear in the ORCID results and each has a single bibliography entry."
+        "review_rationale": "Zenodo exact-name creator records now total 145. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI."
       },
       "category": "public_source_observation",
       "id": "public-source-observation:Zenodo exact-name creator records",
@@ -1828,6 +1862,234 @@
         "data/repository-classification.json"
       ],
       "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-benchmarks",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-benchmarks",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-ants",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-ants",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-astronomy",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-astronomy",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-bees",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-bees",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-case-law",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-case-law",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-causal-discovery",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-music",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-music",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-proof-repair",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-proof-repair",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-replication-design",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-replication-design",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-supply-chains",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-supply-chains",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-transit",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-transit",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-research",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-research",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-research",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
     },
     {
       "candidate": {
@@ -33172,9 +33434,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33198,9 +33460,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1-formats",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33224,9 +33486,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1-full",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33250,9 +33512,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1-review-1",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33276,9 +33538,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1-review-2",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33302,9 +33564,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1-review-3",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33328,9 +33590,9 @@
         "github_repo": "docxology/fourcast",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261216-002-25259003 records this pair as unrelated-release; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-003-25303666 records this pair as unrelated-release; do not create a duplicate bibliography row",
         "release_tag": "demos-2026.1-studio",
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "zenodo_record_url": "https://zenodo.org/records/25259002"
       },
       "category": "zenodo_candidate",
@@ -33349,12 +33611,12 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "0c2d01ccdb2b6f958d6c5c7a269158b080dab5d9",
-  "source_tree_sha": "d24085f2cdeeb3c824c416e0e0714a6caf40fa2f",
+  "source_commit": "9812b55e6d61e4e9020a1ae4df92417a752932ad",
+  "source_tree_sha": "8a6d7667e189c304f9b63aa6ec24ff9276852069",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 612,
+    "applied": 613,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
@@ -33367,13 +33629,13 @@
         "rejected": 0
       },
       "public_source_observation": {
-        "applied": 3,
+        "applied": 4,
         "deferred": 0,
         "rejected": 0
       },
       "repository_classification": {
         "applied": 17,
-        "deferred": 0,
+        "deferred": 12,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -33387,9 +33649,9 @@
         "rejected": 693
       }
     },
-    "deferred": 0,
-    "items": 1305,
+    "deferred": 12,
+    "items": 1318,
     "rejected": 693,
-    "review_required": false
+    "review_required": true
   }
 }

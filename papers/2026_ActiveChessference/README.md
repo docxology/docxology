@@ -36,9 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.24837995](https://doi.org/10.5281/zenodo.24837995)
 - Artifact DOI: [10.5281/zenodo.24837996](https://doi.org/10.5281/zenodo.24837996)
 - Zenodo record: [https://zenodo.org/records/24837996](https://zenodo.org/records/24837996)
-- Historical local PDF: [active_chessference_paper_v1.pdf](https://docxology.github.io/media/papers/2026_ActiveChessference/active_chessference_paper_v1.pdf)
+- Verified local copy of the current edition: [active_chessference_paper_v1.pdf](https://docxology.github.io/media/papers/2026_ActiveChessference/active_chessference_paper_v1.pdf)
 - Current PDF (Zenodo, version v1): [active_chessference_paper_v1.pdf](https://zenodo.org/api/records/24837996/files/active_chessference_paper_v1.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: d2174cccac78b2080853ba9a13c9063505b206d4be99bb2e4003018b7216755e
 

@@ -43,11 +43,10 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20419007](https://doi.org/10.5281/zenodo.20419007)
 - Artifact DOI: [10.5281/zenodo.24987671](https://doi.org/10.5281/zenodo.24987671)
 - Zenodo record: [https://zenodo.org/records/20419007](https://zenodo.org/records/20419007)
+- Verified local copy of the current edition: [Friedman_2026_Template_ca30ec30.pdf](https://docxology.github.io/media/papers/2026_TemplateApproachReproducible/Friedman_2026_Template_ca30ec30.pdf)
 - Historical local PDF: [Friedman_2026_Template_535bd809.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_TemplateApproachReproducible/Friedman_2026_Template_535bd809.pdf)
 - Historical local PDF: [Friedman_2026_Template_57199c03.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_TemplateApproachReproducible/Friedman_2026_Template_57199c03.pdf)
-- Historical local PDF: [Friedman_2026_Template_b9bc5cf3.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_TemplateApproachReproducible/Friedman_2026_Template_b9bc5cf3.pdf)
 - Current PDF (Zenodo, version 2.0.0): [Friedman_2026_Template_ca30ec30.pdf](https://zenodo.org/api/records/24987671/files/Friedman_2026_Template_ca30ec30.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: ca30ec301ff7026bde57f88b384f7483774520e092039cf83208b360113eebe0
 

@@ -1,39 +1,39 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
-name: "FourCast — Recovering from an uncertain cut in OBS Studio"
-description: "The author tested three recovery policies with a simulated video switcher. A request could return HTTP 503 before or after a cut. In six recovery trials, a client that checked both scenes reached the intended scene with one transition under either fa..."
-tags: ["obs-studio", "live-production", "human-computer-interaction", "video-switching", "fault-injection", "interruption-recovery"]
+name: "FourCast — What a cut can tell us about a live stream"
+description: "A producer can see “Slides” on the switcher even when viewers see the wrong paper. In 22 scripted trials with a simulated switcher, a cut that failed and a cut that succeeded produced the same error. Retrying reversed a successful cut. The author als..."
+tags: ["obs-studio", "live-production", "media-studies", "human-computer-interaction", "interruption-recovery", "caption-accessibility", "holographic-free-energy-principle", "quantum-cognition", "sequential-judgments", "video-switching"]
 domain: "Computational"
-citation: "Daniel Ari Friedman (2026). *FourCast — Recovering from an uncertain cut in OBS Studio*. Zenodo (working paper)."
+citation: "Daniel Ari Friedman (2026). *FourCast — What a cut can tell us about a live stream*. Zenodo (working paper)."
 doi: "10.5281/zenodo.25259002"
-artifact_doi: "10.5281/zenodo.25259003"
+artifact_doi: "10.5281/zenodo.25303666"
 ---
 
-# FourCast — Recovering from an uncertain cut in OBS Studio
+# FourCast — What a cut can tell us about a live stream
 
 **Daniel Ari Friedman** (2026) · Computational
 
 ## Context
 
-This work addresses topics in **Computational**: OBS Studio, live production, human-computer interaction, video switching.
+This work addresses topics in **Computational**: OBS Studio, live production, media studies, human-computer interaction.
 
 ## Methods
 
 Primary methods and techniques applied in this work:
 
-- **Simulated switching** — Three deterministic experiments exercised the HTTP bridge against a simulated video switcher.
-- **Paired fault and recovery tests** — Each trial injected a fault during the first action and requested state after removing it.
-- **Recovery criteria** — A successful recovery required both the intended final scene and a single transition.
-- **Competing cues** — A second simulated operator changed Preview immediately before or after the recovery read.
+- **Simulated switching** — The author tested command failures and recovery policies in 22 scripted trials.
+- **Competing cues** — A second simulated operator changed Preview on either side of the state check.
+- **Missing observations** — A model with four equally likely histories varies the chance of losing a Preview reading.
+- **Caption timing** — Worked examples measure when a correct caption and its picture are both available before the reply deadline.
 
 ## Key Findings
 
 Core contributions and results:
 
-- HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut.
-- In the paired recovery trials, checking both scenes first reached the target with one transition under either fault.
-- When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.
-- Across nine example schedules, 108 of 126 paper starts reused the previous scene role.
+- The same error occurred before and after a cut. Retrying without checking reversed one successful cut.
+- In nine schedules, the scene role stayed the same at 108 of 126 paper starts. A scene label alone could miss a change of paper.
+- In the model, independently losing half the Preview readings increased surprise while reducing information about the underlying event.
+- Overlap between the picture and a correct caption gives viewers time to use both. It cannot establish what they understood.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
@@ -46,14 +46,14 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25259002
-- PDF SHA-256: 3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c
+- PDF SHA-256: 93c8718dd335a1078de31795aa234a24c50043fb24bb9b89ac360072baf8f066
 - Pairing confidence: manually_reviewed
-- Last checked: 2026-12-15T23:54:09Z
-- Artifact DOI: 10.5281/zenodo.25259003
+- Last checked: 2026-12-16T19:23:22Z
+- Artifact DOI: 10.5281/zenodo.25303666
 
 ## Prerequisites
 
-- Familiarity with OBS Studio, live production, human-computer interaction
+- Familiarity with OBS Studio, live production, media studies
 - Background in Computational fundamentals
 - Access to source repository: docxology/fourcast
 
