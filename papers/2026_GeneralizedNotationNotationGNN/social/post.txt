@@ -1,8 +1,8 @@
 Generalized_Notation_Notation (GNN)
 
-Active Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree. This fragmentation makes published models hard to reproduce, compare, or port between tools, and it raises the barrier for newcomers learning the formalism. GeneralizedNotationNotation (GNN) addresses this gap with a standardized, human- and machine-readable text language for specifying Active Inference generative models, paired with a 25-step processing pipeline that transforms a single specification into validation, visualization, simulation, and analysis artifacts.
+A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a precise record of what changes over time, what the instrument measures and what the analyst conditions on.
 
-Implication: The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.
+Implication: In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.
 
 Paper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
 

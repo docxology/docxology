@@ -1,0 +1,127 @@
+{
+  "title": "Social evidence in honeybee nest choice and adaptive foraging",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247831",
+  "zenodo_record": "https://zenodo.org/records/25247832",
+  "record_id": "25247832",
+  "artifact_doi": "10.5281/zenodo.25247832",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247832",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.",
+  "abstract": "The author separates two ways that a recruitment signal can mislead a colony. Several reports can describe one inspection, and a previously productive patch can lose value. In separate simulations, counting distinct inspections improved timely nest choice and discounting older returns reduced nectar losses. More frequent sampling recovered some of the foraging advantage lost under stress.",
+  "pages": 27,
+  "methods": [
+    {
+      "name": "Nest inspection counts",
+      "description": "One rule averages every report. The other groups reports by the inspection that produced them before estimating site quality.",
+      "evidence": "The packet policy averages all received values, while the origin policy averages over distinct inspections."
+    },
+    {
+      "name": "Foraging memory",
+      "description": "The model compares cumulative returns with a rule that discounts older returns. The outcome is nectar forgone per interval.",
+      "evidence": "The comparator is cumulative returns. The proposed rule is discounted returns. The score measures nectar units foregone per interval, with lower scores preferred."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).",
+    "Giving recent foraging returns greater weight saved 0.4573 nectar units per interval under stress (paired standard error 0.01499).",
+    "More frequent sampling partly restored the benefit of discounting older returns."
+  ],
+  "key_findings_evidence": [
+    "Under stress, counting distinct inspections improved the fraction of timely quorums at the superior site by 0.02563 (paired standard error 0.00703).",
+    "Giving recent returns greater weight saved 0.4573 nectar units per interval (0.01499).",
+    "More frequent sampling recovered part of the second advantage lost under stress."
+  ],
+  "doi": "10.5281/zenodo.25247831",
+  "venue": "Zenodo (preprint)",
+  "domain": "Entomology",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-bees",
+  "pdf_sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The models leave open how real colonies recognize reports that trace back to one visit.",
+    "source_pdf_sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b",
+    "source_text_sha256": "6b27ffd0782d67459cd5faf07295953cceb31edef9866095723c1d93c15ed201",
+    "selected_record_id": "25247832"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainBees/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-bees.pdf",
+      "size_bytes": 811729,
+      "checksum": "md5:a7bd63199dcc7bbf6c0604bead8c0724",
+      "download_url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content"
+    },
+    {
+      "name": "gnn-domain-bees-v2026.12.16-source.zip",
+      "size_bytes": 6019814,
+      "checksum": "md5:e7f54cdf31bc09c6b2df8b3eb921bca2",
+      "download_url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/7a592ed1617d045438944a8e065530de9ef71d5f"
+    }
+  ],
+  "checked_at": "2026-12-16T22:19:52Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-bees.pdf",
+    "url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247832",
+    "bytes": 811729,
+    "sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b"
+  },
+  "document_title": "Social evidence in honeybee nest choice and adaptive foraging",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-bees"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-bees.pdf"
+}

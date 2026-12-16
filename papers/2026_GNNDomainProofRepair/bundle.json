@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainProofRepair/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainProofRepair",
+    "pdf": "https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-proof-repair.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainProofRepair/images/cover.webp",
+      "papers/2026_GNNDomainProofRepair/images/highlight-1.webp",
+      "papers/2026_GNNDomainProofRepair/images/highlight-2.webp",
+      "papers/2026_GNNDomainProofRepair/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainProofRepair/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainProofRepair/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 13 of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+        "caption": "Page screenshot · page 13",
+        "path": "papers/2026_GNNDomainProofRepair/images/highlight-2.webp",
+        "source_page": 13
+      },
+      {
+        "alt": "Page 26 of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+        "caption": "Page screenshot · page 26",
+        "path": "papers/2026_GNNDomainProofRepair/images/highlight-3.webp",
+        "source_page": 26
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainProofRepair/images/cover.webp": "Cover page of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "papers/2026_GNNDomainProofRepair/images/highlight-1.webp": "Page 2 of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "papers/2026_GNNDomainProofRepair/images/highlight-2.webp": "Page 13 of Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "papers/2026_GNNDomainProofRepair/images/highlight-3.webp": "Page 26 of Stale diagnostics and dependency-aware maintenance of Lean proofs"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Stale%20diagnostics%20and%20dependency-aware%20maintenance%20of%20Lean%20proofs%0A%0ALean%20audit%20records%20and%20simulated%20proof%20dependencies%20support%20two%20tests%20of%20when%20to%20recheck%20a%20diagnostic%20or%20a%20cached%20proof.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainProofRepair274.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainProofRepair274.html",
+      "x": "https://twitter.com/intent/tweet?text=Stale%20diagnostics%20and%20dependency-aware%20maintenance%20of%20Lean%20proofs%0A%0ALean%20audit%20records%20and%20simulated%20proof%20dependencies%20support%20two%20tests%20of%20when%20to%20recheck%20a%20diagnostic%20or%20a%20cached%20proof.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainProofRepair274.html"
+    },
+    "platforms": {
+      "bluesky": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html",
+      "linkedin": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nImplication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+      "mastodon": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+      "x": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html"
+    },
+    "post": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nImplication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+    "short_post": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html",
+    "summary": "Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).",
+      "Following indirect dependencies saved 0.163 penalized cost units per proof under stress (paired standard error 0.01075).",
+      "Restoring missing dependency links narrowed the advantage of checking indirect dependents."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Diagnostic replay — Two recorded name failures supply the candidate validity and historical diagnostics. The simulation varies checking costs, available repairs and the work budget.",
+      "Dependency tracking — The simulated proof graph links each proof to earlier proofs. The study compares rechecking immediate dependents with following the dependencies through the graph.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-proof-repair"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainProofRepair274",
+    "doi": "10.5281/zenodo.25247850",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247850",
+    "domain_name": "Active Inference",
+    "num": 274,
+    "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

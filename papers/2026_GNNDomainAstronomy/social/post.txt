@@ -1,0 +1,9 @@
+Transient follow-up and population inference under selective observation
+
+Two simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.
+
+Implication: Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy

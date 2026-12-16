@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:15:28Z",
+  "generated_at": "2026-12-16T23:27:03Z",
   "source": "GitHub Releases API + Zenodo Records API",
   "owners": [
     "docxology",
@@ -7,12 +7,12 @@
   ],
   "counts": {
     "github_releases": 567,
-    "zenodo_records": 252,
-    "pairs": 1223,
+    "zenodo_records": 253,
+    "pairs": 1225,
     "strong_pairs": 103,
     "software_cataloged": 2,
-    "already_reviewed": 1174,
-    "needs_review": 39,
+    "already_reviewed": 1215,
+    "needs_review": 0,
     "create_new": 0,
     "update_existing": 8
   },
@@ -14143,11 +14143,11 @@
       "folder": ""
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-004-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14155,11 +14155,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-005-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v6.0.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14167,11 +14167,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-006-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.1",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14179,11 +14179,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-007-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14191,11 +14191,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-008-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.3.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14203,11 +14203,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-009-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.1",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14215,11 +14215,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-010-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14227,11 +14227,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-011-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.1.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14239,11 +14239,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-012-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.3",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14251,11 +14251,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-013-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.1",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14263,11 +14263,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-014-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.3.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14275,11 +14275,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-015-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.1",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14287,11 +14287,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-016-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14299,11 +14299,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-017-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.1.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14311,11 +14311,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-018-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.1",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14323,11 +14323,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-019-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14335,11 +14335,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-020-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.6.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14347,11 +14347,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-021-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.5.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14359,11 +14359,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-022-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.4.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14371,11 +14371,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-023-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.2.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14383,11 +14383,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-024-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.0.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14395,11 +14395,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-025-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2.0.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14407,11 +14407,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-026-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.8.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14419,11 +14419,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-027-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.6.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14431,11 +14431,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-028-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.3.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14443,11 +14443,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-029-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.2.0",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14455,11 +14455,11 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.7803313",
       "title": "Generalized_Notation_Notation (GNN)",
       "confidence": "needs_review",
-      "reason": "historical pairing decision does not bind this exact observed edition; review immutable record/version/file evidence",
+      "reason": "P20261216-030-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1",
       "zenodo_record_url": "https://zenodo.org/records/7803313",
@@ -14467,148 +14467,172 @@
       "folder": "2026_GeneralizedNotationNotationGNN"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247819",
       "title": "Independent checks for generative models under changing observation laws",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-031-25247820 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-benchmarks",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247819",
       "release_tag": "v2026.12.16",
-      "folder": "2026_IndependentChecksGenerative"
+      "folder": "2026_GNNBenchmarks"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "confidence": "needs_review",
+      "reason": "P20261216-043-25308160 records this pair as software-catalog; do not create a duplicate bibliography row",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release_tag": "v2026.12.16",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "confidence": "needs_review",
+      "reason": "P20261216-044-25308160 records this pair as version-history-only; do not create a duplicate bibliography row",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release_tag": "v2026.12.12",
+      "folder": ""
+    },
+    {
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247914",
       "title": "Contact reliability and adaptive allocation in simulated ant colonies",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-032-25247915 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247914",
       "release_tag": "v2026.12.16",
-      "folder": "2026_ContactReliabilityAdaptive"
+      "folder": "2026_GNNDomainAnts"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247907",
       "title": "Transient follow-up and population inference under selective observation",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-033-25247908 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-astronomy",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247907",
       "release_tag": "v2026.12.16",
-      "folder": "2026_TransientFollowUp"
+      "folder": "2026_GNNDomainAstronomy"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247831",
       "title": "Social evidence in honeybee nest choice and adaptive foraging",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-034-25247832 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-bees",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247831",
       "release_tag": "v2026.12.16",
-      "folder": "2026_SocialEvidenceHoneybee"
+      "folder": "2026_GNNDomainBees"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247935",
       "title": "Retrieval and temporal validity in a synthetic case-law archive",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-035-25247936 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-case-law",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247935",
       "release_tag": "v2026.12.16",
-      "folder": "2026_RetrievalTemporalValidity"
+      "folder": "2026_GNNDomainCaseLaw"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247922",
       "title": "Experimental identification under incomplete compliance and confounding",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-036-25247923 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247922",
       "release_tag": "v2026.12.16",
-      "folder": "2026_ExperimentalIdentificationUnder"
+      "folder": "2026_GNNDomainCausalDiscovery"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247866",
       "title": "Timing and tonal inference in changing musical ensembles",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-037-25247867 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-music",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247866",
       "release_tag": "v2026.12.16",
-      "folder": "2026_TimingTonalInference"
+      "folder": "2026_GNNDomainMusic"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247850",
       "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-038-25247851 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-proof-repair",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247850",
       "release_tag": "v2026.12.16",
-      "folder": "2026_StaleDiagnosticsDependency"
+      "folder": "2026_GNNDomainProofRepair"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247846",
       "title": "Replication design under cohort overlap and selective disclosure",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-039-25247847 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-replication-design",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247846",
       "release_tag": "v2026.12.16",
-      "folder": "2026_ReplicationDesignUnder"
+      "folder": "2026_GNNDomainReplicationDesign"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247895",
       "title": "The value of demand reports and substitution in inventory control",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-040-25247896 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247895",
       "release_tag": "v2026.12.16",
-      "folder": "2026_ValueDemandReports"
+      "folder": "2026_GNNDomainSupplyChains"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247928",
       "title": "Transfer protection and headway regulation in stochastic transit networks",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-041-25247929 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-transit",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247928",
       "release_tag": "v2026.12.16",
-      "folder": "2026_TransferProtectionHeadway"
+      "folder": "2026_GNNDomainTransit"
     },
     {
-      "action_type": "needs_review",
+      "action_type": "already_reviewed",
       "doi": "10.5281/zenodo.25247793",
       "title": "What a reproducible experiment can establish about independent evidence",
       "confidence": "needs_review",
-      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "reason": "P20261216-042-25247794 records this pair as bibliography-folder; do not create a duplicate bibliography row",
       "github_repo": "ActiveInferenceInstitute/gnn-research",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16",
       "zenodo_record_url": "https://zenodo.org/records/25247793",
       "release_tag": "v2026.12.16",
-      "folder": "2026_WhatReproducibleExperiment"
+      "folder": "2026_GNNResearch"
     },
     {
       "action_type": "already_reviewed",
@@ -169500,6 +169524,230 @@
       "evidence": [
         "github_repo_self_linked"
       ],
+      "doi": "10.5281/zenodo.25308159",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release": {
+        "owner": "ActiveInferenceInstitute",
+        "repo": "gnn-categorical",
+        "tag": "v2026.12.16",
+        "name": "gnn-categorical v2026.12.16",
+        "body": "Align package metadata, citation and lockfile with the coordinated GNN calendar edition. Keep the producing revision and version on historical evidence.\n\nThe locked Python and Lean release checks passed.\n\nThe distribution checks used the candidate at 48e6ff7b5456c6d8a77105b2fb4b16f147c77f27.\n\nIntegration commit `36a0553bed3acc2bf36b35f21127c8231edc8b21`. The tree matches tested revision `48e6ff7b5456c6d8a77105b2fb4b16f147c77f27`.\n\n### SHA-256\n\n~~~text\n5184d7d59985512b5cda2193bb7e267acf44ab127ac04c27a605e6b585a2564f  categorical_gnn-2026.12.16.tar.gz\n12657c44c5dc2f2e0b2cd20ea95fad8848bf29fe97ee578dd8ff2b6bd71b7a3d  categorical_gnn-2026.12.16-py3-none-any.whl\n0191d5f09a9e1992e0d5720afec8fe46f64c8329da43f410db76cc8893fb9600  gnn-categorical-2026.12.16-source.zip\n~~~",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+        "published_at": "2026-12-16T20:11:28Z",
+        "assets": [
+          {
+            "name": "categorical_gnn-2026.12.16-py3-none-any.whl",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/categorical_gnn-2026.12.16-py3-none-any.whl",
+            "size": 306821
+          },
+          {
+            "name": "categorical_gnn-2026.12.16.tar.gz",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/categorical_gnn-2026.12.16.tar.gz",
+            "size": 823428
+          },
+          {
+            "name": "gnn-categorical-2026.12.16-source.zip",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/gnn-categorical-2026.12.16-source.zip",
+            "size": 977110
+          }
+        ],
+        "full_name": "ActiveInferenceInstitute/gnn-categorical"
+      },
+      "record": {
+        "record_id": "25308160",
+        "doi": "10.5281/zenodo.25308159",
+        "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "publication_date": "2026-12-16",
+        "version": "2026.12.16",
+        "resource_type": {
+          "title": "Software",
+          "type": "software"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>Categorical GNN translates discrete generative models into presentations of coherent theories. Its examples connect tensor declarations to the Lean formalization and distinguish computational checks from formal statements. See the distribution guide for pinned source dependencies and the separate proof toolchain.</p><p>This software release is part of the Generalized Notation Notation (GNN) toolchain for active inference. The source ZIP includes the reviewed source export, tests and documentation. The Python source distribution and wheel are supplied separately. All three files match the GitHub release.</p><p>Repository: gnn-categorical. Release tag: v2026.12.16. Integrated commit: 36a0553bed3acc2bf36b35f21127c8231edc8b21. The source ZIP identifies the tested parent of this merge, which has the same Git tree.</p>",
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "categorical logic",
+          "Python"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/v2026.12.16",
+            "relation": "isSupplementTo",
+            "resource_type": "software",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "35bb8f69-b6cb-4f90-be18-af2bd5d458dd",
+            "key": "gnn-categorical-2026.12.16-source.zip",
+            "size": 977110,
+            "checksum": "md5:ab4264fe93a2eba921346b351bc294f9",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/gnn-categorical-2026.12.16-source.zip/content"
+            }
+          },
+          {
+            "id": "bd4ba64b-f37d-4c67-a0ec-24b9409b18e1",
+            "key": "categorical_gnn-2026.12.16.tar.gz",
+            "size": 823428,
+            "checksum": "md5:f9207f88a6189f93aad457cc658dd6e2",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16.tar.gz/content"
+            }
+          },
+          {
+            "id": "135d6b64-68c2-48d8-84df-12bcb1a99523",
+            "key": "categorical_gnn-2026.12.16-py3-none-any.whl",
+            "size": 306821,
+            "checksum": "md5:bb0e3cd5f0771cd32c48ae6e68165214",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16-py3-none-any.whl/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25308160",
+        "doi_url": "https://doi.org/10.5281/zenodo.25308159",
+        "record_url": "https://zenodo.org/records/25308159"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25308159",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release": {
+        "owner": "ActiveInferenceInstitute",
+        "repo": "gnn-categorical",
+        "tag": "v2026.12.12",
+        "name": "Categorical GNN 2026.12.12",
+        "body": "Explore categorical generative models through coherent theories. The source includes the Lean development, the model examples and the scientific audit. The manuscript and offline edition include the accompanying figures. Keep the rendered-asset notices with redistributed copies.\n\n[Source at b4f25e305cd8](https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/b4f25e305cd80878e9aad0e7207aa2debab66447) · [Documentation](https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/b4f25e305cd80878e9aad0e7207aa2debab66447/docs)\n\nThe wheel, Python source distribution, source snapshot and paper are attached below. To verify the complete download on Linux, save all release assets together and run `sha256sum -c SHA256SUMS` in that directory.\n",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+        "published_at": "2026-12-12T21:20:57Z",
+        "assets": [
+          {
+            "name": "categorical-gnn-2026.12.12-paper.zip",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical-gnn-2026.12.12-paper.zip",
+            "size": 10472190
+          },
+          {
+            "name": "categorical-gnn.pdf",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical-gnn.pdf",
+            "size": 1123292
+          },
+          {
+            "name": "categorical_gnn-2026.12.12-py3-none-any.whl",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical_gnn-2026.12.12-py3-none-any.whl",
+            "size": 300689
+          },
+          {
+            "name": "categorical_gnn-2026.12.12.tar.gz",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical_gnn-2026.12.12.tar.gz",
+            "size": 798253
+          },
+          {
+            "name": "gnn-categorical-2026.12.12-release-source.tar.gz",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/gnn-categorical-2026.12.12-release-source.tar.gz",
+            "size": 796345
+          },
+          {
+            "name": "RENDERED-ASSET-NOTICES.txt",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/RENDERED-ASSET-NOTICES.txt",
+            "size": 26404
+          },
+          {
+            "name": "SHA256SUMS",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/SHA256SUMS",
+            "size": 607
+          }
+        ],
+        "full_name": "ActiveInferenceInstitute/gnn-categorical"
+      },
+      "record": {
+        "record_id": "25308160",
+        "doi": "10.5281/zenodo.25308159",
+        "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "publication_date": "2026-12-16",
+        "version": "2026.12.16",
+        "resource_type": {
+          "title": "Software",
+          "type": "software"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>Categorical GNN translates discrete generative models into presentations of coherent theories. Its examples connect tensor declarations to the Lean formalization and distinguish computational checks from formal statements. See the distribution guide for pinned source dependencies and the separate proof toolchain.</p><p>This software release is part of the Generalized Notation Notation (GNN) toolchain for active inference. The source ZIP includes the reviewed source export, tests and documentation. The Python source distribution and wheel are supplied separately. All three files match the GitHub release.</p><p>Repository: gnn-categorical. Release tag: v2026.12.16. Integrated commit: 36a0553bed3acc2bf36b35f21127c8231edc8b21. The source ZIP identifies the tested parent of this merge, which has the same Git tree.</p>",
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "categorical logic",
+          "Python"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/v2026.12.16",
+            "relation": "isSupplementTo",
+            "resource_type": "software",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "35bb8f69-b6cb-4f90-be18-af2bd5d458dd",
+            "key": "gnn-categorical-2026.12.16-source.zip",
+            "size": 977110,
+            "checksum": "md5:ab4264fe93a2eba921346b351bc294f9",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/gnn-categorical-2026.12.16-source.zip/content"
+            }
+          },
+          {
+            "id": "bd4ba64b-f37d-4c67-a0ec-24b9409b18e1",
+            "key": "categorical_gnn-2026.12.16.tar.gz",
+            "size": 823428,
+            "checksum": "md5:f9207f88a6189f93aad457cc658dd6e2",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16.tar.gz/content"
+            }
+          },
+          {
+            "id": "135d6b64-68c2-48d8-84df-12bcb1a99523",
+            "key": "categorical_gnn-2026.12.16-py3-none-any.whl",
+            "size": 306821,
+            "checksum": "md5:bb0e3cd5f0771cd32c48ae6e68165214",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16-py3-none-any.whl/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25308160",
+        "doi_url": "https://doi.org/10.5281/zenodo.25308159",
+        "record_url": "https://zenodo.org/records/25308159"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
       "doi": "10.5281/zenodo.25247914",
       "github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
       "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16",
@@ -235620,6 +235868,71 @@
       "html_url": "https://zenodo.org/records/10360148",
       "doi_url": "https://doi.org/10.5281/zenodo.10360056",
       "record_url": "https://zenodo.org/records/10360056"
+    },
+    {
+      "record_id": "25308160",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "publication_date": "2026-12-16",
+      "version": "2026.12.16",
+      "resource_type": {
+        "title": "Software",
+        "type": "software"
+      },
+      "creators": [
+        {
+          "name": "Friedman, Daniel Ari",
+          "affiliation": "Active Inference Institute",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ],
+      "description": "<p>Categorical GNN translates discrete generative models into presentations of coherent theories. Its examples connect tensor declarations to the Lean formalization and distinguish computational checks from formal statements. See the distribution guide for pinned source dependencies and the separate proof toolchain.</p><p>This software release is part of the Generalized Notation Notation (GNN) toolchain for active inference. The source ZIP includes the reviewed source export, tests and documentation. The Python source distribution and wheel are supplied separately. All three files match the GitHub release.</p><p>Repository: gnn-categorical. Release tag: v2026.12.16. Integrated commit: 36a0553bed3acc2bf36b35f21127c8231edc8b21. The source ZIP identifies the tested parent of this merge, which has the same Git tree.</p>",
+      "keywords": [
+        "Generalized Notation Notation",
+        "active inference",
+        "categorical logic",
+        "Python"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/v2026.12.16",
+          "relation": "isSupplementTo",
+          "resource_type": "software",
+          "scheme": "url"
+        }
+      ],
+      "files": [
+        {
+          "id": "35bb8f69-b6cb-4f90-be18-af2bd5d458dd",
+          "key": "gnn-categorical-2026.12.16-source.zip",
+          "size": 977110,
+          "checksum": "md5:ab4264fe93a2eba921346b351bc294f9",
+          "links": {
+            "self": "https://zenodo.org/api/records/25308160/files/gnn-categorical-2026.12.16-source.zip/content"
+          }
+        },
+        {
+          "id": "bd4ba64b-f37d-4c67-a0ec-24b9409b18e1",
+          "key": "categorical_gnn-2026.12.16.tar.gz",
+          "size": 823428,
+          "checksum": "md5:f9207f88a6189f93aad457cc658dd6e2",
+          "links": {
+            "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16.tar.gz/content"
+          }
+        },
+        {
+          "id": "135d6b64-68c2-48d8-84df-12bcb1a99523",
+          "key": "categorical_gnn-2026.12.16-py3-none-any.whl",
+          "size": 306821,
+          "checksum": "md5:bb0e3cd5f0771cd32c48ae6e68165214",
+          "links": {
+            "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16-py3-none-any.whl/content"
+          }
+        }
+      ],
+      "html_url": "https://zenodo.org/records/25308160",
+      "doi_url": "https://doi.org/10.5281/zenodo.25308159",
+      "record_url": "https://zenodo.org/records/25308159"
     }
   ],
   "applied": [
@@ -235854,12 +236167,56 @@
           "action_sha256": "207c84ed201bd865a97fffa636c21cc3baa3fdd965287c3b8aeb883ec46fb14c"
         }
       }
+    },
+    {
+      "doi": "10.5281/zenodo.7803313",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "created": false,
+      "updated_files": [
+        "papers/2026_GeneralizedNotationNotationGNN/full_text_before_2026-12-16.md",
+        "papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v2026.12.16.pdf",
+        "papers/2026_GeneralizedNotationNotationGNN/full_text.md",
+        "papers/2026_GeneralizedNotationNotationGNN/source_evidence.json",
+        "papers/2026_GeneralizedNotationNotationGNN/CITATION.cff",
+        "papers/2026_GeneralizedNotationNotationGNN/metadata.json",
+        "papers/paper_metadata.json",
+        "data/work-authors.json",
+        "data/work-publication-history.json"
+      ],
+      "action": {
+        "action_type": "update_existing",
+        "doi": "10.5281/zenodo.7803313",
+        "title": "Generalized_Notation_Notation (GNN)",
+        "confidence": "strong",
+        "reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16",
+        "zenodo_record_url": "https://zenodo.org/records/7803313",
+        "release_tag": "v2026.12.16",
+        "folder": "2026_GeneralizedNotationNotationGNN"
+      },
+      "provenance": {
+        "action_sha256": "96348357355ba2c988b5bf832178836b8e408ea49c647e6ea8d2977699d89490",
+        "metadata_path": "papers/2026_GeneralizedNotationNotationGNN/metadata.json",
+        "metadata_sha256": "e335f4323db304bc553d4abc28bf19b844a7345802a268d947e8ac31c1a5acd8",
+        "applied_at": "2026-12-16T22:26:25Z",
+        "approval": {
+          "decision": "approved",
+          "approved_by": "sync_paired_publications --apply",
+          "approved_at": "2026-12-16T22:26:25Z",
+          "action_sha256": "96348357355ba2c988b5bf832178836b8e408ea49c647e6ea8d2977699d89490"
+        }
+      }
     }
+  ],
+  "explicit_zenodo_record_ids": [
+    25308160
   ],
   "classification_cache": {
     "inputs": {
-      "bibliography_sha256": "2882562cd2eca49f76fe493ee04ab521219897c2395b8bc2d73fc9d96721260c",
-      "decisions_sha256": "523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07"
+      "bibliography_sha256": "2613954cf7508e6b6b86ae9c254295894bf9f48677d74556139d436cd58435fe",
+      "decisions_sha256": "ea10d25218436664f318ea7c4955f7158cb2cf97f7cddb70831d6b39081efa47",
+      "edition_source:reports/publication_intake_2026-12-16.json": "852b2ede9ce92bef8828f9d9744b57ac7a209d09d28fee79cb9e4067795d843e"
     },
     "already_reviewed": [
       [
@@ -256865,6 +257222,744 @@
           "folder": "",
           "edition_record_id": "25216384",
           "edition_record_sha256": "e3e2e121781db144132ed9aac5e3a11a49eb97e7f766c46bf9b3503d2ab76616",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v2026.12.12"
+        ],
+        {
+          "group_id": "P20261216-004-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v6.0.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v6.0.0"
+        ],
+        {
+          "group_id": "P20261216-005-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.1",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.4.1"
+        ],
+        {
+          "group_id": "P20261216-006-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.4.0"
+        ],
+        {
+          "group_id": "P20261216-007-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.3.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.3.0"
+        ],
+        {
+          "group_id": "P20261216-008-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.1",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.2.1"
+        ],
+        {
+          "group_id": "P20261216-009-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.2.0"
+        ],
+        {
+          "group_id": "P20261216-010-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.1.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.1.0"
+        ],
+        {
+          "group_id": "P20261216-011-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.3",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.0.3"
+        ],
+        {
+          "group_id": "P20261216-012-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.1",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v5.0.1"
+        ],
+        {
+          "group_id": "P20261216-013-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.3.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v4.3.0"
+        ],
+        {
+          "group_id": "P20261216-014-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.1",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v4.2.1"
+        ],
+        {
+          "group_id": "P20261216-015-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v4.2.0"
+        ],
+        {
+          "group_id": "P20261216-016-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.1.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v4.1.0"
+        ],
+        {
+          "group_id": "P20261216-017-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.1",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v4.0.1"
+        ],
+        {
+          "group_id": "P20261216-018-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v4.0.0"
+        ],
+        {
+          "group_id": "P20261216-019-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.6.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v3.6.0"
+        ],
+        {
+          "group_id": "P20261216-020-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.5.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v3.5.0"
+        ],
+        {
+          "group_id": "P20261216-021-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.4.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v3.4.0"
+        ],
+        {
+          "group_id": "P20261216-022-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.2.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v3.2.0"
+        ],
+        {
+          "group_id": "P20261216-023-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.0.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v3.0.0"
+        ],
+        {
+          "group_id": "P20261216-024-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2.0.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v2.0.0"
+        ],
+        {
+          "group_id": "P20261216-025-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.8.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v1.8.0"
+        ],
+        {
+          "group_id": "P20261216-026-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.6.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v1.6.0"
+        ],
+        {
+          "group_id": "P20261216-027-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.3.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v1.3.0"
+        ],
+        {
+          "group_id": "P20261216-028-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.2.0",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v1.2.0"
+        ],
+        {
+          "group_id": "P20261216-029-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.7803313",
+          "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1",
+          "https://zenodo.org/records/7803313",
+          "activeinferenceinstitute/generalized_notation_notation",
+          "generalized_notation_notation (gnn)",
+          "v1"
+        ],
+        {
+          "group_id": "P20261216-030-25306355",
+          "representation": "version-history-only",
+          "folder": "2026_GeneralizedNotationNotationGNN",
+          "edition_record_id": "25306355",
+          "edition_record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247819",
+          "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247819",
+          "activeinferenceinstitute/gnn-benchmarks",
+          "independent checks for generative models under changing observation laws",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-031-25247820",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNBenchmarks",
+          "edition_record_id": "25247820",
+          "edition_record_sha256": "db5f09a4b1f7c26a0245df39d0150103c756b03dc1a436981bbcae6ad02d62d8",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25308159",
+          "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25308159",
+          "activeinferenceinstitute/gnn-categorical",
+          "categorical gnn: generative models in generalized notation notation as models of coherent theories",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-043-25308160",
+          "representation": "software-catalog",
+          "folder": "",
+          "edition_record_id": "25308160",
+          "edition_record_sha256": "8a817b30ae382a07fa68052c8806a864cf22ae20dc3d499c9f6cebe7fc4d25ba",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25308159",
+          "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+          "https://zenodo.org/records/25308159",
+          "activeinferenceinstitute/gnn-categorical",
+          "categorical gnn: generative models in generalized notation notation as models of coherent theories",
+          "v2026.12.12"
+        ],
+        {
+          "group_id": "P20261216-044-25308160",
+          "representation": "version-history-only",
+          "folder": "",
+          "edition_record_id": "25308160",
+          "edition_record_sha256": "8a817b30ae382a07fa68052c8806a864cf22ae20dc3d499c9f6cebe7fc4d25ba",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247914",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247914",
+          "activeinferenceinstitute/gnn-domain-ants",
+          "contact reliability and adaptive allocation in simulated ant colonies",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-032-25247915",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainAnts",
+          "edition_record_id": "25247915",
+          "edition_record_sha256": "f9be500b3e36a8d894c7ad90cd1c450fce3a1acf46d7f33c0b4fe3c867dd3e0b",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247907",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247907",
+          "activeinferenceinstitute/gnn-domain-astronomy",
+          "transient follow-up and population inference under selective observation",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-033-25247908",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainAstronomy",
+          "edition_record_id": "25247908",
+          "edition_record_sha256": "8275a183d4c5d391387774afd5671e3f909edfa9d88a0ef72bca3905cdca5003",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247831",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247831",
+          "activeinferenceinstitute/gnn-domain-bees",
+          "social evidence in honeybee nest choice and adaptive foraging",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-034-25247832",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainBees",
+          "edition_record_id": "25247832",
+          "edition_record_sha256": "f80b428f3d03d86a0d2361e86026262665aa3ba30b6ac6721e1af6ceee21fb36",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247935",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247935",
+          "activeinferenceinstitute/gnn-domain-case-law",
+          "retrieval and temporal validity in a synthetic case-law archive",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-035-25247936",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainCaseLaw",
+          "edition_record_id": "25247936",
+          "edition_record_sha256": "d3ac41a4f1b3be28916fb756147afe2058801d777d6599f663f1d55dbc3f5e77",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247922",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247922",
+          "activeinferenceinstitute/gnn-domain-causal-discovery",
+          "experimental identification under incomplete compliance and confounding",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-036-25247923",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainCausalDiscovery",
+          "edition_record_id": "25247923",
+          "edition_record_sha256": "5f25c77e63700a2928b4e5c78e63931fdce2e971cc23c8fbe0d697e944ac0d65",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247866",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247866",
+          "activeinferenceinstitute/gnn-domain-music",
+          "timing and tonal inference in changing musical ensembles",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-037-25247867",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainMusic",
+          "edition_record_id": "25247867",
+          "edition_record_sha256": "1189615dd5544372fd7eb6c04389b8bfebf86f414b8f7ebe1e872cea18119322",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247850",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247850",
+          "activeinferenceinstitute/gnn-domain-proof-repair",
+          "stale diagnostics and dependency-aware maintenance of lean proofs",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-038-25247851",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainProofRepair",
+          "edition_record_id": "25247851",
+          "edition_record_sha256": "10fc5fa086a78b14d39f9ca24c794c044764dbe45e7e8b40ab96a3d5117eb3e9",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247846",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247846",
+          "activeinferenceinstitute/gnn-domain-replication-design",
+          "replication design under cohort overlap and selective disclosure",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-039-25247847",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainReplicationDesign",
+          "edition_record_id": "25247847",
+          "edition_record_sha256": "2075725b2c11d39ea636ce962bc85511e3350e6f60a1d6d2a04c242fcc84b907",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247895",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247895",
+          "activeinferenceinstitute/gnn-domain-supply-chains",
+          "the value of demand reports and substitution in inventory control",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-040-25247896",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainSupplyChains",
+          "edition_record_id": "25247896",
+          "edition_record_sha256": "bd55747f64c126a7924fe44cf6256013ae074ffe9b8eb14579cbaff7bf4f52b8",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247928",
+          "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247928",
+          "activeinferenceinstitute/gnn-domain-transit",
+          "transfer protection and headway regulation in stochastic transit networks",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-041-25247929",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNDomainTransit",
+          "edition_record_id": "25247929",
+          "edition_record_sha256": "06038fe522eb6c6673504b01c620f0afe0b11b2c868b2e5cfef60bfaf87ade08",
+          "edition_binding_state": "bound"
+        }
+      ],
+      [
+        [
+          "10.5281/zenodo.25247793",
+          "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16",
+          "https://zenodo.org/records/25247793",
+          "activeinferenceinstitute/gnn-research",
+          "what a reproducible experiment can establish about independent evidence",
+          "v2026.12.16"
+        ],
+        {
+          "group_id": "P20261216-042-25247794",
+          "representation": "bibliography-folder",
+          "folder": "2026_GNNResearch",
+          "edition_record_id": "25247794",
+          "edition_record_sha256": "6c221288cf01feb024a2d93cf484bc56db36081df7d2aa181a408f1eb74df9b0",
           "edition_binding_state": "bound"
         }
       ],

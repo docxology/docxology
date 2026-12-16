@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-research",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNResearch/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNResearch",
+    "pdf": "https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-research.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNResearch266.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNResearch/images/cover.webp",
+      "papers/2026_GNNResearch/images/highlight-1.webp",
+      "papers/2026_GNNResearch/images/highlight-2.webp",
+      "papers/2026_GNNResearch/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of What a reproducible experiment can establish about independent evidence",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNResearch/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of What a reproducible experiment can establish about independent evidence",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNResearch/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of What a reproducible experiment can establish about independent evidence",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2026_GNNResearch/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 21 of What a reproducible experiment can establish about independent evidence",
+        "caption": "Page screenshot · page 21",
+        "path": "papers/2026_GNNResearch/images/highlight-3.webp",
+        "source_page": 21
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNResearch/images/cover.webp": "Cover page of What a reproducible experiment can establish about independent evidence",
+      "papers/2026_GNNResearch/images/highlight-1.webp": "Page 2 of What a reproducible experiment can establish about independent evidence",
+      "papers/2026_GNNResearch/images/highlight-2.webp": "Page 11 of What a reproducible experiment can establish about independent evidence",
+      "papers/2026_GNNResearch/images/highlight-3.webp": "Page 21 of What a reproducible experiment can establish about independent evidence"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=What%20a%20reproducible%20experiment%20can%20establish%20about%20independent%20evidence%0A%0ATwenty%20synthetic%20studies%20and%20an%20audit%20of%20simulated%20research%20histories%20examine%20when%20agreement%20between%20calculations%20can%20hide%20a%20shared%20source.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNResearch266.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNResearch266.html",
+      "x": "https://twitter.com/intent/tweet?text=What%20a%20reproducible%20experiment%20can%20establish%20about%20independent%20evidence%0A%0ATwenty%20synthetic%20studies%20and%20an%20audit%20of%20simulated%20research%20histories%20examine%20when%20agreement%20between%20calculations%20can%20hide%20a%20shared%20source.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNResearch266.html"
+    },
+    "platforms": {
+      "bluesky": "What a reproducible experiment can establish about independent evidence\n\nTwenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNResearch266.html",
+      "linkedin": "What a reproducible experiment can establish about independent evidence\n\nTwenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.\n\nImplication: Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-research",
+      "mastodon": "What a reproducible experiment can establish about independent evidence\n\nTwenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-research",
+      "x": "What a reproducible experiment can establish about independent evidence\n\nTwenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNResearch266.html"
+    },
+    "post": "What a reproducible experiment can establish about independent evidence\n\nTwenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.\n\nImplication: Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-research",
+    "short_post": "What a reproducible experiment can establish about independent evidence\n\nTwenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNResearch266.html",
+    "summary": "Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.",
+      "Six of forty simulation settings produced only ties. Recorded outputs differed in 2,340 of the 7,918 pairs with equal scores.",
+      "Restoring one parameter changed the sign of the estimated advantage in four studies."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Research histories — The simulator creates both independent calculations and cases where a calculation reuses an input or answer. The audit sees only the links that appear in the record.",
+      "Dependency audit — The study compares checking agreement alone, verifying final records and tracing both calculations back to their inputs.",
+      "Registered replication — Each study uses 512 new labels. Each label links two simulation settings and a diagnostic that restores one parameter under stress."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-research"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNResearch266",
+    "doi": "10.5281/zenodo.25247793",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247793",
+    "domain_name": "Active Inference",
+    "num": 266,
+    "title": "What a reproducible experiment can establish about independent evidence",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

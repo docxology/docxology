@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-research.pdf",
+    "url": "https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247794",
+    "bytes": 688537,
+    "sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b",
+    "concept_doi": "10.5281/zenodo.25247793",
+    "artifact_doi": "10.5281/zenodo.25247794",
+    "md5": "593dde2a08e5f1a2ef40a1f3e3a0d75e",
+    "pages": 21,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "2f49c5062be17ab19856011e17d59a8a55f100febeb8d2e30758afb368b6d6ca",
+    "source_pdf_sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247794",
+    "record_id": "25247794",
+    "doi": "10.5281/zenodo.25247794",
+    "conceptdoi": "10.5281/zenodo.25247793",
+    "title": "What a reproducible experiment can establish about independent evidence",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-research",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-research-v2026.12.16-source.zip",
+        "size": 4471112,
+        "checksum": "md5:80e19368abd1a1cb3bf9ddaf389187a7"
+      },
+      {
+        "key": "gnn-research.pdf",
+        "size": 688537,
+        "checksum": "md5:593dde2a08e5f1a2ef40a1f3e3a0d75e"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:22:11Z",
+    "published_at": "2026-12-16T20:10:22.560907+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247793",
+        "doi": "10.5281/zenodo.25247793",
+        "state": "findable",
+        "title": "What a reproducible experiment can establish about independent evidence",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247794",
+        "doi": "10.5281/zenodo.25247794",
+        "state": "findable",
+        "title": "What a reproducible experiment can establish about independent evidence",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "What a reproducible experiment can establish about independent evidence",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247794",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-research",
+    "source_commit": "5505517a0ff1fe2e6bf9fb262ba8718fd70c9d05",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-research/blob/5505517a0ff1fe2e6bf9fb262ba8718fd70c9d05/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        7
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        11
+      ],
+      [
+        7
+      ],
+      [
+        16
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

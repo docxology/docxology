@@ -1,11 +1,142 @@
 {
-  "generated_at": "2026-12-16T19:26:45.588498+00:00",
-  "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+  "generated_at": "2026-12-16T22:28:20.940475+00:00",
+  "source_commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
   "source_worktree_clean": false,
   "source_worktree_dirty_paths": [
-    "papers/2026_FourCast/FourCast-0.7.0.pdf"
+    "CHANGELOG.md",
+    "code/orchestrators/check_external_links.py",
+    "code/orchestrators/refresh_public_source_inventory.py",
+    "code/orchestrators/refresh_public_sources.py",
+    "code/orchestrators/sync_site_facts.py",
+    "code/src/europe_pmc.py",
+    "code/tests/test_check_external_links.py",
+    "code/tests/test_refresh_orchestrators.py",
+    "code/tests/test_site_facts.py",
+    "data/github-repositories.json",
+    "data/paired-publication-decisions.json",
+    "data/paper-editions.json",
+    "data/work-authors.json",
+    "data/work-identifiers.json",
+    "data/work-publication-history.json",
+    "pages/BIBLIOGRAPHY.md",
+    "pages/LINKS.md",
+    "pages/PROFILE.md",
+    "pages/SOFTWARE.md",
+    "papers/2026_GNNBenchmarks/AGENTS.md",
+    "papers/2026_GNNBenchmarks/CITATION.cff",
+    "papers/2026_GNNBenchmarks/README.md",
+    "papers/2026_GNNBenchmarks/SKILL.md",
+    "papers/2026_GNNBenchmarks/full_text.md",
+    "papers/2026_GNNBenchmarks/gnn-benchmarks.pdf",
+    "papers/2026_GNNBenchmarks/metadata.json",
+    "papers/2026_GNNBenchmarks/source_evidence.json",
+    "papers/2026_GNNDomainAnts/AGENTS.md",
+    "papers/2026_GNNDomainAnts/CITATION.cff",
+    "papers/2026_GNNDomainAnts/README.md",
+    "papers/2026_GNNDomainAnts/SKILL.md",
+    "papers/2026_GNNDomainAnts/full_text.md",
+    "papers/2026_GNNDomainAnts/gnn-domain-ants.pdf",
+    "papers/2026_GNNDomainAnts/metadata.json",
+    "papers/2026_GNNDomainAnts/source_evidence.json",
+    "papers/2026_GNNDomainAstronomy/AGENTS.md",
+    "papers/2026_GNNDomainAstronomy/CITATION.cff",
+    "papers/2026_GNNDomainAstronomy/README.md",
+    "papers/2026_GNNDomainAstronomy/SKILL.md",
+    "papers/2026_GNNDomainAstronomy/full_text.md",
+    "papers/2026_GNNDomainAstronomy/gnn-domain-astronomy.pdf",
+    "papers/2026_GNNDomainAstronomy/metadata.json",
+    "papers/2026_GNNDomainAstronomy/source_evidence.json",
+    "papers/2026_GNNDomainBees/AGENTS.md",
+    "papers/2026_GNNDomainBees/CITATION.cff",
+    "papers/2026_GNNDomainBees/README.md",
+    "papers/2026_GNNDomainBees/SKILL.md",
+    "papers/2026_GNNDomainBees/full_text.md",
+    "papers/2026_GNNDomainBees/gnn-domain-bees.pdf",
+    "papers/2026_GNNDomainBees/metadata.json",
+    "papers/2026_GNNDomainBees/source_evidence.json",
+    "papers/2026_GNNDomainCaseLaw/AGENTS.md",
+    "papers/2026_GNNDomainCaseLaw/CITATION.cff",
+    "papers/2026_GNNDomainCaseLaw/README.md",
+    "papers/2026_GNNDomainCaseLaw/SKILL.md",
+    "papers/2026_GNNDomainCaseLaw/full_text.md",
+    "papers/2026_GNNDomainCaseLaw/gnn-domain-case-law.pdf",
+    "papers/2026_GNNDomainCaseLaw/metadata.json",
+    "papers/2026_GNNDomainCaseLaw/source_evidence.json",
+    "papers/2026_GNNDomainCausalDiscovery/AGENTS.md",
+    "papers/2026_GNNDomainCausalDiscovery/CITATION.cff",
+    "papers/2026_GNNDomainCausalDiscovery/README.md",
+    "papers/2026_GNNDomainCausalDiscovery/SKILL.md",
+    "papers/2026_GNNDomainCausalDiscovery/full_text.md",
+    "papers/2026_GNNDomainCausalDiscovery/gnn-domain-causal-discovery.pdf",
+    "papers/2026_GNNDomainCausalDiscovery/metadata.json",
+    "papers/2026_GNNDomainCausalDiscovery/source_evidence.json",
+    "papers/2026_GNNDomainMusic/AGENTS.md",
+    "papers/2026_GNNDomainMusic/CITATION.cff",
+    "papers/2026_GNNDomainMusic/README.md",
+    "papers/2026_GNNDomainMusic/SKILL.md",
+    "papers/2026_GNNDomainMusic/full_text.md",
+    "papers/2026_GNNDomainMusic/gnn-domain-music.pdf",
+    "papers/2026_GNNDomainMusic/metadata.json",
+    "papers/2026_GNNDomainMusic/source_evidence.json",
+    "papers/2026_GNNDomainProofRepair/AGENTS.md",
+    "papers/2026_GNNDomainProofRepair/CITATION.cff",
+    "papers/2026_GNNDomainProofRepair/README.md",
+    "papers/2026_GNNDomainProofRepair/SKILL.md",
+    "papers/2026_GNNDomainProofRepair/full_text.md",
+    "papers/2026_GNNDomainProofRepair/gnn-domain-proof-repair.pdf",
+    "papers/2026_GNNDomainProofRepair/metadata.json",
+    "papers/2026_GNNDomainProofRepair/source_evidence.json",
+    "papers/2026_GNNDomainReplicationDesign/AGENTS.md",
+    "papers/2026_GNNDomainReplicationDesign/CITATION.cff",
+    "papers/2026_GNNDomainReplicationDesign/README.md",
+    "papers/2026_GNNDomainReplicationDesign/SKILL.md",
+    "papers/2026_GNNDomainReplicationDesign/full_text.md",
+    "papers/2026_GNNDomainReplicationDesign/gnn-domain-replication-design.pdf",
+    "papers/2026_GNNDomainReplicationDesign/metadata.json",
+    "papers/2026_GNNDomainReplicationDesign/source_evidence.json",
+    "papers/2026_GNNDomainSupplyChains/AGENTS.md",
+    "papers/2026_GNNDomainSupplyChains/CITATION.cff",
+    "papers/2026_GNNDomainSupplyChains/README.md",
+    "papers/2026_GNNDomainSupplyChains/SKILL.md",
+    "papers/2026_GNNDomainSupplyChains/full_text.md",
+    "papers/2026_GNNDomainSupplyChains/gnn-domain-supply-chains.pdf",
+    "papers/2026_GNNDomainSupplyChains/metadata.json",
+    "papers/2026_GNNDomainSupplyChains/source_evidence.json",
+    "papers/2026_GNNDomainTransit/AGENTS.md",
+    "papers/2026_GNNDomainTransit/CITATION.cff",
+    "papers/2026_GNNDomainTransit/README.md",
+    "papers/2026_GNNDomainTransit/SKILL.md",
+    "papers/2026_GNNDomainTransit/full_text.md",
+    "papers/2026_GNNDomainTransit/gnn-domain-transit.pdf",
+    "papers/2026_GNNDomainTransit/metadata.json",
+    "papers/2026_GNNDomainTransit/source_evidence.json",
+    "papers/2026_GNNResearch/AGENTS.md",
+    "papers/2026_GNNResearch/CITATION.cff",
+    "papers/2026_GNNResearch/README.md",
+    "papers/2026_GNNResearch/SKILL.md",
+    "papers/2026_GNNResearch/full_text.md",
+    "papers/2026_GNNResearch/gnn-research.pdf",
+    "papers/2026_GNNResearch/metadata.json",
+    "papers/2026_GNNResearch/source_evidence.json",
+    "papers/2026_GeneralizedNotationNotationGNN/AGENTS.md",
+    "papers/2026_GeneralizedNotationNotationGNN/CITATION.cff",
+    "papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v2026.12.16.pdf",
+    "papers/2026_GeneralizedNotationNotationGNN/README.md",
+    "papers/2026_GeneralizedNotationNotationGNN/SKILL.md",
+    "papers/2026_GeneralizedNotationNotationGNN/full_text.md",
+    "papers/2026_GeneralizedNotationNotationGNN/full_text_before_2026-12-16.md",
+    "papers/2026_GeneralizedNotationNotationGNN/metadata.json",
+    "papers/2026_GeneralizedNotationNotationGNN/source_evidence.json",
+    "papers/README.md",
+    "papers/generated-documents.json",
+    "papers/paper_metadata.json",
+    "reports/paired_publications_2026-12-16.json",
+    "reports/paper_editions_2026-12-16.json",
+    "reports/zenodo_uncataloged_2026-12-16.json",
+    "repositories-forks.html",
+    "repositories.html"
   ],
-  "source_tree_sha": "551f31d36121ff67917cf96bc02d72e9ca484d79",
+  "source_tree_sha": "ffc424993985ba8164409cf6714a7e9eab86cbb3",
   "date": "2026-12-16",
   "note": "Public API freshness report only. Review before updating curated site claims.",
   "facts": {
@@ -20,7 +151,7 @@
       "login": "ActiveInferenceInstitute",
       "type": "Organization",
       "public_repos": 78,
-      "updated_at": "2026-11-30T23:54:19Z",
+      "updated_at": "2026-12-16T19:45:57Z",
       "html_url": "https://github.com/ActiveInferenceInstitute"
     },
     "ORCID work groups": {
@@ -39,21 +170,18 @@
         "32139795"
       ]
     },
-    "Europe PMC exact author records": {
-      "hit_count": 10
-    },
     "Crossref ORCID DOI records": {
       "total_results": 15
     },
     "Zenodo exact-name creator records": {
-      "total": 145,
-      "first_title": "FourCast — What a cut can tell us about a live stream",
-      "first_doi": "10.5281/zenodo.25303666"
+      "total": 158,
+      "first_title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "first_doi": "10.5281/zenodo.25308160"
     },
     "Zenodo ORCID-linked records": {
-      "total": 235,
-      "first_title": "FourCast — What a cut can tell us about a live stream",
-      "first_doi": "10.5281/zenodo.25303666"
+      "total": 248,
+      "first_title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "first_doi": "10.5281/zenodo.25308160"
     },
     "Zenodo record 18686966": {
       "title": "ActiveInferenceInstitute/Journal_Utilities: v0.1.0: Hardened, Documented, and Feature-Complete",
@@ -243,7 +371,7 @@
         "login": "ActiveInferenceInstitute",
         "type": "Organization",
         "public_repos": 78,
-        "updated_at": "2026-11-30T23:54:19Z",
+        "updated_at": "2026-12-16T19:45:57Z",
         "html_url": "https://github.com/ActiveInferenceInstitute"
       }
     },
@@ -276,10 +404,14 @@
     {
       "label": "Europe PMC exact author records",
       "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel+Ari+Friedman%22&format=json&pageSize=1",
-      "ok": true,
-      "result": {
-        "hit_count": 10
-      }
+      "ok": false,
+      "fallback": {
+        "method": "POST",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST",
+        "form": "query=AUTH%3A%22Daniel+Ari+Friedman%22&format=json&pageSize=1",
+        "get_error": "HTTPError: HTTP Error 503: "
+      },
+      "error": "HTTPError: HTTP Error 503: "
     },
     {
       "label": "Crossref ORCID DOI records",
@@ -294,9 +426,9 @@
       "url": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Friedman%2C+Daniel+Ari%22&size=1&sort=mostrecent",
       "ok": true,
       "result": {
-        "total": 145,
-        "first_title": "FourCast — What a cut can tell us about a live stream",
-        "first_doi": "10.5281/zenodo.25303666"
+        "total": 158,
+        "first_title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "first_doi": "10.5281/zenodo.25308160"
       }
     },
     {
@@ -304,9 +436,9 @@
       "url": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22&size=1&sort=mostrecent",
       "ok": true,
       "result": {
-        "total": 235,
-        "first_title": "FourCast — What a cut can tell us about a live stream",
-        "first_doi": "10.5281/zenodo.25303666"
+        "total": 248,
+        "first_title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "first_doi": "10.5281/zenodo.25308160"
       }
     },
     {

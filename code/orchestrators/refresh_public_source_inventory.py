@@ -20,6 +20,8 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 ORCID = "0000-0001-6232-9096"
 USER_AGENT = "docxology-public-source-inventory/1.0 (+https://danielarifriedman.com/)"
 
+from docxology_tools import europe_pmc  # noqa: E402
+from refresh_public_sources import fetch_json as fetch_with_retry  # noqa: E402
 from docxology_tools.report_paths import latest_report, source_commit  # noqa: E402
 from docxology_tools.zenodo_pagination import (  # noqa: E402
     exact_zenodo_total,
@@ -124,25 +126,7 @@ def pubmed_exact_author() -> dict[str, Any]:
 
 
 def europe_pmc_exact_author() -> dict[str, Any]:
-    query = urllib.parse.urlencode(
-        {"query": 'AUTH:"Daniel Ari Friedman"', "format": "json", "pageSize": 100}
-    )
-    url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{query}"
-
-    def extract(data: dict[str, Any]) -> list[dict[str, Any]]:
-        return [
-            {
-                "title": item.get("title", ""),
-                "journal": item.get("journalTitle", ""),
-                "year": item.get("pubYear", ""),
-                "doi": item.get("doi", ""),
-                "pmid": item.get("pmid", ""),
-                "source": item.get("source", ""),
-            }
-            for item in data.get("resultList", {}).get("result", [])
-        ]
-
-    return safe("Europe PMC exact author records", url, extract)
+    return europe_pmc.author_search(fetch_with_retry, inventory=True)
 
 
 def zenodo_records(label: str, q: str) -> dict[str, Any]:

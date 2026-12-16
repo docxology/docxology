@@ -1,0 +1,127 @@
+{
+  "title": "The value of demand reports and substitution in inventory control",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247895",
+  "zenodo_record": "https://zenodo.org/records/25247896",
+  "record_id": "25247896",
+  "artifact_doi": "10.5281/zenodo.25247896",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247896",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.",
+  "abstract": "The author compares buying a demand report early or at the last useful moment. A separate shop model compares stocking two perishable products independently with planning for one product to replace the other. Both comparisons tied in every stressed episode. In a less constrained setting, waiting for a report yielded a small estimated average saving despite losing more often than it won.",
+  "pages": 22,
+  "methods": [
+    {
+      "name": "Report timing",
+      "description": "The buyer can purchase a noisy demand report at opening or at the latest time it can still inform an order. Costs include holding, shortages and the report fee.",
+      "evidence": "The opening arm can buy at clock zero. The deadline arm can buy at the latest snapshot whose release is still actionable."
+    },
+    {
+      "name": "Perishable stock",
+      "description": "The shop can use leftover units of one product to fill requests for the other. The model compares ordering with and without anticipating this substitution.",
+      "evidence": "One product can substitute for the other’s unfilled requests after its own customers are served. The environment draws daily demand spikes and a day-level acceptance condition independently."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.",
+    "Shortening delivery time in one study and increasing acceptance of substitutes in the other left the ties intact.",
+    "In the original mechanism setting, waiting for information lost more often than it won despite a small positive estimate of mean savings."
+  ],
+  "key_findings_evidence": [
+    "Under stress both policy comparisons tied on every world, and their recorded outputs also coincided.",
+    "Shortening the delivery lead time in the timing model and raising acceptance of substitutes in the perishable inventory model preserved the ties.",
+    "In the mechanism setting, waiting for information lost more often than it won despite a small positive estimate of mean cost saving."
+  ],
+  "doi": "10.5281/zenodo.25247895",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
+  "pdf_sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The ties apply to the tested parameter combinations. The simulations leave open how lead time, stock and capacity interact.",
+    "source_pdf_sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86",
+    "source_text_sha256": "6fff22607e0a126774dcce6c2ce7d1a69fa2223f7b6ed128e215a9e55e0e94ea",
+    "selected_record_id": "25247896"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainSupplyChains/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-supply-chains.pdf",
+      "size_bytes": 813359,
+      "checksum": "md5:c8dd22fb3435c4b746718d93a2eb0512",
+      "download_url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content"
+    },
+    {
+      "name": "gnn-domain-supply-chains-v2026.12.16-source.zip",
+      "size_bytes": 7001288,
+      "checksum": "md5:4b6b0a3095dec0cf20cab3a247c12358",
+      "download_url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/tree/d18d9753c52a8fcc9b779232695b571dcf0938c7"
+    }
+  ],
+  "checked_at": "2026-12-16T22:21:38Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-supply-chains.pdf",
+    "url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247896",
+    "bytes": 813359,
+    "sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86"
+  },
+  "document_title": "The value of demand reports and substitution in inventory control",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-supply-chains"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-supply-chains.pdf"
+}

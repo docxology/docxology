@@ -394,3 +394,15 @@ def test_doi_alternative_also_requires_registered_handle():
     for registry in ("not-found", "unavailable", None):
         assert check(dict(row, registry_status=registry), options, observations) is None
     assert check(dict(row, registry_status="registered"), options, observations)["coverage"] == "record"
+
+
+def test_archived_europe_pmc_reader_link_is_pinned_and_checked():
+    from docxology_tools import europe_pmc
+
+    options = access_options(Path(__file__).resolve().parents[2])
+    originals = [url for url in options if "europepmc" in url]
+    assert len(originals) == 2
+    for url in originals:
+        assert options[url]["url"] == europe_pmc.ARCHIVE
+        assert options[url]["coverage"] == "record"
+    assert "checksum" in access_body_error(europe_pmc.ARCHIVE, b'{"sections": []}')
