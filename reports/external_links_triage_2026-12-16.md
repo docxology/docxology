@@ -3,9 +3,9 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-16.json`
-- Checked URLs: 1283
+- Checked URLs: 1284
 - OK: 1259
-- Warnings: 24
+- Warnings: 25
 [Source review and access alternatives](link_and_identifier_review_2026-12-16.md)
 
 
@@ -13,7 +13,7 @@ Scoped network-link triage for public-facing repository hubs.
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 12 | Likely blocks automated checks; verify manually before replacing. |
+| `bot-protected-or-rate-limited` | 13 | Likely blocks automated checks; verify manually before replacing. |
 | `ok` | 1259 | Returned a 2xx/3xx response. |
 | `timeout` | 2 | Timed out under the bounded checker timeout. |
 | `verified-via-doi-registry` | 10 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
@@ -30,6 +30,7 @@ Scoped network-link triage for public-facing repository hubs.
 | 403 | <https://philpeople.org/profiles/daniel-ari-friedman> | pages/LINKS.md |
 | 403 | <https://philpeople.org/profiles/daniel-ari-friedman/publications> | pages/LINKS.md |
 | 403 | <https://projects.propublica.org/nonprofits/organizations/882985125> | domain-aii-ecosystem.html, pages/EVIDENCE.md |
+| 403 | <https://scholargps.com/scholars/96885945987887/daniel-ari-friedman> | pages/LINKS.md |
 | 403 | <https://troncale.sched.com/> | domain-presentations-media.html |
 | 999 | <https://www.linkedin.com/in/danielarifriedman> | pages/LINKS.md |
 | 403 | <https://www.researchgate.net/profile/Daniel-Friedman-2> | index.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
