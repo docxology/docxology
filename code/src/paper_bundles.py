@@ -51,7 +51,6 @@ SCHEMA_VERSION = "PaperBundle.v1"
 AGGREGATE_SCHEMA_VERSION = "SocialBundles.v1"
 PAPER_MEDIA_SCHEMA_VERSION = "PaperMedia.v1"
 WORK_PAGE_BASE = "https://danielarifriedman.com/works/"
-FULL_TEXT_BASE = "https://docxology.github.io/media/papers/"
 SOFTWARE_CATALOG = "data/software.json"
 PUBLISHING_STATUS = "data/publishing-status.json"
 WORK_ENRICHMENT = "data/work-enrichment.json"
@@ -427,10 +426,8 @@ def resolve_pdf(
 
 
 def resolve_full_text(docs_path: str, resources: PaperResources) -> str | None:
-    if not docs_path or resources.file("full_text.md") is None:
-        return None
-    folder = _clean_docs_path(docs_path).rsplit("/", 1)[-1]
-    return f"{FULL_TEXT_BASE}{folder}/full_text.md"
+    text = resources.file("full_text.md") if docs_path else None
+    return resources.absolute_url(text) if text is not None else None
 
 
 def _drop_url(match: re.Match[str]) -> str:

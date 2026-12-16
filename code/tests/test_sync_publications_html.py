@@ -209,6 +209,8 @@ def test_course_metadata_decodes_the_first_explicit_destination_once():
     )
     outputs = render_outputs([row])
     (entity,) = json.loads(outputs[PUBLICATIONS_LD_JSON])["mainEntity"]
+    tbody = outputs[PUBLICATIONS_HTML].split('<tbody id="pub-tbody">', 1)[1]
+    assert f'href="{html.escape(url)}" target="_blank" rel="noopener">→ Link</a>' in tbody
     assert entity["@type"] == "Course"
     assert entity["sameAs"] == url
     assert "identifier" not in entity

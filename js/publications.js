@@ -118,7 +118,9 @@ function workToPub(work) {
         work.has_paper_folder && docsPath
             ? `https://github.com/docxology/docxology/tree/main/${docsPath}`
             : '';
-    const fullTextUrl = work.has_full_text && docsPath ? `/${docsPath}/full_text.md` : '';
+    const localText = work.has_full_text && docsPath ? `/${docsPath}/full_text.md` : '';
+    const mediaText = `https://docxology.github.io/media${localText}`;
+    const fullTextUrl = localText && work.full_text_url === mediaText ? mediaText : localText;
     const firstPublished = catalogDate(work.publication_date === undefined ? String(work.year) : work.publication_date);
     return {
         num: work.num,

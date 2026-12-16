@@ -1,6 +1,6 @@
 <!-- docxology:generated-document README.md; ownership=explicit-manifest -->
 
-# 🎨 Writing on Curio Cards for the "On NFT" book
+# 🎨 Writing on Curio Cards for the "On NFTs" book
 
 **D. A. Friedman, O. C. Ripley** (2024) · *Taschen*
 
@@ -35,7 +35,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Citation
 
-> D. A. Friedman, O. C. Ripley (2024). *Writing on Curio Cards for the "On NFT" book*. Taschen.
+> D. A. Friedman, O. C. Ripley (2024). *Writing on Curio Cards for the "On NFTs" book*. Taschen.
 
 ## Related
 

@@ -4,13 +4,16 @@
   "type": "Book",
   "creators": [
     {
-      "name": "Scott David"
+      "name": "Scott David",
+      "role": "editor"
     },
     {
-      "name": "R.J. Cordes"
+      "name": "R.J. Cordes",
+      "role": "editor"
     },
     {
-      "name": "Daniel A. Friedman (editors)"
+      "name": "Daniel A. Friedman",
+      "role": "editor"
     }
   ],
   "description": "An edited volume examining open standards and cognitive security for structuring the information commons. The book addresses how information ecosystems can be designed to promote trust, transparency...",

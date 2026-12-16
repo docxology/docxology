@@ -129,6 +129,22 @@ def test_changed_live_work_is_a_failure(deployed):
     assert failed == ["works/example.html"]
 
 
+def test_full_text_requires_an_exact_live_hash(deployed):
+    root, manifest_path, origin = deployed
+    path = "papers/example/full_text.md"
+    item = {"path": path, "bytes": 4, "sha256": hashlib.sha256(b"text").hexdigest()}
+    (root / path).write_bytes(b"test")
+    manifest = json.loads(manifest_path.read_text())
+    manifest["included_files"].append(item)
+    manifest_path.write_text(json.dumps(manifest))
+    receipt = verifier.check_deployment(
+        manifest_path, commit="a" * 40, attempts=1, origin=origin
+    )
+    assert receipt["scope"]["full_text_hashes"] == 1
+    assert not receipt["overall_ok"]
+    assert [row["path"] for row in receipt["results"] if not row["ok"]] == [path]
+
+
 def test_year_archives_and_software_detail_pages_enter_acceptance(deployed):
     _, manifest_path, _ = deployed
     manifest = json.loads(manifest_path.read_text())

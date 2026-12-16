@@ -1,6 +1,6 @@
 # Current Source Coverage
 
-Generated: `2026-12-16T02:04:24Z`
+Generated: `2026-12-16T15:05:01Z`
 
 This report records legitimate bibliography coverage gaps explicitly. A gap is not evidence that a work is invalid; it identifies what is or is not available in the repository projection.
 

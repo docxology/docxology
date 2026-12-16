@@ -81,8 +81,8 @@ Friedman has conducted in-depth published interviews with leading researchers fo
 
 | Course | Platform | Link |
 |--------|----------|------|
-| Communication for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/communication-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/) |
-| How to use Keybase for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/keybase-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/) |
+| Communication for Remote Teams | Udemy | [Archived Udemy course description](https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/) |
+| How to use Keybase for Remote Teams | Udemy | [Archived Udemy course description](https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/) |
 | Physics as Information Processing (Chris Fields transcript) | Zenodo | [10.5281/zenodo.10447642](https://doi.org/10.5281/zenodo.10447642) |
 | Innovator's Digital Playbook | Web | [innovatorsdigitalplaybook.com](https://innovatorsdigitalplaybook.com/) |
 | Facilitator's Catechism Playbook | Zenodo | [10.5281/zenodo.4579413](https://doi.org/10.5281/zenodo.4579413) |
@@ -103,9 +103,9 @@ Friedman has conducted in-depth published interviews with leading researchers fo
 | Date | Title / Description | Source | Link |
 |------|-------------------|--------|------|
 | 2024 | "Active Inference: Pioneering a New Era of Artificial Intelligence" (features Friedman & AII) | Denise Holt | [deniseholt.us](https://deniseholt.us/active-inference-pioneering-a-new-era-of-artificial-intelligence/) |
-| 2024 | Writing on Curio Cards for "On NFT" book | Taschen (ISBN 978-3-8365-9970-2) | [Paper folder](../papers/2024_CurioCards/) |
+| 2024 | Writing on Curio Cards for "On NFTs" book | Taschen (ISBN 978-3-8365-9970-2) | [Paper folder](../papers/2024_CurioCards/) |
+| 2022-08-21 | "Daniel Friedman: Decentralized Beauty, NFT Art, And Ants" | Curio DAO / Medium | [medium.com](https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534) |
 | 2021-09-30 | Christie's auction: Full set of 30 Curio Cards + "17b" misprint | Christie's | [Lot](https://www.christies.com/en/lot/lot-6337619) · [Christie's sale-date record](https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd) |
-| 2021 | "Daniel Friedman — Decentralized Beauty: NFT Art and Ants" | Curio Cards / Medium | [medium.com](https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534) |
 | 2017-05-09 | NFT Archaeology entry: Curio Cards recognized as early Ethereum art NFTs | NFT Archaeology | [nftarchaeology.io](https://nftarchaeology.io/nft-details/curiocards) |
 
 ---

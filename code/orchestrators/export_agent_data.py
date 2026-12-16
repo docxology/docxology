@@ -485,7 +485,7 @@ def _claims() -> list[dict]:
             "status": "public-grant-record",
             "sources": [
                 "https://api.nsf.gov/services/v1/awards/2010290.json",
-                "https://grantome.com/grant/NSF/DBI-2010290",
+                "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2010290",
                 "pages/PROFILE.md",
                 "README.md",
             ],
@@ -503,6 +503,7 @@ def _claims() -> list[dict]:
                 "https://activeinference.institute/structure/officers/",
                 "https://activeinference.institute/structure/board-of-directors/",
                 "https://projects.propublica.org/nonprofits/organizations/882985125",
+                "https://projects.propublica.org/nonprofits/api/v2/organizations/882985125.json",
                 "pages/DISCOVERY.md",
                 "pages/PROFILE.md",
             ],
