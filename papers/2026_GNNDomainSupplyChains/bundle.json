@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainSupplyChains/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainSupplyChains",
+    "pdf": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-supply-chains.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainSupplyChains/images/cover.webp",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-1.webp",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-2.webp",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of The value of demand reports and substitution in inventory control",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainSupplyChains/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of The value of demand reports and substitution in inventory control",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainSupplyChains/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of The value of demand reports and substitution in inventory control",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2026_GNNDomainSupplyChains/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 22 of The value of demand reports and substitution in inventory control",
+        "caption": "Page screenshot · page 22",
+        "path": "papers/2026_GNNDomainSupplyChains/images/highlight-3.webp",
+        "source_page": 22
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainSupplyChains/images/cover.webp": "Cover page of The value of demand reports and substitution in inventory control",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-1.webp": "Page 2 of The value of demand reports and substitution in inventory control",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-2.webp": "Page 11 of The value of demand reports and substitution in inventory control",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-3.webp": "Page 22 of The value of demand reports and substitution in inventory control"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=The%20value%20of%20demand%20reports%20and%20substitution%20in%20inventory%20control%0A%0ASimulated%20inventory%20decisions%20test%20when%20later%20demand%20reports%20or%20stocking%20a%20substitute%20can%20reduce%20shortages%20and%20waste.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainSupplyChains276.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainSupplyChains276.html",
+      "x": "https://twitter.com/intent/tweet?text=The%20value%20of%20demand%20reports%20and%20substitution%20in%20inventory%20control%0A%0ASimulated%20inventory%20decisions%20test%20when%20later%20demand%20reports%20or%20stocking%20a%20substitute%20can%20reduce%20shortages%20and%20waste.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainSupplyChains276.html"
+    },
+    "platforms": {
+      "bluesky": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html",
+      "linkedin": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nImplication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+      "mastodon": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+      "x": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html"
+    },
+    "post": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nImplication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+    "short_post": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html",
+    "summary": "Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.",
+      "Shortening delivery time in one study and increasing acceptance of substitutes in the other left the ties intact.",
+      "In the original mechanism setting, waiting for information lost more often than it won despite a small positive estimate of mean savings."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Report timing — The buyer can purchase a noisy demand report at opening or at the latest time it can still inform an order. Costs include holding, shortages and the report fee.",
+      "Perishable stock — The shop can use leftover units of one product to fill requests for the other. The model compares ordering with and without anticipating this substitution.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-supply-chains"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainSupplyChains276",
+    "doi": "10.5281/zenodo.25247895",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247895",
+    "domain_name": "Active Inference",
+    "num": 276,
+    "title": "The value of demand reports and substitution in inventory control",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

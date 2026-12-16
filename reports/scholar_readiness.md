@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 261. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 273. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -14,7 +14,7 @@ Audited works: 261. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 58 |
+| no_selected_local_pdf | 70 |
 | pdf_directory_differs_from_abstract | 198 |
 | pdf_exceeds_byte_limit | 43 |
 
@@ -188,7 +188,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [iTrace: verification-first webcam eye-movement analysis (corrected manuscript)](../works/Friedman2026ITraceVerificationFirstWebcam165.html) | individual work | 5732341 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [DemoCreate: Declarative Audio-Visual Demo Generation for Software](../works/Friedman2026DemoCreateDeclarativeAudioVisual166.html) | individual work | 1246461 | pdf_directory_differs_from_abstract |
 | [ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data](../works/Friedman2026ENTOENcryptedTypedOmnitrack167.html) | individual work | 3481755 | pdf_directory_differs_from_abstract |
-| [Generalized_Notation_Notation (GNN)](../works/Friedman2026GeneralizedNotationNotationGNN168.html) | individual work | 1431074 | pdf_directory_differs_from_abstract |
+| [Generalized_Notation_Notation (GNN)](../works/Friedman2026GeneralizedNotationNotationGNN168.html) | individual work | 2191363 | pdf_directory_differs_from_abstract |
 | [COGANT: Deterministic Codebase-to-GNN Translation](../works/Friedman2026COGANTDeterministicCodebaseGNN169.html) | individual work | 3654907 | pdf_directory_differs_from_abstract |
 | [AGEINT: Agentic Intelligence](../works/Friedman2026AGEINTAgenticIntelligence170.html) | individual work | 35805348 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [On-Policy Distillation as Active Inference in Finite Variational Models](../works/Friedman2026PolicyDistillationAsActive171.html) | individual work | 8102450 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
@@ -285,3 +285,15 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Active Inference Skills](../works/Friedman2026ActiveInferenceSkills263.html) | individual work | — | no_selected_local_pdf |
 | [Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes](../works/Friedman2026InferenceCooperativeOpenRouterPrice264.html) | individual work | — | no_selected_local_pdf |
 | [FourCast — What a cut can tell us about a live stream](../works/Friedman2026FourCastRecoveringFromUncertain265.html) | individual work | — | no_selected_local_pdf |
+| [What a reproducible experiment can establish about independent evidence](../works/Friedman2026GNNResearch266.html) | individual work | — | no_selected_local_pdf |
+| [Independent checks for generative models under changing observation laws](../works/Friedman2026GNNBenchmarks267.html) | individual work | — | no_selected_local_pdf |
+| [Contact reliability and adaptive allocation in simulated ant colonies](../works/Friedman2026GNNDomainAnts268.html) | individual work | — | no_selected_local_pdf |
+| [Transient follow-up and population inference under selective observation](../works/Friedman2026GNNDomainAstronomy269.html) | individual work | — | no_selected_local_pdf |
+| [Social evidence in honeybee nest choice and adaptive foraging](../works/Friedman2026GNNDomainBees270.html) | individual work | — | no_selected_local_pdf |
+| [Retrieval and temporal validity in a synthetic case-law archive](../works/Friedman2026GNNDomainCaseLaw271.html) | individual work | — | no_selected_local_pdf |
+| [Experimental identification under incomplete compliance and confounding](../works/Friedman2026GNNDomainCausalDiscovery272.html) | individual work | — | no_selected_local_pdf |
+| [Timing and tonal inference in changing musical ensembles](../works/Friedman2026GNNDomainMusic273.html) | individual work | — | no_selected_local_pdf |
+| [Stale diagnostics and dependency-aware maintenance of Lean proofs](../works/Friedman2026GNNDomainProofRepair274.html) | individual work | — | no_selected_local_pdf |
+| [Replication design under cohort overlap and selective disclosure](../works/Friedman2026GNNDomainReplicationDesign275.html) | individual work | — | no_selected_local_pdf |
+| [The value of demand reports and substitution in inventory control](../works/Friedman2026GNNDomainSupplyChains276.html) | individual work | — | no_selected_local_pdf |
+| [Transfer protection and headway regulation in stochastic transit networks](../works/Friedman2026GNNDomainTransit277.html) | individual work | — | no_selected_local_pdf |

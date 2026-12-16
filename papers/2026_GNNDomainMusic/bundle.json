@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-music",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainMusic/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainMusic",
+    "pdf": "https://zenodo.org/api/records/25247867/files/gnn-domain-music.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-music.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainMusic/images/cover.webp",
+      "papers/2026_GNNDomainMusic/images/highlight-1.webp",
+      "papers/2026_GNNDomainMusic/images/highlight-2.webp",
+      "papers/2026_GNNDomainMusic/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Timing and tonal inference in changing musical ensembles",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainMusic/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Timing and tonal inference in changing musical ensembles",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainMusic/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 14 of Timing and tonal inference in changing musical ensembles",
+        "caption": "Page screenshot · page 14",
+        "path": "papers/2026_GNNDomainMusic/images/highlight-2.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Page 27 of Timing and tonal inference in changing musical ensembles",
+        "caption": "Page screenshot · page 27",
+        "path": "papers/2026_GNNDomainMusic/images/highlight-3.webp",
+        "source_page": 27
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainMusic/images/cover.webp": "Cover page of Timing and tonal inference in changing musical ensembles",
+      "papers/2026_GNNDomainMusic/images/highlight-1.webp": "Page 2 of Timing and tonal inference in changing musical ensembles",
+      "papers/2026_GNNDomainMusic/images/highlight-2.webp": "Page 14 of Timing and tonal inference in changing musical ensembles",
+      "papers/2026_GNNDomainMusic/images/highlight-3.webp": "Page 27 of Timing and tonal inference in changing musical ensembles"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Under stress, measuring cue age from emission reduced beat period error by 0.7376 milliseconds (paired standard error 0.02539).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Timing%20and%20tonal%20inference%20in%20changing%20musical%20ensembles%0A%0ATwo%20simulated%20ensemble%20tasks%20test%20how%20the%20age%20of%20a%20timing%20cue%20and%20the%20memory%20of%20earlier%20pitches%20affect%20beat%20forecasts%20and%20key%20identification.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainMusic273.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainMusic273.html",
+      "x": "https://twitter.com/intent/tweet?text=Timing%20and%20tonal%20inference%20in%20changing%20musical%20ensembles%0A%0ATwo%20simulated%20ensemble%20tasks%20test%20how%20the%20age%20of%20a%20timing%20cue%20and%20the%20memory%20of%20earlier%20pitches%20affect%20beat%20forecasts%20and%20key%20identification.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainMusic273.html"
+    },
+    "platforms": {
+      "bluesky": "Timing and tonal inference in changing musical ensembles\n\nTwo simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html",
+      "linkedin": "Timing and tonal inference in changing musical ensembles\n\nTwo simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.\n\nImplication: Under stress, measuring cue age from emission reduced beat period error by 0.7376 milliseconds (paired standard error 0.02539).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-music",
+      "mastodon": "Timing and tonal inference in changing musical ensembles\n\nTwo simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-music",
+      "x": "Timing and tonal inference in changing musical ensembles\n\nTwo simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html"
+    },
+    "post": "Timing and tonal inference in changing musical ensembles\n\nTwo simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.\n\nImplication: Under stress, measuring cue age from emission reduced beat period error by 0.7376 milliseconds (paired standard error 0.02539).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-music",
+    "short_post": "Timing and tonal inference in changing musical ensembles\n\nTwo simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html",
+    "summary": "Two simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Under stress, measuring cue age from emission reduced beat period error by 0.7376 milliseconds (paired standard error 0.02539).",
+      "Discounting older pitch evidence reduced the fraction of incorrect key assignments by 0.1003 under stress (paired standard error 0.008685).",
+      "Cleaner pitch observations nearly doubled the advantage of discounting older evidence."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Cue timing — Both forecasts use only delivered reports. They differ in whether the age of a cue is measured in beats since emission or since delivery.",
+      "Key identification — The author compares cumulative pitch evidence with a rule that discounts earlier chords when estimating the current major key.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-music"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainMusic273",
+    "doi": "10.5281/zenodo.25247866",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247866",
+    "domain_name": "Active Inference",
+    "num": 273,
+    "title": "Timing and tonal inference in changing musical ensembles",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

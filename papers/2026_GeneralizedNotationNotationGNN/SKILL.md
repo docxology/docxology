@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Generalized_Notation_Notation (GNN)"
-description: "Active Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework..."
+description: "A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a ..."
 tags: ["active-inference", "generative-models", "cognitive-modeling", "notation-system", "reproducibility", "computational-neuroscience", "bayesian-inference", "standards", "gnn", "python"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Generalized_Notation_Notation (GNN)*. Zenodo."
 doi: "10.5281/zenodo.7803313"
-artifact_doi: "10.5281/zenodo.22985529"
+artifact_doi: "10.5281/zenodo.25306355"
 ---
 
 # Generalized_Notation_Notation (GNN)
@@ -21,20 +21,21 @@ This work addresses topics in **Active Inference**: active inference, generative
 
 Primary methods and techniques applied in this work:
 
-- **Parsing and structured export** — Parses plain-text model specifications into an internal representation and structured export formats, retaining declared model vocabulary.
-- **Model-kind type checking and validation** — Checks state spaces, observation modalities, control factors, matrix dimensions, and kind-specific shape contracts before code generation.
-- **Kind-aware model rendering** — Carries structurally determined model kinds into rendering and execution, recording which backends can handle each kind and which report it unsupported.
-- **Semantic fidelity and cross-framework gates** — Provides reproducible commands for testing semantic preservation in round trips and comparing generated model structure across backend implementations.
+- **Bayesian updating** — The paper derives how a binary sensor and a damped oscillator update beliefs about hidden states.
+- **Model translation** — The parser converts each text specification into a common representation for export.
+- **Sensor selection** — The analysis compares two readings from one instrument with a reading from each of two instruments. Each plan fixes both choices in advance.
+- **Forecast comparison** — The author compares a continuous signal model with a simpler model that tracks only its sign.
+- **Reproducibility checks** — The paper specifies which inputs, software versions and run records a reader needs to reproduce a result.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.
-- At the manuscript snapshot, the framework covers 32 exemplar specifications across nine model families and ten registered rendering backends.
-- The manuscript reports profiled execution gaps for continuous and hierarchical models, and a deliberate render-only scope for structural models; it does not claim that every model executes on every backend.
-- The manuscript specifies reproducible validation commands and explicitly avoids asserting a fixed passing-check count.
-- The manuscript describes long-running orchestration contracts that generate, validate, and replay data without mutating live infrastructure.
+- In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.
+- In the detector example, silence after a scheduled measurement changes the estimate of the hidden state. Skipping the measurement leaves the estimate unchanged.
+- For the two instruments in the example, taking one reading from each reveals more about the sign of the state once the noise correlation between repeated readings exceeds about 0.653.
+- After an alarm followed by silence, the continuous model favors the reliable bypass. The sign model favors the ordinary link despite assigning the same probability to those reports.
+- Support across the 12 registered simulation backends varies by model family. Registration alone cannot establish that a particular model ran.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
@@ -49,10 +50,10 @@ Methods and findings are summarized from the full text; each item is backed by a
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.7803313
-- PDF SHA-256: acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784
-- Pairing confidence: unknown
-- Last checked: 2026-10-01T00:00:00Z
-- Artifact DOI: 10.5281/zenodo.22985529
+- PDF SHA-256: 8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be
+- Pairing confidence: strong
+- Last checked: 2026-12-16T22:18:19Z
+- Artifact DOI: 10.5281/zenodo.25306355
 
 ## Prerequisites
 

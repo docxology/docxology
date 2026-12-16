@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainCaseLaw/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainCaseLaw",
+    "pdf": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-case-law.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainCaseLaw/images/cover.webp",
+      "papers/2026_GNNDomainCaseLaw/images/highlight-1.webp",
+      "papers/2026_GNNDomainCaseLaw/images/highlight-2.webp",
+      "papers/2026_GNNDomainCaseLaw/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Retrieval and temporal validity in a synthetic case-law archive",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainCaseLaw/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Retrieval and temporal validity in a synthetic case-law archive",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainCaseLaw/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 14 of Retrieval and temporal validity in a synthetic case-law archive",
+        "caption": "Page screenshot · page 14",
+        "path": "papers/2026_GNNDomainCaseLaw/images/highlight-2.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Page 27 of Retrieval and temporal validity in a synthetic case-law archive",
+        "caption": "Page screenshot · page 27",
+        "path": "papers/2026_GNNDomainCaseLaw/images/highlight-3.webp",
+        "source_page": 27
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainCaseLaw/images/cover.webp": "Cover page of Retrieval and temporal validity in a synthetic case-law archive",
+      "papers/2026_GNNDomainCaseLaw/images/highlight-1.webp": "Page 2 of Retrieval and temporal validity in a synthetic case-law archive",
+      "papers/2026_GNNDomainCaseLaw/images/highlight-2.webp": "Page 14 of Retrieval and temporal validity in a synthetic case-law archive",
+      "papers/2026_GNNDomainCaseLaw/images/highlight-3.webp": "Page 27 of Retrieval and temporal validity in a synthetic case-law archive"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Retrieval%20and%20temporal%20validity%20in%20a%20synthetic%20case-law%20archive%0A%0AIn%20a%20fictional%20archive%2C%20clues%20can%20improve%20search%20even%20when%20missing%20updates%20make%20it%20hard%20to%20identify%20which%20rule%20was%20in%20effect%20on%20a%20given%20date.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainCaseLaw271.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainCaseLaw271.html",
+      "x": "https://twitter.com/intent/tweet?text=Retrieval%20and%20temporal%20validity%20in%20a%20synthetic%20case-law%20archive%0A%0AIn%20a%20fictional%20archive%2C%20clues%20can%20improve%20search%20even%20when%20missing%20updates%20make%20it%20hard%20to%20identify%20which%20rule%20was%20in%20effect%20on%20a%20given%20date.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainCaseLaw271.html"
+    },
+    "platforms": {
+      "bluesky": "Retrieval and temporal validity in a synthetic case-law archive\n\nIn a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html",
+      "linkedin": "Retrieval and temporal validity in a synthetic case-law archive\n\nIn a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.\n\nImplication: Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+      "mastodon": "Retrieval and temporal validity in a synthetic case-law archive\n\nIn a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+      "x": "Retrieval and temporal validity in a synthetic case-law archive\n\nIn a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html"
+    },
+    "post": "Retrieval and temporal validity in a synthetic case-law archive\n\nIn a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.\n\nImplication: Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+    "short_post": "Retrieval and temporal validity in a synthetic case-law archive\n\nIn a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html",
+    "summary": "In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).",
+      "Following the visible sequence of effective changes reduced penalized retrieval loss by 0.1523 under stress (paired standard error 0.06377).",
+      "Removing reporting delays reversed the ranking of the two rule selection policies when some updates remained hidden."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Search with a reading budget — The study compares a fixed ranking based on word overlap with a ranking updated using clues from opinions already opened. Both policies have the same reading budget.",
+      "Historical rule selection — One policy picks the most recent publication. The other follows the visible sequence of replacements that had taken effect by the query date.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-case-law"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainCaseLaw271",
+    "doi": "10.5281/zenodo.25247935",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247935",
+    "domain_name": "Active Inference",
+    "num": 271,
+    "title": "Retrieval and temporal validity in a synthetic case-law archive",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

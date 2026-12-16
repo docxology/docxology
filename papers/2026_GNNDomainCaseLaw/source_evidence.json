@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-case-law.pdf",
+    "url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247936",
+    "bytes": 892464,
+    "sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29",
+    "concept_doi": "10.5281/zenodo.25247935",
+    "artifact_doi": "10.5281/zenodo.25247936",
+    "md5": "e36e202e8d6788c9cf81828477653518",
+    "pages": 27,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "d097a3bcc413c4c4db60bf2c95ff89b80e8bb2ab61b90e1e7bca25c7d62d0ad1",
+    "source_pdf_sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247936",
+    "record_id": "25247936",
+    "doi": "10.5281/zenodo.25247936",
+    "conceptdoi": "10.5281/zenodo.25247935",
+    "title": "Retrieval and temporal validity in a synthetic case-law archive",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-case-law.pdf",
+        "size": 892464,
+        "checksum": "md5:e36e202e8d6788c9cf81828477653518"
+      },
+      {
+        "key": "gnn-domain-case-law-v2026.12.16-source.zip",
+        "size": 6179350,
+        "checksum": "md5:a895255ddeca2ca37c5ce49bb58024da"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:20:14Z",
+    "published_at": "2026-12-16T20:17:22.835144+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247935",
+        "doi": "10.5281/zenodo.25247935",
+        "state": "findable",
+        "title": "Retrieval and temporal validity in a synthetic case-law archive",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247936",
+        "doi": "10.5281/zenodo.25247936",
+        "state": "findable",
+        "title": "Retrieval and temporal validity in a synthetic case-law archive",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Retrieval and temporal validity in a synthetic case-law archive",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247936",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
+    "source_commit": "e3fad8a457f60aef01f1f62c5c425dedb3f45003",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/blob/e3fad8a457f60aef01f1f62c5c425dedb3f45003/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        17
+      ],
+      [
+        17
+      ],
+      [
+        21
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        22
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

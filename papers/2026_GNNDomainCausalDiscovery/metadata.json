@@ -1,0 +1,127 @@
+{
+  "title": "Experimental identification under incomplete compliance and confounding",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247922",
+  "zenodo_record": "https://zenodo.org/records/25247923",
+  "record_id": "25247923",
+  "artifact_doi": "10.5281/zenodo.25247923",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247923",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.",
+  "abstract": "The first study asks whether a noisy audit helps distinguish a chain from a fork in a causal graph. The estimated effect changed direction as the audit became more accurate. The second study uses randomized encouragement to estimate the effect of receiving treatment. Under weak encouragement the advantage over a direct comparison by treatment receipt depended on confounding.",
+  "pages": 22,
+  "methods": [
+    {
+      "name": "Compliance audit",
+      "description": "The model compares graph selection from intervention responses alone with selection that uses audit information to estimate whether each intervention was completed.",
+      "evidence": "The response-only policy marginalizes completion without the audit. The audit-conditioned policy substitutes the posterior completion probability given the audit in each graph likelihood."
+    },
+    {
+      "name": "Randomized encouragement",
+      "description": "The author compares outcomes by treatment receipt with a ratio of assignment effects on outcomes and receipt. A cutoff governs how the ratio is handled when assignment barely changes receipt.",
+      "evidence": "The as-treated estimator compares observed outcome means by receipt. The instrumental estimator divides the observed assignment contrast in outcomes by the corresponding contrast in receipt."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.",
+    "With weak encouragement and confounding, using assignment reduced squared effect error by 0.2514 (paired standard error 0.00306).",
+    "The direct comparison by receipt performed better after outcome confounding was removed while encouragement stayed weak."
+  ],
+  "key_findings_evidence": [
+    "Under stress, conditioning on the audit yielded an estimated gain of −0.01758 (paired standard error 0.01691), indicating higher graph classification loss. The estimated direction reversed when audit accuracy improved.",
+    "The encouragement rule reduced squared effect error by 0.2514 (0.00306) under weak encouragement and confounding.",
+    "Removing outcome confounding reversed the ranking while encouragement stayed weak."
+  ],
+  "doi": "10.5281/zenodo.25247922",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
+  "pdf_sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The effect model assumes a common treatment effect. Its error estimates depend on the specified rule for handling a weak effect of assignment on receipt.",
+    "source_pdf_sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7",
+    "source_text_sha256": "3578c06b528352acd024a4a2d70d4b483d2d27c328db33ab61e9f07f61bb41d1",
+    "selected_record_id": "25247923"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainCausalDiscovery/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-causal-discovery-v2026.12.16-source.zip",
+      "size_bytes": 6828951,
+      "checksum": "md5:65edb6a6c69b53689bf6e9fafdafdb56",
+      "download_url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery-v2026.12.16-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-causal-discovery.pdf",
+      "size_bytes": 865832,
+      "checksum": "md5:422992f37ffc1cbe5e3bd2ce52a11146",
+      "download_url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/tree/6ccdc8a5524216ef2c842bcf898ef94c5a37df51"
+    }
+  ],
+  "checked_at": "2026-12-16T22:20:32Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-causal-discovery.pdf",
+    "url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247923",
+    "bytes": 865832,
+    "sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7"
+  },
+  "document_title": "Experimental identification under incomplete compliance and confounding",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-causal-discovery"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-causal-discovery.pdf"
+}

@@ -1,0 +1,127 @@
+{
+  "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247914",
+  "zenodo_record": "https://zenodo.org/records/25247915",
+  "record_id": "25247915",
+  "artifact_doi": "10.5281/zenodo.25247915",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247915",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Two simulated ant colony tasks test when workers benefit from weighing contacts by reliability or inspecting a route after a trail becomes obsolete.",
+  "abstract": "The author compares how workers allocate effort after removals and how they choose routes after an obstruction. In a replication with 512 new pairs of worlds per study, reliability weighting reduced allocation costs and route inspection reduced resource losses under stress. The value of inspection fell when old trails faded sooner.",
+  "pages": 22,
+  "methods": [
+    {
+      "name": "Worker allocation",
+      "description": "The model assigns contact marks to strong and weak channels. Workers can weight those marks equally or use the reliability of each channel.",
+      "evidence": "Each detected contact emits a binary mark through either a strong or a weak channel."
+    },
+    {
+      "name": "Route inspection",
+      "description": "One policy follows the strongest trail. The other also uses noisy observations of current route conditions.",
+      "evidence": "The trail policy chooses the strongest trail. The inspection policy also weights the current noisy inspections."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Under stress, weighting contact marks by reliability saved 0.06072 task and movement cost units on average (paired standard error 0.00752).",
+    "Inspection saved 0.5837 resource units per tick under stress (paired standard error 0.00095).",
+    "Faster trail decay narrowed the advantage of inspection because obsolete information disappeared sooner."
+  ],
+  "key_findings_evidence": [
+    "weighting contact marks by reliability saved 0.06072 task and movement cost units under stress (paired standard error 0.00752).",
+    "Inspecting a route saved 0.5837 resource units per tick (0.00095).",
+    "Faster trail decay reduced the benefit of inspection by allowing obsolete signals to fade sooner."
+  ],
+  "doi": "10.5281/zenodo.25247914",
+  "venue": "Zenodo (preprint)",
+  "domain": "Entomology",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
+  "pdf_sha256": "f8af887765fc54c76425c4db642835227ca6158252b6f23212dbdd2871bdce37",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "These simulations test candidate decision rules. Recovery of a whole colony cannot identify which signals individual ants used.",
+    "source_pdf_sha256": "f8af887765fc54c76425c4db642835227ca6158252b6f23212dbdd2871bdce37",
+    "source_text_sha256": "8067024353b8a4fa011285349a7b89063b86e9558310fc36362bfb29add6c9c7",
+    "selected_record_id": "25247915"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainAnts/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-ants.pdf",
+      "size_bytes": 802332,
+      "checksum": "md5:b2d1cc588526d6bc795778ab9fc28358",
+      "download_url": "https://zenodo.org/api/records/25247915/files/gnn-domain-ants.pdf/content"
+    },
+    {
+      "name": "gnn-domain-ants-v2026.12.16-source.zip",
+      "size_bytes": 7000817,
+      "checksum": "md5:19dbed421cb44659ab08bdc6f020a749",
+      "download_url": "https://zenodo.org/api/records/25247915/files/gnn-domain-ants-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/tree/e53381282534d62237a3ec4a3694c1277d823112"
+    }
+  ],
+  "checked_at": "2026-12-16T22:19:23Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-ants.pdf",
+    "url": "https://zenodo.org/api/records/25247915/files/gnn-domain-ants.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247915",
+    "bytes": 802332,
+    "sha256": "f8af887765fc54c76425c4db642835227ca6158252b6f23212dbdd2871bdce37"
+  },
+  "document_title": "Contact reliability and adaptive allocation in simulated ant colonies",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-ants"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-ants.pdf"
+}

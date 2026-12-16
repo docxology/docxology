@@ -1,0 +1,9 @@
+Transfer protection and headway regulation in stochastic transit networks
+
+Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.
+
+Implication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-transit

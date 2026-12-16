@@ -247,3 +247,79 @@ def test_render_refreshes_a_current_stamp_when_the_page_content_changes(
     rendered = sync_site_facts.render(page)
 
     assert "build ccccccc 2026-03-04 · generated 2026-03-04T05:06:07Z" in rendered
+
+
+@pytest.mark.parametrize("filename", ["discovery.html", "DISCOVERY.md"])
+def test_europe_pmc_discovery_retains_dated_inventory_then_recovers(tmp_path, monkeypatch, filename):
+    from docxology_tools import europe_pmc
+
+    facts = {}
+    monkeypatch.setattr(sync_site_facts, "counts", lambda: {"public_source_snapshot": facts})
+    monkeypatch.setattr(sync_site_facts, "public_source_checked_date", lambda: "2026-12-20")
+    monkeypatch.setattr(sync_site_facts, "dataset_count", lambda *args: 1)
+    monkeypatch.setattr(sync_site_facts, "REPO_ROOT", tmp_path)
+    monkeypatch.setattr(sync_site_facts, "latest_source_report", lambda *args, **kwargs: None)
+    reports = tmp_path / "reports"
+    reports.mkdir()
+    path = reports / "public_source_snapshot_2026-12-20.json"
+    path.write_text(json.dumps({"checks": [{"label": europe_pmc.LABEL, "ok": False}]}))
+    page = tmp_path / filename
+    page.write_text(
+        '<div class="num">12</div><div class="lbl">Europe PMC results</div>'
+        "Returned 12 exact-author results, including preprints."
+        if filename == "discovery.html"
+        else "Europe PMC returned 12 exact-author results, including preprints, on 2026-12-15"
+    )
+
+    fallback = sync_site_facts.render(page)
+    assert "10 exact-author results, including preprints, on 2026-12-16" in fallback
+    assert "live refresh unavailable on 2026-12-20" in fallback
+    page.write_text(fallback)
+    assert sync_site_facts.render(page) == fallback
+
+    facts[europe_pmc.LABEL] = 11
+    current = sync_site_facts.render(page)
+    assert "11 exact-author results, including preprints, on 2026-12-20" in current
+    assert "unavailable" not in current
+    if filename == "discovery.html":
+        assert 'class="num">11</div>' in current
+    page.write_text(current)
+    assert sync_site_facts.render(page) == current
+
+    facts.clear()
+    path.write_text('{"checks": []}')
+    with pytest.raises(site_facts.SiteFactsError):
+        sync_site_facts.render(page)
+
+
+def test_europe_pmc_inventory_uses_latest_verified_source_and_original_date(tmp_path):
+    from docxology_tools import europe_pmc
+
+    failed, cached, prior = [tmp_path / name for name in ("failed", "cached", "prior")]
+    successful = {
+        "generated_at": "2026-12-18T12:00:00Z",
+        "counts": {europe_pmc.LABEL: 1},
+        "sections": [{
+            "label": europe_pmc.LABEL, "ok": True,
+            "url": f"{europe_pmc.SEARCH}?query=AUTH%3A%22Daniel+Ari+Friedman%22&format=json&pageSize=100",
+            "items": [{"source": "PPR", "title": "Study"}],
+        }],
+    }
+    prior.write_text(json.dumps(successful))
+    cached.write_text(json.dumps(successful | {"anchors": {"mode": "forced-reuse"}}))
+    failed.write_text(json.dumps(successful | {"sections": [{"label": europe_pmc.LABEL, "ok": False}]}))
+    assert europe_pmc.last_inventory([failed, cached, prior], "2026-12-20") == (1, "2026-12-18")
+    assert europe_pmc.last_inventory([failed, cached, prior], "2026-12-17") == (10, "2026-12-16")
+    successful["sections"][0]["items"] = []
+    for count in (1, False, None):
+        successful["counts"][europe_pmc.LABEL] = count
+        prior.write_text(json.dumps(successful))
+        with pytest.raises(ValueError, match="Invalid Europe PMC"):
+            europe_pmc.last_inventory([failed, prior], "2026-12-20")
+    successful["counts"][europe_pmc.LABEL] = 0
+    prior.write_text(json.dumps(successful))
+    assert europe_pmc.last_inventory([failed, prior], "2026-12-20") == (0, "2026-12-18")
+    successful["sections"][0]["url"] = "https://example.org/"
+    prior.write_text(json.dumps(successful))
+    with pytest.raises(ValueError, match="Invalid Europe PMC"):
+        europe_pmc.last_inventory([prior], "2026-12-20")

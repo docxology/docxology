@@ -1,0 +1,127 @@
+{
+  "title": "Retrieval and temporal validity in a synthetic case-law archive",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247935",
+  "zenodo_record": "https://zenodo.org/records/25247936",
+  "record_id": "25247936",
+  "artifact_doi": "10.5281/zenodo.25247936",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247936",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.",
+  "abstract": "The study compares search strategies under a fixed reading budget and then tests two ways to identify the operative rule at a historical cutoff. Clues from earlier readings helped search under ambiguous vocabulary. Following the visible sequence of effective changes reduced error under stress, but removing reporting delays while withholding some updates favored the most recent publication.",
+  "pages": 27,
+  "methods": [
+    {
+      "name": "Search with a reading budget",
+      "description": "The study compares a fixed ranking based on word overlap with a ranking updated using clues from opinions already opened. Both policies have the same reading budget.",
+      "evidence": "The term-ranking arm fixes its priority by token overlap and uses the same access quota. The clue-based arm initializes odds from issue vocabulary, updates its estimate only after each open, and prioritizes opinions by estimated hit probability with a lexical tie break."
+    },
+    {
+      "name": "Historical rule selection",
+      "description": "One policy picks the most recent publication. The other follows the visible sequence of replacements that had taken effect by the query date.",
+      "evidence": "The most-recent-publication policy returns the latest published opinion in the requested scope. The supersession policy follows only the visible, effective prefix."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).",
+    "Following the visible sequence of effective changes reduced penalized retrieval loss by 0.1523 under stress (paired standard error 0.06377).",
+    "Removing reporting delays reversed the ranking of the two rule selection policies when some updates remained hidden."
+  ],
+  "key_findings_evidence": [
+    "Under stress, clue-guided search gained 1.465 citation credits per query (paired standard error 0.1439)",
+    "temporal traversal reduced penalized retrieval loss by 0.1523 (0.06377).",
+    "Removing lag while leaving some updates withheld reversed the ranking."
+  ],
+  "doi": "10.5281/zenodo.25247935",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-case-law",
+  "pdf_sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "All opinions, rules and evaluation labels are fictional. Applying the approach to a real archive would require independent records of scope, publication and legal effect.",
+    "source_pdf_sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29",
+    "source_text_sha256": "d097a3bcc413c4c4db60bf2c95ff89b80e8bb2ab61b90e1e7bca25c7d62d0ad1",
+    "selected_record_id": "25247936"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainCaseLaw/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-case-law.pdf",
+      "size_bytes": 892464,
+      "checksum": "md5:e36e202e8d6788c9cf81828477653518",
+      "download_url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content"
+    },
+    {
+      "name": "gnn-domain-case-law-v2026.12.16-source.zip",
+      "size_bytes": 6179350,
+      "checksum": "md5:a895255ddeca2ca37c5ce49bb58024da",
+      "download_url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/tree/e3fad8a457f60aef01f1f62c5c425dedb3f45003"
+    }
+  ],
+  "checked_at": "2026-12-16T22:20:14Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-case-law.pdf",
+    "url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247936",
+    "bytes": 892464,
+    "sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29"
+  },
+  "document_title": "Retrieval and temporal validity in a synthetic case-law archive",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-case-law"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-case-law.pdf"
+}

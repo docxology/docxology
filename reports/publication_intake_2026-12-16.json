@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-12-16T22:39:35Z",
+  "source": "GitHub Releases API + Zenodo Records API",
+  "owners": [
+    "ActiveInferenceInstitute"
+  ],
+  "counts": {
+    "github_releases": 2,
+    "zenodo_records": 1,
+    "pairs": 2,
+    "strong_pairs": 0,
+    "software_cataloged": 0,
+    "already_reviewed": 0,
+    "needs_review": 2,
+    "create_new": 0,
+    "update_existing": 0
+  },
+  "warnings": [],
+  "actions": [
+    {
+      "action_type": "needs_review",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "confidence": "needs_review",
+      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release_tag": "v2026.12.16",
+      "folder": "2026_CategoricalGNN"
+    },
+    {
+      "action_type": "needs_review",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "confidence": "needs_review",
+      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release_tag": "v2026.12.12",
+      "folder": "2026_CategoricalGNN"
+    }
+  ],
+  "pairs": [
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25308159",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release": {
+        "owner": "ActiveInferenceInstitute",
+        "repo": "gnn-categorical",
+        "tag": "v2026.12.16",
+        "name": "gnn-categorical v2026.12.16",
+        "body": "Align package metadata, citation and lockfile with the coordinated GNN calendar edition. Keep the producing revision and version on historical evidence.\n\nThe locked Python and Lean release checks passed.\n\nThe distribution checks used the candidate at 48e6ff7b5456c6d8a77105b2fb4b16f147c77f27.\n\nIntegration commit `36a0553bed3acc2bf36b35f21127c8231edc8b21`. The tree matches tested revision `48e6ff7b5456c6d8a77105b2fb4b16f147c77f27`.\n\n### SHA-256\n\n~~~text\n5184d7d59985512b5cda2193bb7e267acf44ab127ac04c27a605e6b585a2564f  categorical_gnn-2026.12.16.tar.gz\n12657c44c5dc2f2e0b2cd20ea95fad8848bf29fe97ee578dd8ff2b6bd71b7a3d  categorical_gnn-2026.12.16-py3-none-any.whl\n0191d5f09a9e1992e0d5720afec8fe46f64c8329da43f410db76cc8893fb9600  gnn-categorical-2026.12.16-source.zip\n~~~",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+        "published_at": "2026-12-16T20:11:28Z",
+        "assets": [
+          {
+            "name": "categorical_gnn-2026.12.16-py3-none-any.whl",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/categorical_gnn-2026.12.16-py3-none-any.whl",
+            "size": 306821
+          },
+          {
+            "name": "categorical_gnn-2026.12.16.tar.gz",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/categorical_gnn-2026.12.16.tar.gz",
+            "size": 823428
+          },
+          {
+            "name": "gnn-categorical-2026.12.16-source.zip",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/gnn-categorical-2026.12.16-source.zip",
+            "size": 977110
+          }
+        ],
+        "full_name": "ActiveInferenceInstitute/gnn-categorical"
+      },
+      "record": {
+        "record_id": "25308160",
+        "doi": "10.5281/zenodo.25308159",
+        "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "publication_date": "2026-12-16",
+        "version": "2026.12.16",
+        "resource_type": {
+          "title": "Software",
+          "type": "software"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>Categorical GNN translates discrete generative models into presentations of coherent theories. Its examples connect tensor declarations to the Lean formalization and distinguish computational checks from formal statements. See the distribution guide for pinned source dependencies and the separate proof toolchain.</p><p>This software release is part of the Generalized Notation Notation (GNN) toolchain for active inference. The source ZIP includes the reviewed source export, tests and documentation. The Python source distribution and wheel are supplied separately. All three files match the GitHub release.</p><p>Repository: gnn-categorical. Release tag: v2026.12.16. Integrated commit: 36a0553bed3acc2bf36b35f21127c8231edc8b21. The source ZIP identifies the tested parent of this merge, which has the same Git tree.</p>",
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "categorical logic",
+          "Python"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/v2026.12.16",
+            "relation": "isSupplementTo",
+            "resource_type": "software",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "35bb8f69-b6cb-4f90-be18-af2bd5d458dd",
+            "key": "gnn-categorical-2026.12.16-source.zip",
+            "size": 977110,
+            "checksum": "md5:ab4264fe93a2eba921346b351bc294f9",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/gnn-categorical-2026.12.16-source.zip/content"
+            }
+          },
+          {
+            "id": "bd4ba64b-f37d-4c67-a0ec-24b9409b18e1",
+            "key": "categorical_gnn-2026.12.16.tar.gz",
+            "size": 823428,
+            "checksum": "md5:f9207f88a6189f93aad457cc658dd6e2",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16.tar.gz/content"
+            }
+          },
+          {
+            "id": "135d6b64-68c2-48d8-84df-12bcb1a99523",
+            "key": "categorical_gnn-2026.12.16-py3-none-any.whl",
+            "size": 306821,
+            "checksum": "md5:bb0e3cd5f0771cd32c48ae6e68165214",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16-py3-none-any.whl/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25308160",
+        "doi_url": "https://doi.org/10.5281/zenodo.25308159",
+        "record_url": "https://zenodo.org/records/25308159"
+      }
+    },
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25308159",
+      "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+      "zenodo_record_url": "https://zenodo.org/records/25308159",
+      "release": {
+        "owner": "ActiveInferenceInstitute",
+        "repo": "gnn-categorical",
+        "tag": "v2026.12.12",
+        "name": "Categorical GNN 2026.12.12",
+        "body": "Explore categorical generative models through coherent theories. The source includes the Lean development, the model examples and the scientific audit. The manuscript and offline edition include the accompanying figures. Keep the rendered-asset notices with redistributed copies.\n\n[Source at b4f25e305cd8](https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/b4f25e305cd80878e9aad0e7207aa2debab66447) · [Documentation](https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/b4f25e305cd80878e9aad0e7207aa2debab66447/docs)\n\nThe wheel, Python source distribution, source snapshot and paper are attached below. To verify the complete download on Linux, save all release assets together and run `sha256sum -c SHA256SUMS` in that directory.\n",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+        "published_at": "2026-12-12T21:20:57Z",
+        "assets": [
+          {
+            "name": "categorical-gnn-2026.12.12-paper.zip",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical-gnn-2026.12.12-paper.zip",
+            "size": 10472190
+          },
+          {
+            "name": "categorical-gnn.pdf",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical-gnn.pdf",
+            "size": 1123292
+          },
+          {
+            "name": "categorical_gnn-2026.12.12-py3-none-any.whl",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical_gnn-2026.12.12-py3-none-any.whl",
+            "size": 300689
+          },
+          {
+            "name": "categorical_gnn-2026.12.12.tar.gz",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical_gnn-2026.12.12.tar.gz",
+            "size": 798253
+          },
+          {
+            "name": "gnn-categorical-2026.12.12-release-source.tar.gz",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/gnn-categorical-2026.12.12-release-source.tar.gz",
+            "size": 796345
+          },
+          {
+            "name": "RENDERED-ASSET-NOTICES.txt",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/RENDERED-ASSET-NOTICES.txt",
+            "size": 26404
+          },
+          {
+            "name": "SHA256SUMS",
+            "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/SHA256SUMS",
+            "size": 607
+          }
+        ],
+        "full_name": "ActiveInferenceInstitute/gnn-categorical"
+      },
+      "record": {
+        "record_id": "25308160",
+        "doi": "10.5281/zenodo.25308159",
+        "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "publication_date": "2026-12-16",
+        "version": "2026.12.16",
+        "resource_type": {
+          "title": "Software",
+          "type": "software"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>Categorical GNN translates discrete generative models into presentations of coherent theories. Its examples connect tensor declarations to the Lean formalization and distinguish computational checks from formal statements. See the distribution guide for pinned source dependencies and the separate proof toolchain.</p><p>This software release is part of the Generalized Notation Notation (GNN) toolchain for active inference. The source ZIP includes the reviewed source export, tests and documentation. The Python source distribution and wheel are supplied separately. All three files match the GitHub release.</p><p>Repository: gnn-categorical. Release tag: v2026.12.16. Integrated commit: 36a0553bed3acc2bf36b35f21127c8231edc8b21. The source ZIP identifies the tested parent of this merge, which has the same Git tree.</p>",
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "categorical logic",
+          "Python"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/v2026.12.16",
+            "relation": "isSupplementTo",
+            "resource_type": "software",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "35bb8f69-b6cb-4f90-be18-af2bd5d458dd",
+            "key": "gnn-categorical-2026.12.16-source.zip",
+            "size": 977110,
+            "checksum": "md5:ab4264fe93a2eba921346b351bc294f9",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/gnn-categorical-2026.12.16-source.zip/content"
+            }
+          },
+          {
+            "id": "bd4ba64b-f37d-4c67-a0ec-24b9409b18e1",
+            "key": "categorical_gnn-2026.12.16.tar.gz",
+            "size": 823428,
+            "checksum": "md5:f9207f88a6189f93aad457cc658dd6e2",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16.tar.gz/content"
+            }
+          },
+          {
+            "id": "135d6b64-68c2-48d8-84df-12bcb1a99523",
+            "key": "categorical_gnn-2026.12.16-py3-none-any.whl",
+            "size": 306821,
+            "checksum": "md5:bb0e3cd5f0771cd32c48ae6e68165214",
+            "links": {
+              "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16-py3-none-any.whl/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25308160",
+        "doi_url": "https://doi.org/10.5281/zenodo.25308159",
+        "record_url": "https://zenodo.org/records/25308159"
+      }
+    }
+  ],
+  "github_releases": [
+    {
+      "owner": "ActiveInferenceInstitute",
+      "repo": "gnn-categorical",
+      "tag": "v2026.12.16",
+      "name": "gnn-categorical v2026.12.16",
+      "body": "Align package metadata, citation and lockfile with the coordinated GNN calendar edition. Keep the producing revision and version on historical evidence.\n\nThe locked Python and Lean release checks passed.\n\nThe distribution checks used the candidate at 48e6ff7b5456c6d8a77105b2fb4b16f147c77f27.\n\nIntegration commit `36a0553bed3acc2bf36b35f21127c8231edc8b21`. The tree matches tested revision `48e6ff7b5456c6d8a77105b2fb4b16f147c77f27`.\n\n### SHA-256\n\n~~~text\n5184d7d59985512b5cda2193bb7e267acf44ab127ac04c27a605e6b585a2564f  categorical_gnn-2026.12.16.tar.gz\n12657c44c5dc2f2e0b2cd20ea95fad8848bf29fe97ee578dd8ff2b6bd71b7a3d  categorical_gnn-2026.12.16-py3-none-any.whl\n0191d5f09a9e1992e0d5720afec8fe46f64c8329da43f410db76cc8893fb9600  gnn-categorical-2026.12.16-source.zip\n~~~",
+      "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+      "published_at": "2026-12-16T20:11:28Z",
+      "assets": [
+        {
+          "name": "categorical_gnn-2026.12.16-py3-none-any.whl",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/categorical_gnn-2026.12.16-py3-none-any.whl",
+          "size": 306821
+        },
+        {
+          "name": "categorical_gnn-2026.12.16.tar.gz",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/categorical_gnn-2026.12.16.tar.gz",
+          "size": 823428
+        },
+        {
+          "name": "gnn-categorical-2026.12.16-source.zip",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.16/gnn-categorical-2026.12.16-source.zip",
+          "size": 977110
+        }
+      ],
+      "full_name": "ActiveInferenceInstitute/gnn-categorical"
+    },
+    {
+      "owner": "ActiveInferenceInstitute",
+      "repo": "gnn-categorical",
+      "tag": "v2026.12.12",
+      "name": "Categorical GNN 2026.12.12",
+      "body": "Explore categorical generative models through coherent theories. The source includes the Lean development, the model examples and the scientific audit. The manuscript and offline edition include the accompanying figures. Keep the rendered-asset notices with redistributed copies.\n\n[Source at b4f25e305cd8](https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/b4f25e305cd80878e9aad0e7207aa2debab66447) · [Documentation](https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/b4f25e305cd80878e9aad0e7207aa2debab66447/docs)\n\nThe wheel, Python source distribution, source snapshot and paper are attached below. To verify the complete download on Linux, save all release assets together and run `sha256sum -c SHA256SUMS` in that directory.\n",
+      "html_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+      "published_at": "2026-12-12T21:20:57Z",
+      "assets": [
+        {
+          "name": "categorical-gnn-2026.12.12-paper.zip",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical-gnn-2026.12.12-paper.zip",
+          "size": 10472190
+        },
+        {
+          "name": "categorical-gnn.pdf",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical-gnn.pdf",
+          "size": 1123292
+        },
+        {
+          "name": "categorical_gnn-2026.12.12-py3-none-any.whl",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical_gnn-2026.12.12-py3-none-any.whl",
+          "size": 300689
+        },
+        {
+          "name": "categorical_gnn-2026.12.12.tar.gz",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/categorical_gnn-2026.12.12.tar.gz",
+          "size": 798253
+        },
+        {
+          "name": "gnn-categorical-2026.12.12-release-source.tar.gz",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/gnn-categorical-2026.12.12-release-source.tar.gz",
+          "size": 796345
+        },
+        {
+          "name": "RENDERED-ASSET-NOTICES.txt",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/RENDERED-ASSET-NOTICES.txt",
+          "size": 26404
+        },
+        {
+          "name": "SHA256SUMS",
+          "download_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/download/v2026.12.12/SHA256SUMS",
+          "size": 607
+        }
+      ],
+      "full_name": "ActiveInferenceInstitute/gnn-categorical"
+    }
+  ],
+  "zenodo_records": [
+    {
+      "record_id": "25308160",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "publication_date": "2026-12-16",
+      "version": "2026.12.16",
+      "resource_type": {
+        "title": "Software",
+        "type": "software"
+      },
+      "creators": [
+        {
+          "name": "Friedman, Daniel Ari",
+          "affiliation": "Active Inference Institute",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ],
+      "description": "<p>Categorical GNN translates discrete generative models into presentations of coherent theories. Its examples connect tensor declarations to the Lean formalization and distinguish computational checks from formal statements. See the distribution guide for pinned source dependencies and the separate proof toolchain.</p><p>This software release is part of the Generalized Notation Notation (GNN) toolchain for active inference. The source ZIP includes the reviewed source export, tests and documentation. The Python source distribution and wheel are supplied separately. All three files match the GitHub release.</p><p>Repository: gnn-categorical. Release tag: v2026.12.16. Integrated commit: 36a0553bed3acc2bf36b35f21127c8231edc8b21. The source ZIP identifies the tested parent of this merge, which has the same Git tree.</p>",
+      "keywords": [
+        "Generalized Notation Notation",
+        "active inference",
+        "categorical logic",
+        "Python"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/v2026.12.16",
+          "relation": "isSupplementTo",
+          "resource_type": "software",
+          "scheme": "url"
+        }
+      ],
+      "files": [
+        {
+          "id": "35bb8f69-b6cb-4f90-be18-af2bd5d458dd",
+          "key": "gnn-categorical-2026.12.16-source.zip",
+          "size": 977110,
+          "checksum": "md5:ab4264fe93a2eba921346b351bc294f9",
+          "links": {
+            "self": "https://zenodo.org/api/records/25308160/files/gnn-categorical-2026.12.16-source.zip/content"
+          }
+        },
+        {
+          "id": "bd4ba64b-f37d-4c67-a0ec-24b9409b18e1",
+          "key": "categorical_gnn-2026.12.16.tar.gz",
+          "size": 823428,
+          "checksum": "md5:f9207f88a6189f93aad457cc658dd6e2",
+          "links": {
+            "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16.tar.gz/content"
+          }
+        },
+        {
+          "id": "135d6b64-68c2-48d8-84df-12bcb1a99523",
+          "key": "categorical_gnn-2026.12.16-py3-none-any.whl",
+          "size": 306821,
+          "checksum": "md5:bb0e3cd5f0771cd32c48ae6e68165214",
+          "links": {
+            "self": "https://zenodo.org/api/records/25308160/files/categorical_gnn-2026.12.16-py3-none-any.whl/content"
+          }
+        }
+      ],
+      "html_url": "https://zenodo.org/records/25308160",
+      "doi_url": "https://doi.org/10.5281/zenodo.25308159",
+      "record_url": "https://zenodo.org/records/25308159"
+    }
+  ],
+  "applied": [],
+  "explicit_zenodo_record_ids": [
+    25308160
+  ]
+}

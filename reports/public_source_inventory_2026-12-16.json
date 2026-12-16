@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T19:29:44Z",
-  "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7",
+  "generated_at": "2026-12-16T22:30:04Z",
+  "source_commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
   "date": "2026-12-16",
   "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
   "sections": [
@@ -271,21 +271,6 @@
           "type": "journal-article"
         },
         {
-          "title": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
-          "doi": "10.1038/s41598-019-41586-3",
-          "published": {
-            "date-parts": [
-              [
-                2019,
-                3,
-                26
-              ]
-            ]
-          },
-          "container": "Scientific Reports",
-          "type": "journal-article"
-        },
-        {
           "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
           "doi": "10.3390/e27050459",
           "published": {
@@ -298,6 +283,21 @@
             ]
           },
           "container": "Entropy",
+          "type": "journal-article"
+        },
+        {
+          "title": "The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior",
+          "doi": "10.1038/s41598-019-41586-3",
+          "published": {
+            "date-parts": [
+              [
+                2019,
+                3,
+                26
+              ]
+            ]
+          },
+          "container": "Scientific Reports",
           "type": "journal-article"
         },
         {
@@ -393,95 +393,119 @@
     {
       "label": "Europe PMC exact author records",
       "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel+Ari+Friedman%22&format=json&pageSize=100",
-      "ok": true,
-      "items": [
-        {
-          "title": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States.",
-          "journal": "Entropy (Basel)",
-          "year": "2025",
-          "doi": "10.3390/e27050459",
-          "pmid": "40422414",
-          "source": "MED"
-        },
-        {
-          "title": "Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace",
-          "journal": "",
-          "year": "2024",
-          "doi": "10.20944/preprints202411.1897.v1",
-          "pmid": "",
-          "source": "PPR"
-        },
-        {
-          "title": "Shared Protentions in Multi-Agent Active Inference.",
-          "journal": "Entropy (Basel)",
-          "year": "2024",
-          "doi": "10.3390/e26040303",
-          "pmid": "38667857",
-          "source": "MED"
-        },
-        {
-          "title": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: 'Snakes and Ladders' in paleoanthropology: From cognitive surprise to skillfulness a million years ago.",
-          "journal": "Phys Life Rev",
-          "year": "2024",
-          "doi": "10.1016/j.plrev.2024.04.010",
-          "pmid": "38735269",
-          "source": "MED"
-        },
-        {
-          "title": "Shared Protentions in Multi-Agent Active Inference",
-          "journal": "",
-          "year": "2023",
-          "doi": "10.20944/preprints202312.1770.v1",
-          "pmid": "",
-          "source": "PPR"
-        },
-        {
-          "title": "A guided tour through the spaces of particular \"minds\": A Comment on \"Path integrals, particular kinds, and strange things\".",
-          "journal": "Phys Life Rev",
-          "year": "2023",
-          "doi": "10.1016/j.plrev.2023.11.001",
-          "pmid": "37984119",
-          "source": "MED"
-        },
-        {
-          "title": "Active Inferants: An Active Inference Framework for Ant Colony Behavior.",
-          "journal": "Front Behav Neurosci",
-          "year": "2021",
-          "doi": "10.3389/fnbeh.2021.647732",
-          "pmid": "34248515",
-          "source": "MED"
-        },
-        {
-          "title": "Funding fix: Spend time.",
-          "journal": "Science",
-          "year": "2020",
-          "doi": "10.1126/science.abe6015",
-          "pmid": "33004499",
-          "source": "MED"
-        },
-        {
-          "title": "Defining events: 2020 in hindsight.",
-          "journal": "Science",
-          "year": "2021",
-          "doi": "10.1126/science.abg0904",
-          "pmid": "33384362",
-          "source": "MED"
-        },
-        {
-          "title": "Gene expression variation in the brains of harvester ant foragers is associated with collective behavior.",
-          "journal": "Commun Biol",
-          "year": "2020",
-          "doi": "10.1038/s42003-020-0813-8",
-          "pmid": "32139795",
-          "source": "MED"
-        }
-      ]
+      "ok": false,
+      "fallback": {
+        "method": "POST",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST",
+        "form": "query=AUTH%3A%22Daniel+Ari+Friedman%22&format=json&pageSize=100",
+        "get_error": "HTTPError: HTTP Error 503: "
+      },
+      "error": "HTTPError: HTTP Error 503: ",
+      "items": []
     },
     {
       "label": "Zenodo exact-name creator records",
       "url": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Friedman%2C+Daniel+Ari%22&size=25&sort=mostrecent",
       "ok": true,
       "items": [
+        {
+          "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+          "doi": "10.5281/zenodo.25308160",
+          "publication_date": "2026-12-16",
+          "resource_type": "software",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Generalized_Notation_Notation (GNN)",
+          "doi": "10.5281/zenodo.25306355",
+          "publication_date": "2026-12-16",
+          "resource_type": "software",
+          "version": "v2026.12.16"
+        },
+        {
+          "title": "Retrieval and temporal validity in a synthetic case-law archive",
+          "doi": "10.5281/zenodo.25247936",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Transfer protection and headway regulation in stochastic transit networks",
+          "doi": "10.5281/zenodo.25247929",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Experimental identification under incomplete compliance and confounding",
+          "doi": "10.5281/zenodo.25247923",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "The value of demand reports and substitution in inventory control",
+          "doi": "10.5281/zenodo.25247896",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Timing and tonal inference in changing musical ensembles",
+          "doi": "10.5281/zenodo.25247867",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+          "doi": "10.5281/zenodo.25247915",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Transient follow-up and population inference under selective observation",
+          "doi": "10.5281/zenodo.25247908",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+          "doi": "10.5281/zenodo.25247851",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Replication design under cohort overlap and selective disclosure",
+          "doi": "10.5281/zenodo.25247847",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Social evidence in honeybee nest choice and adaptive foraging",
+          "doi": "10.5281/zenodo.25247832",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Independent checks for generative models under changing observation laws",
+          "doi": "10.5281/zenodo.25247820",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "What a reproducible experiment can establish about independent evidence",
+          "doi": "10.5281/zenodo.25247794",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
         {
           "title": "FourCast — What a cut can tell us about a live stream",
           "doi": "10.5281/zenodo.25303666",
@@ -509,13 +533,6 @@
           "publication_date": "2026-12-13",
           "resource_type": "software",
           "version": "0.3.0"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "doi": "10.5281/zenodo.25136395",
-          "publication_date": "2026-12-12",
-          "resource_type": "software",
-          "version": "v2026.12.12"
         },
         {
           "title": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
@@ -1498,13 +1515,111 @@
           "version": "1"
         }
       ],
-      "total": 145
+      "total": 158
     },
     {
       "label": "Zenodo ORCID-linked records",
       "url": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22&size=25&sort=mostrecent",
       "ok": true,
       "items": [
+        {
+          "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+          "doi": "10.5281/zenodo.25308160",
+          "publication_date": "2026-12-16",
+          "resource_type": "software",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Generalized_Notation_Notation (GNN)",
+          "doi": "10.5281/zenodo.25306355",
+          "publication_date": "2026-12-16",
+          "resource_type": "software",
+          "version": "v2026.12.16"
+        },
+        {
+          "title": "Retrieval and temporal validity in a synthetic case-law archive",
+          "doi": "10.5281/zenodo.25247936",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Transfer protection and headway regulation in stochastic transit networks",
+          "doi": "10.5281/zenodo.25247929",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Experimental identification under incomplete compliance and confounding",
+          "doi": "10.5281/zenodo.25247923",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "The value of demand reports and substitution in inventory control",
+          "doi": "10.5281/zenodo.25247896",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Timing and tonal inference in changing musical ensembles",
+          "doi": "10.5281/zenodo.25247867",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+          "doi": "10.5281/zenodo.25247915",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Transient follow-up and population inference under selective observation",
+          "doi": "10.5281/zenodo.25247908",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+          "doi": "10.5281/zenodo.25247851",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Replication design under cohort overlap and selective disclosure",
+          "doi": "10.5281/zenodo.25247847",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Social evidence in honeybee nest choice and adaptive foraging",
+          "doi": "10.5281/zenodo.25247832",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "Independent checks for generative models under changing observation laws",
+          "doi": "10.5281/zenodo.25247820",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
+        {
+          "title": "What a reproducible experiment can establish about independent evidence",
+          "doi": "10.5281/zenodo.25247794",
+          "publication_date": "2026-12-16",
+          "resource_type": "publication",
+          "version": "2026.12.16"
+        },
         {
           "title": "FourCast — What a cut can tell us about a live stream",
           "doi": "10.5281/zenodo.25303666",
@@ -1532,13 +1647,6 @@
           "publication_date": "2026-12-13",
           "resource_type": "software",
           "version": "0.3.0"
-        },
-        {
-          "title": "Generalized_Notation_Notation (GNN)",
-          "doi": "10.5281/zenodo.25136395",
-          "publication_date": "2026-12-12",
-          "resource_type": "software",
-          "version": "v2026.12.12"
         },
         {
           "title": "Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework",
@@ -3151,7 +3259,7 @@
           "version": ""
         }
       ],
-      "total": 235
+      "total": 248
     },
     {
       "label": "Wikidata person entity",
@@ -3247,7 +3355,7 @@
           "login": "ActiveInferenceInstitute",
           "public_repos": 78,
           "html_url": "https://github.com/ActiveInferenceInstitute",
-          "updated_at": "2026-11-30T23:54:19Z"
+          "updated_at": "2026-12-16T19:45:57Z"
         }
       ]
     },
@@ -3311,9 +3419,9 @@
     "ORCID work groups": 20,
     "Crossref ORCID DOI records": 15,
     "PubMed exact author records": 8,
-    "Europe PMC exact author records": 10,
-    "Zenodo exact-name creator records": 145,
-    "Zenodo ORCID-linked records": 235,
+    "Europe PMC exact author records": 0,
+    "Zenodo exact-name creator records": 158,
+    "Zenodo ORCID-linked records": 248,
     "Wikidata person entity": 1,
     "DBLP author profile": 0,
     "ResearchGate profile": 0,

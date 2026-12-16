@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 — GNN preprints and software
+
+- Add twelve individual [preprints](pages/BIBLIOGRAPHY.md) and their [repositories](pages/SOFTWARE.md). Each has its own citation DOI, version DOI, verified PDF and page references for methods and findings.
+- Update the [GNN software archive](https://zenodo.org/records/25306355) and its [included manuscript](papers/2026_GeneralizedNotationNotationGNN/) while preserving earlier editions. The software retains its original citation identity.
+- Link the [Categorical GNN software release](https://zenodo.org/records/25308160) from its existing catalog entry.
+- Retry transient Europe PMC search failures and label the last verified inventory with its observation date when live search is unavailable.
+
 ## 2026-12-16 — FourCast 0.7.0
 
 - Update [FourCast](papers/2026_FourCast/) to the [expanded working paper](https://doi.org/10.5281/zenodo.25303666). Preserve the original citation key, concept DOI, [0.6.0 PDF](https://docxology.github.io/media/papers/2026_FourCast/FourCast.pdf) and its [extracted text](https://github.com/docxology/docxology/blob/aa9414a6a8d29f024c68b79d5f9a4edae5168375/papers/2026_FourCast/full_text.md).

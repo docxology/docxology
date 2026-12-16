@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: teaching-service
-Generated: 2026-12-16T19:47:29Z
+Generated: 2026-12-16T23:14:36Z
 
-Current public metrics: 261 curated works; 252 cataloged software repositories (190 owned + 62 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 78 AII public repositories (271 primary, 10 forks).
+Current public metrics: 273 curated works; 264 cataloged software repositories (190 owned + 74 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 78 AII public repositories (271 primary, 10 forks).
 
 SUMMARY
 -------
@@ -101,8 +101,8 @@ AWARDS AND FELLOWSHIPS
   - Campus Community Service Silver Award and Stanley and Jacqueline Schilling Award for Service.
   - Sources: UC Davis: https://www.ucdavis.edu/
 
-WORKS AND PUBLICATIONS (96)
----------------------------
+WORKS AND PUBLICATIONS (108)
+----------------------------
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
 [006] 2026 | Series | Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions | YouTube | https://www.youtube.com/@danielarifriedman/playlists
 [008] 2025 | Presentation | Abstract book for: 5th Applied Active Inference Symposium | Presentation | 10.5281/zenodo.17555266
@@ -199,6 +199,18 @@ WORKS AND PUBLICATIONS (96)
 [258] 2026 | Report | Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework | Zenodo | 10.5281/zenodo.25130682
 [260] 2026 | Paper | Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation | arXiv (preprint) | 10.48550/arXiv.2607.14833
 [263] 2026 | Paper | Active Inference Skills | Zenodo | 10.5281/zenodo.25216383
+[266] 2026 | Paper | What a reproducible experiment can establish about independent evidence | Zenodo (preprint) | 10.5281/zenodo.25247793
+[267] 2026 | Paper | Independent checks for generative models under changing observation laws | Zenodo (preprint) | 10.5281/zenodo.25247819
+[268] 2026 | Paper | Contact reliability and adaptive allocation in simulated ant colonies | Zenodo (preprint) | 10.5281/zenodo.25247914
+[269] 2026 | Paper | Transient follow-up and population inference under selective observation | Zenodo (preprint) | 10.5281/zenodo.25247907
+[270] 2026 | Paper | Social evidence in honeybee nest choice and adaptive foraging | Zenodo (preprint) | 10.5281/zenodo.25247831
+[271] 2026 | Paper | Retrieval and temporal validity in a synthetic case-law archive | Zenodo (preprint) | 10.5281/zenodo.25247935
+[272] 2026 | Paper | Experimental identification under incomplete compliance and confounding | Zenodo (preprint) | 10.5281/zenodo.25247922
+[273] 2026 | Paper | Timing and tonal inference in changing musical ensembles | Zenodo (preprint) | 10.5281/zenodo.25247866
+[274] 2026 | Paper | Stale diagnostics and dependency-aware maintenance of Lean proofs | Zenodo (preprint) | 10.5281/zenodo.25247850
+[275] 2026 | Paper | Replication design under cohort overlap and selective disclosure | Zenodo (preprint) | 10.5281/zenodo.25247846
+[276] 2026 | Paper | The value of demand reports and substitution in inventory control | Zenodo (preprint) | 10.5281/zenodo.25247895
+[277] 2026 | Paper | Transfer protection and headway regulation in stochastic transit networks | Zenodo (preprint) | 10.5281/zenodo.25247928
 
 SOFTWARE (17)
 -------------

@@ -1,0 +1,127 @@
+{
+  "title": "Transfer protection and headway regulation in stochastic transit networks",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247928",
+  "zenodo_record": "https://zenodo.org/records/25247929",
+  "record_id": "25247929",
+  "artifact_doi": "10.5281/zenodo.25247929",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247929",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.",
+  "abstract": "The interchange model asks whether a forecast about the next bus helps a dispatcher decide when to wait for transferring riders. A second model compares holding buses to a timetable with keeping a regular gap between departures. Under stress the transfer forecast saved time on average despite frequent ties. More regular departures increased total passenger time on the simulated corridor.",
+  "pages": 28,
+  "methods": [
+    {
+      "name": "Transfer protection",
+      "description": "The dispatcher compares holding decisions based on a fixed gap to the next bus with decisions that update the expected gap from a noisy message.",
+      "evidence": "The nominal arm uses a fixed successor gap, while the forecast arm updates the two-point gap distribution from the message and computes expected holding loss."
+    },
+    {
+      "name": "Departure spacing",
+      "description": "One rule holds buses to the timetable. The other aims for a fixed interval after the previous departure, subject to the same limit on holding time.",
+      "evidence": "Timetable holding targets the published departure, while headway holding targets one nominal interval after its predecessor. Both hold within the same cap, and both obtain current arrival and predecessor departure timestamps."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.",
+    "Holding buses for regular spacing added an estimated 1,618 passenger-seconds per corridor episode under stress (paired standard error 225.1) even as departure gaps became more regular.",
+    "The time penalty for holding buses to maintain regular gaps persisted when demand returned to its original level."
+  ],
+  "key_findings_evidence": [
+    "Under stress, transfer protection saved an estimated 4.336 passenger- seconds per interchange (paired standard error 1.164). The policies tied on 493 pairs.",
+    "On the corridor, the estimated gain from headway control was −1618 passenger-seconds per episode (225.1), indicating longer passenger journeys even as departures moved closer to regular spacing.",
+    "The headway policy still imposed more passenger time after demand returned to its mechanism value."
+  ],
+  "doi": "10.5281/zenodo.25247928",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-transit",
+  "pdf_sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "Passenger time includes platform waiting and delays to people already aboard. The two synthetic networks model different dispatch decisions.",
+    "source_pdf_sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a",
+    "source_text_sha256": "222e249806ad24690155151d74aa6d96c818ab5f187f4844bb7cf30e359af63f",
+    "selected_record_id": "25247929"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainTransit/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-transit.pdf",
+      "size_bytes": 875892,
+      "checksum": "md5:e0fc71bd4c8924e22a61853251370994",
+      "download_url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content"
+    },
+    {
+      "name": "gnn-domain-transit-v2026.12.16-source.zip",
+      "size_bytes": 6700825,
+      "checksum": "md5:63616048623bbadb78f6286f7c9c208d",
+      "download_url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/tree/6a69456680f5e0d57e19bf5adbe032735a0c87de"
+    }
+  ],
+  "checked_at": "2026-12-16T22:22:01Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-transit.pdf",
+    "url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247929",
+    "bytes": 875892,
+    "sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a"
+  },
+  "document_title": "Transfer protection and headway regulation in stochastic transit networks",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-transit"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-transit.pdf"
+}

@@ -1,14 +1,14 @@
 {
   "title": "Generalized_Notation_Notation (GNN)",
-  "version": "v3.6.0",
+  "version": "v2026.12.16",
   "doi": "10.5281/zenodo.7803313",
   "doi_url": "https://doi.org/10.5281/zenodo.7803313",
   "concept_doi": "10.5281/zenodo.7803313",
-  "artifact_doi": "10.5281/zenodo.22985529",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.22985529",
-  "zenodo_record": "https://zenodo.org/records/22985529",
-  "record_id": "22985529",
-  "publication_date": "2026-09-27",
+  "artifact_doi": "10.5281/zenodo.25306355",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25306355",
+  "zenodo_record": "https://zenodo.org/records/25306355",
+  "record_id": "25306355",
+  "publication_date": "2026-12-16",
   "resource_type": {
     "title": "Software",
     "type": "software"
@@ -35,124 +35,156 @@
   ],
   "files": [
     {
-      "name": "ActiveInferenceInstitute/Generalized_Notation_Notation-v3.6.0.zip",
-      "size_bytes": 22218700,
-      "checksum": "md5:bc1c3cd5b4de0f60f51ddf0f24e261da",
-      "download_url": "https://zenodo.org/api/records/22985529/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v3.6.0.zip/content"
+      "name": "ActiveInferenceInstitute/Generalized_Notation_Notation-v2026.12.16.zip",
+      "size_bytes": 49278677,
+      "checksum": "md5:0f69133263dd5aa3cc1819f5b5305ce8",
+      "download_url": "https://zenodo.org/api/records/25306355/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v2026.12.16.zip/content"
     }
   ],
   "related_resources": [
     {
-      "identifier": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/tree/v3.6.0",
-      "relation": "isSupplementTo",
-      "resource_type": "software",
-      "scheme": "url",
-      "url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/tree/v3.6.0"
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation"
+    },
+    {
+      "type": "source",
+      "label": "Source tag linked by Zenodo",
+      "url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/tree/v2026.12.16"
     }
   ],
   "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
-  "source": "zenodo-only",
-  "checked_at": "2026-10-01T00:00:00Z",
+  "source": "zenodo-with-github",
+  "checked_at": "2026-12-16T22:18:19Z",
   "domain": "Active Inference",
   "type": "Paper",
   "methods": [
     {
-      "name": "Parsing and structured export",
-      "description": "Parses plain-text model specifications into an internal representation and structured export formats, retaining declared model vocabulary.",
-      "evidence": "The pipeline begins by ingesting GNN model files written in the plain-text notation. Parsing (step 3) reads each specification, builds an internal model representation, and re-emits it across a family of structured export formats so that downstream tools, and human readers, can consume the same model through whichever serialization they prefer."
+      "name": "Bayesian updating",
+      "description": "The paper derives how a binary sensor and a damped oscillator update beliefs about hidden states.",
+      "evidence": "We derive a shared Bayesian update, calculate its finite and Gaussian forms, and separate the assumptions needed for prediction, estimation and action."
     },
     {
-      "name": "Model-kind type checking and validation",
-      "description": "Checks state spaces, observation modalities, control factors, matrix dimensions, and kind-specific shape contracts before code generation.",
-      "evidence": "Steps 5 and 6 apply type checking and validation to confirm that the state spaces, observation modalities, control factors, and the matrices relating them are mutually consistent before any code is generated."
+      "name": "Model translation",
+      "description": "The parser converts each text specification into a common representation for export.",
+      "evidence": "Parsing (step 3) reads each specification, builds an internal model representation, and re-emits it across a family of structured export formats so that downstream tools, and human readers, can consume the same model through whichever serialization they prefer."
     },
     {
-      "name": "Kind-aware model rendering",
-      "description": "Carries structurally determined model kinds into rendering and execution, recording which backends can handle each kind and which report it unsupported.",
-      "evidence": "A GNN file denotes a generative model, and the language lets that model take the several shapes the field actually uses: the notation blocks a file declares — categorical A/B/C/D[/E] tensors, linear-Gaussian system matrices F/H/Q/R with a Gaussian prior, per-agent and per-level compositions — fix its model kind, which the pipeline classifies structurally and carries through rendering and execution, recording explicitly which registered backends can render and run a model of each kind and which report it unsupported."
+      "name": "Sensor selection",
+      "description": "The analysis compares two readings from one instrument with a reading from each of two instruments. Each plan fixes both choices in advance.",
+      "evidence": "Each plan fixes both choices before either observation."
     },
     {
-      "name": "Semantic fidelity and cross-framework gates",
-      "description": "Provides reproducible commands for testing semantic preservation in round trips and comparing generated model structure across backend implementations.",
-      "evidence": "The semantic-fidelity gate, scripts/run_semantic_fidelity_gate.py, checks that a model parsed from GNN text and then re-emitted preserves its semantic content: the state-space structure, the factor and modality declarations, and the matrix shapes implied by a discrete Active Inference generative model survive the round trip [ Da Costa et al. , 2020]. It is meant to be run as a command and to report fidelity per model, not as a static claim baked into prose. The cross-framework reliability gate, scripts/run_cross_framework_reliability.py, takes a single GNN model and ren- ders it across multiple simulation backends, then checks that the resulting executable models agree on the structure they were generated from."
+      "name": "Forecast comparison",
+      "description": "The author compares a continuous signal model with a simpler model that tracks only its sign.",
+      "evidence": "Consider a reduction of sec. 4.5 that retains only a first-order sign chain with the correct adjacent sign transitions."
+    },
+    {
+      "name": "Reproducibility checks",
+      "description": "The paper specifies which inputs, software versions and run records a reader needs to reproduce a result.",
+      "evidence": "Reproducing a reported outcome requires the selected inputs, configuration, source revision, dependencies, dtype, seed, and retained command and artifact receipts."
     }
   ],
   "key_findings": [
-    "The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.",
-    "At the manuscript snapshot, the framework covers 32 exemplar specifications across nine model families and ten registered rendering backends.",
-    "The manuscript reports profiled execution gaps for continuous and hierarchical models, and a deliberate render-only scope for structural models; it does not claim that every model executes on every backend.",
-    "The manuscript specifies reproducible validation commands and explicitly avoids asserting a fixed passing-check count.",
-    "The manuscript describes long-running orchestration contracts that generate, validate, and replay data without mutating live infrastructure."
+    "In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.",
+    "In the detector example, silence after a scheduled measurement changes the estimate of the hidden state. Skipping the measurement leaves the estimate unchanged.",
+    "For the two instruments in the example, taking one reading from each reveals more about the sign of the state once the noise correlation between repeated readings exceeds about 0.653.",
+    "After an alarm followed by silence, the continuous model favors the reliable bypass. The sign model favors the ordinary link despite assigning the same probability to those reports.",
+    "Support across the 12 registered simulation backends varies by model family. Registration alone cannot establish that a particular model ran."
   ],
   "related_papers": [
     "2018_WoodliceAndMen",
     "2020_BehaviorEngineering",
     "2021_ModelingConflict"
   ],
-  "document_title": "GeneralizedNotationNotation: A Text Language for Active Inference Models",
+  "document_title": "GeneralizedNotationNotation for State-Space Models",
   "source_record_title": "Generalized_Notation_Notation (GNN)",
-  "abstract": "Active Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree. This fragmentation makes published models hard to reproduce, compare, or port between tools, and it raises the barrier for newcomers learning the formalism. GeneralizedNotationNotation (GNN) addresses this gap with a standardized, human- and machine-readable text language for specifying Active Inference generative models, paired with a 25-step processing pipeline that transforms a single specification into validation, visualization, simulation, and analysis artifacts. A GNN file denotes a generative model, and the language lets that model take the several shapes the field actually uses: the notation blocks a file declares — categorical A/B/C/D[/E] tensors, linear-Gaussian system matrices F/H/Q/R with a Gaussian prior, per-agent and per-level compositions — fix its model kind, which the pipeline classifies structurally and carries through rendering and execution, recording explicitly which registered backends can render and run a model of each kind and which report it unsupported. GNN's \"Triple Play\" treats each model as three coordinated views — a textual specification, graphical visualizations, and executable cognitive models — so that one source yields consistent outputs across modalities. The framework spans 32 exemplar specifications (27 discrete-state and 5 continuous linear-Gaussian) across 9 model families and 10 registered rendering backends, with explicit gates for cross-format semantic fidelity and cross-framework reliability. GNN 3.0.0 layered safe-by-design long-running orchestration on top of this language and pipeline — durable observation streams, resumable run sessions, and auditable container plans that generate, validate, and replay data only, with no live infrastructure mutation. We describe the language, the model kinds it denotes, the pipeline architecture, and the validation that confirms specifications round-trip faithfully across formats and execute across multiple simulation backends — with coverage gaps recorded as explicit profiled-unsupported statuses rather than silently omitted — establishing GNN as reproducible, interoperable infrastructure for communicating Active Inference models.",
-  "license": {
-    "id": "cc-by-nc-sa-4.0"
-  },
-  "primary_pdf": "GeneralizedNotationNotation_v3.6.0.pdf",
+  "abstract": "A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a precise record of what changes over time, what the instrument measures and what the analyst conditions on. Generalized Notation Notation (GNN) expresses generative models in structured text. We describe a common state-space interpretation and work through two examples from the model library. A binary sensor illustrates how a likelihood and a prior determine the posterior by exact enumeration. A damped oscillator with correlated noise shows how temporal evolution can distinguish position from an unobserved sensor bias. We derive a shared Bayesian update, calculate its finite and Gaussian forms, and separate the assumptions needed for prediction, estimation and action. We then distinguish variational, expected and generalized free energy by the variables each functional takes as arguments. Three experiments extend the analysis beyond direct readings. We derive the posterior moments when a silent detector might have failed or measured a value below threshold. We then find the correlation at which two different instruments reveal more about the sign of a continuous state than two readings from the more accurate instrument. Finally, two forecasts that agree on the probability of the same reports lead to opposite choices between an ordinary sensor link and a reliable bypass. The implementation connects these specifications to diagrams, generated programs and run records. We examine 40 examples across 9 model families and distinguish the 12 registered renderers from the 12 targets with execution adapters. The examples supply independently checkable mathematical results. Claims about a particular implementation additionally require evidence of the model, algorithm and runtime used.",
+  "license": "CC-BY-4.0",
+  "primary_pdf": "GeneralizedNotationNotation_v2026.12.16.pdf",
   "key_findings_evidence": [
-    "GNN’s “Triple Play” treats each model as three coordinated views — a textual specification, graphical visualizations, and executable cognitive models — so that one source yields consistent outputs across modalities.",
-    "The framework spans 32 exemplar specifications (27 discrete- state and 5 continuous linear-Gaussian) across 9 model families and 10 registered rendering backends, with explicit gates for cross-format semantic fidelity and cross-framework reliability.",
-    "The practical consequence is that not every model expressible in the GNN syntax can be executed on every registered backend today, and authors should consult the profiled-unsupported ledger that scripts/run_model_family_acceptance.py writes — the command is given in sec. 6 — before assuming a given family will round-trip through a given framework. The per-kind shape of that matrix matters as much as its gaps: the categorical-only backends report the continuous linear-Gaussian kind unsupported by declared capability rather than by accident, the structural kind is render-only by design on every backend, and the recursive corpus is reserved for bounded autonomous runs and holds no committed models yet — boundaries recorded where the kinds are defined (sec. 3.2) rather than discovered mid-run.",
-    "Both gates are stated here as commands you can run, not as asserted pass counts. The manuscript deliberately does not quote a fixed number of passing checks: the authoritative, current result is whatever those scripts report when executed against the corpus, and binding a frozen count into prose would invite exactly the drift the auto-injection contract exists to prevent.",
-    "GNN 3.0.0 layered safe-by-design long-running orchestration on top of this language and pipeline — durable observation streams, resumable run sessions, and auditable container plans that generate, validate, and replay data only, with no live infrastructure mutation."
+    "This separates initial states in the noiseless model. With noise, the curves describe expected differences and uncertainty remains.",
+    "Observing the reporting schedule changes the inference even when the record contains no numerical reading.",
+    "The AA gain falls from 0.344286 to 0.242586 nats. The AB gain stays at 0.290902. There is exactly one crossing, at 𝜌≃0.652836.",
+    "The continuous model favors the bypass and the sign chain favors the ordinary link. Both margins are small. The reversal matters because a comparison of the report likelihoods alone would have found exact agreement.",
+    "GNN registers 12 simulation backends, but coverage across the family-by-backend matrix is intentionally uneven, and the gaps are recorded as explicit profiled-unsupported statuses rather than silently omitted."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
-    "procedure": "Read the manuscript distributed in the exact v3.6.0 Zenodo archive and summarize its documented methods, capabilities, and limitations with verbatim excerpts.",
-    "notes": "The manuscript is a descriptive software account. Source summaries do not assert that the downstream commands or runtime capabilities were independently executed in this bibliography pass. The PDF cover is dated 2026-09-22; the enclosing v3.6.0 release was published 2026-09-27, and its limitations section refers to GNN 3.5.0. Numerical scope is the manuscript snapshot rather than a fresh live repository count.",
-    "reviewed": "2026-10-01: independent contextual review of all four methods and five findings, with source identity, abstract, license and hash verification."
+    "date": "2026-12-16",
+    "work_kind": "Software release manuscript",
+    "method": "Each quotation matches its PDF page and extracted text after whitespace normalization.",
+    "notes": "The sensor results describe worked examples with specified parameters. The manuscript reports implementation counts at revision 9fb57b15e. Running each backend would require separate evidence.",
+    "source_pdf_sha256": "8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be",
+    "source_text_sha256": "5a7f23433b3bbed661958693a146b298f3d154bf343d97e0325e5be4a8e9b60d",
+    "selected_record_id": "25306355"
   },
   "source_provenance": {
-    "source": "Zenodo record 22985529, GNN v3.6.0",
-    "retrieved_on": "2026-10-01",
-    "metadata_url": "https://zenodo.org/api/records/22985529",
-    "download_url": "https://zenodo.org/api/records/22985529/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v3.6.0.zip/content",
-    "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-da3b26e/output/pdf/GeneralizedNotationNotation_combined.pdf",
-    "archive_md5": "bc1c3cd5b4de0f60f51ddf0f24e261da",
-    "archive_sha256": "b1bddab4b96f890338e23064300cde2ce9200dc223ae24a4e0a7287f244cb0cf",
-    "archive_size_bytes": 22218700,
-    "sha256": "acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784",
-    "size_bytes": 1431074,
-    "license": "CC BY-NC-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "license_evidence": "The exact Zenodo record license id is cc-by-nc-sa-4.0; the archive LICENSE.md independently states CC BY-NC-SA 4.0.",
-    "identity_check": "The PDF cover names Daniel Ari Friedman, Active Inference Institute, ORCID 0000-0001-6232-9096 and concept DOI 10.5281/zenodo.7803313. The enclosing archive matches the current registered file MD5."
+    "source": "Zenodo record 25306355, GNN v2026.12.16",
+    "retrieved_on": "2026-12-16",
+    "metadata_url": "https://zenodo.org/api/records/25306355",
+    "download_url": "https://zenodo.org/api/records/25306355/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v2026.12.16.zip/content",
+    "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-dc44adc/output/pdf/GeneralizedNotationNotation_combined.pdf",
+    "archive_md5": "0f69133263dd5aa3cc1819f5b5305ce8",
+    "archive_sha256": "33790d252dcf439d2de050a7abf0d2a8160f14bbd815946cd7a1cff5779c8ff1",
+    "archive_size_bytes": 49278677,
+    "sha256": "8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be",
+    "size_bytes": 2191363,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "Zenodo's licensing note, NOTICE and the output/pdf/** rule in REUSE.toml cover the rendered manuscript.",
+    "identity_check": "The archive matches the Zenodo MD5. The PDF matches the tagged Git source byte for byte. Its cover names Daniel Ari Friedman and gives the concept DOI and ORCID."
   },
   "abstract_provenance": {
-    "source": "Rendered manuscript Abstract in exact Zenodo v3.6.0 archive",
-    "source_document": "GeneralizedNotationNotation_v3.6.0.pdf",
-    "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-da3b26e/output/manuscript/00_abstract.md",
-    "retrieved_on": "2026-10-01",
-    "notes": "Transcribed from the generated, substituted Abstract section; Markdown inline-code markers and bibliography citation keys removed for display."
+    "source": "Page 7 of the rendered manuscript in the Zenodo software archive",
+    "source_document": "GeneralizedNotationNotation_v2026.12.16.pdf",
+    "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-dc44adc/output/manuscript/00_abstract.md",
+    "retrieved_on": "2026-12-16",
+    "notes": "The abstract matches the rendered page and archived Markdown after whitespace normalization."
   },
   "creator_credit_decision": {
-    "date": "2026-10-01",
-    "decision": "The v3.6.0 archived artifact uses the single creator recorded by its Zenodo version and manuscript cover. Earlier v1.8.0 metadata credited The GeneralizedNotationNotation Community Contributors; this historical credit is preserved here instead of represented as a current v3.6.0 author.",
+    "date": "2026-12-16",
+    "decision": "The manuscript cover, Zenodo and both DataCite records credit Daniel Ari Friedman. The earlier v1.8.0 record also credited The GeneralizedNotationNotation Community Contributors.",
     "earlier_version_doi": "10.5281/zenodo.20668103",
     "earlier_creators": [
       "Friedman, Daniel Ari",
       "The GeneralizedNotationNotation Community Contributors"
     ],
-    "current_concept_verification": "Direct DataCite resolution of the canonical concept DOI on 2026-10-01 also names Friedman alone; the current author list follows that record and the v3.6.0 manuscript."
+    "current_concept_verification": "DataCite lists Daniel Ari Friedman as sole creator for both DOIs on 2026-12-16."
   },
-  "pdf_sha256": "acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784",
+  "pdf_sha256": "8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be",
   "latest_software_release": {
-    "version": "v2026.12.12",
-    "publication_date": "2026-12-12",
-    "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
-    "zenodo_record_url": "https://zenodo.org/records/25136395",
-    "artifact_doi": "10.5281/zenodo.25136395",
+    "version": "v2026.12.16",
+    "publication_date": "2026-12-16",
+    "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16",
+    "zenodo_record_url": "https://zenodo.org/records/25306355",
+    "artifact_doi": "10.5281/zenodo.25306355",
     "citation_doi": "10.5281/zenodo.7803313",
-    "source_report": "reports/paired_publications_2026-12-13.json",
-    "scope": "Current software pointer only; the archived v3.6.0 manuscript, extraction, summaries, and provenance remain that earlier source snapshot.",
-    "source_report_sha256": "63e9551a2b265460c039b5a339716d32177ae482d2e6ae847906cec3d35f05a9"
+    "source_commit": "fd20d80d02e3af46f45e3d249b18711d41412abb",
+    "archive_sha256": "33790d252dcf439d2de050a7abf0d2a8160f14bbd815946cd7a1cff5779c8ff1",
+    "scope": "The Zenodo software ZIP contains the selected manuscript. Both use release v2026.12.16."
+  },
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16",
+  "release_tag": "v2026.12.16",
+  "release_name": "Generalized_Notation_Notation v2026.12.16",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "github_repo_self_linked",
+    "title_overlap"
+  ],
+  "pairing_confidence": "strong",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "rights_note": "Daniel Ari Friedman licenses the manuscript and figures under CC BY 4.0. The GNN tooling uses Apache 2.0. The earlier v3.6.0 manuscript retains its CC BY-NC-SA 4.0 license.",
+  "pages": 50,
+  "related_software": [
+    "ActiveInferenceInstitute/Generalized_Notation_Notation"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GeneralizedNotationNotationGNN/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
   }
 }

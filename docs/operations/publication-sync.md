@@ -34,7 +34,15 @@ The safest default is: **scan live sources, inspect the report, apply only stron
 - Same-title / same-GitHub-release Zenodo versions update the existing row instead of creating duplicate bibliography entries.
 - **Canonical citation DOI = the DOI in `pages/BIBLIOGRAPHY.md`.** This is normally Zenodo's *concept* DOI (which resolves to the latest version), but a deliberately distinct work may use a version DOI to remain unique. Mirror that selected citation DOI in `metadata.json` as `doi`; retain a version/download record separately as optional `artifact_doi` and `artifact_doi_url`. Never replace the bibliography citation DOI merely because an artifact record has a different DOI.
 - Run `check_zenodo_uncataloged.py` after a Zenodo refresh. Its dated report records any approved version-DOI exception with the exact record id, title, concept DOI, and bibliography DOI; a missing or changed approved exception, or any new version-only DOI citation, fails `--check` for explicit review.
-- A Zenodo **software** record that supplements an already cataloged work (typically the GitHub-release archive of that work's repository) is cataloged by linking its concept DOI from the repository's `pages/SOFTWARE.md` row, provided the row's `[📄]` paper folder is cited by a bibliography row. The check lists such records under `software_cataloged` with that folder, and later releases under the same concept need no further entry. Zenodo also types many paper repositories' own archives as software, so any other record, including a software-typed one from a row without a cataloged paper, is still reported as uncataloged.
+- A Zenodo **software** record that supplements an already cataloged work (typically the GitHub-release archive of that work's repository) is cataloged by linking its concept DOI from the repository's `pages/SOFTWARE.md` row, provided the row's `[📄]` paper folder is cited by a bibliography row. The check lists such records under `software_cataloged` with that folder, and later releases under the same concept need no further entry. Zenodo also classifies some paper archives as software. A catalog link alone cannot represent a missing paper.
+- A **standalone software release** has no paper folder. After checking the
+  release, record an attributed acceptance in the pairing ledger with
+  `representation: software-catalog`, `standalone_software: true` and an
+  empty folder. Link the exact GitHub tag, concept DOI and version record
+  from that repository's software row. The check requires a software deposit
+  consisting entirely of ZIP, tar.gz or wheel packages, a matching version
+  tag and the same frozen source report and file checks as other reviewed
+  archives. Each subsequent release requires a separate review.
 - A differently typed record may be a **manually reviewed supplemental source
   archive** of an existing paper. Preserve its observed upstream type. An
   independent manual review must record an attributed `accept` decision with

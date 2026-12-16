@@ -1,0 +1,127 @@
+{
+  "title": "Transient follow-up and population inference under selective observation",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247907",
+  "zenodo_record": "https://zenodo.org/records/25247908",
+  "record_id": "25247908",
+  "artifact_doi": "10.5281/zenodo.25247908",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247908",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Two simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.",
+  "abstract": "The author asks how to schedule a telescope before classification deadlines and how to estimate class prevalence when faint events receive less follow-up. The two schedules tied under tight deadlines. In a separate simulated survey, weighting observed counts by the chance of obtaining a spectrum reduced the error in estimated prevalence.",
+  "pages": 22,
+  "methods": [
+    {
+      "name": "Telescope scheduling",
+      "description": "A single telescope has four observing slots and two classification deadlines. The study compares contingent and rolling schedules on the same queues.",
+      "evidence": "A finite simulator contains two independent transient classes, one telescope, and four observing slots. The sources have separate classification deadlines."
+    },
+    {
+      "name": "Selection correction",
+      "description": "The analysis compares the fraction of rapid events among spectra with an estimate that divides each cell count by its inclusion probability.",
+      "evidence": "The weighted estimate divides each cell count by its inclusion probability before forming a fraction. The baseline computes the rapid fraction directly from the same spectra."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.",
+    "Correcting for selective follow-up reduced squared prevalence error by 0.006412 under stress (paired standard error 0.0009172).",
+    "The correction helped more when follow-up covered a larger share of faint events."
+  ],
+  "key_findings_evidence": [
+    "Under tight deadlines the scheduling policies tied on every queue, even after earlier release of observations.",
+    "In the survey model, correcting for selective follow-up reduced squared prevalence error by 0.006412 under stress (paired standard error 0.0009172).",
+    "Increasing coverage of faint events increased the estimated advantage of the correction."
+  ],
+  "doi": "10.5281/zenodo.25247907",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-astronomy",
+  "pdf_sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The survey uses known inclusion probabilities. The scheduling tie applies to the tested queues and deadlines.",
+    "source_pdf_sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd",
+    "source_text_sha256": "181df387713ef34ce3e06b81a9191b141b4221c29562bd3f2ec97a2044ca7904",
+    "selected_record_id": "25247908"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainAstronomy/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-astronomy.pdf",
+      "size_bytes": 833769,
+      "checksum": "md5:71caa95487cdffdcb2d96199425a291c",
+      "download_url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content"
+    },
+    {
+      "name": "gnn-domain-astronomy-v2026.12.16-source.zip",
+      "size_bytes": 6234167,
+      "checksum": "md5:a73ee471191daa60a08074745046a4a3",
+      "download_url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/tree/c85a41e0395cd12ce581b96db90cbcf5dc3e36ee"
+    }
+  ],
+  "checked_at": "2026-12-16T22:19:38Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-astronomy.pdf",
+    "url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247908",
+    "bytes": 833769,
+    "sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd"
+  },
+  "document_title": "Transient follow-up and population inference under selective observation",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-astronomy"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-astronomy.pdf"
+}

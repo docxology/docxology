@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainCausalDiscovery/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainCausalDiscovery",
+    "pdf": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-causal-discovery.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainCausalDiscovery/images/cover.webp",
+      "papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp",
+      "papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp",
+      "papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Experimental identification under incomplete compliance and confounding",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainCausalDiscovery/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Experimental identification under incomplete compliance and confounding",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of Experimental identification under incomplete compliance and confounding",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 22 of Experimental identification under incomplete compliance and confounding",
+        "caption": "Page screenshot · page 22",
+        "path": "papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp",
+        "source_page": 22
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainCausalDiscovery/images/cover.webp": "Cover page of Experimental identification under incomplete compliance and confounding",
+      "papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp": "Page 2 of Experimental identification under incomplete compliance and confounding",
+      "papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp": "Page 11 of Experimental identification under incomplete compliance and confounding",
+      "papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp": "Page 22 of Experimental identification under incomplete compliance and confounding"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Experimental%20identification%20under%20incomplete%20compliance%20and%20confounding%0A%0ATwo%20simulation%20studies%20test%20how%20incomplete%20compliance%20affects%20the%20choice%20between%20causal%20graphs%20and%20the%20estimation%20of%20a%20treatment%20effect.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainCausalDiscovery272.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainCausalDiscovery272.html",
+      "x": "https://twitter.com/intent/tweet?text=Experimental%20identification%20under%20incomplete%20compliance%20and%20confounding%0A%0ATwo%20simulation%20studies%20test%20how%20incomplete%20compliance%20affects%20the%20choice%20between%20causal%20graphs%20and%20the%20estimation%20of%20a%20treatment%20effect.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainCausalDiscovery272.html"
+    },
+    "platforms": {
+      "bluesky": "Experimental identification under incomplete compliance and confounding\n\nTwo simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html",
+      "linkedin": "Experimental identification under incomplete compliance and confounding\n\nTwo simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.\n\nImplication: Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+      "mastodon": "Experimental identification under incomplete compliance and confounding\n\nTwo simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+      "x": "Experimental identification under incomplete compliance and confounding\n\nTwo simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html"
+    },
+    "post": "Experimental identification under incomplete compliance and confounding\n\nTwo simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.\n\nImplication: Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+    "short_post": "Experimental identification under incomplete compliance and confounding\n\nTwo simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html",
+    "summary": "Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.",
+      "With weak encouragement and confounding, using assignment reduced squared effect error by 0.2514 (paired standard error 0.00306).",
+      "The direct comparison by receipt performed better after outcome confounding was removed while encouragement stayed weak."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Compliance audit — The model compares graph selection from intervention responses alone with selection that uses audit information to estimate whether each intervention was completed.",
+      "Randomized encouragement — The author compares outcomes by treatment receipt with a ratio of assignment effects on outcomes and receipt. A cutoff governs how the ratio is handled when assignment barely changes receipt.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-causal-discovery"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainCausalDiscovery272",
+    "doi": "10.5281/zenodo.25247922",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247922",
+    "domain_name": "Active Inference",
+    "num": 272,
+    "title": "Experimental identification under incomplete compliance and confounding",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

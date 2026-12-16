@@ -20,8 +20,9 @@ Two independent findings, not one:
   linked from the ``pages/SOFTWARE.md`` row of a repository whose ``[📄]``
   paper folder the bibliography already cites is that work's software
   supplement: it is listed under ``software_cataloged`` and later releases
-  under the same concept need no new entry. Any other record, including a
-  software-typed one from a row without a cataloged paper, stays uncataloged.
+  under the same concept need no new entry. Other records require explicit review.
+  A reviewed standalone software archive requires an explicit decision, the
+  exact tagged version, both DOI links and a frozen package manifest.
   An exact accepted ``software-catalog`` review may instead classify one
   version as a supplemental source archive. Its upstream type is retained;
   frozen report bytes, the complete record and current catalog links must match.
@@ -69,6 +70,7 @@ from docxology_tools.publication_pairing import (  # noqa: E402
     reviewed_pair_decision_index,
 )
 from docxology_tools.software_table import (  # noqa: E402
+    MARKDOWN_LINK_RE,
     iter_software_rows,
     paper_path,
     software_catalog_dois,
@@ -345,6 +347,30 @@ def reviewed_source_archives(
                     raise ValueError("review must name an exact numeric version record")
                 record = by_id[record_id]
                 catalog = software_dois.get(record.doi.casefold())
+                if group.get("standalone_software") is True:
+                    # A software-only row has no paper to inherit coverage from.
+                    # Still require the exact frozen review and file manifest below.
+                    if (
+                        catalog or group.get("folder") != "" or not is_software_record(record)
+                        or not record.version or fingerprint[5] != f"v{record.version}"
+                        or not record.files
+                        or any(
+                            not str(file.get("key", "")).lower().endswith((".zip", ".tar.gz", ".whl"))
+                            for file in record.files
+                        )
+                    ):
+                        raise ValueError("invalid standalone software edition")
+                    matches = [
+                        row for row in rows
+                        if row.url.rstrip("/").casefold() == f"https://github.com/{fingerprint[3]}"
+                        and not paper_path(row.description_raw)
+                        and fingerprint[1] in {link for _, link in MARKDOWN_LINK_RE.findall(row.description_raw)}
+                        and {record.doi.casefold(), version_doi(record).casefold()}
+                        <= {doi.casefold() for doi in zenodo_link_dois(row.description_raw)}
+                    ]
+                    if len(matches) != 1 or record.doi.casefold() == version_doi(record).casefold():
+                        raise ValueError("missing or ambiguous standalone release links")
+                    catalog = {"paper_folder": "", "software_row": matches[0].name}
                 if not catalog or group.get("folder") != catalog["paper_folder"]:
                     raise ValueError("review no longer matches a cataloged paper/software link")
                 repository, tag = release_identity_from_url(fingerprint[1])
@@ -851,7 +877,7 @@ def main() -> int:
         )
     for item in report["reviewed_source_archives"]:
         print(
-            f"  manually reviewed supplemental source archive: {item['record_id']}  "
+            f"  manually reviewed source archive: {item['record_id']}  "
             f"{item['concept_doi']} via {item['software_row']} (decision {item['decision_group']})"
         )
     for item in report["reviewed_source_archive_drift"]:

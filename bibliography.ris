@@ -3642,3 +3642,147 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 265; docs: papers/2026_FourCast/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - What a reproducible experiment can establish about independent evidence
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247793
+UR  - https://doi.org/10.5281/zenodo.25247793
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 266; docs: papers/2026_GNNResearch/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Independent checks for generative models under changing observation laws
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247819
+UR  - https://doi.org/10.5281/zenodo.25247819
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 267; docs: papers/2026_GNNBenchmarks/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Contact reliability and adaptive allocation in simulated ant colonies
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247914
+UR  - https://doi.org/10.5281/zenodo.25247914
+KW  - Entomology
+KW  - Paper
+N1  - Catalog row 268; docs: papers/2026_GNNDomainAnts/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Transient follow-up and population inference under selective observation
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247907
+UR  - https://doi.org/10.5281/zenodo.25247907
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 269; docs: papers/2026_GNNDomainAstronomy/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Social evidence in honeybee nest choice and adaptive foraging
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247831
+UR  - https://doi.org/10.5281/zenodo.25247831
+KW  - Entomology
+KW  - Paper
+N1  - Catalog row 270; docs: papers/2026_GNNDomainBees/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Retrieval and temporal validity in a synthetic case-law archive
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247935
+UR  - https://doi.org/10.5281/zenodo.25247935
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 271; docs: papers/2026_GNNDomainCaseLaw/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Experimental identification under incomplete compliance and confounding
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247922
+UR  - https://doi.org/10.5281/zenodo.25247922
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 272; docs: papers/2026_GNNDomainCausalDiscovery/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Timing and tonal inference in changing musical ensembles
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247866
+UR  - https://doi.org/10.5281/zenodo.25247866
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 273; docs: papers/2026_GNNDomainMusic/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Stale diagnostics and dependency-aware maintenance of Lean proofs
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247850
+UR  - https://doi.org/10.5281/zenodo.25247850
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 274; docs: papers/2026_GNNDomainProofRepair/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Replication design under cohort overlap and selective disclosure
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247846
+UR  - https://doi.org/10.5281/zenodo.25247846
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 275; docs: papers/2026_GNNDomainReplicationDesign/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - The value of demand reports and substitution in inventory control
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247895
+UR  - https://doi.org/10.5281/zenodo.25247895
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 276; docs: papers/2026_GNNDomainSupplyChains/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Transfer protection and headway regulation in stochastic transit networks
+T2  - Zenodo (preprint)
+DO  - 10.5281/zenodo.25247928
+UR  - https://doi.org/10.5281/zenodo.25247928
+KW  - Active Inference
+KW  - Paper
+N1  - Catalog row 277; docs: papers/2026_GNNDomainTransit/
+ER  -
