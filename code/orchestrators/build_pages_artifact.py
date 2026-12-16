@@ -17,9 +17,8 @@ omitted. Historical paper full-text variants (``full_text_before_*``,
 where the same paper folder retains ``full_text.md``. When the media plane
 declares both a base URL and ``full_text: true``, that current
 ``papers/<folder>/full_text.md`` is routed to the media plane and recorded in
-``media_plane.text_files``; otherwise it stays in the Pages projection. Only
-reviewed current paper PDFs are routed to the media plane; historical editions
-stay in Git source custody. Reviewed supporting Office sources also remain in Git and use pinned
+``media_plane.text_files``; otherwise it stays in the Pages projection. Reserved PDF paths remain on the media plane, including after a change of edition.
+Unreserved historical editions stay in Git source custody. Reviewed supporting Office sources also remain in Git and use pinned
 archive links after exact byte and local-reference checks. Assembly and size
 projection use the same selected paths. This keeps the site below GitHub's documented 1 GB published-site cap
 without removing source data from the repository.
@@ -49,9 +48,11 @@ from docxology_tools.release_evidence import is_ephemeral_release_evidence_path 
 from docxology_tools import report_references  # noqa: E402
 from docxology_tools.paper_artifacts import (  # noqa: E402
     current_media_plane_pdf_paths,
+    main_site_pdf,
     is_current_paper_full_text,
     media_plane_base,
     media_plane_full_text_enabled,
+    reserved_media_pdfs,
 )
 from docxology_tools.public_repository_links import evidence_entries, projected_report  # noqa: E402
 from docxology_tools.archive_projection import declared_archives, verified_archives  # noqa: E402
@@ -362,17 +363,30 @@ def is_paper_pdf(path: Path) -> bool:
     )
 
 
-def is_current_media_plane_pdf(path: Path) -> bool:
-    """Return whether *path* is the reviewed current edition for the media plane."""
-    if not is_paper_pdf(path):
-        return False
+def media_pdf_selection(paper_pdfs: list[Path]) -> list[Path]:
+    """Keep previously published media URLs alive across edition changes."""
+    reserved = reserved_media_pdfs(REPO_ROOT)
+    if reserved is not None:
+        missing = reserved.difference(paper_pdfs)
+        if missing:
+            raise ValueError(f"Missing reserved media PDF: {min(missing)}")
+        return [path for path in paper_pdfs if path in reserved]
     current = current_media_plane_pdf_paths(REPO_ROOT)
-    return current is None or path in current
+    return [path for path in paper_pdfs if current is None or path in current]
 
 
 def paper_pdf_media_plane_enabled() -> bool:
     """Return whether this checkout declares a media plane for paper PDFs."""
     return bool(media_plane_base(REPO_ROOT))
+
+
+def omit_paper_pdf(path: Path) -> bool:
+    """Only new, reviewed editions outside the reserved set stay on main."""
+    return (
+        is_paper_pdf(path)
+        and paper_pdf_media_plane_enabled()
+        and not main_site_pdf(REPO_ROOT, path)
+    )
 
 
 def paper_full_text_media_plane_enabled() -> bool:
@@ -415,7 +429,7 @@ def is_published_path(path: Path) -> bool:
     return (
         not is_paper_extracted_image(path)
         and not is_visual_qa_screenshot(path)
-        and not (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
+        and not omit_paper_pdf(path)
         and not (
             is_current_paper_full_text(path)
             and paper_full_text_media_plane_enabled()
@@ -640,7 +654,7 @@ def _omitted_paths(*, archive_paths: set[Path] | None = None) -> list[Path]:
             if path in superseded
             or path in historical_full_text
             or path in office
-            or (paper_pdf_media_plane_enabled() and is_paper_pdf(path))
+            or omit_paper_pdf(path)
             or (
                 is_current_paper_full_text(path)
                 and paper_full_text_media_plane_enabled()
@@ -844,6 +858,19 @@ def _growth_report_for_manifest(
     return growth_report.relative_to(REPO_ROOT)
 
 
+# Leave room below the media site's 930 MiB gate for the shell and old text URLs.
+MEDIA_PAYLOAD_LIMIT = 957_000_000
+
+
+def check_media_budget(plane: dict) -> None:
+    total = sum(row["bytes"] for key in ("files", "text_files") for row in plane[key])
+    if total > MEDIA_PAYLOAD_LIMIT:
+        raise ValueError(
+            f"Media payload {total} exceeds {MEDIA_PAYLOAD_LIMIT} bytes. "
+            "Keep new editions on the main site or use reviewed remote deposits."
+        )
+
+
 def _manifest_payload(
     existing: dict | None = None, *, include_pending_growth: bool = True
 ) -> dict:
@@ -885,20 +912,20 @@ def _manifest_payload(
         path for path in omitted if is_historical_full_text_variant(path)
     ]
     paper_pdfs = [path for path in omitted if is_paper_pdf(path)]
-    current_paper_pdfs = [path for path in paper_pdfs if is_current_media_plane_pdf(path)]
+    media_pdfs = media_pdf_selection(paper_pdfs)
     full_text_files = [
         path for path in omitted if is_current_paper_full_text(path)
     ]
     media_plane = {
         "base_url": media_plane_base(REPO_ROOT),
-        "policy": "Reviewed current paper PDFs only, plus, when data/media-plane.json declares a valid base_url and full_text: true, current papers/<folder>/full_text.md files, are served by the separate media deployment. Historical editions remain in Git source custody but are not deployed. The source repository retains their bytes and SHA-256 provenance.",
+        "policy": "The media deployment preserves reserved PDF paths across edition changes. It serves current full text only when explicitly enabled. Additional reviewed local PDFs stay on the main site. Unreserved historical editions remain in Git. The source repository retains their bytes and SHA-256 provenance.",
         "files": [
             {
                 "path": path.as_posix(),
                 "bytes": omitted_sources[path].stat().st_size,
                 "sha256": _sha256(omitted_sources[path]),
             }
-            for path in current_paper_pdfs
+            for path in media_pdfs
         ],
         "text_files": [
             {
@@ -909,6 +936,7 @@ def _manifest_payload(
             for path in full_text_files
         ],
     }
+    check_media_budget(media_plane)
     visual_qa_screenshots = [path for path in omitted if is_visual_qa_screenshot(path)]
     superseded_set = _superseded_report_paths()
     superseded_reports = [
@@ -948,7 +976,7 @@ def _manifest_payload(
             "supporting_document_policy": "Only reviewed Office source documents with exact committed byte proofs and no current local references use pinned GitHub archives. Existing hosted PDFs and work URLs remain hosted; explicitly selected PDF editions may link directly to reviewed Zenodo records.",
             "omitted_assets": "reviewed supporting Office source documents, duplicated extracted paper-image binaries, dated visual-QA screenshot binaries, superseded dated reports (same-family files strictly older than the newest, except reports cited by published surfaces), historical paper full-text variants superseded by a retained full_text.md, and current papers/<folder>/full_text.md files when the media plane enables full-text routing",
             "omitted_assets_fallback": "Use the GitHub tree/raw templates with the source commit and repository-relative path.",
-            "paper_pdf_policy": "Canonical papers/*.pdf files remain committed with SHA-256 provenance but are served by the separate media Pages deployment declared in data/media-plane.json; generated pages use those media URLs. Scholar alias PDFs under works/ remain local.",
+            "paper_pdf_policy": "Reserved PDF paths use data/media-plane.json. New local editions use the main site. All originals retain SHA-256 provenance. Scholar alias PDFs under works/ remain local.",
             "superseded_report_policy": "Superseded dated reports (older-than-newest per report family) remain in the committed repository and are omitted from the Pages projection; any report referenced from a published page or data file is never omitted.",
             "visual_qa_screenshot_policy": "Visual-QA manifests remain in Pages with repository-relative paths and SHA-256 digests; screenshot binaries remain in the committed repository rather than the deploy artifact.",
             "warning_policy": "At 890 MiB, review growth and report retention before deployment; 930 MiB is the CI budget and release ceiling, still below GitHub's documented 1 GB published-site cap. The configured 1 GiB outer bound is internal, not that platform cap.",

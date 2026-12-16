@@ -22,17 +22,16 @@
     {
       "id": "biographical-claim:aii-officer-roles",
       "claim_id": "aii-officer-roles",
-      "claim_sha256": "651a81aa350833153341fb1267883d63096bb5c49fc174dc702ddded6a7e3327",
-      "evidence_sha256": "92c05b35b254a7511bf0b20a9993bbf5f8f1f52dc16d64184307ad45050ba71e",
+      "claim_sha256": "3271cbc32201e97a78457fda1cff53ff208f5c89de626e8ccc25c077c789076e",
+      "evidence_sha256": "d31f46bf04344987a3f2d1fb6562a3993b06633cd80a6dd6e45b491de3b4eeaf",
       "decision": "acknowledged",
-      "decided_by": "user",
-      "decided_at": "2026-08-26T17:44:21Z",
-      "rationale": "User-authorized review applied only the current official officer roles and stopped reasserting unrefreshed historical office dates.",
+      "decided_by": "Codex public-source review",
+      "decided_at": "2026-12-16T15:15:08Z",
+      "rationale": "The Institute officer pages and Board directory still support the dated roles. ProPublica's organization API corroborates the same EIN, subsection and March 2024 ruling. Added the machine-readable reference alongside the existing record. The announced January 2027 term is separate.",
       "curated_targets": [
         "code/orchestrators/export_agent_data.py",
-        "pages/PROFILE.md",
-        "pages/VERIFICATION_LOG.md",
-        "data/verification-log.json"
+        "data/claims.json",
+        "pages/EVIDENCE.md"
       ]
     },
     {
@@ -121,20 +120,16 @@
     {
       "id": "biographical-claim:nsf-postdoc-affiliation",
       "claim_id": "nsf-postdoc-affiliation",
-      "claim_sha256": "c643f323bc980487ba78c87dfcf1d58649839cc28578caf9583ca5fade74cbf4",
-      "evidence_sha256": "f82540dbc202c1e2e17ef3f0054f3f78999a146654f34b0cabffac50db572b2c",
+      "claim_sha256": "289f6afc6cdd5eec779b750dc669f46c66dacdb644dbcd044de34de94458ccd6",
+      "evidence_sha256": "1e63e5cde471c887f9a09597ca7ff40c9f2c3618bf8ec93a70cc4669dbe43f5d",
       "decision": "acknowledged",
-      "decided_by": "user",
-      "decided_at": "2026-08-26T17:44:21Z",
-      "rationale": "User-authorized review replaced the unsupported budget/no-cost-extension wording with official NSF award dates and the named co-training arrangement.",
+      "decided_by": "Codex public-source review",
+      "decided_at": "2026-12-16T15:15:08Z",
+      "rationale": "The agency's award 2010290 gives Daniel Friedman, the October 2020 through September 2023 dates, UC Davis, Brian Johnson and Tim Linksvayer. Replaced the secondary Grantome link with the agency's public award page while retaining its JSON record.",
       "curated_targets": [
-        "AGENTS.md",
-        "README.md",
-        "pages/PROFILE.md",
-        "pages/VERIFICATION_LOG.md",
-        "resume/source.json",
-        "data/verification-log.json",
-        "code/orchestrators/export_agent_data.py"
+        "code/orchestrators/export_agent_data.py",
+        "data/claims.json",
+        "pages/EVIDENCE.md"
       ]
     },
     {

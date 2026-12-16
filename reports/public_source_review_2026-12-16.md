@@ -2,7 +2,7 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `11c8e4dff5f2debe76046ca8b2b1bb39fb58fce8`
+Source commit: `662fcc2ec26092da4814212be7d5ab0c655fd97f`
 
 ## Disposition summary
 
@@ -23,15 +23,15 @@ Source commit: `11c8e4dff5f2debe76046ca8b2b1bb39fb58fce8`
 
 ## Evidence inputs
 
-- `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`750660f1989cca91efdbd31c8ef434635029d346e14e9af0d641588f6ad6e2fb`)
-- `claims_ledger`: `data/claims.json` (`9304621a55c415bed5d97780a15753fb075cac4b7b3fe3e795daf8c009ae06ed`)
+- `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9`)
+- `claims_ledger`: `data/claims.json` (`905ca82d5c203f13eaf2d64276bc3120f76735a88f02135b97390becff3441d8`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`326e590143ca06a46994ef940bfda12fc42c924f55c2a0adddbca023510f7cab`)
-- `paired_publications`: `reports/paired_publications_2026-12-16.json` (`7840e756aacd49ca4abc77c2046dd4c29dc8a82ce18422d7643cd76e8a7283b1`)
+- `paired_publications`: `reports/paired_publications_2026-12-16.json` (`1424c10791f92abf1f43b83aed1c035558479c8d4c517fb7110ef2bf90777ae3`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-12-15.json` (`8158c3bf8646b0730324e29eb6731c6c6ac600e9fa223028cc005b56963037a7`)
-- `public_source_inventory`: `reports/public_source_inventory_2026-12-16.json` (`62b160d113e9fcc457784b1bc1776bda32042f77889d7015426694409f5dfaa3`)
+- `public_source_inventory`: `reports/public_source_inventory_2026-12-16.json` (`5ae4f00c97f55a9701c024da552ac7cc474f537eb4d79599d686506a9ad12190`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`1490418c55647c3bc2ad84b604b4ed5833b5b1d11e7a3fbecdcd4591a0271163`)
-- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`3c3c52a0177c59b1ceb4603d68bb7baa7302a54d38aa2177cd45f5178e5134f5`)
+- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`ef3417c59d4d4ca7460ab381da3e112402873a82a3f1bf76c06c99da81c1630c`)
 - `repository_classification`: `data/repository-classification.json` (`1e145d461c1d2793c79350fea630a6b4ac6495bd00c03249db42d750cdfe32fd`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)

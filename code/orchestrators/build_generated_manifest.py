@@ -1024,7 +1024,10 @@ ARTIFACTS = [
                 "reports/external_links_triage_2026-05-13.md",
             ),
         ],
-        "sources": [LATEST_EXTERNAL_LINK_REPORT],
+        "sources": [
+            LATEST_EXTERNAL_LINK_REPORT,
+            "reports/link_and_identifier_review_*.md (optional same-date review)",
+        ],
         "command": "python3 code/orchestrators/build_external_link_triage.py",
     },
     {

@@ -207,6 +207,15 @@ def _bundle(repo: Path, relative: str) -> dict:
     return json.loads((repo / relative).read_text(encoding="utf-8"))
 
 
+def test_bundle_follows_full_text_routing(repo: Path):
+    (repo / "data/media-plane.json").write_text(
+        json.dumps({"base_url": "https://media.example.org", "full_text": True})
+    )
+    apply_bundles(repo)
+    bundle = _bundle(repo, f"{_FOLDER}/bundle.json")
+    assert bundle["links"]["full_text"] == f"https://media.example.org/{_FOLDER}/full_text.md"
+
+
 def test_bundle_written_for_a_normal_work(repo: Path):
     written, outputs = apply_bundles(repo)
     assert written == len(outputs.files) > 0
@@ -237,7 +246,7 @@ def test_bundle_written_for_a_normal_work(repo: Path):
     assert links["pdf"].endswith(f"/{_FOLDER}/paper.pdf")
     assert links["pdf_source"] == "local"
     assert links["full_text"] == (
-        "https://docxology.github.io/media/papers/2026_Example/full_text.md"
+        "https://danielarifriedman.com/papers/2026_Example/full_text.md"
     )
     assert links["codebase"] == "https://github.com/docxology/example"
     assert links["software_page"] == "software/docxology--example.html"
