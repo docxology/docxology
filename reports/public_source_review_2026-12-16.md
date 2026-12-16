@@ -2,43 +2,54 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `0c2d01ccdb2b6f958d6c5c7a269158b080dab5d9`
+Source commit: `9812b55e6d61e4e9020a1ae4df92417a752932ad`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 612 |
-| Deferred | 0 |
+| Applied | 613 |
+| Deferred | 12 |
 | Rejected | 693 |
 
 | Category | Applied | Deferred | Rejected |
 |---|---:|---:|---:|
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 10 | 0 | 0 |
-| `public_source_observation` | 3 | 0 | 0 |
-| `repository_classification` | 17 | 0 | 0 |
+| `public_source_observation` | 4 | 0 | 0 |
+| `repository_classification` | 17 | 12 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 517 | 0 | 693 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9`)
-- `claims_ledger`: `data/claims.json` (`905ca82d5c203f13eaf2d64276bc3120f76735a88f02135b97390becff3441d8`)
+- `claims_ledger`: `data/claims.json` (`38f4d03f84341d5a0d9c6b4324c035e2ba8c4b5e5f9a7d8f7267f10151ee4469`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
-- `paired_publication_decisions`: `data/paired-publication-decisions.json` (`326e590143ca06a46994ef940bfda12fc42c924f55c2a0adddbca023510f7cab`)
-- `paired_publications`: `reports/paired_publications_2026-12-16.json` (`1424c10791f92abf1f43b83aed1c035558479c8d4c517fb7110ef2bf90777ae3`)
+- `paired_publication_decisions`: `data/paired-publication-decisions.json` (`523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07`)
+- `paired_publications`: `reports/paired_publications_2026-12-16.json` (`e412bed7c0d681bdb8258f23a66f5d4c705e83ac5ee3ec3c03244d41a66b5a3c`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-12-15.json` (`8158c3bf8646b0730324e29eb6731c6c6ac600e9fa223028cc005b56963037a7`)
-- `public_source_inventory`: `reports/public_source_inventory_2026-12-16.json` (`5ae4f00c97f55a9701c024da552ac7cc474f537eb4d79599d686506a9ad12190`)
-- `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`1490418c55647c3bc2ad84b604b4ed5833b5b1d11e7a3fbecdcd4591a0271163`)
-- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`ef3417c59d4d4ca7460ab381da3e112402873a82a3f1bf76c06c99da81c1630c`)
-- `repository_classification`: `data/repository-classification.json` (`1e145d461c1d2793c79350fea630a6b4ac6495bd00c03249db42d750cdfe32fd`)
+- `public_source_inventory`: `reports/public_source_inventory_2026-12-16.json` (`ee50abf0d934f3b0246b068eee0f274a66b545c7bdd41d8d9764932cce2a4166`)
+- `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`efe6268b8a2125eeb18fbca1bc673aa22215952ce27037f21b118052715ecd2f`)
+- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`b9d1a4699edd3c682f61f12e246e725bbd5493fc125ac3c6e818141a3f2cdc56`)
+- `repository_classification`: `data/repository-classification.json` (`64d0230af2e30c80fcf59ac237b14118cbdaacef6b3c0389af0add8d403dbcc0`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)
 
 ## Deferred review
 
-None.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-benchmarks**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-ants**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-astronomy**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-bees**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-case-law**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-causal-discovery**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-music**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-proof-repair**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-replication-design**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-supply-chains**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-transit**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-research**: The repository remains outside the curated catalog pending a human classification decision.
 
 ## Applied decisions
 
@@ -116,6 +127,7 @@ None.
 - **`biographical_claim_change` — biographical-claim:nsf-postdoc-affiliation**: A durable review decision matches the exact claim and cited-source evidence.
 - **`biographical_claim_change` — biographical-claim:orcid-canonical-identifier**: A durable review decision matches the exact claim and cited-source evidence.
 - **`biographical_claim_change` — biographical-claim:stanford-phd**: A durable review decision matches the exact claim and cited-source evidence.
+- **`public_source_observation` — public-source-observation:GitHub user ActiveInferenceInstitute**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:GitHub user docxology**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:Zenodo ORCID-linked records**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:Zenodo exact-name creator records**: A durable review decision matches the exact before/after public-source observation.
