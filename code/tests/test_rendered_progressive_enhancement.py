@@ -76,6 +76,40 @@ def test_mobile_routes_remain_reachable_without_javascript_and_shortcuts_restore
         stop_server(server)
 
 
+def test_gallery_and_video_headers_keep_text_and_links_in_view(tmp_path):
+    """Clipping inside the hero is invisible to a document-width check."""
+    from playwright.sync_api import sync_playwright
+
+    base, server = serve_copy(tmp_path)
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = browser.new_page(service_workers="block")
+            page.route("https://**", lambda route: route.abort())
+            for route in ("art.html", "videos.html"):
+                page.goto(f"{base}/{route}", wait_until="domcontentloaded")
+                header = page.locator("header.hero")
+                assert header.get_by_role("heading", level=1).is_visible()
+                assert header.get_by_role("link").count() > 0
+                for width in (320, 390, 768, 1440):
+                    page.set_viewport_size({"width": width, "height": 900})
+                    clipped = header.evaluate("""hero => {
+                        const box = hero.getBoundingClientRect();
+                        const top = document.querySelector(".breadcrumb").getBoundingClientRect().bottom;
+                        return [...hero.querySelectorAll(":scope > *, a")].filter(el => {
+                            const r = el.getBoundingClientRect();
+                            return !r.width || r.left < Math.max(0, box.left) - 1 ||
+                                r.right > Math.min(innerWidth, box.right) + 1 ||
+                                r.top < top - 1 || r.bottom > box.bottom + 1 ||
+                                el.scrollWidth > el.clientWidth + 1;
+                        }).map(el => el.textContent.trim().slice(0, 40));
+                    }""")
+                    assert not clipped, (route, width, clipped)
+            browser.close()
+    finally:
+        stop_server(server)
+
+
 def test_actual_generated_search_exports_render_a_deferred_text_match(tmp_path):
     """Exercise the real search page/exports, beyond small synthetic fixtures."""
     from playwright.sync_api import sync_playwright

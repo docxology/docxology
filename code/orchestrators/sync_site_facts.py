@@ -73,14 +73,15 @@ def latest_report(prefix: str, suffix: str) -> str | None:
 
 
 def dataset_count(filename: str, key: str) -> int:
+    """Refuse an unavailable or malformed export instead of publishing a false zero."""
     try:
-        payload = json.loads(
-            (REPO_ROOT / "data" / filename).read_text(encoding="utf-8")
-        )
-    except OSError, json.JSONDecodeError:
-        return 0
-    value = payload.get(key)
-    return int(value) if isinstance(value, int) else 0
+        payload = json.loads((REPO_ROOT / "data" / filename).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise SiteFactsError(f"cannot read {filename}: {exc}") from exc
+    value = payload.get(key) if isinstance(payload, dict) else None
+    if type(value) is not int or value < 0:
+        raise SiteFactsError(f"{filename} requires a non-negative integer {key}")
+    return value
 
 
 def render(path: Path) -> str:
@@ -133,6 +134,12 @@ def render(path: Path) -> str:
             text,
         )
     elif path.name == "start-here.html":
+        curated = c.get("software", {}).get("curated_total")
+        if type(curated) is int:
+            text = re.sub(
+                r"\b[\d,]+(?= curated software projects\b)", f"{curated:,}", text
+            )
+        text = re.sub(r"\b[\d,]+(?= videos across\b)", f"{videos:,}", text)
         text = re.sub(r"a unified bibliography of \d+ works", f"a unified bibliography of {works} works", text)
         text = re.sub(r"\d+ folders under", f"{folders} folders under", text)
         text = re.sub(r"\d+ with full-text extraction", f"{full_text} with full-text extraction", text)
@@ -258,7 +265,11 @@ def render(path: Path) -> str:
     elif path.name == "videos.html":
         # The timeline derives cards from data/videos.json; keep metadata useful
         # with JavaScript unavailable and for social/crawler previews as well.
-        text = re.sub(r"\b[\d,]+\+", f"{videos:,}", text)
+        text = re.sub(
+            r"\b[\d,]+\+?(?= (?:Active Inference Institute sessions|educational livestreams and talks)\b)",
+            f"{videos:,}",
+            text,
+        )
     else:
         text = re.sub(r"Last updated: \d{4}-\d{2}-\d{2}", f"Last updated: {date}", text)
         text = re.sub(r"as of \d{4}-\d{2}-\d{2}", f"as of {date}", text)
@@ -343,7 +354,12 @@ def main() -> None:
     # release-facing metadata must instead stop until the generated count
     # snapshot is repaired.
     try:
-        counts()
+        software = counts().get("software")
+        total = software.get("curated_total") if isinstance(software, dict) else None
+        if type(total) is not int or total < 0:
+            raise SiteFactsError("current-counts.json requires a valid software.curated_total")
+        dataset_count("artworks.json", "count")
+        dataset_count("videos.json", "count")
         generated_date()
         generated_month_year()
     except (OSError, SiteFactsError) as exc:
