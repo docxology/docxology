@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-16T19:47:28Z",
+      "generated_at": "2026-12-16T23:04:21Z",
       "path": "data/claims.json",
-      "sha256": "38f4d03f84341d5a0d9c6b4324c035e2ba8c4b5e5f9a7d8f7267f10151ee4469",
+      "sha256": "6b2ddebe09b69ed8d5879b21bf8332bb9d79e686815b03e0fc73dae2463c7297",
       "source_commit": null
     },
     "doi_role_review": {
@@ -23,13 +23,13 @@
     "paired_publication_decisions": {
       "generated_at": "2026-09-24T18:45:00Z",
       "path": "data/paired-publication-decisions.json",
-      "sha256": "523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07",
+      "sha256": "ea10d25218436664f318ea7c4955f7158cb2cf97f7cddb70831d6b39081efa47",
       "source_commit": null
     },
     "paired_publications": {
-      "generated_at": "2026-12-16T19:28:33Z",
+      "generated_at": "2026-12-16T23:27:03Z",
       "path": "reports/paired_publications_2026-12-16.json",
-      "sha256": "e412bed7c0d681bdb8258f23a66f5d4c705e83ac5ee3ec3c03244d41a66b5a3c",
+      "sha256": "8edbbd7c71f8d0eeb40134d07233b2772d48e3257240d24bc41da38b32072b26",
       "source_commit": null
     },
     "previous_public_source_snapshot": {
@@ -39,27 +39,27 @@
       "source_commit": "1b000d9ae85f128d3cde6520b49b8d6118a2ebde"
     },
     "public_source_inventory": {
-      "generated_at": "2026-12-16T19:29:44Z",
+      "generated_at": "2026-12-16T22:30:04Z",
       "path": "reports/public_source_inventory_2026-12-16.json",
-      "sha256": "ee50abf0d934f3b0246b068eee0f274a66b545c7bdd41d8d9764932cce2a4166",
-      "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7"
+      "sha256": "ec42e1085d50c01b212fec173f3321ac3f12a33e13c97095b695641b69a6df7e",
+      "source_commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274"
     },
     "public_source_observation_decisions": {
       "generated_at": null,
       "path": "data/public-source-observation-decisions.json",
-      "sha256": "efe6268b8a2125eeb18fbca1bc673aa22215952ce27037f21b118052715ecd2f",
+      "sha256": "b6460daa162d05f745d174d9209743b61e07952ccd85d2cc81be63b54f6a16a2",
       "source_commit": null
     },
     "public_source_snapshot": {
-      "generated_at": "2026-12-16T19:26:45.588498+00:00",
+      "generated_at": "2026-12-16T22:28:20.940475+00:00",
       "path": "reports/public_source_snapshot_2026-12-16.json",
-      "sha256": "b9d1a4699edd3c682f61f12e246e725bbd5493fc125ac3c6e818141a3f2cdc56",
-      "source_commit": "3e5eceec3eaf80212a95fae42afe1942cb2dbbd7"
+      "sha256": "44553a8e7206de8db8c1786e5d7a8fdf43c24f1f1002d305707de0cd8d7fb78a",
+      "source_commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274"
     },
     "repository_classification": {
-      "generated_at": "2026-12-16T19:29:44Z",
+      "generated_at": "2026-12-16T22:41:53Z",
       "path": "data/repository-classification.json",
-      "sha256": "64d0230af2e30c80fcf59ac237b14118cbdaacef6b3c0389af0add8d403dbcc0",
+      "sha256": "98d8657d514b0a7dd1a84bfae41ddf16dcafa3f7d11e4c49407c2166603680cc",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1407,17 +1407,44 @@
     {
       "candidate": {
         "curated_targets": [
-          "pages/EVIDENCE.md",
-          "data/github-repositories.json"
+          "pages/LINKS.md",
+          "pages/DISCOVERY.md",
+          "discovery.html"
+        ],
+        "current": null,
+        "current_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "label": "Europe PMC exact author records",
+        "previous": {
+          "hit_count": 10
+        },
+        "previous_sha256": "dcf55659d22140741e655cac1aa8f3a65abf1c16498ebf4c02bd1186730c8dc9",
+        "review_decision": "acknowledged",
+        "review_rationale": "Europe PMC search was unavailable during the refresh. The failure supplies no new count. Keep the ten results observed on December 16 at 19:29 UTC in a dated reader link and explicitly label the outage. Retain the failed check for release verification."
+      },
+      "category": "public_source_observation",
+      "id": "public-source-observation:Europe PMC exact author records",
+      "reason": "A durable review decision matches the exact before/after public-source observation.",
+      "sources": [
+        "data/public-source-observation-decisions.json",
+        "reports/public_source_snapshot_2026-12-15.json",
+        "reports/public_source_snapshot_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "curated_targets": [
+          "data/github-repositories.json",
+          "pages/SOFTWARE.md"
         ],
         "current": {
           "html_url": "https://github.com/ActiveInferenceInstitute",
           "login": "ActiveInferenceInstitute",
           "public_repos": 78,
           "type": "Organization",
-          "updated_at": "2026-11-30T23:54:19Z"
+          "updated_at": "2026-12-16T19:45:57Z"
         },
-        "current_sha256": "026c828639efa7407b6568ca0cbf79ba8b7ae6680b8a466137b052455863c213",
+        "current_sha256": "7dc0723bf9821f975c85bf0dbbd8bd998868d79d6f97327a1f6b246148f61d2a",
         "label": "GitHub user ActiveInferenceInstitute",
         "previous": {
           "html_url": "https://github.com/ActiveInferenceInstitute",
@@ -1428,7 +1455,7 @@
         },
         "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
         "review_decision": "acknowledged",
-        "review_rationale": "GitHub reports 78 public repositories for the same ActiveInferenceInstitute organization, up from 66. This updates the account count. Catalog membership is reviewed separately."
+        "review_rationale": "The account timestamp changed. The 78 public repositories agree with the GitHub inventory. The owner confirmed inclusion of twelve individually reviewed GNN repositories in the curated software catalog."
       },
       "category": "public_source_observation",
       "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
@@ -1479,15 +1506,16 @@
     {
       "candidate": {
         "curated_targets": [
-          "papers/2026_FourCast/metadata.json",
+          "pages/SOFTWARE.md",
+          "pages/BIBLIOGRAPHY.md",
           "data/work-publication-history.json"
         ],
         "current": {
-          "first_doi": "10.5281/zenodo.25303666",
-          "first_title": "FourCast — What a cut can tell us about a live stream",
-          "total": 235
+          "first_doi": "10.5281/zenodo.25308160",
+          "first_title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+          "total": 248
         },
-        "current_sha256": "f18e713ce0c667cf98c552716be750bc3df12b96de7fc7a790d3025044644fc1",
+        "current_sha256": "2ee331b077da08fb8d5751d5dfaa5434bb5bdcd5ff8730dc16787bdfce371907",
         "label": "Zenodo ORCID-linked records",
         "previous": {
           "first_doi": "10.5281/zenodo.25216384",
@@ -1496,7 +1524,7 @@
         },
         "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
         "review_decision": "acknowledged",
-        "review_rationale": "Zenodo ORCID-linked records now total 235. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI."
+        "review_rationale": "The complete Zenodo ORCID-linked records search returned 248 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers."
       },
       "category": "public_source_observation",
       "id": "public-source-observation:Zenodo ORCID-linked records",
@@ -1511,15 +1539,16 @@
     {
       "candidate": {
         "curated_targets": [
-          "papers/2026_FourCast/metadata.json",
+          "pages/SOFTWARE.md",
+          "pages/BIBLIOGRAPHY.md",
           "data/work-publication-history.json"
         ],
         "current": {
-          "first_doi": "10.5281/zenodo.25303666",
-          "first_title": "FourCast — What a cut can tell us about a live stream",
-          "total": 145
+          "first_doi": "10.5281/zenodo.25308160",
+          "first_title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+          "total": 158
         },
-        "current_sha256": "0b711c80d3f635f78d9c0faa0251cd7595bb084eae1535693857d5f82a24855e",
+        "current_sha256": "3c00d8f86b98a54371cffa0bea68ed729221c6dae1ccf51dec7ef11cba186d50",
         "label": "Zenodo exact-name creator records",
         "previous": {
           "first_doi": "10.5281/zenodo.25216384",
@@ -1528,7 +1557,7 @@
         },
         "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
         "review_decision": "acknowledged",
-        "review_rationale": "Zenodo exact-name creator records now total 145. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI."
+        "review_rationale": "The complete Zenodo exact-name creator records search returned 158 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers."
       },
       "category": "public_source_observation",
       "id": "public-source-observation:Zenodo exact-name creator records",
@@ -1862,234 +1891,6 @@
         "data/repository-classification.json"
       ],
       "status": "applied"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-benchmarks",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-benchmarks",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-ants",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-ants",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-astronomy",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-astronomy",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-bees",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-bees",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-case-law",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-case-law",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-causal-discovery",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-music",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-music",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-proof-repair",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-proof-repair",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-replication-design",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-replication-design",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-supply-chains",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-supply-chains",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-domain-transit",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-domain-transit",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "ActiveInferenceInstitute/gnn-research",
-        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-research",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:ActiveInferenceInstitute/gnn-research",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
     },
     {
       "candidate": {
@@ -14630,6 +14431,370 @@
         "applied_receipt_reason": "",
         "applied_receipt_valid": false,
         "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247793",
+        "folder": "2026_GNNResearch",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-research",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-042-25247794 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "What a reproducible experiment can establish about independent evidence",
+        "zenodo_record_url": "https://zenodo.org/records/25247793"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247793:https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247819",
+        "folder": "2026_GNNBenchmarks",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-benchmarks",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-031-25247820 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Independent checks for generative models under changing observation laws",
+        "zenodo_record_url": "https://zenodo.org/records/25247819"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247819:https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247831",
+        "folder": "2026_GNNDomainBees",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-bees",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-034-25247832 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Social evidence in honeybee nest choice and adaptive foraging",
+        "zenodo_record_url": "https://zenodo.org/records/25247831"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247831:https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247846",
+        "folder": "2026_GNNDomainReplicationDesign",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-replication-design",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-039-25247847 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Replication design under cohort overlap and selective disclosure",
+        "zenodo_record_url": "https://zenodo.org/records/25247846"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247846:https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247850",
+        "folder": "2026_GNNDomainProofRepair",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-proof-repair",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-038-25247851 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+        "zenodo_record_url": "https://zenodo.org/records/25247850"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247850:https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247866",
+        "folder": "2026_GNNDomainMusic",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-music",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-037-25247867 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Timing and tonal inference in changing musical ensembles",
+        "zenodo_record_url": "https://zenodo.org/records/25247866"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247866:https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247895",
+        "folder": "2026_GNNDomainSupplyChains",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-040-25247896 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "The value of demand reports and substitution in inventory control",
+        "zenodo_record_url": "https://zenodo.org/records/25247895"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247895:https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247907",
+        "folder": "2026_GNNDomainAstronomy",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-astronomy",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-033-25247908 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Transient follow-up and population inference under selective observation",
+        "zenodo_record_url": "https://zenodo.org/records/25247907"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247907:https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247914",
+        "folder": "2026_GNNDomainAnts",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-032-25247915 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+        "zenodo_record_url": "https://zenodo.org/records/25247914"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247914:https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247922",
+        "folder": "2026_GNNDomainCausalDiscovery",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-036-25247923 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Experimental identification under incomplete compliance and confounding",
+        "zenodo_record_url": "https://zenodo.org/records/25247922"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247922:https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247928",
+        "folder": "2026_GNNDomainTransit",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-transit",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-041-25247929 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Transfer protection and headway regulation in stochastic transit networks",
+        "zenodo_record_url": "https://zenodo.org/records/25247928"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247928:https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25247935",
+        "folder": "2026_GNNDomainCaseLaw",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-domain-case-law",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-035-25247936 records this pair as bibliography-folder; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Retrieval and temporal validity in a synthetic case-law archive",
+        "zenodo_record_url": "https://zenodo.org/records/25247935"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25247935:https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25308159",
+        "folder": "",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+        "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-044-25308160 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.12",
+        "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "zenodo_record_url": "https://zenodo.org/records/25308159"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25308159:https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
+        "doi": "10.5281/zenodo.25308159",
+        "folder": "",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "P20261216-043-25308160 records this pair as software-catalog; do not create a duplicate bibliography row",
+        "release_tag": "v2026.12.16",
+        "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+        "zenodo_record_url": "https://zenodo.org/records/25308159"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.25308159:https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+      "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "already_reviewed",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": false,
+        "confidence": "needs_review",
         "doi": "10.5281/zenodo.7752714",
         "folder": "",
         "github_release_url": "https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/corpus-full-json-2026-12",
@@ -14870,7 +15035,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-270-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-030-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v1",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -14896,7 +15061,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-269-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-029-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v1.2.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -14922,7 +15087,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-268-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-028-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v1.3.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -14948,7 +15113,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-267-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-027-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v1.6.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -14974,7 +15139,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-266-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-026-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v1.8.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15000,7 +15165,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-265-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-025-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v2.0.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15026,7 +15191,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-250-25136395 records this pair as source-archive-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-004-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v2026.12.12",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15034,6 +15199,32 @@
       "category": "zenodo_candidate",
       "id": "paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
       "reason": "A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.",
+      "sources": [
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-16.json"
+      ],
+      "status": "applied"
+    },
+    {
+      "candidate": {
+        "action_type": "update_existing",
+        "applied_receipt_reason": "",
+        "applied_receipt_valid": true,
+        "confidence": "strong",
+        "doi": "10.5281/zenodo.7803313",
+        "folder": "2026_GeneralizedNotationNotationGNN",
+        "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16",
+        "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+        "historical_supersession": {},
+        "historical_supersession_valid": false,
+        "pairing_reason": "DOI already exists in bibliography; update folder metadata and software links",
+        "release_tag": "v2026.12.16",
+        "title": "Generalized_Notation_Notation (GNN)",
+        "zenodo_record_url": "https://zenodo.org/records/7803313"
+      },
+      "category": "zenodo_candidate",
+      "id": "paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16",
+      "reason": "The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.",
       "sources": [
         "data/paired-publication-decisions.json",
         "reports/paired_publications_2026-12-16.json"
@@ -15052,7 +15243,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-264-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-024-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v3.0.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15078,7 +15269,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-263-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-023-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v3.2.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15104,7 +15295,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-262-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-022-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v3.4.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15130,7 +15321,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-261-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-021-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v3.5.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15156,7 +15347,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-260-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-020-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v3.6.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15182,7 +15373,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-259-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-019-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v4.0.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15208,7 +15399,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-258-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-018-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v4.0.1",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15234,7 +15425,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-257-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-017-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v4.1.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15260,7 +15451,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-256-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-016-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v4.2.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15286,7 +15477,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-255-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-015-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v4.2.1",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15312,7 +15503,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-254-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-014-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v4.3.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15338,7 +15529,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-253-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-013-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.0.1",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15364,7 +15555,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-252-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-012-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.0.3",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15390,7 +15581,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-011-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.1.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15416,7 +15607,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-010-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.2.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15442,7 +15633,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-009-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.2.1",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15468,7 +15659,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-008-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.3.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15494,7 +15685,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-007-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.4.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15520,7 +15711,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-006-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v5.4.1",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -15546,7 +15737,7 @@
         "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
         "historical_supersession": {},
         "historical_supersession_valid": false,
-        "pairing_reason": "P20261215-251-25136395 records this pair as version-history-only; do not create a duplicate bibliography row",
+        "pairing_reason": "P20261216-005-25306355 records this pair as version-history-only; do not create a duplicate bibliography row",
         "release_tag": "v6.0.0",
         "title": "Generalized_Notation_Notation (GNN)",
         "zenodo_record_url": "https://zenodo.org/records/7803313"
@@ -33611,12 +33802,12 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "9812b55e6d61e4e9020a1ae4df92417a752932ad",
-  "source_tree_sha": "8a6d7667e189c304f9b63aa6ec24ff9276852069",
+  "source_commit": "0aee8c944c1070a0ac60c4184ffe012ed1af87a8",
+  "source_tree_sha": "22a5ce1428be0d0db4683974d0f03fcfaa066480",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 613,
+    "applied": 629,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
@@ -33629,13 +33820,13 @@
         "rejected": 0
       },
       "public_source_observation": {
-        "applied": 4,
+        "applied": 5,
         "deferred": 0,
         "rejected": 0
       },
       "repository_classification": {
         "applied": 17,
-        "deferred": 12,
+        "deferred": 0,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -33644,14 +33835,14 @@
         "rejected": 0
       },
       "zenodo_candidate": {
-        "applied": 517,
+        "applied": 532,
         "deferred": 0,
         "rejected": 693
       }
     },
-    "deferred": 12,
-    "items": 1318,
+    "deferred": 0,
+    "items": 1322,
     "rejected": 693,
-    "review_required": true
+    "review_required": false
   }
 }

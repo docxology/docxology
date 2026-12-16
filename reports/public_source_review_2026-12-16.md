@@ -2,54 +2,43 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `9812b55e6d61e4e9020a1ae4df92417a752932ad`
+Source commit: `0aee8c944c1070a0ac60c4184ffe012ed1af87a8`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 613 |
-| Deferred | 12 |
+| Applied | 629 |
+| Deferred | 0 |
 | Rejected | 693 |
 
 | Category | Applied | Deferred | Rejected |
 |---|---:|---:|---:|
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 10 | 0 | 0 |
-| `public_source_observation` | 4 | 0 | 0 |
-| `repository_classification` | 17 | 12 | 0 |
+| `public_source_observation` | 5 | 0 | 0 |
+| `repository_classification` | 17 | 0 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
-| `zenodo_candidate` | 517 | 0 | 693 |
+| `zenodo_candidate` | 532 | 0 | 693 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9`)
-- `claims_ledger`: `data/claims.json` (`38f4d03f84341d5a0d9c6b4324c035e2ba8c4b5e5f9a7d8f7267f10151ee4469`)
+- `claims_ledger`: `data/claims.json` (`6b2ddebe09b69ed8d5879b21bf8332bb9d79e686815b03e0fc73dae2463c7297`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
-- `paired_publication_decisions`: `data/paired-publication-decisions.json` (`523fe5ee14486f6193c8d9d7a7be794ab5becc97c05c57c2a57e53f3b45eac07`)
-- `paired_publications`: `reports/paired_publications_2026-12-16.json` (`e412bed7c0d681bdb8258f23a66f5d4c705e83ac5ee3ec3c03244d41a66b5a3c`)
+- `paired_publication_decisions`: `data/paired-publication-decisions.json` (`ea10d25218436664f318ea7c4955f7158cb2cf97f7cddb70831d6b39081efa47`)
+- `paired_publications`: `reports/paired_publications_2026-12-16.json` (`8edbbd7c71f8d0eeb40134d07233b2772d48e3257240d24bc41da38b32072b26`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-12-15.json` (`8158c3bf8646b0730324e29eb6731c6c6ac600e9fa223028cc005b56963037a7`)
-- `public_source_inventory`: `reports/public_source_inventory_2026-12-16.json` (`ee50abf0d934f3b0246b068eee0f274a66b545c7bdd41d8d9764932cce2a4166`)
-- `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`efe6268b8a2125eeb18fbca1bc673aa22215952ce27037f21b118052715ecd2f`)
-- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`b9d1a4699edd3c682f61f12e246e725bbd5493fc125ac3c6e818141a3f2cdc56`)
-- `repository_classification`: `data/repository-classification.json` (`64d0230af2e30c80fcf59ac237b14118cbdaacef6b3c0389af0add8d403dbcc0`)
+- `public_source_inventory`: `reports/public_source_inventory_2026-12-16.json` (`ec42e1085d50c01b212fec173f3321ac3f12a33e13c97095b695641b69a6df7e`)
+- `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`b6460daa162d05f745d174d9209743b61e07952ccd85d2cc81be63b54f6a16a2`)
+- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`44553a8e7206de8db8c1786e5d7a8fdf43c24f1f1002d305707de0cd8d7fb78a`)
+- `repository_classification`: `data/repository-classification.json` (`98d8657d514b0a7dd1a84bfae41ddf16dcafa3f7d11e4c49407c2166603680cc`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)
 
 ## Deferred review
 
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-benchmarks**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-ants**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-astronomy**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-bees**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-case-law**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-causal-discovery**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-music**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-proof-repair**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-replication-design**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-supply-chains**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-transit**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-research**: The repository remains outside the curated catalog pending a human classification decision.
+None.
 
 ## Applied decisions
 
@@ -127,6 +116,7 @@ Source commit: `9812b55e6d61e4e9020a1ae4df92417a752932ad`
 - **`biographical_claim_change` — biographical-claim:nsf-postdoc-affiliation**: A durable review decision matches the exact claim and cited-source evidence.
 - **`biographical_claim_change` — biographical-claim:orcid-canonical-identifier**: A durable review decision matches the exact claim and cited-source evidence.
 - **`biographical_claim_change` — biographical-claim:stanford-phd**: A durable review decision matches the exact claim and cited-source evidence.
+- **`public_source_observation` — public-source-observation:Europe PMC exact author records**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:GitHub user ActiveInferenceInstitute**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:GitHub user docxology**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:Zenodo ORCID-linked records**: A durable review decision matches the exact before/after public-source observation.
@@ -629,6 +619,20 @@ Source commit: `9812b55e6d61e4e9020a1ae4df92417a752932ad`
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25216383:https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/releases/tag/v0.1.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25216383:https://github.com/ActiveInferenceInstitute/aii-active-inference-skills/releases/tag/v0.2.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25219739:https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247793:https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247819:https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247831:https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247846:https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247850:https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247866:https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247895:https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247907:https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247914:https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247922:https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247928:https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25247935:https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25308159:https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25308159:https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/corpus-full-json-2026-12**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-html**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7752714:https://github.com/ActiveInferenceInstitute/Journal_Utilities/releases/tag/export-json**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
@@ -645,6 +649,7 @@ Source commit: `9812b55e6d61e4e9020a1ae4df92417a752932ad`
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.8.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2.0.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16**: The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.0.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.2.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.7803313:https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.4.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
