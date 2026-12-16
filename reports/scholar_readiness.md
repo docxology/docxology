@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 259. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 261. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -14,7 +14,7 @@ Audited works: 259. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 56 |
+| no_selected_local_pdf | 58 |
 | pdf_directory_differs_from_abstract | 198 |
 | pdf_exceeds_byte_limit | 43 |
 
@@ -283,3 +283,5 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](../works/Friedman2026ReproducibleMultiPhaseLiterature261.html) | individual work | 5745656 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions](../works/Friedman2026LeanScriptureFiveLayer262.html) | individual work | — | no_selected_local_pdf |
 | [Active Inference Skills](../works/Friedman2026ActiveInferenceSkills263.html) | individual work | — | no_selected_local_pdf |
+| [Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes](../works/Friedman2026InferenceCooperativeOpenRouterPrice264.html) | individual work | — | no_selected_local_pdf |
+| [FourCast — Recovering from an uncertain cut in OBS Studio](../works/Friedman2026FourCastRecoveringFromUncertain265.html) | individual work | — | no_selected_local_pdf |

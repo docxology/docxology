@@ -12,9 +12,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**259 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**261 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-835_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-856_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Daniel-Friedman-2)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/danielarifriedman)
@@ -32,9 +32,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**233** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **2** Reports
+**234** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
 
-> **259** works in the table below **·** **258** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **261** works in the table below **·** **260** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -303,6 +303,8 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 261 | 2026 | 💻 | Paper | A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres | *GitHub Releases* | [Public manuscript release](https://github.com/docxology/template_advanced_literature_review/releases/tag/v0.1.0) | [📁](../papers/2026_ExoplanetReviewPipeline/) | Friedman, Daniel Ari |
 | 262 | 2026 | 💻 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | *Zenodo* | [10.5281/zenodo.25168404](https://doi.org/10.5281/zenodo.25168404) | [📁](../papers/2026_LeanScripture/) | Friedman, Daniel Ari |
 | 263 | 2026 | 🧠 | Paper | Active Inference Skills | *Zenodo* | [10.5281/zenodo.25216383](https://doi.org/10.5281/zenodo.25216383) | [📁](../papers/2026_ActiveInferenceSkills/) | Friedman, Daniel Ari |
+| 264 | 2026 | 💻 | Report | Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes | *Zenodo* | [10.5281/zenodo.25219739](https://doi.org/10.5281/zenodo.25219739) | [📁](../papers/2026_InferenceCooperative/) | Friedman, Daniel Ari |
+| 265 | 2026 | 💻 | Paper | FourCast — Recovering from an uncertain cut in OBS Studio | *Zenodo (working paper)* | [10.5281/zenodo.25259002](https://doi.org/10.5281/zenodo.25259002) | [📁](../papers/2026_FourCast/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index
@@ -364,6 +366,8 @@ The contributor column lists authors unless otherwise specified: the contributor
 
 > Current domain total: [current totals](../reports/current_counts.md)
 
+- **2026** — Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes · [📁](../papers/2026_InferenceCooperative/)
+- **2026** — FourCast — Recovering from an uncertain cut in OBS Studio · [📁](../papers/2026_FourCast/)
 - **2026** — A Deterministic Testbed for Self-Organizing Agent-Team Coordination · [📁](../papers/2026_DeterministicTestbedSelf/)
 - **2026** — Recovering LLM-Persona Accuracies from Unlabeled Votes · [📁](../papers/2026_RecoveringLLMPersona/)
 - **2026** — The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine · [📁](../papers/2026_Triplicate/)

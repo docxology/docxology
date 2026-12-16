@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — Model comparisons and live production
+
+- Add [Inference Cooperative and OpenRouter](https://doi.org/10.5281/zenodo.25219739) and link the [study repository](https://github.com/docxology/inference-coop-study) to the [report](papers/2026_InferenceCooperative/).
+- Add the [FourCast working paper](https://doi.org/10.5281/zenodo.25259002) on recovering from an uncertain cut in OBS Studio. The [paper archive](papers/2026_FourCast/) identifies the exact [version 0.6.0 deposit](https://zenodo.org/records/25259003).
+- Compare the two deposits with the previous public inventory and preserve the existing citation keys. The [publication review](reports/publication_evidence_2026-12-16.md) records the edition checks.
+
 ## 2026-12-15 — Software catalog and publication links
 
 - Catalog [Active Inference Skills](https://doi.org/10.5281/zenodo.25216383) and link its [0.4.0 deposit](https://zenodo.org/records/25216384), source revision, and full text. The earlier 0.2.0 software release remains available separately.

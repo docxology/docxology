@@ -4,9 +4,23 @@
     <title>Computational Methods &amp; Open Science — RSS</title>
     <link>https://danielarifriedman.com/domain-computational.html</link>
     <description>Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-computational.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>FourCast — Recovering from an uncertain cut in OBS Studio</title>
+      <link>https://doi.org/10.5281/zenodo.25259002</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25259002</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (working paper) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes</title>
+      <link>https://doi.org/10.5281/zenodo.25219739</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25219739</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Report — Zenodo — Friedman, Daniel Ari</description>
+    </item>
     <item>
       <title>Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions</title>
       <link>https://doi.org/10.5281/zenodo.25168404</link>
@@ -201,20 +215,6 @@
       <link>https://doi.org/10.5281/zenodo.23306200</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.23306200</guid>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation</title>
-      <link>https://doi.org/10.5281/zenodo.22663906</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.22663906</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation</title>
-      <link>https://doi.org/10.5281/zenodo.22816187</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.22816187</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
     </item>
   </channel>

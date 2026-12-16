@@ -4,8 +4,8 @@
   "source_review_queue": "reports/paired_publications_review_queue_2026-06-04.md",
   "decision_summary": {
     "decision": "mixed",
-    "groups": 645,
-    "raw_candidates": 1478,
+    "groups": 647,
+    "raw_candidates": 1486,
     "note": "Manual review decisions accept represented GitHub release + Zenodo record relations; software-only records remain software/version metadata unless a bibliography folder is explicitly curated. R20-R24 record CEREBRUM, SIA, and On-Policy Distillation supersession/version-history decisions so newer versions do not create duplicate bibliography rows. R26-R27 record CogSecSkills and Codomyrmex version-history decisions under already-cited DOIs. R71 records the untagged Codomyrmex v1.3.0 release as already represented, and R72 records Active Fedference v1.0.4 as a version-specific artifact under its existing concept DOI without a duplicate bibliography row. R73 records the re-fingerprinted untagged Codomyrmex v1.3.0 release from the 2026-09-04 report as superseded under R71 precedent, and R74 records GNN v3.2.0 as a version-specific release of its represented work. R75-R76 record the rotating Codomyrmex draft URLs as superseded under R71/R73 precedent, and R77-R78 record the ActiveInferAnts and CEREBRUM releases as version-specific artifacts under the represented Cognitive Integrity Framework DOI after the principal classified cognitive_integrity as curated. R79 records the Cognitive Diagrams v2.5.0 release (2026-09-10 scan) as version-history-only under the already-cited concept DOI 10.5281/zenodo.19695259. R80 records the six GitHub release pairs (v0.3.0-v1) under the canonical curated EvoJump concept 10.5281/zenodo.22664675 as software-catalog (SOFTWARE.md already lists EvoJump; the citable paper remains bibliography row #12, concept 10.5281/zenodo.17229924), and R81 records the GitHub-Zenodo automated integration archive concept 10.5281/zenodo.22664645 (docxology/EvoJump-v0.5.2.zip, zip-only) as a superseded duplicate deposit. R82-R83 (2026-09-17 scan) record the fep_lean v1.2.0 and GeneralizedNotationNotation v3.4.0 releases as version-history-only under their already-cited citation DOIs (10.5281/zenodo.19699233 row #113 and 10.5281/zenodo.7803313 row #168), both pairs lacking github_release_mentions_doi cross-link evidence, so neither creates a duplicate bibliography row. The 2026-10-23 completion records 11 rejected cross-project archive matches, three acknowledged/superseded version-history relations, and three accepted current/existing work relations. Every outcome retains its individual actor, timestamp and rationale. The 2026-11-05 intake individually reviews 49 new candidates: six accepted source/current-work relations, 36 superseded version/context relations and seven rejected cross-work matches; new PDF editions use explicit verified Zenodo downloads. Five additional exact current work/release candidates were independently acknowledged as already represented without a new source update or apply operation. R90 records the Active Computeference (Software) record 10.5281/zenodo.25071354 as version-specific artifact metadata under the already-declared artifact DOI without a duplicate bibliography row."
   },
   "groups": [
@@ -54958,9 +54958,242 @@
       ],
       "decided_by": "Codex public-source curation (owner-authorized)",
       "decided_at": "2026-12-15T22:25:07.875539+00:00"
+    },
+    {
+      "id": "P20261216-001-25219740",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25219739",
+      "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+      "candidate_github_repo": "docxology/inference-coop-study",
+      "folder": "2026_InferenceCooperative",
+      "representation": "represented-manuscript",
+      "rationale": "The tagged report and the deposited PDF match byte for byte. The release identifies the edition DOI, and the bibliography cites the concept DOI.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25219739",
+          "github_repo": "docxology/inference-coop-study",
+          "github_release_url": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14",
+          "zenodo_record_url": "https://zenodo.org/records/25219739",
+          "release_tag": "v2026.12.14",
+          "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25219740",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25219740",
+            "record_sha256": "12b386f546d7fe5d5a474fdb3c0dbc36da162c9b5c0f28fd193c03d85f34be31",
+            "candidate_sha256": "f8f1fa92e1b27683a631eac6fef234cc33be7d769ba3863063c706ce7f9f1f64",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          },
+          "comparison": {
+            "pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d"
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T01:20:44.923613+00:00"
+    },
+    {
+      "id": "P20261216-002-25259003",
+      "decision": "reject",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+      "candidate_github_repo": "docxology/fourcast",
+      "folder": "",
+      "representation": "unrelated-release",
+      "rationale": "These seven releases distribute companion videos and production bundles from a later revision. The working paper is a separate publication. Its deposited PDF corresponds to revision 47e7f8ced9d94841f0abc1981cd793807c80de7f, which the project publication manifest identifies as the article source.",
+      "raw_candidate_count": 7,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "d145f83faabe93c9995304053c6a5c754bd9982c9421f0c50d1107fae0a2972e",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-formats",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-formats",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "f11ed8d26f440b957e50872f4fbcc6676106b4d8dbe5103d10074910ffcbb1cc",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-full",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-full",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "bc808752030812bd3659ffbd36c6e098eaa1479d46f3e82ed031249a2dd431c9",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-1",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-review-1",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "475b929d4df300604c94b6783bc13d28eae2095778c5715147a1da9ffdeecd2d",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-2",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-review-2",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "2a4073ec0d6c5e740d46c95a9131a9e00c2c04ae61b6c29eac62f334c6f1702f",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-review-3",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-review-3",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "b02c01dd651301a2b0c6c038778babd46a5a4be9e087408106782eee9dc13293",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-studio",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-studio",
+          "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25259003",
+          "source_report": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25259003",
+            "record_sha256": "4d7e7c09885c0ffeab6de46bf9cfe705c100d8a4421abccd8d1310165b34f344",
+            "candidate_sha256": "40a2ba20477419f7b400866470a0898bd51b14944132dd9cee78d09980e5f00c",
+            "source": {
+              "kind": "git_blob",
+              "commit": "05bcdf85b39346c92bf47fa620605c74d16b85ff",
+              "url": "https://github.com/docxology/docxology/blob/05bcdf85b39346c92bf47fa620605c74d16b85ff/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "c437b84bea808d247c809269fe4531fc8aa79b6d",
+              "sha256": "3bc01c10380ca11c7e464180f6ce932461c9b14c79ccc9c6707dc7f63d8f47a9"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T01:20:44.938372+00:00"
     }
   ],
-  "updated_at": "2026-12-15T13:38:05Z",
+  "updated_at": "2026-12-16T01:20:44.938550+00:00",
   "current_edition_review_2026_11_06": {
     "schema_version": 1,
     "decided_by": "Codex public-source curation (owner-authorized)",
