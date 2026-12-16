@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-proof-repair.pdf",
+    "url": "https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247851",
+    "bytes": 820234,
+    "sha256": "256f59bd4395ce20a86959dc1d27323878f40e55832d6b78e379b6ab3be20b7d",
+    "concept_doi": "10.5281/zenodo.25247850",
+    "artifact_doi": "10.5281/zenodo.25247851",
+    "md5": "473d117f96475fe9fbe7458ec4322e14",
+    "pages": 26,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "505a692f2147f9d7f5279df6e714f504504926716a8a25390cdde3293f6cb6ea",
+    "source_pdf_sha256": "256f59bd4395ce20a86959dc1d27323878f40e55832d6b78e379b6ab3be20b7d",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247851",
+    "record_id": "25247851",
+    "doi": "10.5281/zenodo.25247851",
+    "conceptdoi": "10.5281/zenodo.25247850",
+    "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-proof-repair.pdf",
+        "size": 820234,
+        "checksum": "md5:473d117f96475fe9fbe7458ec4322e14"
+      },
+      {
+        "key": "gnn-domain-proof-repair-v2026.12.16-source.zip",
+        "size": 6167966,
+        "checksum": "md5:e9e8fee2ecb6cff97f5855a6132d588d"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:21:15Z",
+    "published_at": "2026-12-16T20:13:03.011595+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247850",
+        "doi": "10.5281/zenodo.25247850",
+        "state": "findable",
+        "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247851",
+        "doi": "10.5281/zenodo.25247851",
+        "state": "findable",
+        "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247851",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+    "source_commit": "392d176b5586f38d1e20e967ef3fc71db74e58de",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/blob/392d176b5586f38d1e20e967ef3fc71db74e58de/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        16
+      ],
+      [
+        17
+      ],
+      [
+        20
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        21
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

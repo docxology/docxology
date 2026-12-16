@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-supply-chains.pdf",
+    "url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247896",
+    "bytes": 813359,
+    "sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86",
+    "concept_doi": "10.5281/zenodo.25247895",
+    "artifact_doi": "10.5281/zenodo.25247896",
+    "md5": "c8dd22fb3435c4b746718d93a2eb0512",
+    "pages": 22,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "6fff22607e0a126774dcce6c2ce7d1a69fa2223f7b6ed128e215a9e55e0e94ea",
+    "source_pdf_sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247896",
+    "record_id": "25247896",
+    "doi": "10.5281/zenodo.25247896",
+    "conceptdoi": "10.5281/zenodo.25247895",
+    "title": "The value of demand reports and substitution in inventory control",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-supply-chains.pdf",
+        "size": 813359,
+        "checksum": "md5:c8dd22fb3435c4b746718d93a2eb0512"
+      },
+      {
+        "key": "gnn-domain-supply-chains-v2026.12.16-source.zip",
+        "size": 7001288,
+        "checksum": "md5:4b6b0a3095dec0cf20cab3a247c12358"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:21:38Z",
+    "published_at": "2026-12-16T20:16:07.925459+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247895",
+        "doi": "10.5281/zenodo.25247895",
+        "state": "findable",
+        "title": "The value of demand reports and substitution in inventory control",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247896",
+        "doi": "10.5281/zenodo.25247896",
+        "state": "findable",
+        "title": "The value of demand reports and substitution in inventory control",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "The value of demand reports and substitution in inventory control",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247896",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+    "source_commit": "d18d9753c52a8fcc9b779232695b571dcf0938c7",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/blob/d18d9753c52a8fcc9b779232695b571dcf0938c7/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        12
+      ],
+      [
+        13
+      ],
+      [
+        16
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

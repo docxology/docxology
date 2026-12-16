@@ -1,0 +1,9 @@
+Social evidence in honeybee nest choice and adaptive foraging
+
+Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.
+
+Implication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-bees

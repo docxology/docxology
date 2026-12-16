@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Parsing and structured export, Model-kind type checking and validation, Kind-aware model rendering
-- Identifies findings: The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification., At the manuscript snapshot, the framework covers 32 exemplar specifications across nine model families and ten registered rendering backends., The manuscript reports profiled execution gaps for continuous and hierarchical models, and a deliberate render-only scope for structural models; it does not claim that every model executes on every backend.
+- Extracts methods: Bayesian updating, Model translation, Sensor selection
+- Identifies findings: In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty., In the detector example, silence after a scheduled measurement changes the estimate of the hidden state. Skipping the measurement leaves the estimate unchanged., For the two instruments in the example, taking one reading from each reveals more about the sign of the state once the noise correlation between repeated readings exceeds about 0.653.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR
@@ -46,6 +46,9 @@
 - [2018_WoodliceAndMen](../2018_WoodliceAndMen/)
 - [2020_BehaviorEngineering](../2020_BehaviorEngineering/)
 - [2021_ModelingConflict](../2021_ModelingConflict/)
+
+### Related Software
+- https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 
 ## Repository Context
 

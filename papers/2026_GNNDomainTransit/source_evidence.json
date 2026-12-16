@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-transit.pdf",
+    "url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247929",
+    "bytes": 875892,
+    "sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a",
+    "concept_doi": "10.5281/zenodo.25247928",
+    "artifact_doi": "10.5281/zenodo.25247929",
+    "md5": "e0fc71bd4c8924e22a61853251370994",
+    "pages": 28,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "222e249806ad24690155151d74aa6d96c818ab5f187f4844bb7cf30e359af63f",
+    "source_pdf_sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247929",
+    "record_id": "25247929",
+    "doi": "10.5281/zenodo.25247929",
+    "conceptdoi": "10.5281/zenodo.25247928",
+    "title": "Transfer protection and headway regulation in stochastic transit networks",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-transit.pdf",
+        "size": 875892,
+        "checksum": "md5:e0fc71bd4c8924e22a61853251370994"
+      },
+      {
+        "key": "gnn-domain-transit-v2026.12.16-source.zip",
+        "size": 6700825,
+        "checksum": "md5:63616048623bbadb78f6286f7c9c208d"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:22:01Z",
+    "published_at": "2026-12-16T20:16:57.897155+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247928",
+        "doi": "10.5281/zenodo.25247928",
+        "state": "findable",
+        "title": "Transfer protection and headway regulation in stochastic transit networks",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247929",
+        "doi": "10.5281/zenodo.25247929",
+        "state": "findable",
+        "title": "Transfer protection and headway regulation in stochastic transit networks",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Transfer protection and headway regulation in stochastic transit networks",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247929",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+    "source_commit": "6a69456680f5e0d57e19bf5adbe032735a0c87de",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/blob/6a69456680f5e0d57e19bf5adbe032735a0c87de/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        18
+      ],
+      [
+        18
+      ],
+      [
+        22
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        23
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

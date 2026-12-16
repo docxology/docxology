@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNBenchmarks/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNBenchmarks",
+    "pdf": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-benchmarks.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNBenchmarks/images/cover.webp",
+      "papers/2026_GNNBenchmarks/images/highlight-1.webp",
+      "papers/2026_GNNBenchmarks/images/highlight-2.webp",
+      "papers/2026_GNNBenchmarks/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Independent checks for generative models under changing observation laws",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNBenchmarks/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Independent checks for generative models under changing observation laws",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNBenchmarks/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of Independent checks for generative models under changing observation laws",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2026_GNNBenchmarks/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 22 of Independent checks for generative models under changing observation laws",
+        "caption": "Page screenshot · page 22",
+        "path": "papers/2026_GNNBenchmarks/images/highlight-3.webp",
+        "source_page": 22
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNBenchmarks/images/cover.webp": "Cover page of Independent checks for generative models under changing observation laws",
+      "papers/2026_GNNBenchmarks/images/highlight-1.webp": "Page 2 of Independent checks for generative models under changing observation laws",
+      "papers/2026_GNNBenchmarks/images/highlight-2.webp": "Page 11 of Independent checks for generative models under changing observation laws",
+      "papers/2026_GNNBenchmarks/images/highlight-3.webp": "Page 22 of Independent checks for generative models under changing observation laws"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Independent%20checks%20for%20generative%20models%20under%20changing%20observation%20laws%0A%0AAn%20independent%20benchmark%20reconstructs%20scores%20in%20twenty%20simulation%20studies%20and%20tests%20how%20a%20change%20in%20the%20reliability%20of%20report%20labels%20affects%20predictions.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNBenchmarks267.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNBenchmarks267.html",
+      "x": "https://twitter.com/intent/tweet?text=Independent%20checks%20for%20generative%20models%20under%20changing%20observation%20laws%0A%0AAn%20independent%20benchmark%20reconstructs%20scores%20in%20twenty%20simulation%20studies%20and%20tests%20how%20a%20change%20in%20the%20reliability%20of%20report%20labels%20affects%20predictions.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNBenchmarks267.html"
+    },
+    "platforms": {
+      "bluesky": "Independent checks for generative models under changing observation laws\n\nAn independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html",
+      "linkedin": "Independent checks for generative models under changing observation laws\n\nAn independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.\n\nImplication: Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+      "mastodon": "Independent checks for generative models under changing observation laws\n\nAn independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+      "x": "Independent checks for generative models under changing observation laws\n\nAn independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html"
+    },
+    "post": "Independent checks for generative models under changing observation laws\n\nAn independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.\n\nImplication: Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+    "short_post": "Independent checks for generative models under changing observation laws\n\nAn independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html",
+    "summary": "An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.",
+      "When flag reliability changed, using the original calibration increased average log loss by 0.04717 nats per decision relative to ignoring the flag (standard error 0.01829).",
+      "In the exploratory analysis, selected omissions could erase 47 of 50 strict leads while leaving at least one pair. In the other three comparisons every pair favored the same policy."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Score reconstruction — The checker recomputes each paired gain before rounding and tests whether records belong to the correct study, appear in the right order and retain the expected observations.",
+      "Report provenance — Four readers use the same two reports but differ in how they model copying and whether they trust the label that marks a copy.",
+      "Sensitivity to omissions — An exploratory analysis ranks contributions to a lead and finds how few selected pairs could erase it."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-benchmarks"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNBenchmarks267",
+    "doi": "10.5281/zenodo.25247819",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247819",
+    "domain_name": "Active Inference",
+    "num": 267,
+    "title": "Independent checks for generative models under changing observation laws",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainAstronomy/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainAstronomy",
+    "pdf": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-astronomy.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainAstronomy/images/cover.webp",
+      "papers/2026_GNNDomainAstronomy/images/highlight-1.webp",
+      "papers/2026_GNNDomainAstronomy/images/highlight-2.webp",
+      "papers/2026_GNNDomainAstronomy/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Transient follow-up and population inference under selective observation",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainAstronomy/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Transient follow-up and population inference under selective observation",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainAstronomy/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 11 of Transient follow-up and population inference under selective observation",
+        "caption": "Page screenshot · page 11",
+        "path": "papers/2026_GNNDomainAstronomy/images/highlight-2.webp",
+        "source_page": 11
+      },
+      {
+        "alt": "Page 22 of Transient follow-up and population inference under selective observation",
+        "caption": "Page screenshot · page 22",
+        "path": "papers/2026_GNNDomainAstronomy/images/highlight-3.webp",
+        "source_page": 22
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainAstronomy/images/cover.webp": "Cover page of Transient follow-up and population inference under selective observation",
+      "papers/2026_GNNDomainAstronomy/images/highlight-1.webp": "Page 2 of Transient follow-up and population inference under selective observation",
+      "papers/2026_GNNDomainAstronomy/images/highlight-2.webp": "Page 11 of Transient follow-up and population inference under selective observation",
+      "papers/2026_GNNDomainAstronomy/images/highlight-3.webp": "Page 22 of Transient follow-up and population inference under selective observation"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Transient%20follow-up%20and%20population%20inference%20under%20selective%20observation%0A%0ATwo%20simulated%20astronomy%20studies%20compare%20exposure%20schedules%20and%20measure%20how%20selective%20spectroscopy%20affects%20estimates%20of%20the%20fraction%20of%20rapidly%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainAstronomy269.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainAstronomy269.html",
+      "x": "https://twitter.com/intent/tweet?text=Transient%20follow-up%20and%20population%20inference%20under%20selective%20observation%0A%0ATwo%20simulated%20astronomy%20studies%20compare%20exposure%20schedules%20and%20measure%20how%20selective%20spectroscopy%20affects%20estimates%20of%20the%20fraction%20of%20rapidly%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainAstronomy269.html"
+    },
+    "platforms": {
+      "bluesky": "Transient follow-up and population inference under selective observation\n\nTwo simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html",
+      "linkedin": "Transient follow-up and population inference under selective observation\n\nTwo simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.\n\nImplication: Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+      "mastodon": "Transient follow-up and population inference under selective observation\n\nTwo simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+      "x": "Transient follow-up and population inference under selective observation\n\nTwo simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html"
+    },
+    "post": "Transient follow-up and population inference under selective observation\n\nTwo simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.\n\nImplication: Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+    "short_post": "Transient follow-up and population inference under selective observation\n\nTwo simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly…\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html",
+    "summary": "Two simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.",
+      "Correcting for selective follow-up reduced squared prevalence error by 0.006412 under stress (paired standard error 0.0009172).",
+      "The correction helped more when follow-up covered a larger share of faint events."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Telescope scheduling — A single telescope has four observing slots and two classification deadlines. The study compares contingent and rolling schedules on the same queues.",
+      "Selection correction — The analysis compares the fraction of rapid events among spectra with an estimate that divides each cell count by its inclusion probability.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-astronomy"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainAstronomy269",
+    "doi": "10.5281/zenodo.25247907",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247907",
+    "domain_name": "Active Inference",
+    "num": 269,
+    "title": "Transient follow-up and population inference under selective observation",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

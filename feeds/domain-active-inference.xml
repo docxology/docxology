@@ -4,9 +4,86 @@
     <title>Active Inference &amp; Free Energy Principle — RSS</title>
     <link>https://danielarifriedman.com/domain-active-inference.html</link>
     <description>Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-active-inference.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Experimental identification under incomplete compliance and confounding</title>
+      <link>https://doi.org/10.5281/zenodo.25247922</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247922</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Generalized_Notation_Notation (GNN)</title>
+      <link>https://doi.org/10.5281/zenodo.7803313</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.7803313</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Independent checks for generative models under changing observation laws</title>
+      <link>https://doi.org/10.5281/zenodo.25247819</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247819</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Replication design under cohort overlap and selective disclosure</title>
+      <link>https://doi.org/10.5281/zenodo.25247846</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247846</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Retrieval and temporal validity in a synthetic case-law archive</title>
+      <link>https://doi.org/10.5281/zenodo.25247935</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247935</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Stale diagnostics and dependency-aware maintenance of Lean proofs</title>
+      <link>https://doi.org/10.5281/zenodo.25247850</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247850</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>The value of demand reports and substitution in inventory control</title>
+      <link>https://doi.org/10.5281/zenodo.25247895</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247895</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Timing and tonal inference in changing musical ensembles</title>
+      <link>https://doi.org/10.5281/zenodo.25247866</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247866</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Transfer protection and headway regulation in stochastic transit networks</title>
+      <link>https://doi.org/10.5281/zenodo.25247928</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247928</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Transient follow-up and population inference under selective observation</title>
+      <link>https://doi.org/10.5281/zenodo.25247907</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247907</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>What a reproducible experiment can establish about independent evidence</title>
+      <link>https://doi.org/10.5281/zenodo.25247793</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247793</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
     <item>
       <title>Active Inference Skills</title>
       <link>https://doi.org/10.5281/zenodo.25216383</link>
@@ -138,83 +215,6 @@
       <link>https://danielarifriedman.com/videos/institute-xnS3NFee7JY.html</link>
       <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-xnS3NFee7JY.html</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Generalized_Notation_Notation (GNN)</title>
-      <link>https://doi.org/10.5281/zenodo.7803313</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.7803313</guid>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 10, Session 48) September 25, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-DVJKXtCx2Wo.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-DVJKXtCx2Wo.html</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>ActInf ModelStream 011.1: IWAI 2026 ~ Introduction to Active Inference (Arun Niranjan)</title>
-      <link>https://danielarifriedman.com/videos/institute-qqW975To1rk.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-qqW975To1rk.html</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 10, Session 47) September 22, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-GQYh03SoJ88.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-GQYh03SoJ88.html</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus</title>
-      <link>https://doi.org/10.5281/zenodo.21864003</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.21864003</guid>
-      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 10, Session 46) September 18, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-i5iMnVG17QU.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-i5iMnVG17QU.html</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>The Blue Line: A Stewardship Instrument for Maintained Commitments</title>
-      <link>https://doi.org/10.5281/zenodo.24069450</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24069450</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case</title>
-      <link>https://doi.org/10.5281/zenodo.19695259</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.19695259</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 10, Session 45) September 15, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-MJ30RKyTyMw.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-MJ30RKyTyMw.html</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 9, Session 44) September 11, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-teVT0s-rFbo.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-teVT0s-rFbo.html</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Fundamentals of Active Inference (Chapter 9, Session 43) September 8, 2026</title>
-      <link>https://danielarifriedman.com/videos/institute-GdnjIgX0ZN8.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-GdnjIgX0ZN8.html</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
       <description>Video — Active Inference Institute</description>
     </item>
   </channel>

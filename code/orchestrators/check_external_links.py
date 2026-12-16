@@ -9,6 +9,7 @@ without hammering external services with thousands of archive links.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -27,6 +28,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
+from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.report_paths import (  # noqa: E402
     dated_report_path,
     generated_timestamp,
@@ -299,7 +301,7 @@ def access_options(repo_root: Path) -> dict[str, dict[str, str]]:
 
 
 def access_body_error(url: str, body: bytes) -> str:
-    """Reject common soft blocks and confirm the identity of Crossref records."""
+    """Reject soft blocks, wrong Crossref records and altered archived results."""
     if not body.strip():
         return "Empty access alternative"
     if re.search(
@@ -309,6 +311,8 @@ def access_body_error(url: str, body: bytes) -> str:
         body[:131072], re.I,
     ):
         return "Access alternative returned a challenge or login page"
+    if url == europe_pmc.ARCHIVE and hashlib.sha256(body).hexdigest() != europe_pmc.ARCHIVE_SHA256:
+        return "Europe PMC dated inventory checksum mismatch"
     prefix = "https://api.crossref.org/works/"
     if url.startswith(prefix):
         try:

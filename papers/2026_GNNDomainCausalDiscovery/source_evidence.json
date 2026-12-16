@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-causal-discovery.pdf",
+    "url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247923",
+    "bytes": 865832,
+    "sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7",
+    "concept_doi": "10.5281/zenodo.25247922",
+    "artifact_doi": "10.5281/zenodo.25247923",
+    "md5": "422992f37ffc1cbe5e3bd2ce52a11146",
+    "pages": 22,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "3578c06b528352acd024a4a2d70d4b483d2d27c328db33ab61e9f07f61bb41d1",
+    "source_pdf_sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247923",
+    "record_id": "25247923",
+    "doi": "10.5281/zenodo.25247923",
+    "conceptdoi": "10.5281/zenodo.25247922",
+    "title": "Experimental identification under incomplete compliance and confounding",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-causal-discovery-v2026.12.16-source.zip",
+        "size": 6828951,
+        "checksum": "md5:65edb6a6c69b53689bf6e9fafdafdb56"
+      },
+      {
+        "key": "gnn-domain-causal-discovery.pdf",
+        "size": 865832,
+        "checksum": "md5:422992f37ffc1cbe5e3bd2ce52a11146"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:20:32Z",
+    "published_at": "2026-12-16T20:16:31.709766+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247922",
+        "doi": "10.5281/zenodo.25247922",
+        "state": "findable",
+        "title": "Experimental identification under incomplete compliance and confounding",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247923",
+        "doi": "10.5281/zenodo.25247923",
+        "state": "findable",
+        "title": "Experimental identification under incomplete compliance and confounding",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Experimental identification under incomplete compliance and confounding",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247923",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery",
+    "source_commit": "6ccdc8a5524216ef2c842bcf898ef94c5a37df51",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/blob/6ccdc8a5524216ef2c842bcf898ef94c5a37df51/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        12
+      ],
+      [
+        13
+      ],
+      [
+        16
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        17
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

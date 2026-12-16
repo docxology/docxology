@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-bees.pdf",
+    "url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247832",
+    "bytes": 811729,
+    "sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b",
+    "concept_doi": "10.5281/zenodo.25247831",
+    "artifact_doi": "10.5281/zenodo.25247832",
+    "md5": "a7bd63199dcc7bbf6c0604bead8c0724",
+    "pages": 27,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "6b27ffd0782d67459cd5faf07295953cceb31edef9866095723c1d93c15ed201",
+    "source_pdf_sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247832",
+    "record_id": "25247832",
+    "doi": "10.5281/zenodo.25247832",
+    "conceptdoi": "10.5281/zenodo.25247831",
+    "title": "Social evidence in honeybee nest choice and adaptive foraging",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-bees.pdf",
+        "size": 811729,
+        "checksum": "md5:a7bd63199dcc7bbf6c0604bead8c0724"
+      },
+      {
+        "key": "gnn-domain-bees-v2026.12.16-source.zip",
+        "size": 6019814,
+        "checksum": "md5:e7f54cdf31bc09c6b2df8b3eb921bca2"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:19:52Z",
+    "published_at": "2026-12-16T20:12:17.648036+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247831",
+        "doi": "10.5281/zenodo.25247831",
+        "state": "findable",
+        "title": "Social evidence in honeybee nest choice and adaptive foraging",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247832",
+        "doi": "10.5281/zenodo.25247832",
+        "state": "findable",
+        "title": "Social evidence in honeybee nest choice and adaptive foraging",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Social evidence in honeybee nest choice and adaptive foraging",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247832",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+    "source_commit": "7a592ed1617d045438944a8e065530de9ef71d5f",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/blob/7a592ed1617d045438944a8e065530de9ef71d5f/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        17
+      ],
+      [
+        18
+      ],
+      [
+        21
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

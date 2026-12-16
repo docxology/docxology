@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-benchmarks.pdf",
+    "url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247820",
+    "bytes": 723156,
+    "sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf",
+    "concept_doi": "10.5281/zenodo.25247819",
+    "artifact_doi": "10.5281/zenodo.25247820",
+    "md5": "e1a7252c6a6db0b3aea3c6f1304bc99b",
+    "pages": 22,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "a2da83f3047e4b66aace2820676cfd9cd205c2e98ad87c903ed51a0febe0dfbd",
+    "source_pdf_sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247820",
+    "record_id": "25247820",
+    "doi": "10.5281/zenodo.25247820",
+    "conceptdoi": "10.5281/zenodo.25247819",
+    "title": "Independent checks for generative models under changing observation laws",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-benchmarks.pdf",
+        "size": 723156,
+        "checksum": "md5:e1a7252c6a6db0b3aea3c6f1304bc99b"
+      },
+      {
+        "key": "gnn-benchmarks-v2026.12.16-source.zip",
+        "size": 4374933,
+        "checksum": "md5:c3fb5bc50ba9cff5e61a5a5d708c12e5"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:19:08Z",
+    "published_at": "2026-12-16T20:11:52.467108+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247819",
+        "doi": "10.5281/zenodo.25247819",
+        "state": "findable",
+        "title": "Independent checks for generative models under changing observation laws",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247820",
+        "doi": "10.5281/zenodo.25247820",
+        "state": "findable",
+        "title": "Independent checks for generative models under changing observation laws",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Independent checks for generative models under changing observation laws",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247820",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks",
+    "source_commit": "26f8bb40d2a059611db8b92dd216b9a39875fc8e",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/blob/26f8bb40d2a059611db8b92dd216b9a39875fc8e/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        17
+      ],
+      [
+        7
+      ],
+      [
+        19
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        17
+      ],
+      [
+        11
+      ],
+      [
+        19
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

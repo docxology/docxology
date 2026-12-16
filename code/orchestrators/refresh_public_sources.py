@@ -18,6 +18,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
@@ -27,6 +28,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
+from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.report_paths import source_commit, source_worktree_state  # noqa: E402
 
 ORCID = "0000-0001-6232-9096"
@@ -70,7 +72,7 @@ def expected_check_labels() -> tuple[str, ...]:
         "GitHub user ActiveInferenceInstitute",
         "ORCID work groups",
         "PubMed exact author records",
-        "Europe PMC exact author records",
+        europe_pmc.LABEL,
         "Crossref ORCID DOI records",
         "Zenodo exact-name creator records",
         "Zenodo ORCID-linked records",
@@ -105,7 +107,12 @@ def _backoff_delay(attempt: int, retry_after: str | None = None) -> float:
 
 
 def fetch_json(
-    url: str, *, accept: str = "application/json", timeout: int = 30, retries: int = 2
+    url: str,
+    *,
+    accept: str = "application/json",
+    timeout: int = 30,
+    retries: int = 2,
+    final_retry: Callable[[urllib.request.Request, Exception], urllib.request.Request] | None = None,
 ) -> dict[str, Any]:
     """GET `url` as JSON with a bounded retry budget (`retries` extra attempts).
 
@@ -117,7 +124,9 @@ def fetch_json(
       * HTTP 429, 502, 503 and 504 (`RETRYABLE_HTTP_STATUS`): rate limiting and
         gateway/proxy hiccups.
     Never retried: any other HTTP status (a 403 or 404 is a verdict, not a flaky
-    link). The last error is re-raised once the budget is spent.
+    link). A provider can use an equivalent request for the final connection or
+    gateway retry within this budget. Rate limits keep the original request.
+    The last error is re-raised once the budget is spent.
     """
     headers = {
         "Accept": accept,
@@ -140,12 +149,16 @@ def fetch_json(
             retry_after = (
                 exc.headers.get("Retry-After") if exc.headers is not None else None
             )
+            if final_retry and attempt + 1 == retries and exc.code != 429:
+                req = final_retry(req, exc)
             time.sleep(_backoff_delay(attempt, retry_after))
-        except TRANSIENT_ERRORS:
+        except TRANSIENT_ERRORS as exc:
             # Proxies and CDNs reset or truncate connections intermittently; a missed
             # check would otherwise vanish from `facts` and read as false drift.
             if attempt >= retries:
                 raise
+            if final_retry and attempt + 1 == retries:
+                req = final_retry(req, exc)
             time.sleep(_backoff_delay(attempt))
     raise RuntimeError("unreachable retry loop")
 
@@ -226,19 +239,7 @@ def pubmed_exact_author() -> dict[str, Any]:
 
 
 def europe_pmc_exact_author() -> dict[str, Any]:
-    query = urllib.parse.urlencode(
-        {
-            "query": 'AUTH:"Daniel Ari Friedman"',
-            "format": "json",
-            "pageSize": 1,
-        }
-    )
-    url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{query}"
-    return safe_fetch(
-        "Europe PMC exact author records",
-        url,
-        lambda data: {"hit_count": data.get("hitCount")},
-    )
+    return europe_pmc.author_search(fetch_json)
 
 
 def orcid_works() -> dict[str, Any]:

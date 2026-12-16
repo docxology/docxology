@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainBees/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainBees",
+    "pdf": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-bees.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainBees/images/cover.webp",
+      "papers/2026_GNNDomainBees/images/highlight-1.webp",
+      "papers/2026_GNNDomainBees/images/highlight-2.webp",
+      "papers/2026_GNNDomainBees/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Social evidence in honeybee nest choice and adaptive foraging",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainBees/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Social evidence in honeybee nest choice and adaptive foraging",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainBees/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 14 of Social evidence in honeybee nest choice and adaptive foraging",
+        "caption": "Page screenshot · page 14",
+        "path": "papers/2026_GNNDomainBees/images/highlight-2.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Page 27 of Social evidence in honeybee nest choice and adaptive foraging",
+        "caption": "Page screenshot · page 27",
+        "path": "papers/2026_GNNDomainBees/images/highlight-3.webp",
+        "source_page": 27
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainBees/images/cover.webp": "Cover page of Social evidence in honeybee nest choice and adaptive foraging",
+      "papers/2026_GNNDomainBees/images/highlight-1.webp": "Page 2 of Social evidence in honeybee nest choice and adaptive foraging",
+      "papers/2026_GNNDomainBees/images/highlight-2.webp": "Page 14 of Social evidence in honeybee nest choice and adaptive foraging",
+      "papers/2026_GNNDomainBees/images/highlight-3.webp": "Page 27 of Social evidence in honeybee nest choice and adaptive foraging"
+    },
+    "hashtags": [
+      "#Entomology",
+      "#GeneralizedNotationNotation",
+      "#ActiveInference",
+      "#Reproducibility"
+    ],
+    "implications": "Implication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Social%20evidence%20in%20honeybee%20nest%20choice%20and%20adaptive%20foraging%0A%0ASimulated%20honeybee%20colonies%20count%20independent%20nest%20inspections%20and%20give%20recent%20foraging%20reports%20more%20weight%20when%20food%20sources%20change.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainBees270.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainBees270.html",
+      "x": "https://twitter.com/intent/tweet?text=Social%20evidence%20in%20honeybee%20nest%20choice%20and%20adaptive%20foraging%0A%0ASimulated%20honeybee%20colonies%20count%20independent%20nest%20inspections%20and%20give%20recent%20foraging%20reports%20more%20weight%20when%20food%20sources%20change.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainBees270.html"
+    },
+    "platforms": {
+      "bluesky": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html",
+      "linkedin": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nImplication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+      "mastodon": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+      "x": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html"
+    },
+    "post": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nImplication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+    "short_post": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html",
+    "summary": "Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change."
+  },
+  "structured": {
+    "domain_name": "Entomology",
+    "findings": [
+      "Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).",
+      "Giving recent foraging returns greater weight saved 0.4573 nectar units per interval under stress (paired standard error 0.01499).",
+      "More frequent sampling partly restored the benefit of discounting older returns."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Nest inspection counts — One rule averages every report. The other groups reports by the inspection that produced them before estimating site quality.",
+      "Foraging memory — The model compares cumulative returns with a rule that discounts older returns. The outcome is nectar forgone per interval.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-bees"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainBees270",
+    "doi": "10.5281/zenodo.25247831",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247831",
+    "domain_name": "Entomology",
+    "num": 270,
+    "title": "Social evidence in honeybee nest choice and adaptive foraging",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

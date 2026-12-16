@@ -91,6 +91,8 @@ def test_parallel_refresh_output_identical_to_sequential(monkeypatch):
             "message": {"total-results": 3},
             "esearchresult": {"count": "2", "idlist": ["1", "2"]},
             "hitCount": 7,
+            "request": {"queryString": 'AUTH:"Daniel Ari Friedman"'},
+            "resultList": {"result": [{"id": "1", "source": "MED", "title": "T"}]},
             "group": [{"g": 1}, {"g": 2}],
             "hits": {
                 "total": {"value": 9},
@@ -1016,3 +1018,77 @@ def test_main_check_offline(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(inv, "REPO_ROOT", tmp_path)
     monkeypatch.setattr(sys, "argv", ["prog", "--check"])
     inv.main()
+
+
+def _europe_page() -> dict:
+    return {
+        "request": {"queryString": 'AUTH:"Daniel Ari Friedman"'},
+        "hitCount": 1,
+        "resultList": {"result": [{"source": "PPR", "id": "PPR1", "title": "Study"}]},
+    }
+
+
+@pytest.mark.parametrize("query", [rps.europe_pmc_exact_author, inv.europe_pmc_exact_author])
+def test_europe_pmc_uses_ebi_form_with_same_author_on_last_retry(query, monkeypatch):
+    requests = []
+    sleeps = []
+
+    def fetch(req, timeout):
+        requests.append(req)
+        if len(requests) == 1:
+            raise TimeoutError("connection timed out")
+        if len(requests) == 2:
+            raise _http_error(503)
+        return _FakeResponse(json.dumps(_europe_page()).encode())
+
+    monkeypatch.setattr(urllib.request, "urlopen", fetch)
+    monkeypatch.setattr(rps.time, "sleep", sleeps.append)
+    row = query()
+    assert row["ok"] and sleeps == [2.0, 4.0]
+    assert [r.get_method() for r in requests] == ["GET", "GET", "POST"]
+    assert requests[-1].full_url == "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST"
+    assert requests[-1].data.decode() == urllib.parse.urlparse(row["url"]).query
+    assert urllib.parse.parse_qs(requests[-1].data.decode())["query"] == ['AUTH:"Daniel Ari Friedman"']
+    assert row["fallback"]["method"] == "POST" and "503" in row["fallback"]["get_error"]
+    if query is inv.europe_pmc_exact_author:
+        assert row["items"][0]["title"] == "Study"
+    else:
+        assert row["result"] == {"hit_count": 1}
+
+
+@pytest.mark.parametrize("query", [rps.europe_pmc_exact_author, inv.europe_pmc_exact_author])
+@pytest.mark.parametrize("code,attempts", [(403, 1), (429, 3), (503, 3)])
+def test_europe_pmc_never_certifies_archived_data_as_live(query, code, attempts, monkeypatch):
+    calls, sleeps = _script_transport(monkeypatch, [_http_error(code) for _ in range(3)])
+    row = query()
+    assert not row["ok"] and str(code) in row["error"]
+    assert "result" not in row and not row.get("items")
+    assert len(calls) == attempts and len(sleeps) == attempts - 1
+    assert all(url.startswith("https://www.ebi.ac.uk/europepmc/") for url in calls)
+    assert ("fallback" in row) == (code == 503)
+
+
+@pytest.mark.parametrize(
+    "patch",
+    [
+        {"errCode": 503},
+        {"request": {"queryString": "other author"}},
+        {"hitCount": True},
+        {"hitCount": -1},
+        {"resultList": {"result": []}},
+        {"resultList": {"result": [{}]}},
+    ],
+)
+def test_europe_pmc_rejects_invalid_successes(patch, monkeypatch):
+    _script_transport(monkeypatch, [_FakeResponse(json.dumps(_europe_page() | patch).encode())])
+    row = rps.europe_pmc_exact_author()
+    assert not row["ok"] and "result" not in row
+
+
+def test_europe_pmc_inventory_rejects_truncation_and_duplicates(monkeypatch):
+    data = _europe_page() | {"hitCount": 2}
+    duplicate = data | {"resultList": {"result": data["resultList"]["result"] * 2}}
+    _script_transport(monkeypatch, [_FakeResponse(json.dumps(d).encode()) for d in (data, duplicate)])
+    for expected in ("Incomplete", "Duplicate"):
+        row = inv.europe_pmc_exact_author()
+        assert not row["ok"] and row["items"] == [] and expected in row["error"]

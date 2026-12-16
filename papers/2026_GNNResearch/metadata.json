@@ -1,0 +1,127 @@
+{
+  "title": "What a reproducible experiment can establish about independent evidence",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247793",
+  "zenodo_record": "https://zenodo.org/records/25247794",
+  "record_id": "25247794",
+  "artifact_doi": "10.5281/zenodo.25247794",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247794",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.",
+  "abstract": "The author models research histories in which two calculations can share an undisclosed input. Tracing recorded dependencies caught more errors than checking the final records alone, but concealed links still escaped detection. Across twenty studies in ten domains, the author also compared policies in matched simulations and found that equal scores often hid different recorded outputs.",
+  "pages": 21,
+  "methods": [
+    {
+      "name": "Research histories",
+      "description": "The simulator creates both independent calculations and cases where a calculation reuses an input or answer. The audit sees only the links that appear in the record.",
+      "evidence": "The dependence is either an input shared by both methods or direct reuse of the result. In the held-out setting three in four dependent histories conceal the link."
+    },
+    {
+      "name": "Dependency audit",
+      "description": "The study compares checking agreement alone, verifying final records and tracing both calculations back to their inputs.",
+      "evidence": "The simplest gate accepts equality. The next checks terminal pins and distinct identities. The third walks both dependency paths, rejects missing or cyclic ancestry and requires separate calculations rooted in the allowed design."
+    },
+    {
+      "name": "Registered replication",
+      "description": "Each study uses 512 new labels. Each label links two simulation settings and a diagnostic that restores one parameter under stress.",
+      "evidence": "After preserving the earlier simulations and their validation sample, we registered a replication using 512 fresh labels per study. Each label defined a mechanism setting, a stress setting and a diagnostic that restored one parameter under stress."
+    }
+  ],
+  "key_findings": [
+    "Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.",
+    "Six of forty simulation settings produced only ties. Recorded outputs differed in 2,340 of the 7,918 pairs with equal scores.",
+    "Restoring one parameter changed the sign of the estimated advantage in four studies."
+  ],
+  "key_findings_evidence": [
+    "The transition from pins to ancestry corrected 17 decisions, left 111 unchanged and worsened none. The mean paired difference was −0.13281 with standard error 0.03011 errors per audit. All 65 remaining errors involved a concealed dependency.",
+    "Six of the forty mechanism and stress settings produced only ties. Of 7,918 equal scores, 2,340 concealed differences in the recorded outputs.",
+    "Restoring one factor reversed the sign of the estimated stress gain in 4 studies."
+  ],
+  "doi": "10.5281/zenodo.25247793",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-research",
+  "pdf_sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The simulated rate of hidden dependencies was chosen for the experiment. The count of reversals gives equal weight to small, uncertain differences and larger changes.",
+    "source_pdf_sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b",
+    "source_text_sha256": "2f49c5062be17ab19856011e17d59a8a55f100febeb8d2e30758afb368b6d6ca",
+    "selected_record_id": "25247794"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNResearch/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-research-v2026.12.16-source.zip",
+      "size_bytes": 4471112,
+      "checksum": "md5:80e19368abd1a1cb3bf9ddaf389187a7",
+      "download_url": "https://zenodo.org/api/records/25247794/files/gnn-research-v2026.12.16-source.zip/content"
+    },
+    {
+      "name": "gnn-research.pdf",
+      "size_bytes": 688537,
+      "checksum": "md5:593dde2a08e5f1a2ef40a1f3e3a0d75e",
+      "download_url": "https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-research"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-research/tree/5505517a0ff1fe2e6bf9fb262ba8718fd70c9d05"
+    }
+  ],
+  "checked_at": "2026-12-16T22:22:11Z",
+  "remote_primary_pdf": {
+    "name": "gnn-research.pdf",
+    "url": "https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247794",
+    "bytes": 688537,
+    "sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b"
+  },
+  "document_title": "What a reproducible experiment can establish about independent evidence",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-research"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-research.pdf"
+}

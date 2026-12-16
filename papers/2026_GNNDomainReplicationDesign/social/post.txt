@@ -1,0 +1,9 @@
+Replication design under cohort overlap and selective disclosure
+
+Two simulations test the value of learning about shared cohorts before funding a replication and accounting for registered sites that never report.
+
+Implication: All 512 funding comparisons tied under stress, including when the audit arrived sooner.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design

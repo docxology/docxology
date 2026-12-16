@@ -1,0 +1,9 @@
+The value of demand reports and substitution in inventory control
+
+Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.
+
+Implication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains

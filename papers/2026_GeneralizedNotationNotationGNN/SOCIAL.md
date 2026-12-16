@@ -4,16 +4,16 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html) | [PDF](https://docxology.github.io/media/papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v3.6.0.pdf) | [Code](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) | [DOI](https://doi.org/10.5281/zenodo.7803313) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html) | [PDF](https://danielarifriedman.com/papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v2026.12.16.pdf) | [Code](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) | [DOI](https://doi.org/10.5281/zenodo.7803313) |
 
 ## Post
 
 ```text
 Generalized_Notation_Notation (GNN)
 
-Active Inference offers a unifying account of perception, learning, and action under the free energy principle, yet the generative models at its core are still communicated ad hoc: scattered across prose descriptions, bespoke notebooks, and framework-specific code that rarely agree. This fragmentation makes published models hard to reproduce, compare, or port between tools, and it raises the barrier for newcomers learning the formalism. GeneralizedNotationNotation (GNN) addresses this gap with a standardized, human- and machine-readable text language for specifying Active Inference generative models, paired with a 25-step processing pipeline that transforms a single specification into validation, visualization, simulation, and analysis artifacts.
+A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a precise record of what changes over time, what the instrument measures and what the analyst conditions on.
 
-Implication: The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.
+Implication: In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.
 
 Paper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
 
@@ -24,15 +24,15 @@ Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 
 - `papers/2026_GeneralizedNotationNotationGNN/images/cover.webp` — Cover page of Generalized_Notation_Notation (GNN)
 - `papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp` — Page 2 of Generalized_Notation_Notation (GNN)
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page 15 of Generalized_Notation_Notation (GNN)
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page 30 of Generalized_Notation_Notation (GNN)
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page 25 of Generalized_Notation_Notation (GNN)
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page 50 of Generalized_Notation_Notation (GNN)
 
 ## Images
 
 - `papers/2026_GeneralizedNotationNotationGNN/images/cover.webp` — Cover page
 - `papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page screenshot · page 15
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page screenshot · page 30
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page screenshot · page 25
+- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page screenshot · page 50
 
 ## Structured
 
@@ -41,6 +41,6 @@ Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | active inference; generative models; cognitive modeling; notation system; reproducibility; computational neuroscience; bayesian inference; standards; gnn; python |
-| Findings | The manuscript presents the Triple Play as text, graphical, and executable views derived from a shared model specification.; At the manuscript snapshot, the framework covers 32 exemplar specifications across nine model families and ten registered rendering backends.; The manuscript reports profiled execution gaps for continuous and hierarchical models, and a deliberate render-only scope for structural models; it does not claim that every model executes on every backend.; The manuscript specifies reproducible validation commands and explicitly avoids asserting a fixed passing-check count.; The manuscript describes long-running orchestration contracts that generate, validate, and replay data without mutating live infrastructure. |
-| Methods | Parsing and structured export — Parses plain-text model specifications into an internal representation and structured export formats, retaining declared model vocabulary.; Model-kind type checking and validation — Checks state spaces, observation modalities, control factors, matrix dimensions, and kind-specific shape contracts before code generation.; Kind-aware model rendering — Carries structurally determined model kinds into rendering and execution, recording which backends can handle each kind and which report it unsupported.; Semantic fidelity and cross-framework gates — Provides reproducible commands for testing semantic preservation in round trips and comparing generated model structure across backend implementations. |
-| Related software | — |
+| Findings | In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.; In the detector example, silence after a scheduled measurement changes the estimate of the hidden state. Skipping the measurement leaves the estimate unchanged.; For the two instruments in the example, taking one reading from each reveals more about the sign of the state once the noise correlation between repeated readings exceeds about 0.653.; After an alarm followed by silence, the continuous model favors the reliable bypass. The sign model favors the ordinary link despite assigning the same probability to those reports.; Support across the 12 registered simulation backends varies by model family. Registration alone cannot establish that a particular model ran. |
+| Methods | Bayesian updating — The paper derives how a binary sensor and a damped oscillator update beliefs about hidden states.; Model translation — The parser converts each text specification into a common representation for export.; Sensor selection — The analysis compares two readings from one instrument with a reading from each of two instruments. Each plan fixes both choices in advance.; Forecast comparison — The author compares a continuous signal model with a simpler model that tracks only its sign.; Reproducibility checks — The paper specifies which inputs, software versions and run records a reader needs to reproduce a result. |
+| Related software | ActiveInferenceInstitute/Generalized_Notation_Notation |

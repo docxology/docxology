@@ -1,0 +1,127 @@
+{
+  "title": "Replication design under cohort overlap and selective disclosure",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247846",
+  "zenodo_record": "https://zenodo.org/records/25247847",
+  "record_id": "25247847",
+  "artifact_doi": "10.5281/zenodo.25247847",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247847",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Two simulations test the value of learning about shared cohorts before funding a replication and accounting for registered sites that never report.",
+  "abstract": "An overlap audit can reveal whether a proposed replication would share a source of error with an earlier study. The simulated funding policies tied under stress, even with faster audits. In a second study, modeling missing reports helped when sites rarely disclosed negative results. That advantage reversed when disclosure improved but the model kept its earlier assumptions.",
+  "pages": 27,
+  "methods": [
+    {
+      "name": "Overlap audit",
+      "description": "The model weighs the cost and delay of a perfect overlap audit against the expected value of funding a report or stopping.",
+      "evidence": "Matched worlds vary overlap prevalence and price. A delay that consumes the deadline prevents an audit from informing replication. The conditional option should be valuable when the preferred source differs across overlap states and the audit remains affordable and timely."
+    },
+    {
+      "name": "Selective disclosure",
+      "description": "Both policies receive the same registry and reported outcomes. One also uses site disclosure rates to interpret missing results.",
+      "evidence": "This experiment compares decision policies that condition on the pattern of disclosure or analyze only the reports that arrive. Both policies use the same site registry and binary outcomes, so the contrast depends on how missingness enters the likelihood."
+    },
+    {
+      "name": "Paired replication",
+      "description": "The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs.",
+      "evidence": "We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value."
+    }
+  ],
+  "key_findings": [
+    "All 512 funding comparisons tied under stress, including when the audit arrived sooner.",
+    "When sites rarely disclosed negative results, modeling selective disclosure gained 0.4504 utility units per multisite replication (paired standard error 0.02791).",
+    "When sites disclosed more negative results, retaining the old reporting assumptions reversed the estimated advantage."
+  ],
+  "key_findings_evidence": [
+    "Under stress, every funding comparison tied even when the audit arrived sooner.",
+    "Accounting for selective disclosure gained 0.4504 utility units per multisite replication (paired standard error 0.02791) when negative results were scarce.",
+    "When negative results became easier to observe, the same model retained its earlier assumptions and the estimated advantage changed sign."
+  ],
+  "doi": "10.5281/zenodo.25247846",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-replication-design",
+  "pdf_sha256": "112d9a7d6286af6e5ae03b6eea895acaa553a34572e4e61626404cfdba1ad913",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The funding and registry tasks use synthetic cohorts and specified disclosure rates. A real registry would require evidence about how reporting depends on the outcome.",
+    "source_pdf_sha256": "112d9a7d6286af6e5ae03b6eea895acaa553a34572e4e61626404cfdba1ad913",
+    "source_text_sha256": "5e0fa4a3562de90f191dd3c6c0a3da67330b9f35f286e61c91a1bff63c9ef6b0",
+    "selected_record_id": "25247847"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNDomainReplicationDesign/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-domain-replication-design-v2026.12.16-source.zip",
+      "size_bytes": 5841342,
+      "checksum": "md5:18008aef464d9e59963e171a3b29c6a7",
+      "download_url": "https://zenodo.org/api/records/25247847/files/gnn-domain-replication-design-v2026.12.16-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-replication-design.pdf",
+      "size_bytes": 875107,
+      "checksum": "md5:67ab4ceb804582e3baafc993ae3e0fe1",
+      "download_url": "https://zenodo.org/api/records/25247847/files/gnn-domain-replication-design.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/tree/570b0ccb4d943c5b25a497e3cde8f9a3f093edcf"
+    }
+  ],
+  "checked_at": "2026-12-16T22:21:25Z",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-replication-design.pdf",
+    "url": "https://zenodo.org/api/records/25247847/files/gnn-domain-replication-design.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247847",
+    "bytes": 875107,
+    "sha256": "112d9a7d6286af6e5ae03b6eea895acaa553a34572e4e61626404cfdba1ad913"
+  },
+  "document_title": "Replication design under cohort overlap and selective disclosure",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-replication-design"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-domain-replication-design.pdf"
+}

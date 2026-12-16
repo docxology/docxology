@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
-type: article
+message: "Cite the GNN software archive with the concept DOI below. The version DOI identifies this release."
+type: software
 title: "Generalized_Notation_Notation (GNN)"
-version: "v3.6.0"
-date-released: 2026-09-27
+version: "v2026.12.16"
+date-released: 2026-12-16
 doi: 10.5281/zenodo.7803313
 url: "https://doi.org/10.5281/zenodo.7803313"
-repository-code: "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/tree/v3.6.0"
+repository-code: "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/tree/v2026.12.16"
 authors:
   - family-names: "Friedman"
     given-names: "Daniel Ari"
@@ -19,11 +19,11 @@ identifiers:
     value: "https://doi.org/10.5281/zenodo.7803313"
     description: "Canonical citation DOI resolver"
   - type: doi
-    value: "10.5281/zenodo.22985529"
+    value: "10.5281/zenodo.25306355"
     description: "Version/download DOI (Zenodo artifact)"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.22985529"
+    value: "https://doi.org/10.5281/zenodo.25306355"
     description: "Version/download DOI resolver (Zenodo artifact)"
   - type: url
-    value: "https://zenodo.org/records/22985529"
+    value: "https://zenodo.org/records/25306355"
     description: "Version/download landing page (Zenodo artifact)"

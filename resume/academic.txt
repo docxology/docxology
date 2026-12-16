@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-16T19:47:29Z
+Generated: 2026-12-16T23:14:36Z
 
-Current public metrics: 261 curated works; 252 cataloged software repositories (190 owned + 62 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 78 AII public repositories (271 primary, 10 forks).
+Current public metrics: 273 curated works; 264 cataloged software repositories (190 owned + 74 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 78 AII public repositories (271 primary, 10 forks).
 
 SUMMARY
 -------
@@ -137,7 +137,7 @@ AWARDS AND FELLOWSHIPS
   - Drosophila research, $2,500.
   - Sources: UC Davis Undergraduate Research Center: https://urc.ucdavis.edu/puf
 
-WORKS AND PUBLICATIONS (261)
+WORKS AND PUBLICATIONS (273)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
@@ -400,8 +400,20 @@ WORKS AND PUBLICATIONS (261)
 [263] 2026 | Paper | Active Inference Skills | Zenodo | 10.5281/zenodo.25216383
 [264] 2026 | Report | Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes | Zenodo | 10.5281/zenodo.25219739
 [265] 2026 | Paper | FourCast — What a cut can tell us about a live stream | Zenodo (working paper) | 10.5281/zenodo.25259002
+[266] 2026 | Paper | What a reproducible experiment can establish about independent evidence | Zenodo (preprint) | 10.5281/zenodo.25247793
+[267] 2026 | Paper | Independent checks for generative models under changing observation laws | Zenodo (preprint) | 10.5281/zenodo.25247819
+[268] 2026 | Paper | Contact reliability and adaptive allocation in simulated ant colonies | Zenodo (preprint) | 10.5281/zenodo.25247914
+[269] 2026 | Paper | Transient follow-up and population inference under selective observation | Zenodo (preprint) | 10.5281/zenodo.25247907
+[270] 2026 | Paper | Social evidence in honeybee nest choice and adaptive foraging | Zenodo (preprint) | 10.5281/zenodo.25247831
+[271] 2026 | Paper | Retrieval and temporal validity in a synthetic case-law archive | Zenodo (preprint) | 10.5281/zenodo.25247935
+[272] 2026 | Paper | Experimental identification under incomplete compliance and confounding | Zenodo (preprint) | 10.5281/zenodo.25247922
+[273] 2026 | Paper | Timing and tonal inference in changing musical ensembles | Zenodo (preprint) | 10.5281/zenodo.25247866
+[274] 2026 | Paper | Stale diagnostics and dependency-aware maintenance of Lean proofs | Zenodo (preprint) | 10.5281/zenodo.25247850
+[275] 2026 | Paper | Replication design under cohort overlap and selective disclosure | Zenodo (preprint) | 10.5281/zenodo.25247846
+[276] 2026 | Paper | The value of demand reports and substitution in inventory control | Zenodo (preprint) | 10.5281/zenodo.25247895
+[277] 2026 | Paper | Transfer protection and headway regulation in stochastic transit networks | Zenodo (preprint) | 10.5281/zenodo.25247928
 
-SOFTWARE (145)
+SOFTWARE (158)
 --------------
 docxology/inference-coop-study | Python | https://github.com/docxology/inference-coop-study | Compare prices and performance for the same open-weight models across Inference Cooperative and OpenRouter. · Citation DOI · Release v2026.12.14 | paper: papers/2026_InferenceCooperative/ | zenodo: https://doi.org/10.5281/zenodo.25219739
 docxology/fourcast | Python | https://github.com/docxology/fourcast | FourCast lets OBS Studio users plan a show, rehearse in a browser, cue scenes, and keep a chapter log locally. · Citation DOI · Manuscript version 0.7.0 | paper: papers/2026_FourCast/ | zenodo: https://doi.org/10.5281/zenodo.25259002
@@ -519,7 +531,19 @@ docxology/copper_line | Python | https://github.com/docxology/copper_line | Decl
 docxology/iron_line | Python | https://github.com/docxology/iron_line | Scenario-bound comparison of recorded recovery exercises with declared targets, retaining contrary and incomplete records · Citation DOI · Release v0.2.1 | paper: papers/2026_IronLine/ | zenodo: https://doi.org/10.5281/zenodo.25069692
 docxology/violet_line_public | Python | https://github.com/docxology/violet_line_public | Reviewer for dated affected-party consent dossiers, retaining statements, refusals, and withdrawals as evidence · Citation DOI · Manuscript version 0.5.0 · Release v0.5.0 | paper: papers/2026_VioletLine/ | zenodo: https://doi.org/10.5281/zenodo.22833487
 ActiveInferenceInstitute/ActiveInferenceJournal | HTML | https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal | Content hub for the Active Inference Journal — 500+ video transcripts, stream archives, and multimedia publishing infrastructure for the Institute's primary educational output · Software DOI · Site · Software DOI · GitHub release v2.0.0 | zenodo: https://doi.org/10.5281/zenodo.21074926
-ActiveInferenceInstitute/Generalized_Notation_Notation | Python | https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation | GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 2026.12.12 · GitHub release v2026.12.12 · Earlier software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive | paper: papers/2026_GeneralizedNotationNotationGNN/ | zenodo: https://doi.org/10.5281/zenodo.7803313
+ActiveInferenceInstitute/Generalized_Notation_Notation | Python | https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation | GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 2026.12.16 · GitHub release v2026.12.16 · Earlier software version 2026.12.12 · GitHub release v2026.12.12 · Earlier software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive | paper: papers/2026_GeneralizedNotationNotationGNN/ | zenodo: https://doi.org/10.5281/zenodo.7803313
+ActiveInferenceInstitute/gnn-research | Python | https://github.com/ActiveInferenceInstitute/gnn-research | Coordinates twenty paired simulation studies and tests whether an audit can detect when two calculations share an input. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNResearch/ | zenodo: https://doi.org/10.5281/zenodo.25247793
+ActiveInferenceInstitute/gnn-benchmarks | Python | https://github.com/ActiveInferenceInstitute/gnn-benchmarks | Reconstructs paired scores from twenty studies and tests predictions under changing rates of copied, missing and mislabeled reports. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNBenchmarks/ | zenodo: https://doi.org/10.5281/zenodo.25247819
+ActiveInferenceInstitute/gnn-domain-ants | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-ants | Simulates worker allocation and route choice in ant colonies and compares the costs of acting on unreliable signals. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainAnts/ | zenodo: https://doi.org/10.5281/zenodo.25247914
+ActiveInferenceInstitute/gnn-domain-astronomy | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy | Models transient observation queues and selective spectroscopy to compare scheduling policies and survey estimates. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainAstronomy/ | zenodo: https://doi.org/10.5281/zenodo.25247907
+ActiveInferenceInstitute/gnn-domain-bees | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-bees | Compares recruitment rules in simulated honeybee nest selection and foraging under changing patch values. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainBees/ | zenodo: https://doi.org/10.5281/zenodo.25247831
+ActiveInferenceInstitute/gnn-domain-case-law | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-case-law | Generates dated fictional opinions, queries and updates to test retrieval and historical validity under incomplete disclosure. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainCaseLaw/ | zenodo: https://doi.org/10.5281/zenodo.25247935
+ActiveInferenceInstitute/gnn-domain-causal-discovery | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery | Simulates incomplete interventions and randomized encouragement to evaluate graph selection and effect estimation. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainCausalDiscovery/ | zenodo: https://doi.org/10.5281/zenodo.25247922
+ActiveInferenceInstitute/gnn-domain-music | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-music | Simulates delayed timing cues and key changes to compare beat forecasts and tonal inference. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainMusic/ | zenodo: https://doi.org/10.5281/zenodo.25247866
+ActiveInferenceInstitute/gnn-domain-proof-repair | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair | Replays audited Lean diagnostics and simulates proof dependencies to compare repair and rechecking policies. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainProofRepair/ | zenodo: https://doi.org/10.5281/zenodo.25247850
+ActiveInferenceInstitute/gnn-domain-replication-design | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design | Simulates funding choices under cohort overlap and compares decisions based on complete registries and available reports. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainReplicationDesign/ | zenodo: https://doi.org/10.5281/zenodo.25247846
+ActiveInferenceInstitute/gnn-domain-supply-chains | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains | Models replenishment deadlines and perishable inventory to test report timing and product substitution. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainSupplyChains/ | zenodo: https://doi.org/10.5281/zenodo.25247895
+ActiveInferenceInstitute/gnn-domain-transit | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-transit | Simulates bus transfers, capacity limits and passenger queues to compare dispatch policies. · Citation DOI · Preprint version DOI · GitHub release v2026.12.16 | paper: papers/2026_GNNDomainTransit/ | zenodo: https://doi.org/10.5281/zenodo.25247928
 ActiveInferenceInstitute/Active_InferAnts | Python | https://github.com/ActiveInferenceInstitute/Active_InferAnts | Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2 | paper: papers/2021_ActiveInferants/
 ActiveInferenceInstitute/Active_Inference_Ontology | Python | https://github.com/ActiveInferenceInstitute/Active_Inference_Ontology | Formal OWL/RDF ontology for Active Inference — defines classes, properties, and axioms for free energy principle concepts · Software DOI · Manuscript release 2026.12.03 | zenodo: https://doi.org/10.5281/zenodo.7972289
 ActiveInferenceInstitute/CEREBRUM | Python | https://github.com/ActiveInferenceInstitute/CEREBRUM | Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling — grammatical case framework for compositional cognitive models · Zenodo · Release 1.4 · Software version DOI | paper: papers/2025_CEREBRUM/ | zenodo: https://doi.org/10.5281/zenodo.15170907
@@ -548,6 +572,7 @@ ActiveInferenceInstitute/Active_Cardference | Python | https://github.com/Active
 ActiveInferenceInstitute/FieldShifter | Python | https://github.com/ActiveInferenceInstitute/FieldShifter | FieldShifter study source and 31-by-31 directed research-transfer evidence browser · Citation DOI · Artifact v0.3.0 · Release v0.3.0 | paper: papers/2026_FieldShifter/ | zenodo: https://doi.org/10.5281/zenodo.24878254
 ActiveInferenceInstitute/active-computeference | Python | https://github.com/ActiveInferenceInstitute/active-computeference | Active Computeference — executable Generalized Notation Notation (GNN) models, validation, and Bayesian inference across the computer stack, with the linked research manuscript · Citation DOI · Software DOI · Manuscript version 1.0.2 · Manuscript release v1.0.2 | paper: papers/2026_ActiveComputeference/ | zenodo: https://doi.org/10.5281/zenodo.25071358
 ActiveInferenceInstitute/aii-active-inference-skills | Python | https://github.com/ActiveInferenceInstitute/aii-active-inference-skills | Portable skills for learning, teaching, applying, and auditing active inference · Citation DOI · Source for 0.4.0 · Earlier release v0.2.0 | paper: papers/2026_ActiveInferenceSkills/ | zenodo: https://doi.org/10.5281/zenodo.25216383
+ActiveInferenceInstitute/gnn-categorical | Python | https://github.com/ActiveInferenceInstitute/gnn-categorical | Coherent theories of generative models in Generalized Notation Notation (GNN) · Citation record · Archived software version 2026.12.16 · GitHub release v2026.12.16 · Earlier release v2026.12.12 | zenodo: https://zenodo.org/records/25308159
 
 CONFERENCES, POSTERS, SEMINARS, WORKSHOPS
 -----------------------------------------

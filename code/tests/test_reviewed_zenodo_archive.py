@@ -419,3 +419,43 @@ def test_current_ordinary_software_coverage_does_not_require_a_manual_exception(
     assert report["reviewed_source_archive_drift_count"] == 0
     assert report["reviewed_source_archive_context"]["records"] == []
     _assert_saved_report_passes(root, report)
+
+
+@pytest.mark.parametrize("drift", ["none", "grant", "type", "tag", "version", "pdf", "row", "hash", "malformed"])
+def test_standalone_package_review_requires_exact_evidence(archive_review, drift):
+    root, original, source, ledger = archive_review
+    record = replace(
+        original, version="1.0.1" if drift == "version" else "1.0.0",
+        resource_type=original.resource_type if drift == "type" else {"type": "software"},
+        files=original.files + ([{"key": "paper.pdf"}] if drift == "pdf" else []),
+    )
+    data = json.loads(source.read_text())
+    data["zenodo_records"] = [record.to_dict()]
+    data["pairs"][0]["record"] = record.to_dict()
+    _json(source, data)
+    group = ledger["groups"][0]
+    group.update(folder="", standalone_software=drift != "grant")
+    group["raw_candidates"][0]["source_report_sha256"] = (
+        "0" * 64 if drift == "hash" else hashlib.sha256(source.read_bytes()).hexdigest()
+    )
+    _json(root / "data/paired-publication-decisions.json", ledger)
+    path = root / "pages/SOFTWARE.md"
+    release = "https://github.com/docxology/demo/releases/tag/v1.0.0"
+    text = path.read_text().replace(
+        "[📄](../papers/2026_Demo/)",
+        f"[Version](https://zenodo.org/records/501) · [Release]({release})",
+    )
+    if drift == "row":
+        text = text.replace("records/501", "records/502")
+    if drift == "tag":
+        text = text.replace("tag/v1.0.0", "tag/v1.0.1")
+    if drift == "malformed":
+        text = text.replace("[Release]", "Release]")
+    path.write_text(text)
+    report = _build(archive_review, record)
+    if drift == "none":
+        assert report["reviewed_source_archive_count"] == 1
+        assert report["uncataloged_count"] == 0
+        assert report["reviewed_source_archives"][0]["paper_folder"] == ""
+    else:
+        _assert_not_exempt(report)
