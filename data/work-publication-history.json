@@ -190,6 +190,20 @@
           "source_url": "https://arxiv.org/abs/2607.14833v2"
         }
       ]
+    },
+    "Friedman2026InferenceCooperativeOpenRouterPrice264": {
+      "identity": "10.5281/zenodo.25219739",
+      "initial": {
+        "date": "2026-12-14",
+        "source_url": "https://zenodo.org/records/25219740"
+      }
+    },
+    "Friedman2026FourCastRecoveringFromUncertain265": {
+      "identity": "10.5281/zenodo.25259002",
+      "initial": {
+        "date": "2026-12-15",
+        "source_url": "https://zenodo.org/records/25259003"
+      }
     }
   }
 }

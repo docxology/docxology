@@ -1,0 +1,129 @@
+{
+  "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+  "version": "0.6.0",
+  "doi": "10.5281/zenodo.25259002",
+  "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+  "zenodo_record": "https://zenodo.org/records/25259003",
+  "record_id": "25259003",
+  "artifact_doi": "10.5281/zenodo.25259003",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25259003",
+  "publication_date": "2026-12-15",
+  "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "FourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.",
+  "abstract": "The author tested three recovery policies with a simulated video switcher. A request could return HTTP 503 before or after a cut. In six recovery trials, a client that checked both scenes reached the intended scene with one transition under either fault. A competing cue could change the next scene, so the decision also depended on preserving the original goal. Across nine example schedules, 108 of 126 paper starts reused the preceding scene role. Confirming the scene alone could therefore miss a change in the document on screen. The paper proposes a separate study of human operators.",
+  "keywords": [
+    "OBS Studio",
+    "live production",
+    "human-computer interaction",
+    "video switching",
+    "fault injection",
+    "interruption recovery"
+  ],
+  "files": [
+    {
+      "name": "FourCast.pdf",
+      "size_bytes": 3161231,
+      "checksum": "md5:0abab85c2dd244394c0766c7608f07c9",
+      "download_url": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/docxology/fourcast"
+    },
+    {
+      "type": "source",
+      "label": "Source revision linked by Zenodo",
+      "url": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f"
+    }
+  ],
+  "github_repo": "docxology/fourcast",
+  "checked_at": "2026-12-15T23:54:09Z",
+  "remote_primary_pdf": {
+    "name": "FourCast.pdf",
+    "url": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
+    "version": "0.6.0",
+    "record_id": "25259003",
+    "bytes": 3161231,
+    "sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c"
+  },
+  "pages": 25,
+  "pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+  "domain": "Computational",
+  "document_title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "rights_note": "The Zenodo working paper carries a CC BY 4.0 license. Section 17.4 identifies the software license as MIT.",
+  "type": "Paper",
+  "venue": "Zenodo (working paper)",
+  "source": "zenodo-only",
+  "methods": [
+    {
+      "name": "Simulated switching",
+      "description": "Three deterministic experiments exercised the HTTP bridge against a simulated video switcher.",
+      "evidence": "We ran three deterministic experiments against the HTTP bridge with a simulated switcher."
+    },
+    {
+      "name": "Paired fault and recovery tests",
+      "description": "Each trial injected a fault during the first action and requested state after removing it.",
+      "evidence": "We inject the fault only during the first action, remove it, then request state in every trial."
+    },
+    {
+      "name": "Recovery criteria",
+      "description": "A successful recovery required both the intended final scene and a single transition.",
+      "evidence": "We require both the intended final scene and exactly one completed transition."
+    },
+    {
+      "name": "Competing cues",
+      "description": "A second simulated operator changed Preview immediately before or after the recovery read.",
+      "evidence": "We place that cue immediately before or immediately after the recovery read."
+    }
+  ],
+  "key_findings": [
+    "HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut.",
+    "In the paired recovery trials, checking both scenes first reached the target with one transition under either fault.",
+    "When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.",
+    "Across nine example schedules, 108 of 126 paper starts reused the previous scene role."
+  ],
+  "key_findings_evidence": [
+    "Dispatch failed 503 0 Opening Holding Refresh failed 503 1 Holding Opening",
+    "Checking the scene pair first reached the target in both fault conditions with one transition each.",
+    "When it preceded the recovery read, checking Program alone permitted a cut to the wrong scene. Checking Preview as well prevented that cut but left the original goal unresolved.",
+    "In nine example schedules, 108 of 126 paper starts reuse the preceding scene role."
+  ],
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-15",
+    "work_kind": "Working paper",
+    "method": "Each quotation matches the cited PDF page and extracted text after whitespace and ligature normalization.",
+    "notes": "The 22 trials used a simulated switcher. The study of interruptions involving human operators is a proposal. The initial revision cited in the references predates the experiments.",
+    "source_pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+    "source_text_sha256": "e68135d61c49c0d1e9b2b3e4068d3c5a36c20ef774a239e5168c39f9d9cfbed8",
+    "selected_record_id": "25259003"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_FourCast/full_text.md"
+    ],
+    "completed_at": "2026-12-15"
+  },
+  "related_software": [
+    "docxology/fourcast"
+  ],
+  "pairing_confidence": "manually_reviewed"
+}

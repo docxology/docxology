@@ -23,6 +23,7 @@ The safest default is: **scan live sources, inspect the report, apply only stron
 - [`code/orchestrators/sync_paired_publications.py`](../../code/orchestrators/sync_paired_publications.py) is the canonical GitHub Releases + Zenodo Records pairing tool.
 - [`code/orchestrators/check_zenodo_uncataloged.py`](../../code/orchestrators/check_zenodo_uncataloged.py) reports Zenodo records for [reviewed intake](#zenodo-only-publications) even when no release pairing exists.
 - GitHub releases provide source-repository and release context. Zenodo records provide DOI, archival metadata, record URLs, and downloadable PDFs.
+- Fresh GitHub scans exclude drafts, releases without a publication timestamp, and temporary `untagged-` identities before storing release bodies or assets. Published prereleases remain eligible for review. A cached replay preserves the observations in its original report.
 - Strong `create_new` and `update_existing` actions may be applied automatically with `--apply`.
 - A strong pair whose GitHub repository is listed in
   [`data/repository-exclusions.json`](../../data/repository-exclusions.json) is

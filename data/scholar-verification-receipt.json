@@ -4,20 +4,20 @@
   "profile_id": "DXjPFtYAAAAJ",
   "direct": true,
   "authenticated": true,
-  "verified_at": "2026-11-01T21:36:17Z",
+  "verified_at": "2026-12-16T01:26:08Z",
   "snapshot_path": "data/scholar-snapshot.json",
-  "snapshot_sha256": "2e2aab3529828a978757d3d08ecc57c9c7303ee9883c77ef765a646155a1cca9",
-  "snapshot_as_of": "2026-11-01",
+  "snapshot_sha256": "df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93",
+  "snapshot_as_of": "2026-12-16",
   "metrics": {
-    "citations": 835,
+    "citations": 856,
     "h_index": 14,
-    "i10_index": 16,
+    "i10_index": 18,
     "since_2021": {
-      "citations": 604,
+      "citations": 625,
       "h_index": 14,
-      "i10_index": 14
+      "i10_index": 16
     }
   },
-  "source": "https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en",
-  "method": "Direct authenticated owner-profile observation in the T3 shared browser; account avatar and owner edit controls visible; network navigation returned HTTP 200."
+  "source": "Direct authenticated observation of https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en",
+  "method": "Direct authenticated observation of the canonical Google Scholar profile. The signed-in account and owner edit controls were visible alongside the All and Since 2021 columns."
 }
