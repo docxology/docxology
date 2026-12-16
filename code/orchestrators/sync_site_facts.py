@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.site_facts import (  # noqa: E402
     SiteFactsError,
     counts,
@@ -84,6 +85,30 @@ def dataset_count(filename: str, key: str) -> int:
     return value
 
 
+def europe_pmc_display(facts: dict, checked: str) -> tuple[int, str, str]:
+    """Keep outages explicit and separate from the strict live release check."""
+    if europe_pmc.LABEL in facts:
+        count = facts[europe_pmc.LABEL]
+        if type(count) is not int or count < 0:
+            raise SiteFactsError("Invalid Europe PMC count in public-source snapshot")
+        return count, checked, ""
+    try:
+        path = REPO_ROOT / "reports" / f"public_source_snapshot_{checked}.json"
+        snapshot = json.loads(path.read_text(encoding="utf-8"))
+        checks = [row for row in snapshot["checks"] if row["label"] == europe_pmc.LABEL]
+        if len(checks) != 1 or checks[0].get("ok") is not False:
+            raise ValueError("Expected a failed Europe PMC check")
+        candidates = sorted(path.parent.glob("public_source_inventory_[0-9]*.json"), reverse=True)
+        tracked = (
+            report for candidate in candidates
+            if (report := latest_source_report(candidate.name, required=False)) is not None
+        )
+        count, observed = europe_pmc.last_inventory(tracked, checked)
+    except (AttributeError, KeyError, OSError, TypeError, ValueError) as exc:
+        raise SiteFactsError(f"Missing Europe PMC evidence: {exc}") from exc
+    return count, observed, f" (live refresh unavailable on {checked})"
+
+
 def render(path: Path) -> str:
     text = path.read_text(encoding="utf-8")
     original = text
@@ -99,6 +124,14 @@ def render(path: Path) -> str:
     videos = dataset_count("videos.json", "count")
     github = c.get("github_inventory", {})
     public_facts = c.get("public_source_snapshot", {})
+    if path.name in {"discovery.html", "DISCOVERY.md"}:
+        checked = public_source_checked_date()
+        europe_count, observed, notice = europe_pmc_display(public_facts, checked)
+        europe_result = f"{europe_count} exact-author results, including preprints, on {observed}{notice}"
+        europe_pattern = (
+            r"\d+ exact-author results, including preprints(?:, on \d{4}-\d{2}-\d{2})?"
+            r"(?: \(live refresh unavailable on \d{4}-\d{2}-\d{2}\))?"
+        )
     replacements = {
         rf"Last updated:\s*{MONTH_YEAR_PATTERN}": f"Data refreshed {month}",
         rf"Data refreshed\s+{MONTH_YEAR_PATTERN}": f"Data refreshed {month}",
@@ -164,7 +197,16 @@ def render(path: Path) -> str:
             text,
         )
     elif path.name == "discovery.html":
-        checked = public_source_checked_date()
+        text = re.sub(
+            r'(<div class="num">)\d+(</div><div class="lbl">Europe PMC results</div>)',
+            rf"\g<1>{europe_count}\g<2>",
+            text,
+        )
+        text = re.sub(
+            "Returned " + europe_pattern,
+            "Returned " + europe_result,
+            text,
+        )
         text = re.sub(
             r'("dateModified":\s*")[^"]+(")', rf"\g<1>{date}\g<2>", text, count=1
         )
@@ -209,7 +251,6 @@ def render(path: Path) -> str:
             if name:
                 text = re.sub(rf"{prefix}_\d{{4}}-\d{{2}}-\d{{2}}\.json", name, text)
     elif path.name == "DISCOVERY.md":
-        checked = public_source_checked_date()
         # Keep the Scholar snapshot's own provenance date intact. The other
         # source rows are refreshed from the latest public-source report below.
         text = re.sub(r"checked on \d{4}-\d{2}-\d{2}", f"checked on {checked}", text)
@@ -229,8 +270,8 @@ def render(path: Path) -> str:
             text,
         )
         text = re.sub(
-            r"Europe PMC returned \d+ exact-author results, including preprints, on \d{4}-\d{2}-\d{2}",
-            f"Europe PMC returned {public_facts.get('Europe PMC exact author records', 0)} exact-author results, including preprints, on {checked}",
+            "Europe PMC returned " + europe_pattern,
+            "Europe PMC returned " + europe_result,
             text,
         )
         text = re.sub(

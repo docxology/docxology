@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-16T22:57:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainTransit/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainTransit",
+    "pdf": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-transit.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNDomainTransit/images/cover.webp",
+      "papers/2026_GNNDomainTransit/images/highlight-1.webp",
+      "papers/2026_GNNDomainTransit/images/highlight-2.webp",
+      "papers/2026_GNNDomainTransit/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Transfer protection and headway regulation in stochastic transit networks",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNDomainTransit/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Transfer protection and headway regulation in stochastic transit networks",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNDomainTransit/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 14 of Transfer protection and headway regulation in stochastic transit networks",
+        "caption": "Page screenshot · page 14",
+        "path": "papers/2026_GNNDomainTransit/images/highlight-2.webp",
+        "source_page": 14
+      },
+      {
+        "alt": "Page 28 of Transfer protection and headway regulation in stochastic transit networks",
+        "caption": "Page screenshot · page 28",
+        "path": "papers/2026_GNNDomainTransit/images/highlight-3.webp",
+        "source_page": 28
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNDomainTransit/images/cover.webp": "Cover page of Transfer protection and headway regulation in stochastic transit networks",
+      "papers/2026_GNNDomainTransit/images/highlight-1.webp": "Page 2 of Transfer protection and headway regulation in stochastic transit networks",
+      "papers/2026_GNNDomainTransit/images/highlight-2.webp": "Page 14 of Transfer protection and headway regulation in stochastic transit networks",
+      "papers/2026_GNNDomainTransit/images/highlight-3.webp": "Page 28 of Transfer protection and headway regulation in stochastic transit networks"
+    },
+    "hashtags": [
+      "#ActiveInference",
+      "#GeneralizedNotationNotation",
+      "#Reproducibility",
+      "#SimulationStudies"
+    ],
+    "implications": "Implication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Transfer%20protection%20and%20headway%20regulation%20in%20stochastic%20transit%20networks%0A%0ASimulated%20bus%20services%20show%20how%20protecting%20transfers%20and%20keeping%20departures%20evenly%20spaced%20affect%20total%20passenger%20time.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainTransit277.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainTransit277.html",
+      "x": "https://twitter.com/intent/tweet?text=Transfer%20protection%20and%20headway%20regulation%20in%20stochastic%20transit%20networks%0A%0ASimulated%20bus%20services%20show%20how%20protecting%20transfers%20and%20keeping%20departures%20evenly%20spaced%20affect%20total%20passenger%20time.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNDomainTransit277.html"
+    },
+    "platforms": {
+      "bluesky": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html",
+      "linkedin": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nImplication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+      "mastodon": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+      "x": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html"
+    },
+    "post": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nImplication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+    "short_post": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html",
+    "summary": "Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time."
+  },
+  "structured": {
+    "domain_name": "Active Inference",
+    "findings": [
+      "Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.",
+      "Holding buses for regular spacing added an estimated 1,618 passenger-seconds per corridor episode under stress (paired standard error 225.1) even as departure gaps became more regular.",
+      "The time penalty for holding buses to maintain regular gaps persisted when demand returned to its original level."
+    ],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies"
+    ],
+    "methods": [
+      "Transfer protection — The dispatcher compares holding decisions based on a fixed gap to the next bus with decisions that update the expected gap from a noisy message.",
+      "Departure spacing — One rule holds buses to the timetable. The other aims for a fixed interval after the previous departure, subject to the same limit on holding time.",
+      "Paired replication — The preregistered replication tested each comparison on 512 new pairs of simulated worlds. A follow-up comparison restored one factor to its original value on those same pairs."
+    ],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-transit"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNDomainTransit277",
+    "doi": "10.5281/zenodo.25247928",
+    "doi_url": "https://doi.org/10.5281/zenodo.25247928",
+    "domain_name": "Active Inference",
+    "num": 277,
+    "title": "Transfer protection and headway regulation in stochastic transit networks",
+    "type": "Paper",
+    "venue": "Zenodo (preprint)",
+    "year": 2026
+  }
+}

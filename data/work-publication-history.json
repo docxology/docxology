@@ -210,6 +210,100 @@
           "source_url": "https://zenodo.org/records/25303666"
         }
       ]
+    },
+    "Friedman2026GNNResearch266": {
+      "identity": "10.5281/zenodo.25247793",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247794"
+      }
+    },
+    "Friedman2026GNNBenchmarks267": {
+      "identity": "10.5281/zenodo.25247819",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247820"
+      }
+    },
+    "Friedman2026GNNDomainAnts268": {
+      "identity": "10.5281/zenodo.25247914",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247915"
+      }
+    },
+    "Friedman2026GNNDomainAstronomy269": {
+      "identity": "10.5281/zenodo.25247907",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247908"
+      }
+    },
+    "Friedman2026GNNDomainBees270": {
+      "identity": "10.5281/zenodo.25247831",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247832"
+      }
+    },
+    "Friedman2026GNNDomainCaseLaw271": {
+      "identity": "10.5281/zenodo.25247935",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247936"
+      }
+    },
+    "Friedman2026GNNDomainCausalDiscovery272": {
+      "identity": "10.5281/zenodo.25247922",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247923"
+      }
+    },
+    "Friedman2026GNNDomainMusic273": {
+      "identity": "10.5281/zenodo.25247866",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247867"
+      }
+    },
+    "Friedman2026GNNDomainProofRepair274": {
+      "identity": "10.5281/zenodo.25247850",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247851"
+      }
+    },
+    "Friedman2026GNNDomainReplicationDesign275": {
+      "identity": "10.5281/zenodo.25247846",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247847"
+      }
+    },
+    "Friedman2026GNNDomainSupplyChains276": {
+      "identity": "10.5281/zenodo.25247895",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247896"
+      }
+    },
+    "Friedman2026GNNDomainTransit277": {
+      "identity": "10.5281/zenodo.25247928",
+      "initial": {
+        "date": "2026-12-16",
+        "source_url": "https://zenodo.org/records/25247929"
+      }
+    },
+    "Friedman2026GeneralizedNotationNotationGNN168": {
+      "identity": "10.5281/zenodo.7803313",
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "source_url": "https://zenodo.org/records/25306355",
+          "preceding_edition_url": "https://zenodo.org/records/22985529"
+        }
+      ]
     }
   }
 }

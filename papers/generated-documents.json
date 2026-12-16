@@ -1802,6 +1802,114 @@
       "path": "2026_GNNBasedActive/SKILL.md"
     },
     {
+      "path": "2026_GNNBenchmarks/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNBenchmarks/README.md"
+    },
+    {
+      "path": "2026_GNNBenchmarks/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainAnts/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainAnts/README.md"
+    },
+    {
+      "path": "2026_GNNDomainAnts/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainAstronomy/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainAstronomy/README.md"
+    },
+    {
+      "path": "2026_GNNDomainAstronomy/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainBees/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainBees/README.md"
+    },
+    {
+      "path": "2026_GNNDomainBees/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainCaseLaw/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainCaseLaw/README.md"
+    },
+    {
+      "path": "2026_GNNDomainCaseLaw/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainCausalDiscovery/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainCausalDiscovery/README.md"
+    },
+    {
+      "path": "2026_GNNDomainCausalDiscovery/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainMusic/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainMusic/README.md"
+    },
+    {
+      "path": "2026_GNNDomainMusic/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainProofRepair/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainProofRepair/README.md"
+    },
+    {
+      "path": "2026_GNNDomainProofRepair/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainReplicationDesign/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainReplicationDesign/README.md"
+    },
+    {
+      "path": "2026_GNNDomainReplicationDesign/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainSupplyChains/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainSupplyChains/README.md"
+    },
+    {
+      "path": "2026_GNNDomainSupplyChains/SKILL.md"
+    },
+    {
+      "path": "2026_GNNDomainTransit/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNDomainTransit/README.md"
+    },
+    {
+      "path": "2026_GNNDomainTransit/SKILL.md"
+    },
+    {
+      "path": "2026_GNNResearch/AGENTS.md"
+    },
+    {
+      "path": "2026_GNNResearch/README.md"
+    },
+    {
+      "path": "2026_GNNResearch/SKILL.md"
+    },
+    {
       "path": "2026_GeneralizedNotationNotationGNN/AGENTS.md"
     },
     {

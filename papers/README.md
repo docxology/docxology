@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (260)
+## Papers (272)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -275,6 +275,18 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 258 | [2026_ActiveInferenceSkills](2026_ActiveInferenceSkills/) | [Zenodo PDF](https://zenodo.org/api/records/25216384/files/active-inference-skills.pdf/content) | 2026 | ActiveInferenceSkills |
 | 259 | [2026_InferenceCooperative](2026_InferenceCooperative/) | [Zenodo PDF](https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content) | 2026 | InferenceCooperative |
 | 260 | [2026_FourCast](2026_FourCast/) | [Zenodo PDF](https://zenodo.org/api/records/25303666/files/FourCast.pdf/content) | 2026 | FourCast |
+| 261 | [2026_GNNResearch](2026_GNNResearch/) | [Zenodo PDF](https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content) | 2026 | GNNResearch |
+| 262 | [2026_GNNBenchmarks](2026_GNNBenchmarks/) | [Zenodo PDF](https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content) | 2026 | GNNBenchmarks |
+| 263 | [2026_GNNDomainAnts](2026_GNNDomainAnts/) | [Zenodo PDF](https://zenodo.org/api/records/25247915/files/gnn-domain-ants.pdf/content) | 2026 | GNNDomainAnts |
+| 264 | [2026_GNNDomainAstronomy](2026_GNNDomainAstronomy/) | [Zenodo PDF](https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content) | 2026 | GNNDomainAstronomy |
+| 265 | [2026_GNNDomainBees](2026_GNNDomainBees/) | [Zenodo PDF](https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content) | 2026 | GNNDomainBees |
+| 266 | [2026_GNNDomainCaseLaw](2026_GNNDomainCaseLaw/) | [Zenodo PDF](https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content) | 2026 | GNNDomainCaseLaw |
+| 267 | [2026_GNNDomainCausalDiscovery](2026_GNNDomainCausalDiscovery/) | [Zenodo PDF](https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content) | 2026 | GNNDomainCausalDiscovery |
+| 268 | [2026_GNNDomainMusic](2026_GNNDomainMusic/) | [Zenodo PDF](https://zenodo.org/api/records/25247867/files/gnn-domain-music.pdf/content) | 2026 | GNNDomainMusic |
+| 269 | [2026_GNNDomainProofRepair](2026_GNNDomainProofRepair/) | [Zenodo PDF](https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content) | 2026 | GNNDomainProofRepair |
+| 270 | [2026_GNNDomainReplicationDesign](2026_GNNDomainReplicationDesign/) | [Zenodo PDF](https://zenodo.org/api/records/25247847/files/gnn-domain-replication-design.pdf/content) | 2026 | GNNDomainReplicationDesign |
+| 271 | [2026_GNNDomainSupplyChains](2026_GNNDomainSupplyChains/) | [Zenodo PDF](https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content) | 2026 | GNNDomainSupplyChains |
+| 272 | [2026_GNNDomainTransit](2026_GNNDomainTransit/) | [Zenodo PDF](https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content) | 2026 | GNNDomainTransit |
 
 ## Scripts
 

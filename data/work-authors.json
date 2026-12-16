@@ -4546,10 +4546,10 @@
     "Friedman2026GeneralizedNotationNotationGNN168": {
       "num": 168,
       "doi": "10.5281/zenodo.7803313",
-      "title": "GeneralizedNotationNotation (GNN)",
+      "title": "Generalized_Notation_Notation (GNN)",
       "registration_agency": "DataCite",
       "resolved_title": "Generalized_Notation_Notation (GNN)",
-      "title_similarity": 0.9688,
+      "title_similarity": 1.0,
       "status": "verified",
       "authors": [
         {
@@ -4558,7 +4558,7 @@
           "orcid": "0000-0001-6232-9096"
         }
       ],
-      "checked_at": "2026-10-01"
+      "checked_at": "2026-12-16"
     },
     "Friedman2026COGANTDeterministicCodebaseGNN169": {
       "num": 169,
@@ -6827,6 +6827,198 @@
       "title": "FourCast — What a cut can tell us about a live stream",
       "registration_agency": "DataCite",
       "resolved_title": "FourCast — What a cut can tell us about a live stream",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNResearch266": {
+      "num": 266,
+      "doi": "10.5281/zenodo.25247793",
+      "title": "What a reproducible experiment can establish about independent evidence",
+      "registration_agency": "DataCite",
+      "resolved_title": "What a reproducible experiment can establish about independent evidence",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNBenchmarks267": {
+      "num": 267,
+      "doi": "10.5281/zenodo.25247819",
+      "title": "Independent checks for generative models under changing observation laws",
+      "registration_agency": "DataCite",
+      "resolved_title": "Independent checks for generative models under changing observation laws",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainAnts268": {
+      "num": 268,
+      "doi": "10.5281/zenodo.25247914",
+      "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+      "registration_agency": "DataCite",
+      "resolved_title": "Contact reliability and adaptive allocation in simulated ant colonies",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainAstronomy269": {
+      "num": 269,
+      "doi": "10.5281/zenodo.25247907",
+      "title": "Transient follow-up and population inference under selective observation",
+      "registration_agency": "DataCite",
+      "resolved_title": "Transient follow-up and population inference under selective observation",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainBees270": {
+      "num": 270,
+      "doi": "10.5281/zenodo.25247831",
+      "title": "Social evidence in honeybee nest choice and adaptive foraging",
+      "registration_agency": "DataCite",
+      "resolved_title": "Social evidence in honeybee nest choice and adaptive foraging",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainCaseLaw271": {
+      "num": 271,
+      "doi": "10.5281/zenodo.25247935",
+      "title": "Retrieval and temporal validity in a synthetic case-law archive",
+      "registration_agency": "DataCite",
+      "resolved_title": "Retrieval and temporal validity in a synthetic case-law archive",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainCausalDiscovery272": {
+      "num": 272,
+      "doi": "10.5281/zenodo.25247922",
+      "title": "Experimental identification under incomplete compliance and confounding",
+      "registration_agency": "DataCite",
+      "resolved_title": "Experimental identification under incomplete compliance and confounding",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainMusic273": {
+      "num": 273,
+      "doi": "10.5281/zenodo.25247866",
+      "title": "Timing and tonal inference in changing musical ensembles",
+      "registration_agency": "DataCite",
+      "resolved_title": "Timing and tonal inference in changing musical ensembles",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainProofRepair274": {
+      "num": 274,
+      "doi": "10.5281/zenodo.25247850",
+      "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "registration_agency": "DataCite",
+      "resolved_title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainReplicationDesign275": {
+      "num": 275,
+      "doi": "10.5281/zenodo.25247846",
+      "title": "Replication design under cohort overlap and selective disclosure",
+      "registration_agency": "DataCite",
+      "resolved_title": "Replication design under cohort overlap and selective disclosure",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainSupplyChains276": {
+      "num": 276,
+      "doi": "10.5281/zenodo.25247895",
+      "title": "The value of demand reports and substitution in inventory control",
+      "registration_agency": "DataCite",
+      "resolved_title": "The value of demand reports and substitution in inventory control",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNDomainTransit277": {
+      "num": 277,
+      "doi": "10.5281/zenodo.25247928",
+      "title": "Transfer protection and headway regulation in stochastic transit networks",
+      "registration_agency": "DataCite",
+      "resolved_title": "Transfer protection and headway regulation in stochastic transit networks",
       "title_similarity": 1.0,
       "status": "verified",
       "authors": [

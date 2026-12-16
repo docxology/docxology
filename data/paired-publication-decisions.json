@@ -4,8 +4,8 @@
   "source_review_queue": "reports/paired_publications_review_queue_2026-06-04.md",
   "decision_summary": {
     "decision": "mixed",
-    "groups": 648,
-    "raw_candidates": 1493,
+    "groups": 689,
+    "raw_candidates": 1534,
     "note": "Manual review decisions accept represented GitHub release + Zenodo record relations; software-only records remain software/version metadata unless a bibliography folder is explicitly curated. R20-R24 record CEREBRUM, SIA, and On-Policy Distillation supersession/version-history decisions so newer versions do not create duplicate bibliography rows. R26-R27 record CogSecSkills and Codomyrmex version-history decisions under already-cited DOIs. R71 records the untagged Codomyrmex v1.3.0 release as already represented, and R72 records Active Fedference v1.0.4 as a version-specific artifact under its existing concept DOI without a duplicate bibliography row. R73 records the re-fingerprinted untagged Codomyrmex v1.3.0 release from the 2026-09-04 report as superseded under R71 precedent, and R74 records GNN v3.2.0 as a version-specific release of its represented work. R75-R76 record the rotating Codomyrmex draft URLs as superseded under R71/R73 precedent, and R77-R78 record the ActiveInferAnts and CEREBRUM releases as version-specific artifacts under the represented Cognitive Integrity Framework DOI after the principal classified cognitive_integrity as curated. R79 records the Cognitive Diagrams v2.5.0 release (2026-09-10 scan) as version-history-only under the already-cited concept DOI 10.5281/zenodo.19695259. R80 records the six GitHub release pairs (v0.3.0-v1) under the canonical curated EvoJump concept 10.5281/zenodo.22664675 as software-catalog (SOFTWARE.md already lists EvoJump; the citable paper remains bibliography row #12, concept 10.5281/zenodo.17229924), and R81 records the GitHub-Zenodo automated integration archive concept 10.5281/zenodo.22664645 (docxology/EvoJump-v0.5.2.zip, zip-only) as a superseded duplicate deposit. R82-R83 (2026-09-17 scan) record the fep_lean v1.2.0 and GeneralizedNotationNotation v3.4.0 releases as version-history-only under their already-cited citation DOIs (10.5281/zenodo.19699233 row #113 and 10.5281/zenodo.7803313 row #168), both pairs lacking github_release_mentions_doi cross-link evidence, so neither creates a duplicate bibliography row. The 2026-10-23 completion records 11 rejected cross-project archive matches, three acknowledged/superseded version-history relations, and three accepted current/existing work relations. Every outcome retains its individual actor, timestamp and rationale. The 2026-11-05 intake individually reviews 49 new candidates: six accepted source/current-work relations, 36 superseded version/context relations and seven rejected cross-work matches; new PDF editions use explicit verified Zenodo downloads. Five additional exact current work/release candidates were independently acknowledged as already represented without a new source update or apply operation. R90 records the Active Computeference (Software) record 10.5281/zenodo.25071354 as version-specific artifact metadata under the already-declared artifact DOI without a duplicate bibliography row."
   },
   "groups": [
@@ -55381,9 +55381,2029 @@
       ],
       "decided_by": "Codex public-source curation (owner-authorized)",
       "decided_at": "2026-12-16T19:28:25.786276+00:00"
+    },
+    {
+      "id": "P20261216-004-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v2026.12.12",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "a93f941b4dd470950be569d7842742101bc0b113e812eb27ecc06d82d5d68a27",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-250-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.12",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v2026.12.12",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-005-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v6.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v6.0.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "87ab1222f45bf170c80c2480579ac059777cc84fe3320ea5081d5b650cc656ce",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v6.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v6.0.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-006-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.4.1",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "4d4f1668790f280c3a3b9429c6f5511f638a60a2a9cc301497581e0057d7e433",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.4.1",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-007-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.4.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "35b93dfb98d0ab20b0b814b7ab1304ef0ed7ef1bed452f2d1c4c5fdce08539a3",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.4.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.4.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-008-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.3.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.3.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "6e506d0a5346f4f79531e0da3c535f98a509ed8c4650ff38781b16d116180dca",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.3.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.3.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-009-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.2.1",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "704220d625d3286f569ae35c0a4458ef7834bfb214b6beacce0a3e0cc684f5b7",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.2.1",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-010-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.2.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "07526d8acfa1c7ad862ae3bf7e76fbee5e683e55f2730f1f6f6c12506d2357ef",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.2.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-011-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.1.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.1.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "cc588a13194a91d8239f8cb5d80c04989d906620db6d649af0aa7a92093e0d9b",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-251-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.1.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.1.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-012-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.3",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.0.3",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "ba07501b2fab9542fd368ba3f7c22bb0d57dee62289517620f0b54389421a2f4",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-252-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.3",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.0.3",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-013-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.0.1",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "370d18acd703436089ba52e1c56fef317e95d9ad4136b150fdc7e0bd28281035",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-253-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.0.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v5.0.1",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-014-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.3.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.3.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "288dde814fc46e71ed916359e92f5b45bfbd6082411f22014f26536a987bc0c8",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-254-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.3.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.3.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-015-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.2.1",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "824c6a4c9bfffc4475bbec31f9613bf2e7562c8cfd162aec535542fbdc16d087",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-255-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.2.1",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-016-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.2.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "ab8962175f5e415014ee5bd280d7a48e46baa5521073a5a1cb7e060154e63805",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-256-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.2.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-017-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.1.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.1.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "6bcc93f4e0ef046eeeea1651ff90d252ccf5a577728c32441550d939bbd5008a",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-257-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.1.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.1.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-018-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.0.1",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "e8211951384da5d6f2bae652ac892ade113db936c890ea997649fbf9960ba75b",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-258-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.0.1",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-019-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.0.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "490ffebc70478f57687aed86a1bbf448885d3210faf06e80bfdc51c73194aed3",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-259-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v4.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v4.0.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-020-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.6.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.6.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "79762efab4f01077c48fb8ce459631f02822eda2a1c304c188637b90deff60df",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-260-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.6.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.6.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-021-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.5.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.5.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "73352f2ed08a405a450040c9c4745cfc741fb6593ce8db98570bdddb1d18e0df",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-261-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.5.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.5.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-022-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.4.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.4.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "5a141c0c9c417a12333332d8a13323390ce5150f9bfa3185ced427fd911cc6b7",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-262-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.4.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.4.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-023-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.2.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "7f385a1952946d48ae0616364f86041f9844d9472946c88f6fff53905017908e",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-263-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.2.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-024-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.0.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "b6c000d02d7332cf736b05b8449d635c429cc8fc0ece1324c0a1e3fa0436c4bb",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-264-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v3.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v3.0.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-025-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v2.0.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "c24188ad24a539abe05888ea2200e1157f87e1e7b3bab75945b087ba4cfbd151",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-265-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2.0.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v2.0.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-026-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.8.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.8.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "8dff749fa3142bb10227f09fc2677a2fcd7732dc3f6cd8096f4c06c4c907dbc8",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-266-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.8.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.8.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-027-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.6.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.6.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "d288a9d9f65472998504f20542c410b0044733a5bfef101b978ab6b68d45c011",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-267-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.6.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.6.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-028-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.3.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.3.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "a8b20fc52a944f80f31c8bf1852b01ba2c4373c6c7f8cae8a9f73e16d952794c",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-268-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.3.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.3.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-029-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.2.0",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "ef5e9137207baa7bd4bd20ab477d2ec54324828f7bd3016222e684dea069c70d",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-269-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1.2.0",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1.2.0",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-030-25306355",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.7803313",
+      "title": "Generalized_Notation_Notation (GNN)",
+      "candidate_github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "folder": "2026_GeneralizedNotationNotationGNN",
+      "representation": "version-history-only",
+      "rationale": "The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1",
+          "title": "Generalized_Notation_Notation (GNN)",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25306355",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25306355",
+            "record_sha256": "b524d73ff8144506bd509bd90d94d7041e84004697a44e8989d4beed95237d64",
+            "candidate_sha256": "a132788f361da2de4e99f8b46b457bd6597c4220376a016173b0cc41d2ed4dec",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z",
+      "supersession": {
+        "supersedes_group_id": "P20261215-270-25136395",
+        "authenticated": true,
+        "approved_by": "Codex public-source curation (owner-authorized)",
+        "approved_at": "2026-12-16T22:26:05Z",
+        "rationale": "This supersedes only the exact tag pairing for the newly observed edition. The archive for v2026.12.16 identifies a single GNN software edition. All 27 earlier tags belong to the version history of work 168. The included manuscript is preserved with that edition. The twelve separately deposited preprints have their own records.",
+        "superseded_candidate": {
+          "doi": "10.5281/zenodo.7803313",
+          "github_repo": "ActiveInferenceInstitute/Generalized_Notation_Notation",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v1",
+          "zenodo_record_url": "https://zenodo.org/records/7803313",
+          "release_tag": "v1",
+          "title": "Generalized_Notation_Notation (GNN)"
+        }
+      }
+    },
+    {
+      "id": "P20261216-031-25247820",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247819",
+      "title": "Independent checks for generative models under changing observation laws",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-benchmarks",
+      "folder": "2026_GNNBenchmarks",
+      "representation": "bibliography-folder",
+      "rationale": "Work 267 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-benchmarks. The version DOI 10.5281/zenodo.25247820 appears in the PDF and README at 26f8bb40d2a059611db8b92dd216b9a39875fc8e. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247819",
+          "github_repo": "ActiveInferenceInstitute/gnn-benchmarks",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247819",
+          "release_tag": "v2026.12.16",
+          "title": "Independent checks for generative models under changing observation laws",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247820",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247820",
+            "record_sha256": "db5f09a4b1f7c26a0245df39d0150103c756b03dc1a436981bbcae6ad02d62d8",
+            "candidate_sha256": "f2c127c9bd37ce51e6b242fd014406dfd79b8baf2a496961a5a2ebb408af619e",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-032-25247915",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247914",
+      "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
+      "folder": "2026_GNNDomainAnts",
+      "representation": "bibliography-folder",
+      "rationale": "Work 268 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-ants. The version DOI 10.5281/zenodo.25247915 appears in the PDF and README at e53381282534d62237a3ec4a3694c1277d823112. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247914",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247914",
+          "release_tag": "v2026.12.16",
+          "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247915",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247915",
+            "record_sha256": "f9be500b3e36a8d894c7ad90cd1c450fce3a1acf46d7f33c0b4fe3c867dd3e0b",
+            "candidate_sha256": "13274d76469228250f2d8129f9b80fc05ed1af7e2e7cdedbb0207db12e611f18",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-033-25247908",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247907",
+      "title": "Transient follow-up and population inference under selective observation",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-astronomy",
+      "folder": "2026_GNNDomainAstronomy",
+      "representation": "bibliography-folder",
+      "rationale": "Work 269 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-astronomy. The version DOI 10.5281/zenodo.25247908 appears in the PDF and README at c85a41e0395cd12ce581b96db90cbcf5dc3e36ee. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247907",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-astronomy",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247907",
+          "release_tag": "v2026.12.16",
+          "title": "Transient follow-up and population inference under selective observation",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247908",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247908",
+            "record_sha256": "8275a183d4c5d391387774afd5671e3f909edfa9d88a0ef72bca3905cdca5003",
+            "candidate_sha256": "1365b8a28081e8b25b8f504bab2edcf005dacec9f0b2d91d1b6832dda8529811",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-034-25247832",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247831",
+      "title": "Social evidence in honeybee nest choice and adaptive foraging",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-bees",
+      "folder": "2026_GNNDomainBees",
+      "representation": "bibliography-folder",
+      "rationale": "Work 270 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-bees. The version DOI 10.5281/zenodo.25247832 appears in the PDF and README at 7a592ed1617d045438944a8e065530de9ef71d5f. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247831",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-bees",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247831",
+          "release_tag": "v2026.12.16",
+          "title": "Social evidence in honeybee nest choice and adaptive foraging",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247832",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247832",
+            "record_sha256": "f80b428f3d03d86a0d2361e86026262665aa3ba30b6ac6721e1af6ceee21fb36",
+            "candidate_sha256": "3c5dc03aa1e7d64e8cf84104cba997c728551521a8a2556207659f7896787092",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-035-25247936",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247935",
+      "title": "Retrieval and temporal validity in a synthetic case-law archive",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-case-law",
+      "folder": "2026_GNNDomainCaseLaw",
+      "representation": "bibliography-folder",
+      "rationale": "Work 271 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-case-law. The version DOI 10.5281/zenodo.25247936 appears in the PDF and README at e3fad8a457f60aef01f1f62c5c425dedb3f45003. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247935",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-case-law",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247935",
+          "release_tag": "v2026.12.16",
+          "title": "Retrieval and temporal validity in a synthetic case-law archive",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247936",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247936",
+            "record_sha256": "d3ac41a4f1b3be28916fb756147afe2058801d777d6599f663f1d55dbc3f5e77",
+            "candidate_sha256": "777ba1e48561b3983d8a6ab2fdab0b55845f0477a1f2c78da3fb222553778211",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-036-25247923",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247922",
+      "title": "Experimental identification under incomplete compliance and confounding",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
+      "folder": "2026_GNNDomainCausalDiscovery",
+      "representation": "bibliography-folder",
+      "rationale": "Work 272 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-causal-discovery. The version DOI 10.5281/zenodo.25247923 appears in the PDF and README at 6ccdc8a5524216ef2c842bcf898ef94c5a37df51. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247922",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247922",
+          "release_tag": "v2026.12.16",
+          "title": "Experimental identification under incomplete compliance and confounding",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247923",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247923",
+            "record_sha256": "5f25c77e63700a2928b4e5c78e63931fdce2e971cc23c8fbe0d697e944ac0d65",
+            "candidate_sha256": "4caa4986221882f849b10c2c51866c0fbcea5411afa7e144111e8964fce90c42",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-037-25247867",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247866",
+      "title": "Timing and tonal inference in changing musical ensembles",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-music",
+      "folder": "2026_GNNDomainMusic",
+      "representation": "bibliography-folder",
+      "rationale": "Work 273 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-music. The version DOI 10.5281/zenodo.25247867 appears in the PDF and README at c3ebb9e3c2f8abe099e0c3e35e05be97824aead8. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247866",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-music",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247866",
+          "release_tag": "v2026.12.16",
+          "title": "Timing and tonal inference in changing musical ensembles",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247867",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247867",
+            "record_sha256": "1189615dd5544372fd7eb6c04389b8bfebf86f414b8f7ebe1e872cea18119322",
+            "candidate_sha256": "de25349afd1dff88280104d828b69255ddaa1752f6eea9a143dbbb0d9a2847a0",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-038-25247851",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247850",
+      "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-proof-repair",
+      "folder": "2026_GNNDomainProofRepair",
+      "representation": "bibliography-folder",
+      "rationale": "Work 274 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-proof-repair. The version DOI 10.5281/zenodo.25247851 appears in the PDF and README at 392d176b5586f38d1e20e967ef3fc71db74e58de. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247850",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-proof-repair",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247850",
+          "release_tag": "v2026.12.16",
+          "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247851",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247851",
+            "record_sha256": "10fc5fa086a78b14d39f9ca24c794c044764dbe45e7e8b40ab96a3d5117eb3e9",
+            "candidate_sha256": "bc791e4a50141715c1ce48e0cc4d424fc0f28b1ceab7d2a86bbf63ec89f70d55",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-039-25247847",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247846",
+      "title": "Replication design under cohort overlap and selective disclosure",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-replication-design",
+      "folder": "2026_GNNDomainReplicationDesign",
+      "representation": "bibliography-folder",
+      "rationale": "Work 275 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-replication-design. The version DOI 10.5281/zenodo.25247847 appears in the PDF and README at 570b0ccb4d943c5b25a497e3cde8f9a3f093edcf. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247846",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-replication-design",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247846",
+          "release_tag": "v2026.12.16",
+          "title": "Replication design under cohort overlap and selective disclosure",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247847",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247847",
+            "record_sha256": "2075725b2c11d39ea636ce962bc85511e3350e6f60a1d6d2a04c242fcc84b907",
+            "candidate_sha256": "88643dee38c121d2f9b91eddf810e070ba3461ffee1d27abb2043481c4bb8650",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-040-25247896",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247895",
+      "title": "The value of demand reports and substitution in inventory control",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
+      "folder": "2026_GNNDomainSupplyChains",
+      "representation": "bibliography-folder",
+      "rationale": "Work 276 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-supply-chains. The version DOI 10.5281/zenodo.25247896 appears in the PDF and README at d18d9753c52a8fcc9b779232695b571dcf0938c7. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247895",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247895",
+          "release_tag": "v2026.12.16",
+          "title": "The value of demand reports and substitution in inventory control",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247896",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247896",
+            "record_sha256": "bd55747f64c126a7924fe44cf6256013ae074ffe9b8eb14579cbaff7bf4f52b8",
+            "candidate_sha256": "9d4ece31723fefd28657c3a54dbf677a25c87d00710bcc0aa12548263be7adf1",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-041-25247929",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247928",
+      "title": "Transfer protection and headway regulation in stochastic transit networks",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-domain-transit",
+      "folder": "2026_GNNDomainTransit",
+      "representation": "bibliography-folder",
+      "rationale": "Work 277 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-domain-transit. The version DOI 10.5281/zenodo.25247929 appears in the PDF and README at 6a69456680f5e0d57e19bf5adbe032735a0c87de. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247928",
+          "github_repo": "ActiveInferenceInstitute/gnn-domain-transit",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247928",
+          "release_tag": "v2026.12.16",
+          "title": "Transfer protection and headway regulation in stochastic transit networks",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247929",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247929",
+            "record_sha256": "06038fe522eb6c6673504b01c620f0afe0b11b2c868b2e5cfef60bfaf87ade08",
+            "candidate_sha256": "f42b9d892b0957360e0354f25370ecf6ac6fb9cd4bc857007c9151de2a3607b9",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-042-25247794",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25247793",
+      "title": "What a reproducible experiment can establish about independent evidence",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-research",
+      "folder": "2026_GNNResearch",
+      "representation": "bibliography-folder",
+      "rationale": "Work 266 has its own Zenodo preprint and repository. The deposit links ActiveInferenceInstitute/gnn-research. The version DOI 10.5281/zenodo.25247794 appears in the PDF and README at 5505517a0ff1fe2e6bf9fb262ba8718fd70c9d05. The PDF in v2026.12.16 has the same SHA-256 as the deposit. The concept DOI identifies this work across editions.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25247793",
+          "github_repo": "ActiveInferenceInstitute/gnn-research",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25247793",
+          "release_tag": "v2026.12.16",
+          "title": "What a reproducible experiment can establish about independent evidence",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25247794",
+          "source_report": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+          "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+          "edition_evidence": {
+            "schema_version": 1,
+            "record_id": "25247794",
+            "record_sha256": "6c221288cf01feb024a2d93cf484bc56db36081df7d2aa181a408f1eb74df9b0",
+            "candidate_sha256": "14cd2f8cdaf883d4269af58be459ce98f2f2890ba11caaf2d9b676d483a291ef",
+            "source": {
+              "kind": "git_blob",
+              "commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274",
+              "url": "https://github.com/docxology/docxology/blob/5d019cc337c48ecbff746a63f940f2b09d0d4274/reports/paired_publications_2026-12-16.json",
+              "blob_oid": "3f9563e55815865826b4a1f74bd0bd6cc3fca84a",
+              "sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd"
+            }
+          }
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:26:05Z"
+    },
+    {
+      "id": "P20261216-043-25308160",
+      "decision": "accept",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "folder": "",
+      "representation": "software-catalog",
+      "rationale": "The software deposit contains a source archive, a Python source distribution and a wheel. The repository is already curated. The deposit and DataCite link to the matching v2026.12.16 tag. Link this software DOI from the catalog.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25308159",
+          "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+          "zenodo_record_url": "https://zenodo.org/records/25308159",
+          "release_tag": "v2026.12.16",
+          "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+          "review_decision": "accept",
+          "zenodo_version_record_id": "25308160",
+          "source_report": "reports/publication_intake_2026-12-16.json",
+          "source_report_sha256": "852b2ede9ce92bef8828f9d9744b57ac7a209d09d28fee79cb9e4067795d843e"
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:39:35Z",
+      "standalone_software": true
+    },
+    {
+      "id": "P20261216-044-25308160",
+      "decision": "superseded",
+      "doi": "10.5281/zenodo.25308159",
+      "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+      "candidate_github_repo": "ActiveInferenceInstitute/gnn-categorical",
+      "folder": "",
+      "representation": "version-history-only",
+      "rationale": "The software deposit contains a source archive, a Python source distribution and a wheel. The repository is already curated. The deposit identifies v2026.12.16. Retain v2026.12.12 as an earlier release only.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25308159",
+          "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+          "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+          "zenodo_record_url": "https://zenodo.org/records/25308159",
+          "release_tag": "v2026.12.12",
+          "title": "Categorical GNN: generative models in Generalized Notation Notation as models of coherent theories",
+          "review_decision": "superseded",
+          "zenodo_version_record_id": "25308160",
+          "source_report": "reports/publication_intake_2026-12-16.json",
+          "source_report_sha256": "852b2ede9ce92bef8828f9d9744b57ac7a209d09d28fee79cb9e4067795d843e"
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:39:35Z"
     }
   ],
-  "updated_at": "2026-12-16T19:28:25.786276+00:00",
+  "updated_at": "2026-12-16T22:39:35Z",
   "current_edition_review_2026_11_06": {
     "schema_version": 1,
     "decided_by": "Codex public-source curation (owner-authorized)",

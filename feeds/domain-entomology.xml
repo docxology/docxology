@@ -4,9 +4,23 @@
     <title>Entomology &amp; Collective Behavior — RSS</title>
     <link>https://danielarifriedman.com/domain-entomology.html</link>
     <description>Ant colony behavior, physiology, transcriptomics, and computational models of collective cognition.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-entomology.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>Contact reliability and adaptive allocation in simulated ant colonies</title>
+      <link>https://doi.org/10.5281/zenodo.25247914</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247914</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Social evidence in honeybee nest choice and adaptive foraging</title>
+      <link>https://doi.org/10.5281/zenodo.25247831</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247831</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
     <item>
       <title>Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework</title>
       <link>https://doi.org/10.5281/zenodo.25130682</link>
@@ -200,20 +214,6 @@
       <title>Active InferAnt Stream 009.1 ~ How to Accelerate? Active Inference Mountain Car in RxInfer.jl</title>
       <link>https://danielarifriedman.com/videos/institute-cmPPvfElkCE.html</link>
       <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-cmPPvfElkCE.html</guid>
-      <pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Active InferAnt Stream 010.1 ~ plain_text for active_inference: Modeling, Learning, and Exploration</title>
-      <link>https://danielarifriedman.com/videos/institute-ed9iSi4cD3o.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-ed9iSi4cD3o.html</guid>
-      <pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate>
-      <description>Video — Active Inference Institute</description>
-    </item>
-    <item>
-      <title>Active InferAnt Stream 010.2 ~ plain_text too: Learning Paths, Application Guides, and More Things</title>
-      <link>https://danielarifriedman.com/videos/institute-Gl7yd2MRjmk.html</link>
-      <guid isPermaLink="true">https://danielarifriedman.com/videos/institute-Gl7yd2MRjmk.html</guid>
       <pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate>
       <description>Video — Active Inference Institute</description>
     </item>

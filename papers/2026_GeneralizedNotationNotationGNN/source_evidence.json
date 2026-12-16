@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "GeneralizedNotationNotation_v2026.12.16.pdf",
+    "version": "v2026.12.16",
+    "record_id": "25306355",
+    "bytes": 2191363,
+    "sha256": "8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be",
+    "concept_doi": "10.5281/zenodo.7803313",
+    "artifact_doi": "10.5281/zenodo.25306355",
+    "md5": "0defd73d2566cb431088fc74156d01f5",
+    "pages": 50,
+    "storage": "local",
+    "archive_url": "https://zenodo.org/api/records/25306355/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v2026.12.16.zip/content",
+    "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-dc44adc/output/pdf/GeneralizedNotationNotation_combined.pdf",
+    "archive_sha256": "33790d252dcf439d2de050a7abf0d2a8160f14bbd815946cd7a1cff5779c8ff1",
+    "archive_md5": "0f69133263dd5aa3cc1819f5b5305ce8",
+    "archive_size_bytes": 49278677,
+    "review_scope": "The PDF is a member of the verified Zenodo software ZIP. Zenodo lists only the ZIP."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "5a7f23433b3bbed661958693a146b298f3d154bf343d97e0325e5be4a8e9b60d",
+    "source_pdf_sha256": "8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25306355",
+    "record_id": "25306355",
+    "doi": "10.5281/zenodo.25306355",
+    "conceptdoi": "10.5281/zenodo.7803313",
+    "title": "Generalized_Notation_Notation (GNN)",
+    "publication_date": "2026-12-16",
+    "version": "v2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/tree/v2026.12.16",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Licensing from version 5.4.0: the GNN tooling (source code, tests, scripts, configuration, example models and pipeline data) is licensed under the Apache License 2.0, and redistributions keep the NOTICE file. The GNN specification and documentation, including the rendered manuscript, figures, slides and web pages, are licensed under Creative Commons Attribution 4.0 International. REUSE.toml in the archive records the license of every path, and third-party material keeps its own terms, listed in NOTICE. Releases up to and including 5.3.0 were published under CC BY-NC-SA 4.0 and remain available under those terms.",
+    "files": [
+      {
+        "id": "490e9a2f-4531-4b24-b339-ca6a9372f9ee",
+        "key": "ActiveInferenceInstitute/Generalized_Notation_Notation-v2026.12.16.zip",
+        "size": 49278677,
+        "checksum": "md5:0f69133263dd5aa3cc1819f5b5305ce8",
+        "links": {
+          "self": "https://zenodo.org/api/records/25306355/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v2026.12.16.zip/content"
+        }
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:18:19Z",
+    "published_at": "2026-12-16T20:40:23.458459+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.7803313",
+        "title": "Generalized_Notation_Notation (GNN)",
+        "doi": "10.5281/zenodo.7803313",
+        "state": "findable",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "COMP",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "SoftwareSourceCode",
+          "resourceType": "",
+          "resourceTypeGeneral": "Software"
+        },
+        "version": "v2026.12.16",
+        "rightsList": [
+          {
+            "rights": "Apache License 2.0",
+            "rightsUri": "http://www.apache.org/licenses/LICENSE-2.0",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "apache-2.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ]
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25306355",
+        "title": "Generalized_Notation_Notation (GNN)",
+        "doi": "10.5281/zenodo.25306355",
+        "state": "findable",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "COMP",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "SoftwareSourceCode",
+          "resourceType": "",
+          "resourceTypeGeneral": "Software"
+        },
+        "version": "v2026.12.16",
+        "rightsList": [
+          {
+            "rights": "Apache License 2.0",
+            "rightsUri": "http://www.apache.org/licenses/LICENSE-2.0",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "apache-2.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ]
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "GeneralizedNotationNotation for State-Space Models",
+    "subtitle": "From latent dynamics and observation laws to inference and action",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "orcid": "0000-0001-6232-9096",
+    "printed_doi": "10.5281/zenodo.7803313",
+    "affiliation": "Active Inference Institute",
+    "review_scope": "The rendered first page shows the title, subtitle, sole author, ORCID, concept DOI and date."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
+    "source_commit": "fd20d80d02e3af46f45e3d249b18711d41412abb",
+    "tag": "v2026.12.16",
+    "tag_object": "dc44adcdf399ad5635f65f93d83368b84065d92b",
+    "release_url": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16",
+    "manuscript_source": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/blob/fd20d80d02e3af46f45e3d249b18711d41412abb/output/pdf/GeneralizedNotationNotation_combined.pdf",
+    "implementation_counts_revision": "9fb57b15e84b002892c2cb0e228d49416224e823",
+    "scope": "The annotated tag identifies the archive prefix. Its target commit contains the same PDF, abstract and rights files. Page 25 identifies the earlier source revision used for implementation counts."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        7
+      ],
+      [
+        18
+      ],
+      [
+        27
+      ],
+      [
+        29
+      ],
+      [
+        36
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        5
+      ],
+      [
+        27
+      ],
+      [
+        28
+      ],
+      [
+        29
+      ],
+      [
+        39
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Daniel Ari Friedman licenses the manuscript and figures under CC BY 4.0. The GNN tooling uses Apache 2.0. The earlier v3.6.0 manuscript retains its CC BY-NC-SA 4.0 license.",
+    "observed": "2026-12-16",
+    "notice": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/blob/fd20d80d02e3af46f45e3d249b18711d41412abb/NOTICE",
+    "path_rules": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/blob/fd20d80d02e3af46f45e3d249b18711d41412abb/REUSE.toml"
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-16.md",
+      "sha256": "42d7d31e6e7b3238bd571f0262c0a0d1cc8b5ceb44dfa5478269355fdfce5983",
+      "edition": "v3.6.0",
+      "source_pdf": "GeneralizedNotationNotation_v3.6.0.pdf",
+      "source_pdf_sha256": "acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784",
+      "source_pdf_bytes": 1431074,
+      "source_pdf_md5": "4f4d2741ce055eff07ef3c180ab6f879",
+      "record_id": "22985529",
+      "title": "GeneralizedNotationNotation: A Text Language for Active Inference Models",
+      "publication_date": "2026-09-27",
+      "artifact_doi": "10.5281/zenodo.22985529",
+      "prior_pdf_git": "https://github.com/docxology/docxology/blob/fded1dd445e8ea6541719276506d5f4f3f319084/papers/2026_GeneralizedNotationNotationGNN/GeneralizedNotationNotation_v3.6.0.pdf",
+      "prior_metadata_git": "https://github.com/docxology/docxology/blob/fded1dd445e8ea6541719276506d5f4f3f319084/papers/2026_GeneralizedNotationNotationGNN/metadata.json",
+      "prior_text_git": "https://github.com/docxology/docxology/blob/fded1dd445e8ea6541719276506d5f4f3f319084/papers/2026_GeneralizedNotationNotationGNN/full_text.md",
+      "prior_citation_git": "https://github.com/docxology/docxology/blob/fded1dd445e8ea6541719276506d5f4f3f319084/papers/2026_GeneralizedNotationNotationGNN/CITATION.cff",
+      "source_provenance": {
+        "source": "Zenodo record 22985529, GNN v3.6.0",
+        "retrieved_on": "2026-10-01",
+        "metadata_url": "https://zenodo.org/api/records/22985529",
+        "download_url": "https://zenodo.org/api/records/22985529/files/ActiveInferenceInstitute/Generalized_Notation_Notation-v3.6.0.zip/content",
+        "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-da3b26e/output/pdf/GeneralizedNotationNotation_combined.pdf",
+        "archive_md5": "bc1c3cd5b4de0f60f51ddf0f24e261da",
+        "archive_sha256": "b1bddab4b96f890338e23064300cde2ce9200dc223ae24a4e0a7287f244cb0cf",
+        "archive_size_bytes": 22218700,
+        "sha256": "acb7749c561b26562064421ca2f7fbca68c8b0e8a955082e5d5a3e28b50bd784",
+        "size_bytes": 1431074,
+        "license": "CC BY-NC-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "license_evidence": "The exact Zenodo record license id is cc-by-nc-sa-4.0; the archive LICENSE.md independently states CC BY-NC-SA 4.0.",
+        "identity_check": "The PDF cover names Daniel Ari Friedman, Active Inference Institute, ORCID 0000-0001-6232-9096 and concept DOI 10.5281/zenodo.7803313. The enclosing archive matches the current registered file MD5."
+      },
+      "abstract_provenance": {
+        "source": "Rendered manuscript Abstract in exact Zenodo v3.6.0 archive",
+        "source_document": "GeneralizedNotationNotation_v3.6.0.pdf",
+        "archive_member": "ActiveInferenceInstitute-Generalized_Notation_Notation-da3b26e/output/manuscript/00_abstract.md",
+        "retrieved_on": "2026-10-01",
+        "notes": "Transcribed from the generated, substituted Abstract section; Markdown inline-code markers and bibliography citation keys removed for display."
+      },
+      "creator_credit_decision": {
+        "date": "2026-10-01",
+        "decision": "The v3.6.0 archived artifact uses the single creator recorded by its Zenodo version and manuscript cover. Earlier v1.8.0 metadata credited The GeneralizedNotationNotation Community Contributors; this historical credit is preserved here instead of represented as a current v3.6.0 author.",
+        "earlier_version_doi": "10.5281/zenodo.20668103",
+        "earlier_creators": [
+          "Friedman, Daniel Ari",
+          "The GeneralizedNotationNotation Community Contributors"
+        ],
+        "current_concept_verification": "Direct DataCite resolution of the canonical concept DOI on 2026-10-01 also names Friedman alone; the current author list follows that record and the v3.6.0 manuscript."
+      },
+      "summary_provenance": {
+        "source": "full_text.md",
+        "date": "2026-10-01",
+        "procedure": "Read the manuscript distributed in the exact v3.6.0 Zenodo archive and summarize its documented methods, capabilities, and limitations with verbatim excerpts.",
+        "notes": "The manuscript is a descriptive software account. Source summaries do not assert that the downstream commands or runtime capabilities were independently executed in this bibliography pass. The PDF cover is dated 2026-09-22; the enclosing v3.6.0 release was published 2026-09-27, and its limitations section refers to GNN 3.5.0. Numerical scope is the manuscript snapshot rather than a fresh live repository count.",
+        "reviewed": "2026-10-01: independent contextual review of all four methods and five findings, with source identity, abstract, license and hash verification."
+      },
+      "license": {
+        "id": "cc-by-nc-sa-4.0"
+      }
+    }
+  ]
+}

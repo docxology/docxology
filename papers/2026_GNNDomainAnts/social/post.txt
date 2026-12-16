@@ -1,0 +1,9 @@
+Contact reliability and adaptive allocation in simulated ant colonies
+
+Two simulated ant colony tasks test when workers benefit from weighing contacts by reliability or inspecting a route after a trail becomes obsolete.
+
+Implication: Under stress, weighting contact marks by reliability saved 0.06072 task and movement cost units on average (paired standard error 0.00752).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-ants

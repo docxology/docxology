@@ -1,0 +1,9 @@
+What a reproducible experiment can establish about independent evidence
+
+Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.
+
+Implication: Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-research

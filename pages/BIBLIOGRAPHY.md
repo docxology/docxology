@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**261 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**273 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-856_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -34,9 +34,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**234** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
+**246** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
 
-> **261** works in the table below **·** **260** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **273** works in the table below **·** **272** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -307,6 +307,18 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 263 | 2026 | 🧠 | Paper | Active Inference Skills | *Zenodo* | [10.5281/zenodo.25216383](https://doi.org/10.5281/zenodo.25216383) | [📁](../papers/2026_ActiveInferenceSkills/) | Friedman, Daniel Ari |
 | 264 | 2026 | 💻 | Report | Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes | *Zenodo* | [10.5281/zenodo.25219739](https://doi.org/10.5281/zenodo.25219739) | [📁](../papers/2026_InferenceCooperative/) | Friedman, Daniel Ari |
 | 265 | 2026 | 💻 | Paper | FourCast — What a cut can tell us about a live stream | *Zenodo (working paper)* | [10.5281/zenodo.25259002](https://doi.org/10.5281/zenodo.25259002) | [📁](../papers/2026_FourCast/) | Friedman, Daniel Ari |
+| 266 | 2026 | 🧠 | Paper | What a reproducible experiment can establish about independent evidence | *Zenodo (preprint)* | [10.5281/zenodo.25247793](https://doi.org/10.5281/zenodo.25247793) | [📁](../papers/2026_GNNResearch/) | Friedman, Daniel Ari |
+| 267 | 2026 | 🧠 | Paper | Independent checks for generative models under changing observation laws | *Zenodo (preprint)* | [10.5281/zenodo.25247819](https://doi.org/10.5281/zenodo.25247819) | [📁](../papers/2026_GNNBenchmarks/) | Friedman, Daniel Ari |
+| 268 | 2026 | 🐜 | Paper | Contact reliability and adaptive allocation in simulated ant colonies | *Zenodo (preprint)* | [10.5281/zenodo.25247914](https://doi.org/10.5281/zenodo.25247914) | [📁](../papers/2026_GNNDomainAnts/) | Friedman, Daniel Ari |
+| 269 | 2026 | 🧠 | Paper | Transient follow-up and population inference under selective observation | *Zenodo (preprint)* | [10.5281/zenodo.25247907](https://doi.org/10.5281/zenodo.25247907) | [📁](../papers/2026_GNNDomainAstronomy/) | Friedman, Daniel Ari |
+| 270 | 2026 | 🐜 | Paper | Social evidence in honeybee nest choice and adaptive foraging | *Zenodo (preprint)* | [10.5281/zenodo.25247831](https://doi.org/10.5281/zenodo.25247831) | [📁](../papers/2026_GNNDomainBees/) | Friedman, Daniel Ari |
+| 271 | 2026 | 🧠 | Paper | Retrieval and temporal validity in a synthetic case-law archive | *Zenodo (preprint)* | [10.5281/zenodo.25247935](https://doi.org/10.5281/zenodo.25247935) | [📁](../papers/2026_GNNDomainCaseLaw/) | Friedman, Daniel Ari |
+| 272 | 2026 | 🧠 | Paper | Experimental identification under incomplete compliance and confounding | *Zenodo (preprint)* | [10.5281/zenodo.25247922](https://doi.org/10.5281/zenodo.25247922) | [📁](../papers/2026_GNNDomainCausalDiscovery/) | Friedman, Daniel Ari |
+| 273 | 2026 | 🧠 | Paper | Timing and tonal inference in changing musical ensembles | *Zenodo (preprint)* | [10.5281/zenodo.25247866](https://doi.org/10.5281/zenodo.25247866) | [📁](../papers/2026_GNNDomainMusic/) | Friedman, Daniel Ari |
+| 274 | 2026 | 🧠 | Paper | Stale diagnostics and dependency-aware maintenance of Lean proofs | *Zenodo (preprint)* | [10.5281/zenodo.25247850](https://doi.org/10.5281/zenodo.25247850) | [📁](../papers/2026_GNNDomainProofRepair/) | Friedman, Daniel Ari |
+| 275 | 2026 | 🧠 | Paper | Replication design under cohort overlap and selective disclosure | *Zenodo (preprint)* | [10.5281/zenodo.25247846](https://doi.org/10.5281/zenodo.25247846) | [📁](../papers/2026_GNNDomainReplicationDesign/) | Friedman, Daniel Ari |
+| 276 | 2026 | 🧠 | Paper | The value of demand reports and substitution in inventory control | *Zenodo (preprint)* | [10.5281/zenodo.25247895](https://doi.org/10.5281/zenodo.25247895) | [📁](../papers/2026_GNNDomainSupplyChains/) | Friedman, Daniel Ari |
+| 277 | 2026 | 🧠 | Paper | Transfer protection and headway regulation in stochastic transit networks | *Zenodo (preprint)* | [10.5281/zenodo.25247928](https://doi.org/10.5281/zenodo.25247928) | [📁](../papers/2026_GNNDomainTransit/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index
@@ -315,6 +327,8 @@ The contributor column lists authors unless otherwise specified: the contributor
 
 > Current domain total: [current totals](../reports/current_counts.md)
 
+- **2026** — Contact reliability and adaptive allocation in simulated ant colonies · [📁](../papers/2026_GNNDomainAnts/)
+- **2026** — Social evidence in honeybee nest choice and adaptive foraging · [📁](../papers/2026_GNNDomainBees/)
 - **2026** — Entomology Technology (EntoTech) · [📁](../papers/2026_EntoTech/)
 - **2026** — Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology · [📁](../papers/2026_EntoLinguistics/)
 - **2025** — Computational Complexity and Energetics of the Ant Stack · [📁](../papers/2025_AntStackComplexity/)
@@ -328,6 +342,16 @@ The contributor column lists authors unless otherwise specified: the contributor
 
 > Current domain total: [current totals](../reports/current_counts.md)
 
+- **2026** — What a reproducible experiment can establish about independent evidence · [📁](../papers/2026_GNNResearch/)
+- **2026** — Independent checks for generative models under changing observation laws · [📁](../papers/2026_GNNBenchmarks/)
+- **2026** — Transient follow-up and population inference under selective observation · [📁](../papers/2026_GNNDomainAstronomy/)
+- **2026** — Retrieval and temporal validity in a synthetic case-law archive · [📁](../papers/2026_GNNDomainCaseLaw/)
+- **2026** — Experimental identification under incomplete compliance and confounding · [📁](../papers/2026_GNNDomainCausalDiscovery/)
+- **2026** — Timing and tonal inference in changing musical ensembles · [📁](../papers/2026_GNNDomainMusic/)
+- **2026** — Stale diagnostics and dependency-aware maintenance of Lean proofs · [📁](../papers/2026_GNNDomainProofRepair/)
+- **2026** — Replication design under cohort overlap and selective disclosure · [📁](../papers/2026_GNNDomainReplicationDesign/)
+- **2026** — The value of demand reports and substitution in inventory control · [📁](../papers/2026_GNNDomainSupplyChains/)
+- **2026** — Transfer protection and headway regulation in stochastic transit networks · [📁](../papers/2026_GNNDomainTransit/)
 - **2026** — Active Inference Skills · [📁](../papers/2026_ActiveInferenceSkills/)
 - **2026** — Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics · [📁](../papers/2026_FEPLean/)
 - **2026** — Compositional Approaches to Linguistic Case for Cognitive Modeling · [📁](../papers/2026_CognitiveCaseDiagrams/)

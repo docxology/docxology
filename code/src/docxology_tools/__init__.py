@@ -91,6 +91,7 @@ MODULES: tuple[str, ...] = (
     "count_consistency",
     "deploy_freshness",
     "domain_inference",
+    "europe_pmc",
     "generated_outputs",
     "generation_plan",
     "manuscript_validation",

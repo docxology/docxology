@@ -1,0 +1,9 @@
+Experimental identification under incomplete compliance and confounding
+
+Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.
+
+Implication: Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery

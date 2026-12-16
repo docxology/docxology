@@ -1,0 +1,9 @@
+Retrieval and temporal validity in a synthetic case-law archive
+
+In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.
+
+Implication: Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law

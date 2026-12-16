@@ -1,0 +1,127 @@
+{
+  "title": "Independent checks for generative models under changing observation laws",
+  "version": "2026.12.16",
+  "doi_url": "https://doi.org/10.5281/zenodo.25247819",
+  "zenodo_record": "https://zenodo.org/records/25247820",
+  "record_id": "25247820",
+  "artifact_doi": "10.5281/zenodo.25247820",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247820",
+  "publication_date": "2026-12-16",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.",
+  "abstract": "The benchmark recalculates paired scores and checks whether equal scores hide different recorded outputs. In a separate experiment, a flag tells the reader whether the second of two reports might copy the first. When flag errors and missing reports changed, a reader using the original calibration scored worse on average than one that ignored the flag. The analysis distinguishes arithmetic checks from checks on what a policy could observe.",
+  "pages": 22,
+  "methods": [
+    {
+      "name": "Score reconstruction",
+      "description": "The checker recomputes each paired gain before rounding and tests whether records belong to the correct study, appear in the right order and retain the expected observations.",
+      "evidence": "We test numeric preservation, study identity, order of matching, observation digests and counts separately."
+    },
+    {
+      "name": "Report provenance",
+      "description": "Four readers use the same two reports but differ in how they model copying and whether they trust the label that marks a copy.",
+      "evidence": "We compare four readers who see identical pairs of reports. One treats the second as a new sample. One models copying but ignores the tag. One uses the original calibration. The fourth knows how the new reporting system works."
+    },
+    {
+      "name": "Sensitivity to omissions",
+      "description": "An exploratory analysis ranks contributions to a lead and finds how few selected pairs could erase it.",
+      "evidence": "For a strict sample lead, rank the paired contributions from most to least favorable to the leading arm. Removing that prefix gives the smallest number of omissions capable of erasing the lead."
+    }
+  ],
+  "key_findings": [
+    "Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.",
+    "When flag reliability changed, using the original calibration increased average log loss by 0.04717 nats per decision relative to ignoring the flag (standard error 0.01829).",
+    "In the exploratory analysis, selected omissions could erase 47 of 50 strict leads while leaving at least one pair. In the other three comparisons every pair favored the same policy."
+  ],
+  "key_findings_evidence": [
+    "Among 20,480 primary pairs, 7,918 had equal scores. Of these, 2,340 had different recorded outputs.",
+    "The held-out sample reverses the comparison with an excess of 0.04717 and standard error 0.01829.",
+    "Among 50 strict score comparisons, 47 admit such an omission while retaining at least one pair. In three, every pair favors the same arm."
+  ],
+  "doi": "10.5281/zenodo.25247819",
+  "venue": "Zenodo (preprint)",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies"
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-benchmarks",
+  "pdf_sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf",
+  "license": "Apache-2.0",
+  "summary_provenance": {
+    "source": "full_text.md",
+    "date": "2026-12-16",
+    "work_kind": "Preprint",
+    "method": "Each supporting passage was checked against the cited PDF page with normalized whitespace.",
+    "notes": "The benchmark checks calculations on the released simulation records. The omission analysis describes how concentrated a lead was and gives no estimate of the probability that records go missing.",
+    "source_pdf_sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf",
+    "source_text_sha256": "a2da83f3047e4b66aace2820676cfd9cd205c2e98ad87c903ed51a0febe0dfbd",
+    "selected_record_id": "25247820"
+  },
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNBenchmarks/full_text.md"
+    ],
+    "completed_at": "2026-12-16"
+  },
+  "files": [
+    {
+      "name": "gnn-benchmarks.pdf",
+      "size_bytes": 723156,
+      "checksum": "md5:e1a7252c6a6db0b3aea3c6f1304bc99b",
+      "download_url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content"
+    },
+    {
+      "name": "gnn-benchmarks-v2026.12.16-source.zip",
+      "size_bytes": 4374933,
+      "checksum": "md5:c3fb5bc50ba9cff5e61a5a5d708c12e5",
+      "download_url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks-v2026.12.16-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/26f8bb40d2a059611db8b92dd216b9a39875fc8e"
+    }
+  ],
+  "checked_at": "2026-12-16T22:19:08Z",
+  "remote_primary_pdf": {
+    "name": "gnn-benchmarks.pdf",
+    "url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247820",
+    "bytes": 723156,
+    "sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf"
+  },
+  "document_title": "Independent checks for generative models under changing observation laws",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-benchmarks"
+  ],
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "gnn-benchmarks.pdf"
+}

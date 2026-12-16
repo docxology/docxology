@@ -1,0 +1,9 @@
+Stale diagnostics and dependency-aware maintenance of Lean proofs
+
+Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.
+
+Implication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair

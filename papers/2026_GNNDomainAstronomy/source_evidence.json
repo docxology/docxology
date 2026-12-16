@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-astronomy.pdf",
+    "url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content",
+    "version": "2026.12.16",
+    "record_id": "25247908",
+    "bytes": 833769,
+    "sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd",
+    "concept_doi": "10.5281/zenodo.25247907",
+    "artifact_doi": "10.5281/zenodo.25247908",
+    "md5": "71caa95487cdffdcb2d96199425a291c",
+    "pages": 22,
+    "storage": "The local PDF matches the Zenodo file and the repository release.",
+    "review_scope": "Checked the title, printed DOI, supporting passages and file identity. The study results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "181df387713ef34ce3e06b81a9191b141b4221c29562bd3f2ec97a2044ca7904",
+    "source_pdf_sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25247908",
+    "record_id": "25247908",
+    "doi": "10.5281/zenodo.25247908",
+    "conceptdoi": "10.5281/zenodo.25247907",
+    "title": "Transient follow-up and population inference under selective observation",
+    "publication_date": "2026-12-16",
+    "version": "2026.12.16",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "gnn-domain-astronomy.pdf",
+        "size": 833769,
+        "checksum": "md5:71caa95487cdffdcb2d96199425a291c"
+      },
+      {
+        "key": "gnn-domain-astronomy-v2026.12.16-source.zip",
+        "size": 6234167,
+        "checksum": "md5:a73ee471191daa60a08074745046a4a3"
+      }
+    ],
+    "observed": "2026-12-16",
+    "observed_at": "2026-12-16T22:19:38Z",
+    "published_at": "2026-12-16T20:14:07.295680+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247907",
+        "doi": "10.5281/zenodo.25247907",
+        "state": "findable",
+        "title": "Transient follow-up and population inference under selective observation",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25247908",
+        "doi": "10.5281/zenodo.25247908",
+        "state": "findable",
+        "title": "Transient follow-up and population inference under selective observation",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "",
+          "resourceTypeGeneral": "Preprint"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "Transient follow-up and population inference under selective observation",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "printed_doi": "10.5281/zenodo.25247908",
+    "review_scope": "The title and version DOI match the first page and the repository README."
+  },
+  "repository_observation": {
+    "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy",
+    "source_commit": "c85a41e0395cd12ce581b96db90cbcf5dc3e36ee",
+    "readme": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/blob/c85a41e0395cd12ce581b96db90cbcf5dc3e36ee/README.md",
+    "release": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.16",
+    "scope": "The release PDF matches the Zenodo deposit byte for byte. The repository supplies the accompanying software."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        12
+      ],
+      [
+        13
+      ],
+      [
+        16
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-16"
+  }
+}

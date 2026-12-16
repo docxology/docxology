@@ -1,0 +1,9 @@
+Independent checks for generative models under changing observation laws
+
+An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.
+
+Implication: Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks

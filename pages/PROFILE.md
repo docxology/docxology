@@ -187,7 +187,7 @@ The curated bibliography remains the source of truth for this repository. Public
 |--------|-----------------|
 | [ORCID](https://orcid.org/0000-0001-6232-9096) | 20 public work groups |
 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records |
-| [Europe PMC](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints |
+| [Europe PMC](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | [Dated exact-author results, including preprints](DISCOVERY.md#research-indexes) |
 | [Crossref](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID |
 | [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | [Dated creator and ORCID query results](DISCOVERY.md) include versioned deposits and software archives. |
 | [GitHub](https://github.com/docxology) | Current public repository totals are recorded in [current counts](../reports/current_counts.md), with primary repositories in the [generated inventory](../repositories.html) and forks in the [fork archive](../repositories-forks.html) |

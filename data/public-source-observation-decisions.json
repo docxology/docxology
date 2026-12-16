@@ -73,20 +73,6 @@
       ]
     },
     {
-      "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
-      "label": "GitHub user ActiveInferenceInstitute",
-      "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
-      "current_sha256": "026c828639efa7407b6568ca0cbf79ba8b7ae6680b8a466137b052455863c213",
-      "decision": "acknowledged",
-      "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T19:28:25.786276+00:00",
-      "rationale": "GitHub reports 78 public repositories for the same ActiveInferenceInstitute organization, up from 66. This updates the account count. Catalog membership is reviewed separately.",
-      "curated_targets": [
-        "pages/EVIDENCE.md",
-        "data/github-repositories.json"
-      ]
-    },
-    {
       "id": "public-source-observation:Zenodo record 18686966",
       "label": "Zenodo record 18686966",
       "previous_sha256": "bda6cc68c9bf53dcfff8be08ef2547712efa949382ffbbc14be767ef154437c7",
@@ -165,16 +151,46 @@
       ]
     },
     {
+      "id": "public-source-observation:Europe PMC exact author records",
+      "label": "Europe PMC exact author records",
+      "previous_sha256": "dcf55659d22140741e655cac1aa8f3a65abf1c16498ebf4c02bd1186730c8dc9",
+      "current_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "decision": "acknowledged",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:30:30Z",
+      "rationale": "Europe PMC search was unavailable during the refresh. The failure supplies no new count. Keep the ten results observed on December 16 at 19:29 UTC in a dated reader link and explicitly label the outage. Retain the failed check for release verification.",
+      "curated_targets": [
+        "pages/LINKS.md",
+        "pages/DISCOVERY.md",
+        "discovery.html"
+      ]
+    },
+    {
+      "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
+      "label": "GitHub user ActiveInferenceInstitute",
+      "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+      "current_sha256": "7dc0723bf9821f975c85bf0dbbd8bd998868d79d6f97327a1f6b246148f61d2a",
+      "decision": "acknowledged",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-16T22:30:30Z",
+      "rationale": "The account timestamp changed. The 78 public repositories agree with the GitHub inventory. The owner confirmed inclusion of twelve individually reviewed GNN repositories in the curated software catalog.",
+      "curated_targets": [
+        "data/github-repositories.json",
+        "pages/SOFTWARE.md"
+      ]
+    },
+    {
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
       "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
-      "current_sha256": "f18e713ce0c667cf98c552716be750bc3df12b96de7fc7a790d3025044644fc1",
+      "current_sha256": "2ee331b077da08fb8d5751d5dfaa5434bb5bdcd5ff8730dc16787bdfce371907",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T19:28:25.786276+00:00",
-      "rationale": "Zenodo ORCID-linked records now total 235. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI.",
+      "decided_at": "2026-12-16T22:30:30Z",
+      "rationale": "The complete Zenodo ORCID-linked records search returned 248 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers.",
       "curated_targets": [
-        "papers/2026_FourCast/metadata.json",
+        "pages/SOFTWARE.md",
+        "pages/BIBLIOGRAPHY.md",
         "data/work-publication-history.json"
       ]
     },
@@ -182,13 +198,14 @@
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
       "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
-      "current_sha256": "0b711c80d3f635f78d9c0faa0251cd7595bb084eae1535693857d5f82a24855e",
+      "current_sha256": "3c00d8f86b98a54371cffa0bea68ed729221c6dae1ccf51dec7ef11cba186d50",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T19:28:25.786276+00:00",
-      "rationale": "Zenodo exact-name creator records now total 145. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI.",
+      "decided_at": "2026-12-16T22:30:30Z",
+      "rationale": "The complete Zenodo exact-name creator records search returned 158 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers.",
       "curated_targets": [
-        "papers/2026_FourCast/metadata.json",
+        "pages/SOFTWARE.md",
+        "pages/BIBLIOGRAPHY.md",
         "data/work-publication-history.json"
       ]
     }
@@ -496,6 +513,55 @@
             "pages/DISCOVERY.md",
             "pages/BIBLIOGRAPHY.md",
             "reports/zenodo_uncataloged_2026-12-16.json"
+          ]
+        }
+      ]
+    },
+    {
+      "reviewed_at": "2026-12-16T22:30:30Z",
+      "prior_ledger_sha256": "efe6268b8a2125eeb18fbca1bc673aa22215952ce27037f21b118052715ecd2f",
+      "prior_ledger_url": "https://github.com/docxology/docxology/blob/fded1dd445e8ea6541719276506d5f4f3f319084/data/public-source-observation-decisions.json",
+      "superseded_active_decisions": [
+        {
+          "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
+          "label": "GitHub user ActiveInferenceInstitute",
+          "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+          "current_sha256": "026c828639efa7407b6568ca0cbf79ba8b7ae6680b8a466137b052455863c213",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T19:28:25.786276+00:00",
+          "rationale": "GitHub reports 78 public repositories for the same ActiveInferenceInstitute organization, up from 66. This updates the account count. Catalog membership is reviewed separately.",
+          "curated_targets": [
+            "pages/EVIDENCE.md",
+            "data/github-repositories.json"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo ORCID-linked records",
+          "label": "Zenodo ORCID-linked records",
+          "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
+          "current_sha256": "f18e713ce0c667cf98c552716be750bc3df12b96de7fc7a790d3025044644fc1",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T19:28:25.786276+00:00",
+          "rationale": "Zenodo ORCID-linked records now total 235. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI.",
+          "curated_targets": [
+            "papers/2026_FourCast/metadata.json",
+            "data/work-publication-history.json"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo exact-name creator records",
+          "label": "Zenodo exact-name creator records",
+          "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
+          "current_sha256": "0b711c80d3f635f78d9c0faa0251cd7595bb084eae1535693857d5f82a24855e",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T19:28:25.786276+00:00",
+          "rationale": "Zenodo exact-name creator records now total 145. The first result is the FourCast 0.7.0 working paper. Both creator queries refer to the same update to work 265 under the existing concept DOI.",
+          "curated_targets": [
+            "papers/2026_FourCast/metadata.json",
+            "data/work-publication-history.json"
           ]
         }
       ]
