@@ -44,8 +44,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - Artifact DOI: [10.5281/zenodo.25091625](https://doi.org/10.5281/zenodo.25091625)
 - Zenodo record: [https://zenodo.org/records/25071358](https://zenodo.org/records/25071358)
 - PDF: [active-computeference.pdf](https://docxology.github.io/media/papers/2026_ActiveComputeference/active-computeference.pdf)
-- PDF: [companion.pdf](https://docxology.github.io/media/papers/2026_ActiveComputeference/companion.pdf)
-- PDF: [main.pdf](https://docxology.github.io/media/papers/2026_ActiveComputeference/main.pdf)
+- PDF: [companion.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveComputeference/companion.pdf)
+- PDF: [main.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveComputeference/main.pdf)
 - PDF SHA-256: 8bdcac10eb0d3388ba849b527d1f7960a1abbd0abcf9a2823563ad9ac901331e
 
 ## Citation

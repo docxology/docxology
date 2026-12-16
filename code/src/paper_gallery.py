@@ -12,10 +12,9 @@ from pathlib import Path
 
 from PIL import Image
 
-from docxology_tools.paper_artifacts import PaperResources, encoded_path, read_source_text
+from docxology_tools.paper_artifacts import RAW_ARCHIVE, PaperResources, encoded_path, read_source_text
 from docxology_tools.work_visuals import is_generated_work_media, natural_image_sort_key
 
-RAW_ARCHIVE = "https://raw.githubusercontent.com/docxology/docxology/main/"
 WORK_PREVIEW_LIMIT = 3
 WORK_PREVIEW_MAX_BYTES = 256 * 1024
 WORK_FIGURES_DIR = "assets/work-figures"

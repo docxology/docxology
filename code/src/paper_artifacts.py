@@ -22,6 +22,7 @@ if TYPE_CHECKING:
 from urllib.parse import quote
 
 SITE_URL = "https://danielarifriedman.com/"
+RAW_ARCHIVE = "https://raw.githubusercontent.com/docxology/docxology/main/"
 GITHUB_TREE = "https://github.com/docxology/docxology/tree/main/"
 
 
@@ -127,10 +128,36 @@ def media_plane_full_text_enabled(repo_root: Path) -> bool:
     return _media_plane_config(repo_root)[1]
 
 
-def paper_media_url(repo_root: Path, path: Path) -> str:
-    """Return the media-plane URL for a paper PDF or current full text.
+@functools.lru_cache(maxsize=8)
+def _reviewed_pdfs(registry: Path, modified_ns: int) -> frozenset[Path]:
+    del modified_ns  # Invalidate the selection when the audit writer updates the file.
+    entries = json.loads(registry.read_text(encoding="utf-8"))["entries"]
+    return frozenset(
+        Path(entry["local_pdf"])
+        for entry in entries.values()
+        if entry["status"] == "current" and entry.get("local_pdf")
+    )
 
-    Only ``papers/*.pdf`` files and the exact current
+
+def current_media_plane_pdf_paths(repo_root: Path) -> frozenset[Path] | None:
+    """Use the same reviewed editions for URL generation and Pages assembly.
+
+    Older checkouts without a registry retain their original PDF routes. An
+    empty selection in an existing registry never publishes every archive.
+    """
+    registry = repo_root / "data" / "paper-editions.json"
+    try:
+        modified_ns = registry.stat().st_mtime_ns
+    except FileNotFoundError:
+        return None
+    return _reviewed_pdfs(registry, modified_ns)
+
+
+def paper_media_url(repo_root: Path, path: Path) -> str:
+    """Return the public URL for a paper PDF or current full text.
+
+    PDFs outside the reviewed editions link to source custody. Only selected
+    PDF files and the exact current
     ``papers/<folder>/full_text.md`` participate, and full text also requires
     the explicit routing flag. Historical ``full_text_*`` variants are never
     media-routed, and Scholar alias PDFs under ``works/`` remain local because
@@ -152,6 +179,10 @@ def paper_media_url(repo_root: Path, path: Path) -> str:
     base, full_text_enabled = _media_plane_config(repo_root)
     if not base:
         return ""
+    if suffix == ".pdf":
+        current = current_media_plane_pdf_paths(repo_root)
+        if current is not None and relative not in current:
+            return RAW_ARCHIVE + encoded_path(relative.as_posix())
     if suffix == ".md" and not (
         full_text_enabled and is_current_paper_full_text(relative)
     ):

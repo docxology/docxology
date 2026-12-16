@@ -20,6 +20,19 @@ resolve through `data/media-plane.json`. Scholar alias PDFs under `works/`
 remain local because their exact route is part of the Scholar projection
 contract.
 
+## Checking PDF routes
+
+Run `uv run python3 code/orchestrators/sync_paper_editions.py` to review
+local editions after intake. Inspect any missing or mismatched sources before
+using `--apply`, which can download missing files. Stage the verified registry
+and dated audit, then regenerate the site. Standard validation runs the
+read-only `--check` to catch a stale selection before deployment.
+
+The page generators and media manifest read the same registry. Current local
+PDFs use the media site. Links to other archived PDFs use their encoded paths
+in the public GitHub repository. A versioned Zenodo primary retains its
+independent citation and download links.
+
 ## Current boundary
 
 - Main artifact: catalog and HTML, no `papers/**/*.pdf`, and no current

@@ -104,7 +104,11 @@ SOFTWARE_CATALOG_INPUTS = (
     "code/templates/software.html.tmpl",
     "data/github-repositories.json",
 )
-WORK_DATE_INPUTS = ("data/work-publication-history.json", "papers/*/metadata.json")
+WORK_EXPORT_INPUTS = (
+    "data/work-publication-history.json",
+    "papers/*/metadata.json",
+    "data/media-plane.json",
+)
 
 # Generated per-paper posting media and the social bundle projected from it.
 # The media writer also consumes the work-cover/work-figure manifests for
@@ -129,7 +133,13 @@ PAPER_MEDIA_INPUTS_EXCLUDE = (
 PAPER_MEDIA_FIRST_INPUTS = tuple(
     value for value in PAPER_MEDIA_INPUTS if value != "data/work-figures-manifest.json"
 )
+PAPER_ROUTING_INPUTS = (
+    "data/media-plane.json",
+    "data/paper-editions.json",
+    "code/src/paper_artifacts.py",
+)
 PAPER_BUNDLE_INPUTS = (
+    *PAPER_ROUTING_INPUTS,
     "data/works.json",
     "data/work-enrichment.json",
     "data/software.json",
@@ -160,7 +170,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Bibliography exports and works projection",
         (
-            *WORK_DATE_INPUTS,
+            *WORK_EXPORT_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -236,7 +246,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Publication HTML and JSON-LD",
         (
-            *WORK_DATE_INPUTS,
+            *WORK_EXPORT_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -409,6 +419,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Manifest-owned paper documentation",
         (
+            *PAPER_ROUTING_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-authors.json",
             "papers/*/source_evidence.json",
@@ -439,7 +450,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Bibliography exports after paper documents",
         (
-            *WORK_DATE_INPUTS,
+            *WORK_EXPORT_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -460,7 +471,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Publication HTML and JSON-LD after paper documents",
         (
-            *WORK_DATE_INPUTS,
+            *WORK_EXPORT_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-identifiers.json",
             "data/work-authors.json",
@@ -543,7 +554,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "papers/*/social/images/manifest.json",
             ".gitignore",
             "code/orchestrators/build_work_pages.py",
-            "code/src/paper_artifacts.py",
+            *PAPER_ROUTING_INPUTS,
             "code/src/paper_gallery.py",
             "code/src/work_visuals.py",
             "data/work-covers-manifest.json",
@@ -678,7 +689,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "papers/*/social/images/manifest.json",
             ".gitignore",
             "code/orchestrators/build_paper_pages.py",
-            "code/src/paper_artifacts.py",
+            *PAPER_ROUTING_INPUTS,
             "code/src/paper_gallery.py",
             "code/src/work_visuals.py",
             "data/work-covers-manifest.json",

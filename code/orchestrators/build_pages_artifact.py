@@ -48,6 +48,7 @@ from docxology_tools import release_controls  # noqa: E402
 from docxology_tools.release_evidence import is_ephemeral_release_evidence_path  # noqa: E402
 from docxology_tools import report_references  # noqa: E402
 from docxology_tools.paper_artifacts import (  # noqa: E402
+    current_media_plane_pdf_paths,
     is_current_paper_full_text,
     media_plane_base,
     media_plane_full_text_enabled,
@@ -361,40 +362,11 @@ def is_paper_pdf(path: Path) -> bool:
     )
 
 
-def current_media_plane_pdf_paths() -> frozenset[Path] | None:
-    """Return current local paper PDFs, or None when the registry is absent.
-
-    Only the reviewed current edition of each paper belongs on the public media
-    plane. Historical editions and superseded versions stay in Git for source
-    custody but are not deployed; otherwise the media artifact can exceed the
-    1 GB Pages ceiling even though the main artifact is small.
-    """
-    registry = REPO_ROOT / "data" / "paper-editions.json"
-    if not registry.is_file():
-        return None
-    try:
-        payload = json.loads(registry.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return None
-    entries = payload.get("entries")
-    if not isinstance(entries, dict):
-        return None
-    current = {
-        Path(entry["local_pdf"])
-        for entry in entries.values()
-        if isinstance(entry, dict)
-        and entry.get("status") == "current"
-        and isinstance(entry.get("local_pdf"), str)
-        and entry["local_pdf"]
-    }
-    return frozenset(current) if current else None
-
-
 def is_current_media_plane_pdf(path: Path) -> bool:
     """Return whether *path* is the reviewed current edition for the media plane."""
     if not is_paper_pdf(path):
         return False
-    current = current_media_plane_pdf_paths()
+    current = current_media_plane_pdf_paths(REPO_ROOT)
     return current is None or path in current
 
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:12:48Z",
+  "generated_at": "2026-12-16T02:54:10Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -717,7 +717,7 @@
       "name": "Paper edition audit",
       "outputs": [
         "data/paper-editions.json",
-        "reports/paper_editions_2026-12-13.json"
+        "reports/paper_editions_2026-12-16.json"
       ],
       "sources": [
         "papers/*/metadata.json",

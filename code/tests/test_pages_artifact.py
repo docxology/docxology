@@ -24,6 +24,7 @@ import build_pages_artifact as bpa  # noqa: E402
 
 
 from docxology_tools import artifact_budget, report_references  # noqa: E402
+from docxology_tools.paper_artifacts import paper_media_url  # noqa: E402
 
 
 def _git(repo: Path, *args: str) -> None:
@@ -1615,3 +1616,7 @@ def test_media_plane_only_publishes_current_reviewed_editions(root_bound_pages):
     assert "papers/2026_Example/current.pdf" not in included
     assert "papers/2026_Example/superseded.pdf" not in included
     assert payload["omitted_paper_pdfs"]["count"] == 2
+    assert paper_media_url(repo, current) == "https://media.example.test/papers/2026_Example/current.pdf"
+    assert paper_media_url(repo, historical) == (
+        "https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_Example/superseded.pdf"
+    )

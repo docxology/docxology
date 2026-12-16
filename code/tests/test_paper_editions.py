@@ -9,6 +9,8 @@ import sys
 import urllib.request
 from pathlib import Path
 
+import pytest
+
 # docxology_tools owns the canonical bootstrap.
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
@@ -304,6 +306,26 @@ def test_release_file_entry_can_supply_a_remote_source(tmp_path: Path) -> None:
     assert entry["status"] == "missing_remote"
     assert entry["remote_url"] == "https://example.org/release.pdf"
     assert entry["expected_sha256"] == digest
+
+
+def test_online_audit_does_not_invalidate_offline_registry(tmp_path, monkeypatch):
+    monkeypatch.setattr(sync_paper_editions, "REPO_ROOT", tmp_path)
+    folder = _write_paper(tmp_path)
+    sync_paper_editions.main(["--apply", "--online"])
+    registry = tmp_path / "data" / "paper-editions.json"
+    report = next((tmp_path / "reports").glob("paper_editions_*.json"))
+    assert json.loads(registry.read_bytes())["online"] is None
+    evidence = json.loads(report.read_bytes())
+    assert evidence["online"] == {"records": {}}
+    sync_paper_editions.main(["--check"])
+    sync_paper_editions.main(["--check", "--online"])
+    evidence["online"] = None
+    report.write_text(json.dumps(evidence))
+    with pytest.raises(SystemExit, match="online observations are stale"):
+        sync_paper_editions.main(["--check", "--online"])
+    (folder / "edition.pdf").write_bytes(PDF + b"updated")
+    with pytest.raises(SystemExit, match="paper editions are stale"):
+        sync_paper_editions.main(["--check"])
 
 
 def test_write_outputs_creates_stable_and_dated_reports(tmp_path: Path) -> None:

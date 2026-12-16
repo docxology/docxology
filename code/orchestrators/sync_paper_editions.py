@@ -41,7 +41,9 @@ recording each download outcome and sanitized failure; the stable JSON omits
 that action record. ``--check`` recomputes the read-only audit and exits 1 when
 the stable JSON is stale relative to the current tree. ``--online``
 additionally records each metadata Zenodo record's latest record id/version;
-it never downloads a newer record. Bare and ``--online`` runs print only a
+in the dated report only. It never downloads a newer record. The optional
+``--check --online`` also checks that observation against the latest dated
+report. Bare and ``--online`` runs print only a
 summary. No GitHub or Zenodo credentials are required.
 """
 
@@ -72,6 +74,7 @@ from docxology_tools.paper_artifacts import RemotePrimaryPDF  # noqa: E402
 from docxology_tools.report_paths import (  # noqa: E402
     dated_report_path,
     generated_timestamp,
+    latest_report,
     stable_generated_at,
 )
 
@@ -1110,7 +1113,7 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.apply:
         report_payload = build_payload(REPO_ROOT, apply=True, online=args.online)
-        stable_payload = {**report_payload, "downloads": None}
+        stable_payload = {**report_payload, "downloads": None, "online": None}
         stable = stable_generated_at(data_path, stable_payload)
         if stable:
             stable_payload["generated_at"] = stable
@@ -1128,15 +1131,17 @@ def main(argv: list[str] | None = None) -> None:
         return
 
     payload = build_payload(REPO_ROOT, apply=False, online=args.online)
-    stable = stable_generated_at(data_path, payload)
-    if stable:
-        payload["generated_at"] = stable
-
     if args.check:
+        stable = stable_generated_at(data_path, {**payload, "online": None})
         if data_path.is_symlink() or stable is None:
             raise SystemExit(
                 f"paper editions are stale: {_relative(REPO_ROOT.resolve(), data_path)}"
             )
+        if args.online:
+            report = latest_report("paper_editions_*.json", report_dir=REPO_ROOT / "reports")
+            observed = json.loads(report.read_text(encoding="utf-8"))
+            if observed.get("online") != payload["online"] or observed.get("entries") != payload["entries"]:
+                raise SystemExit("paper edition online observations are stale")
         print(f"checked {_relative(REPO_ROOT.resolve(), data_path)}")
         return
 
