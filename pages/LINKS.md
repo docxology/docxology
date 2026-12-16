@@ -43,6 +43,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Semantic Scholar | [semanticscholar.org search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | AI-curated citation graph; verify candidate author merges before using as profile evidence |
 | SciProfiles | [sciprofiles.com/profile/447575](https://sciprofiles.com/profile/447575) | MDPI author profile |
 | ArXiv | [arxiv.org (search)](https://arxiv.org/search/?query=daniel+ari+friedman&searchtype=author) | Preprints |
+| ScholarGPS | [Daniel Ari Friedman](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) | Research profile and publication analytics |
 | PubMed | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records (NCBI E-utilities, 2026-11-30) |
 | Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (2026-11-30) |
 | Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (2026-11-30) |
