@@ -26,6 +26,8 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 ---
 
+> If a publisher blocks access, see [alternate records and full texts](LINKS.md#access-alternatives).
+
 > **William Blake**: [Topical pathway with version records, broader text matches, and source-edition caveats](BLAKE.md). This is a projection of the catalog below; title matching alone does not establish citation coverage.
 
 ### Domain Legend
