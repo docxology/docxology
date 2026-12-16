@@ -1,8 +1,8 @@
 <!-- docxology:generated-document AGENTS.md; ownership=explicit-manifest -->
 
-# AGENTS.md — Writing on Curio Cards for the "On NFT" book
+# AGENTS.md — Writing on Curio Cards for the "On NFTs" book
 
-**Paper**: Writing on Curio Cards for the "On NFT" book (2024)
+**Paper**: Writing on Curio Cards for the "On NFTs" book (2024)
 **Domain**: Art & Synergetics
 **Authors**: D. A. Friedman, O. C. Ripley
 
@@ -26,7 +26,7 @@
 - Maintains prerequisite knowledge mapping
 
 ### 🔗 INTEGRATOR
-- Connects Writing on Curio Cards for the "On NFT" book to related works in the bibliography
+- Connects Writing on Curio Cards for the "On NFTs" book to related works in the bibliography
 - Maps paper-to-software relationships
 - Updates cross-domain connections
 

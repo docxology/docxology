@@ -1,6 +1,6 @@
 # AGENTS.md — `papers/2024_CurioCards/images/`
 
-Extracted figures for [Writing on Curio Cards for the "On NFT" book](../README.md)
+Extracted figures for [Writing on Curio Cards for the "On NFTs" book](../README.md)
 (`2024_CurioCards`). The paper's `../full_text.md` embeds them, and the generated work
 and paper pages link the folder as "Figures on GitHub" when figures exist.
 

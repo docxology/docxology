@@ -63,7 +63,7 @@ evidence of anything.
 | [Cells, Mechanobiology, and Osteopathy](../works/Friedman2016CellsMechanobiologyOsteopathy164.html) | 2016 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Towards a Science of Consciousness and Social Complexity... For Ants](../works/Friedman2025TowardsScienceConsciousnessSocial028.html) | 2025 | 3 / 6 | Persistent identifier, Public archive, Executable code |
 | [Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago](../works/Friedman2024WhyPaleolithicRockstarsWere043.html) | 2024 | 3 / 6 | Public archive, Open full text, Executable code |
-| [Writing on Curio Cards for the "On NFT" book](../works/Friedman2024WritingCurioCardsNFT044.html) | 2024 | 3 / 6 | Persistent identifier, Public archive, Executable code |
+| [Writing on Curio Cards for the "On NFTs" book](../works/Friedman2024WritingCurioCardsNFT044.html) | 2024 | 3 / 6 | Persistent identifier, Public archive, Executable code |
 | [To comment or not to comment, that is the question!](../works/Friedman2023CommentOrNotComment063.html) | 2023 | 3 / 6 | Public archive, Open full text, Executable code |
 
 ## Maintenance

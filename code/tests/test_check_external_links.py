@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -33,6 +34,8 @@ def test_redirect_failure_retries_get_and_retains_the_transport_error(monkeypatc
     calls = []
 
     def redirect_loop(args, **kwargs):
+        assert "--compressed" in args
+        assert args[args.index("--max-redirs") + 1] == "12"
         calls.append("HEAD" if "--head" in args else "GET")
         return subprocess.CompletedProcess(
             args, 47, f"302\t{url}", "curl: (47) Maximum redirects followed"
@@ -288,3 +291,23 @@ def test_triage_builder_uses_the_same_registry_category():
     row = {"url": _DOI_URL, "ok": False, "status": 429, "registry_status": "registered"}
     assert category(row) == build_external_link_triage.category(row)
     assert category({"url": _DOI_URL, "ok": False, "status": 429}) == "bot-protected-or-rate-limited"
+
+
+def test_triage_connects_only_same_date_review_without_clearing_warnings(tmp_path):
+    report = tmp_path / "external_links_2026-12-16.json"
+    row = {
+        "url": "https://example.org/",
+        "ok": False,
+        "status": 403,
+        "sources": ["a.md", "a.md", "b.md"],
+    }
+    report.write_text(json.dumps({"checked_urls": 1, "results": [row]}))
+    (tmp_path / "link_and_identifier_review_2026-12-15.md").touch()
+    before, _ = build_external_link_triage.build(report, repo_root=tmp_path)
+    assert "review" not in before
+    review = tmp_path / "link_and_identifier_review_2026-12-16.md"
+    review.touch()
+    after, markdown = build_external_link_triage.build(report, repo_root=tmp_path)
+    assert after["review"] == review.name and review.name in markdown
+    assert after["warnings"] == before["warnings"] == 1
+    assert "a.md, b.md" in markdown and "a.md, a.md" not in markdown

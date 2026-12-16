@@ -3,7 +3,7 @@
 
 This is technical deployment evidence, not the human-reviewed release
 attestation. It checks the exact hosted manifest, every work page, critical
-shared assets, every archived paper PDF's HEAD contract when present, three
+shared assets, all current main-site paper texts, every archived paper PDF's HEAD contract when present, three
 archive PDF hashes, every reserved Scholar PDF alias's exact bytes and media
 type, HEAD contracts for every PDF on the declared media plane, and three
 hashed media-plane samples. The receipt is intended for an Actions artifact,
@@ -361,8 +361,12 @@ def acceptance_plan(
         pdfs or scholar or media_pdf_family
     ):
         raise ValueError("empty work-page or paper-PDF acceptance scope")
+    texts = [
+        item for item in files
+        if re.fullmatch(r"papers/[^/]+/full_text\.md", item["path"])
+    ]
     html = sorted(
-        detail_pages + [by_path[path] for path in sorted(CRITICAL_PATHS)],
+        detail_pages + texts + [by_path[path] for path in sorted(CRITICAL_PATHS)],
         key=lambda item: item["path"],
     )
     # Deterministic samples spread across the archive, independent of filenames.
@@ -496,7 +500,12 @@ def check_deployment(
         "base_url": origin,
         "manifest_sha256": expected_manifest["sha256"],
         "scope": {
-            "work_and_critical_asset_hashes": len(html),
+            "work_and_critical_asset_hashes": sum(
+                not item["path"].endswith("/full_text.md") for item in html
+            ),
+            "full_text_hashes": sum(
+                item["path"].endswith("/full_text.md") for item in html
+            ),
             "paper_pdf_heads": len(pdfs),
             "sample_pdf_hashes": len(samples)
             - len(manifest.get("projected_scholar_pdfs", [])),

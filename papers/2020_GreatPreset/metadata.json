@@ -4,7 +4,12 @@
   "type": "Book",
   "creators": [
     {
-      "name": "Daniel A. Friedman"
+      "name": "Daniel A. Friedman",
+      "role": "editor"
+    },
+    {
+      "name": "Richard J. Cordes",
+      "role": "editor"
     }
   ],
   "description": "This essay examines what the Great Reset means from a cognitive security perspective, analyzing how global socioeconomic narratives shape public belief and behavior. Through the lens of Active Inferen...",

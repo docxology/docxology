@@ -275,6 +275,10 @@ def curl_probe(url: str, method: str, timeout: int) -> dict:
     args = [
         "curl",
         "--location",
+        "--max-redirs",
+        "12",
+        # Some digital editions redirect indefinitely without content negotiation.
+        "--compressed",
         "--silent",
         "--show-error",
         "--output",

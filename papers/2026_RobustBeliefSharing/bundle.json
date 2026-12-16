@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T19:31:52Z",
+  "generated_at": "2026-12-16T15:05:24Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
-    "full_text": "https://docxology.github.io/media/papers/2026_RobustBeliefSharing/full_text.md",
+    "full_text": "https://danielarifriedman.com/papers/2026_RobustBeliefSharing/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_RobustBeliefSharing",
     "pdf": "https://zenodo.org/api/records/22149133/files/active_fedference_combined.pdf/content",
     "pdf_source": "remote",

@@ -153,6 +153,53 @@ def current_media_plane_pdf_paths(repo_root: Path) -> frozenset[Path] | None:
     return _reviewed_pdfs(registry, modified_ns)
 
 
+@functools.lru_cache(maxsize=8)
+def _reserved_media_pdfs(path: Path, modified_ns: int) -> frozenset[Path] | None:
+    del modified_ns
+    config = json.loads(path.read_text(encoding="utf-8"))
+    if "pdf_paths" not in config:
+        return None  # Legacy configurations route every reviewed PDF.
+    names = config["pdf_paths"]
+    if not isinstance(names, list) or not names:
+        raise ValueError("Expected a nonempty media PDF reservation list")
+    reserved = set()
+    for name in names:
+        if not isinstance(name, str):
+            raise ValueError("Expected a media PDF path")
+        item = Path(name)
+        if (
+            len(item.parts) < 3
+            or item.parts[0] != "papers"
+            or item.suffix.lower() != ".pdf"
+            or item.as_posix() != name
+            or ".." in item.parts
+            or "\\" in name
+            or item in reserved
+        ):
+            raise ValueError(f"Invalid or duplicate media PDF path: {name!r}")
+        reserved.add(item)
+    return frozenset(reserved)
+
+
+def reserved_media_pdfs(repo_root: Path) -> frozenset[Path] | None:
+    """Previously published PDF paths survive changes to the current edition."""
+    if not media_plane_base(repo_root):
+        return None
+    path = repo_root / "data" / "media-plane.json"
+    return _reserved_media_pdfs(path, path.stat().st_mtime_ns)
+
+
+def main_site_pdf(repo_root: Path, relative: Path) -> bool:
+    """New reviewed local editions use the main site's spare capacity."""
+    reserved = reserved_media_pdfs(repo_root)
+    if reserved is None:
+        return False
+    current = current_media_plane_pdf_paths(repo_root)
+    if current is None:
+        raise ValueError("Reserved PDF routes require a paper edition registry")
+    return relative in current and relative not in reserved
+
+
 def paper_media_url(repo_root: Path, path: Path) -> str:
     """Return the public URL for a paper PDF or current full text.
 
@@ -183,6 +230,8 @@ def paper_media_url(repo_root: Path, path: Path) -> str:
         current = current_media_plane_pdf_paths(repo_root)
         if current is not None and relative not in current:
             return RAW_ARCHIVE + encoded_path(relative.as_posix())
+        if main_site_pdf(repo_root, relative):
+            return ""
     if suffix == ".md" and not (
         full_text_enabled and is_current_paper_full_text(relative)
     ):

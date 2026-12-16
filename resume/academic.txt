@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-16T02:08:55Z
+Generated: 2026-12-16T15:05:02Z
 
 Current public metrics: 261 curated works; 252 cataloged software repositories (190 owned + 62 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 66 AII public repositories (259 primary, 10 forks).
 
@@ -181,7 +181,7 @@ WORKS AND PUBLICATIONS (261)
 [041] 2024 | Paper | The Active Inference Institute & Active Inference Ecosystem | Zenodo | 10.5281/zenodo.14108992
 [042] 2024 | Paper | Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes | Zenodo | 10.5281/zenodo.10601081
 [043] 2024 | Paper | Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago | Physics of Life Reviews | 10.1016/j.plrev.2024.04.010
-[044] 2024 | Paper | Writing on Curio Cards for the "On NFT" book | Taschen | https://www.worldcat.org/isbn/978-3-8365-9970-2
+[044] 2024 | Paper | Writing on Curio Cards for the "On NFTs" book | Taschen | https://www.taschen.com/en/limited-editions/art/62141/on-nfts-the-hard-code-edition/
 [045] 2023 | Paper | A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things” | Physics of Life Reviews | 10.1016/j.plrev.2023.11.001
 [046] 2023 | Paper | A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones | Cognitive Systems Research | 10.1016/j.cogsys.2023.02.005
 [047] 2023 | Paper | A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera) | Zenodo | 10.5281/zenodo.10400744
@@ -219,11 +219,11 @@ WORKS AND PUBLICATIONS (261)
 [080] 2021 | Paper | Narrative Information Management | Zenodo | 10.5281/zenodo.5565577
 [081] 2021 | Playbook | The Facilitator's Catechism Playbook | Zenodo | 10.5281/zenodo.4579413
 [082] 2020 | Paper | Active Inference & Behavior Engineering for Teams | Zenodo | 10.5281/zenodo.4021162
-[083] 2020 | Course | Communication for Remote Teams | Udemy | https://www.udemy.com/course/communication-for-remote-teams/
+[083] 2020 | Course | Communication for Remote Teams | Udemy | https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/
 [084] 2020 | Paper | Distributed physiology and the molecular basis of social life in eusocial insects | Hormones & Behavior | 10.1016/j.yhbeh.2020.104757
 [085] 2020 | Paper | Emergent Teams for Complex Threats | Zenodo | 10.5281/zenodo.3986084
 [086] 2020 | Paper | Gene expression variation in the brains of harvester ant foragers is associated with collective behavior | Communications Biology | 10.1038/s42003-020-0813-8
-[087] 2020 | Course | How to use Keybase for remote teams | Udemy | https://www.udemy.com/course/keybase-for-remote-teams/
+[087] 2020 | Course | How to use Keybase for remote teams | Udemy | https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/
 [088] 2020 | Paper | Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies | Analytical & Bioanalytical Chemistry | 10.1007/s00216-019-02355-3
 [089] 2020 | Book | The Great Preset: Remote Teams and Operational Art | COGSEC.org | https://cogsec.org
 [090] 2020 | Paper | The Innovator's Catechism | Zenodo | 10.5281/zenodo.4383229
