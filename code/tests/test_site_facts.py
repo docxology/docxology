@@ -37,6 +37,48 @@ def test_start_page_counts_follow_canonical_snapshot(tmp_path, monkeypatch):
     assert sync_site_facts.render(page) == rendered
 
 
+def test_catalog_and_video_counts_follow_exports_on_repeated_updates(tmp_path, monkeypatch):
+    totals = {"software": {"curated_total": 251}}
+    monkeypatch.setattr(sync_site_facts, "counts", lambda: totals)
+    start = tmp_path / "start-here.html"
+    start.write_text("154 curated software projects and 1,127 videos across the channels")
+    video = tmp_path / "videos.html"
+    video.write_text(
+        "Explore 1,127 Active Inference Institute sessions. "
+        "1,127 educational livestreams and talks. 8+ years. 35 videos by year."
+    )
+    for count in (1186, 1200):
+        totals["software"]["curated_total"] += 1
+        monkeypatch.setattr(sync_site_facts, "dataset_count", lambda name, key: count)
+        start.write_text(sync_site_facts.render(start))
+        video.write_text(sync_site_facts.render(video))
+        assert f"{totals['software']['curated_total']} curated software projects" in start.read_text()
+        assert f"{count:,} videos across" in start.read_text()
+        assert video.read_text().count(f"{count:,}") == 2
+        assert "8+ years. 35 videos by year." in video.read_text()
+        assert sync_site_facts.render(video) == video.read_text()
+
+
+@pytest.mark.parametrize("contents", [None, "{", "[]", "{}", '{"count":true}', '{"count":-1}'])
+def test_missing_or_invalid_video_totals_cannot_replace_an_existing_count(
+    tmp_path, monkeypatch, contents
+):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "artworks.json").write_text('{"count":1}')
+    if contents is not None:
+        (data / "videos.json").write_text(contents)
+    page = tmp_path / "start-here.html"
+    original = "154 curated software projects and 1,127 videos across the channels"
+    page.write_text(original)
+    monkeypatch.setattr(sync_site_facts, "REPO_ROOT", tmp_path)
+    monkeypatch.setattr(sync_site_facts, "TARGETS", [page])
+    monkeypatch.setattr(sys, "argv", ["sync_site_facts.py"])
+    with pytest.raises(SystemExit, match="videos.json"):
+        sync_site_facts.main()
+    assert page.read_text() == original
+
+
 def test_generated_revision_date_is_deterministic_and_supports_all_calendar_months(
     tmp_path: Path,
 ):
