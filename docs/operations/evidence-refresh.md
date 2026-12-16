@@ -176,3 +176,18 @@ or 5xx at most twice, and honors `Retry-After` (capped at 30 seconds). A row's
 `registry_status: "registered"` and never counts as `ok`. A lookup that cannot
 complete records `registry_status: "unavailable"` and leaves the category
 unchanged. A refresh run is separate evidence from this contract.
+
+### Maintaining access alternatives
+
+Keep the original citation and add a row under [Access alternatives](../../pages/LINKS.md#access-alternatives).
+Use one HTTPS link in each of the first two columns. Choose `Record` for the same
+work, entry or query and `Context` for partial evidence. Explain limits and add
+any available text in the last column. Verify the identity and scope manually.
+
+Run the full external checker and rebuild triage. The checker requests the
+alternative with GET, screens common challenge titles and checks the DOI in
+Crossref responses. Triage requires a 200 at the listed destination in the
+same report. Only 403, 429, 999 and timeout observations qualify. For DOI
+links the handle must also be registered. Review `without_alternative` for
+new failures and `context_only` for gaps in coverage. The raw warnings and
+404 release gate still apply.
