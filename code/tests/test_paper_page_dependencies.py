@@ -24,6 +24,8 @@ COMMON_INPUTS = (
     "pyproject.toml",
     "uv.lock",
     "data/works.json",
+    "data/media-plane.json",
+    "data/paper-editions.json",
     "data/scholar-pdf-projections.json",
     "data/work-identifiers.json",
     "pages/BIBLIOGRAPHY.md",

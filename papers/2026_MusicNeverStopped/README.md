@@ -41,7 +41,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20482025](https://doi.org/10.5281/zenodo.20482025)
 - Zenodo record: [https://zenodo.org/records/20482025](https://zenodo.org/records/20482025)
 - PDF: [Friedman_2026_Music_296b3b5c.pdf](https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_296b3b5c.pdf)
-- PDF: [Friedman_2026_Music_2d42bfd0.pdf](https://docxology.github.io/media/papers/2026_MusicNeverStopped/Friedman_2026_Music_2d42bfd0.pdf)
+- PDF: [Friedman_2026_Music_2d42bfd0.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_MusicNeverStopped/Friedman_2026_Music_2d42bfd0.pdf)
 - PDF SHA-256: 296b3b5c5e9f3d628e15ae5d467dd5cc418bd018f0166194c9494b33b3367dda
 
 ## Citation

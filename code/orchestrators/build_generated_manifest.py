@@ -749,7 +749,9 @@ ARTIFACTS = [
         "name": "Paper edition audit",
         "outputs": [
             "data/paper-editions.json",
-            "reports/paper_editions_2026-12-13.json",
+            _latest_report(
+                "paper_editions_*.json", "reports/paper_editions_2026-12-13.json"
+            ),
         ],
         "sources": [
             "papers/*/metadata.json",

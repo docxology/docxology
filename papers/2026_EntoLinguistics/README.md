@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.19574117](https://doi.org/10.5281/zenodo.19574117)
 - Artifact DOI: [10.5281/zenodo.23287623](https://doi.org/10.5281/zenodo.23287623)
 - Zenodo record: [https://zenodo.org/records/19574117](https://zenodo.org/records/19574117)
-- PDF: [Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf](https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf)
+- PDF: [Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_EntoLinguistics/Ento_Linguistics_DAF_TCC_v1_04-15-2026.pdf)
 - PDF: [Ento_Linguistics_manuscript.pdf](https://docxology.github.io/media/papers/2026_EntoLinguistics/Ento_Linguistics_manuscript.pdf)
 - PDF SHA-256: 5a6c4f3356a7bf1ebd498c5423ff1b3f6ec24ab75557bb755c2b0cd908fd92e9
 

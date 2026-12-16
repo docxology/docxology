@@ -29,7 +29,7 @@
 
 - GitHub repository: [FloatingPragma/observer-patch-holography](https://github.com/FloatingPragma/observer-patch-holography)
 - GitHub release: [r2061](https://github.com/FloatingPragma/observer-patch-holography/releases/tag/r2061)
-- PDF: [ObserversReadUniverse_r2052.pdf](https://docxology.github.io/media/papers/2026_ObserversReadUniverse/ObserversReadUniverse_r2052.pdf)
+- PDF: [ObserversReadUniverse_r2052.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ObserversReadUniverse/ObserversReadUniverse_r2052.pdf)
 - PDF: [ObserversReadUniverse_r2061.pdf](https://docxology.github.io/media/papers/2026_ObserversReadUniverse/ObserversReadUniverse_r2061.pdf)
 - PDF SHA-256: 26ad29e47334818cbf3e00741b87fc5b4defc229526c4b49d429ee4eac3ea6e6
 
