@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 
 **Comprehensive directory of all public web presences, profiles, and resources**
 
-*Last updated: 2026-12-06 (fact-checked with 2026-11-30 public API snapshots, official profile pages, and the curated bibliography)*
+[Access alternatives](#access-alternatives) for restricted profiles, publisher pages and archives · Reviewed December 16, 2026
 
 [Discovery map](DISCOVERY.md): canonical IDs, machine-readable API endpoints, query recipes, and verification notes for agentic retrieval.
 
@@ -45,7 +45,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | ArXiv | [arxiv.org (search)](https://arxiv.org/search/?query=daniel+ari+friedman&searchtype=author) | Preprints |
 | ScholarGPS | [Daniel Ari Friedman](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) | Research profile and publication analytics |
 | PubMed | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records (NCBI E-utilities, 2026-11-30) |
-| Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (2026-11-30) |
+| Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) · [Results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) | 10 exact-author results, including preprints (2026-11-30) |
 | Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (2026-11-30) |
 | Zenodo | [zenodo.org](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | [Dated creator and ORCID query results](DISCOVERY.md) include versioned deposits and software archives. |
 | Santa Fe Institute | [Archived SFI events wiki page](https://web.archive.org/web/20201127180615/https://wiki.santafe.edu/index.php/Daniel_Ari_Friedman) | SFI events wiki (Wayback snapshot, 2020-11-27; live host unreachable) |
@@ -177,6 +177,40 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | Innovator's Digital Playbook | Web | [innovatorsdigitalplaybook.com](https://innovatorsdigitalplaybook.com/) |
 | BIOL-1 General Biology | GitHub | [docxology/biol-1](https://github.com/docxology/biol-1) |
 | BIOL-8 Human Biology | GitHub | [docxology/biol-8](https://github.com/docxology/biol-8) |
+
+---
+
+## Access alternatives
+
+If a publisher, archive or profile blocks access, try the second link. **Record** points to the same work, entry or query. **Context** provides partial or related information. Archive dates matter for changing profiles. Crossref supplies citation metadata. Where available, the last column also links to the paper.
+
+| Original source | Alternative | Coverage | What you can check |
+| --- | --- | --- | --- |
+| [Europe PMC author search](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | [EBI results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) | Record | The same author query. If the service is slow, try [PubMed](#academic--research-profiles) for a narrower search. |
+| [Curio DAO interview](https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534) | [Curio Cards artist profile](https://docs.curio.cards/the-artists/daniel-friedman) | Context | Background on the artist and cards. The full interview is on Medium. |
+| [Active Inference](https://mitpress.mit.edu/9780262045353/active-inference/) | [Archived edition](https://web.archive.org/web/20261205081503/https://mitpress.mit.edu/9780262045353/active-inference/) | Record | MIT Press, ISBN 9780262045353. |
+| [Fundamentals of Active Inference](https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/) | [Archived edition](https://web.archive.org/web/20261124113849/https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/) | Record | MIT Press, ISBN 9780262050951. |
+| [PhilPapers MUEFOC](https://philpapers.org/rec/MUEFOC) | [Authors’ release](https://github.com/FloatingPragma/observer-patch-holography/releases/tag/r2061) | Record | Use the [r2061 full text](../papers/2026_ObserversReadUniverse/full_text.md) for the cataloged paper. The release also includes a companion paper. |
+| [PhilPeople profile](https://philpeople.org/profiles/daniel-ari-friedman) | [Archived profile](https://web.archive.org/web/20250913014817/https://philpeople.org/profiles/daniel-ari-friedman) | Record | Profile as of September 2025. |
+| [PhilPeople publications](https://philpeople.org/profiles/daniel-ari-friedman/publications) | [OpenAlex record](https://api.openalex.org/works/W7242042301) | Context | One publication from the list. See the [bibliography](BIBLIOGRAPHY.md) for other works. |
+| [Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/882985125) | [ProPublica record (JSON)](https://projects.propublica.org/nonprofits/api/v2/organizations/882985125.json) | Record | Active Inference Institute, EIN 88-2985125. |
+| [ScholarGPS](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) | [ORCID](https://orcid.org/0000-0001-6232-9096) | Context | Independent researcher identifier. ScholarGPS metrics require the original site. |
+| [Troncale conference schedule](https://troncale.sched.com/) | [Archived event](https://web.archive.org/web/20251007093844/https://troncale.sched.com/) | Context | Event overview only. See the [deposited slides](https://doi.org/10.5281/zenodo.17138223) for the contribution. |
+| [Christie’s Curio Cards lot](https://www.christies.com/en/lot/lot-6337619) | [Archived lot](https://web.archive.org/web/20261023173148/https://www.christies.com/en/lot/lot-6337619) | Record | Artist credits for cards 24, 25 and 26. |
+| [Christie’s collecting guide](https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd) | [Archived guide](https://web.archive.org/web/20251013022111/https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd) | Record | September 30, 2021 sale for 393 ETH. |
+| [LinkedIn profile](https://www.linkedin.com/in/danielarifriedman) | [Public LinkedIn post](https://www.linkedin.com/posts/danielarifriedman_before-pragmatism-had-a-name-blakes-america-activity-7435455783934357504-tP9F) | Context | The byline identifies the account. Profile access may require sign-in. |
+| [ResearchGate](https://www.researchgate.net/profile/Daniel-Friedman-2) | [Archived profile](https://web.archive.org/web/20260918021442/https://www.researchgate.net/profile/Daniel-Friedman-2) | Record | September 2026 snapshot. Consult the live profile for current metrics. |
+| [Science feature](https://www.science.org/doi/10.1126/science.abg0904) | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.abg0904) | Record | Metadata for the feature containing the contribution. |
+| [10.1002/asi.24900](https://doi.org/10.1002/asi.24900) | [Crossref (JSON)](https://api.crossref.org/works/10.1002/asi.24900) | Record | [Read the full text](../papers/2024_ImageMemeResearch/full_text.md). |
+| [10.1002/ece3.70063](https://doi.org/10.1002/ece3.70063) | [Crossref (JSON)](https://api.crossref.org/works/10.1002/ece3.70063) | Record | [Read the full text](../papers/2024_BlattodeaDiversity/full_text.md). |
+| [10.1093/molbev/msu292](https://doi.org/10.1093/molbev/msu292) | [Crossref (JSON)](https://api.crossref.org/works/10.1093/molbev/msu292) | Record | [Read the full text](../papers/2015_HoneyBeeEvolution/full_text.md). |
+| [10.1098/rspb.2016.0841](https://doi.org/10.1098/rspb.2016.0841) | [Crossref (JSON)](https://api.crossref.org/works/10.1098/rspb.2016.0841) | Record | [Read the full text](../papers/2016_ForagingGene/full_text.md). |
+| [10.1111/mec.13964](https://doi.org/10.1111/mec.13964) | [Crossref (JSON)](https://api.crossref.org/works/10.1111/mec.13964) | Record | [Read the full text](../papers/2017_TwoLineages/full_text.md). |
+| [10.1126/science.aag1520](https://doi.org/10.1126/science.aag1520) | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.aag1520) | Record | The DOI identifies the containing Science feature. The contribution has its own catalog entry. |
+| [10.1126/science.abg0904](https://doi.org/10.1126/science.abg0904) | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.abg0904) | Record | The DOI identifies the containing Science feature. The contribution has its own catalog entry. |
+| [10.1146/annurev-neuro-070815-013927](https://doi.org/10.1146/annurev-neuro-070815-013927) | [Crossref (JSON)](https://api.crossref.org/works/10.1146/annurev-neuro-070815-013927) | Record | [Read the full text](../papers/2016_AntGenetics/full_text.md). |
+| [10.3109/09553002.2016.1144941](https://doi.org/10.3109/09553002.2016.1144941) | [Crossref (JSON)](https://api.crossref.org/works/10.3109/09553002.2016.1144941) | Record | [Read the full text](../papers/2016_NuclearStructure/full_text.md). |
+| [10.7551/mitpress/12441.001.0001](https://doi.org/10.7551/mitpress/12441.001.0001) | [Crossref (JSON)](https://api.crossref.org/works/10.7551/mitpress/12441.001.0001) | Record | Book metadata for Active Inference. |
 
 ---
 

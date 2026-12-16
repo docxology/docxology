@@ -8,7 +8,6 @@ import json
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
-from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
@@ -16,6 +15,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.report_paths import latest_report  # noqa: E402
+from check_external_links import access_options, category, doi_from_url  # noqa: E402
 
 
 def source_report() -> Path:
@@ -26,31 +26,21 @@ def source_date(path: Path) -> str:
     return path.stem.removeprefix("external_links_")
 
 
-def category(row: dict) -> str:
-    host = urlparse(row["url"]).netloc.lower()
-    status = int(row.get("status") or 0)
-    if row.get("ok"):
-        return "ok"
-    registry = row.get("registry_status")
-    if registry == "registered" and status in {403, 429}:
-        return "verified-via-doi-registry"
-    if registry == "not-found":
-        return "needs-replacement"
-    if status == 404:
-        return "needs-replacement"
-    if status in {401, 402, 403, 429, 999} or host in {
-        "linkedin.com",
-        "www.linkedin.com",
-        "www.researchgate.net",
-    }:
-        return "bot-protected-or-rate-limited"
-    if status in {500, 502, 503, 504}:
-        return "upstream-transient"
-    if status == 0 and "timed out" in row.get("error", "").lower():
-        return "timeout"
-    if status == 0:
-        return "connection-failure"
-    return "review"
+def checked_alternative(row: dict, options: dict, observations: dict) -> dict | None:
+    """A reader route supplements an access warning. Never excuse a dead link."""
+    option = options.get(row["url"])
+    if not option or (row["status"] not in {403, 429, 999} and category(row) != "timeout"):
+        return None
+    if doi_from_url(row["url"]) and category(row) != "verified-via-doi-registry":
+        return None
+    target = observations.get(option["url"])
+    if (
+        not target or not target["ok"] or target["status"] != 200
+        or target.get("method") != "GET" or target.get("access_error") != ""
+        or target.get("final_url", "").rstrip("/") != option["url"].rstrip("/")
+    ):
+        return None
+    return {**option, "status": target["status"]}
 
 
 def build(
@@ -59,7 +49,9 @@ def build(
     repo_root = REPO_ROOT if repo_root is None else repo_root
     source = source_report() if source is None else source
     payload = json.loads(source.read_text(encoding="utf-8"))
-    rows = []
+    options = access_options(repo_root)
+    observations = {row["url"]: row for row in payload["results"]}
+    coverage: Counter[str] = Counter()
     counts: Counter[str] = Counter()
     by_category: dict[str, list[dict]] = defaultdict(list)
     for row in payload["results"]:
@@ -72,9 +64,14 @@ def build(
             "sources": row.get("sources", []),
             "error": row.get("error", ""),
         }
-        rows.append(enriched)
         counts[cat] += 1
         if cat != "ok":
+            alternative = checked_alternative(row, options, observations)
+            if alternative:
+                enriched["alternative"] = alternative
+                coverage[alternative["coverage"]] += 1
+            else:
+                coverage["uncovered"] += 1
             by_category[cat].append(enriched)
     triage = {
         "generated_at": payload.get("generated_at", source_date(source)),
@@ -82,6 +79,9 @@ def build(
         "checked_urls": payload["checked_urls"],
         "ok": counts["ok"],
         "warnings": payload["checked_urls"] - counts["ok"],
+        "alternative_records": coverage["record"],
+        "context_only": coverage["context"],
+        "without_alternative": coverage["uncovered"],
         "categories": dict(sorted(counts.items())),
         "note": "Warnings classify observed network behavior; bot-protected and rate-limited sources are not automatically stale.",
         "warnings_by_category": {
@@ -97,6 +97,12 @@ def build(
         f"- Checked URLs: {triage['checked_urls']}",
         f"- OK: {triage['ok']}",
         f"- Warnings: {triage['warnings']}",
+        f"- Same record, work or query: {triage['alternative_records']}",
+        f"- Related context only: {triage['context_only']}",
+        f"- Without a checked alternative: {triage['without_alternative']}",
+        "",
+        "Alternatives require a successful GET in this scan. The original warnings remain visible. "
+        "See the [access directory](../pages/LINKS.md#access-alternatives) for limits and full texts.",
         "",
         "## Categories",
         "",
@@ -106,7 +112,8 @@ def build(
     review = source.with_name(f"link_and_identifier_review_{source_date(source)}.md")
     if review.is_file():
         triage["review"] = str(review.relative_to(repo_root))
-        lines[8:8] = [
+        start = lines.index("## Categories")
+        lines[start:start] = [
             f"[Source review and access alternatives]({review.name})",
             "",
         ]
@@ -126,11 +133,13 @@ def build(
         )
     for key, items in sorted(by_category.items()):
         lines.extend(
-            ["", f"## {key}", "", "| Status | URL | Sources |", "| ---: | --- | --- |"]
+            ["", f"## {key}", "", "| Status | URL | Alternative | Sources |", "| ---: | --- | --- | --- |"]
         )
-        for item in items[:80]:
+        for item in items:
             sources = ", ".join(list(dict.fromkeys(item["sources"]))[:3])
-            lines.append(f"| {item['status']} | <{item['url']}> | {sources} |")
+            alt = item.get("alternative")
+            route = f"[{alt['label']}]({alt['url']}) ({alt['coverage']})" if alt else "Review required"
+            lines.append(f"| {item['status']} | <{item['url']}> | {route} | {sources} |")
     return triage, "\n".join(lines).rstrip() + "\n"
 
 

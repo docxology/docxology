@@ -7,6 +7,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 # docxology_tools owns the canonical bootstrap; this locate makes the package importable.
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
@@ -15,6 +17,8 @@ import docxology_tools  # noqa: E402, F401  (canonical bootstrap: code/src + cod
 
 
 from check_external_links import (  # noqa: E402
+    access_body_error,
+    access_options,
     build_report,
     cached_report_errors,
     clean_url,
@@ -311,3 +315,82 @@ def test_triage_connects_only_same_date_review_without_clearing_warnings(tmp_pat
     assert after["review"] == review.name and review.name in markdown
     assert after["warnings"] == before["warnings"] == 1
     assert "a.md, b.md" in markdown and "a.md, a.md" not in markdown
+
+
+def test_access_options_are_scoped_and_doi_records_are_exact(tmp_path):
+    root = Path(__file__).resolve().parents[2]
+    options = access_options(root)
+    sources = collect_urls(root)
+    assert options and all(
+        "pages/LINKS.md" in sources[url]
+        for key, value in options.items() for url in (key, value["url"])
+    )
+    (tmp_path / "pages").mkdir()
+    path = tmp_path / "pages/LINKS.md"
+    heading = "# Links\n## Access alternatives\n"
+    row = "| [DOI](https://doi.org/10.1234/a) | [Citation](https://api.crossref.org/works/10.1234/a) | Record | Article. |\n"
+    path.write_text(heading + row)
+    assert access_options(tmp_path)["https://doi.org/10.1234/a"]["coverage"] == "record"
+    for bad in (row * 2, row.replace("works/10.1234/a", "works/10.1234/b"),
+                row.replace("api.crossref.org/works", "doi.org"), row.replace("Record", "Other")):
+        path.write_text(heading + bad)
+        with pytest.raises(ValueError):
+            access_options(tmp_path)
+
+
+def test_access_get_rejects_challenges_and_wrong_metadata(monkeypatch):
+    url = "https://api.crossref.org/works/10.1234/a"
+    assert access_body_error(url, b'{"message":{"DOI":"10.1234/A"}}') == ""
+    for bad in (b'{}', b'{"message":{"DOI":"10.1234/b"}}', b'not json', b''):
+        assert access_body_error(url, bad)
+
+    for title in (b"Client Challenge", b"Attention Required! | Cloudflare", b"Site - Security verification"):
+        assert "challenge" in access_body_error("https://example.org", b"<title>" + title + b"</title>")
+
+    def get(args, **kwargs):
+        assert "--head" not in args
+        Path(args[args.index("--output") + 1]).write_bytes(
+            b"<title>Checking your browser - reCAPTCHA</title>"
+        )
+        return subprocess.CompletedProcess(args, 0, "200\thttps://example.org/post", "")
+
+    monkeypatch.setattr(subprocess, "run", get)
+    result = request_url("https://example.org/post", 2, alternative=True)
+    assert result["ok"] and result["status"] == 200 and "challenge" in result["access_error"]
+
+
+def test_access_triage_preserves_warnings_and_distinguishes_context(tmp_path):
+    (tmp_path / "pages").mkdir()
+    url, alt = "https://example.org/profile", "https://example.org/post"
+    (tmp_path / "pages/LINKS.md").write_text(
+        "# Links\n## Access alternatives\n"
+        f"| [Profile]({url}) | [Post]({alt}) | Context | Byline only. |\n"
+    )
+    report = tmp_path / "external_links_2026-12-16.json"
+    source = dict(url=url, ok=False, status=999)
+    target = dict(url=alt, ok=True, method="GET", status=200, access_error="", final_url=alt)
+
+    def triage(*rows):
+        report.write_text(json.dumps({"checked_urls": len(rows), "results": rows}))
+        return build_external_link_triage.build(report, repo_root=tmp_path)[0]
+
+    data = triage(source, target)
+    assert data["warnings"] == data["context_only"] == data["ok"] == 1
+    assert data["without_alternative"] == data["alternative_records"] == 0
+    assert triage(source)["without_alternative"] == 1
+    assert triage(dict(source, status=404), target)["without_alternative"] == 1
+    for patch in (dict(status=404, ok=False), dict(status=302), dict(method="HEAD"),
+                  dict(final_url=url), dict(access_error="challenge"), dict(access_error=None)):
+        assert triage(source, {**target, **patch})["context_only"] == 0
+
+
+def test_doi_alternative_also_requires_registered_handle():
+    doi = "https://doi.org/10.1234/a"
+    url = "https://api.crossref.org/works/10.1234/a"
+    options = {doi: dict(url=url, coverage="record")}
+    observations = {url: dict(ok=True, status=200, method="GET", final_url=url, access_error="")}
+    row = dict(url=doi, status=403, ok=False)
+    check = build_external_link_triage.checked_alternative
+    for registry in ("not-found", "unavailable", None):
+        assert check(dict(row, registry_status=registry), options, observations) is None
+    assert check(dict(row, registry_status="registered"), options, observations)["coverage"] == "record"

@@ -13,6 +13,7 @@ import json
 import re
 import subprocess
 import time
+import tempfile
 import sys
 import urllib.error
 import urllib.request
@@ -271,7 +272,55 @@ def collect_urls(repo_root: Path | None = None) -> dict[str, list[str]]:
     return found
 
 
-def curl_probe(url: str, method: str, timeout: int) -> dict:
+def access_options(repo_root: Path) -> dict[str, dict[str, str]]:
+    """Read the reader-facing table. Keep the URLs in the ordinary scan scope."""
+    path = repo_root / "pages/LINKS.md"
+    if not path.exists():
+        return {}
+    _, _, section = path.read_text(encoding="utf-8").partition("\n## Access alternatives\n")
+    options = {}
+    for line in section.split("\n## ", 1)[0].splitlines():
+        if not line.startswith("|") or line.startswith(("| Original source ", "| --- ")):
+            continue
+        match = re.fullmatch(
+            r"\| \[[^]]+\]\((https://[^\s)]+)\) \| \[([^]]+)\]\((https://[^\s)]+)\)"
+            r" \| (Record|Context) \| [^|]+ \|", line
+        )
+        if not match:
+            raise ValueError(f"Invalid access alternative: {line}")
+        original, label, url, kind = match.groups()
+        if original in options or original == url:
+            raise ValueError(f"Duplicate or circular access alternative: {original}")
+        doi = doi_from_url(original)
+        if doi and (kind != "Record" or url != f"https://api.crossref.org/works/{doi}"):
+            raise ValueError(f"Mismatched DOI metadata link: {original}")
+        options[original] = {"url": url, "label": label, "coverage": kind.lower()}
+    return options
+
+
+def access_body_error(url: str, body: bytes) -> str:
+    """Reject common soft blocks and confirm the identity of Crossref records."""
+    if not body.strip():
+        return "Empty access alternative"
+    if re.search(
+        rb"<title[^>]*>\s*(checking your browser|just a moment|access denied|"
+        rb"sign in|log in|client challenge|attention required!|[^<]*security verification|"
+        rb"verify you are human|captcha|recaptcha)",
+        body[:131072], re.I,
+    ):
+        return "Access alternative returned a challenge or login page"
+    prefix = "https://api.crossref.org/works/"
+    if url.startswith(prefix):
+        try:
+            doi = json.loads(body)["message"]["DOI"]
+        except (KeyError, TypeError, ValueError):
+            return "Missing Crossref record"
+        if not isinstance(doi, str) or doi.lower() != url[len(prefix):].lower():
+            return "Crossref DOI mismatch"
+    return ""
+
+
+def curl_probe(url: str, method: str, timeout: int, *, body_path: str = "/dev/null") -> dict:
     args = [
         "curl",
         "--location",
@@ -282,7 +331,7 @@ def curl_probe(url: str, method: str, timeout: int) -> dict:
         "--silent",
         "--show-error",
         "--output",
-        "/dev/null",
+        body_path,
         "--max-time",
         str(timeout),
         "--user-agent",
@@ -310,11 +359,17 @@ def curl_probe(url: str, method: str, timeout: int) -> dict:
     }
 
 
-def request_url(url: str, timeout: int) -> dict:
+def request_url(url: str, timeout: int, *, alternative: bool = False) -> dict:
     started = time.time()
-    for method in ("HEAD", "GET"):
+    for method in (("GET",) if alternative else ("HEAD", "GET")):
         try:
-            result = curl_probe(url, method, timeout)
+            if alternative:
+                with tempfile.NamedTemporaryFile() as body:
+                    result = curl_probe(url, method, timeout, body_path=body.name)
+                    if result["ok"]:
+                        result["access_error"] = access_body_error(url, body.read(4_000_000))
+            else:
+                result = curl_probe(url, method, timeout)
         except Exception as exc:
             result = {
                 "url": url,
@@ -376,10 +431,13 @@ def build_report(
     bounded worker pool as the link probes.
     """
     sources = collect_urls() if url_sources is None else url_sources
-    request_url_fn = request_url if request is None else request
+    alternatives = {v["url"] for v in access_options(REPO_ROOT).values()} if request is None else set()
+
     def probe(url: str, timeout_s: int) -> dict:
         return apply_registry_check(
-            request_url_fn(url, timeout_s),
+            request(url, timeout_s) if request is not None else request_url(
+                url, timeout_s, alternative=url in alternatives
+            ),
             timeout_s,
             transport=registry_transport,
             sleep=registry_sleep,

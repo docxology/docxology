@@ -1026,6 +1026,7 @@ ARTIFACTS = [
         ],
         "sources": [
             LATEST_EXTERNAL_LINK_REPORT,
+            "pages/LINKS.md",
             "reports/link_and_identifier_review_*.md (optional same-date review)",
         ],
         "command": "python3 code/orchestrators/build_external_link_triage.py",
