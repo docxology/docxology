@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-16T15:05:24Z",
   "links": {
     "codebase": "https://github.com/docxology/cognitive_integrity",
-    "full_text": "https://docxology.github.io/media/papers/2026_CognitiveIntegrity/full_text.md",
+    "full_text": "https://danielarifriedman.com/papers/2026_CognitiveIntegrity/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CognitiveIntegrity",
     "pdf": "https://zenodo.org/api/records/22134544/files/cogsec_multiagent_1_theory_combined.pdf/content",
     "pdf_source": "remote",

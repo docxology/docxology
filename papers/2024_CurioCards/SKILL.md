@@ -1,13 +1,13 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
-name: "Writing on Curio Cards for the \"On NFT\" book"
+name: "Writing on Curio Cards for the \"On NFTs\" book"
 description: "Curio Cards is the first art NFT project on Ethereum, launched as a permanent online art show gallery on May 9, 2017. Curio Cards used Ethereum to establish a new model for the creation and ownership of digital artwork. The Curio Cards approach was t..."
 tags: ["curio-cards", "ethereum", "nft-art", "art-gallery", "art-history"]
 domain: "Art & Synergetics"
-citation: "D. A. Friedman, O. C. Ripley (2024). *Writing on Curio Cards for the \"On NFT\" book*. Taschen."
+citation: "D. A. Friedman, O. C. Ripley (2024). *Writing on Curio Cards for the \"On NFTs\" book*. Taschen."
 ---
 
-# Writing on Curio Cards for the "On NFT" book
+# Writing on Curio Cards for the "On NFTs" book
 
 **D. A. Friedman, O. C. Ripley** (2024) · Art & Synergetics
 

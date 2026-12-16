@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — Paper downloads and citations
+
+- Serve full text on the main site and reserve established media PDF paths. New local editions use the main site's spare capacity. Both deployments check their size before upload.
+- Correct the Curio DAO interview date and the book title *On NFTs*. Restore missing contributor credits and link both remote-work courses to their archived descriptions.
+- Document the [identifier and link review](reports/link_and_identifier_review_2026-12-16.md), including alternate sources for restricted pages.
+
 ## 2026-12-16 — Model comparisons and live production
 
 - Add [Inference Cooperative and OpenRouter](https://doi.org/10.5281/zenodo.25219739) and link the [study repository](https://github.com/docxology/inference-coop-study) to the [report](papers/2026_InferenceCooperative/).

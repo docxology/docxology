@@ -104,6 +104,26 @@ a visible link to its original Office source archive. Archive routing requires
 exact source/committed-object byte agreement and rejects any surviving local
 download reference; it never deletes repository source bytes. No source evidence is deleted by this policy.
 
+## Paper download capacity
+
+The [media configuration](../../data/media-plane.json) reserves the current
+PDF paths already published at [the media site](https://docxology.github.io/media/).
+The edition registry still determines which edition is current. A new reviewed
+local PDF outside the reservation list stays on the main site. An older edition
+links to the source archive. Existing reserved downloads stay live even after a later edition is selected. Prefer a verified versioned deposit for new intake.
+
+Current full text lives under the main site's papers directory. Clients should
+resolve each work's full_text_url against https://danielarifriedman.com/.
+The [media workflow](https://github.com/docxology/media) checks the main site's
+live text hashes before publishing compatibility copies for old links. For
+files above 256 KiB the old URL returns a Markdown link, byte count and digest.
+
+The source builder rejects media payloads above 957,000,000 bytes. The media
+build independently limits the assembled site, including its index and old
+text routes, to 930 MiB. Both limits leave space below the
+[Pages maximum](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+Deploy the main projection before dispatching media with its exact source SHA.
+
 ## Scholarly discovery aliases
 
 The [reviewed projection registry](../../data/scholar-pdf-projections.json)
@@ -152,7 +172,7 @@ remain separate from that deployed-byte scope. Follow
 
 After deployment, the Pages workflow runs `verify_deployed_artifact.py` and
 retains `deployment-acceptance-<full SHA>` as an Actions artifact for 90 days.
-It checks the manifest and critical-asset hashes, including the sitemap and
+It checks the manifest, all current main-site paper texts and critical assets, including the sitemap and
 the separate art-topic pages. Its detail scope includes work pages, publication
 year archives, and curated software project pages. It also checks all locally
 hosted paper PDF HEAD contracts, three deterministic archive PDF content hashes, and

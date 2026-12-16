@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: software-consulting
-Generated: 2026-12-16T02:08:55Z
+Generated: 2026-12-16T15:05:02Z
 
 Current public metrics: 261 curated works; 252 cataloged software repositories (190 owned + 62 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 66 AII public repositories (259 primary, 10 forks).
 
@@ -96,7 +96,7 @@ WORKS AND PUBLICATIONS (252)
 [041] 2024 | Paper | The Active Inference Institute & Active Inference Ecosystem | Zenodo | 10.5281/zenodo.14108992
 [042] 2024 | Paper | Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes | Zenodo | 10.5281/zenodo.10601081
 [043] 2024 | Paper | Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago | Physics of Life Reviews | 10.1016/j.plrev.2024.04.010
-[044] 2024 | Paper | Writing on Curio Cards for the "On NFT" book | Taschen | https://www.worldcat.org/isbn/978-3-8365-9970-2
+[044] 2024 | Paper | Writing on Curio Cards for the "On NFTs" book | Taschen | https://www.taschen.com/en/limited-editions/art/62141/on-nfts-the-hard-code-edition/
 [045] 2023 | Paper | A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things” | Physics of Life Reviews | 10.1016/j.plrev.2023.11.001
 [046] 2023 | Paper | A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones | Cognitive Systems Research | 10.1016/j.cogsys.2023.02.005
 [047] 2023 | Paper | A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera) | Zenodo | 10.5281/zenodo.10400744

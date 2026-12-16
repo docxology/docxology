@@ -183,7 +183,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 - 2026 — [Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing](https://doi.org/10.5281/zenodo.21388456)
 - 2025 — [QuadMath: An Analytical Review of 4D and Quadray Coordinates](https://doi.org/10.5281/zenodo.16887799)
 - 2025 — [Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting](https://doi.org/10.5281/zenodo.17114389)
-- 2024 — [Writing on Curio Cards for the "On NFT" book](https://www.worldcat.org/isbn/978-3-8365-9970-2)
+- 2024 — [Writing on Curio Cards for the "On NFTs" book](https://www.taschen.com/en/limited-editions/art/62141/on-nfts-the-hard-code-edition/)
 - 2018 — [Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement](https://doi.org/10.3390/arts7030039)
 
 **Recent bibliography additions**

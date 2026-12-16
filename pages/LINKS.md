@@ -34,16 +34,15 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 |----------|------|-------------|
 | Google Scholar | [scholar.google.com/citations?user=DXjPFtYAAAAJ](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) | 856 citations, h-index 14, i10-index 18 (as of 2026-12-16) |
 | ORCID | [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) | Persistent researcher identifier; 20 public work groups (ORCID API, 2026-11-30) |
-| ResearchGate | [researchgate.net/profile/Daniel-Friedman-2](https://www.researchgate.net/profile/Daniel-Friedman-2) | Research profile and publications. Access varies by item. |
+| ResearchGate | [researchgate.net/profile/Daniel-Friedman-2](https://www.researchgate.net/profile/Daniel-Friedman-2) · [Archived profile](https://web.archive.org/web/20260918021442/https://www.researchgate.net/profile/Daniel-Friedman-2) | Research profile and publications. Access varies by item. |
 | DBLP | [dblp.org/pid/346/2173](https://dblp.org/pid/346/2173.html) · [XML export](https://api.dblp.org/v1/pid/346/2173.xml) | Computer science bibliography. DBLP marks the ORCID as inferred. |
 | Frontiers Loop | [loop.frontiersin.org/people/220679](https://loop.frontiersin.org/people/220679/overview) | Frontiers author profile |
-| PhilPeople | [philpeople.org/profiles/daniel-ari-friedman](https://philpeople.org/profiles/daniel-ari-friedman) · [Publications](https://philpeople.org/profiles/daniel-ari-friedman/publications) | Philosophy research profile |
+| PhilPeople | [philpeople.org/profiles/daniel-ari-friedman](https://philpeople.org/profiles/daniel-ari-friedman) · [Publications](https://philpeople.org/profiles/daniel-ari-friedman/publications) · [Archived profile](https://web.archive.org/web/20250913014817/https://philpeople.org/profiles/daniel-ari-friedman) | Philosophy research profile |
 | Wikidata | [Q138781444](https://www.wikidata.org/wiki/Q138781444) | Structured knowledge base entry |
 | Stanford commencement record | [2020 program, PDF page 61](https://commencement.stanford.edu/sites/g/files/sbiybj17666/files/media/file/celebration2020.pdf#page=61) | Daniel Ari Friedman, Biology, and dissertation title |
 | Semantic Scholar | [semanticscholar.org search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | AI-curated citation graph; verify candidate author merges before using as profile evidence |
 | SciProfiles | [sciprofiles.com/profile/447575](https://sciprofiles.com/profile/447575) | MDPI author profile |
 | ArXiv | [arxiv.org (search)](https://arxiv.org/search/?query=daniel+ari+friedman&searchtype=author) | Preprints |
-| ScholarGPS | [scholargps.com](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) | AI-curated scholar analytics |
 | PubMed | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | 8 exact-author biomedical records (NCBI E-utilities, 2026-11-30) |
 | Europe PMC | [europepmc.org](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | 10 exact-author results, including preprints (2026-11-30) |
 | Crossref ORCID API | [api.crossref.org](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | 15 DOI records attached to the ORCID (2026-11-30) |
@@ -160,10 +159,10 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 |---------|------|-------------|
 | Curio Cards | [curio.cards/artist/danielfriedman](https://curio.cards/artist/danielfriedman/) | Cards 24, 25, 26 — part of the Curio Cards collection, which debuted on May 9, 2017; all original cards were minted during 2017 |
 | Curio Cards Docs | [docs.curio.cards](https://docs.curio.cards/the-artists/daniel-friedman) | Artist documentation |
-| Curio Cards Medium | [medium.com/@curiocards](https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534) | "Decentralized Beauty: NFT Art and Ants" |
+| Curio DAO on Medium | [medium.com/@curiocards](https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534) | "Daniel Friedman: Decentralized Beauty, NFT Art, And Ants" |
 | NFT Archaeology | [nftarchaeology.io](https://nftarchaeology.io/nft-details/curiocards) | Curio Cards historical timeline entry |
-| Writing on Curio Cards (Taschen "On NFT" book) | [ISBN 978-3-8365-9970-2](../papers/2024_CurioCards/) | Published chapter in Taschen book |
-| Christie's Auction | [christies.com](https://www.christies.com/en/lot/lot-6337619) | Full Curio Cards set sold in New York on September 30, 2021 (Christie's stated date) |
+| Writing on Curio Cards (Taschen "On NFTs" book) | [ISBN 978-3-8365-9970-2](../papers/2024_CurioCards/) | Published chapter in Taschen book |
+| Christie's Auction | [christies.com](https://www.christies.com/en/lot/lot-6337619) · [Archived lot](https://web.archive.org/web/20261023173148/https://www.christies.com/en/lot/lot-6337619) | Full Curio Cards set sold in New York on September 30, 2021 (Christie's stated date) |
 
 ---
 
@@ -171,8 +170,8 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 
 | Course | Platform | Link |
 |--------|----------|------|
-| Communication for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/communication-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/) |
-| How to use Keybase for Remote Teams | Udemy | [Udemy](https://www.udemy.com/course/keybase-for-remote-teams/) · [Archived course description](https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/) |
+| Communication for Remote Teams | Udemy | [Archived Udemy course description](https://web.archive.org/web/20211205210906/https://www.udemy.com/course/communication-for-remote-teams/) |
+| How to use Keybase for Remote Teams | Udemy | [Archived Udemy course description](https://web.archive.org/web/20220125152534/https://www.udemy.com/course/keybase-for-remote-teams/) |
 | Physics as Information Processing (transcript) | Zenodo | [10.5281/zenodo.10447642](https://doi.org/10.5281/zenodo.10447642) |
 | Innovator's Digital Playbook | Web | [innovatorsdigitalplaybook.com](https://innovatorsdigitalplaybook.com/) |
 | BIOL-1 General Biology | GitHub | [docxology/biol-1](https://github.com/docxology/biol-1) |

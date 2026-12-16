@@ -5,13 +5,13 @@
     "biographical_claim_decisions": {
       "generated_at": null,
       "path": "data/biographical-claim-decisions.json",
-      "sha256": "750660f1989cca91efdbd31c8ef434635029d346e14e9af0d641588f6ad6e2fb",
+      "sha256": "9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9",
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-16T02:08:55Z",
+      "generated_at": "2026-12-16T15:05:02Z",
       "path": "data/claims.json",
-      "sha256": "9304621a55c415bed5d97780a15753fb075cac4b7b3fe3e795daf8c009ae06ed",
+      "sha256": "905ca82d5c203f13eaf2d64276bc3120f76735a88f02135b97390becff3441d8",
       "source_commit": null
     },
     "doi_role_review": {
@@ -27,9 +27,9 @@
       "source_commit": null
     },
     "paired_publications": {
-      "generated_at": "2026-12-16T02:08:38Z",
+      "generated_at": "2026-12-16T15:10:23Z",
       "path": "reports/paired_publications_2026-12-16.json",
-      "sha256": "7840e756aacd49ca4abc77c2046dd4c29dc8a82ce18422d7643cd76e8a7283b1",
+      "sha256": "1424c10791f92abf1f43b83aed1c035558479c8d4c517fb7110ef2bf90777ae3",
       "source_commit": null
     },
     "previous_public_source_snapshot": {
@@ -39,10 +39,10 @@
       "source_commit": "1b000d9ae85f128d3cde6520b49b8d6118a2ebde"
     },
     "public_source_inventory": {
-      "generated_at": "2026-12-16T00:55:44Z",
+      "generated_at": "2026-12-16T15:05:28Z",
       "path": "reports/public_source_inventory_2026-12-16.json",
-      "sha256": "62b160d113e9fcc457784b1bc1776bda32042f77889d7015426694409f5dfaa3",
-      "source_commit": "a9acada70832a24f366f5429a9b9fdc949f49311"
+      "sha256": "5ae4f00c97f55a9701c024da552ac7cc474f537eb4d79599d686506a9ad12190",
+      "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd"
     },
     "public_source_observation_decisions": {
       "generated_at": null,
@@ -51,10 +51,10 @@
       "source_commit": null
     },
     "public_source_snapshot": {
-      "generated_at": "2026-12-16T00:54:24.345046+00:00",
+      "generated_at": "2026-12-16T14:57:32.397069+00:00",
       "path": "reports/public_source_snapshot_2026-12-16.json",
-      "sha256": "3c3c52a0177c59b1ceb4603d68bb7baa7302a54d38aa2177cd45f5178e5134f5",
-      "source_commit": "a9acada70832a24f366f5429a9b9fdc949f49311"
+      "sha256": "ef3417c59d4d4ca7460ab381da3e112402873a82a3f1bf76c06c99da81c1630c",
+      "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd"
     },
     "repository_classification": {
       "generated_at": "2026-12-16T02:04:24Z",
@@ -1138,21 +1138,20 @@
         "checked_at": "2026-08-26",
         "claim": "Active Inference Institute officers: Daniel Friedman is President and Treasurer, and Alexandra Mikhailova is Vice President and Secretary. Virginia Bleu Knight is a current Board member. The Institute is a 501(c)(3) public charity, EIN 88-2985125, with an IRS ruling in March 2024.",
         "claim_id": "aii-officer-roles",
-        "claim_sha256": "651a81aa350833153341fb1267883d63096bb5c49fc174dc702ddded6a7e3327",
+        "claim_sha256": "3271cbc32201e97a78457fda1cff53ff208f5c89de626e8ccc25c077c789076e",
         "claim_status": "public-profile",
         "curated_targets": [
           "code/orchestrators/export_agent_data.py",
-          "pages/PROFILE.md",
-          "pages/VERIFICATION_LOG.md",
-          "data/verification-log.json"
+          "data/claims.json",
+          "pages/EVIDENCE.md"
         ],
-        "evidence_sha256": "92c05b35b254a7511bf0b20a9993bbf5f8f1f52dc16d64184307ad45050ba71e",
+        "evidence_sha256": "d31f46bf04344987a3f2d1fb6562a3993b06633cd80a6dd6e45b491de3b4eeaf",
         "refreshed_sources": [
           "https://activeinference.institute/structure/board-of-directors/",
           "https://activeinference.institute/structure/officers/"
         ],
         "review_decision": "acknowledged",
-        "review_rationale": "User-authorized review applied only the current official officer roles and stopped reasserting unrefreshed historical office dates."
+        "review_rationale": "The Institute officer pages and Board directory still support the dated roles. ProPublica's organization API corroborates the same EIN, subsection and March 2024 ruling. Added the machine-readable reference alongside the existing record. The announced January 2027 term is separate."
       },
       "category": "biographical_claim_change",
       "id": "biographical-claim:aii-officer-roles",
@@ -1326,21 +1325,17 @@
         "checked_at": "2026-08-26",
         "claim": "Daniel Ari Friedman held NSF Postdoctoral Fellowship in Biology award DBI-2010290 from 2020-10-01 through 2023-09-30, conducted at UC Davis and co-trained by Brian Johnson and Tim Linksvayer.",
         "claim_id": "nsf-postdoc-affiliation",
-        "claim_sha256": "c643f323bc980487ba78c87dfcf1d58649839cc28578caf9583ca5fade74cbf4",
+        "claim_sha256": "289f6afc6cdd5eec779b750dc669f46c66dacdb644dbcd044de34de94458ccd6",
         "claim_status": "public-grant-record",
         "curated_targets": [
-          "AGENTS.md",
-          "README.md",
-          "pages/PROFILE.md",
-          "pages/VERIFICATION_LOG.md",
-          "resume/source.json",
-          "data/verification-log.json",
-          "code/orchestrators/export_agent_data.py"
+          "code/orchestrators/export_agent_data.py",
+          "data/claims.json",
+          "pages/EVIDENCE.md"
         ],
-        "evidence_sha256": "f82540dbc202c1e2e17ef3f0054f3f78999a146654f34b0cabffac50db572b2c",
+        "evidence_sha256": "1e63e5cde471c887f9a09597ca7ff40c9f2c3618bf8ec93a70cc4669dbe43f5d",
         "refreshed_sources": [],
         "review_decision": "acknowledged",
-        "review_rationale": "User-authorized review replaced the unsupported budget/no-cost-extension wording with official NSF award dates and the named co-training arrangement."
+        "review_rationale": "The agency's award 2010290 gives Daniel Friedman, the October 2020 through September 2023 dates, UC Davis, Brian Johnson and Tim Linksvayer. Replaced the secondary Grantome link with the agency's public award page while retaining its JSON record."
       },
       "category": "biographical_claim_change",
       "id": "biographical-claim:nsf-postdoc-affiliation",
@@ -33354,8 +33349,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "11c8e4dff5f2debe76046ca8b2b1bb39fb58fce8",
-  "source_tree_sha": "1b604462952932d94609c72b143c7bd1334adef3",
+  "source_commit": "662fcc2ec26092da4814212be7d5ab0c655fd97f",
+  "source_tree_sha": "fbcd07488a7015cdc900e5cda7d3e87189e8a5af",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {

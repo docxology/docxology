@@ -103,6 +103,13 @@ def build(
         "| Category | Count | Meaning |",
         "| --- | ---: | --- |",
     ]
+    review = source.with_name(f"link_and_identifier_review_{source_date(source)}.md")
+    if review.is_file():
+        triage["review"] = str(review.relative_to(repo_root))
+        lines[8:8] = [
+            f"[Source review and access alternatives]({review.name})",
+            "",
+        ]
     meanings = {
         "ok": "Returned a 2xx/3xx response.",
         "bot-protected-or-rate-limited": "Likely blocks automated checks; verify manually before replacing.",
@@ -122,7 +129,7 @@ def build(
             ["", f"## {key}", "", "| Status | URL | Sources |", "| ---: | --- | --- |"]
         )
         for item in items[:80]:
-            sources = ", ".join(item["sources"][:3])
+            sources = ", ".join(list(dict.fromkeys(item["sources"]))[:3])
             lines.append(f"| {item['status']} | <{item['url']}> | {sources} |")
     return triage, "\n".join(lines).rstrip() + "\n"
 

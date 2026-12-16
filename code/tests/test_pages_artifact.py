@@ -709,6 +709,51 @@ def _media_plane_root(tmp_path: Path, config: dict) -> Path:
     return tmp_path
 
 
+def test_reserved_and_new_pdf_routes(tmp_path, monkeypatch):
+    from docxology_tools.paper_artifacts import paper_media_url
+
+    base = "https://media.example.test"
+    old, new, archived = [Path(f"papers/Example/{s}.pdf") for s in ("old", "new", "archive")]
+    root = _media_plane_root(tmp_path, {"base_url": base, "pdf_paths": [str(old)]})
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    (root / old.parent).mkdir(parents=True)
+    for path in (old, new, archived):
+        (root / path).write_bytes(b"%PDF")
+    registry = root / "data/paper-editions.json"
+    registry.write_text(json.dumps({"entries": {
+        p.stem: {"status": "current", "local_pdf": str(p)} for p in (old, new)
+    }}))
+    assert not bpa.is_published_path(old)
+    assert bpa.is_published_path(new)
+    assert not bpa.is_published_path(archived)
+    assert paper_media_url(root, root / old) == f"{base}/{old}"
+    assert paper_media_url(root, root / new) == ""
+    assert "raw.githubusercontent.com" in paper_media_url(root, root / archived)
+    registry.write_text(json.dumps({"entries": {
+        "new": {"status": "current", "local_pdf": str(new)}
+    }}))
+    assert bpa.media_pdf_selection([old, archived]) == [old]
+    assert bpa.is_published_path(new)
+    with pytest.raises(ValueError, match="Missing reserved"):
+        bpa.media_pdf_selection([archived])
+
+
+@pytest.mark.parametrize("paths", [[], ["papers/../unsafe.pdf"], ["papers/a/x.pdf"] * 2])
+def test_invalid_reservations_fail_closed(tmp_path, monkeypatch, paths):
+    root = _media_plane_root(tmp_path, {"base_url": "https://media.test", "pdf_paths": paths})
+    monkeypatch.setattr(bpa, "REPO_ROOT", root)
+    with pytest.raises(ValueError, match="media PDF"):
+        bpa.is_published_path(Path("papers/a/x.pdf"))
+
+
+def test_media_budget_includes_text_and_reserves_compatibility_space():
+    plane = {"files": [{"bytes": bpa.MEDIA_PAYLOAD_LIMIT}], "text_files": []}
+    bpa.check_media_budget(plane)
+    plane["text_files"].append({"bytes": 1})
+    with pytest.raises(ValueError, match="Media payload"):
+        bpa.check_media_budget(plane)
+
+
 def test_current_full_text_is_media_plane_only_when_enabled(tmp_path, monkeypatch):
     root = _media_plane_root(
         tmp_path,

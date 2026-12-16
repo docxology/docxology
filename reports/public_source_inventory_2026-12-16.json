@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T00:55:44Z",
-  "source_commit": "a9acada70832a24f366f5429a9b9fdc949f49311",
+  "generated_at": "2026-12-16T15:05:28Z",
+  "source_commit": "a2955626ebdcf9fb3c45cf3c6a4162592128bebd",
   "date": "2026-12-16",
   "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
   "sections": [
@@ -3214,7 +3214,7 @@
         {
           "id": "https://openalex.org/A5102731228",
           "name": "Daniel Friedman",
-          "works_count": 320,
+          "works_count": 323,
           "h_index": 15
         },
         {

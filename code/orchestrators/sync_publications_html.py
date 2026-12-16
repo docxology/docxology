@@ -382,7 +382,7 @@ def render_static_tbody(works: list[dict]) -> str:
         else:
             title_cell = title
 
-        if p.get("doi") or (url and url.startswith("https://doi.org/")):
+        if primary_url.startswith(("https://", "http://")):
             primary = f'<a href="{html.escape(primary_url)}" target="_blank" rel="noopener">→ Link</a>'
         else:
             primary = '<span aria-label="No primary link">—</span>'
