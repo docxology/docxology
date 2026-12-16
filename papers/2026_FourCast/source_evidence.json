@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "FourCast.pdf",
+    "url": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
+    "version": "0.6.0",
+    "record_id": "25259003",
+    "bytes": 3161231,
+    "sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+    "concept_doi": "10.5281/zenodo.25259002",
+    "artifact_doi": "10.5281/zenodo.25259003",
+    "md5": "0abab85c2dd244394c0766c7608f07c9",
+    "pages": 25,
+    "storage": "Versioned PDF hosted by Zenodo.",
+    "review_scope": "Verified the byte count and MD5 against the deposit. Reviewed the title page and supporting passages. The reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "e68135d61c49c0d1e9b2b3e4068d3c5a36c20ef774a239e5168c39f9d9cfbed8",
+    "source_pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25259003",
+    "record_id": "25259003",
+    "doi": "10.5281/zenodo.25259003",
+    "conceptdoi": "10.5281/zenodo.25259002",
+    "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+    "publication_date": "2026-12-15",
+    "version": "0.6.0",
+    "creators": [
+      {
+        "name": "Friedman, Daniel Ari",
+        "affiliation": "Active Inference Institute",
+        "orcid": "0000-0001-6232-9096"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "resource_type": {
+      "title": "Working paper",
+      "type": "publication",
+      "subtype": "workingpaper"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/docxology/fourcast",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/docxology/fourcast/tree/47e7f8ced9d94841f0abc1981cd793807c80de7f",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "key": "FourCast.pdf",
+        "size": 3161231,
+        "checksum": "md5:0abab85c2dd244394c0766c7608f07c9"
+      }
+    ],
+    "observed": "2026-12-15",
+    "observed_at": "2026-12-15T23:54:09Z",
+    "published_at": "2026-12-15T23:36:37.915239+00:00",
+    "datacite": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25259002",
+        "doi": "10.5281/zenodo.25259002",
+        "state": "findable",
+        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "RPRT",
+          "bibtex": "article",
+          "citeproc": "article-journal",
+          "schemaOrg": "ScholarlyArticle",
+          "resourceType": "Working paper",
+          "resourceTypeGeneral": "Text"
+        }
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.25259003",
+        "doi": "10.5281/zenodo.25259003",
+        "state": "findable",
+        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "nameType": "Personal",
+            "givenName": "Daniel Ari",
+            "familyName": "Friedman",
+            "affiliation": [
+              "Active Inference Institute"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0001-6232-9096",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "types": {
+          "ris": "RPRT",
+          "bibtex": "article",
+          "citeproc": "article-journal",
+          "schemaOrg": "ScholarlyArticle",
+          "resourceType": "Working paper",
+          "resourceTypeGeneral": "Text"
+        }
+      }
+    ]
+  },
+  "document_observation": {
+    "title": "FourCast",
+    "subtitle": "Recovering from an uncertain cut in OBS Studio",
+    "byline": [
+      "Friedman, Daniel Ari"
+    ],
+    "orcid": "0000-0001-6232-9096",
+    "printed_doi": "10.5281/zenodo.25259003",
+    "review_scope": "The rendered first page shows the title, subtitle, sole author, ORCID, and version DOI.",
+    "affiliation": "Active Inference Institute"
+  },
+  "repository_observation": {
+    "repository": "https://github.com/docxology/fourcast",
+    "source_commit": "47e7f8ced9d94841f0abc1981cd793807c80de7f",
+    "citation": "https://github.com/docxology/fourcast/blob/47e7f8ced9d94841f0abc1981cd793807c80de7f/CITATION.cff",
+    "historical_reference": "https://github.com/docxology/fourcast/tree/f48a5cc9f0d8d917702d94f74bb8838343ba3a49",
+    "scope": "The December 15 check found no public release or tag. The December 16 scan found seven later demo releases. None distributes the paper. The repository citation file at the Zenodo-linked revision names the working paper and its version DOI. Section 17.1 says the initial revision in the references predates the experiments."
+  },
+  "current_summary_review": {
+    "method_evidence_pages": [
+      [
+        6
+      ],
+      [
+        16
+      ],
+      [
+        16
+      ],
+      [
+        17
+      ]
+    ],
+    "finding_evidence_pages": [
+      [
+        15
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "The Zenodo working paper carries a CC BY 4.0 license. Section 17.4 identifies the software license as MIT.",
+    "observed": "2026-12-15"
+  }
+}

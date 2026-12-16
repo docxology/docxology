@@ -153,12 +153,12 @@
     {
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
-      "previous_sha256": "bba56f640c79969866debbe4f46cea5218ca7d34205ba5b53d3070a709e12862",
-      "current_sha256": "74049b6728775de272718991ba760a01803574c5b9dc8ce69d5deea550b61e01",
+      "previous_sha256": "74049b6728775de272718991ba760a01803574c5b9dc8ce69d5deea550b61e01",
+      "current_sha256": "23f67a48d845d88e00fb02c5581d1b96d1e481bcb31b97e2e527de39dd35ea33",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-15T22:26:25.353707+00:00",
-      "rationale": "The profile count rose from 196 to 200 on December 13 and 202 on December 15. The full repository listing confirms the latest observation. The curated catalog includes the separately approved FourCast workspace.",
+      "decided_at": "2026-12-16T01:18:02.257549+00:00",
+      "rationale": "The inventory gained inference-coop-study, an original repository for the published price and performance comparison. Its software entry links to the matching report.",
       "curated_targets": [
         "data/github-repositories.json",
         "pages/SOFTWARE.md"
@@ -167,31 +167,31 @@
     {
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
-      "previous_sha256": "1e220af85d22a489c224e3f518886ccf8ba1b6772851abce83af2d704fe09a48",
-      "current_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
+      "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
+      "current_sha256": "66c6a7b593e9cf05b89ef32e93c219c75b187e3977b403344413e335dfe56452",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-15T22:26:25.353707+00:00",
-      "rationale": "The ORCID query returned 231 records on December 13 and 233 on December 15. The leading result changed from the GNN release to the Active Inference Skills article, which is now bibliography entry 263. Counts include software and versions.",
+      "decided_at": "2026-12-16T01:18:02.257713+00:00",
+      "rationale": "The two additions are version records 25219740 and 25259003. Each credits the same ORCID. The citations use the concept DOIs while the PDF evidence retains the edition DOIs.",
       "curated_targets": [
+        "pages/DISCOVERY.md",
         "pages/BIBLIOGRAPHY.md",
-        "papers/2026_ActiveInferenceSkills/metadata.json",
-        "reports/zenodo_uncataloged_2026-12-15.json"
+        "reports/zenodo_uncataloged_2026-12-16.json"
       ]
     },
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
-      "previous_sha256": "ee1102849ac50abf882bb2bacdc0a0e87578906c051cc803e67bb1e8c2e07b7b",
-      "current_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
+      "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
+      "current_sha256": "2e13645585b6d11c166d0199aa3a09c4a0def21c7c07973bf4d6c30f7d4399d4",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-15T22:26:25.353707+00:00",
-      "rationale": "The exact-name query rose to 141 on December 13 and 143 on December 15. Its newest record 25216384 is the same Active Inference Skills deposit returned by the ORCID query. Both point to one citation using concept 25216383.",
+      "decided_at": "2026-12-16T01:18:02.257704+00:00",
+      "rationale": "The creator-name query gained two deposits. The Inference Cooperative report and FourCast working paper also appear in the ORCID results and each has a single bibliography entry.",
       "curated_targets": [
+        "pages/DISCOVERY.md",
         "pages/BIBLIOGRAPHY.md",
-        "papers/2026_ActiveInferenceSkills/metadata.json",
-        "reports/zenodo_uncataloged_2026-12-15.json"
+        "reports/zenodo_uncataloged_2026-12-16.json"
       ]
     }
   ],

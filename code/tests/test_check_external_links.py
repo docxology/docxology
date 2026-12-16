@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import subprocess
 import sys
 from pathlib import Path
 
@@ -17,12 +18,32 @@ from check_external_links import (  # noqa: E402
     cached_report_errors,
     clean_url,
     category,
+    collect_urls,
     collect_urls_from_text,
     doi_from_url,
     lookup_doi_handle,
+    request_url,
     scan_files,
 )
 import build_external_link_triage  # noqa: E402
+
+
+def test_redirect_failure_retries_get_and_retains_the_transport_error(monkeypatch):
+    url = "https://example.org/loop"
+    calls = []
+
+    def redirect_loop(args, **kwargs):
+        calls.append("HEAD" if "--head" in args else "GET")
+        return subprocess.CompletedProcess(
+            args, 47, f"302\t{url}", "curl: (47) Maximum redirects followed"
+        )
+
+    monkeypatch.setattr("check_external_links.subprocess.run", redirect_loop)
+    row = request_url(url, 1)
+    assert calls == ["HEAD", "GET"]
+    assert row["method"] == "GET" and not row["ok"]
+    assert row["status"] == 302 and "redirects" in row["error"]
+    assert category(row) == build_external_link_triage.category(row) == "review"
 
 
 def test_clean_url_strips_trailing_tab():
@@ -41,6 +62,38 @@ def test_collect_urls_ignores_csp_source_expression_but_keeps_links():
     assert collect_urls_from_text(text) == [
         "https://www.youtube-nocookie.com/embed/demo",
         "https://example.org/working",
+    ]
+
+
+def test_html_query_separators_share_one_link_with_the_markdown_source(tmp_path):
+    target = "https://example.org/search?term=ice%26snow&notin=2&lang=en"
+    html = target.replace("&lang=", "&amp;lang=")
+    (tmp_path / "index.html").write_text(f'<a href="{html}">Search</a>', encoding="utf-8")
+    (tmp_path / "README.md").write_text(f"[Search]({target})", encoding="utf-8")
+
+    assert collect_urls(tmp_path) == {target: ["README.md", "index.html"]}
+    assert collect_urls_from_text(html) == [html]
+
+
+def test_html_ampersands_decode_once_and_keep_script_literals():
+    text = (
+        '<script type="application/ld+json">{"url":"https://example.org/?a&amp;b"}</script>'
+        '<a href="https://example.org/?a&#38;b&#x26;c&amp;amp;d">search</a>'
+    )
+    assert collect_urls_from_text(text, html_source=True) == [
+        "https://example.org/?a&amp;b",
+        "https://example.org/?a&b&c&amp;d",
+    ]
+
+
+def test_script_source_is_an_html_attribute_while_the_body_preserves_literals():
+    html = (
+        '<SCRIPT src="https://example.org/a.js?id=1&amp;lang=en"></SCRIPT>'
+        '<style>p {background: url("https://example.org/image?a&amp;b")}</style>'
+    )
+    assert collect_urls_from_text(html, html_source=True) == [
+        "https://example.org/a.js?id=1&lang=en",
+        "https://example.org/image?a&amp;b",
     ]
 
 
