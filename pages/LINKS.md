@@ -32,7 +32,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 
 | Platform | Link | Description |
 |----------|------|-------------|
-| Google Scholar | [scholar.google.com/citations?user=DXjPFtYAAAAJ](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) | 835 citations, h-index 14, i10-index 16 (as of 2026-11-01) |
+| Google Scholar | [scholar.google.com/citations?user=DXjPFtYAAAAJ](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) | 856 citations, h-index 14, i10-index 18 (as of 2026-12-16) |
 | ORCID | [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) | Persistent researcher identifier; 20 public work groups (ORCID API, 2026-11-30) |
 | ResearchGate | [researchgate.net/profile/Daniel-Friedman-2](https://www.researchgate.net/profile/Daniel-Friedman-2) | Research profile and publications. Access varies by item. |
 | DBLP | [dblp.org/pid/346/2173](https://dblp.org/pid/346/2173.html) · [XML export](https://api.dblp.org/v1/pid/346/2173.xml) | Computer science bibliography. DBLP marks the ORCID as inferred. |

@@ -6,13 +6,27 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:48:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:06:08 +0000</lastBuildDate>
+    <item>
+      <title>FourCast — Recovering from an uncertain cut in OBS Studio</title>
+      <link>https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html</link>
+      <guid isPermaLink="false">work-Friedman2026FourCastRecoveringFromUncertain265</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo (working paper) · Computational · 2026</description>
+    </item>
     <item>
       <title>Active Inference Skills</title>
       <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html</link>
       <guid isPermaLink="false">work-Friedman2026ActiveInferenceSkills263</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Active Inference · 2026</description>
+    </item>
+    <item>
+      <title>Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes</title>
+      <link>https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html</link>
+      <guid isPermaLink="false">work-Friedman2026InferenceCooperativeOpenRouterPrice264</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Report · Zenodo · Computational · 2026</description>
     </item>
     <item>
       <title>Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions</title>
@@ -159,20 +173,6 @@
       <link>https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html</link>
       <guid isPermaLink="false">work-Friedman2026CascadianSynergeticsSynergeticGeometry241</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds</title>
-      <link>https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html</link>
-      <guid isPermaLink="false">work-Friedman2026PyCIProExactGeometry240</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>CrossTalk on the Page</title>
-      <link>https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html</link>
-      <guid isPermaLink="false">work-Friedman2026CrossTalkPage239</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>

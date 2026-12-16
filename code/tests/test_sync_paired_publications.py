@@ -1958,6 +1958,7 @@ def _github_api_rows(reader, start, count):
             "published_at": "2026-11-06T00:00:00Z",
         }
         if reader == "pair-releases":
+            row["draft"] = False
             row["html_url"] = (
                 f"https://github.com/example/project/releases/tag/v{number}"
             )
@@ -2086,6 +2087,55 @@ def test_github_public_readers_keep_nonlist_response_refusal(monkeypatch, reader
         monkeypatch, reader, lambda page: {"message": "unavailable"}
     )
     with pytest.raises(RuntimeError, match="GitHub"):
+        call()
+
+
+def test_public_release_report_excludes_unpublished_metadata(monkeypatch, tmp_path):
+    _write_minimal_repo(tmp_path)
+    rows = _github_api_rows("pair-releases", 1, 101)
+    for row in rows[:99]:
+        row.update(draft=True, body="draft content", assets=[{"name": "draft.pdf"}])
+    rows[0].pop("tag_name")
+    rows[1].update(draft=False, published_at=None, created_at="2026-11-05T00:00:00Z")
+    rows[2].update(draft=False, published_at=" ")
+    rows[3].update(draft=False, tag_name="untagged-abc")
+    rows[4].update(
+        draft=False,
+        html_url="https://github.com/example/project/releases/tag/untagged-abc",
+    )
+    rows[5].update(draft=False)
+    rows[5].pop("published_at")
+    rows[100].update(prerelease=True, body="published preview")
+    call, calls = _github_public_reader(
+        monkeypatch, "pair-releases", lambda page: rows[(page - 1) * 100 : page * 100]
+    )
+    releases = call()
+    assert calls == [1, 2]
+    assert [release.tag for release in releases] == ["v100", "v101"]
+    report = tmp_path / "reports" / "paired.json"
+    write_report(
+        report,
+        owners=["example"],
+        releases=releases,
+        records=[],
+        pairs=[],
+        actions=[],
+        warnings=[],
+        repo_root=tmp_path,
+    )
+    text = report.read_text(encoding="utf-8")
+    assert "draft content" not in text
+    assert "draft.pdf" not in text
+    assert "published preview" in text
+    assert github_releases_from_payload(json.loads(text)) == releases
+
+
+@pytest.mark.parametrize("flag", [None, 0, "false"])
+def test_public_release_reader_refuses_uncertain_draft_flags(monkeypatch, flag):
+    rows = _github_api_rows("pair-releases", 1, 1)
+    rows[0]["draft"] = flag
+    call, _ = _github_public_reader(monkeypatch, "pair-releases", lambda page: rows)
+    with pytest.raises(RuntimeError, match="boolean draft flag"):
         call()
 
 

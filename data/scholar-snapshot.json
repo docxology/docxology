@@ -4,16 +4,16 @@
   "profile_url": "https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en",
   "secondary_profile_id": "Y2bMf3MAAAAJ",
   "secondary_profile_note": "A second Google Scholar profile ID (Y2bMf3MAAAAJ) is linked from the ORCID record. DXjPFtYAAAAJ is the canonical/primary profile used for all public metrics; Y2bMf3MAAAAJ is secondary and should be consolidated or disambiguated to avoid citation-graph fragmentation.",
-  "citations": 835,
+  "citations": 856,
   "h_index": 14,
-  "i10_index": 16,
+  "i10_index": 18,
   "since_2021": {
-    "citations": 604,
+    "citations": 625,
     "h_index": 14,
-    "i10_index": 14
+    "i10_index": 16
   },
-  "as_of": "2026-11-01",
-  "method": "Direct authenticated owner-profile observation in the T3 shared browser; account avatar and owner edit controls visible; network navigation returned HTTP 200.",
+  "as_of": "2026-12-16",
+  "method": "Direct authenticated observation of the canonical Google Scholar profile. The signed-in account and owner edit controls were visible alongside the All and Since 2021 columns.",
   "policy": "This file is the single source of truth for Google Scholar metrics. Update ONLY from a direct (non-cached, non-anonymous-stale) Scholar fetch. On update, record the new value, a new as_of date, and the method here, and append the prior value to history. Public anonymous/cached Scholar views may differ; never publish a citation number above the most recent direct-fetch value recorded here. All hand-maintained surfaces are regenerated from this file via code/orchestrators/sync_scholar_metrics.py, and the agent claims ledger derives from it via code/orchestrators/export_agent_data.py.",
   "history": [
     {
@@ -68,6 +68,13 @@
       "citations": 835,
       "h_index": 14,
       "i10_index": 16,
+      "note": "Direct authenticated observation (superseded 2026-12-16)"
+    },
+    {
+      "as_of": "2026-12-16",
+      "citations": 856,
+      "h_index": 14,
+      "i10_index": 18,
       "note": "Direct authenticated observation — current source of truth."
     }
   ]

@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-16T02:04:44Z",
+  "links": {
+    "codebase": "https://github.com/docxology/inference-coop-study",
+    "full_text": "https://docxology.github.io/media/papers/2026_InferenceCooperative/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_InferenceCooperative",
+    "pdf": "https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/docxology--inference-coop-study.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_InferenceCooperative/images/cover.webp",
+      "papers/2026_InferenceCooperative/images/highlight-1.webp",
+      "papers/2026_InferenceCooperative/images/highlight-2.webp",
+      "papers/2026_InferenceCooperative/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+      "caption": "Cover page",
+      "path": "papers/2026_InferenceCooperative/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_InferenceCooperative/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 15 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+        "caption": "Page screenshot · page 15",
+        "path": "papers/2026_InferenceCooperative/images/highlight-2.webp",
+        "source_page": 15
+      },
+      {
+        "alt": "Page 30 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+        "caption": "Page screenshot · page 30",
+        "path": "papers/2026_InferenceCooperative/images/highlight-3.webp",
+        "source_page": 30
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_InferenceCooperative/images/cover.webp": "Cover page of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+      "papers/2026_InferenceCooperative/images/highlight-1.webp": "Page 2 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+      "papers/2026_InferenceCooperative/images/highlight-2.webp": "Page 15 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+      "papers/2026_InferenceCooperative/images/highlight-3.webp": "Page 30 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes"
+    },
+    "hashtags": [
+      "#Computational",
+      "#LLMInference",
+      "#InferencePricing",
+      "#OpenWeightModels"
+    ],
+    "implications": "Implication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Inference%20Cooperative%20and%20OpenRouter%3A%20Price%20and%20Performance%20Analysis%20of%20the%20Same%20Open-Weight%20Models%20on%20Green%2C%20Enclave%2C%20and%20Marketplace%20Routes%0A%0AThe%20report%20compares%20the%20price%20per%20call%2C%20response%20time%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026InferenceCooperativeOpenRouterPrice264.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026InferenceCooperativeOpenRouterPrice264.html",
+      "x": "https://twitter.com/intent/tweet?text=Inference%20Cooperative%20and%20OpenRouter%3A%20Price%20and%20Performance%20Analysis%20of%20the%20Same%20Open-Weight%20Models%20on%20Green%2C%20Enclave%2C%20and%20Marketplace%20Routes%0A%0AThe%20report%20compares%20the%20price%20per%20call%2C%20response%20time%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026InferenceCooperativeOpenRouterPrice264.html"
+    },
+    "platforms": {
+      "bluesky": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and…\n\nhttps://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html",
+      "linkedin": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.\n\nImplication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.\n\nPaper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html\n\nCode: https://github.com/docxology/inference-coop-study",
+      "mastodon": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.\n\nPaper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html\n\nCode: https://github.com/docxology/inference-coop-study",
+      "x": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call,…\n\nhttps://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html"
+    },
+    "post": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.\n\nImplication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.\n\nPaper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html\n\nCode: https://github.com/docxology/inference-coop-study",
+    "short_post": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and…\n\nhttps://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html",
+    "summary": "The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [
+      "The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.",
+      "OpenRouter had the lower overall cost per call in each of the 11 direct comparisons.",
+      "Under the stricter rule requiring a lead in every round, OpenRouter led on cost in ten comparisons.",
+      "Neither route consistently led on model time in eight comparisons or on mean score in ten."
+    ],
+    "keywords": [
+      "LLM inference",
+      "inference pricing",
+      "open-weight models",
+      "trusted execution environments",
+      "renewable-powered hosting",
+      "cooperatives",
+      "OpenRouter",
+      "benchmarking"
+    ],
+    "methods": [
+      "Sequential calls in shuffled rounds — Each of 13 rounds visited every combination of route and task in a shuffled order.",
+      "Matched route comparisons — The report compares the costs and times of two routes serving the same named model.",
+      "Task selection for cost and timing — The analysis excludes a task from the cost and time ratios when the routes differ in whether the model performs reasoning.",
+      "Scoring completed tasks — Mean score comparisons include the tasks that both routes completed."
+    ],
+    "related_software": [
+      "docxology/inference-coop-study"
+    ],
+    "type": "Report"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026InferenceCooperativeOpenRouterPrice264",
+    "doi": "10.5281/zenodo.25219739",
+    "doi_url": "https://doi.org/10.5281/zenodo.25219739",
+    "domain_name": "Computational",
+    "num": 264,
+    "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+    "type": "Report",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

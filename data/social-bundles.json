@@ -22682,6 +22682,122 @@
         "year": 2026
       }
     },
+    "Friedman2026FourCastRecoveringFromUncertain265": {
+      "generated_at": "2026-12-16T02:04:44Z",
+      "links": {
+        "codebase": "https://github.com/docxology/fourcast",
+        "full_text": "https://docxology.github.io/media/papers/2026_FourCast/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FourCast",
+        "pdf": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
+        "pdf_source": "remote",
+        "software_page": "software/docxology--fourcast.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_FourCast/images/cover.webp",
+          "papers/2026_FourCast/images/highlight-1.webp",
+          "papers/2026_FourCast/images/highlight-2.webp",
+          "papers/2026_FourCast/images/highlight-3.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of FourCast — Recovering from an uncertain cut in OBS Studio",
+          "caption": "Cover page",
+          "path": "papers/2026_FourCast/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Page 2 of FourCast — Recovering from an uncertain cut in OBS Studio",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2026_FourCast/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 13 of FourCast — Recovering from an uncertain cut in OBS Studio",
+            "caption": "Page screenshot · page 13",
+            "path": "papers/2026_FourCast/images/highlight-2.webp",
+            "source_page": 13
+          },
+          {
+            "alt": "Page 25 of FourCast — Recovering from an uncertain cut in OBS Studio",
+            "caption": "Page screenshot · page 25",
+            "path": "papers/2026_FourCast/images/highlight-3.webp",
+            "source_page": 25
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_FourCast/images/cover.webp": "Cover page of FourCast — Recovering from an uncertain cut in OBS Studio",
+          "papers/2026_FourCast/images/highlight-1.webp": "Page 2 of FourCast — Recovering from an uncertain cut in OBS Studio",
+          "papers/2026_FourCast/images/highlight-2.webp": "Page 13 of FourCast — Recovering from an uncertain cut in OBS Studio",
+          "papers/2026_FourCast/images/highlight-3.webp": "Page 25 of FourCast — Recovering from an uncertain cut in OBS Studio"
+        },
+        "hashtags": [
+          "#Computational",
+          "#OBSStudio",
+          "#LiveProduction",
+          "#HumanComputerInteraction"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=FourCast%20%E2%80%94%20Recovering%20from%20an%20uncertain%20cut%20in%20OBS%20Studio%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html",
+          "x": "https://twitter.com/intent/tweet?text=FourCast%20%E2%80%94%20Recovering%20from%20an%20uncertain%20cut%20in%20OBS%20Studio%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast"
+        },
+        "platforms": {
+          "bluesky": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
+          "linkedin": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+          "mastodon": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+          "x": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast"
+        },
+        "post": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+        "short_post": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
+        "summary": "FourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [
+          "HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut.",
+          "In the paired recovery trials, checking both scenes first reached the target with one transition under either fault.",
+          "When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.",
+          "Across nine example schedules, 108 of 126 paper starts reused the previous scene role."
+        ],
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "human-computer interaction",
+          "video switching",
+          "fault injection",
+          "interruption recovery"
+        ],
+        "methods": [
+          "Simulated switching — Three deterministic experiments exercised the HTTP bridge against a simulated video switcher.",
+          "Paired fault and recovery tests — Each trial injected a fault during the first action and requested state after removing it.",
+          "Recovery criteria — A successful recovery required both the intended final scene and a single transition.",
+          "Competing cues — A second simulated operator changed Preview immediately before or after the recovery read."
+        ],
+        "related_software": [
+          "docxology/fourcast"
+        ],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026FourCastRecoveringFromUncertain265",
+        "doi": "10.5281/zenodo.25259002",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "domain_name": "Computational",
+        "num": 265,
+        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "type": "Paper",
+        "venue": "Zenodo (working paper)",
+        "year": 2026
+      }
+    },
     "Friedman2026FourfoldVisionWilliamBlake196": {
       "generated_at": "2026-12-14T22:14:27Z",
       "links": {
@@ -23962,6 +24078,124 @@
         "num": 191,
         "title": "Illegal States, Mostly Unrepresentable",
         "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
+    "Friedman2026InferenceCooperativeOpenRouterPrice264": {
+      "generated_at": "2026-12-16T02:04:44Z",
+      "links": {
+        "codebase": "https://github.com/docxology/inference-coop-study",
+        "full_text": "https://docxology.github.io/media/papers/2026_InferenceCooperative/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_InferenceCooperative",
+        "pdf": "https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content",
+        "pdf_source": "remote",
+        "software_page": "software/docxology--inference-coop-study.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_InferenceCooperative/images/cover.webp",
+          "papers/2026_InferenceCooperative/images/highlight-1.webp",
+          "papers/2026_InferenceCooperative/images/highlight-2.webp",
+          "papers/2026_InferenceCooperative/images/highlight-3.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "caption": "Cover page",
+          "path": "papers/2026_InferenceCooperative/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Page 2 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2026_InferenceCooperative/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 15 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+            "caption": "Page screenshot · page 15",
+            "path": "papers/2026_InferenceCooperative/images/highlight-2.webp",
+            "source_page": 15
+          },
+          {
+            "alt": "Page 30 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+            "caption": "Page screenshot · page 30",
+            "path": "papers/2026_InferenceCooperative/images/highlight-3.webp",
+            "source_page": 30
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_InferenceCooperative/images/cover.webp": "Cover page of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "papers/2026_InferenceCooperative/images/highlight-1.webp": "Page 2 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "papers/2026_InferenceCooperative/images/highlight-2.webp": "Page 15 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+          "papers/2026_InferenceCooperative/images/highlight-3.webp": "Page 30 of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes"
+        },
+        "hashtags": [
+          "#Computational",
+          "#LLMInference",
+          "#InferencePricing",
+          "#OpenWeightModels"
+        ],
+        "implications": "Implication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Inference%20Cooperative%20and%20OpenRouter%3A%20Price%20and%20Performance%20Analysis%20of%20the%20Same%20Open-Weight%20Models%20on%20Green%2C%20Enclave%2C%20and%20Marketplace%20Routes%0A%0AThe%20report%20compares%20the%20price%20per%20call%2C%20response%20time%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026InferenceCooperativeOpenRouterPrice264.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026InferenceCooperativeOpenRouterPrice264.html",
+          "x": "https://twitter.com/intent/tweet?text=Inference%20Cooperative%20and%20OpenRouter%3A%20Price%20and%20Performance%20Analysis%20of%20the%20Same%20Open-Weight%20Models%20on%20Green%2C%20Enclave%2C%20and%20Marketplace%20Routes%0A%0AThe%20report%20compares%20the%20price%20per%20call%2C%20response%20time%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026InferenceCooperativeOpenRouterPrice264.html"
+        },
+        "platforms": {
+          "bluesky": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and…\n\nhttps://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html",
+          "linkedin": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.\n\nImplication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.\n\nPaper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html\n\nCode: https://github.com/docxology/inference-coop-study",
+          "mastodon": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.\n\nPaper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html\n\nCode: https://github.com/docxology/inference-coop-study",
+          "x": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call,…\n\nhttps://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html"
+        },
+        "post": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.\n\nImplication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.\n\nPaper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html\n\nCode: https://github.com/docxology/inference-coop-study",
+        "short_post": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes\n\nThe report compares the price per call, response time, and…\n\nhttps://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html",
+        "summary": "The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [
+          "The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.",
+          "OpenRouter had the lower overall cost per call in each of the 11 direct comparisons.",
+          "Under the stricter rule requiring a lead in every round, OpenRouter led on cost in ten comparisons.",
+          "Neither route consistently led on model time in eight comparisons or on mean score in ten."
+        ],
+        "keywords": [
+          "LLM inference",
+          "inference pricing",
+          "open-weight models",
+          "trusted execution environments",
+          "renewable-powered hosting",
+          "cooperatives",
+          "OpenRouter",
+          "benchmarking"
+        ],
+        "methods": [
+          "Sequential calls in shuffled rounds — Each of 13 rounds visited every combination of route and task in a shuffled order.",
+          "Matched route comparisons — The report compares the costs and times of two routes serving the same named model.",
+          "Task selection for cost and timing — The analysis excludes a task from the cost and time ratios when the routes differ in whether the model performs reasoning.",
+          "Scoring completed tasks — Mean score comparisons include the tasks that both routes completed."
+        ],
+        "related_software": [
+          "docxology/inference-coop-study"
+        ],
+        "type": "Report"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026InferenceCooperativeOpenRouterPrice264",
+        "doi": "10.5281/zenodo.25219739",
+        "doi_url": "https://doi.org/10.5281/zenodo.25219739",
+        "domain_name": "Computational",
+        "num": 264,
+        "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+        "type": "Report",
         "venue": "Zenodo",
         "year": 2026
       }
@@ -30901,7 +31135,7 @@
       }
     }
   },
-  "count": 259,
-  "generated_at": "2026-12-15T22:47:15Z",
+  "count": 261,
+  "generated_at": "2026-12-16T02:04:44Z",
   "schema_version": "SocialBundles.v1"
 }

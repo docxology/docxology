@@ -3618,3 +3618,27 @@ KW  - Active Inference
 KW  - Paper
 N1  - Catalog row 263; docs: papers/2026_ActiveInferenceSkills/
 ER  -
+
+TY  - GEN
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
+T2  - Zenodo
+DO  - 10.5281/zenodo.25219739
+UR  - https://doi.org/10.5281/zenodo.25219739
+KW  - Computational
+KW  - Report
+N1  - Catalog row 264; docs: papers/2026_InferenceCooperative/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - FourCast — Recovering from an uncertain cut in OBS Studio
+T2  - Zenodo (working paper)
+DO  - 10.5281/zenodo.25259002
+UR  - https://doi.org/10.5281/zenodo.25259002
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 265; docs: papers/2026_FourCast/
+ER  -

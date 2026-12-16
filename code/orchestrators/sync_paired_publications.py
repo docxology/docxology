@@ -166,15 +166,33 @@ def fetch_github_repositories(owner: str) -> list[dict[str, Any]]:
     return repositories
 
 
+def public_github_releases(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Filter fresh API rows before normalization drops draft and uses created_at."""
+    public = []
+    for item in records:
+        if item.get("draft") is True:
+            continue
+        if item.get("draft") is not False:
+            raise RuntimeError("GitHub release record needs a boolean draft flag")
+        published = item.get("published_at")
+        if published is None or (isinstance(published, str) and not published.strip()):
+            continue
+        if not isinstance(published, str):
+            raise RuntimeError("Invalid GitHub release publication timestamp")
+        if any(
+            not isinstance(item.get(key), str) or not item[key].strip()
+            for key in ("tag_name", "html_url")
+        ):
+            raise RuntimeError("GitHub release record needs its tag and public URL")
+        if item["tag_name"].startswith("untagged-") or "/releases/tag/untagged-" in item["html_url"]:
+            continue
+        public.append(item)
+    return public
+
+
 def fetch_github_releases_for_repo(owner: str, repo: str) -> list[GitHubRelease]:
     url = f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=100&page={{page}}"
-    records = _paged_github(url)
-    if any(
-        not isinstance(item.get(key), str) or not item[key].strip()
-        for item in records
-        for key in ("tag_name", "html_url")
-    ):
-        raise RuntimeError("GitHub release record needs its tag and public URL")
+    records = public_github_releases(_paged_github(url))
     return [GitHubRelease.from_api(owner, repo, item) for item in records]
 
 

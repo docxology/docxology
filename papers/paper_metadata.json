@@ -17126,5 +17126,177 @@
       "completed_at": "2026-12-15"
     },
     "github_repo": "ActiveInferenceInstitute/aii-active-inference-skills"
+  },
+  "2026_InferenceCooperative": {
+    "year": "2026",
+    "topic": "InferenceCooperative",
+    "name": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+    "authors": "Daniel Ari Friedman",
+    "tags": [
+      "LLM inference",
+      "inference pricing",
+      "open-weight models",
+      "trusted execution environments",
+      "renewable-powered hosting",
+      "cooperatives",
+      "OpenRouter",
+      "benchmarking"
+    ],
+    "description": "The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.",
+    "abstract": "The author ran 2,002 calls across 22 routes on December 14, 2026. Of those calls, 1,999 succeeded. OpenRouter had a lower overall cost per call in all 11 direct comparisons with cooperative routes. It kept that advantage in every round in ten comparisons. In ten comparisons, neither route consistently led on mean task score. The study measured the prices users paid. It did not measure power use, emissions, or the security guarantees of hardware enclaves.",
+    "keywords": [
+      "LLM inference",
+      "inference pricing",
+      "open-weight models",
+      "trusted execution environments",
+      "renewable-powered hosting",
+      "cooperatives",
+      "OpenRouter",
+      "benchmarking"
+    ],
+    "doi": "10.5281/zenodo.25219739",
+    "venue": "Zenodo",
+    "domain": "Computational",
+    "type": "Report",
+    "pages": 30,
+    "pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+    "license": "CC-BY-4.0",
+    "methods": [
+      {
+        "name": "Sequential calls in shuffled rounds",
+        "description": "Each of 13 rounds visited every combination of route and task in a shuffled order.",
+        "evidence": "The run had 13 rounds, and each round visited every route and task once, in a shuffled order"
+      },
+      {
+        "name": "Matched route comparisons",
+        "description": "The report compares the costs and times of two routes serving the same named model.",
+        "evidence": "A comparison sets route B against route A for the same model and divides B by A"
+      },
+      {
+        "name": "Task selection for cost and timing",
+        "description": "The analysis excludes a task from the cost and time ratios when the routes differ in whether the model performs reasoning.",
+        "evidence": "Where one route of a pair reasoned on a task and the other did not, the two did different work, so that task stays out of the pair’s cost and time ratios."
+      },
+      {
+        "name": "Scoring completed tasks",
+        "description": "Mean score comparisons include the tasks that both routes completed.",
+        "evidence": "a score compares every task both routes completed."
+      }
+    ],
+    "key_findings": [
+      "The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.",
+      "OpenRouter had the lower overall cost per call in each of the 11 direct comparisons.",
+      "Under the stricter rule requiring a lead in every round, OpenRouter led on cost in ten comparisons.",
+      "Neither route consistently led on model time in eight comparisons or on mean score in ten."
+    ],
+    "key_findings_evidence": [
+      "2,002 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,999 succeeded.",
+      "The co-op route cost more per call than the OpenRouter route it was set against in 11 of 11 comparisons.",
+      "Across the 11 comparisons of a co-op route with an OpenRouter route, OpenRouter’s route led on cost in 10 and the co-op’s in none.",
+      "neither led on model time in 8 or on mean score in 10."
+    ],
+    "summary_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-15",
+      "work_kind": "Benchmark report",
+      "method": "Each quotation matches the cited PDF page and extracted text after whitespace and ligature normalization.",
+      "notes": "The Kimi K3.1 Pro cost and time comparisons rely on one task. Section 7 discusses caching and uncertainty about model weights. The study did not measure energy, emissions, or enclave attestation.",
+      "source_pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+      "source_text_sha256": "8c6803faa19085424292897783ad9415f39b9173d3d683edc49788f78e5ff72e",
+      "selected_record_id": "25219740"
+    },
+    "content_completion": {
+      "status": "verified",
+      "source": "full_text",
+      "evidence": [
+        "papers/2026_InferenceCooperative/full_text.md"
+      ],
+      "completed_at": "2026-12-15"
+    },
+    "github_repo": "docxology/inference-coop-study"
+  },
+  "2026_FourCast": {
+    "year": "2026",
+    "topic": "FourCast",
+    "name": "FourCast — Recovering from an uncertain cut in OBS Studio",
+    "authors": "Daniel Ari Friedman",
+    "tags": [
+      "OBS Studio",
+      "live production",
+      "human-computer interaction",
+      "video switching",
+      "fault injection",
+      "interruption recovery"
+    ],
+    "description": "FourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.",
+    "abstract": "The author tested three recovery policies with a simulated video switcher. A request could return HTTP 503 before or after a cut. In six recovery trials, a client that checked both scenes reached the intended scene with one transition under either fault. A competing cue could change the next scene, so the decision also depended on preserving the original goal. Across nine example schedules, 108 of 126 paper starts reused the preceding scene role. Confirming the scene alone could therefore miss a change in the document on screen. The paper proposes a separate study of human operators.",
+    "keywords": [
+      "OBS Studio",
+      "live production",
+      "human-computer interaction",
+      "video switching",
+      "fault injection",
+      "interruption recovery"
+    ],
+    "doi": "10.5281/zenodo.25259002",
+    "venue": "Zenodo (working paper)",
+    "domain": "Computational",
+    "type": "Paper",
+    "pages": 25,
+    "pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+    "license": "CC-BY-4.0",
+    "methods": [
+      {
+        "name": "Simulated switching",
+        "description": "Three deterministic experiments exercised the HTTP bridge against a simulated video switcher.",
+        "evidence": "We ran three deterministic experiments against the HTTP bridge with a simulated switcher."
+      },
+      {
+        "name": "Paired fault and recovery tests",
+        "description": "Each trial injected a fault during the first action and requested state after removing it.",
+        "evidence": "We inject the fault only during the first action, remove it, then request state in every trial."
+      },
+      {
+        "name": "Recovery criteria",
+        "description": "A successful recovery required both the intended final scene and a single transition.",
+        "evidence": "We require both the intended final scene and exactly one completed transition."
+      },
+      {
+        "name": "Competing cues",
+        "description": "A second simulated operator changed Preview immediately before or after the recovery read.",
+        "evidence": "We place that cue immediately before or immediately after the recovery read."
+      }
+    ],
+    "key_findings": [
+      "HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut.",
+      "In the paired recovery trials, checking both scenes first reached the target with one transition under either fault.",
+      "When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.",
+      "Across nine example schedules, 108 of 126 paper starts reused the previous scene role."
+    ],
+    "key_findings_evidence": [
+      "Dispatch failed 503 0 Opening Holding Refresh failed 503 1 Holding Opening",
+      "Checking the scene pair first reached the target in both fault conditions with one transition each.",
+      "When it preceded the recovery read, checking Program alone permitted a cut to the wrong scene. Checking Preview as well prevented that cut but left the original goal unresolved.",
+      "In nine example schedules, 108 of 126 paper starts reuse the preceding scene role."
+    ],
+    "summary_provenance": {
+      "source": "full_text.md",
+      "date": "2026-12-15",
+      "work_kind": "Working paper",
+      "method": "Each quotation matches the cited PDF page and extracted text after whitespace and ligature normalization.",
+      "notes": "The 22 trials used a simulated switcher. The study of interruptions involving human operators is a proposal. The initial revision cited in the references predates the experiments.",
+      "source_pdf_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+      "source_text_sha256": "e68135d61c49c0d1e9b2b3e4068d3c5a36c20ef774a239e5168c39f9d9cfbed8",
+      "selected_record_id": "25259003"
+    },
+    "content_completion": {
+      "status": "verified",
+      "source": "full_text",
+      "evidence": [
+        "papers/2026_FourCast/full_text.md"
+      ],
+      "completed_at": "2026-12-15"
+    },
+    "github_repo": "docxology/fourcast"
   }
 }

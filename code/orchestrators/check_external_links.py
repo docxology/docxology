@@ -224,13 +224,31 @@ def is_csp_source_expression(text: str, position: int) -> bool:
     return "content-security-policy" in text[tag_start : tag_end + 1].lower()
 
 
-def collect_urls_from_text(text: str) -> list[str]:
+# Only decode the HTML spelling of an ampersand. A general entity decoder
+# can change valid query parameter names such as "&notin=...".
+_HTML_AMPERSAND = re.compile(r"&(?:amp|AMP|#0*38|#[xX]0*26);")
+
+
+def _in_raw_text(text: str, position: int) -> bool:
+    """Script and style bodies retain literal ampersands. Their attributes do not."""
+    prefix = text[:position].lower()
+    for tag in ("script", "style"):
+        start = prefix.rfind(f"<{tag}")
+        if start > prefix.rfind(f"</{tag}") and prefix.find(">", start) != -1:
+            return True
+    return False
+
+
+def collect_urls_from_text(text: str, *, html_source: bool = False) -> list[str]:
     """Collect scoped, navigable external URLs from one source document."""
     urls: list[str] = []
     for match in URL_RE.finditer(text):
         if is_csp_source_expression(text, match.start()):
             continue
-        url = clean_url(match.group(0))
+        token = match.group(0)
+        if html_source and _HTML_AMPERSAND.search(token) and not _in_raw_text(text, match.start()):
+            token = _HTML_AMPERSAND.sub("&", token)
+        url = clean_url(token)
         if any(url.startswith(prefix) for prefix in IGNORE_PREFIXES):
             continue
         host = urlparse(url).netloc.lower()
@@ -248,7 +266,7 @@ def collect_urls(repo_root: Path | None = None) -> dict[str, list[str]]:
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
-        for url in collect_urls_from_text(text):
+        for url in collect_urls_from_text(text, html_source=path.suffix == ".html"):
             found.setdefault(url, []).append(rel)
     return found
 
@@ -278,7 +296,9 @@ def curl_probe(url: str, method: str, timeout: int) -> dict:
     status = int(status_text) if status_text.isdigit() else 0
     return {
         "url": url,
-        "ok": 200 <= status < 400,
+        # curl can return an intermediate 3xx on a redirect loop or a 200
+        # after failing to transfer the response body.
+        "ok": proc.returncode == 0 and 200 <= status < 400,
         "status": status,
         "method": method,
         "final_url": final_url.strip() or url,
@@ -288,7 +308,6 @@ def curl_probe(url: str, method: str, timeout: int) -> dict:
 
 def request_url(url: str, timeout: int) -> dict:
     started = time.time()
-    last: dict | None = None
     for method in ("HEAD", "GET"):
         try:
             result = curl_probe(url, method, timeout)
@@ -302,15 +321,9 @@ def request_url(url: str, timeout: int) -> dict:
                 "error": f"{type(exc).__name__}: {exc}",
             }
         result["elapsed_ms"] = int((time.time() - started) * 1000)
-        last = result
-        if result["ok"]:
+        if result["ok"] or method == "GET":
             return result
-        if method == "HEAD" and (result["status"] == 0 or result["status"] >= 400):
-            continue
-        return result
-    if last is None:
-        raise AssertionError("unreachable")
-    return last
+    raise AssertionError("unreachable")
 
 
 def category(row: dict) -> str:
