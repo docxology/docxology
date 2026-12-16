@@ -1,9 +1,9 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-15T22:27:10Z",
-  "total": 258,
+  "generated_at": "2026-12-16T02:46:13Z",
+  "total": 260,
   "counts": {
-    "current": 242,
+    "current": 244,
     "checksum_mismatch": 0,
     "missing_remote": 0,
     "no_source": 16
@@ -2531,6 +2531,19 @@
       "checked_at": "2026-07-01T20:50:01Z",
       "error": null
     },
+    "2026_FourCast": {
+      "status": "current",
+      "local_pdf": "papers/2026_FourCast/FourCast.pdf",
+      "sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+      "bytes": 3161231,
+      "expected_sha256": "3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+      "expected_checksum": "sha256:3d224b46b95b024c7306eecbaf6dae4c750626bce9b37206c5895604918c4d2c",
+      "remote_url": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
+      "doi": "10.5281/zenodo.25259002",
+      "version": "0.6.0",
+      "checked_at": "2026-12-15T23:54:09Z",
+      "error": null
+    },
     "2026_FourfoldVision": {
       "status": "current",
       "local_pdf": "papers/2026_FourfoldVision/blake_fourfold_synergetics_combined.pdf",
@@ -2672,6 +2685,19 @@
       "doi": "10.5281/zenodo.21298885",
       "version": "0.1.0",
       "checked_at": "2026-07-10T19:31:26Z",
+      "error": null
+    },
+    "2026_InferenceCooperative": {
+      "status": "current",
+      "local_pdf": "papers/2026_InferenceCooperative/inference-coop-study.pdf",
+      "sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+      "bytes": 988194,
+      "expected_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+      "expected_checksum": "sha256:45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+      "remote_url": "https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content",
+      "doi": "10.5281/zenodo.25219739",
+      "version": "2026.12.14",
+      "checked_at": "2026-12-15T23:54:03Z",
       "error": null
     },
     "2026_IronLine": {

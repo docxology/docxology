@@ -43,8 +43,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20533669](https://doi.org/10.5281/zenodo.20533669)
 - Zenodo record: [https://zenodo.org/records/20533669](https://zenodo.org/records/20533669)
 - PDF: [Friedman_2026_Deterministic_0af39137.pdf](https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_0af39137.pdf)
-- PDF: [Friedman_2026_Deterministic_972bc4e0.pdf](https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_972bc4e0.pdf)
-- PDF: [Friedman_2026_Deterministic_a7f202bb.pdf](https://docxology.github.io/media/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_a7f202bb.pdf)
+- PDF: [Friedman_2026_Deterministic_972bc4e0.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_972bc4e0.pdf)
+- PDF: [Friedman_2026_Deterministic_a7f202bb.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DeterministicTestbedSelf/Friedman_2026_Deterministic_a7f202bb.pdf)
 - PDF SHA-256: 0af391375b14eb397812a8050657e2980fbc3a768e6fb108aa2f7eff46773e16
 
 ## Citation

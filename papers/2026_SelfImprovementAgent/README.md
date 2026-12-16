@@ -41,8 +41,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20453879](https://doi.org/10.5281/zenodo.20453879)
 - Zenodo record: [https://zenodo.org/records/20453879](https://zenodo.org/records/20453879)
 - PDF: [Friedman_2026_Selfimprovement_6e6d19d0.pdf](https://docxology.github.io/media/papers/2026_SelfImprovementAgent/Friedman_2026_Selfimprovement_6e6d19d0.pdf)
-- PDF: [Friedman_2026_Selfimprovement_7087b6d1.pdf](https://docxology.github.io/media/papers/2026_SelfImprovementAgent/Friedman_2026_Selfimprovement_7087b6d1.pdf)
-- PDF: [Friedman_2026_Selfimprovement_e350973a.pdf](https://docxology.github.io/media/papers/2026_SelfImprovementAgent/Friedman_2026_Selfimprovement_e350973a.pdf)
+- PDF: [Friedman_2026_Selfimprovement_7087b6d1.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_SelfImprovementAgent/Friedman_2026_Selfimprovement_7087b6d1.pdf)
+- PDF: [Friedman_2026_Selfimprovement_e350973a.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_SelfImprovementAgent/Friedman_2026_Selfimprovement_e350973a.pdf)
 - PDF SHA-256: 6e6d19d04182628bb825471cf8094b5c32d2c491d2c646652ec7e2439ba80773
 
 ## Citation

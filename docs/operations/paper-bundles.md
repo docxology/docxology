@@ -50,7 +50,12 @@ uv run --no-sync python3 code/orchestrators/sync_paper_editions.py
 uv run --no-sync python3 code/orchestrators/sync_paper_editions.py --apply
 ```
 
-Statuses are `current`, `checksum_mismatch`, `missing_downloaded`, `missing_remote`, `missing_remote_failed`, and `no_source`. Existing local PDFs are never overwritten; a mismatch is preserved for review. The stable report is `data/paper-editions.json`; the dated receipt is under `reports/`.
+The registry uses four statuses, `current`, `checksum_mismatch`,
+`missing_remote` and `no_source`. Existing PDFs are preserved for review.
+The offline `--check` compares local files with `data/paper-editions.json`.
+The dated report in `reports/` also records download outcomes and any optional
+`--online` observations. To compare those observations with Zenodo again, run
+`--check --online`.
 
 ## Social delivery
 

@@ -40,8 +40,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.20533125](https://doi.org/10.5281/zenodo.20533125)
 - Zenodo record: [https://zenodo.org/records/20533125](https://zenodo.org/records/20533125)
 - PDF: [Friedman_2026_Template_7b67cb2d.pdf](https://docxology.github.io/media/papers/2026_TemplateTextbook/Friedman_2026_Template_7b67cb2d.pdf)
-- PDF: [Friedman_2026_Template_c6c97f24.pdf](https://docxology.github.io/media/papers/2026_TemplateTextbook/Friedman_2026_Template_c6c97f24.pdf)
-- PDF: [template_textbook_combined.pdf](https://docxology.github.io/media/papers/2026_TemplateTextbook/template_textbook_combined.pdf)
+- PDF: [Friedman_2026_Template_c6c97f24.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_TemplateTextbook/Friedman_2026_Template_c6c97f24.pdf)
+- PDF: [template_textbook_combined.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_TemplateTextbook/template_textbook_combined.pdf)
 - PDF SHA-256: 7b67cb2d9118f0a72001395f0a94c529313804d7e5cdf7f6ca2dc9f7ab57d168
 
 ## Citation
