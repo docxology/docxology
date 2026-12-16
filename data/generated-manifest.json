@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:17:54Z",
+  "generated_at": "2026-12-16T18:24:01Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -993,6 +993,7 @@
       ],
       "sources": [
         "reports/external_links_2026-12-16.json",
+        "pages/LINKS.md",
         "reports/link_and_identifier_review_*.md (optional same-date review)"
       ],
       "command": "python3 code/orchestrators/build_external_link_triage.py"
