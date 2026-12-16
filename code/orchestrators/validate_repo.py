@@ -771,6 +771,7 @@ def run_standard_validation(
     """Validate the committed source layer and its deterministic cache inputs."""
     run([sys.executable, "code/orchestrators/validate_manuscript.py"])
     run([sys.executable, "code/orchestrators/audit_content_citations.py"])
+    run([sys.executable, "code/orchestrators/sync_paper_editions.py", "--check"])
     if allow_dirty_prepayload_evidence:
         run_local_generation_checks(allow_dirty_prepayload_evidence=True)
     else:

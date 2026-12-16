@@ -20,6 +20,15 @@ from docxology_tools.generation_plan import (  # noqa: E402
 import regenerate_all  # noqa: E402
 
 
+def test_media_configuration_invalidates_exports_and_edition_dependent_pages():
+    inputs = {step.identifier: step.inputs for step in LOCAL_GENERATION_STEPS}
+    for name in ("export-bibliography", "sync-publications"):
+        for suffix in ("", "-final"):
+            assert "data/media-plane.json" in inputs[name + suffix]
+    for name in ("work-pages", "paper-pages", "paper-documents", "paper-bundles"):
+        assert {"data/paper-editions.json", "data/media-plane.json"} <= set(inputs[name])
+
+
 def test_every_local_writer_has_a_non_writing_check_and_drives_regenerate_all():
     assert coverage_errors() == []
     assert regenerate_all.CHAIN == [

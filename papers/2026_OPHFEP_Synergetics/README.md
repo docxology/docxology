@@ -40,7 +40,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.25072948](https://doi.org/10.5281/zenodo.25072948)
 - Artifact DOI: [10.5281/zenodo.25090846](https://doi.org/10.5281/zenodo.25090846)
 - Zenodo record: [https://zenodo.org/records/25072948](https://zenodo.org/records/25072948)
-- PDF: [OPH-FEP-Synergetics_combined.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_combined.pdf)
+- PDF: [OPH-FEP-Synergetics_combined.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_combined.pdf)
 - PDF: [OPH-FEP-Synergetics_v0.3.0.pdf](https://docxology.github.io/media/papers/2026_OPHFEP_Synergetics/OPH-FEP-Synergetics_v0.3.0.pdf)
 - PDF SHA-256: 39a781d8e89a153eb5e1d6b4f447a5863fde6817009e02cc353d4d80d092673b
 

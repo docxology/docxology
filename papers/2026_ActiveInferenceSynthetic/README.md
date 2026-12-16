@@ -36,8 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.23321280](https://doi.org/10.5281/zenodo.23321280)
 - Zenodo record: [https://zenodo.org/records/23321280](https://zenodo.org/records/23321280)
 - PDF: [ActiveInferenceSynthetic_Revised.pdf](https://docxology.github.io/media/papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_Revised.pdf)
-- PDF: [ActiveInferenceSynthetic_Slides.pdf](https://docxology.github.io/media/papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_Slides.pdf)
-- PDF: [ActiveInferenceSynthetic_v0.5.0.pdf](https://docxology.github.io/media/papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_v0.5.0.pdf)
+- PDF: [ActiveInferenceSynthetic_Slides.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_Slides.pdf)
+- PDF: [ActiveInferenceSynthetic_v0.5.0.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_ActiveInferenceSynthetic/ActiveInferenceSynthetic_v0.5.0.pdf)
 - PDF SHA-256: [See Zenodo record](https://zenodo.org/records/23321280)
 
 ## Citation

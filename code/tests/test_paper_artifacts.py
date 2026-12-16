@@ -38,6 +38,24 @@ def resolve(repo):
     return PaperResources.load(root, folder.relative_to(root).as_posix())
 
 
+def test_empty_edition_selection_uses_encoded_archive_url_and_reloads(repo):
+    root, folder = repo
+    pdf = folder / "older #1.pdf"
+    pdf.write_bytes(b"%PDF-1.7 old")
+    data = root / "data"
+    data.mkdir()
+    (data / "media-plane.json").write_text('{"base_url":"https://media.example.test"}')
+    registry = data / "paper-editions.json"
+    registry.write_text('{"entries":{}}')
+    work = resolve(repo)
+    assert work.absolute_url(pdf) == RAW_ARCHIVE + "papers/2026_Example/older%20%231.pdf"
+    before = registry.stat().st_mtime_ns
+    entry = {"status": "current", "local_pdf": pdf.relative_to(root).as_posix()}
+    registry.write_text(json.dumps({"entries": {folder.name: entry}}))
+    os.utime(registry, ns=(before, before + 2_000_000_000))
+    assert work.absolute_url(pdf) == "https://media.example.test/papers/2026_Example/older%20%231.pdf"
+
+
 def test_release_pdfs_offer_the_exact_publisher_edition(repo):
     _, folder = repo
     release = "https://github.com/docxology/Example/releases/download/v2/paper.pdf"
