@@ -34,9 +34,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.10447642](https://doi.org/10.5281/zenodo.10447642)
 - Artifact DOI: [10.5281/zenodo.10447643](https://doi.org/10.5281/zenodo.10447643)
 - Zenodo record: [https://zenodo.org/records/10447642](https://zenodo.org/records/10447642)
-- Historical local PDF: [ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf](https://docxology.github.io/media/papers/2023_TranscriptPhysicsInformationProcessing/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf)
+- Verified local copy of the current edition: [ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf](https://docxology.github.io/media/papers/2023_TranscriptPhysicsInformationProcessing/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf)
 - Current PDF (Zenodo, version v1): [ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf](https://zenodo.org/api/records/10447643/files/ChrisFields_ActInfInst_Physics2023_AllTranscripts_v1.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: b589ea79636e715db8f548f7e4593a4a01f01886b26c2bc333f35e416c28bd9b
 

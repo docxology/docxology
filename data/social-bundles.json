@@ -22683,12 +22683,12 @@
       }
     },
     "Friedman2026FourCastRecoveringFromUncertain265": {
-      "generated_at": "2026-12-16T15:05:24Z",
+      "generated_at": "2026-12-16T19:50:56Z",
       "links": {
         "codebase": "https://github.com/docxology/fourcast",
         "full_text": "https://danielarifriedman.com/papers/2026_FourCast/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FourCast",
-        "pdf": "https://zenodo.org/api/records/25259003/files/FourCast.pdf/content",
+        "pdf": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content",
         "pdf_source": "remote",
         "software_page": "software/docxology--fourcast.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html"
@@ -22701,82 +22701,85 @@
           "papers/2026_FourCast/images/highlight-3.webp"
         ],
         "cover": {
-          "alt": "Cover page of FourCast — Recovering from an uncertain cut in OBS Studio",
+          "alt": "Cover page of FourCast — What a cut can tell us about a live stream",
           "caption": "Cover page",
           "path": "papers/2026_FourCast/images/cover.webp"
         },
         "highlights": [
           {
-            "alt": "Page 2 of FourCast — Recovering from an uncertain cut in OBS Studio",
+            "alt": "Page 2 of FourCast — What a cut can tell us about a live stream",
             "caption": "Page screenshot · page 2",
             "path": "papers/2026_FourCast/images/highlight-1.webp",
             "source_page": 2
           },
           {
-            "alt": "Page 13 of FourCast — Recovering from an uncertain cut in OBS Studio",
-            "caption": "Page screenshot · page 13",
+            "alt": "Page 23 of FourCast — What a cut can tell us about a live stream",
+            "caption": "Page screenshot · page 23",
             "path": "papers/2026_FourCast/images/highlight-2.webp",
-            "source_page": 13
+            "source_page": 23
           },
           {
-            "alt": "Page 25 of FourCast — Recovering from an uncertain cut in OBS Studio",
-            "caption": "Page screenshot · page 25",
+            "alt": "Page 45 of FourCast — What a cut can tell us about a live stream",
+            "caption": "Page screenshot · page 45",
             "path": "papers/2026_FourCast/images/highlight-3.webp",
-            "source_page": 25
+            "source_page": 45
           }
         ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2026_FourCast/images/cover.webp": "Cover page of FourCast — Recovering from an uncertain cut in OBS Studio",
-          "papers/2026_FourCast/images/highlight-1.webp": "Page 2 of FourCast — Recovering from an uncertain cut in OBS Studio",
-          "papers/2026_FourCast/images/highlight-2.webp": "Page 13 of FourCast — Recovering from an uncertain cut in OBS Studio",
-          "papers/2026_FourCast/images/highlight-3.webp": "Page 25 of FourCast — Recovering from an uncertain cut in OBS Studio"
+          "papers/2026_FourCast/images/cover.webp": "Cover page of FourCast — What a cut can tell us about a live stream",
+          "papers/2026_FourCast/images/highlight-1.webp": "Page 2 of FourCast — What a cut can tell us about a live stream",
+          "papers/2026_FourCast/images/highlight-2.webp": "Page 23 of FourCast — What a cut can tell us about a live stream",
+          "papers/2026_FourCast/images/highlight-3.webp": "Page 45 of FourCast — What a cut can tell us about a live stream"
         },
         "hashtags": [
           "#Computational",
           "#OBSStudio",
           "#LiveProduction",
-          "#HumanComputerInteraction"
+          "#MediaStudies"
         ],
-        "implications": "The paper's stated implications are documented in the linked work.",
+        "implications": "Implication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.",
         "intents": {
-          "bluesky": "https://bsky.app/intent/compose?text=FourCast%20%E2%80%94%20Recovering%20from%20an%20uncertain%20cut%20in%20OBS%20Studio%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast",
+          "bluesky": "https://bsky.app/intent/compose?text=FourCast%20%E2%80%94%20What%20a%20cut%20can%20tell%20us%20about%20a%20live%20stream%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html",
-          "x": "https://twitter.com/intent/tweet?text=FourCast%20%E2%80%94%20Recovering%20from%20an%20uncertain%20cut%20in%20OBS%20Studio%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast"
+          "x": "https://twitter.com/intent/tweet?text=FourCast%20%E2%80%94%20What%20a%20cut%20can%20tell%20us%20about%20a%20live%20stream%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast"
         },
         "platforms": {
-          "bluesky": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
-          "linkedin": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
-          "mastodon": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
-          "x": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast"
+          "bluesky": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
+          "linkedin": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nImplication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+          "mastodon": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+          "x": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast"
         },
-        "post": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.\n\nThe paper's stated implications are documented in the linked work.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
-        "short_post": "FourCast — Recovering from an uncertain cut in OBS Studio\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
-        "summary": "FourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error."
+        "post": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nImplication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+        "short_post": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
+        "summary": "FourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?"
       },
       "structured": {
         "domain_name": "Computational",
         "findings": [
-          "HTTP 503 occurred after a failed dispatch with zero cuts and after a failed refresh with one completed cut.",
-          "In the paired recovery trials, checking both scenes first reached the target with one transition under either fault.",
-          "When a competing cue preceded the read, checking Program alone allowed the wrong scene to go live in the simulation. The additional Preview check prevented that cut and left the goal unresolved.",
-          "Across nine example schedules, 108 of 126 paper starts reused the previous scene role."
+          "The same error occurred before and after a cut. Retrying without checking reversed one successful cut.",
+          "In nine schedules, the scene role stayed the same at 108 of 126 paper starts. A scene label alone could miss a change of paper.",
+          "In the model, independently losing half the Preview readings increased surprise while reducing information about the underlying event.",
+          "Overlap between the picture and a correct caption gives viewers time to use both. It cannot establish what they understood."
         ],
         "keywords": [
           "OBS Studio",
           "live production",
+          "media studies",
           "human-computer interaction",
-          "video switching",
-          "fault injection",
-          "interruption recovery"
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
         ],
         "methods": [
-          "Simulated switching — Three deterministic experiments exercised the HTTP bridge against a simulated video switcher.",
-          "Paired fault and recovery tests — Each trial injected a fault during the first action and requested state after removing it.",
-          "Recovery criteria — A successful recovery required both the intended final scene and a single transition.",
-          "Competing cues — A second simulated operator changed Preview immediately before or after the recovery read."
+          "Simulated switching — The author tested command failures and recovery policies in 22 scripted trials.",
+          "Competing cues — A second simulated operator changed Preview on either side of the state check.",
+          "Missing observations — A model with four equally likely histories varies the chance of losing a Preview reading.",
+          "Caption timing — Worked examples measure when a correct caption and its picture are both available before the reply deadline."
         ],
         "related_software": [
           "docxology/fourcast"
@@ -22792,7 +22795,7 @@
         "doi_url": "https://doi.org/10.5281/zenodo.25259002",
         "domain_name": "Computational",
         "num": 265,
-        "title": "FourCast — Recovering from an uncertain cut in OBS Studio",
+        "title": "FourCast — What a cut can tell us about a live stream",
         "type": "Paper",
         "venue": "Zenodo (working paper)",
         "year": 2026
@@ -31136,6 +31139,6 @@
     }
   },
   "count": 261,
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-16T19:50:56Z",
   "schema_version": "SocialBundles.v1"
 }

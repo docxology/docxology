@@ -36,9 +36,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.23987670](https://doi.org/10.5281/zenodo.23987670)
 - Artifact DOI: [10.5281/zenodo.23987671](https://doi.org/10.5281/zenodo.23987671)
 - Zenodo record: [https://zenodo.org/records/23987671](https://zenodo.org/records/23987671)
-- Historical local PDF: [rikishi-1.1.0-paper.pdf](https://docxology.github.io/media/papers/2026_Rikishi/rikishi-1.1.0-paper.pdf)
+- Verified local copy of the current edition: [rikishi-1.1.0-paper.pdf](https://docxology.github.io/media/papers/2026_Rikishi/rikishi-1.1.0-paper.pdf)
 - Current PDF (Zenodo, version 1.1.0): [rikishi-1.1.0-paper.pdf](https://zenodo.org/api/records/23987671/files/rikishi-1.1.0-paper.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 0c4ced81075d3f4c6a5fae772b5497882dddc3fbae17fedce21e8b37336ada27
 

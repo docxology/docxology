@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-16T15:05:02Z
+Generated: 2026-12-16T19:47:29Z
 
-Current public metrics: 261 curated works; 252 cataloged software repositories (190 owned + 62 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 66 AII public repositories (259 primary, 10 forks).
+Current public metrics: 261 curated works; 252 cataloged software repositories (190 owned + 62 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 78 AII public repositories (271 primary, 10 forks).
 
 SUMMARY
 -------
@@ -399,12 +399,12 @@ WORKS AND PUBLICATIONS (261)
 [262] 2026 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | Zenodo | 10.5281/zenodo.25168404
 [263] 2026 | Paper | Active Inference Skills | Zenodo | 10.5281/zenodo.25216383
 [264] 2026 | Report | Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes | Zenodo | 10.5281/zenodo.25219739
-[265] 2026 | Paper | FourCast — Recovering from an uncertain cut in OBS Studio | Zenodo (working paper) | 10.5281/zenodo.25259002
+[265] 2026 | Paper | FourCast — What a cut can tell us about a live stream | Zenodo (working paper) | 10.5281/zenodo.25259002
 
 SOFTWARE (145)
 --------------
 docxology/inference-coop-study | Python | https://github.com/docxology/inference-coop-study | Compare prices and performance for the same open-weight models across Inference Cooperative and OpenRouter. · Citation DOI · Release v2026.12.14 | paper: papers/2026_InferenceCooperative/ | zenodo: https://doi.org/10.5281/zenodo.25219739
-docxology/fourcast | Python | https://github.com/docxology/fourcast | FourCast lets OBS Studio users plan a show, rehearse in a browser, cue scenes, and keep a chapter log locally. · Citation DOI · Manuscript version 0.6.0 | paper: papers/2026_FourCast/ | zenodo: https://doi.org/10.5281/zenodo.25259002
+docxology/fourcast | Python | https://github.com/docxology/fourcast | FourCast lets OBS Studio users plan a show, rehearse in a browser, cue scenes, and keep a chapter log locally. · Citation DOI · Manuscript version 0.7.0 | paper: papers/2026_FourCast/ | zenodo: https://doi.org/10.5281/zenodo.25259002
 docxology/EntoTech | Python | https://github.com/docxology/EntoTech | Entomology Technology — configurable, provenance-first cross-sector analysis framework and 112-page report on entomology technology · Citation DOI · Release v0.1.0 | paper: papers/2026_EntoTech/ | zenodo: https://doi.org/10.5281/zenodo.25130682
 docxology/Lean_Scripture | Lean | https://github.com/docxology/Lean_Scripture | Five-layer, axiom-audited Lean 4 formalization of scriptural and philosophical-logical traditions, with a kernel-checked premise ledger, pinned corpora and a reproducible paper · Citation DOI · Software artifact v0.3.0 · Release v0.3.0 | paper: papers/2026_LeanScripture/ | zenodo: https://doi.org/10.5281/zenodo.25168404
 docxology/SEMWEFT | HTML | https://github.com/docxology/SEMWEFT | Semantic Embedding Maps With Explicit Fiber Terms — calibration charts, off-chart fiber decomposition, and contextual hidden-state interpretability · Citation DOI · Software artifact v0.20.0 · Release v0.20.0 | paper: papers/2026_SEMWEFT/ | zenodo: https://doi.org/10.5281/zenodo.24910333

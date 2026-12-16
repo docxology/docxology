@@ -12,7 +12,7 @@ import json
 import re
 import subprocess
 from dataclasses import dataclass, replace
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from pathlib import Path, PurePosixPath
 from types import MappingProxyType
 from typing import TYPE_CHECKING
@@ -203,7 +203,7 @@ def main_site_pdf(repo_root: Path, relative: Path) -> bool:
 def paper_media_url(repo_root: Path, path: Path) -> str:
     """Return the public URL for a paper PDF or current full text.
 
-    PDFs outside the reviewed editions link to source custody. Only selected
+    Reserved PDFs keep their media URLs after an edition change. Only selected
     PDF files and the exact current
     ``papers/<folder>/full_text.md`` participate, and full text also requires
     the explicit routing flag. Historical ``full_text_*`` variants are never
@@ -227,6 +227,9 @@ def paper_media_url(repo_root: Path, path: Path) -> str:
     if not base:
         return ""
     if suffix == ".pdf":
+        reserved = reserved_media_pdfs(repo_root)
+        if reserved is not None and relative in reserved:
+            return f"{base}/{encoded_path(relative.as_posix())}"
         current = current_media_plane_pdf_paths(repo_root)
         if current is not None and relative not in current:
             return RAW_ARCHIVE + encoded_path(relative.as_posix())
@@ -335,6 +338,20 @@ class RemotePrimaryPDF:
             raise ValueError("Remote primary PDF declaration requires all edition fields")
         return cls(**{key: value[key] for key in fields})
 
+    def verified_copies(self, pdfs: Iterable[Path]) -> frozenset[Path]:
+        """Identify local copies by exact bytes, independently of the archive filename."""
+        copies = set()
+        for pdf in pdfs:
+            if pdf.is_symlink() or not pdf.is_file():
+                continue
+            info = pdf.stat()
+            if info.st_nlink != 1 or info.st_size != self.bytes:
+                continue
+            with pdf.open("rb") as stream:
+                if hashlib.file_digest(stream, "sha256").hexdigest() == self.sha256.lower():
+                    copies.add(pdf)
+        return frozenset(copies)
+
 
 @dataclass(frozen=True)
 class ReleasePDF:
@@ -360,6 +377,7 @@ class PaperResources:
     extraction_source: str = ""
     remote_primary_pdf: RemotePrimaryPDF | None = None
     scholar_pdf: ProjectedPDF | None = None
+    verified_copies: frozenset[Path] = frozenset()
 
     @classmethod
     def load(
@@ -462,12 +480,14 @@ class PaperResources:
         elif len(pdfs) == 1:
             primary, basis = pdfs[0], "only archived PDF"
         remote = None
+        copies = frozenset()
         if meta.get("remote_primary_pdf") is not None:
             remote = RemotePrimaryPDF.from_value(meta["remote_primary_pdf"])
+            copies = remote.verified_copies(pdfs)
             primary = None
             basis = "declared remote edition"
             issue = f"Current PDF version {remote.version} is hosted at Zenodo."
-            if pdfs:
+            if pdfs and not copies:
                 issue += " Local PDFs remain preserved historical archives."
             if full_text in files:
                 issue += (
@@ -486,6 +506,7 @@ class PaperResources:
             issue,
             extracted,
             remote,
+            verified_copies=copies,
         )
 
     def file(self, name: str) -> Path | None:

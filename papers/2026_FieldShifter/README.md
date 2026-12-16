@@ -37,9 +37,8 @@
 - DOI: [10.5281/zenodo.24878254](https://doi.org/10.5281/zenodo.24878254)
 - Artifact DOI: [10.5281/zenodo.24878255](https://doi.org/10.5281/zenodo.24878255)
 - Zenodo record: [https://zenodo.org/records/24878255](https://zenodo.org/records/24878255)
-- Historical local PDF: [FieldShifter.pdf](https://docxology.github.io/media/papers/2026_FieldShifter/FieldShifter.pdf)
+- Verified local copy of the current edition: [FieldShifter.pdf](https://docxology.github.io/media/papers/2026_FieldShifter/FieldShifter.pdf)
 - Current PDF (Zenodo, version 0.3.0): [FieldShifter.pdf](https://zenodo.org/api/records/24878255/files/FieldShifter.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 685e2d87105bece951012f897089a5dca6e2fac6540974abd940597e0979b6fe
 

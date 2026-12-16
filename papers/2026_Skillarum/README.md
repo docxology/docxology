@@ -35,9 +35,8 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - DOI: [10.5281/zenodo.22663906](https://doi.org/10.5281/zenodo.22663906)
 - Artifact DOI: [10.5281/zenodo.23271010](https://doi.org/10.5281/zenodo.23271010)
 - Zenodo record: [https://zenodo.org/records/23271010](https://zenodo.org/records/23271010)
-- Historical local PDF: [Skillarum_combined.pdf](https://docxology.github.io/media/papers/2026_Skillarum/Skillarum_combined.pdf)
+- Verified local copy of the current edition: [Skillarum_combined.pdf](https://docxology.github.io/media/papers/2026_Skillarum/Skillarum_combined.pdf)
 - Current PDF (Zenodo, version 0.3.1): [Skillarum_combined.pdf](https://zenodo.org/api/records/23271010/files/Skillarum_combined.pdf/content)
-- Local PDFs remain preserved historical archives.
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
 - PDF SHA-256: 97b26c9a8b558a280f804875c6023fbbd2db31a705f11874c5e993837336abee
 

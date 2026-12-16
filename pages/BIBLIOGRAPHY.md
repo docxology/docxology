@@ -306,7 +306,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 262 | 2026 | 💻 | Paper | Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions | *Zenodo* | [10.5281/zenodo.25168404](https://doi.org/10.5281/zenodo.25168404) | [📁](../papers/2026_LeanScripture/) | Friedman, Daniel Ari |
 | 263 | 2026 | 🧠 | Paper | Active Inference Skills | *Zenodo* | [10.5281/zenodo.25216383](https://doi.org/10.5281/zenodo.25216383) | [📁](../papers/2026_ActiveInferenceSkills/) | Friedman, Daniel Ari |
 | 264 | 2026 | 💻 | Report | Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes | *Zenodo* | [10.5281/zenodo.25219739](https://doi.org/10.5281/zenodo.25219739) | [📁](../papers/2026_InferenceCooperative/) | Friedman, Daniel Ari |
-| 265 | 2026 | 💻 | Paper | FourCast — Recovering from an uncertain cut in OBS Studio | *Zenodo (working paper)* | [10.5281/zenodo.25259002](https://doi.org/10.5281/zenodo.25259002) | [📁](../papers/2026_FourCast/) | Friedman, Daniel Ari |
+| 265 | 2026 | 💻 | Paper | FourCast — What a cut can tell us about a live stream | *Zenodo (working paper)* | [10.5281/zenodo.25259002](https://doi.org/10.5281/zenodo.25259002) | [📁](../papers/2026_FourCast/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index
@@ -369,7 +369,7 @@ The contributor column lists authors unless otherwise specified: the contributor
 > Current domain total: [current totals](../reports/current_counts.md)
 
 - **2026** — Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes · [📁](../papers/2026_InferenceCooperative/)
-- **2026** — FourCast — Recovering from an uncertain cut in OBS Studio · [📁](../papers/2026_FourCast/)
+- **2026** — FourCast — What a cut can tell us about a live stream · [📁](../papers/2026_FourCast/)
 - **2026** — A Deterministic Testbed for Self-Organizing Agent-Team Coordination · [📁](../papers/2026_DeterministicTestbedSelf/)
 - **2026** — Recovering LLM-Persona Accuracies from Unlabeled Votes · [📁](../papers/2026_RecoveringLLMPersona/)
 - **2026** — The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine · [📁](../papers/2026_Triplicate/)

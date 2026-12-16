@@ -1,8 +1,8 @@
-FourCast — Recovering from an uncertain cut in OBS Studio
+FourCast — What a cut can tell us about a live stream
 
-FourCast connects a browser rundown to OBS Studio. The paper examines how an operator can tell whether a scene change took effect after a request returned an error.
+FourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?
 
-The paper's stated implications are documented in the linked work.
+Implication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.
 
 Paper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html
 
