@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T03:21:00Z",
   "links": {
-    "codebase": null,
+    "codebase": "https://github.com/docxology/ant-pheromone",
     "full_text": "https://danielarifriedman.com/papers/2023_SinglePheromone/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_SinglePheromone",
     "pdf": "https://docxology.github.io/media/papers/2023_SinglePheromone/2023_SinglePheromone.pdf",
     "pdf_source": "local",
-    "software_page": null,
+    "software_page": "software/docxology--ant-pheromone.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html"
   },
   "media": {
@@ -72,11 +72,11 @@
     },
     "platforms": {
       "bluesky": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical…\n\nhttps://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
-      "linkedin": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nImplication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
-      "mastodon": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+      "linkedin": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nImplication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html\n\nCode: https://github.com/docxology/ant-pheromone",
+      "mastodon": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html\n\nCode: https://github.com/docxology/ant-pheromone",
       "x": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone…\n\nhttps://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html"
     },
-    "post": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nImplication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
+    "post": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.\n\nImplication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html\n\nCode: https://github.com/docxology/ant-pheromone",
     "short_post": "A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones\n\nWe present a computational model showing that a single pheromone accounts for empirical…\n\nhttps://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html",
     "summary": "We present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones."
   },

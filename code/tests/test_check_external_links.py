@@ -406,3 +406,20 @@ def test_archived_europe_pmc_reader_link_is_pinned_and_checked():
         assert options[url]["url"] == europe_pmc.ARCHIVE
         assert options[url]["coverage"] == "record"
     assert "checksum" in access_body_error(europe_pmc.ARCHIVE, b'{"sections": []}')
+
+
+def test_live_ebi_outage_retains_warning_and_requires_verified_dated_reader_copy():
+    from build_external_link_triage import checked_alternative
+    from docxology_tools import europe_pmc
+
+    options = access_options(Path(__file__).resolve().parents[2])
+    live = next(url for url in options if url.startswith(europe_pmc.SEARCH + "?"))
+    archive = europe_pmc.ARCHIVE
+    row = dict(url=live, ok=False, status=503)
+    target = dict(ok=True, status=200, method="GET", final_url=archive, access_error="")
+    result = checked_alternative(row, options, {archive: target})
+    assert result and result["url"] == archive
+    assert not row["ok"] and category(row) == "upstream-transient"
+    assert checked_alternative(row, options, {}) is None
+    assert checked_alternative(row, options, {archive: dict(target, access_error="checksum")}) is None
+    assert checked_alternative(dict(row, status=404), options, {archive: target}) is None

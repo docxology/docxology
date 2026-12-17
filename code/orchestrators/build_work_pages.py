@@ -35,6 +35,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     HEAD_EXTRAS,
     INTERACTIVE_SCRIPTS,
     MENU_ESC_SCRIPT,
+    SITE_ORIGIN,
     breadcrumb_jsonld_script,
     canonical_work_key,
     clip_description,
@@ -43,6 +44,7 @@ from docxology_tools.site_nav import (  # noqa: E402
     render_breadcrumb,
     render_nav,
 )
+from docxology_tools.research_questions import term_url, topic_links  # noqa: E402
 from docxology_tools.report_paths import generated_timestamp  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_html  # noqa: E402
 from docxology_tools.abstract_text import abstract_display_text  # noqa: E402
@@ -998,6 +1000,14 @@ def work_dates_html(work: dict, resources: PaperResources) -> str:
     return '<p class="muted work-dates">' + " · ".join(items) + "</p>" if items else ""
 
 
+def keyword_html(keyword: str) -> str:
+    """Keep original keyword labels, linking only reviewed term destinations."""
+    label = h(keyword)
+    if path := term_url(keyword):
+        label = f'<a href="../{h(path)}">{label}</a>'
+    return f"<span>{label}</span>"
+
+
 def json_ld(work: dict) -> str:
     typ = (
         "ScholarlyArticle"
@@ -1064,10 +1074,11 @@ def json_ld(work: dict) -> str:
         data["abstract"] = abstract_display_text(enrich["abstract"])
     if enrich.get("keywords"):
         data["keywords"] = enrich["keywords"]
-        data["about"].extend(
-            {"@type": "DefinedTerm", "name": keyword}
-            for keyword in enrich["keywords"][:8]
-        )
+        for keyword in enrich["keywords"][:8]:
+            term = {"@type": "DefinedTerm", "name": keyword}
+            if path := term_url(keyword):
+                term["url"] = SITE_ORIGIN + path
+            data["about"].append(term)
     if enrich.get("findings") or enrich.get("methods"):
         data["description"] = " ".join(
             [*(enrich.get("findings") or []), *(enrich.get("methods") or [])]
@@ -1451,12 +1462,11 @@ def render_work_page(work: dict) -> str:
         actions.append(
             '<a class="btn btn-outline" href="../videos.html">Browse video index</a>'
         )
+    actions.append('<a class="btn btn-outline" href="#citation">Cite this work</a>')
     actions_html = (
         '<div class="work-actions" role="group" aria-label="Read and download this work">'
         + "\n".join(actions)
         + "</div>"
-        if actions
-        else ""
     )
 
     extras = []
@@ -1538,7 +1548,7 @@ def render_work_page(work: dict) -> str:
             if abstract
             else "<p>An abstract is not available in this archive.</p>"
         )
-        keyword_spans = "".join(f"<span>{h(k)}</span>" for k in keywords)
+        keyword_spans = "".join(keyword_html(k) for k in keywords)
         keyword_row = (
             f'<div class="keyword-row" aria-label="Keywords">{keyword_spans}</div>'
             if keywords
@@ -1632,20 +1642,21 @@ def render_work_page(work: dict) -> str:
         page_head(work)
         + f"""
 {render_breadcrumb(breadcrumb_trail(work), depth=1)}
-    <header class="work-hero">
+    <header class="work-hero" id="work">
         {hero_body}
     </header>
     <main id="main" class="main">
 {detail_sections}
+{topic_links(f"works/{work['citation_key']}.html", prefix="../")}
 {pdf_downloads_html(resources)}
 {related_resources_html(resources)}
 {figures_html}
-        <section class="section section-alt">
+        <section class="section section-alt" id="citation">
             <div class="section-header"><h2>Citation</h2><p>Citation metadata follows the unified bibliography.</p><div class="section-divider"></div></div>
             <div class="cite-box">{h(citation_text(work))}</div>
             <div class="work-actions">{citation_buttons}</div>
         </section>
-        <section class="section">
+        <section class="section" id="catalog-details">
             <div class="section-header"><h2>Catalog details and resources</h2><div class="section-divider"></div></div>
             <div class="meta-grid">{meta_cards_html}</div>{extras_html}
         </section>

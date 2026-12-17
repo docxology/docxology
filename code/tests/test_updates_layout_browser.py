@@ -103,3 +103,18 @@ def test_updates_cards_and_long_links_fit_the_viewport(updates_site, updates_bro
         )
     finally:
         context.close()
+
+
+def test_long_updates_capture_includes_content_beyond_first_strip(updates_site, tmp_path):
+    from PIL import Image
+    sys.path.append(str(REPO_ROOT / "code" / "src"))
+    import docxology_tools  # noqa: F401
+    from visual_qa import capture_updates
+
+    # Check a real multi-strip document, including the final non-divisible strip.
+    output = tmp_path / "updates.png"
+    capture_updates(updates_site + "/updates.html", "390,900", output)
+    with Image.open(output) as shot:
+        assert shot.width == 390 and shot.height > 8192
+        bottom = shot.crop((0, shot.height - 600, 390, shot.height))
+        assert any(low != high for low, high in bottom.getextrema())

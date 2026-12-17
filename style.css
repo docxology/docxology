@@ -1975,3 +1975,29 @@ section h2:hover .anchor-link,
 @media (max-width: 520px) {
     .mini-card ul .synergetics-work-item { grid-template-columns: 1fr; }
 }
+
+/* Return paths from a research result, topic guide or project. */
+.research-questions {
+    box-sizing: border-box;
+    width: min(1050px, calc(100% - 2rem));
+    margin: 1.5rem auto;
+    padding: 1rem clamp(1rem, 3vw, 1.5rem);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    color: var(--text-primary);
+    background: var(--bg-card);
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+.research-questions strong a {
+    color: var(--text-secondary);
+    font: 600 .8rem/1.6 ui-monospace, monospace;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+.research-questions div a {
+    color: var(--text-primary);
+    text-decoration-color: var(--red);
+    text-underline-offset: .2em;
+}
