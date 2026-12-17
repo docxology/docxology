@@ -42,6 +42,7 @@ OUT = dated_report_path("external_links", "json")
 EXTRA_SCAN_FILES = [
     "index.html",
     "publications.html",
+    "questions.html",
     "software.html",
     "domains.html",
     "discovery.html",

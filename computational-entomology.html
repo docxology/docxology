@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Computational Entomology: Algorithms, Models, and Digital…</title>
-    <meta name="description" content="Research and software connecting insect behavior, physiology, gene expression, and computational models, with publication sources.">
+    <title>Computational Entomology and Models of Insect Colonies</title>
+    <meta name="description" content="How do hydration, brain chemistry and local interactions shape ant foraging? Compare field studies with colony simulations and explore the code.">
     <meta name="author" content="Daniel Ari Friedman">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/computational-entomology.html">
@@ -26,29 +26,36 @@
     <link rel="alternate" type="application/json" href="/data/agent-index.json" title="Agent route manifest">
     <script src="/js/nav-toggle.js?v=nav-20261002"></script>
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Computational Entomology: Algorithms, Models, and Digital Insect Colonies">
-    <meta property="og:description" content="Research and software connecting insect behavior, physiology, gene expression, and computational models, with publication sources.">
+    <meta property="og:title" content="Computational Entomology and Models of Insect Colonies">
+    <meta property="og:description" content="How do hydration, brain chemistry and local interactions shape ant foraging? Compare field studies with colony simulations and explore the code.">
     <meta property="og:url" content="https://danielarifriedman.com/computational-entomology.html">
     <meta property="og:image" content="https://danielarifriedman.com/og-computational-entomology.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Computational Entomology: Algorithms, Models, and Digital Insect Colonies">
+    <meta property="og:image:alt" content="Computational Entomology and Models of Insect Colonies">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Computational Entomology: Algorithms, Models, and Digital Insect Colonies">
-    <meta name="twitter:description" content="Research and software connecting insect behavior, physiology, gene expression, and computational models, with publication sources.">
+    <meta name="twitter:title" content="Computational Entomology and Models of Insect Colonies">
+    <meta name="twitter:description" content="How do hydration, brain chemistry and local interactions shape ant foraging? Compare field studies with colony simulations and explore the code.">
     <meta name="twitter:image" content="https://danielarifriedman.com/og-computational-entomology.jpg">
-    <meta name="twitter:image:alt" content="Computational Entomology: Algorithms, Models, and Digital Insect Colonies">
+    <meta name="twitter:image:alt" content="Computational Entomology and Models of Insect Colonies">
     <link rel="stylesheet" href="style.css?v=site-20261103a">
     <meta name="theme-color" content="#0c0c0e">
     <style>
 .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
 
-        .pillar-content{max-width:880px;margin:0 auto;padding:7.5rem 1.5rem 4rem;line-height:1.8;color:var(--text-primary)}
+        .pillar-content{max-width:880px;margin:0 auto;overflow-wrap:anywhere;padding:8rem clamp(1rem,4vw,1.5rem) 4rem;line-height:1.8;color:var(--text-primary)}
+        .pillar-content [id]{scroll-margin-top:4rem}
+        .pillar-content a:hover,.pillar-content a:focus-visible{color:var(--text-primary)}
+        .pillar-content :target>h2,.pillar-content :target>h3{border-left:3px solid var(--gold);padding-left:.75rem}
+        .pillar-content .guide-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;margin:.5rem 0 2rem}
+        .pillar-content .guide-links li{margin:0}
+        .guide-links a{display:inline-block;color:var(--gold-bright);font-weight:600}
+        .pillar-content .anchor-link{opacity:1}
         .pillar-header{margin-bottom:2.5rem;text-align:left;border-bottom:1px solid var(--border);padding-bottom:1.5rem}
-        .pillar-header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.15;margin-bottom:1rem;color:#fff}
+        .pillar-header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.15;margin-bottom:1rem;color:var(--text-primary)}
         .pillar-meta{font-size:.9rem;color:var(--text-secondary);display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1rem}
         .pillar-meta span strong{color:var(--silver-bright)}
-        .pillar-content h2{font-family:Georgia,'Times New Roman',serif;font-size:1.75rem;margin:2.5rem 0 1rem;color:#fff;border-bottom:1px solid var(--border);padding-bottom:.5rem}
+        .pillar-content h2{font-family:Georgia,'Times New Roman',serif;font-size:1.75rem;margin:2.5rem 0 1rem;color:var(--text-primary);border-bottom:1px solid var(--border);padding-bottom:.5rem}
         .pillar-content h3{font-size:1.25rem;margin:1.8rem 0 .75rem;color:var(--gold)}
         .pillar-content p{margin-bottom:1.4rem;font-size:1.02rem;color:var(--text-secondary)}
         .pillar-content ul,.pillar-content ol{margin:1rem 0 1.5rem 1.5rem;color:var(--text-secondary)}
@@ -57,10 +64,11 @@
         .answer-box p{margin-bottom:0;font-size:1.1rem;color:var(--text-primary);font-weight:500;line-height:1.7}
         .callout-card{background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:1.4rem;margin:1.5rem 0}
         .callout-card h4{color:var(--gold);margin-bottom:.5rem;font-size:1rem;text-transform:uppercase;letter-spacing:.05em}
-        .faq-block{margin-top:3rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:2rem}
+        .faq-block{margin-top:3rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:clamp(1rem,4vw,2rem)}
         .faq-item{margin-bottom:1.75rem;border-bottom:1px solid var(--border);padding-bottom:1.25rem}
+        .faq-item a[href^="#faq-"]{color:inherit;text-decoration-color:var(--gold)}
         .faq-item:last-child{margin-bottom:0;border-bottom:none;padding-bottom:0}
-        .faq-item h3{font-size:1.15rem;color:#fff;margin-bottom:.5rem}
+        .faq-item h3{font-size:1.15rem;color:var(--text-primary);margin-bottom:.5rem}
     </style>
     <script type="application/ld+json">
 {
@@ -72,8 +80,8 @@
             "isPartOf": {
                 "@id": "https://danielarifriedman.com/#website"
             },
-            "headline": "Computational Entomology: Algorithms, Models, and Digital Insect Colonies",
-            "description": "Research and software connecting insect behavior, physiology, gene expression, and computational models, with publication sources.",
+            "headline": "Computational Entomology and Models of Insect Colonies",
+            "description": "How do hydration, brain chemistry and local interactions shape ant foraging? Compare field studies with colony simulations and explore the code.",
             "url": "https://danielarifriedman.com/computational-entomology.html",
             "author": {
                 "@id": "https://danielarifriedman.com/#person"
@@ -82,7 +90,44 @@
                 "@id": "https://danielarifriedman.com/#person"
             },
             "datePublished": "2026-08-14",
-            "dateModified": "2026-10-21",
+            "dateModified": "2026-12-16",
+            "hasPart": [
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#collective-foraging",
+                    "name": "What Evidence Connects Physiology With Collective Foraging?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#colony-models",
+                    "name": "How Can Models Explain Colony Behavior?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#simulation-tools",
+                    "name": "Which Software Projects Are Relevant?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#neurogenomics",
+                    "name": "What Does Neurogenomics Add?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#model-validation",
+                    "name": "How Should Biological and Engineering Claims Be Compared?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#projects",
+                    "name": "Related software"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#references",
+                    "name": "References"
+                }
+            ],
             "citation": [
                 "https://doi.org/10.1038/s41598-019-41586-3",
                 "https://doi.org/10.1038/s42003-020-0813-8",
@@ -121,33 +166,42 @@
             "mainEntity": [
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#faq-definition",
+                    "url": "https://danielarifriedman.com/computational-entomology.html#faq-definition",
                     "name": "What is computational entomology?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/computational-entomology.html#answer-definition",
                         "text": "Computational entomology applies quantitative analysis, computational models, and bioinformatics to insect biology and behavior."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#faq-simulations",
+                    "url": "https://danielarifriedman.com/computational-entomology.html#faq-simulations",
                     "name": "Are the listed projects complete biological simulations?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/computational-entomology.html#answer-simulations",
                         "text": "They have different purposes and evidence boundaries. A software scaffold or synthetic model should not be treated as a validated whole-organism or whole-colony simulation."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/computational-entomology.html#faq-publications",
+                    "url": "https://danielarifriedman.com/computational-entomology.html#faq-publications",
                     "name": "Where can I find publications?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The <a href='domain-entomology.html'>Entomology domain index</a> includes journal articles and other research outputs. Zenodo is a repository; deposition there does not establish peer review."
+                        "@id": "https://danielarifriedman.com/computational-entomology.html#answer-publications",
+                        "text": "The Entomology domain index includes journal articles and other research outputs. Zenodo is a repository; deposition there does not establish peer review."
                     }
                 }
             ]
         },
         {
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
-            "@id": "https://danielarifriedman.com/computational-entomology.html#breadcrumb",
             "itemListElement": [
                 {
                     "@type": "ListItem",
@@ -164,7 +218,7 @@
                 {
                     "@type": "ListItem",
                     "position": 3,
-                    "name": "Entomology",
+                    "name": "Computational Entomology",
                     "item": "https://danielarifriedman.com/computational-entomology.html"
                 }
             ]
@@ -213,16 +267,17 @@
         </ul>
     </nav>
     <nav class="breadcrumb" aria-label="Breadcrumb">
-        <ol><li><a href="./">Home</a></li><li><a href="domains.html">Domains</a></li><li aria-current="page">Entomology</li></ol>
+        <ol><li><a href="./">Home</a></li><li><a href="domains.html">Domains</a></li><li aria-current="page">Computational Entomology</li></ol>
     </nav>
     <main id="main" class="pillar-content">
+        <article id="article">
         <header class="pillar-header">
-            <p class="eyebrow" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.5rem;">Domain Deep-Dive & Computational Foundations</p>
-            <h1>Computational Entomology: Algorithms, Models, and Digital Insect Colonies</h1>
+            <p class="eyebrow" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.5rem;">Domain Deep-Dive &amp; Computational Foundations</p>
+            <h1>Computational Entomology and Models of Insect Colonies</h1>
             <div class="pillar-meta">
                 <span>Author: <strong>Daniel Ari Friedman, PhD</strong></span>
                 <span>Affiliation: <strong>Active Inference Institute</strong></span>
-                <span>Last updated: <strong>2026-10-21</strong></span>
+                <span>Last updated: <strong><time datetime="2026-12-16">2026-12-16</time></strong></span>
                 <span>Domain: <a href="domain-entomology.html" style="color:var(--gold);">Entomology</a></span>
             </div>
         </header>
@@ -231,23 +286,51 @@
             <p><strong>Computational entomology</strong> uses quantitative analysis, simulation, and bioinformatics to study insects. Models can connect individual behavior with colony dynamics, but their biological interpretation depends on the observations, assumptions, and validation available for each study.</p>
         </div>
 
-        <h2>What Evidence Connects Physiology With Collective Foraging?</h2>
-        <p><span data-citation-key="Friedman2019PhysiologyForagerHydrationVariation095"><a href="works/Friedman2019PhysiologyForagerHydrationVariation095.html">The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior</a> (Friedman, Greene &amp; Gordon, 2019)</span> reports that hydrated harvester ant foragers made more trips than unhydrated nestmates, with hydration and desiccation responses varying among colonies. <span data-citation-key="Friedman2020GeneExpressionVariationBrains086"><a href="works/Friedman2020GeneExpressionVariationBrains086.html">Gene expression variation in the brains of harvester ant foragers is associated with collective behavior</a> (Friedman et al., 2020)</span> reports associations between brain gene expression and collective behavior. An association between expression and colony behavior does not alone establish a causal molecular mechanism.</p>
+        <div role="navigation" aria-label="On this page">
+            <strong>On this page</strong>
+            <ul class="guide-links"><li><a href="#collective-foraging">Collective foraging</a></li>
+<li><a href="#colony-models">Colony models</a></li>
+<li><a href="#simulation-tools">Simulation tools</a></li>
+<li><a href="#neurogenomics">Neurogenomics</a></li>
+<li><a href="#model-validation">Model validation</a></li>
+<li><a href="#projects">Software</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#faq">Frequently asked questions</a></li></ul>
+        </div>
 
-        <h2>How Can Models Explain Colony Behavior?</h2>
-        <p><span data-citation-key="Friedman2023SinglePheromoneModelAccounts046"><a href="works/Friedman2023SinglePheromoneModelAccounts046.html">A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones</a> (Saund &amp; Friedman, 2023)</span> shows that a single-pheromone model can account for empirical patterns previously addressed with more complex pheromone models. <span data-citation-key="Friedman2025ComputationalComplexityEnergeticsAnt011"><a href="works/Friedman2025ComputationalComplexityEnergeticsAnt011.html">Computational Complexity and Energetics of the Ant Stack</a> (Friedman, 2025)</span> studies a particular Ant Stack framework. Its computational and energy analysis concerns that biomimetic architecture and its assumptions.</p>
+        <section id="collective-foraging">
+            <h2>What Evidence Connects Physiology With Collective Foraging?</h2>
+            <p><span data-citation-key="Friedman2019PhysiologyForagerHydrationVariation095"><a href="works/Friedman2019PhysiologyForagerHydrationVariation095.html">The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior</a> (Friedman, Greene &amp; Gordon, 2019)</span> reports that hydrated harvester ant foragers made more trips than unhydrated nestmates, with hydration and desiccation responses varying among colonies. <span data-citation-key="Friedman2020GeneExpressionVariationBrains086"><a href="works/Friedman2020GeneExpressionVariationBrains086.html">Gene expression variation in the brains of harvester ant foragers is associated with collective behavior</a> (Friedman et al., 2020)</span> reports associations between brain gene expression and collective behavior. An association between expression and colony behavior does not alone establish a causal molecular mechanism.</p>
+        </section>
 
-        <h2>Which Software Projects Are Relevant?</h2>
-        <p><span data-citation-key="Friedman2026BeeStackEvidenceTypedScaffold125"><a href="works/Friedman2026BeeStackEvidenceTypedScaffold125.html">BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation</a> (Friedman &amp; Chambers, 2026)</span> presents a scaffold for honeybee simulation with explicit evidence distinctions. <span data-citation-key="Friedman2026EntoLinguisticsLanguageAmbiguity109"><a href="works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html">Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology</a> (Friedman &amp; Chambers, 2026)</span> concerns language and scientific communication in entomology. <span data-citation-key="Friedman2026COGANTDeterministicCodebaseGNN169"><a href="works/Friedman2026COGANTDeterministicCodebaseGNN169.html">COGANT: Deterministic Codebase-to-GNN Translation</a> (Friedman, 2026)</span> describes codebase-to-GNN translation; it is a computational tool rather than an empirical insect model.</p><p>Project repositories include <a href='https://github.com/docxology/BeeStack'>BeeStack</a>, <a href='https://github.com/docxology/ento_linguistics'>Ento-Linguistics</a>, <a href='https://github.com/docxology/MetaInformAnt'>MetaInformAnt</a>, and <a href='https://github.com/ActiveInferenceInstitute/Active_InferAnts'>Active_InferAnts</a>. Their implementation and validation scopes differ; consult the project documentation before choosing one.</p>
+        <section id="colony-models">
+            <h2>How Can Models Explain Colony Behavior?</h2>
+            <p><span data-citation-key="Friedman2023SinglePheromoneModelAccounts046"><a href="works/Friedman2023SinglePheromoneModelAccounts046.html">A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones</a> (Saund &amp; Friedman, 2023)</span> shows that a <a href='insect-cognition.html#stigmergy'>single-pheromone model</a> can account for empirical patterns previously addressed with more complex pheromone models. <span data-citation-key="Friedman2025ComputationalComplexityEnergeticsAnt011"><a href="works/Friedman2025ComputationalComplexityEnergeticsAnt011.html">Computational Complexity and Energetics of the Ant Stack</a> (Friedman, 2025)</span> studies a particular Ant Stack framework. Its computational and energy analysis concerns that biomimetic architecture and its assumptions.</p>
+        </section>
 
-        <h2>What Does Neurogenomics Add?</h2>
-        <p><span data-citation-key="Friedman2018RoleDopamineCollectiveRegulation100"><a href="works/Friedman2018RoleDopamineCollectiveRegulation100.html">The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants</a> (Friedman et al., 2018)</span> reports experiments on dopamine and foraging in harvester ants. <span data-citation-key="Friedman2019PhDBehavioralPhysiologicalTranscriptomic093"><a href="works/Friedman2019PhDBehavioralPhysiologicalTranscriptomic093.html">Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)</a> (Friedman, 2019)</span> brings together behavioral, physiological, and transcriptomic variation among colonies. Combining these measurements can motivate models, but a calibrated prediction from molecular measurements to whole-colony behavior requires its own validation.</p>
+        <section id="simulation-tools">
+            <h2>Which Software Projects Are Relevant?</h2>
+            <p><span data-citation-key="Friedman2026BeeStackEvidenceTypedScaffold125"><a href="works/Friedman2026BeeStackEvidenceTypedScaffold125.html">BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation</a> (Friedman &amp; Chambers, 2026)</span> presents a scaffold for honeybee simulation with explicit evidence distinctions. <span data-citation-key="Friedman2026EntoLinguisticsLanguageAmbiguity109"><a href="works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html">Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology</a> (Friedman &amp; Chambers, 2026)</span> concerns language and scientific communication in entomology. <span data-citation-key="Friedman2026COGANTDeterministicCodebaseGNN169"><a href="works/Friedman2026COGANTDeterministicCodebaseGNN169.html">COGANT: Deterministic Codebase-to-GNN Translation</a> (Friedman, 2026)</span> describes codebase-to-GNN translation; it is a computational tool rather than an empirical insect model.</p><p>See the <a href='#projects'>software projects and repositories</a> for documentation on the scope and validation of each tool.</p>
+        </section>
 
-        <h2>How Should Biological and Engineering Claims Be Compared?</h2>
-        <p>A simulation that reproduces a behavioral pattern is evidence about that model under its tested conditions. It does not establish that insects implement the same algorithm or that a related robotic system will behave reliably. Compare the model assumptions, measured outputs, negative controls, and available code before transferring a result to another setting.</p>
+        <section id="neurogenomics">
+            <h2>What Does Neurogenomics Add?</h2>
+            <p><span data-citation-key="Friedman2018RoleDopamineCollectiveRegulation100"><a href="works/Friedman2018RoleDopamineCollectiveRegulation100.html">The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants</a> (Friedman et al., 2018)</span> reports experiments on dopamine and foraging in harvester ants. <span data-citation-key="Friedman2019PhDBehavioralPhysiologicalTranscriptomic093"><a href="works/Friedman2019PhDBehavioralPhysiologicalTranscriptomic093.html">Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)</a> (Friedman, 2019)</span> brings together behavioral, physiological, and transcriptomic variation among colonies. Combining these measurements can motivate models, but a calibrated prediction from molecular measurements to whole-colony behavior requires its own validation.</p>
+        </section>
 
-        <h2>References</h2>
-        <ol><li data-reference-key="Friedman2019PhysiologyForagerHydrationVariation095">Friedman, Daniel A.; Greene, Michael J.; Gordon, Deborah M. 2019. <a href="works/Friedman2019PhysiologyForagerHydrationVariation095.html">The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior</a>. Scientific Reports. <a href="https://doi.org/10.1038/s41598-019-41586-3">Publication source</a>.</li>
+        <section id="model-validation">
+            <h2>How Should Biological and Engineering Claims Be Compared?</h2>
+            <p>A simulation that reproduces a behavioral pattern is evidence about that model under its tested conditions. It does not establish that insects implement the same algorithm or that a related robotic system will behave reliably. Compare the model assumptions, measured outputs, negative controls, and available code before transferring a result to another setting.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Related software</h2>
+            <ul><li><a href="software/docxology--beestack.html">BeeStack</a> · <a href="https://github.com/docxology/BeeStack" aria-label="BeeStack on GitHub">GitHub</a></li><li><a href="software/docxology--ento_linguistics.html">ento linguistics</a> · <a href="https://github.com/docxology/ento_linguistics" aria-label="ento linguistics on GitHub">GitHub</a></li><li><a href="software/docxology--metainformant.html">MetaInformAnt</a> · <a href="https://github.com/docxology/MetaInformAnt" aria-label="MetaInformAnt on GitHub">GitHub</a></li><li><a href="software/activeinferenceinstitute--active_inferants.html">Active InferAnts</a> · <a href="https://github.com/ActiveInferenceInstitute/Active_InferAnts" aria-label="Active InferAnts on GitHub">GitHub</a></li></ul>
+        </section>
+
+        <section id="references">
+            <h2>References</h2>
+            <ol><li data-reference-key="Friedman2019PhysiologyForagerHydrationVariation095">Friedman, Daniel A.; Greene, Michael J.; Gordon, Deborah M. 2019. <a href="works/Friedman2019PhysiologyForagerHydrationVariation095.html">The physiology of forager hydration and variation among harvester ant (Pogonomyrmex barbatus) colonies in collective foraging behavior</a>. Scientific Reports. <a href="https://doi.org/10.1038/s41598-019-41586-3">Publication source</a>.</li>
 <li data-reference-key="Friedman2020GeneExpressionVariationBrains086">Friedman, Daniel Ari; York, Ryan Alexander; Hilliard, Austin Travis; Gordon, Deborah M. 2020. <a href="works/Friedman2020GeneExpressionVariationBrains086.html">Gene expression variation in the brains of harvester ant foragers is associated with collective behavior</a>. Communications Biology. <a href="https://doi.org/10.1038/s42003-020-0813-8">Publication source</a>.</li>
 <li data-reference-key="Friedman2023SinglePheromoneModelAccounts046">Saund, Eric; Friedman, Daniel Ari. 2023. <a href="works/Friedman2023SinglePheromoneModelAccounts046.html">A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones</a>. Cognitive Systems Research. <a href="https://doi.org/10.1016/j.cogsys.2023.02.005">Publication source</a>.</li>
 <li data-reference-key="Friedman2025ComputationalComplexityEnergeticsAnt011">Friedman, Daniel. 2025. <a href="works/Friedman2025ComputationalComplexityEnergeticsAnt011.html">Computational Complexity and Energetics of the Ant Stack</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.17238736">Publication source</a>.</li>
@@ -256,13 +339,16 @@
 <li data-reference-key="Friedman2026COGANTDeterministicCodebaseGNN169">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026COGANTDeterministicCodebaseGNN169.html">COGANT: Deterministic Codebase-to-GNN Translation</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.20705350">Publication source</a>.</li>
 <li data-reference-key="Friedman2018RoleDopamineCollectiveRegulation100">Friedman, Daniel A.; Pilko, Anna; Skowronska-Krawczyk, Dorota; Krasinska, Karolina; Parker, Jacqueline W.; Hirsh, Jay; Gordon, Deborah M. 2018. <a href="works/Friedman2018RoleDopamineCollectiveRegulation100.html">The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants</a>. iScience. <a href="https://doi.org/10.1016/j.isci.2018.09.001">Publication source</a>.</li>
 <li data-reference-key="Friedman2019PhDBehavioralPhysiologicalTranscriptomic093">Friedman, Daniel Ari. 2019. <a href="works/Friedman2019PhDBehavioralPhysiologicalTranscriptomic093.html">Behavioral, physiological, and transcriptomic variation among colonies of the red harvester ant (Pogonomyrmex barbatus)</a>. Stanford University. <a href="https://purl.stanford.edu/pb813wm1484">Publication source</a>.</li></ol>
-
-        <section class="faq-block">
-            <h2 style="font-size:1.6rem;margin-top:0;border-bottom:none;">Frequently Asked Questions</h2>
-            <div class="faq-item"><h3>What is computational entomology?</h3><p>Computational entomology applies quantitative analysis, computational models, and bioinformatics to insect biology and behavior.</p></div>
-            <div class="faq-item"><h3>Are the listed projects complete biological simulations?</h3><p>They have different purposes and evidence boundaries. A software scaffold or synthetic model should not be treated as a validated whole-organism or whole-colony simulation.</p></div>
-            <div class="faq-item"><h3>Where can I find publications?</h3><p>The <a href='domain-entomology.html'>Entomology domain index</a> includes journal articles and other research outputs. Zenodo is a repository; deposition there does not establish peer review.</p></div>
         </section>
+        </article>
+
+        <section id="faq" class="faq-block">
+            <h2 style="font-size:1.6rem;margin-top:0;border-bottom:none;">Frequently Asked Questions</h2>
+            <div id="faq-definition" class="faq-item"><h3><a href="#faq-definition">What is computational entomology?</a></h3><p id="answer-definition">Computational entomology applies quantitative analysis, computational models, and bioinformatics to insect biology and behavior.</p></div>
+            <div id="faq-simulations" class="faq-item"><h3><a href="#faq-simulations">Are the listed projects complete biological simulations?</a></h3><p id="answer-simulations">They have different purposes and evidence boundaries. A software scaffold or synthetic model should not be treated as a validated whole-organism or whole-colony simulation.</p></div>
+            <div id="faq-publications" class="faq-item"><h3><a href="#faq-publications">Where can I find publications?</a></h3><p id="answer-publications">The <a href='domain-entomology.html'>Entomology domain index</a> includes journal articles and other research outputs. Zenodo is a repository; deposition there does not establish peer review.</p></div>
+        </section>
+        <div class="research-questions" role="navigation" aria-label="Related questions"><strong><a href="questions.html">Research questions</a></strong><div><a href="questions.html#ants">Ant behavior</a> · <a href="questions.html#biology">Genes and cells</a></div></div>
     </main>
 
     <footer role="contentinfo">
@@ -273,10 +359,11 @@
             <a href="publications.html">Publications</a>
             <a href="domains.html">Domains</a>
             <a href="software.html">Software</a>
+            <a href="questions.html">Questions</a>
             <a href="discovery.html">Discovery</a>
             <a href="cite-verify.html">Cite &amp; Verify</a>
         </div>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/c651975d">build c651975d 2026-11-19 · generated 2026-11-20T00:20:27Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/4ec4ba49a">build 4ec4ba49a 2026-12-16 · generated 2026-12-17T03:25:01Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

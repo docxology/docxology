@@ -2,7 +2,7 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `4ec4ba49ae1b4477bcd97009cd07b16fe206bf5e`
+Source commit: `826f9a361791ab971bdc67aa2527850da63d30e1`
 
 ## Disposition summary
 
@@ -24,7 +24,7 @@ Source commit: `4ec4ba49ae1b4477bcd97009cd07b16fe206bf5e`
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9`)
-- `claims_ledger`: `data/claims.json` (`6b2ddebe09b69ed8d5879b21bf8332bb9d79e686815b03e0fc73dae2463c7297`)
+- `claims_ledger`: `data/claims.json` (`cc9d75816d63432503e6712ccb1065bad7ac788996d67cd3beed34fc1345b0c2`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`ea10d25218436664f318ea7c4955f7158cb2cf97f7cddb70831d6b39081efa47`)
 - `paired_publications`: `reports/paired_publications_2026-12-16.json` (`8edbbd7c71f8d0eeb40134d07233b2772d48e3257240d24bc41da38b32072b26`)

@@ -15,6 +15,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.report_paths import latest_report  # noqa: E402
+from docxology_tools import europe_pmc  # noqa: E402
 from check_external_links import access_options, category, doi_from_url  # noqa: E402
 
 
@@ -29,7 +30,16 @@ def source_date(path: Path) -> str:
 def checked_alternative(row: dict, options: dict, observations: dict) -> dict | None:
     """A reader route supplements an access warning. Never excuse a dead link."""
     option = options.get(row["url"])
-    if not option or (row["status"] not in {403, 429, 999} and category(row) != "timeout"):
+    if not option:
+        return None
+    # The dated, checksum-verified reader copy remains useful during an EBI
+    # outage. It cannot supply a fresh live result for either source report.
+    dated_inventory = (
+        row["url"].startswith(europe_pmc.SEARCH + "?")
+        and option["url"] == europe_pmc.ARCHIVE
+        and category(row) == "upstream-transient"
+    )
+    if row["status"] not in {403, 429, 999} and category(row) != "timeout" and not dated_inventory:
         return None
     if doi_from_url(row["url"]) and category(row) != "verified-via-doi-registry":
         return None

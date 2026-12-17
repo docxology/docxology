@@ -793,6 +793,12 @@ def payload() -> dict:
                 "kind": "collection",
             },
             {
+                "id": "questions",
+                "path": "/questions.html",
+                "format": "text/html",
+                "kind": "research-questions",
+            },
+            {
                 "id": "cite-verify",
                 "path": "/cite-verify.html",
                 "format": "text/html",

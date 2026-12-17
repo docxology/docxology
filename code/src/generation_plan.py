@@ -398,8 +398,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Domain landing pages",
     ),
-    # DERIVED (always-run): renders entirely from in-script curated templates;
-    # consumes no repository files.
+    # Explanations and Questions cross-reference canonical works and software.
     GenerationStep(
         "pillar-pages",
         "generate_pillar_pages.py",
@@ -409,6 +408,10 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         (
             "data/works.json",
             "code/src/pillar_content.py",
+            "code/src/research_questions.py",
+            "pages/SOFTWARE.md",
+            "code/src/software_table.py",
+            "code/src/software_project_pages.py",
             "code/src/content_citations.py",
         ),
     ),
@@ -511,6 +514,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Curated software project pages and route manifest",
         (
+            "code/src/research_questions.py",
             "data/works.json",
             "data/github-repositories.json",
             "data/software-project-media.json",
@@ -526,6 +530,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Per-work landing pages",
         (
+            "code/src/research_questions.py",
             "data/works.json",
             "pages/SOFTWARE.md",
             "code/src/software_table.py",
@@ -902,6 +907,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Site search index",
         (
+            "code/src/research_questions.py",
             "data/works.json",
             "data/work-enrichment.json",
             "data/artworks.json",

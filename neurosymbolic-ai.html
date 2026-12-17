@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neurosymbolic AI &amp; Active Inference: Bridging Symbolic…</title>
-    <meta name="description" content="A guide to neural and symbolic representations, Active Inference projects, and the limits of formal and computational evidence.">
+    <title>Neurosymbolic AI, Formal Reasoning and Active Inference</title>
+    <meta name="description" content="What can symbolic checks establish about a neural model? Explore the limits of formal verification through Active Inference, AGEINT and COGANT.">
     <meta name="author" content="Daniel Ari Friedman">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/neurosymbolic-ai.html">
@@ -26,29 +26,36 @@
     <link rel="alternate" type="application/json" href="/data/agent-index.json" title="Agent route manifest">
     <script src="/js/nav-toggle.js?v=nav-20261002"></script>
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Neurosymbolic AI &amp; Active Inference: Bridging Symbolic Reasoning and Generative Agents">
-    <meta property="og:description" content="A guide to neural and symbolic representations, Active Inference projects, and the limits of formal and computational evidence.">
+    <meta property="og:title" content="Neurosymbolic AI, Formal Reasoning and Active Inference">
+    <meta property="og:description" content="What can symbolic checks establish about a neural model? Explore the limits of formal verification through Active Inference, AGEINT and COGANT.">
     <meta property="og:url" content="https://danielarifriedman.com/neurosymbolic-ai.html">
     <meta property="og:image" content="https://danielarifriedman.com/og-neurosymbolic-ai.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Neurosymbolic AI &amp; Active Inference: Bridging Symbolic Reasoning and Generative Agents">
+    <meta property="og:image:alt" content="Neurosymbolic AI, Formal Reasoning and Active Inference">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Neurosymbolic AI &amp; Active Inference: Bridging Symbolic Reasoning and Generative Agents">
-    <meta name="twitter:description" content="A guide to neural and symbolic representations, Active Inference projects, and the limits of formal and computational evidence.">
+    <meta name="twitter:title" content="Neurosymbolic AI, Formal Reasoning and Active Inference">
+    <meta name="twitter:description" content="What can symbolic checks establish about a neural model? Explore the limits of formal verification through Active Inference, AGEINT and COGANT.">
     <meta name="twitter:image" content="https://danielarifriedman.com/og-neurosymbolic-ai.jpg">
-    <meta name="twitter:image:alt" content="Neurosymbolic AI &amp; Active Inference: Bridging Symbolic Reasoning and Generative Agents">
+    <meta name="twitter:image:alt" content="Neurosymbolic AI, Formal Reasoning and Active Inference">
     <link rel="stylesheet" href="style.css?v=site-20261103a">
     <meta name="theme-color" content="#0c0c0e">
     <style>
 .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
 
-        .pillar-content{max-width:880px;margin:0 auto;padding:7.5rem 1.5rem 4rem;line-height:1.8;color:var(--text-primary)}
+        .pillar-content{max-width:880px;margin:0 auto;overflow-wrap:anywhere;padding:8rem clamp(1rem,4vw,1.5rem) 4rem;line-height:1.8;color:var(--text-primary)}
+        .pillar-content [id]{scroll-margin-top:4rem}
+        .pillar-content a:hover,.pillar-content a:focus-visible{color:var(--text-primary)}
+        .pillar-content :target>h2,.pillar-content :target>h3{border-left:3px solid var(--gold);padding-left:.75rem}
+        .pillar-content .guide-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;margin:.5rem 0 2rem}
+        .pillar-content .guide-links li{margin:0}
+        .guide-links a{display:inline-block;color:var(--gold-bright);font-weight:600}
+        .pillar-content .anchor-link{opacity:1}
         .pillar-header{margin-bottom:2.5rem;text-align:left;border-bottom:1px solid var(--border);padding-bottom:1.5rem}
-        .pillar-header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.15;margin-bottom:1rem;color:#fff}
+        .pillar-header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.15;margin-bottom:1rem;color:var(--text-primary)}
         .pillar-meta{font-size:.9rem;color:var(--text-secondary);display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1rem}
         .pillar-meta span strong{color:var(--silver-bright)}
-        .pillar-content h2{font-family:Georgia,'Times New Roman',serif;font-size:1.75rem;margin:2.5rem 0 1rem;color:#fff;border-bottom:1px solid var(--border);padding-bottom:.5rem}
+        .pillar-content h2{font-family:Georgia,'Times New Roman',serif;font-size:1.75rem;margin:2.5rem 0 1rem;color:var(--text-primary);border-bottom:1px solid var(--border);padding-bottom:.5rem}
         .pillar-content h3{font-size:1.25rem;margin:1.8rem 0 .75rem;color:var(--gold)}
         .pillar-content p{margin-bottom:1.4rem;font-size:1.02rem;color:var(--text-secondary)}
         .pillar-content ul,.pillar-content ol{margin:1rem 0 1.5rem 1.5rem;color:var(--text-secondary)}
@@ -57,10 +64,11 @@
         .answer-box p{margin-bottom:0;font-size:1.1rem;color:var(--text-primary);font-weight:500;line-height:1.7}
         .callout-card{background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:1.4rem;margin:1.5rem 0}
         .callout-card h4{color:var(--gold);margin-bottom:.5rem;font-size:1rem;text-transform:uppercase;letter-spacing:.05em}
-        .faq-block{margin-top:3rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:2rem}
+        .faq-block{margin-top:3rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:clamp(1rem,4vw,2rem)}
         .faq-item{margin-bottom:1.75rem;border-bottom:1px solid var(--border);padding-bottom:1.25rem}
+        .faq-item a[href^="#faq-"]{color:inherit;text-decoration-color:var(--gold)}
         .faq-item:last-child{margin-bottom:0;border-bottom:none;padding-bottom:0}
-        .faq-item h3{font-size:1.15rem;color:#fff;margin-bottom:.5rem}
+        .faq-item h3{font-size:1.15rem;color:var(--text-primary);margin-bottom:.5rem}
     </style>
     <script type="application/ld+json">
 {
@@ -72,8 +80,8 @@
             "isPartOf": {
                 "@id": "https://danielarifriedman.com/#website"
             },
-            "headline": "Neurosymbolic AI & Active Inference: Bridging Symbolic Reasoning and Generative Agents",
-            "description": "A guide to neural and symbolic representations, Active Inference projects, and the limits of formal and computational evidence.",
+            "headline": "Neurosymbolic AI, Formal Reasoning and Active Inference",
+            "description": "What can symbolic checks establish about a neural model? Explore the limits of formal verification through Active Inference, AGEINT and COGANT.",
             "url": "https://danielarifriedman.com/neurosymbolic-ai.html",
             "author": {
                 "@id": "https://danielarifriedman.com/#person"
@@ -82,7 +90,44 @@
                 "@id": "https://danielarifriedman.com/#person"
             },
             "datePublished": "2026-08-14",
-            "dateModified": "2026-10-21",
+            "dateModified": "2026-12-16",
+            "hasPart": [
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#representations",
+                    "name": "How Can Neural and Symbolic Representations Be Combined?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#active-inference",
+                    "name": "How Does Active Inference Relate to These Approaches?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#ageint",
+                    "name": "What Is AGEINT?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#research-directions",
+                    "name": "Which Projects Illustrate Related Research Directions?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#evaluation",
+                    "name": "How Should Future Capabilities Be Evaluated?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#projects",
+                    "name": "Related software"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#references",
+                    "name": "References"
+                }
+            ],
             "citation": [
                 "https://doi.org/10.5281/zenodo.19695259",
                 "https://doi.org/10.5281/zenodo.19699233",
@@ -124,41 +169,53 @@
             "mainEntity": [
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-definition",
+                    "url": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-definition",
                     "name": "What is neurosymbolic AI?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#answer-definition",
                         "text": "It combines learned statistical representations with explicit symbolic representations or reasoning methods."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-verification",
+                    "url": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-verification",
                     "name": "Does symbolic verification eliminate hallucinations?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#answer-verification",
                         "text": "No. It can reject outputs that violate checked constraints, but its scope depends on the rules, source evidence, and translation into the formal representation."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-active-inference",
+                    "url": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-active-inference",
                     "name": "Are all Active Inference systems neurosymbolic?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#answer-active-inference",
                         "text": "No. The relationship depends on the implementation; probabilistic inference alone does not establish a neural-symbolic architecture."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-research",
+                    "url": "https://danielarifriedman.com/neurosymbolic-ai.html#faq-research",
                     "name": "Where can I read the research?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "See the references and the <a href='domain-computational.html'>Computational</a> and <a href='domain-active-inference.html'>Active Inference</a> indexes. Publication and validation types differ across projects."
+                        "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#answer-research",
+                        "text": "See the references and the Computational and Active Inference indexes. Publication and validation types differ across projects."
                     }
                 }
             ]
         },
         {
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
-            "@id": "https://danielarifriedman.com/neurosymbolic-ai.html#breadcrumb",
             "itemListElement": [
                 {
                     "@type": "ListItem",
@@ -175,7 +232,7 @@
                 {
                     "@type": "ListItem",
                     "position": 3,
-                    "name": "Computational",
+                    "name": "Neurosymbolic AI",
                     "item": "https://danielarifriedman.com/neurosymbolic-ai.html"
                 }
             ]
@@ -224,16 +281,17 @@
         </ul>
     </nav>
     <nav class="breadcrumb" aria-label="Breadcrumb">
-        <ol><li><a href="./">Home</a></li><li><a href="domains.html">Domains</a></li><li aria-current="page">Computational</li></ol>
+        <ol><li><a href="./">Home</a></li><li><a href="domains.html">Domains</a></li><li aria-current="page">Neurosymbolic AI</li></ol>
     </nav>
     <main id="main" class="pillar-content">
+        <article id="article">
         <header class="pillar-header">
-            <p class="eyebrow" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.5rem;">Advanced AI Architectures & Epistemic Synthesis</p>
-            <h1>Neurosymbolic AI & Active Inference: Bridging Symbolic Reasoning and Generative Agents</h1>
+            <p class="eyebrow" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.5rem;">Advanced AI Architectures &amp; Epistemic Synthesis</p>
+            <h1>Neurosymbolic AI, Formal Reasoning and Active Inference</h1>
             <div class="pillar-meta">
                 <span>Author: <strong>Daniel Ari Friedman, PhD</strong></span>
                 <span>Affiliation: <strong>Active Inference Institute</strong></span>
-                <span>Last updated: <strong>2026-10-21</strong></span>
+                <span>Last updated: <strong><time datetime="2026-12-16">2026-12-16</time></strong></span>
                 <span>Domain: <a href="domain-computational.html" style="color:var(--gold);">Computational</a></span>
             </div>
         </header>
@@ -242,23 +300,51 @@
             <p><strong>Neurosymbolic AI</strong> combines learned statistical representations with explicit symbolic structures or reasoning. Such combinations can make some constraints inspectable, but do not automatically eliminate hallucinations, produce correct causal models, or establish secure behavior.</p>
         </div>
 
-        <h2>How Can Neural and Symbolic Representations Be Combined?</h2>
-        <p>Neural components can propose classifications or candidate statements; symbolic components can check specified relations, types, or rules. A check establishes only the property it actually tests. Incorrect source data, incomplete rules, and invalid mappings between natural language and formal representations can still produce false conclusions.</p>
+        <div role="navigation" aria-label="On this page">
+            <strong>On this page</strong>
+            <ul class="guide-links"><li><a href="#representations">Neural and symbolic representations</a></li>
+<li><a href="#active-inference">Active Inference</a></li>
+<li><a href="#ageint">AGEINT</a></li>
+<li><a href="#research-directions">Research examples</a></li>
+<li><a href="#evaluation">Evaluation</a></li>
+<li><a href="#projects">Software</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#faq">Frequently asked questions</a></li></ul>
+        </div>
 
-        <h2>How Does Active Inference Relate to These Approaches?</h2>
-        <p><span data-citation-key="Friedman2026CognitiveDiagramsReviewingCategorical112"><a href="works/Friedman2026CognitiveDiagramsReviewingCategorical112.html">Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case</a> (Friedman, 2026)</span> reviews categorical treatments of linguistic case and presents bounded synthetic examples. <span data-citation-key="Friedman2026TowardsLean4Formalization113"><a href="works/Friedman2026TowardsLean4Formalization113.html">Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</a> (Friedman, 2026)</span> concerns formalization under explicit assumptions. Neither work establishes that attaching diagrams or Lean proofs to a language model constrains all of its behavior. A discrete probabilistic state space is not automatically a symbolic logic or a causal model.</p>
+        <section id="representations">
+            <h2>How Can Neural and Symbolic Representations Be Combined?</h2>
+            <p>Neural components can propose classifications or candidate statements; symbolic components can check specified relations, types, or rules. A check establishes only the property it actually tests. Incorrect source data, incomplete rules, and invalid mappings between natural language and formal representations can still produce false conclusions.</p>
+        </section>
 
-        <h2>What Is AGEINT?</h2>
-        <p><span data-citation-key="Friedman2026AGEINTAgenticIntelligence170"><a href="works/Friedman2026AGEINTAgenticIntelligence170.html">AGEINT: Agentic Intelligence</a> (Friedman, 2026)</span> is a curriculum and reference work on agentic intelligence. It organizes guidance and assurance practices for bounded AI assistance, with synthetic fixtures and explicit review boundaries. <span data-citation-key="Friedman2026WhiteLineTypedLedger202"><a href="works/Friedman2026WhiteLineTypedLedger202.html">White Line: A Typed Ledger for the Edge of the Claim</a> (Friedman, 2026)</span> addresses typed claim boundaries; a ledger records evidence distinctions rather than guaranteeing that its contents are true.</p>
+        <section id="active-inference">
+            <h2>How Does Active Inference Relate to These Approaches?</h2>
+            <p><span data-citation-key="Friedman2026CognitiveDiagramsReviewingCategorical112"><a href="works/Friedman2026CognitiveDiagramsReviewingCategorical112.html">Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case</a> (Friedman, 2026)</span> reviews categorical treatments of linguistic case and presents bounded synthetic examples. <span data-citation-key="Friedman2026TowardsLean4Formalization113"><a href="works/Friedman2026TowardsLean4Formalization113.html">Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</a> (Friedman, 2026)</span> concerns formalization under explicit assumptions. Neither work establishes that attaching diagrams or Lean proofs to a language model constrains all of its behavior. A <a href='active-inference.html#generative-model'>discrete probabilistic state space</a> is not automatically a symbolic logic or a causal model.</p>
+        </section>
 
-        <h2>Which Projects Illustrate Related Research Directions?</h2>
-        <p><span data-citation-key="Friedman2025DiscoveryEngineAIDriven026"><a href="works/Friedman2025DiscoveryEngineAIDriven026.html">The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes</a> (Baulin et al., 2025)</span> proposes a framework for scientific knowledge discovery and synthesis. <span data-citation-key="Friedman2025CEREBRUMCaseEnabledReasoning010"><a href="works/Friedman2025CEREBRUMCaseEnabledReasoning010.html">CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling</a> (Friedman, 2025)</span> develops case-enabled modeling. <span data-citation-key="Friedman2026COGANTDeterministicCodebaseGNN169"><a href="works/Friedman2026COGANTDeterministicCodebaseGNN169.html">COGANT: Deterministic Codebase-to-GNN Translation</a> (Friedman, 2026)</span> describes deterministic codebase-to-GNN translation. These are distinct projects with their own evaluation scopes, rather than interchangeable demonstrations of hallucination-free AI.</p><p><span data-citation-key="Friedman2026BoundedAutoResearchTinyReproducible120"><a href="works/Friedman2026BoundedAutoResearchTinyReproducible120.html">Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task</a> (Friedman, 2026)</span> studies a bounded machine-learning research task. Its reported deterministic MNIST experiment uses zero LLM calls and retains human review gates.</p>
+        <section id="ageint">
+            <h2>What Is AGEINT?</h2>
+            <p><span data-citation-key="Friedman2026AGEINTAgenticIntelligence170"><a href="works/Friedman2026AGEINTAgenticIntelligence170.html">AGEINT: Agentic Intelligence</a> (Friedman, 2026)</span> is a curriculum and reference work on agentic intelligence. It organizes guidance and assurance practices for bounded AI assistance, with synthetic fixtures and explicit review boundaries. <span data-citation-key="Friedman2026WhiteLineTypedLedger202"><a href="works/Friedman2026WhiteLineTypedLedger202.html">White Line: A Typed Ledger for the Edge of the Claim</a> (Friedman, 2026)</span> addresses typed claim boundaries; a <a href='cognitive-security.html#checking-claims'>ledger records evidence distinctions</a> rather than guaranteeing that its contents are true.</p>
+        </section>
 
-        <h2>How Should Future Capabilities Be Evaluated?</h2>
-        <p>Claims about proof-carrying agent communication, causal discovery, or autonomous research need explicit task definitions, failure cases, and measurements in the relevant environment. They are research directions, not capabilities established merely by combining a language model, a knowledge graph, and an Active Inference model.</p>
+        <section id="research-directions">
+            <h2>Which Projects Illustrate Related Research Directions?</h2>
+            <p><span data-citation-key="Friedman2025DiscoveryEngineAIDriven026"><a href="works/Friedman2025DiscoveryEngineAIDriven026.html">The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes</a> (Baulin et al., 2025)</span> proposes a framework for scientific knowledge discovery and synthesis. <span data-citation-key="Friedman2025CEREBRUMCaseEnabledReasoning010"><a href="works/Friedman2025CEREBRUMCaseEnabledReasoning010.html">CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling</a> (Friedman, 2025)</span> develops case-enabled modeling. <span data-citation-key="Friedman2026COGANTDeterministicCodebaseGNN169"><a href="works/Friedman2026COGANTDeterministicCodebaseGNN169.html">COGANT: Deterministic Codebase-to-GNN Translation</a> (Friedman, 2026)</span> describes deterministic codebase-to-GNN translation. These are distinct projects with their own evaluation scopes, rather than interchangeable demonstrations of hallucination-free AI.</p><p><span data-citation-key="Friedman2026BoundedAutoResearchTinyReproducible120"><a href="works/Friedman2026BoundedAutoResearchTinyReproducible120.html">Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task</a> (Friedman, 2026)</span> studies a bounded machine-learning research task. Its reported deterministic MNIST experiment uses zero LLM calls and retains human review gates.</p>
+        </section>
 
-        <h2>References</h2>
-        <ol><li data-reference-key="Friedman2026CognitiveDiagramsReviewingCategorical112">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026CognitiveDiagramsReviewingCategorical112.html">Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.19695259">Publication source</a>.</li>
+        <section id="evaluation">
+            <h2>How Should Future Capabilities Be Evaluated?</h2>
+            <p>Claims about proof-carrying agent communication, causal discovery, or autonomous research need explicit task definitions, failure cases, and measurements in the relevant environment. They are research directions, not capabilities established merely by combining a language model, a knowledge graph, and an Active Inference model.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Related software</h2>
+            <ul><li><a href="software/docxology--ageint.html">AGEINT</a> · <a href="https://github.com/docxology/AGEINT" aria-label="AGEINT on GitHub">GitHub</a></li><li><a href="software/activeinferenceinstitute--cogant.html">COGANT</a> · <a href="https://github.com/ActiveInferenceInstitute/COGANT" aria-label="COGANT on GitHub">GitHub</a></li><li><a href="software/activeinferenceinstitute--cerebrum.html">CEREBRUM</a> · <a href="https://github.com/ActiveInferenceInstitute/CEREBRUM" aria-label="CEREBRUM on GitHub">GitHub</a></li></ul>
+        </section>
+
+        <section id="references">
+            <h2>References</h2>
+            <ol><li data-reference-key="Friedman2026CognitiveDiagramsReviewingCategorical112">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026CognitiveDiagramsReviewingCategorical112.html">Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.19695259">Publication source</a>.</li>
 <li data-reference-key="Friedman2026TowardsLean4Formalization113">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026TowardsLean4Formalization113.html">Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.19699233">Publication source</a>.</li>
 <li data-reference-key="Friedman2026AGEINTAgenticIntelligence170">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026AGEINTAgenticIntelligence170.html">AGEINT: Agentic Intelligence</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.20732274">Publication source</a>.</li>
 <li data-reference-key="Friedman2026WhiteLineTypedLedger202">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026WhiteLineTypedLedger202.html">White Line: A Typed Ledger for the Edge of the Claim</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24069433">Publication source</a>.</li>
@@ -266,14 +352,17 @@
 <li data-reference-key="Friedman2025CEREBRUMCaseEnabledReasoning010">Friedman, Daniel Ari. 2025. <a href="works/Friedman2025CEREBRUMCaseEnabledReasoning010.html">CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.15170907">Publication source</a>.</li>
 <li data-reference-key="Friedman2026COGANTDeterministicCodebaseGNN169">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026COGANTDeterministicCodebaseGNN169.html">COGANT: Deterministic Codebase-to-GNN Translation</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.20705350">Publication source</a>.</li>
 <li data-reference-key="Friedman2026BoundedAutoResearchTinyReproducible120">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026BoundedAutoResearchTinyReproducible120.html">Bounded AutoResearch for a Tiny Reproducible Machine-Learning Task</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.20417016">Publication source</a>.</li></ol>
-
-        <section class="faq-block">
-            <h2 style="font-size:1.6rem;margin-top:0;border-bottom:none;">Frequently Asked Questions</h2>
-            <div class="faq-item"><h3>What is neurosymbolic AI?</h3><p>It combines learned statistical representations with explicit symbolic representations or reasoning methods.</p></div>
-            <div class="faq-item"><h3>Does symbolic verification eliminate hallucinations?</h3><p>No. It can reject outputs that violate checked constraints, but its scope depends on the rules, source evidence, and translation into the formal representation.</p></div>
-            <div class="faq-item"><h3>Are all Active Inference systems neurosymbolic?</h3><p>No. The relationship depends on the implementation; probabilistic inference alone does not establish a neural-symbolic architecture.</p></div>
-            <div class="faq-item"><h3>Where can I read the research?</h3><p>See the references and the <a href='domain-computational.html'>Computational</a> and <a href='domain-active-inference.html'>Active Inference</a> indexes. Publication and validation types differ across projects.</p></div>
         </section>
+        </article>
+
+        <section id="faq" class="faq-block">
+            <h2 style="font-size:1.6rem;margin-top:0;border-bottom:none;">Frequently Asked Questions</h2>
+            <div id="faq-definition" class="faq-item"><h3><a href="#faq-definition">What is neurosymbolic AI?</a></h3><p id="answer-definition">It combines learned statistical representations with explicit symbolic representations or reasoning methods.</p></div>
+            <div id="faq-verification" class="faq-item"><h3><a href="#faq-verification">Does symbolic verification eliminate hallucinations?</a></h3><p id="answer-verification">No. It can reject outputs that violate checked constraints, but its scope depends on the rules, source evidence, and translation into the formal representation.</p></div>
+            <div id="faq-active-inference" class="faq-item"><h3><a href="#faq-active-inference">Are all Active Inference systems neurosymbolic?</a></h3><p id="answer-active-inference">No. The relationship depends on the implementation; probabilistic inference alone does not establish a neural-symbolic architecture.</p></div>
+            <div id="faq-research" class="faq-item"><h3><a href="#faq-research">Where can I read the research?</a></h3><p id="answer-research">See the <a href='#references'>references</a> and the <a href='domain-computational.html'>Computational</a> and <a href='domain-active-inference.html'>Active Inference</a> indexes. Publication and validation types differ across projects.</p></div>
+        </section>
+        <div class="research-questions" role="navigation" aria-label="Related questions"><strong><a href="questions.html">Research questions</a></strong><div><a href="questions.html#models">Simulation studies</a> · <a href="questions.html#methods">Research practice</a> · <a href="questions.html#evidence">Independent evidence</a></div></div>
     </main>
 
     <footer role="contentinfo">
@@ -284,10 +373,11 @@
             <a href="publications.html">Publications</a>
             <a href="domains.html">Domains</a>
             <a href="software.html">Software</a>
+            <a href="questions.html">Questions</a>
             <a href="discovery.html">Discovery</a>
             <a href="cite-verify.html">Cite &amp; Verify</a>
         </div>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/c651975d">build c651975d 2026-11-19 · generated 2026-11-20T00:20:27Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/4ec4ba49a">build 4ec4ba49a 2026-12-16 · generated 2026-12-17T03:25:01Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

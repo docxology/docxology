@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Active Inference &amp; The Free Energy Principle: A Practical…</title>
-    <meta name="description" content="An introduction to generative models, variational and expected free energy, and Active Inference research tools with primary sources.">
+    <title>Active Inference and the Free Energy Principle</title>
+    <meta name="description" content="Compare variational and expected free energy, learn what a Markov blanket means and find Active Inference models, papers and software.">
     <meta name="author" content="Daniel Ari Friedman">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/active-inference.html">
@@ -26,29 +26,36 @@
     <link rel="alternate" type="application/json" href="/data/agent-index.json" title="Agent route manifest">
     <script src="/js/nav-toggle.js?v=nav-20261002"></script>
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Active Inference &amp; The Free Energy Principle: A Practical Tutorial">
-    <meta property="og:description" content="An introduction to generative models, variational and expected free energy, and Active Inference research tools with primary sources.">
+    <meta property="og:title" content="Active Inference and the Free Energy Principle">
+    <meta property="og:description" content="Compare variational and expected free energy, learn what a Markov blanket means and find Active Inference models, papers and software.">
     <meta property="og:url" content="https://danielarifriedman.com/active-inference.html">
     <meta property="og:image" content="https://danielarifriedman.com/og-active-inference-tutorial.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Active Inference &amp; The Free Energy Principle: A Practical Tutorial">
+    <meta property="og:image:alt" content="Active Inference and the Free Energy Principle">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Active Inference &amp; The Free Energy Principle: A Practical Tutorial">
-    <meta name="twitter:description" content="An introduction to generative models, variational and expected free energy, and Active Inference research tools with primary sources.">
+    <meta name="twitter:title" content="Active Inference and the Free Energy Principle">
+    <meta name="twitter:description" content="Compare variational and expected free energy, learn what a Markov blanket means and find Active Inference models, papers and software.">
     <meta name="twitter:image" content="https://danielarifriedman.com/og-active-inference-tutorial.jpg">
-    <meta name="twitter:image:alt" content="Active Inference &amp; The Free Energy Principle: A Practical Tutorial">
+    <meta name="twitter:image:alt" content="Active Inference and the Free Energy Principle">
     <link rel="stylesheet" href="style.css?v=site-20261103a">
     <meta name="theme-color" content="#0c0c0e">
     <style>
 .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
 
-        .pillar-content{max-width:880px;margin:0 auto;padding:7.5rem 1.5rem 4rem;line-height:1.8;color:var(--text-primary)}
+        .pillar-content{max-width:880px;margin:0 auto;overflow-wrap:anywhere;padding:8rem clamp(1rem,4vw,1.5rem) 4rem;line-height:1.8;color:var(--text-primary)}
+        .pillar-content [id]{scroll-margin-top:4rem}
+        .pillar-content a:hover,.pillar-content a:focus-visible{color:var(--text-primary)}
+        .pillar-content :target>h2,.pillar-content :target>h3{border-left:3px solid var(--gold);padding-left:.75rem}
+        .pillar-content .guide-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;margin:.5rem 0 2rem}
+        .pillar-content .guide-links li{margin:0}
+        .guide-links a{display:inline-block;color:var(--gold-bright);font-weight:600}
+        .pillar-content .anchor-link{opacity:1}
         .pillar-header{margin-bottom:2.5rem;text-align:left;border-bottom:1px solid var(--border);padding-bottom:1.5rem}
-        .pillar-header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.15;margin-bottom:1rem;color:#fff}
+        .pillar-header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.15;margin-bottom:1rem;color:var(--text-primary)}
         .pillar-meta{font-size:.9rem;color:var(--text-secondary);display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1rem}
         .pillar-meta span strong{color:var(--silver-bright)}
-        .pillar-content h2{font-family:Georgia,'Times New Roman',serif;font-size:1.75rem;margin:2.5rem 0 1rem;color:#fff;border-bottom:1px solid var(--border);padding-bottom:.5rem}
+        .pillar-content h2{font-family:Georgia,'Times New Roman',serif;font-size:1.75rem;margin:2.5rem 0 1rem;color:var(--text-primary);border-bottom:1px solid var(--border);padding-bottom:.5rem}
         .pillar-content h3{font-size:1.25rem;margin:1.8rem 0 .75rem;color:var(--gold)}
         .pillar-content p{margin-bottom:1.4rem;font-size:1.02rem;color:var(--text-secondary)}
         .pillar-content ul,.pillar-content ol{margin:1rem 0 1.5rem 1.5rem;color:var(--text-secondary)}
@@ -57,10 +64,11 @@
         .answer-box p{margin-bottom:0;font-size:1.1rem;color:var(--text-primary);font-weight:500;line-height:1.7}
         .callout-card{background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:1.4rem;margin:1.5rem 0}
         .callout-card h4{color:var(--gold);margin-bottom:.5rem;font-size:1rem;text-transform:uppercase;letter-spacing:.05em}
-        .faq-block{margin-top:3rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:2rem}
+        .faq-block{margin-top:3rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:clamp(1rem,4vw,2rem)}
         .faq-item{margin-bottom:1.75rem;border-bottom:1px solid var(--border);padding-bottom:1.25rem}
+        .faq-item a[href^="#faq-"]{color:inherit;text-decoration-color:var(--gold)}
         .faq-item:last-child{margin-bottom:0;border-bottom:none;padding-bottom:0}
-        .faq-item h3{font-size:1.15rem;color:#fff;margin-bottom:.5rem}
+        .faq-item h3{font-size:1.15rem;color:var(--text-primary);margin-bottom:.5rem}
     </style>
     <script type="application/ld+json">
 {
@@ -72,8 +80,8 @@
             "isPartOf": {
                 "@id": "https://danielarifriedman.com/#website"
             },
-            "headline": "Active Inference & The Free Energy Principle: A Practical Tutorial",
-            "description": "An introduction to generative models, variational and expected free energy, and Active Inference research tools with primary sources.",
+            "headline": "Active Inference and the Free Energy Principle",
+            "description": "Compare variational and expected free energy, learn what a Markov blanket means and find Active Inference models, papers and software.",
             "url": "https://danielarifriedman.com/active-inference.html",
             "author": {
                 "@id": "https://danielarifriedman.com/#person"
@@ -82,7 +90,49 @@
                 "@id": "https://danielarifriedman.com/#person"
             },
             "datePublished": "2026-08-14",
-            "dateModified": "2026-10-21",
+            "dateModified": "2026-12-16",
+            "hasPart": [
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#generative-model",
+                    "name": "What Is a Generative Model?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#free-energy",
+                    "name": "How Do Variational and Expected Free Energy Differ?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#reinforcement-learning",
+                    "name": "How Does Active Inference Compare With Reinforcement Learning?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#markov-blanket",
+                    "name": "What Is a Markov Blanket?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#research-tools",
+                    "name": "Which Tools and Research Projects Are Available?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#study",
+                    "name": "Where Can I Study Active Inference?"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#projects",
+                    "name": "Related software"
+                },
+                {
+                    "@type": "WebPageElement",
+                    "@id": "https://danielarifriedman.com/active-inference.html#references",
+                    "name": "References"
+                }
+            ],
             "citation": [
                 "https://doi.org/10.5281/zenodo.7400785",
                 "https://doi.org/10.5281/zenodo.19699233",
@@ -123,41 +173,53 @@
             "mainEntity": [
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/active-inference.html#faq-definition",
+                    "url": "https://danielarifriedman.com/active-inference.html#faq-definition",
                     "name": "What is Active Inference in simple terms?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/active-inference.html#answer-definition",
                         "text": "It models agents as updating beliefs about their surroundings and selecting actions using a generative model and preferences over outcomes."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/active-inference.html#faq-posterior",
+                    "url": "https://danielarifriedman.com/active-inference.html#faq-posterior",
                     "name": "Does minimizing variational free energy recover the true posterior?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/active-inference.html#answer-posterior",
                         "text": "Only if the model, approximation family, and optimization permit it. In general, inference is approximate."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/active-inference.html#faq-safety",
+                    "url": "https://danielarifriedman.com/active-inference.html#faq-safety",
                     "name": "Does Active Inference guarantee safe AI?",
                     "acceptedAnswer": {
                         "@type": "Answer",
+                        "@id": "https://danielarifriedman.com/active-inference.html#answer-safety",
                         "text": "No. Safety and performance claims require evaluation of the particular model, implementation, environment, and threat assumptions."
                     }
                 },
                 {
                     "@type": "Question",
+                    "@id": "https://danielarifriedman.com/active-inference.html#faq-sources",
+                    "url": "https://danielarifriedman.com/active-inference.html#faq-sources",
                     "name": "Where are the sources?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The textbooks, original Bayesian mechanics article, related publications, and discussion materials are listed in the References section."
+                        "@id": "https://danielarifriedman.com/active-inference.html#answer-sources",
+                        "text": "The textbooks, original Bayesian mechanics article, related publications, and discussion materials are listed in the references."
                     }
                 }
             ]
         },
         {
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
-            "@id": "https://danielarifriedman.com/active-inference.html#breadcrumb",
             "itemListElement": [
                 {
                     "@type": "ListItem",
@@ -226,13 +288,14 @@
         <ol><li><a href="./">Home</a></li><li><a href="domains.html">Domains</a></li><li aria-current="page">Active Inference</li></ol>
     </nav>
     <main id="main" class="pillar-content">
+        <article id="article">
         <header class="pillar-header">
-            <p class="eyebrow" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.5rem;">Foundational Tutorial & Technical Guide</p>
-            <h1>Active Inference & The Free Energy Principle: A Practical Tutorial</h1>
+            <p class="eyebrow" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.5rem;">Foundational Tutorial &amp; Technical Guide</p>
+            <h1>Active Inference and the Free Energy Principle</h1>
             <div class="pillar-meta">
                 <span>Author: <strong>Daniel Ari Friedman, PhD</strong></span>
                 <span>Affiliation: <strong>Active Inference Institute</strong></span>
-                <span>Last updated: <strong>2026-10-21</strong></span>
+                <span>Last updated: <strong><time datetime="2026-12-16">2026-12-16</time></strong></span>
                 <span>Domain: <a href="domain-active-inference.html" style="color:var(--gold);">Active Inference</a></span>
             </div>
         </header>
@@ -241,37 +304,71 @@
             <p><strong>Active Inference</strong> is a framework for modeling perception, learning, and action with probabilistic generative models. Its applications depend on specific assumptions and implementations. The Free Energy Principle motivates the framework; a model's mathematical consistency does not itself establish its empirical adequacy.</p>
         </div>
 
-        <h2>What Is a Generative Model?</h2>
-        <p>A generative model specifies how hidden states give rise to observations and how states change. In discrete-state formulations, an A matrix commonly encodes observation likelihoods, B matrices encode transitions, C encodes preferences over outcomes, and D encodes initial-state beliefs. These conventions are described in <a href='https://mitpress.mit.edu/9780262045353/active-inference/'>Parr, Pezzulo and Friston's <em>Active Inference</em> (2022, MIT Press)</a>.</p>
+        <div role="navigation" aria-label="On this page">
+            <strong>On this page</strong>
+            <ul class="guide-links"><li><a href="#generative-model">Generative models</a></li>
+<li><a href="#free-energy">Variational and expected free energy</a></li>
+<li><a href="#reinforcement-learning">Reinforcement learning</a></li>
+<li><a href="#markov-blanket">Markov blankets</a></li>
+<li><a href="#research-tools">Research tools</a></li>
+<li><a href="#study">Study resources</a></li>
+<li><a href="#projects">Software</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#faq">Frequently asked questions</a></li></ul>
+        </div>
 
-        <h2>How Do Variational and Expected Free Energy Differ?</h2>
-        <p>Variational free energy is evaluated for observed data and an approximate posterior. Its complexity-minus-accuracy form provides a bound on negative log model evidence. Minimization finds the best approximation within the chosen family; it need not recover the exact posterior. Expected free energy evaluates possible future outcomes under policies and can include preference satisfaction and information-seeking terms. See the textbook above for definitions and assumptions.</p>
+        <section id="generative-model">
+            <h2>What Is a Generative Model?</h2>
+            <p>A generative model specifies how hidden states give rise to observations and how states change. In discrete-state formulations, an A matrix commonly encodes observation likelihoods, B matrices encode transitions, C encodes preferences over outcomes, and D encodes initial-state beliefs. These conventions are described in <a href='https://mitpress.mit.edu/9780262045353/active-inference/'>Parr, Pezzulo and Friston's <em>Active Inference</em> (2022, MIT Press)</a>.</p>
+        </section>
 
-        <h2>How Does Active Inference Compare With Reinforcement Learning?</h2>
-        <p>Both frameworks study action under uncertainty. Reinforcement learning includes model-based and information-seeking methods as well as model-free methods. Active Inference commonly expresses goals as prior preferences and evaluates policies using expected free energy. Neither formulation guarantees sample efficiency, prevents reward hacking, or ensures safe behavior outside its tested setting.</p>
+        <section id="free-energy">
+            <h2>How Do Variational and Expected Free Energy Differ?</h2>
+            <p>Variational free energy is evaluated for observed data and an approximate posterior. Its complexity-minus-accuracy form provides a bound on negative log model evidence. Minimization finds the best approximation within the chosen family; it need not recover the exact posterior. Expected free energy evaluates possible future outcomes under policies and can include preference satisfaction and information-seeking terms. See the textbook above for definitions and assumptions.</p>
+        </section>
 
-        <h2>What Is a Markov Blanket?</h2>
-        <p>A Markov blanket expresses a conditional independence: internal and external states are conditionally independent given blanket states. A sensory/active partition adds modeling assumptions. This structure alone is not proof of consciousness or agency. For the original research article, see <a href='https://arxiv.org/abs/2206.12996'>Sakthivadivel, <em>A worked example of the Bayesian mechanics of classical objects</em> (2022)</a>.</p><p><span data-citation-key="Friedman2022WorkedExampleBayesianMechanics143"><a href="works/Friedman2022WorkedExampleBayesianMechanics143.html">A Worked Example of the Bayesian Mechanics of Classical Objects</a> (Sakthivadivel et al., 2022)</span> catalogs associated discussion transcripts, rather than the original research article. The transcript contributors and the original article's sole author have distinct citation roles.</p>
+        <section id="reinforcement-learning">
+            <h2>How Does Active Inference Compare With Reinforcement Learning?</h2>
+            <p>Both frameworks study action under uncertainty. Reinforcement learning includes model-based and information-seeking methods as well as model-free methods. Active Inference commonly expresses goals as prior preferences and evaluates policies using <a href='#free-energy'>expected free energy</a>. Neither formulation guarantees sample efficiency, prevents reward hacking, or ensures safe behavior outside its tested setting.</p>
+        </section>
 
-        <h2>Which Tools and Research Projects Are Available?</h2>
-        <p><span data-citation-key="Friedman2026TowardsLean4Formalization113"><a href="works/Friedman2026TowardsLean4Formalization113.html">Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</a> (Friedman, 2026)</span> describes formalization work whose proofs apply to stated definitions and assumptions. Compilation does not establish the Free Energy Principle as a physical theory. <span data-citation-key="Friedman2023GeneralizedNotationNotationActive056"><a href="works/Friedman2023GeneralizedNotationNotationActive056.html">Generalized Notation Notation for Active Inference Models</a> (Smékal &amp; Friedman, 2023)</span> concerns model notation; <span data-citation-key="Friedman2025CEREBRUMCaseEnabledReasoning010"><a href="works/Friedman2025CEREBRUMCaseEnabledReasoning010.html">CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling</a> (Friedman, 2025)</span> explores case-based representations for modeling.</p><p>Repositories include <a href='https://github.com/ActiveInferenceInstitute/fep_formal'>fep_formal</a>, <a href='https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation'>Generalized Notation Notation</a>, <a href='https://github.com/ReactiveBayes/RxInfer.jl'>RxInfer.jl</a>, and <a href='https://github.com/infer-actively/pymdp'>pymdp</a>. RxInfer is a probabilistic programming engine; using it in an Active Inference model requires specifying that model.</p>
+        <section id="markov-blanket">
+            <h2>What Is a Markov Blanket?</h2>
+            <p>A Markov blanket expresses a conditional independence: internal and external states are conditionally independent given blanket states. A sensory/active partition adds modeling assumptions. This structure alone is not proof of consciousness or agency. For the original research article, see <a href='https://arxiv.org/abs/2206.12996'>Sakthivadivel, <em>A worked example of the Bayesian mechanics of classical objects</em> (2022)</a>.</p><p><span data-citation-key="Friedman2022WorkedExampleBayesianMechanics143"><a href="works/Friedman2022WorkedExampleBayesianMechanics143.html">A Worked Example of the Bayesian Mechanics of Classical Objects</a> (Sakthivadivel et al., 2022)</span> catalogs associated discussion transcripts, rather than the original research article. The transcript contributors and the original article's sole author have distinct citation roles.</p>
+        </section>
 
-        <h2>Where Can I Study Active Inference?</h2>
-        <p>The <a href='https://activeinference.institute/'>Active Inference Institute</a> provides study groups, recordings, and research resources. The textbook line comprises nine completed cohorts for the 2022 Parr, Pezzulo and Friston monograph and a live first cohort for Namjoshi's <a href='https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/'>Fundamentals of Active Inference</a> (2026). See the <a href='videos.html'>video archive</a> and <a href='domain-active-inference.html'>domain index</a> for materials and publication types.</p>
+        <section id="research-tools">
+            <h2>Which Tools and Research Projects Are Available?</h2>
+            <p><span data-citation-key="Friedman2026TowardsLean4Formalization113"><a href="works/Friedman2026TowardsLean4Formalization113.html">Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</a> (Friedman, 2026)</span> describes formalization work whose proofs apply to stated definitions and assumptions. Compilation does not establish the Free Energy Principle as a physical theory. <span data-citation-key="Friedman2023GeneralizedNotationNotationActive056"><a href="works/Friedman2023GeneralizedNotationNotationActive056.html">Generalized Notation Notation for Active Inference Models</a> (Smékal &amp; Friedman, 2023)</span> concerns model notation; <span data-citation-key="Friedman2025CEREBRUMCaseEnabledReasoning010"><a href="works/Friedman2025CEREBRUMCaseEnabledReasoning010.html">CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling</a> (Friedman, 2025)</span> explores case-based representations for modeling.</p><p>Explore the <a href='#projects'>related software and repositories</a> for formal proofs, model notation and case-based representations. Other tools include <a href='https://github.com/ReactiveBayes/RxInfer.jl'>RxInfer.jl</a> and <a href='https://github.com/infer-actively/pymdp'>pymdp</a>. RxInfer is a probabilistic programming engine. Using it in Active Inference requires specifying a model.</p>
+        </section>
 
-        <h2>References</h2>
-        <ol><li data-reference-key="Friedman2022WorkedExampleBayesianMechanics143">Sakthivadivel, Dalton AR; Rahmjoo, Ali; Smékal, Jakub; Friedman, Daniel. 2022. <a href="works/Friedman2022WorkedExampleBayesianMechanics143.html">A Worked Example of the Bayesian Mechanics of Classical Objects</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.7400785">Publication source</a>.</li>
+        <section id="study">
+            <h2>Where Can I Study Active Inference?</h2>
+            <p>The <a href='https://activeinference.institute/'>Active Inference Institute</a> provides study groups, recordings, and research resources. The textbook line comprises nine completed cohorts for the 2022 Parr, Pezzulo and Friston monograph and a live first cohort for Namjoshi's <a href='https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/'>Fundamentals of Active Inference</a> (2026). See the <a href='videos.html'>video archive</a> and <a href='domain-active-inference.html'>domain index</a> for materials and publication types.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Related software</h2>
+            <ul><li><a href="software/activeinferenceinstitute--fep_formal.html">fep formal</a> · <a href="https://github.com/ActiveInferenceInstitute/fep_formal" aria-label="fep formal on GitHub">GitHub</a></li><li><a href="software/activeinferenceinstitute--generalized_notation_notation.html">Generalized Notation Notation</a> · <a href="https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation" aria-label="Generalized Notation Notation on GitHub">GitHub</a></li><li><a href="software/activeinferenceinstitute--cerebrum.html">CEREBRUM</a> · <a href="https://github.com/ActiveInferenceInstitute/CEREBRUM" aria-label="CEREBRUM on GitHub">GitHub</a></li></ul>
+        </section>
+
+        <section id="references">
+            <h2>References</h2>
+            <ol><li data-reference-key="Friedman2022WorkedExampleBayesianMechanics143">Sakthivadivel, Dalton AR; Rahmjoo, Ali; Smékal, Jakub; Friedman, Daniel. 2022. <a href="works/Friedman2022WorkedExampleBayesianMechanics143.html">A Worked Example of the Bayesian Mechanics of Classical Objects</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.7400785">Publication source</a>.</li>
 <li data-reference-key="Friedman2026TowardsLean4Formalization113">Friedman, Daniel Ari. 2026. <a href="works/Friedman2026TowardsLean4Formalization113.html">Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.19699233">Publication source</a>.</li>
 <li data-reference-key="Friedman2023GeneralizedNotationNotationActive056">Smékal, Jakub; Friedman, Daniel Ari. 2023. <a href="works/Friedman2023GeneralizedNotationNotationActive056.html">Generalized Notation Notation for Active Inference Models</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.7803327">Publication source</a>.</li>
 <li data-reference-key="Friedman2025CEREBRUMCaseEnabledReasoning010">Friedman, Daniel Ari. 2025. <a href="works/Friedman2025CEREBRUMCaseEnabledReasoning010.html">CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.15170907">Publication source</a>.</li></ol><ul><li>Parr, Thomas; Pezzulo, Giovanni; Friston, Karl J. 2022. <em>Active Inference: The Free Energy Principle in Mind, Brain, and Behavior</em>. MIT Press. <a href="https://mitpress.mit.edu/9780262045353/active-inference/">Publication source</a>.</li><li>Namjoshi, Sanjeev V. 2026. <em>Fundamentals of Active Inference: Principles, Algorithms, and Applications of the Free Energy Principle for Engineers</em>. MIT Press. <a href="https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/">Publication source</a>.</li><li>Sakthivadivel, Dalton A. R. 2022. <em>A Worked Example of the Bayesian Mechanics of Classical Objects</em>. arXiv:2206.12996. <a href="https://arxiv.org/abs/2206.12996">Publication source</a>.</li></ul>
-
-        <section class="faq-block">
-            <h2 style="font-size:1.6rem;margin-top:0;border-bottom:none;">Frequently Asked Questions</h2>
-            <div class="faq-item"><h3>What is Active Inference in simple terms?</h3><p>It models agents as updating beliefs about their surroundings and selecting actions using a generative model and preferences over outcomes.</p></div>
-            <div class="faq-item"><h3>Does minimizing variational free energy recover the true posterior?</h3><p>Only if the model, approximation family, and optimization permit it. In general, inference is approximate.</p></div>
-            <div class="faq-item"><h3>Does Active Inference guarantee safe AI?</h3><p>No. Safety and performance claims require evaluation of the particular model, implementation, environment, and threat assumptions.</p></div>
-            <div class="faq-item"><h3>Where are the sources?</h3><p>The textbooks, original Bayesian mechanics article, related publications, and discussion materials are listed in the References section.</p></div>
         </section>
+        </article>
+
+        <section id="faq" class="faq-block">
+            <h2 style="font-size:1.6rem;margin-top:0;border-bottom:none;">Frequently Asked Questions</h2>
+            <div id="faq-definition" class="faq-item"><h3><a href="#faq-definition">What is Active Inference in simple terms?</a></h3><p id="answer-definition">It models agents as updating beliefs about their surroundings and selecting actions using a generative model and preferences over outcomes.</p></div>
+            <div id="faq-posterior" class="faq-item"><h3><a href="#faq-posterior">Does minimizing variational free energy recover the true posterior?</a></h3><p id="answer-posterior">Only if the model, approximation family, and optimization permit it. In general, inference is approximate.</p></div>
+            <div id="faq-safety" class="faq-item"><h3><a href="#faq-safety">Does Active Inference guarantee safe AI?</a></h3><p id="answer-safety">No. Safety and performance claims require evaluation of the particular model, implementation, environment, and threat assumptions.</p></div>
+            <div id="faq-sources" class="faq-item"><h3><a href="#faq-sources">Where are the sources?</a></h3><p id="answer-sources">The textbooks, original Bayesian mechanics article, related publications, and discussion materials are listed in the <a href='#references'>references</a>.</p></div>
+        </section>
+        <div class="research-questions" role="navigation" aria-label="Related questions"><strong><a href="questions.html">Research questions</a></strong><div><a href="questions.html#inference">Active Inference</a></div></div>
     </main>
 
     <footer role="contentinfo">
@@ -282,10 +379,11 @@
             <a href="publications.html">Publications</a>
             <a href="domains.html">Domains</a>
             <a href="software.html">Software</a>
+            <a href="questions.html">Questions</a>
             <a href="discovery.html">Discovery</a>
             <a href="cite-verify.html">Cite &amp; Verify</a>
         </div>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/c651975d">build c651975d 2026-11-19 · generated 2026-11-20T00:20:27Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/4ec4ba49a">build 4ec4ba49a 2026-12-16 · generated 2026-12-17T03:25:01Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>
