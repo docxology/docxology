@@ -27,6 +27,16 @@ deployed a clean candidate checkout, regenerate the review with
 mode binds its `source_commit` and `source_tree_sha` to the exact current
 candidate `HEAD` required by `validate_repo.py --release`.
 
+After capturing the deployed snapshot, copy the latest committed pairing to
+scratch storage to retain matching apply receipts. Run a full live scan with
+`sync_paired_publications.py --post-deploy --include-aii --report PATH` against that copy.
+Omit `--cache-reports` and `--apply`. After a successful run, copy
+the reviewed output to `reports/public_source_pairing_YYYY-MM-DD.json` for
+the snapshot's UTC date. Both captures must fall on that day. Exact review
+and its `--check` pick up this optional file automatically. Preserve it alongside
+the attestation because the review binds its path and SHA-256. Routine
+regeneration continues to use the committed `paired_publications_*` report.
+
 If the GitHub–Zenodo scan is rate-limited or otherwise refuses to write a
 fresh pairing report, do not let the prior dated report stand in for the failed
 refresh. Record the bounded failure in the review artifact instead:
@@ -186,7 +196,9 @@ any available text in the last column. Verify the identity and scope manually.
 
 Run the full external checker and rebuild triage. The checker requests the
 alternative with GET, screens common challenge titles and checks the DOI in
-Crossref responses. Triage requires a 200 at the listed destination in the
+Crossref responses. For ORCID, verify the public XML record’s owner identifier.
+The same table supplies [Discovery](../../discovery.html#access-alternatives).
+Triage requires a 200 at the listed destination in the
 same report. Only 403, 429, 999 and timeout observations qualify. For DOI
 links the handle must also be registered. Review `without_alternative` for
 new failures and `context_only` for gaps in coverage. The raw warnings and

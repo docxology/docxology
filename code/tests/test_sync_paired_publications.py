@@ -2887,3 +2887,72 @@ def test_invalid_paired_pdf_metadata_fails_before_catalog_writes(tmp_path):
     with pytest.raises(ValueError, match="bounded size, and MD5"):
         apply_publication_pair(_pair(), repo_root=tmp_path)
     assert {path: path.read_bytes() for path in tmp_path.rglob("*") if path.is_file()} == before
+
+
+def test_variant_binds_both_complete_editions_and_the_reviewed_blob(tmp_path):
+    pair, ledger = _version_bound_review_fixture(tmp_path)
+    record = _inline_edition_evidence(pair)
+    raw = ledger["groups"][0]["raw_candidates"][0]
+    raw["edition_evidence"] = record
+    variant = replace(pair, record=replace(pair.record, related_identifiers=[{"identifier": "hidden"}]))
+    entry = {
+        "record_sha256": record["record_sha256"],
+        "source_report_sha256": record["source"]["sha256"],
+        "variant_sha256": _inline_edition_evidence(variant)["record_sha256"],
+        "reason": "public_projection",
+        "reviewed_at": "2026-06-19T00:00:00Z",
+        "reviewed_by": "reviewer",
+        "rationale": "Reproduced the historical observation and its public projection.",
+    }
+    ledger["reviewed_edition_variants"] = {pair.record.record_id: entry}
+    path = tmp_path / "data/paired-publication-decisions.json"
+    path.write_text(json.dumps(ledger))
+    cache = _review_cache(tmp_path, pair)
+    assert build_sync_actions([variant], repo_root=tmp_path, cache=cache)[0].action_type == "already_reviewed"
+    changed = _changed_reviewed_edition(variant, "file_manifest")
+    assert build_sync_actions([changed], repo_root=tmp_path, cache=cache)[0].action_type == "needs_review"
+    for key in tuple(entry):
+        value = entry.pop(key)
+        path.write_text(json.dumps(ledger))
+        assert build_sync_actions([variant], repo_root=tmp_path)[0].action_type == "needs_review"
+        entry[key] = value
+    entry["source_report_sha256"] = "0" * 64
+    path.write_text(json.dumps(ledger))
+    assert build_sync_actions([variant], repo_root=tmp_path)[0].action_type == "needs_review"
+
+
+@pytest.mark.parametrize("flags", [
+    ["--cache-reports"], ["--since", "2026-01-01"], ["--zenodo-record", "123"],
+    ["--apply"], ["--check"], ["--redact-local-paths"],
+])
+def test_post_deploy_rejects_partial_or_replayed_pairing(flags, tmp_path, capsys):
+    import sync_paired_publications as sync
+
+    with pytest.raises(SystemExit):
+        sync.main(["--post-deploy", "--include-aii", "--report", str(tmp_path / "scan.json"), *flags])
+    assert "full live dry run" in capsys.readouterr().err
+
+
+def test_projected_observation_cannot_hide_unreviewed_private_identifier(tmp_path):
+    from docxology_tools.public_source_review import paired_publication_items
+
+    pair, ledger = _version_bound_review_fixture(tmp_path)
+    action = build_sync_actions([pair], repo_root=tmp_path)[0]
+    report = {
+        "generated_at": "2026-06-18T01:00:00Z",
+        "warnings": [],
+        "actions": [dict(action.to_dict(), action_type="needs_review")],
+        "pairs": [pair.to_dict()],
+        "zenodo_records": [pair.record.to_dict()],
+    }
+    digest = _inline_edition_evidence(pair)["record_sha256"]
+    for raw, expected in [(digest, "applied"), ("b" * 64, "deferred"), (None, "deferred")]:
+        report["observed_edition_sha256"] = {pair.record.record_id: raw}
+        items = paired_publication_items(
+            report, ledger, report_source="reports/paired_publications_2026-06-18.json",
+            decision_source="data/paired-publication-decisions.json",
+            snapshot_generated_at=None, repo_root=tmp_path,
+        )
+        assert items[0]["status"] == expected
+        replay = build_sync_actions([pair], repo_root=tmp_path, cached_observation=report)
+        assert (replay[0].action_type == "already_reviewed") is (expected == "applied")

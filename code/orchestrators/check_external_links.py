@@ -18,6 +18,7 @@ import tempfile
 import sys
 import urllib.error
 import urllib.request
+from xml.etree import ElementTree
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -275,7 +276,7 @@ def collect_urls(repo_root: Path | None = None) -> dict[str, list[str]]:
     return found
 
 
-def access_options(repo_root: Path) -> dict[str, dict[str, str]]:
+def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
     """Read the reader-facing table. Keep the URLs in the ordinary scan scope."""
     path = repo_root / "pages/LINKS.md"
     if not path.exists():
@@ -286,19 +287,33 @@ def access_options(repo_root: Path) -> dict[str, dict[str, str]]:
         if not line.startswith("|") or line.startswith(("| Original source ", "| --- ")):
             continue
         match = re.fullmatch(
-            r"\| \[[^]]+\]\((https://[^\s)]+)\) \| \[([^]]+)\]\((https://[^\s)]+)\)"
-            r" \| (Record|Context) \| [^|]+ \|", line
+            r"\| \[([^]]+)\]\((https://[^\s)]+)\) \| \[([^]]+)\]\((https://[^\s)]+)\)"
+            r" \| (Record|Context) \| ([^|]+) \|", line
         )
         if not match:
             raise ValueError(f"Invalid access alternative: {line}")
-        original, label, url, kind = match.groups()
+        title, original, label, url, kind, note = match.groups()
         if original in options or original == url:
             raise ValueError(f"Duplicate or circular access alternative: {original}")
         doi = doi_from_url(original)
         if doi and (kind != "Record" or url != f"https://api.crossref.org/works/{doi}"):
             raise ValueError(f"Mismatched DOI metadata link: {original}")
-        options[original] = {"url": url, "label": label, "coverage": kind.lower()}
+        orcid = re.fullmatch(r"https://orcid.org/([\dX-]{19})", original)
+        if orcid and (kind != "Record" or url != f"https://pub.orcid.org/v3.0/{orcid[1]}"):
+            raise ValueError(f"Mismatched ORCID public record: {original}")
+        options[original] = {
+            "url": url, "label": label, "coverage": kind.lower(),
+            "title": title, "note": note,
+        }
     return options
+
+
+def access_options(repo_root: Path) -> dict[str, dict[str, str]]:
+    """Only the routing fields belong in the machine-readable triage."""
+    return {
+        url: {key: row[key] for key in ("url", "label", "coverage")}
+        for url, row in access_rows(repo_root).items()
+    }
 
 
 def access_body_error(url: str, body: bytes) -> str:
@@ -314,6 +329,20 @@ def access_body_error(url: str, body: bytes) -> str:
         return "Access alternative returned a challenge or login page"
     if url == europe_pmc.ARCHIVE and hashlib.sha256(body).hexdigest() != europe_pmc.ARCHIVE_SHA256:
         return "Europe PMC dated inventory checksum mismatch"
+    orcid = re.fullmatch(r"https://pub.orcid.org/v3.0/([\dX-]{19})", url)
+    if orcid:
+        # Match the record owner's identifier, never an identifier in a cited work.
+        try:
+            record = ElementTree.fromstring(body)
+        except (ElementTree.ParseError, LookupError, ValueError):
+            return "Invalid ORCID XML"
+        ns = "{http://www.orcid.org/ns/common}"
+        if (
+            record.tag != "{http://www.orcid.org/ns/record}record"
+            or record.get("path") != "/" + orcid[1]
+            or record.findtext(f"{ns}orcid-identifier/{ns}path") != orcid[1]
+        ):
+            return "ORCID identifier mismatch"
     prefix = "https://api.crossref.org/works/"
     if url.startswith(prefix):
         try:

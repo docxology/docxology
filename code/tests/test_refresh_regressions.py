@@ -251,6 +251,8 @@ def test_pairing_report_writer_enforces_the_public_inventory(tmp_path, monkeypat
     saved = json.loads(report.read_text())
     assert saved["zenodo_records"][0]["related_identifiers"] == [{"identifier": "https://github.com/docxology/public-research"}]
     assert saved["public_link_projection"]["policy"] == "public-owned-repositories-v1"
+    assert saved["observed_edition_sha256"] == {"12345": pairing.publication_edition_sha256(record)}
+    assert "unlisted-research" not in report.read_text()
 
 
 @pytest.mark.parametrize("text", [

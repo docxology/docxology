@@ -1,0 +1,289 @@
+{
+  "generated_at": "2026-12-17T20:27:42Z",
+  "source": "GitHub Releases API + Zenodo Records API",
+  "owners": [
+    "docxology",
+    "ActiveInferenceInstitute"
+  ],
+  "counts": {
+    "github_releases": 1,
+    "zenodo_records": 1,
+    "pairs": 1,
+    "strong_pairs": 0,
+    "software_cataloged": 0,
+    "already_reviewed": 0,
+    "needs_review": 1,
+    "create_new": 0,
+    "update_existing": 0
+  },
+  "warnings": [],
+  "actions": [
+    {
+      "action_type": "needs_review",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "confidence": "needs_review",
+      "reason": "pair lacks DOI/release cross-link evidence required for automatic apply",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-within-the-wind",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release_tag": "demos-2026.1-within-the-wind",
+      "folder": "2026_FourCast"
+    }
+  ],
+  "pairs": [
+    {
+      "confidence": "needs_review",
+      "evidence": [
+        "github_repo_self_linked"
+      ],
+      "doi": "10.5281/zenodo.25259002",
+      "github_repo": "docxology/fourcast",
+      "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-within-the-wind",
+      "zenodo_record_url": "https://zenodo.org/records/25259002",
+      "release": {
+        "owner": "docxology",
+        "repo": "fourcast",
+        "tag": "demos-2026.1-within-the-wind",
+        "name": "FourCast in Action • Within the Wind • Narrated edition",
+        "body": "A ten-minute film by Daniel Ari Friedman. A solar wind reading falls while a dial rises. Follow the signal from a NOAA observation through SynthOBS, a FourCast switch and a lesson playing inside its own program monitor.\n\n**[Download the narrated film](https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-Narrated.mp4)** · [Rehearse the screening](https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-FourCast.zip) · [Read the transcript with picture descriptions](https://github.com/docxology/fourcast/blob/c0218220b6841bdcc74322c81d73e3aa8e82e6e9/examples/within-the-wind/Transcript.md)\n\n### Choose a viewing mode\n\n- **Film** — The 1080p, 30 fps MP4 includes 20 chapters, optional English captions and three audio tracks. Listen to the narrated mix, isolate the score or follow just the voice. Aiden from Qwen3-TTS provides the synthetic English narration.\n- **Audio** — The M4A contains the same narrated mix with chapter navigation.\n- **Rehearsal** — The ZIP includes the film, agenda, poster, captions, descriptive transcript and manifest. See the [four-row run sheet](https://github.com/docxology/fourcast/tree/c0218220b6841bdcc74322c81d73e3aa8e82e6e9/examples/within-the-wind). The original three-minute Gateway lesson appears inside this film.\n\n### Rehearse in FourCast\n\nWith FourCast installed, run these commands from the unzipped folder containing `within-the-wind.json`.\n\n```sh\nfourcast --bundle within-the-wind.json --lesson-pack lessons/within-the-wind --check\nfourcast --bundle within-the-wind.json --lesson-pack lessons/within-the-wind\n```\n\nThe desk opens in local simulation. Cue row 2, inspect Preview and cut to the lesson. Cue the return to Discussion and cut back. No broadcast or OBS connection is required.\n\nThe rehearsal comes from 15 December 2026. The score uses 61 NOAA SWPC solar wind observations from 16 December. The lock score comes from the SynthOBS model. Film and score © 2026 Daniel Ari Friedman. See the [manifest](https://github.com/docxology/fourcast/blob/c0218220b6841bdcc74322c81d73e3aa8e82e6e9/examples/within-the-wind/lessons/within-the-wind/lesson.json) for credits and terms.\n\nThe SHA256SUMS file covers the nine companion downloads. To verify just the MP4, run `shasum -a 256 Within-the-Wind-Narrated.mp4`. The expected SHA-256 is `ea0cfcb7d7e05cc23a89ba20ecd26ba3963e75122b886a9eb66ac1cd895d2335`.\n",
+        "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-within-the-wind",
+        "published_at": "2026-12-17T00:01:30Z",
+        "assets": [
+          {
+            "name": "chapters.txt",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/chapters.txt",
+            "size": 517
+          },
+          {
+            "name": "Cover.jpg",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Cover.jpg",
+            "size": 487344
+          },
+          {
+            "name": "English.srt",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/English.srt",
+            "size": 8591
+          },
+          {
+            "name": "English.vtt",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/English.vtt",
+            "size": 8307
+          },
+          {
+            "name": "Filmstrip.jpg",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Filmstrip.jpg",
+            "size": 1014275
+          },
+          {
+            "name": "SHA256SUMS",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/SHA256SUMS",
+            "size": 753
+          },
+          {
+            "name": "Transcript.md",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Transcript.md",
+            "size": 7997
+          },
+          {
+            "name": "Within-the-Wind-Audio.m4a",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-Audio.m4a",
+            "size": 19824046
+          },
+          {
+            "name": "Within-the-Wind-FourCast.zip",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-FourCast.zip",
+            "size": 103014412
+          },
+          {
+            "name": "Within-the-Wind-Narrated.mp4",
+            "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-Narrated.mp4",
+            "size": 102506774
+          }
+        ],
+        "full_name": "docxology/fourcast"
+      },
+      "record": {
+        "record_id": "25303666",
+        "doi": "10.5281/zenodo.25259002",
+        "title": "FourCast — What a cut can tell us about a live stream",
+        "publication_date": "2026-12-16",
+        "version": "0.7.0",
+        "resource_type": {
+          "title": "Working paper",
+          "type": "publication",
+          "subtype": "workingpaper"
+        },
+        "creators": [
+          {
+            "name": "Friedman, Daniel Ari",
+            "affiliation": "Active Inference Institute",
+            "orcid": "0000-0001-6232-9096"
+          }
+        ],
+        "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+        "keywords": [
+          "OBS Studio",
+          "live production",
+          "media studies",
+          "human-computer interaction",
+          "interruption recovery",
+          "caption accessibility",
+          "holographic free energy principle",
+          "quantum cognition",
+          "sequential judgments"
+        ],
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/docxology/fourcast",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          },
+          {
+            "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+          }
+        ],
+        "files": [
+          {
+            "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+            "key": "FourCast.pdf",
+            "size": 3814299,
+            "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+            "links": {
+              "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+            }
+          }
+        ],
+        "html_url": "https://zenodo.org/records/25303666",
+        "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+        "record_url": "https://zenodo.org/records/25259002"
+      }
+    }
+  ],
+  "github_releases": [
+    {
+      "owner": "docxology",
+      "repo": "fourcast",
+      "tag": "demos-2026.1-within-the-wind",
+      "name": "FourCast in Action • Within the Wind • Narrated edition",
+      "body": "A ten-minute film by Daniel Ari Friedman. A solar wind reading falls while a dial rises. Follow the signal from a NOAA observation through SynthOBS, a FourCast switch and a lesson playing inside its own program monitor.\n\n**[Download the narrated film](https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-Narrated.mp4)** · [Rehearse the screening](https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-FourCast.zip) · [Read the transcript with picture descriptions](https://github.com/docxology/fourcast/blob/c0218220b6841bdcc74322c81d73e3aa8e82e6e9/examples/within-the-wind/Transcript.md)\n\n### Choose a viewing mode\n\n- **Film** — The 1080p, 30 fps MP4 includes 20 chapters, optional English captions and three audio tracks. Listen to the narrated mix, isolate the score or follow just the voice. Aiden from Qwen3-TTS provides the synthetic English narration.\n- **Audio** — The M4A contains the same narrated mix with chapter navigation.\n- **Rehearsal** — The ZIP includes the film, agenda, poster, captions, descriptive transcript and manifest. See the [four-row run sheet](https://github.com/docxology/fourcast/tree/c0218220b6841bdcc74322c81d73e3aa8e82e6e9/examples/within-the-wind). The original three-minute Gateway lesson appears inside this film.\n\n### Rehearse in FourCast\n\nWith FourCast installed, run these commands from the unzipped folder containing `within-the-wind.json`.\n\n```sh\nfourcast --bundle within-the-wind.json --lesson-pack lessons/within-the-wind --check\nfourcast --bundle within-the-wind.json --lesson-pack lessons/within-the-wind\n```\n\nThe desk opens in local simulation. Cue row 2, inspect Preview and cut to the lesson. Cue the return to Discussion and cut back. No broadcast or OBS connection is required.\n\nThe rehearsal comes from 15 December 2026. The score uses 61 NOAA SWPC solar wind observations from 16 December. The lock score comes from the SynthOBS model. Film and score © 2026 Daniel Ari Friedman. See the [manifest](https://github.com/docxology/fourcast/blob/c0218220b6841bdcc74322c81d73e3aa8e82e6e9/examples/within-the-wind/lessons/within-the-wind/lesson.json) for credits and terms.\n\nThe SHA256SUMS file covers the nine companion downloads. To verify just the MP4, run `shasum -a 256 Within-the-Wind-Narrated.mp4`. The expected SHA-256 is `ea0cfcb7d7e05cc23a89ba20ecd26ba3963e75122b886a9eb66ac1cd895d2335`.\n",
+      "html_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-within-the-wind",
+      "published_at": "2026-12-17T00:01:30Z",
+      "assets": [
+        {
+          "name": "chapters.txt",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/chapters.txt",
+          "size": 517
+        },
+        {
+          "name": "Cover.jpg",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Cover.jpg",
+          "size": 487344
+        },
+        {
+          "name": "English.srt",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/English.srt",
+          "size": 8591
+        },
+        {
+          "name": "English.vtt",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/English.vtt",
+          "size": 8307
+        },
+        {
+          "name": "Filmstrip.jpg",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Filmstrip.jpg",
+          "size": 1014275
+        },
+        {
+          "name": "SHA256SUMS",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/SHA256SUMS",
+          "size": 753
+        },
+        {
+          "name": "Transcript.md",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Transcript.md",
+          "size": 7997
+        },
+        {
+          "name": "Within-the-Wind-Audio.m4a",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-Audio.m4a",
+          "size": 19824046
+        },
+        {
+          "name": "Within-the-Wind-FourCast.zip",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-FourCast.zip",
+          "size": 103014412
+        },
+        {
+          "name": "Within-the-Wind-Narrated.mp4",
+          "download_url": "https://github.com/docxology/fourcast/releases/download/demos-2026.1-within-the-wind/Within-the-Wind-Narrated.mp4",
+          "size": 102506774
+        }
+      ],
+      "full_name": "docxology/fourcast"
+    }
+  ],
+  "zenodo_records": [
+    {
+      "record_id": "25303666",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "publication_date": "2026-12-16",
+      "version": "0.7.0",
+      "resource_type": {
+        "title": "Working paper",
+        "type": "publication",
+        "subtype": "workingpaper"
+      },
+      "creators": [
+        {
+          "name": "Friedman, Daniel Ari",
+          "affiliation": "Active Inference Institute",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ],
+      "description": "<p>How can the producer of a live webcast tell whether the intended paper is on screen? FourCast connects a browser running order to OBS Studio. In 22 scripted trials with a simulated switcher, two distinct failures produce the same error response. A blind retry can undo a successful transition. Across nine ReviewStream schedules, 108 of 126 paper starts retain the preceding scene role.</p><p>This expanded edition relates live direction, interruption recovery and caption access to the evidence available to producers and viewers. It uses a finite observation model to distinguish information gain from surprise, examines the limits of a proposed Markov blanket, and compares projective and classical accounts of sequential judgments. Missing Preview readings, repeated questions and caption timing are worked examples. The proposed human studies have not been conducted.</p><p>The paper includes reproducible calculations, rehearsal procedures and an operator guide. The paper is licensed under CC BY 4.0. The <a href=\"https://github.com/docxology/fourcast\">FourCast software and examples</a> are available on GitHub. The software is MIT licensed.</p>",
+      "keywords": [
+        "OBS Studio",
+        "live production",
+        "media studies",
+        "human-computer interaction",
+        "interruption recovery",
+        "caption accessibility",
+        "holographic free energy principle",
+        "quantum cognition",
+        "sequential judgments"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/docxology/fourcast",
+          "relation": "isSupplementTo",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/docxology/fourcast/tree/751ada8082453221d0820b5e5aef50e8cf41ef75",
+          "relation": "isSupplementTo",
+          "scheme": "url"
+        }
+      ],
+      "files": [
+        {
+          "id": "02b07385-17d1-492b-ae21-f3dc0bdb13d3",
+          "key": "FourCast.pdf",
+          "size": 3814299,
+          "checksum": "md5:07ee072dc6b1606148e76cd76c08ad9e",
+          "links": {
+            "self": "https://zenodo.org/api/records/25303666/files/FourCast.pdf/content"
+          }
+        }
+      ],
+      "html_url": "https://zenodo.org/records/25303666",
+      "doi_url": "https://doi.org/10.5281/zenodo.25259002",
+      "record_url": "https://zenodo.org/records/25259002"
+    }
+  ],
+  "applied": []
+}

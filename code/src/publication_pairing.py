@@ -1207,6 +1207,36 @@ def _edition_blob_location_valid(source: Mapping[str, Any]) -> bool:
     )
 
 
+def _reviewed_variant(
+    payload: Mapping[str, Any], evidence: object, record_id: str, digest: str
+) -> str | None:
+    """An exact second serialization may be attested against a pinned source.
+
+    Never normalize or discard fields to make a new observation match. A public
+    projection can omit identifiers and a file list can arrive in another order.
+    Both forms still require their own complete record digest.
+    """
+    variants = payload.get("reviewed_edition_variants")
+    if not isinstance(variants, Mapping) or not isinstance(evidence, Mapping):
+        return None
+    entry = variants.get(record_id)
+    if not isinstance(entry, Mapping):
+        return None
+    alternate = entry.get("variant_sha256")
+    if (
+        entry.get("record_sha256") == digest
+        and entry.get("source_report_sha256") == evidence["source"]["sha256"]
+        and isinstance(alternate, str)
+        and re.fullmatch(r"[0-9a-f]{64}", alternate)
+        and entry.get("reason") in ("public_projection", "file_order")
+        and _zoned_timestamp(entry.get("reviewed_at"))
+        and _candidate_text(entry.get("reviewed_by"))
+        and _candidate_text(entry.get("rationale"))
+    ):
+        return alternate
+    return None
+
+
 def reviewed_pair_edition_index(
     payload: object, *, repo_root: Path | None = None
 ) -> dict[PairCandidateFingerprint, dict[str, str]]:
@@ -1301,21 +1331,36 @@ def reviewed_pair_edition_index(
                     "edition_record_sha256": resolved[1],
                     "edition_binding_state": "bound",
                 }
+                variant = _reviewed_variant(payload, evidence, *resolved)
+                if variant:
+                    indexed[fingerprint]["edition_variant_sha256"] = variant
             else:
                 indexed[fingerprint] = {**decision, "edition_binding_state": "unbound"}
     return indexed
 
 
 def publication_edition_matches(
-    record: ZenodoRecord | Mapping[str, Any], decision: Mapping[str, str] | None
+    record: ZenodoRecord | Mapping[str, Any],
+    decision: Mapping[str, str] | None,
+    *,
+    observation: Mapping[str, Any] | None = None,
 ) -> bool:
     """A concept-level acknowledgement never approves another source edition."""
     if decision is None or decision.get("edition_binding_state") != "bound":
         return False
     try:
         value = record.to_dict() if isinstance(record, ZenodoRecord) else record
-        return value["record_id"] == decision.get(
-            "edition_record_id"
-        ) and publication_edition_sha256(value) == decision.get("edition_record_sha256")
+        if value["record_id"] != decision.get("edition_record_id"):
+            return False
+        approved = (decision.get("edition_record_sha256"), decision.get("edition_variant_sha256"))
+        if publication_edition_sha256(value) not in approved:
+            return False
+        if observation is None or "observed_edition_sha256" not in observation:
+            return True
+        # A private identifier change can leave the public record intact.
+        # Require the live digest as well when reviewing or replaying a scan.
+        digests = observation["observed_edition_sha256"]
+        digest = digests.get(value["record_id"]) if isinstance(digests, Mapping) else None
+        return isinstance(digest, str) and digest in approved
     except ValueError, TypeError, KeyError:
         return False

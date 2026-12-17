@@ -769,8 +769,9 @@ def paired_publication_items(
             else "deferred"
         )
         observed_edition = observed_editions.get(candidate_fingerprint)
+        binding = edition_decisions.get(candidate_fingerprint)
         exact_edition = observed_edition is not None and publication_edition_matches(
-            observed_edition, edition_decisions.get(candidate_fingerprint)
+            observed_edition, binding, observation=report
         )
         if not exact_edition:
             reviewed_status = "deferred"
