@@ -31,7 +31,7 @@ RUNTIME_FILES = (
 @pytest.fixture(scope="module")
 def breadcrumb_site(tmp_path_factory):
     directory = tmp_path_factory.mktemp("work-breadcrumb-site")
-    for name in (*ROUTES, *RUNTIME_FILES):
+    for name in (*ROUTES, "questions.html", *RUNTIME_FILES):
         target = directory / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(REPO_ROOT / name, target)
@@ -109,3 +109,33 @@ def test_work_and_paper_breadcrumb_leaves_title_uncovered(
         breadcrumb.get_by_role("link", name="Works", exact=True).click(trial=True, timeout=3000)
     finally:
         context.close()
+
+
+def test_mobile_question_jump_keeps_the_next_heading_below_the_breadcrumb(
+    breadcrumb_site, breadcrumb_browser
+):
+    """Removing :target from a preceding answer must not move later anchors."""
+    page = breadcrumb_browser.new_page(
+        viewport={"width": 390, "height": 844},
+        reduced_motion="reduce",
+        service_workers="block",
+    )
+    try:
+        page.route(
+            "**/*",
+            lambda route: route.continue_()
+            if route.request.url.startswith(breadcrumb_site + "/")
+            else route.abort(),
+        )
+        page.goto(f"{breadcrumb_site}/questions.html#rebuild", wait_until="load")
+        page.evaluate("document.fonts.ready")
+        previous = page.locator("#rebuild")
+        height = previous.bounding_box()["height"]
+        page.locator("#preregistration h3 a").click()
+        page.wait_for_url("**/questions.html#preregistration")
+        assert previous.bounding_box()["height"] == height
+        crumb = page.get_by_role("navigation", name="Breadcrumb").bounding_box()
+        heading = page.locator("#preregistration h3").bounding_box()
+        assert crumb["y"] + crumb["height"] <= heading["y"] < 844 - heading["height"]
+    finally:
+        page.close()
