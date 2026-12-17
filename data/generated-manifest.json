@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:24:01Z",
+  "generated_at": "2026-12-17T00:27:49Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -344,7 +344,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-16.json"
+        "reports/pages_artifact_growth_2026-12-17.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -1001,7 +1001,7 @@
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-16.json"
+        "reports/asset_size_2026-12-17.json"
       ],
       "sources": [
         "root HTML pages",
@@ -1017,7 +1017,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-16.json"
+        "reports/accessibility_static_2026-12-17.json"
       ],
       "sources": [
         "root HTML pages",
